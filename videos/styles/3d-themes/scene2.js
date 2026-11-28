@@ -282,6 +282,6 @@ window.renderFrame = t => {
   cur = Math.max(0, Math.min(T.length - 1, Math.floor(t + 1e-6))); R.toneMappingExposure = T[cur].exposure ?? 1;
   const b = built[cur]; b.comp.render();
   ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.globalAlpha = 1; ctx.drawImage(glc, 0, 0);
-  overlay(t); fj.overlays.forEach(o => { ctx.save(); o(t); ctx.restore(); });
+  if (!window.NO_OVERLAY) { overlay(t); fj.overlays.forEach(o => { ctx.save(); o(t); ctx.restore(); }); }
 };
 renderFrame(0); window.READY = true;
