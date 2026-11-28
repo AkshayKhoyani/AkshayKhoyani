@@ -55,5 +55,5 @@ Aur kis company ki raay chahiye? Comment karo 👇
 ⚠️ Ye brokerages ki report ki jaankari hai, hamari salah nahi. Target guarantee nahi hote. Not investment advice. Investment se pehle SEBI-registered advisor se baat karein.
 Source: Business Standard Research Reports.
 
-#stockmarket #brokerage #targetprice #nifty #sharemarket #stockmarketindia #investing #finvaani
+#stockmarket #brokerage #targetprice #nifty #sharemarket #stockmarketindia #investing #financejunction
 ```
