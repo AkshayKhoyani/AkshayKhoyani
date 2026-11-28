@@ -56,6 +56,8 @@ Shak ho to line ko neutral, educational tone mein likho ("Business mein paisa gh
 ## Insights se seekh
 - 27 Nov raat 9:37 PM: NEWS CITY + Junction Bhai weekly reel ("Agle hafte 4 dhamake") = 3 ghante mein 115 likes; 12 ghante mein 268 likes, followers 242 → 435 (+80%). VIRAL. Yahi format (dates list + cartoon + save karo) sabse best.
 
+- 28 Nov skit "paisa ghumao" (business gyaan, cartoon skit, 42s): 4 ghante mein 853 views, avg watch 13.9s (33%), sirf 1 share. Seekh: audience (25–44 trader/investor) ko market/dates chahiye; general skit + bada paisa-daava hook nahi chala. Skit sirf market topic ke saath, 25–30s, aur naye format Instagram "Trial reel" se test (app se).
+
 ### 23 Nov: weekly calendar reel = 5,887 views, 80 follows, 81 saves, 52 shares
 - "Kal / aaj" mat bolo, **date bolo** (jaise "23 November 2026 ko"). Voice aur screen dono par.
 - Reel **≤ 35–40 sec**. 63 sec wali reel ka average watch 20 sec tha.
