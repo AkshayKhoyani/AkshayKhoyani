@@ -1,19 +1,28 @@
 # Finance Junction: roz ka schedule (scheduled tasks isi file ko follow karte hain)
 User ka order (27 Nov 2026). Repo `AkshayKhoyani/AkshayKhoyani`, branch `claude/finance-videos-pz24zv` (sirf isi par push).
 
-## Schedule (IST): din mein max 2 reels, views ke hisaab se timing
+## Schedule (IST), user ka order 29 Nov 2026: shaam 5:30 + 8:30 ki jagah EK lambi 7 PM reel
 | Slot | Run shuru | Post (lagbhag) | Reel |
 |---|---|---|---|
-| A | Mon–Fri 4:41 PM | ~5:30 PM (office se ghar, commute scroll) | **"Aaj market mein kya hua"**: Sensex/Nifty close, sector winners/losers, 2–3 wajah, ek "aage kya" line |
-| B | Mon–Thu 7:51 PM | ~8:30–9 PM (prime time) | **"Kal market mein kya dekhna hai"**: agle trading din ke events/data/results, global cues (US futures, crude, dollar); prediction nahi |
+| A (combo) | Mon–Fri 6:11 PM | ~7:00 PM | **"Aaj kya hua + Kal kya hoga"** (neeche format). FII/DII ~6 PM aa jata hai, wo bhi daalo |
 | W | Sunday 7:51 PM | ~8:30–9 PM | **"Agle hafte ke dhamake"**: agle hafte ki zaroori dates + hafte ka recap. Agar is hafte ka weekly reel pehle hi post ho chuka (LOG.md dekho), to skip |
+| B (8:30 PM) | BAND (A combo mein mil gaya) | | |
 | N, subah, dopahar | BAND | | user baad mein batayega |
+
+### A combo reel ka format (60–90 sec, lambi chalegi; videos/daily/FORMATS_TV.md dekho)
+Hook (0–2s): dono dates bolo, jaise "1 December ko market mein kya hua, aur 2 December ko kya hone wala hai".
+Chapter cards screen par ("PART 1: AAJ KA HISAAB" / "PART 2: KAL KA PLAN") taaki viewer ko pata rahe aage kya aa raha hai.
+- PART 1 (aaj ka hisaab, us din ka close): Sensex/Nifty close + %, Bank Nifty/midcap, sabse upar/neeche sector, 2–3 top gainers/losers, girne/chadhne ki 2–3 wajah, FII/DII provisional (2 sources milein to).
+- PART 2 (agle trading din ka plan, uski DATE bolo): results, economic data (India + US/global, IST time ke saath), RBI/Fed/IPO/expiry/F&O ban, 2–3 bade stocks in news (sirf khabar).
+- 7 PM par US market abhi khula nahi (8 PM IST khulta hai) aur subah ka GIFT Nifty abhi nahi pata. Isliye "kal market upar/neeche khulega" KABHI mat bolo. Sirf "aaj raat US mein ye data aayega" jaise events.
+- Friday ki reel: PART 2 = agle Monday (date ke saath). Agle din chhutti ho to agla trading din.
+- NSE aaj band tha: PART 1 skip, sirf PART 2 (chhoti reel).
+- Levels/targets/kharido-becho/prediction kabhi nahi.
 
 **Timing review (har Sunday W run ke saath):** `GET graph.facebook.com/v21.0/17841415627923533/media?fields=timestamp,like_count,comments_count` se
 pichle 2 hafte ke posts ka IST time vs likes/comments dekho. Koi slot lagatar kam chale aur doosra time behtar dikhe, to LOG.md mein likho aur final report mein user ko suggest karo (trigger khud mat badlo).
 
-Chhutti: NSE band ho to slot A mat banao; agle din chhutti ho to slot B "agle trading day" ke baare mein. US market band ho to slot N mat banao.
-Har run sirf apne slot ki EK reel banata hai. **Din mein sirf 2 reels** (slot A + slot B/W). Slot B mein US futures / pichli raat ke US close ka ek point daal sakte ho.
+Har run sirf apne slot ki EK reel banata hai. Weekday par **sirf 1 market reel (7 PM combo)**; Sunday ko W.
 
 ## Har reel ke steps
 1. `git pull`; `cd videos/engine && npm install` (pehli baar).

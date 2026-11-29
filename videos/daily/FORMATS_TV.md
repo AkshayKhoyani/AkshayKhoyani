@@ -23,6 +23,8 @@ Sources: Kotak Neo pre-market (11 Nov 2026) ka structure, BusinessToday "BT Clos
 9. Analyst ki raay / "kal ka setup" levels  ← HUM NAHI (sirf events/data)
 
 ## Hamare liye mapping
-- Subah reel (8:15–8:45 AM post): "Market khulne se pehle 5 baatein" = 2 (global) + 3 (GIFT Nifty) + 4 (FII/DII) + 6 (aaj ke triggers) + 7 (2–3 bade stocks in news, sirf khabar).
-- Shaam 5:30 PM reel (slot A): 1 + 2 + 3 + 5, aur "kal kya dekhna hai" ek line.
+- User ka faisla (29 Nov 2026): subah wali reel nahi. Uski jagah roz shaam 7 PM ek lambi combo reel (DAILY_RUN.md slot A):
+  PART 1 aaj ka hisaab = band hone ke baad wale 1 + 2 + 3 + 5 + 6 (FII/DII);
+  PART 2 agle trading din ka plan = subah wale 6 (triggers) + 7 (stocks in news).
+  Subah wale 2 (US close) aur 3 (GIFT Nifty opening) 7 PM par pata nahi hote, isliye unka andaza nahi.
 - Kabhi nahi: levels, targets, "kharido/becho", PCR/OI se prediction (SEBI finfluencer niyam).
