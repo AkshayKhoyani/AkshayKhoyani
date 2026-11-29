@@ -1,0 +1,125 @@
+{
+ "slug": "delhi-police-constable",
+ "name": "Delhi Police Constable (Executive) Male and Female Examination",
+ "short": "Delhi Police Constable",
+ "group": "Police",
+ "order": 20,
+ "body": "Staff Selection Commission (SSC) for Delhi Police",
+ "website": "https://ssc.gov.in",
+ "tagline": "Join Delhi Police as a Constable (Executive) – free guide: syllabus, CBE pattern, PE&MT standards, strategy and mock tests.",
+ "about": [
+  "The Constable (Executive) Male and Female in Delhi Police Examination is conducted by the Staff Selection Commission (SSC) under an agreement with Delhi Police. Candidates from all over India can apply. The post is Group 'C' in Pay Level 3 (₹21,700–69,100). The 2025 examination was notified on 22 September 2025 with 7,565 provisional vacancies.",
+  "SSC holds a 100-question Computer Based Examination (CBE) in English and Hindi. Shortlisted candidates then go to Delhi for the Physical Endurance and Measurement Test (PE&MT) and document verification, conducted by Delhi Police, followed by a medical examination.",
+  "The PE&MT is only qualifying – the final merit is made by SSC on the (normalised) CBE marks. So a strong score in General Knowledge and Reasoning, plus enough fitness to clear the race and jumps, is the winning formula."
+ ],
+ "posts": [
+  "Constable (Executive) – Male",
+  "Constable (Executive) – Male, Ex-Servicemen (Others)", "Constable (Executive) – Male, Ex-Servicemen (Commando)",
+  "Constable (Executive) – Female"
+ ],
+ "calendar": [
+  ["Notification & online application", "irregular – depends on Delhi Police vacancies (2025 exam: notified 22 September 2025, applications till 21 October 2025)"],
+  ["Computer Based Examination", "usually 2–3 months after the application window (2025 exam: 18 December 2025 – 6 January 2026)"],
+  ["Answer key & CBE result", "usually a few weeks to a few months after the CBE"],
+  ["PE&MT and document verification (Delhi Police)", "usually a few months after the CBE result (2025 exam: CBE result declared in June 2026, PE&MT held later in 2026)"],
+  ["Medical examination & final result", "after PE&MT"]
+ ],
+ "eligibility": {
+  "Nationality": "Citizen of India.",
+  "Age limit": "18 to 25 years as on 1 July of the exam year (2025 exam: born between 2 July 2000 and 1 July 2007).",
+  "Age relaxation": "SC/ST 5 years; OBC 3 years; sportspersons of distinction 5 years (10 years for SC/ST); sons and daughters of serving/retired/deceased Delhi Police personnel or Delhi Police MTS up to 29 years; departmental Delhi Police candidates with 3 years' service up to 40 (UR/EWS), 43 (OBC) or 45 (SC/ST) years; ex-servicemen as per rules.",
+  "Educational qualification": "10+2 (Senior Secondary) pass from a recognised board by the closing date. Relaxable to Class 11 pass for wards of Delhi Police personnel/MTS and for bandsmen, buglers, mounted constables, drivers, dispatch riders etc. of Delhi Police.",
+  "Driving licence": "Male candidates must have a valid LMV licence (motorcycle or car) on the date of PE&MT. A learner's licence is not accepted.",
+  "Height": "Male: minimum 170 cm (relaxed by 5 cm for residents of notified hill areas/North-East states, ST candidates and sons of Delhi Police personnel/MTS). Female: minimum 157 cm (relaxed by 2 cm for hill-area residents and SC/ST; by 5 cm for daughters of Delhi Police personnel/MTS).",
+  "Chest (male only)": "81 cm with a minimum 4 cm expansion (81–85 cm), relaxed by 5 cm for hill-area residents, ST candidates and sons of Delhi Police personnel/MTS.",
+  "NCC incentive": "Bonus of 5% (NCC C), 3% (NCC B) or 2% (NCC A) of the maximum marks, as per the notice.",
+  "PwBD": "The post is not identified as suitable for Persons with Benchmark Disabilities.",
+  "Application fee": "₹100. Women, SC, ST and Ex-servicemen eligible for reservation are exempted."
+ },
+ "stages": [
+  {"name": "Computer Based Examination (SSC)", "nature": "Objective MCQ, English and Hindi, Matriculation level – 100 questions, 100 marks; scores normalised across shifts",
+   "papers": [
+    {"paper": "Part A – General Knowledge / Current Affairs", "questions": 50, "marks": 50, "duration": "90 minutes (whole paper)", "negative": "0.25 per wrong answer", "note": "Minimum (normalised) CBE marks to be considered for PE&MT: Unreserved 35, SC/ST/OBC/EWS 30, ESM 25 (2025 notice)"},
+    {"paper": "Part B – Reasoning", "questions": 25, "marks": 25, "negative": "0.25 per wrong answer", "note": ""},
+    {"paper": "Part C – Numerical Ability", "questions": 15, "marks": 15, "negative": "0.25 per wrong answer", "note": ""},
+    {"paper": "Part D – Computer Fundamentals, MS Excel, MS Word, Communication, Internet, WWW and Web Browsers", "questions": 10, "marks": 10, "negative": "0.25 per wrong answer", "note": ""}
+   ]},
+  {"name": "Physical Endurance Test (Delhi Police) – Male", "nature": "Qualifying; the race must be cleared first, then long jump and high jump (3 chances each)",
+   "papers": [
+    {"paper": "Up to 30 years", "note": "1600 m race in 6 minutes; long jump 14 feet; high jump 3'9\""},
+    {"paper": "Above 30 to 40 years", "note": "1600 m race in 7 minutes; long jump 13 feet; high jump 3'6\""},
+    {"paper": "Above 40 years", "note": "1600 m race in 8 minutes; long jump 12 feet; high jump 3'3\""}
+   ]},
+  {"name": "Physical Endurance Test (Delhi Police) – Female", "nature": "Qualifying; same order of events",
+   "papers": [
+    {"paper": "Up to 30 years", "note": "1600 m race in 8 minutes; long jump 10 feet; high jump 3'"},
+    {"paper": "Above 30 to 40 years", "note": "1600 m race in 9 minutes; long jump 9 feet; high jump 2'9\""},
+    {"paper": "Above 40 years", "note": "1600 m race in 10 minutes; long jump 8 feet; high jump 2'6\""}
+   ]},
+  {"name": "Physical Measurement Test, Document Verification & Medical", "nature": "Height (and chest for men) measured only for those who clear the endurance test; then DV and medical. Final merit on CBE marks.", "papers": []}
+ ],
+ "syllabus": [
+  {"paper": "Part A – General Knowledge / Current Affairs (50 questions)", "units": [
+   {"title": "General awareness", "topics": ["Current events of national and international importance", "Everyday science – observations and experience in their scientific aspect", "India and its neighbouring countries"]},
+   {"title": "Static GK areas", "topics": ["Sports", "History", "Culture", "Geography", "Indian economy", "General polity and the Indian Constitution", "Scientific research"]}
+  ]},
+  {"paper": "Part B – Reasoning (25 questions)", "units": [
+   {"title": "Mostly non-verbal analytical aptitude", "topics": ["Analogies; similarities and differences", "Spatial visualisation and spatial orientation", "Visual memory; discrimination; observation", "Relationship concepts", "Arithmetical reasoning and figural classification", "Arithmetic number series; non-verbal series", "Coding and decoding"]}
+  ]},
+  {"paper": "Part C – Numerical Ability (15 questions)", "units": [
+   {"title": "Arithmetic", "topics": ["Number systems; computation of whole numbers; decimals and fractions; relationships between numbers", "Fundamental arithmetical operations", "Percentages; ratio and proportion; averages", "Interest; profit and loss; discount", "Mensuration", "Time and distance; ratio and time; time and work"]}
+  ]},
+  {"paper": "Part D – Computer (10 questions)", "units": [
+   {"title": "Word processing (MS Word)", "topics": ["Opening and closing documents", "Text creation", "Formatting text and presentation features"]},
+   {"title": "Spreadsheets (MS Excel)", "topics": ["Elements of a spreadsheet", "Editing cells", "Functions and formulas"]},
+   {"title": "Communication", "topics": ["Basics of e-mail", "Sending and receiving e-mails and related functions"]},
+   {"title": "Internet, WWW and web browsers", "topics": ["Internet and its services", "URL, HTTP, FTP", "Websites and blogs", "Web browsers and search engines", "Chat, video conferencing and e-banking"]}
+  ]}
+ ],
+ "strategy": {
+  "intro": "With only 100 questions and a 0.25 penalty, Delhi Police Constable rewards accuracy. Half the paper is GK/Current Affairs, so a daily GK habit, steady reasoning practice and a short computer-basics revision can carry you to the merit list. Start physical training early – the race is the first PE&MT event and is pass/fail.",
+  "phases": [
+   {"title": "Weeks 1–4: Foundation", "tasks": ["Read the syllabus in the official SSC notice", "Start daily current affairs (30–45 minutes) and a static GK book chapter a day", "Revise Class 8–10 arithmetic: percentage, ratio, average, interest, time-work, time-distance", "Begin running 3–4 days a week and practise long and high jump technique"]},
+   {"title": "Weeks 5–9: Full coverage", "tasks": ["Cover history, polity, geography, economy and science for GK", "Practise non-verbal reasoning daily – series, analogy, figure classification, mirror images", "Study MS Word, MS Excel, e-mail and internet basics from one guide", "Take topic-wise mock tests on Employment Junction after each topic"]},
+   {"title": "Weeks 10–12: Mocks and revision", "tasks": ["Attempt the full Delhi Police Constable mock test on Employment Junction twice a week", "Solve previous Delhi Police Constable papers in 90 minutes", "Revise current affairs of the last 8–12 months, including Delhi-related news", "Men: 1600 m under 6 minutes; women: under 8 minutes – with a margin"]},
+   {"title": "After the CBE: PE&MT readiness", "tasks": ["Keep practising race, long jump and high jump", "Men: get a valid LMV (motorcycle or car) licence before PE&MT", "Arrange all documents and category/height-relaxation certificates in the prescribed format"]}
+  ],
+  "tips": [
+   "Part A (GK/Current Affairs) is 50% of the paper – it usually decides your rank.",
+   "Negative marking is 0.25 per wrong answer; skip questions where you cannot eliminate two options.",
+   "Reasoning is mostly non-verbal – practise figure questions, not just verbal puzzles.",
+   "The Computer section (10 marks) is easy scoring with a week of focused study.",
+   "Ties are broken by Part A marks, then Part B marks, then age – one more reason to master GK and Reasoning.",
+   "Male candidates without a valid driving licence on the PE&MT date are not eligible – do not leave it for the last minute."
+  ]
+ },
+ "books": [
+  {"subject": "Complete guide", "items": [["Delhi Police Constable Guide", "Arihant"]]},
+  {"subject": "General Knowledge", "items": [["Lucent's General Knowledge", "Lucent Publications"]]},
+  {"subject": "Reasoning", "items": [["A Modern Approach to Verbal & Non-Verbal Reasoning", "R.S. Aggarwal"]]},
+  {"subject": "Numerical Ability", "items": [["Quantitative Aptitude for Competitive Examinations", "R.S. Aggarwal"]]},
+  {"subject": "Computer", "items": [["Objective Computer Awareness", "Arihant"]]}
+ ],
+ "notes": [],
+ "mock_exam_keys": ["delhi-police-constable"],
+ "mock_topics": ["Delhi GK", "Current Affairs", "Static GK", "Ancient History", "Medieval History", "Modern History", "Art & Culture", "Constitution & Panchayati Raj", "Indian Geography", "World Geography", "Economy", "Physics", "Chemistry", "Biology", "Analogy", "Classification", "Coding-Decoding", "Blood Relation", "Direction", "Order & Ranking", "Number System", "Simplification", "Percentage", "Profit & Loss", "Simple Interest", "Ratio & Proportion", "Average", "Time & Work", "Speed Time Distance", "Mensuration"],
+ "pyq_keywords": ["Delhi Police"],
+ "job_search": "Delhi Police Constable",
+ "faqs": [
+  ["Who conducts the Delhi Police Constable exam?", "The Staff Selection Commission (SSC) conducts the Computer Based Examination and prepares the merit list; Delhi Police conducts the PE&MT, document verification and medical examination."],
+  ["What is the qualification for Delhi Police Constable?", "10+2 (Senior Secondary) pass. Male candidates also need a valid LMV licence (motorcycle or car) on the date of PE&MT."],
+  ["What is the age limit?", "18 to 25 years as on 1 July of the exam year, with 5 years' relaxation for SC/ST, 3 years for OBC and other relaxations listed in the notice."],
+  ["What is the exam pattern?", "One CBE of 100 questions (100 marks) in 90 minutes: GK/Current Affairs 50, Reasoning 25, Numerical Ability 15 and Computer 10. There is a 0.25 negative mark for each wrong answer."],
+  ["What is the running test in Delhi Police PE&MT?", "1600 metres: men up to 30 years in 6 minutes (7 minutes for 30–40, 8 above 40); women up to 30 years in 8 minutes (9 for 30–40, 10 above 40). Long jump and high jump follow."],
+  ["What height is required for Delhi Police Constable?", "Men 170 cm and women 157 cm, with relaxations for hill-area residents, reserved categories and wards of Delhi Police personnel as listed in the notice. Men also need a chest of 81–85 cm."],
+  ["Is PE&MT counted in the final merit?", "No. PE&MT is qualifying only; the final merit is based on the normalised CBE marks."],
+  ["Is the Employment Junction Delhi Police mock test free?", "Yes – the full Delhi Police Constable mock test, topic tests including Delhi GK and this guide are free with no login."]
+ ],
+ "sources": [
+  "https://ssc.gov.in",
+  "https://delhipolice.gov.in/RecruitmentFile/63193_NoticeConstable2025.pdf",
+  "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/important_notice_22102025.pdf",
+  "https://delhipolice.gov.in"
+ ],
+ "last_checked": "2026-11-29"
+}
