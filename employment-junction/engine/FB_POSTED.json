@@ -766,5 +766,33 @@
   "type": "ej_job",
   "at": "2026-11-29T08:47:10",
   "scheduled": "2026-12-03T21:45:03.938803+05:30"
+ },
+ {
+  "url": "https://employmentjunction.in/exam-dates/mpsc-group-c-prelims-exam-date-2027/",
+  "fb_id": "1187784696922021",
+  "type": "ej_schedule",
+  "at": "2026-11-29T08:47:17",
+  "scheduled": "2026-12-04T07:05:03.938803+05:30"
+ },
+ {
+  "url": "https://employmentjunction.in/exam-dates/uksssc-constable-exam-date-2027/",
+  "fb_id": "1187784793588678",
+  "type": "ej_schedule",
+  "at": "2026-11-29T08:47:24",
+  "scheduled": "2026-12-04T07:45:03.938803+05:30"
+ },
+ {
+  "url": "https://employmentjunction.in/answer-key/concor-answer-key-2026/",
+  "fb_id": "1187784940255330",
+  "type": "ej_answer_key",
+  "at": "2026-11-29T08:47:30",
+  "scheduled": "2026-12-04T08:25:03.938803+05:30"
+ },
+ {
+  "url": "https://employmentjunction.in/jobs/uksssc-si-recruitment-2026-200-posts/",
+  "fb_id": "1187785020255322",
+  "type": "ej_job",
+  "at": "2026-11-29T08:47:37",
+  "scheduled": "2026-12-04T09:05:03.938803+05:30"
  }
 ]
