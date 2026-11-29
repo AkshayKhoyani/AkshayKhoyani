@@ -5,6 +5,7 @@ Finance Junction (graph.facebook.com). The page token is fetched at run time and
 Posts are link posts: Facebook shows the post's featured image (og:image) as the big preview.
 Already-shared URLs are kept in engine/FB_POSTED.json.
 
+New URLs are also sent to IndexNow (Bing etc.) through Rank Math Instant Indexing.
 Usage: python3 engine/fb_post.py [--hours 48] [--max 6] [--dry]
 """
 import datetime as dt
@@ -68,6 +69,11 @@ def main():
     todo = [(t, p) for t, p in recent() if p["link"] not in seen][:MAX]
     if not todo:
         print("nothing new"); return
+    if "--dry" not in ARGS:  # IndexNow (Bing, Yandex, ChatGPT search) via Rank Math Instant Indexing – fast discovery of new pages
+        open("/tmp/_in.json", "w").write(json.dumps({"urls": "\n".join(p["link"] for _, p in todo)}))
+        r = curl("-X", "POST", f"{SITE}/wp-json/rankmath/v1/in/submitUrls", "-H", "User-Agent: EJ-Engine/1.0", "-H", "Content-Type: application/json",
+                 "--data-binary", "@/tmp/_in.json")
+        print("IndexNow:", r.get("message", r))
     tok = None if "--dry" in ARGS else page_token()
     for t, p in todo:
         msg = message(t, p)
