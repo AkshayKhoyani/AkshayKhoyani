@@ -9,6 +9,8 @@ User ka order (27 Nov 2026). Repo `AkshayKhoyani/AkshayKhoyani`, branch `claude/
 | B (8:30 PM) | BAND (A combo mein mil gaya) | | |
 | N, subah, dopahar | BAND | | user baad mein batayega |
 
+> **Slot A trigger ka prompt purana hai** (5:30 PM, "30-45 sec, aaj ka close"). Wo ab is file ke 29 Nov wale combo format se override hota hai: 60–90 sec, PART 1 + PART 2. Agar prompt aur ye file alag kahein, to ye file sahi hai.
+
 ### A combo reel ka format (60–90 sec, lambi chalegi; videos/daily/FORMATS_TV.md dekho)
 Hook (0–2s): dono dates bolo, jaise "1 December ko market mein kya hua, aur 2 December ko kya hone wala hai".
 Chapter cards screen par ("PART 1: AAJ KA HISAAB" / "PART 2: KAL KA PLAN") taaki viewer ko pata rahe aage kya aa raha hai.
