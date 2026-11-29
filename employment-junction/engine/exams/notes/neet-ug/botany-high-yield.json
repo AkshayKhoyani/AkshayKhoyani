@@ -30,36 +30,23 @@
         "Xylem consists of tracheids, vessels, xylem fibres and xylem parenchyma, while phloem of angiosperms has sieve tube elements, companion cells, phloem parenchyma and phloem fibres; gymnosperms have albuminous cells and sieve cells instead.",
         "Protoxylem lies towards the centre (endarch) in stems and towards the periphery (exarch) in roots; roots have radial vascular bundles, while stems and leaves have conjoint bundles.",
         "Dicot stems have open conjoint bundles (with cambium) arranged in a ring, whereas monocot stems have closed bundles scattered in the ground tissue, each with a sclerenchymatous bundle sheath and water-containing cavities.",
-        "A dicot root usually has two to four xylem and phloem patches, whereas a monocot root has more than six (polyarch); the endodermis bears Casparian strips of suberin on its radial and inner tangential walls.",
+        "A dicot root usually has two to four xylem and phloem patches, whereas a monocot root has more than six (polyarch); the endodermis bears Casparian strips of suberin on its tangential and radial walls.",
         "A dorsiventral (dicot) leaf has mesophyll differentiated into palisade and spongy parenchyma, while an isobilateral (monocot) leaf has stomata on both surfaces, undifferentiated mesophyll and, in grasses, bulliform cells and dumb-bell shaped guard cells."
       ]
     },
     {
-      "h": "Cell: The Unit of Life",
+      "h": "Cell: The Unit of Life, Cell Cycle and Cell Division",
       "points": [
         "Schleiden (1838) and Schwann (1839) proposed the cell theory, and Rudolf Virchow (1855) added that new cells arise from pre-existing cells (Omnis cellula-e cellula).",
         "Mycoplasma is the smallest cell (about 0.3 µm), bacteria are 3 to 5 µm and human red blood cells are about 7.0 µm in diameter.",
-        "The prokaryotic cell envelope has three layers – glycocalyx, cell wall and plasma membrane – and infoldings of the membrane called mesosomes help in wall formation, DNA replication, respiration and secretion.",
-        "The fluid mosaic model of the plasma membrane was proposed by Singer and Nicolson in 1972; the quasi-fluid lipid layer lets proteins move laterally.",
         "Prokaryotes have 70S ribosomes (50S + 30S subunits) and eukaryotes have 80S ribosomes (60S + 40S subunits), where S stands for the Svedberg unit of sedimentation.",
         "The Golgi apparatus has a cis (forming) face and a trans (maturing) face and is the main site of glycoprotein and glycolipid formation; lysosomes contain hydrolytic enzymes that work best at acidic pH.",
         "Mitochondria are double-membraned with inner folds called cristae, and they contain their own single circular DNA, a few RNA molecules and 70S ribosomes; chloroplasts likewise have their own DNA and 70S ribosomes.",
-        "Cilia and flagella have a 9+2 arrangement of microtubules in the axoneme, while centrioles and basal bodies have a cartwheel arrangement of nine peripheral triplet fibrils.",
-        "Based on the position of the centromere, chromosomes are metacentric (middle), sub-metacentric (slightly away from middle), acrocentric (close to one end) or telocentric (terminal)."
-      ]
-    },
-    {
-      "h": "Cell Cycle and Cell Division",
-      "points": [
-        "A typical human cell in culture divides about once in 24 hours, while yeast completes its cell cycle in about 90 minutes.",
         "Interphase occupies more than 95 per cent of the cell cycle and has three phases: G1 (growth), S (DNA synthesis, DNA content doubles from 2C to 4C but chromosome number stays the same) and G2 (preparation for division).",
         "Cells that stop dividing exit G1 and enter an inactive stage called the quiescent stage (G0), where they remain metabolically active.",
-        "In mitosis, chromosomes condense in prophase, align at the metaphase plate in metaphase (best stage to study chromosome morphology), sister chromatids separate in anaphase, and nuclear envelopes re-form in telophase.",
-        "In plant cells cytokinesis occurs by cell plate formation from the centre outwards, while animal cells divide by a furrow in the plasma membrane; if karyokinesis is not followed by cytokinesis a multinucleate condition results, as in the free-nuclear endosperm of coconut.",
         "Prophase I of meiosis has five stages: leptotene, zygotene (synapsis with synaptonemal complex formation; the paired chromosomes are called bivalents or tetrads), pachytene, diplotene and diakinesis.",
         "Crossing over takes place in pachytene at recombination nodules and is catalysed by the enzyme recombinase.",
-        "In diplotene the synaptonemal complex dissolves and X-shaped chiasmata become visible; in oocytes of some vertebrates diplotene can last for months or years; diakinesis shows terminalisation of chiasmata.",
-        "Meiosis I is reductional (homologous chromosomes separate) while meiosis II resembles mitosis; meiosis keeps the chromosome number constant across generations and increases genetic variability."
+        "In diplotene the synaptonemal complex dissolves and X-shaped chiasmata become visible; in oocytes of some vertebrates diplotene can last for months or years; diakinesis shows terminalisation of chiasmata."
       ]
     },
     {
@@ -100,10 +87,10 @@
         "Plants show plasticity, for example heterophylly in cotton, coriander and larkspur (leaves of juvenile and mature plants differ) and in buttercup (leaves in air and water differ due to environment).",
         "Charles and Francis Darwin observed phototropic bending of canary grass coleoptiles, and F.W. Went isolated auxin from Avena coleoptile tips; IAA and IBA are natural auxins while NAA and 2,4-D are synthetic.",
         "Auxins cause apical dominance, initiate rooting in stem cuttings, induce parthenocarpy (as in tomato), prevent premature fruit and leaf drop, and 2,4-D is used to kill dicot weeds.",
-        "Gibberellins were found from the fungus Gibberella fujikuroi, which causes the bakanae (foolish seedling) disease of rice studied by E. Kurosawa; more than 100 gibberellins are known and GA3 was the first to be discovered.",
+        "Gibberellins were found from the fungus Gibberella fujikuroi, which causes the bakanae (foolish seedling) disease of rice studied by E. Kurosawa; more than 100 gibberellins are known and GA3 was one of the first to be discovered.",
         "Gibberellins increase the length of grape stalks, elongate and improve the shape of apples, increase sugarcane yield by as much as 20 tonnes per acre, speed up malting in brewing, and cause bolting in beet and cabbage.",
         "Cytokinin was first found as kinetin from autoclaved herring sperm DNA by Skoog and Miller, and zeatin was isolated from corn kernels and coconut milk; cytokinins promote cell division, delay leaf senescence and help overcome apical dominance.",
-        "Ethylene is a gaseous PGR that promotes fruit ripening and the respiratory climacteric, horizontal growth of seedlings, apical hook formation, rapid internode elongation in deep water rice, and is used to synchronise flowering in pineapple; ethephon is its common source.",
+        "Ethylene is a gaseous PGR that promotes fruit ripening and the respiratory climacteric, horizontal growth of seedlings, apical hook formation, rapid internode elongation in deep water rice, and is used to initiate flowering and synchronise fruit-set in pineapple; ethephon is its common source.",
         "Abscisic acid (ABA) is the stress hormone: it inhibits growth, closes stomata, induces seed dormancy and acts as an antagonist of gibberellins; it was earlier identified as inhibitor-B, abscission II and dormin."
       ]
     },
