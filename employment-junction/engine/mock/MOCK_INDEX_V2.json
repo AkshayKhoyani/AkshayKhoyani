@@ -1,600 +1,6 @@
 {
  "items": [
   {
-   "slug": "ssc-cgl-tier-1-mock-test-1",
-   "kind": "full",
-   "group": "SSC",
-   "exam_key": "ssc-cgl-tier-1",
-   "title": "SSC CGL Tier 1 Mock Test 1 – Full Length, Syllabus-wise",
-   "n": 100,
-   "link": "https://employmentjunction.in/mock-test/ssc-cgl-tier-1-mock-test-1/"
-  },
-  {
-   "slug": "ssc-cgl-tier-1-mock-test-2",
-   "kind": "full",
-   "group": "SSC",
-   "exam_key": "ssc-cgl-tier-1",
-   "title": "SSC CGL Tier 1 Mock Test 2 – Full Length, Syllabus-wise",
-   "n": 100,
-   "link": "https://employmentjunction.in/mock-test/ssc-cgl-tier-1-mock-test-2/"
-  },
-  {
-   "slug": "ssc-cgl-tier-1-mock-test-3",
-   "kind": "full",
-   "group": "SSC",
-   "exam_key": "ssc-cgl-tier-1",
-   "title": "SSC CGL Tier 1 Mock Test 3 – Full Length, Syllabus-wise",
-   "n": 100,
-   "link": "https://employmentjunction.in/mock-test/ssc-cgl-tier-1-mock-test-3/"
-  },
-  {
-   "slug": "ssc-chsl-tier-1-mock-test-1",
-   "kind": "full",
-   "group": "SSC",
-   "exam_key": "ssc-chsl-tier-1",
-   "title": "SSC CHSL Tier 1 Mock Test 1 – Full Length, Syllabus-wise",
-   "n": 100,
-   "link": "https://employmentjunction.in/mock-test/ssc-chsl-tier-1-mock-test-1/"
-  },
-  {
-   "slug": "ssc-chsl-tier-1-mock-test-2",
-   "kind": "full",
-   "group": "SSC",
-   "exam_key": "ssc-chsl-tier-1",
-   "title": "SSC CHSL Tier 1 Mock Test 2 – Full Length, Syllabus-wise",
-   "n": 100,
-   "link": "https://employmentjunction.in/mock-test/ssc-chsl-tier-1-mock-test-2/"
-  },
-  {
-   "slug": "ssc-chsl-tier-1-mock-test-3",
-   "kind": "full",
-   "group": "SSC",
-   "exam_key": "ssc-chsl-tier-1",
-   "title": "SSC CHSL Tier 1 Mock Test 3 – Full Length, Syllabus-wise",
-   "n": 100,
-   "link": "https://employmentjunction.in/mock-test/ssc-chsl-tier-1-mock-test-3/"
-  },
-  {
-   "slug": "ssc-mts-mock-test-1",
-   "kind": "full",
-   "group": "SSC",
-   "exam_key": "ssc-mts",
-   "title": "SSC MTS (Non-Technical) & Havaldar CBE Mock Test 1 – Full Length, Syllabus-wise",
-   "n": 90,
-   "link": "https://employmentjunction.in/mock-test/ssc-mts-mock-test-1/"
-  },
-  {
-   "slug": "ssc-mts-mock-test-2",
-   "kind": "full",
-   "group": "SSC",
-   "exam_key": "ssc-mts",
-   "title": "SSC MTS (Non-Technical) & Havaldar CBE Mock Test 2 – Full Length, Syllabus-wise",
-   "n": 90,
-   "link": "https://employmentjunction.in/mock-test/ssc-mts-mock-test-2/"
-  },
-  {
-   "slug": "ssc-mts-mock-test-3",
-   "kind": "full",
-   "group": "SSC",
-   "exam_key": "ssc-mts",
-   "title": "SSC MTS (Non-Technical) & Havaldar CBE Mock Test 3 – Full Length, Syllabus-wise",
-   "n": 90,
-   "link": "https://employmentjunction.in/mock-test/ssc-mts-mock-test-3/"
-  },
-  {
-   "slug": "ssc-gd-constable-mock-test-1",
-   "kind": "full",
-   "group": "Police & Defence",
-   "exam_key": "ssc-gd-constable",
-   "title": "SSC GD Constable Mock Test 1 – Full Length, Syllabus-wise",
-   "n": 80,
-   "link": "https://employmentjunction.in/mock-test/ssc-gd-constable-mock-test-1/"
-  },
-  {
-   "slug": "ssc-gd-constable-mock-test-2",
-   "kind": "full",
-   "group": "Police & Defence",
-   "exam_key": "ssc-gd-constable",
-   "title": "SSC GD Constable Mock Test 2 – Full Length, Syllabus-wise",
-   "n": 80,
-   "link": "https://employmentjunction.in/mock-test/ssc-gd-constable-mock-test-2/"
-  },
-  {
-   "slug": "ssc-gd-constable-mock-test-3",
-   "kind": "full",
-   "group": "Police & Defence",
-   "exam_key": "ssc-gd-constable",
-   "title": "SSC GD Constable Mock Test 3 – Full Length, Syllabus-wise",
-   "n": 80,
-   "link": "https://employmentjunction.in/mock-test/ssc-gd-constable-mock-test-3/"
-  },
-  {
-   "slug": "ssc-cpo-paper-1-mock-test-1",
-   "kind": "full",
-   "group": "Police & Defence",
-   "exam_key": "ssc-cpo-paper-1",
-   "title": "SSC CPO (SI in Delhi Police & CAPFs) Paper 1 Mock Test 1 – Full Length, Syllabus-wise",
-   "n": 200,
-   "link": "https://employmentjunction.in/mock-test/ssc-cpo-paper-1-mock-test-1/"
-  },
-  {
-   "slug": "ssc-cpo-paper-1-mock-test-2",
-   "kind": "full",
-   "group": "Police & Defence",
-   "exam_key": "ssc-cpo-paper-1",
-   "title": "SSC CPO (SI in Delhi Police & CAPFs) Paper 1 Mock Test 2 – Full Length, Syllabus-wise",
-   "n": 200,
-   "link": "https://employmentjunction.in/mock-test/ssc-cpo-paper-1-mock-test-2/"
-  },
-  {
-   "slug": "ssc-cpo-paper-1-mock-test-3",
-   "kind": "full",
-   "group": "Police & Defence",
-   "exam_key": "ssc-cpo-paper-1",
-   "title": "SSC CPO (SI in Delhi Police & CAPFs) Paper 1 Mock Test 3 – Full Length, Syllabus-wise",
-   "n": 200,
-   "link": "https://employmentjunction.in/mock-test/ssc-cpo-paper-1-mock-test-3/"
-  },
-  {
-   "slug": "rrb-ntpc-graduate-cbt-1-mock-test-1",
-   "kind": "full",
-   "group": "Railway",
-   "exam_key": "rrb-ntpc-graduate-cbt-1",
-   "title": "RRB NTPC (Graduate) CBT 1 Mock Test 1 – Full Length, Syllabus-wise",
-   "n": 100,
-   "link": "https://employmentjunction.in/mock-test/rrb-ntpc-graduate-cbt-1-mock-test-1/"
-  },
-  {
-   "slug": "rrb-ntpc-graduate-cbt-1-mock-test-2",
-   "kind": "full",
-   "group": "Railway",
-   "exam_key": "rrb-ntpc-graduate-cbt-1",
-   "title": "RRB NTPC (Graduate) CBT 1 Mock Test 2 – Full Length, Syllabus-wise",
-   "n": 100,
-   "link": "https://employmentjunction.in/mock-test/rrb-ntpc-graduate-cbt-1-mock-test-2/"
-  },
-  {
-   "slug": "rrb-ntpc-graduate-cbt-1-mock-test-3",
-   "kind": "full",
-   "group": "Railway",
-   "exam_key": "rrb-ntpc-graduate-cbt-1",
-   "title": "RRB NTPC (Graduate) CBT 1 Mock Test 3 – Full Length, Syllabus-wise",
-   "n": 100,
-   "link": "https://employmentjunction.in/mock-test/rrb-ntpc-graduate-cbt-1-mock-test-3/"
-  },
-  {
-   "slug": "rrb-ntpc-undergraduate-cbt-1-mock-test-1",
-   "kind": "full",
-   "group": "Railway",
-   "exam_key": "rrb-ntpc-undergraduate-cbt-1",
-   "title": "RRB NTPC (Undergraduate) CBT 1 Mock Test 1 – Full Length, Syllabus-wise",
-   "n": 100,
-   "link": "https://employmentjunction.in/mock-test/rrb-ntpc-undergraduate-cbt-1-mock-test-1/"
-  },
-  {
-   "slug": "rrb-ntpc-undergraduate-cbt-1-mock-test-2",
-   "kind": "full",
-   "group": "Railway",
-   "exam_key": "rrb-ntpc-undergraduate-cbt-1",
-   "title": "RRB NTPC (Undergraduate) CBT 1 Mock Test 2 – Full Length, Syllabus-wise",
-   "n": 100,
-   "link": "https://employmentjunction.in/mock-test/rrb-ntpc-undergraduate-cbt-1-mock-test-2/"
-  },
-  {
-   "slug": "rrb-ntpc-undergraduate-cbt-1-mock-test-3",
-   "kind": "full",
-   "group": "Railway",
-   "exam_key": "rrb-ntpc-undergraduate-cbt-1",
-   "title": "RRB NTPC (Undergraduate) CBT 1 Mock Test 3 – Full Length, Syllabus-wise",
-   "n": 100,
-   "link": "https://employmentjunction.in/mock-test/rrb-ntpc-undergraduate-cbt-1-mock-test-3/"
-  },
-  {
-   "slug": "rrb-group-d-mock-test-1",
-   "kind": "full",
-   "group": "Railway",
-   "exam_key": "rrb-group-d",
-   "title": "RRB Group D (Level 1) CBT Mock Test 1 – Full Length, Syllabus-wise",
-   "n": 100,
-   "link": "https://employmentjunction.in/mock-test/rrb-group-d-mock-test-1/"
-  },
-  {
-   "slug": "rrb-group-d-mock-test-2",
-   "kind": "full",
-   "group": "Railway",
-   "exam_key": "rrb-group-d",
-   "title": "RRB Group D (Level 1) CBT Mock Test 2 – Full Length, Syllabus-wise",
-   "n": 100,
-   "link": "https://employmentjunction.in/mock-test/rrb-group-d-mock-test-2/"
-  },
-  {
-   "slug": "rrb-group-d-mock-test-3",
-   "kind": "full",
-   "group": "Railway",
-   "exam_key": "rrb-group-d",
-   "title": "RRB Group D (Level 1) CBT Mock Test 3 – Full Length, Syllabus-wise",
-   "n": 100,
-   "link": "https://employmentjunction.in/mock-test/rrb-group-d-mock-test-3/"
-  },
-  {
-   "slug": "rrb-alp-cbt-1-mock-test-1",
-   "kind": "full",
-   "group": "Railway",
-   "exam_key": "rrb-alp-cbt-1",
-   "title": "RRB ALP CBT 1 Mock Test 1 – Full Length, Syllabus-wise",
-   "n": 75,
-   "link": "https://employmentjunction.in/mock-test/rrb-alp-cbt-1-mock-test-1/"
-  },
-  {
-   "slug": "rrb-alp-cbt-1-mock-test-2",
-   "kind": "full",
-   "group": "Railway",
-   "exam_key": "rrb-alp-cbt-1",
-   "title": "RRB ALP CBT 1 Mock Test 2 – Full Length, Syllabus-wise",
-   "n": 75,
-   "link": "https://employmentjunction.in/mock-test/rrb-alp-cbt-1-mock-test-2/"
-  },
-  {
-   "slug": "rrb-alp-cbt-1-mock-test-3",
-   "kind": "full",
-   "group": "Railway",
-   "exam_key": "rrb-alp-cbt-1",
-   "title": "RRB ALP CBT 1 Mock Test 3 – Full Length, Syllabus-wise",
-   "n": 75,
-   "link": "https://employmentjunction.in/mock-test/rrb-alp-cbt-1-mock-test-3/"
-  },
-  {
-   "slug": "ibps-po-prelims-mock-test-1",
-   "kind": "full",
-   "group": "Banking",
-   "exam_key": "ibps-po-prelims",
-   "title": "IBPS PO Prelims (CRP PO/MT-XVI) Mock Test 1 – Full Length, Syllabus-wise",
-   "n": 100,
-   "link": "https://employmentjunction.in/mock-test/ibps-po-prelims-mock-test-1/"
-  },
-  {
-   "slug": "ibps-po-prelims-mock-test-2",
-   "kind": "full",
-   "group": "Banking",
-   "exam_key": "ibps-po-prelims",
-   "title": "IBPS PO Prelims (CRP PO/MT-XVI) Mock Test 2 – Full Length, Syllabus-wise",
-   "n": 100,
-   "link": "https://employmentjunction.in/mock-test/ibps-po-prelims-mock-test-2/"
-  },
-  {
-   "slug": "ibps-po-prelims-mock-test-3",
-   "kind": "full",
-   "group": "Banking",
-   "exam_key": "ibps-po-prelims",
-   "title": "IBPS PO Prelims (CRP PO/MT-XVI) Mock Test 3 – Full Length, Syllabus-wise",
-   "n": 100,
-   "link": "https://employmentjunction.in/mock-test/ibps-po-prelims-mock-test-3/"
-  },
-  {
-   "slug": "ibps-clerk-prelims-mock-test-1",
-   "kind": "full",
-   "group": "Banking",
-   "exam_key": "ibps-clerk-prelims",
-   "title": "IBPS Clerk Prelims (CRP CSA-XV) Mock Test 1 – Full Length, Syllabus-wise",
-   "n": 100,
-   "link": "https://employmentjunction.in/mock-test/ibps-clerk-prelims-mock-test-1/"
-  },
-  {
-   "slug": "ibps-clerk-prelims-mock-test-2",
-   "kind": "full",
-   "group": "Banking",
-   "exam_key": "ibps-clerk-prelims",
-   "title": "IBPS Clerk Prelims (CRP CSA-XV) Mock Test 2 – Full Length, Syllabus-wise",
-   "n": 100,
-   "link": "https://employmentjunction.in/mock-test/ibps-clerk-prelims-mock-test-2/"
-  },
-  {
-   "slug": "ibps-clerk-prelims-mock-test-3",
-   "kind": "full",
-   "group": "Banking",
-   "exam_key": "ibps-clerk-prelims",
-   "title": "IBPS Clerk Prelims (CRP CSA-XV) Mock Test 3 – Full Length, Syllabus-wise",
-   "n": 100,
-   "link": "https://employmentjunction.in/mock-test/ibps-clerk-prelims-mock-test-3/"
-  },
-  {
-   "slug": "sbi-clerk-prelims-mock-test-1",
-   "kind": "full",
-   "group": "Banking",
-   "exam_key": "sbi-clerk-prelims",
-   "title": "SBI Clerk (Junior Associate) Prelims Mock Test 1 – Full Length, Syllabus-wise",
-   "n": 100,
-   "link": "https://employmentjunction.in/mock-test/sbi-clerk-prelims-mock-test-1/"
-  },
-  {
-   "slug": "sbi-clerk-prelims-mock-test-2",
-   "kind": "full",
-   "group": "Banking",
-   "exam_key": "sbi-clerk-prelims",
-   "title": "SBI Clerk (Junior Associate) Prelims Mock Test 2 – Full Length, Syllabus-wise",
-   "n": 100,
-   "link": "https://employmentjunction.in/mock-test/sbi-clerk-prelims-mock-test-2/"
-  },
-  {
-   "slug": "sbi-clerk-prelims-mock-test-3",
-   "kind": "full",
-   "group": "Banking",
-   "exam_key": "sbi-clerk-prelims",
-   "title": "SBI Clerk (Junior Associate) Prelims Mock Test 3 – Full Length, Syllabus-wise",
-   "n": 100,
-   "link": "https://employmentjunction.in/mock-test/sbi-clerk-prelims-mock-test-3/"
-  },
-  {
-   "slug": "gujarat-police-lrd-mock-test-1",
-   "kind": "full",
-   "group": "Police & Defence",
-   "exam_key": "gujarat-police-lrd",
-   "title": "Gujarat Police Lokrakshak (LRD) Written Exam Mock Test 1 – Full Length, Syllabus-wise",
-   "n": 200,
-   "link": "https://employmentjunction.in/mock-test/gujarat-police-lrd-mock-test-1/"
-  },
-  {
-   "slug": "gujarat-police-lrd-mock-test-2",
-   "kind": "full",
-   "group": "Police & Defence",
-   "exam_key": "gujarat-police-lrd",
-   "title": "Gujarat Police Lokrakshak (LRD) Written Exam Mock Test 2 – Full Length, Syllabus-wise",
-   "n": 200,
-   "link": "https://employmentjunction.in/mock-test/gujarat-police-lrd-mock-test-2/"
-  },
-  {
-   "slug": "gujarat-police-lrd-mock-test-3",
-   "kind": "full",
-   "group": "Police & Defence",
-   "exam_key": "gujarat-police-lrd",
-   "title": "Gujarat Police Lokrakshak (LRD) Written Exam Mock Test 3 – Full Length, Syllabus-wise",
-   "n": 200,
-   "link": "https://employmentjunction.in/mock-test/gujarat-police-lrd-mock-test-3/"
-  },
-  {
-   "slug": "gsssb-cce-prelims-mock-test-1",
-   "kind": "full",
-   "group": "Gujarat Exams",
-   "exam_key": "gsssb-cce-prelims",
-   "title": "GSSSB CCE (Class-3 Group A & B) Preliminary Mock Test 1 – Full Length, Syllabus-wise",
-   "n": 100,
-   "link": "https://employmentjunction.in/mock-test/gsssb-cce-prelims-mock-test-1/"
-  },
-  {
-   "slug": "gsssb-cce-prelims-mock-test-2",
-   "kind": "full",
-   "group": "Gujarat Exams",
-   "exam_key": "gsssb-cce-prelims",
-   "title": "GSSSB CCE (Class-3 Group A & B) Preliminary Mock Test 2 – Full Length, Syllabus-wise",
-   "n": 100,
-   "link": "https://employmentjunction.in/mock-test/gsssb-cce-prelims-mock-test-2/"
-  },
-  {
-   "slug": "gsssb-cce-prelims-mock-test-3",
-   "kind": "full",
-   "group": "Gujarat Exams",
-   "exam_key": "gsssb-cce-prelims",
-   "title": "GSSSB CCE (Class-3 Group A & B) Preliminary Mock Test 3 – Full Length, Syllabus-wise",
-   "n": 100,
-   "link": "https://employmentjunction.in/mock-test/gsssb-cce-prelims-mock-test-3/"
-  },
-  {
-   "slug": "gpssb-talati-cum-mantri-mock-test-1",
-   "kind": "full",
-   "group": "Gujarat Exams",
-   "exam_key": "gpssb-talati-cum-mantri",
-   "title": "GPSSB Talati cum Mantri (Panchayat Secretary) Written Mock Test 1 – Full Length, Syllabus-wise",
-   "n": 100,
-   "link": "https://employmentjunction.in/mock-test/gpssb-talati-cum-mantri-mock-test-1/"
-  },
-  {
-   "slug": "gpssb-talati-cum-mantri-mock-test-2",
-   "kind": "full",
-   "group": "Gujarat Exams",
-   "exam_key": "gpssb-talati-cum-mantri",
-   "title": "GPSSB Talati cum Mantri (Panchayat Secretary) Written Mock Test 2 – Full Length, Syllabus-wise",
-   "n": 100,
-   "link": "https://employmentjunction.in/mock-test/gpssb-talati-cum-mantri-mock-test-2/"
-  },
-  {
-   "slug": "gpssb-talati-cum-mantri-mock-test-3",
-   "kind": "full",
-   "group": "Gujarat Exams",
-   "exam_key": "gpssb-talati-cum-mantri",
-   "title": "GPSSB Talati cum Mantri (Panchayat Secretary) Written Mock Test 3 – Full Length, Syllabus-wise",
-   "n": 100,
-   "link": "https://employmentjunction.in/mock-test/gpssb-talati-cum-mantri-mock-test-3/"
-  },
-  {
-   "slug": "up-police-constable-mock-test-1",
-   "kind": "full",
-   "group": "Police & Defence",
-   "exam_key": "up-police-constable",
-   "title": "UP Police Constable (Civil Police) Written Mock Test 1 – Full Length, Syllabus-wise",
-   "n": 150,
-   "link": "https://employmentjunction.in/mock-test/up-police-constable-mock-test-1/"
-  },
-  {
-   "slug": "up-police-constable-mock-test-2",
-   "kind": "full",
-   "group": "Police & Defence",
-   "exam_key": "up-police-constable",
-   "title": "UP Police Constable (Civil Police) Written Mock Test 2 – Full Length, Syllabus-wise",
-   "n": 150,
-   "link": "https://employmentjunction.in/mock-test/up-police-constable-mock-test-2/"
-  },
-  {
-   "slug": "up-police-constable-mock-test-3",
-   "kind": "full",
-   "group": "Police & Defence",
-   "exam_key": "up-police-constable",
-   "title": "UP Police Constable (Civil Police) Written Mock Test 3 – Full Length, Syllabus-wise",
-   "n": 150,
-   "link": "https://employmentjunction.in/mock-test/up-police-constable-mock-test-3/"
-  },
-  {
-   "slug": "delhi-police-constable-mock-test-1",
-   "kind": "full",
-   "group": "Police & Defence",
-   "exam_key": "delhi-police-constable",
-   "title": "Delhi Police Constable (Executive) Mock Test 1 – Full Length, Syllabus-wise",
-   "n": 100,
-   "link": "https://employmentjunction.in/mock-test/delhi-police-constable-mock-test-1/"
-  },
-  {
-   "slug": "delhi-police-constable-mock-test-2",
-   "kind": "full",
-   "group": "Police & Defence",
-   "exam_key": "delhi-police-constable",
-   "title": "Delhi Police Constable (Executive) Mock Test 2 – Full Length, Syllabus-wise",
-   "n": 100,
-   "link": "https://employmentjunction.in/mock-test/delhi-police-constable-mock-test-2/"
-  },
-  {
-   "slug": "delhi-police-constable-mock-test-3",
-   "kind": "full",
-   "group": "Police & Defence",
-   "exam_key": "delhi-police-constable",
-   "title": "Delhi Police Constable (Executive) Mock Test 3 – Full Length, Syllabus-wise",
-   "n": 100,
-   "link": "https://employmentjunction.in/mock-test/delhi-police-constable-mock-test-3/"
-  },
-  {
-   "slug": "bihar-police-constable-mock-test-1",
-   "kind": "full",
-   "group": "Police & Defence",
-   "exam_key": "bihar-police-constable",
-   "title": "Bihar Police Constable (CSBC) Written Mock Test 1 – Full Length, Syllabus-wise",
-   "n": 100,
-   "link": "https://employmentjunction.in/mock-test/bihar-police-constable-mock-test-1/"
-  },
-  {
-   "slug": "bihar-police-constable-mock-test-2",
-   "kind": "full",
-   "group": "Police & Defence",
-   "exam_key": "bihar-police-constable",
-   "title": "Bihar Police Constable (CSBC) Written Mock Test 2 – Full Length, Syllabus-wise",
-   "n": 100,
-   "link": "https://employmentjunction.in/mock-test/bihar-police-constable-mock-test-2/"
-  },
-  {
-   "slug": "bihar-police-constable-mock-test-3",
-   "kind": "full",
-   "group": "Police & Defence",
-   "exam_key": "bihar-police-constable",
-   "title": "Bihar Police Constable (CSBC) Written Mock Test 3 – Full Length, Syllabus-wise",
-   "n": 100,
-   "link": "https://employmentjunction.in/mock-test/bihar-police-constable-mock-test-3/"
-  },
-  {
-   "slug": "ctet-paper-1-mock-test-1",
-   "kind": "full",
-   "group": "Teaching",
-   "exam_key": "ctet-paper-1",
-   "title": "CTET Paper 1 (Classes I-V) Mock Test 1 – Full Length, Syllabus-wise",
-   "n": 150,
-   "link": "https://employmentjunction.in/mock-test/ctet-paper-1-mock-test-1/"
-  },
-  {
-   "slug": "ctet-paper-1-mock-test-2",
-   "kind": "full",
-   "group": "Teaching",
-   "exam_key": "ctet-paper-1",
-   "title": "CTET Paper 1 (Classes I-V) Mock Test 2 – Full Length, Syllabus-wise",
-   "n": 150,
-   "link": "https://employmentjunction.in/mock-test/ctet-paper-1-mock-test-2/"
-  },
-  {
-   "slug": "ctet-paper-1-mock-test-3",
-   "kind": "full",
-   "group": "Teaching",
-   "exam_key": "ctet-paper-1",
-   "title": "CTET Paper 1 (Classes I-V) Mock Test 3 – Full Length, Syllabus-wise",
-   "n": 150,
-   "link": "https://employmentjunction.in/mock-test/ctet-paper-1-mock-test-3/"
-  },
-  {
-   "slug": "ctet-paper-2-maths-science-mock-test-1",
-   "kind": "full",
-   "group": "Teaching",
-   "exam_key": "ctet-paper-2-maths-science",
-   "title": "CTET Paper 2 (Classes VI-VIII) - Mathematics & Science Mock Test 1 – Full Length, Syllabus-wise",
-   "n": 150,
-   "link": "https://employmentjunction.in/mock-test/ctet-paper-2-maths-science-mock-test-1/"
-  },
-  {
-   "slug": "ctet-paper-2-maths-science-mock-test-2",
-   "kind": "full",
-   "group": "Teaching",
-   "exam_key": "ctet-paper-2-maths-science",
-   "title": "CTET Paper 2 (Classes VI-VIII) - Mathematics & Science Mock Test 2 – Full Length, Syllabus-wise",
-   "n": 150,
-   "link": "https://employmentjunction.in/mock-test/ctet-paper-2-maths-science-mock-test-2/"
-  },
-  {
-   "slug": "ctet-paper-2-maths-science-mock-test-3",
-   "kind": "full",
-   "group": "Teaching",
-   "exam_key": "ctet-paper-2-maths-science",
-   "title": "CTET Paper 2 (Classes VI-VIII) - Mathematics & Science Mock Test 3 – Full Length, Syllabus-wise",
-   "n": 150,
-   "link": "https://employmentjunction.in/mock-test/ctet-paper-2-maths-science-mock-test-3/"
-  },
-  {
-   "slug": "ctet-paper-2-social-studies-mock-test-1",
-   "kind": "full",
-   "group": "Teaching",
-   "exam_key": "ctet-paper-2-social-studies",
-   "title": "CTET Paper 2 (Classes VI-VIII) - Social Studies/Social Science Mock Test 1 – Full Length, Syllabus-wise",
-   "n": 150,
-   "link": "https://employmentjunction.in/mock-test/ctet-paper-2-social-studies-mock-test-1/"
-  },
-  {
-   "slug": "ctet-paper-2-social-studies-mock-test-2",
-   "kind": "full",
-   "group": "Teaching",
-   "exam_key": "ctet-paper-2-social-studies",
-   "title": "CTET Paper 2 (Classes VI-VIII) - Social Studies/Social Science Mock Test 2 – Full Length, Syllabus-wise",
-   "n": 150,
-   "link": "https://employmentjunction.in/mock-test/ctet-paper-2-social-studies-mock-test-2/"
-  },
-  {
-   "slug": "ctet-paper-2-social-studies-mock-test-3",
-   "kind": "full",
-   "group": "Teaching",
-   "exam_key": "ctet-paper-2-social-studies",
-   "title": "CTET Paper 2 (Classes VI-VIII) - Social Studies/Social Science Mock Test 3 – Full Length, Syllabus-wise",
-   "n": 150,
-   "link": "https://employmentjunction.in/mock-test/ctet-paper-2-social-studies-mock-test-3/"
-  },
-  {
-   "slug": "upsc-cse-prelims-gs-1-mock-test-1",
-   "kind": "full",
-   "group": "UPSC & State PSC",
-   "exam_key": "upsc-cse-prelims-gs-1",
-   "title": "UPSC CSE Prelims GS Paper I Mock Test 1 – Full Length, Syllabus-wise",
-   "n": 100,
-   "link": "https://employmentjunction.in/mock-test/upsc-cse-prelims-gs-1-mock-test-1/"
-  },
-  {
-   "slug": "upsc-cse-prelims-gs-1-mock-test-2",
-   "kind": "full",
-   "group": "UPSC & State PSC",
-   "exam_key": "upsc-cse-prelims-gs-1",
-   "title": "UPSC CSE Prelims GS Paper I Mock Test 2 – Full Length, Syllabus-wise",
-   "n": 100,
-   "link": "https://employmentjunction.in/mock-test/upsc-cse-prelims-gs-1-mock-test-2/"
-  },
-  {
-   "slug": "upsc-cse-prelims-gs-1-mock-test-3",
-   "kind": "full",
-   "group": "UPSC & State PSC",
-   "exam_key": "upsc-cse-prelims-gs-1",
-   "title": "UPSC CSE Prelims GS Paper I Mock Test 3 – Full Length, Syllabus-wise",
-   "n": 100,
-   "link": "https://employmentjunction.in/mock-test/upsc-cse-prelims-gs-1-mock-test-3/"
-  },
-  {
    "slug": "assam-police-constable-cwt-2025-paper2-previous-year-paper",
    "kind": "pyq",
    "group": "Police & Defence",
@@ -1601,6 +1007,600 @@
    "title": "West Bengal GK Mock Test – State Exams Practice",
    "n": 20,
    "link": "https://employmentjunction.in/mock-test/west-bengal-gk-mock-test/"
+  },
+  {
+   "slug": "ssc-cgl-tier-1-mock-test-1",
+   "kind": "full",
+   "group": "SSC",
+   "exam_key": "ssc-cgl-tier-1",
+   "title": "SSC CGL Tier 1 Mock Test 1 – Full Length, Syllabus-wise",
+   "n": 100,
+   "link": "https://employmentjunction.in/mock-test/ssc-cgl-tier-1-mock-test-1/"
+  },
+  {
+   "slug": "ssc-cgl-tier-1-mock-test-2",
+   "kind": "full",
+   "group": "SSC",
+   "exam_key": "ssc-cgl-tier-1",
+   "title": "SSC CGL Tier 1 Mock Test 2 – Full Length, Syllabus-wise",
+   "n": 100,
+   "link": "https://employmentjunction.in/mock-test/ssc-cgl-tier-1-mock-test-2/"
+  },
+  {
+   "slug": "ssc-cgl-tier-1-mock-test-3",
+   "kind": "full",
+   "group": "SSC",
+   "exam_key": "ssc-cgl-tier-1",
+   "title": "SSC CGL Tier 1 Mock Test 3 – Full Length, Syllabus-wise",
+   "n": 100,
+   "link": "https://employmentjunction.in/mock-test/ssc-cgl-tier-1-mock-test-3/"
+  },
+  {
+   "slug": "ssc-chsl-tier-1-mock-test-1",
+   "kind": "full",
+   "group": "SSC",
+   "exam_key": "ssc-chsl-tier-1",
+   "title": "SSC CHSL Tier 1 Mock Test 1 – Full Length, Syllabus-wise",
+   "n": 100,
+   "link": "https://employmentjunction.in/mock-test/ssc-chsl-tier-1-mock-test-1/"
+  },
+  {
+   "slug": "ssc-chsl-tier-1-mock-test-2",
+   "kind": "full",
+   "group": "SSC",
+   "exam_key": "ssc-chsl-tier-1",
+   "title": "SSC CHSL Tier 1 Mock Test 2 – Full Length, Syllabus-wise",
+   "n": 100,
+   "link": "https://employmentjunction.in/mock-test/ssc-chsl-tier-1-mock-test-2/"
+  },
+  {
+   "slug": "ssc-chsl-tier-1-mock-test-3",
+   "kind": "full",
+   "group": "SSC",
+   "exam_key": "ssc-chsl-tier-1",
+   "title": "SSC CHSL Tier 1 Mock Test 3 – Full Length, Syllabus-wise",
+   "n": 100,
+   "link": "https://employmentjunction.in/mock-test/ssc-chsl-tier-1-mock-test-3/"
+  },
+  {
+   "slug": "ssc-mts-mock-test-1",
+   "kind": "full",
+   "group": "SSC",
+   "exam_key": "ssc-mts",
+   "title": "SSC MTS (Non-Technical) & Havaldar CBE Mock Test 1 – Full Length, Syllabus-wise",
+   "n": 90,
+   "link": "https://employmentjunction.in/mock-test/ssc-mts-mock-test-1/"
+  },
+  {
+   "slug": "ssc-mts-mock-test-2",
+   "kind": "full",
+   "group": "SSC",
+   "exam_key": "ssc-mts",
+   "title": "SSC MTS (Non-Technical) & Havaldar CBE Mock Test 2 – Full Length, Syllabus-wise",
+   "n": 90,
+   "link": "https://employmentjunction.in/mock-test/ssc-mts-mock-test-2/"
+  },
+  {
+   "slug": "ssc-mts-mock-test-3",
+   "kind": "full",
+   "group": "SSC",
+   "exam_key": "ssc-mts",
+   "title": "SSC MTS (Non-Technical) & Havaldar CBE Mock Test 3 – Full Length, Syllabus-wise",
+   "n": 90,
+   "link": "https://employmentjunction.in/mock-test/ssc-mts-mock-test-3/"
+  },
+  {
+   "slug": "ssc-gd-constable-mock-test-1",
+   "kind": "full",
+   "group": "Police & Defence",
+   "exam_key": "ssc-gd-constable",
+   "title": "SSC GD Constable Mock Test 1 – Full Length, Syllabus-wise",
+   "n": 80,
+   "link": "https://employmentjunction.in/mock-test/ssc-gd-constable-mock-test-1/"
+  },
+  {
+   "slug": "ssc-gd-constable-mock-test-2",
+   "kind": "full",
+   "group": "Police & Defence",
+   "exam_key": "ssc-gd-constable",
+   "title": "SSC GD Constable Mock Test 2 – Full Length, Syllabus-wise",
+   "n": 80,
+   "link": "https://employmentjunction.in/mock-test/ssc-gd-constable-mock-test-2/"
+  },
+  {
+   "slug": "ssc-gd-constable-mock-test-3",
+   "kind": "full",
+   "group": "Police & Defence",
+   "exam_key": "ssc-gd-constable",
+   "title": "SSC GD Constable Mock Test 3 – Full Length, Syllabus-wise",
+   "n": 80,
+   "link": "https://employmentjunction.in/mock-test/ssc-gd-constable-mock-test-3/"
+  },
+  {
+   "slug": "ssc-cpo-paper-1-mock-test-1",
+   "kind": "full",
+   "group": "Police & Defence",
+   "exam_key": "ssc-cpo-paper-1",
+   "title": "SSC CPO (SI in Delhi Police & CAPFs) Paper 1 Mock Test 1 – Full Length, Syllabus-wise",
+   "n": 100,
+   "link": "https://employmentjunction.in/mock-test/ssc-cpo-paper-1-mock-test-1/"
+  },
+  {
+   "slug": "ssc-cpo-paper-1-mock-test-2",
+   "kind": "full",
+   "group": "Police & Defence",
+   "exam_key": "ssc-cpo-paper-1",
+   "title": "SSC CPO (SI in Delhi Police & CAPFs) Paper 1 Mock Test 2 – Full Length, Syllabus-wise",
+   "n": 100,
+   "link": "https://employmentjunction.in/mock-test/ssc-cpo-paper-1-mock-test-2/"
+  },
+  {
+   "slug": "ssc-cpo-paper-1-mock-test-3",
+   "kind": "full",
+   "group": "Police & Defence",
+   "exam_key": "ssc-cpo-paper-1",
+   "title": "SSC CPO (SI in Delhi Police & CAPFs) Paper 1 Mock Test 3 – Full Length, Syllabus-wise",
+   "n": 100,
+   "link": "https://employmentjunction.in/mock-test/ssc-cpo-paper-1-mock-test-3/"
+  },
+  {
+   "slug": "rrb-ntpc-graduate-cbt-1-mock-test-1",
+   "kind": "full",
+   "group": "Railway",
+   "exam_key": "rrb-ntpc-graduate-cbt-1",
+   "title": "RRB NTPC (Graduate) CBT 1 Mock Test 1 – Full Length, Syllabus-wise",
+   "n": 100,
+   "link": "https://employmentjunction.in/mock-test/rrb-ntpc-graduate-cbt-1-mock-test-1/"
+  },
+  {
+   "slug": "rrb-ntpc-graduate-cbt-1-mock-test-2",
+   "kind": "full",
+   "group": "Railway",
+   "exam_key": "rrb-ntpc-graduate-cbt-1",
+   "title": "RRB NTPC (Graduate) CBT 1 Mock Test 2 – Full Length, Syllabus-wise",
+   "n": 100,
+   "link": "https://employmentjunction.in/mock-test/rrb-ntpc-graduate-cbt-1-mock-test-2/"
+  },
+  {
+   "slug": "rrb-ntpc-graduate-cbt-1-mock-test-3",
+   "kind": "full",
+   "group": "Railway",
+   "exam_key": "rrb-ntpc-graduate-cbt-1",
+   "title": "RRB NTPC (Graduate) CBT 1 Mock Test 3 – Full Length, Syllabus-wise",
+   "n": 100,
+   "link": "https://employmentjunction.in/mock-test/rrb-ntpc-graduate-cbt-1-mock-test-3/"
+  },
+  {
+   "slug": "rrb-ntpc-undergraduate-cbt-1-mock-test-1",
+   "kind": "full",
+   "group": "Railway",
+   "exam_key": "rrb-ntpc-undergraduate-cbt-1",
+   "title": "RRB NTPC (Undergraduate) CBT 1 Mock Test 1 – Full Length, Syllabus-wise",
+   "n": 100,
+   "link": "https://employmentjunction.in/mock-test/rrb-ntpc-undergraduate-cbt-1-mock-test-1/"
+  },
+  {
+   "slug": "rrb-ntpc-undergraduate-cbt-1-mock-test-2",
+   "kind": "full",
+   "group": "Railway",
+   "exam_key": "rrb-ntpc-undergraduate-cbt-1",
+   "title": "RRB NTPC (Undergraduate) CBT 1 Mock Test 2 – Full Length, Syllabus-wise",
+   "n": 100,
+   "link": "https://employmentjunction.in/mock-test/rrb-ntpc-undergraduate-cbt-1-mock-test-2/"
+  },
+  {
+   "slug": "rrb-ntpc-undergraduate-cbt-1-mock-test-3",
+   "kind": "full",
+   "group": "Railway",
+   "exam_key": "rrb-ntpc-undergraduate-cbt-1",
+   "title": "RRB NTPC (Undergraduate) CBT 1 Mock Test 3 – Full Length, Syllabus-wise",
+   "n": 100,
+   "link": "https://employmentjunction.in/mock-test/rrb-ntpc-undergraduate-cbt-1-mock-test-3/"
+  },
+  {
+   "slug": "rrb-group-d-mock-test-1",
+   "kind": "full",
+   "group": "Railway",
+   "exam_key": "rrb-group-d",
+   "title": "RRB Group D (Level 1) CBT Mock Test 1 – Full Length, Syllabus-wise",
+   "n": 100,
+   "link": "https://employmentjunction.in/mock-test/rrb-group-d-mock-test-1/"
+  },
+  {
+   "slug": "rrb-group-d-mock-test-2",
+   "kind": "full",
+   "group": "Railway",
+   "exam_key": "rrb-group-d",
+   "title": "RRB Group D (Level 1) CBT Mock Test 2 – Full Length, Syllabus-wise",
+   "n": 100,
+   "link": "https://employmentjunction.in/mock-test/rrb-group-d-mock-test-2/"
+  },
+  {
+   "slug": "rrb-group-d-mock-test-3",
+   "kind": "full",
+   "group": "Railway",
+   "exam_key": "rrb-group-d",
+   "title": "RRB Group D (Level 1) CBT Mock Test 3 – Full Length, Syllabus-wise",
+   "n": 100,
+   "link": "https://employmentjunction.in/mock-test/rrb-group-d-mock-test-3/"
+  },
+  {
+   "slug": "rrb-alp-cbt-1-mock-test-1",
+   "kind": "full",
+   "group": "Railway",
+   "exam_key": "rrb-alp-cbt-1",
+   "title": "RRB ALP CBT 1 Mock Test 1 – Full Length, Syllabus-wise",
+   "n": 75,
+   "link": "https://employmentjunction.in/mock-test/rrb-alp-cbt-1-mock-test-1/"
+  },
+  {
+   "slug": "rrb-alp-cbt-1-mock-test-2",
+   "kind": "full",
+   "group": "Railway",
+   "exam_key": "rrb-alp-cbt-1",
+   "title": "RRB ALP CBT 1 Mock Test 2 – Full Length, Syllabus-wise",
+   "n": 75,
+   "link": "https://employmentjunction.in/mock-test/rrb-alp-cbt-1-mock-test-2/"
+  },
+  {
+   "slug": "rrb-alp-cbt-1-mock-test-3",
+   "kind": "full",
+   "group": "Railway",
+   "exam_key": "rrb-alp-cbt-1",
+   "title": "RRB ALP CBT 1 Mock Test 3 – Full Length, Syllabus-wise",
+   "n": 75,
+   "link": "https://employmentjunction.in/mock-test/rrb-alp-cbt-1-mock-test-3/"
+  },
+  {
+   "slug": "ibps-po-prelims-mock-test-1",
+   "kind": "full",
+   "group": "Banking",
+   "exam_key": "ibps-po-prelims",
+   "title": "IBPS PO Prelims (CRP PO/MT-XVI) Mock Test 1 – Full Length, Syllabus-wise",
+   "n": 100,
+   "link": "https://employmentjunction.in/mock-test/ibps-po-prelims-mock-test-1/"
+  },
+  {
+   "slug": "ibps-po-prelims-mock-test-2",
+   "kind": "full",
+   "group": "Banking",
+   "exam_key": "ibps-po-prelims",
+   "title": "IBPS PO Prelims (CRP PO/MT-XVI) Mock Test 2 – Full Length, Syllabus-wise",
+   "n": 100,
+   "link": "https://employmentjunction.in/mock-test/ibps-po-prelims-mock-test-2/"
+  },
+  {
+   "slug": "ibps-po-prelims-mock-test-3",
+   "kind": "full",
+   "group": "Banking",
+   "exam_key": "ibps-po-prelims",
+   "title": "IBPS PO Prelims (CRP PO/MT-XVI) Mock Test 3 – Full Length, Syllabus-wise",
+   "n": 100,
+   "link": "https://employmentjunction.in/mock-test/ibps-po-prelims-mock-test-3/"
+  },
+  {
+   "slug": "ibps-clerk-prelims-mock-test-1",
+   "kind": "full",
+   "group": "Banking",
+   "exam_key": "ibps-clerk-prelims",
+   "title": "IBPS Clerk Prelims (CRP CSA-XV) Mock Test 1 – Full Length, Syllabus-wise",
+   "n": 100,
+   "link": "https://employmentjunction.in/mock-test/ibps-clerk-prelims-mock-test-1/"
+  },
+  {
+   "slug": "ibps-clerk-prelims-mock-test-2",
+   "kind": "full",
+   "group": "Banking",
+   "exam_key": "ibps-clerk-prelims",
+   "title": "IBPS Clerk Prelims (CRP CSA-XV) Mock Test 2 – Full Length, Syllabus-wise",
+   "n": 100,
+   "link": "https://employmentjunction.in/mock-test/ibps-clerk-prelims-mock-test-2/"
+  },
+  {
+   "slug": "ibps-clerk-prelims-mock-test-3",
+   "kind": "full",
+   "group": "Banking",
+   "exam_key": "ibps-clerk-prelims",
+   "title": "IBPS Clerk Prelims (CRP CSA-XV) Mock Test 3 – Full Length, Syllabus-wise",
+   "n": 100,
+   "link": "https://employmentjunction.in/mock-test/ibps-clerk-prelims-mock-test-3/"
+  },
+  {
+   "slug": "sbi-clerk-prelims-mock-test-1",
+   "kind": "full",
+   "group": "Banking",
+   "exam_key": "sbi-clerk-prelims",
+   "title": "SBI Clerk (Junior Associate) Prelims Mock Test 1 – Full Length, Syllabus-wise",
+   "n": 100,
+   "link": "https://employmentjunction.in/mock-test/sbi-clerk-prelims-mock-test-1/"
+  },
+  {
+   "slug": "sbi-clerk-prelims-mock-test-2",
+   "kind": "full",
+   "group": "Banking",
+   "exam_key": "sbi-clerk-prelims",
+   "title": "SBI Clerk (Junior Associate) Prelims Mock Test 2 – Full Length, Syllabus-wise",
+   "n": 100,
+   "link": "https://employmentjunction.in/mock-test/sbi-clerk-prelims-mock-test-2/"
+  },
+  {
+   "slug": "sbi-clerk-prelims-mock-test-3",
+   "kind": "full",
+   "group": "Banking",
+   "exam_key": "sbi-clerk-prelims",
+   "title": "SBI Clerk (Junior Associate) Prelims Mock Test 3 – Full Length, Syllabus-wise",
+   "n": 100,
+   "link": "https://employmentjunction.in/mock-test/sbi-clerk-prelims-mock-test-3/"
+  },
+  {
+   "slug": "gujarat-police-lrd-mock-test-1",
+   "kind": "full",
+   "group": "Police & Defence",
+   "exam_key": "gujarat-police-lrd",
+   "title": "Gujarat Police Lokrakshak (LRD) Written Exam Mock Test 1 – Full Length, Syllabus-wise",
+   "n": 200,
+   "link": "https://employmentjunction.in/mock-test/gujarat-police-lrd-mock-test-1/"
+  },
+  {
+   "slug": "gujarat-police-lrd-mock-test-2",
+   "kind": "full",
+   "group": "Police & Defence",
+   "exam_key": "gujarat-police-lrd",
+   "title": "Gujarat Police Lokrakshak (LRD) Written Exam Mock Test 2 – Full Length, Syllabus-wise",
+   "n": 200,
+   "link": "https://employmentjunction.in/mock-test/gujarat-police-lrd-mock-test-2/"
+  },
+  {
+   "slug": "gujarat-police-lrd-mock-test-3",
+   "kind": "full",
+   "group": "Police & Defence",
+   "exam_key": "gujarat-police-lrd",
+   "title": "Gujarat Police Lokrakshak (LRD) Written Exam Mock Test 3 – Full Length, Syllabus-wise",
+   "n": 200,
+   "link": "https://employmentjunction.in/mock-test/gujarat-police-lrd-mock-test-3/"
+  },
+  {
+   "slug": "gsssb-cce-prelims-mock-test-1",
+   "kind": "full",
+   "group": "Gujarat Exams",
+   "exam_key": "gsssb-cce-prelims",
+   "title": "GSSSB CCE (Class-3 Group A & B) Preliminary Mock Test 1 – Full Length, Syllabus-wise",
+   "n": 100,
+   "link": "https://employmentjunction.in/mock-test/gsssb-cce-prelims-mock-test-1/"
+  },
+  {
+   "slug": "gsssb-cce-prelims-mock-test-2",
+   "kind": "full",
+   "group": "Gujarat Exams",
+   "exam_key": "gsssb-cce-prelims",
+   "title": "GSSSB CCE (Class-3 Group A & B) Preliminary Mock Test 2 – Full Length, Syllabus-wise",
+   "n": 100,
+   "link": "https://employmentjunction.in/mock-test/gsssb-cce-prelims-mock-test-2/"
+  },
+  {
+   "slug": "gsssb-cce-prelims-mock-test-3",
+   "kind": "full",
+   "group": "Gujarat Exams",
+   "exam_key": "gsssb-cce-prelims",
+   "title": "GSSSB CCE (Class-3 Group A & B) Preliminary Mock Test 3 – Full Length, Syllabus-wise",
+   "n": 100,
+   "link": "https://employmentjunction.in/mock-test/gsssb-cce-prelims-mock-test-3/"
+  },
+  {
+   "slug": "gpssb-talati-cum-mantri-mock-test-1",
+   "kind": "full",
+   "group": "Gujarat Exams",
+   "exam_key": "gpssb-talati-cum-mantri",
+   "title": "GPSSB Talati cum Mantri (Panchayat Secretary) Written Mock Test 1 – Full Length, Syllabus-wise",
+   "n": 100,
+   "link": "https://employmentjunction.in/mock-test/gpssb-talati-cum-mantri-mock-test-1/"
+  },
+  {
+   "slug": "gpssb-talati-cum-mantri-mock-test-2",
+   "kind": "full",
+   "group": "Gujarat Exams",
+   "exam_key": "gpssb-talati-cum-mantri",
+   "title": "GPSSB Talati cum Mantri (Panchayat Secretary) Written Mock Test 2 – Full Length, Syllabus-wise",
+   "n": 100,
+   "link": "https://employmentjunction.in/mock-test/gpssb-talati-cum-mantri-mock-test-2/"
+  },
+  {
+   "slug": "gpssb-talati-cum-mantri-mock-test-3",
+   "kind": "full",
+   "group": "Gujarat Exams",
+   "exam_key": "gpssb-talati-cum-mantri",
+   "title": "GPSSB Talati cum Mantri (Panchayat Secretary) Written Mock Test 3 – Full Length, Syllabus-wise",
+   "n": 100,
+   "link": "https://employmentjunction.in/mock-test/gpssb-talati-cum-mantri-mock-test-3/"
+  },
+  {
+   "slug": "up-police-constable-mock-test-1",
+   "kind": "full",
+   "group": "Police & Defence",
+   "exam_key": "up-police-constable",
+   "title": "UP Police Constable (Civil Police) Written Mock Test 1 – Full Length, Syllabus-wise",
+   "n": 150,
+   "link": "https://employmentjunction.in/mock-test/up-police-constable-mock-test-1/"
+  },
+  {
+   "slug": "up-police-constable-mock-test-2",
+   "kind": "full",
+   "group": "Police & Defence",
+   "exam_key": "up-police-constable",
+   "title": "UP Police Constable (Civil Police) Written Mock Test 2 – Full Length, Syllabus-wise",
+   "n": 150,
+   "link": "https://employmentjunction.in/mock-test/up-police-constable-mock-test-2/"
+  },
+  {
+   "slug": "up-police-constable-mock-test-3",
+   "kind": "full",
+   "group": "Police & Defence",
+   "exam_key": "up-police-constable",
+   "title": "UP Police Constable (Civil Police) Written Mock Test 3 – Full Length, Syllabus-wise",
+   "n": 150,
+   "link": "https://employmentjunction.in/mock-test/up-police-constable-mock-test-3/"
+  },
+  {
+   "slug": "delhi-police-constable-mock-test-1",
+   "kind": "full",
+   "group": "Police & Defence",
+   "exam_key": "delhi-police-constable",
+   "title": "Delhi Police Constable (Executive) Mock Test 1 – Full Length, Syllabus-wise",
+   "n": 100,
+   "link": "https://employmentjunction.in/mock-test/delhi-police-constable-mock-test-1/"
+  },
+  {
+   "slug": "delhi-police-constable-mock-test-2",
+   "kind": "full",
+   "group": "Police & Defence",
+   "exam_key": "delhi-police-constable",
+   "title": "Delhi Police Constable (Executive) Mock Test 2 – Full Length, Syllabus-wise",
+   "n": 100,
+   "link": "https://employmentjunction.in/mock-test/delhi-police-constable-mock-test-2/"
+  },
+  {
+   "slug": "delhi-police-constable-mock-test-3",
+   "kind": "full",
+   "group": "Police & Defence",
+   "exam_key": "delhi-police-constable",
+   "title": "Delhi Police Constable (Executive) Mock Test 3 – Full Length, Syllabus-wise",
+   "n": 100,
+   "link": "https://employmentjunction.in/mock-test/delhi-police-constable-mock-test-3/"
+  },
+  {
+   "slug": "bihar-police-constable-mock-test-1",
+   "kind": "full",
+   "group": "Police & Defence",
+   "exam_key": "bihar-police-constable",
+   "title": "Bihar Police Constable (CSBC) Written Mock Test 1 – Full Length, Syllabus-wise",
+   "n": 100,
+   "link": "https://employmentjunction.in/mock-test/bihar-police-constable-mock-test-1/"
+  },
+  {
+   "slug": "bihar-police-constable-mock-test-2",
+   "kind": "full",
+   "group": "Police & Defence",
+   "exam_key": "bihar-police-constable",
+   "title": "Bihar Police Constable (CSBC) Written Mock Test 2 – Full Length, Syllabus-wise",
+   "n": 100,
+   "link": "https://employmentjunction.in/mock-test/bihar-police-constable-mock-test-2/"
+  },
+  {
+   "slug": "bihar-police-constable-mock-test-3",
+   "kind": "full",
+   "group": "Police & Defence",
+   "exam_key": "bihar-police-constable",
+   "title": "Bihar Police Constable (CSBC) Written Mock Test 3 – Full Length, Syllabus-wise",
+   "n": 100,
+   "link": "https://employmentjunction.in/mock-test/bihar-police-constable-mock-test-3/"
+  },
+  {
+   "slug": "ctet-paper-1-mock-test-1",
+   "kind": "full",
+   "group": "Teaching",
+   "exam_key": "ctet-paper-1",
+   "title": "CTET Paper 1 (Classes I-V) Mock Test 1 – Full Length, Syllabus-wise",
+   "n": 150,
+   "link": "https://employmentjunction.in/mock-test/ctet-paper-1-mock-test-1/"
+  },
+  {
+   "slug": "ctet-paper-1-mock-test-2",
+   "kind": "full",
+   "group": "Teaching",
+   "exam_key": "ctet-paper-1",
+   "title": "CTET Paper 1 (Classes I-V) Mock Test 2 – Full Length, Syllabus-wise",
+   "n": 150,
+   "link": "https://employmentjunction.in/mock-test/ctet-paper-1-mock-test-2/"
+  },
+  {
+   "slug": "ctet-paper-1-mock-test-3",
+   "kind": "full",
+   "group": "Teaching",
+   "exam_key": "ctet-paper-1",
+   "title": "CTET Paper 1 (Classes I-V) Mock Test 3 – Full Length, Syllabus-wise",
+   "n": 150,
+   "link": "https://employmentjunction.in/mock-test/ctet-paper-1-mock-test-3/"
+  },
+  {
+   "slug": "ctet-paper-2-maths-science-mock-test-1",
+   "kind": "full",
+   "group": "Teaching",
+   "exam_key": "ctet-paper-2-maths-science",
+   "title": "CTET Paper 2 (Classes VI-VIII) - Mathematics & Science Mock Test 1 – Full Length, Syllabus-wise",
+   "n": 150,
+   "link": "https://employmentjunction.in/mock-test/ctet-paper-2-maths-science-mock-test-1/"
+  },
+  {
+   "slug": "ctet-paper-2-maths-science-mock-test-2",
+   "kind": "full",
+   "group": "Teaching",
+   "exam_key": "ctet-paper-2-maths-science",
+   "title": "CTET Paper 2 (Classes VI-VIII) - Mathematics & Science Mock Test 2 – Full Length, Syllabus-wise",
+   "n": 150,
+   "link": "https://employmentjunction.in/mock-test/ctet-paper-2-maths-science-mock-test-2/"
+  },
+  {
+   "slug": "ctet-paper-2-maths-science-mock-test-3",
+   "kind": "full",
+   "group": "Teaching",
+   "exam_key": "ctet-paper-2-maths-science",
+   "title": "CTET Paper 2 (Classes VI-VIII) - Mathematics & Science Mock Test 3 – Full Length, Syllabus-wise",
+   "n": 150,
+   "link": "https://employmentjunction.in/mock-test/ctet-paper-2-maths-science-mock-test-3/"
+  },
+  {
+   "slug": "ctet-paper-2-social-studies-mock-test-1",
+   "kind": "full",
+   "group": "Teaching",
+   "exam_key": "ctet-paper-2-social-studies",
+   "title": "CTET Paper 2 (Classes VI-VIII) - Social Studies/Social Science Mock Test 1 – Full Length, Syllabus-wise",
+   "n": 150,
+   "link": "https://employmentjunction.in/mock-test/ctet-paper-2-social-studies-mock-test-1/"
+  },
+  {
+   "slug": "ctet-paper-2-social-studies-mock-test-2",
+   "kind": "full",
+   "group": "Teaching",
+   "exam_key": "ctet-paper-2-social-studies",
+   "title": "CTET Paper 2 (Classes VI-VIII) - Social Studies/Social Science Mock Test 2 – Full Length, Syllabus-wise",
+   "n": 150,
+   "link": "https://employmentjunction.in/mock-test/ctet-paper-2-social-studies-mock-test-2/"
+  },
+  {
+   "slug": "ctet-paper-2-social-studies-mock-test-3",
+   "kind": "full",
+   "group": "Teaching",
+   "exam_key": "ctet-paper-2-social-studies",
+   "title": "CTET Paper 2 (Classes VI-VIII) - Social Studies/Social Science Mock Test 3 – Full Length, Syllabus-wise",
+   "n": 150,
+   "link": "https://employmentjunction.in/mock-test/ctet-paper-2-social-studies-mock-test-3/"
+  },
+  {
+   "slug": "upsc-cse-prelims-gs-1-mock-test-1",
+   "kind": "full",
+   "group": "UPSC & State PSC",
+   "exam_key": "upsc-cse-prelims-gs-1",
+   "title": "UPSC CSE Prelims GS Paper I Mock Test 1 – Full Length, Syllabus-wise",
+   "n": 100,
+   "link": "https://employmentjunction.in/mock-test/upsc-cse-prelims-gs-1-mock-test-1/"
+  },
+  {
+   "slug": "upsc-cse-prelims-gs-1-mock-test-2",
+   "kind": "full",
+   "group": "UPSC & State PSC",
+   "exam_key": "upsc-cse-prelims-gs-1",
+   "title": "UPSC CSE Prelims GS Paper I Mock Test 2 – Full Length, Syllabus-wise",
+   "n": 100,
+   "link": "https://employmentjunction.in/mock-test/upsc-cse-prelims-gs-1-mock-test-2/"
+  },
+  {
+   "slug": "upsc-cse-prelims-gs-1-mock-test-3",
+   "kind": "full",
+   "group": "UPSC & State PSC",
+   "exam_key": "upsc-cse-prelims-gs-1",
+   "title": "UPSC CSE Prelims GS Paper I Mock Test 3 – Full Length, Syllabus-wise",
+   "n": 100,
+   "link": "https://employmentjunction.in/mock-test/upsc-cse-prelims-gs-1-mock-test-3/"
   }
  ]
 }

@@ -1,0 +1,113 @@
+{
+ "slug": "rrb-alp",
+ "name": "RRB ALP – Recruitment of Assistant Loco Pilot",
+ "short": "RRB ALP",
+ "group": "Railway",
+ "order": 30,
+ "body": "Railway Recruitment Boards (RRBs), Ministry of Railways",
+ "website": "https://www.rrbcdg.gov.in",
+ "tagline": "Drive India's trains – free RRB ALP guide: CBT-1, CBT-2 Part A/B, CBAT, eligibility, syllabus, strategy and mock tests.",
+ "about": [
+  "RRB ALP is the recruitment of Assistant Loco Pilots for Indian Railways, done by the Railway Recruitment Boards through a Centralised Employment Notification. The latest is CEN 01/2026 with 11,127 vacancies across all RRBs, in Level 2 of the 7th CPC Pay Matrix (initial pay ₹19,900); applications ran from 15.05.2026 to 14.06.2026.",
+  "An Assistant Loco Pilot helps the Loco Pilot run goods and passenger trains and grows into Loco Pilot posts with experience. The job needs ITI in a technical trade or an engineering diploma/degree, and the very strict A-1 medical standard (6/6 vision without glasses, colour and night vision tests). Candidates who have had LASIK or any eye surgery for refractive error are not eligible, and the post is not suitable for PwBD.",
+  "Selection has five stages: CBT-1 (screening), CBT-2 with Part A (merit) and Part B (trade, qualifying), a Computer Based Aptitude Test (CBAT), Document Verification and Medical Examination. In CEN 01/2026, final shortlisting is on Part A of CBT-2 and CBAT scores with 50:50 weightage."
+ ],
+ "posts": ["Assistant Loco Pilot (ALP) – Level 2, initial pay ₹19,900, Medical Standard A-1"],
+ "calendar": [
+  ["Indicative notice in Employment News", "CEN 01/2026: 21.03.2026"],
+  ["Online application", "CEN 01/2026: 15.05.2026 to 14.06.2026"],
+  ["CBT-1", "as notified by RRBs – usually some months after applications close"],
+  ["CBT-2", "usually a few months after the CBT-1 result"],
+  ["CBAT", "after the CBT-2 result"],
+  ["Document Verification & Medical Examination", "after the CBAT"]
+ ],
+ "eligibility": {
+  "Qualification": "Matriculation/SSLC plus ITI (NCVT/SCVT) in Fitter, Electrician, Instrument Mechanic, Millwright/Maintenance Mechanic, Mechanic (Radio & TV), Electronics Mechanic, Mechanic (Motor Vehicle), Wireman, Tractor Mechanic, Armature & Coil Winder, Mechanic (Diesel), Heat Engine, Turner, Machinist or Refrigeration & AC Mechanic; OR Matriculation plus Course Completed Act Apprenticeship in these trades; OR Matriculation plus 3-year Diploma in Mechanical/Electrical/Electronics/Automobile Engineering (a degree in these branches is also accepted).",
+  "Age limit": "18 to 30 years as on 01.07.2026 (CEN 01/2026). Upper age relaxation: OBC (NCL) 3 years, SC/ST 5 years, ex-servicemen after deducting service, serving railway staff, widows/divorced women and Act Apprentices as per the CEN.",
+  "Medical standard": "A-1: distant vision 6/6, 6/6 without glasses with fogging test; near vision Sn 0.6, 0.6 without glasses; must pass colour, binocular, field, night and mesopic vision tests. LASIK or other refractive eye surgery makes you ineligible. Self-screening medical reports must be submitted on CBAT day.",
+  "PwBD": "The post of ALP is not suitable for Persons with Benchmark Disabilities.",
+  "Application fee": "₹500 (₹400 refunded after appearing in CBT-1); ₹250 for SC/ST/ex-servicemen/female/transgender/minorities/EBC (refunded after appearing in CBT-1).",
+  "One RRB only": "You can apply to only one RRB; all screening is RRB-wise."
+ },
+ "stages": [
+  {"name": "1st Stage CBT (CBT-1)", "nature": "Screening only – marks not counted in the final panel. About 15 times the RRB-wise vacancies are shortlisted for CBT-2.",
+   "papers": [
+    {"paper": "CBT-1: Mathematics, Mental Ability and General Science", "questions": 75, "marks": 75, "duration": "60 minutes", "negative": "1/3 mark per wrong answer", "note": "Minimum pass: UR/EWS 40%, OBC-NCL 30%, SC 30%, ST 25%. Section-wise question numbers are not fixed in CEN 01/2026."}
+   ]},
+  {"name": "2nd Stage CBT (CBT-2)", "nature": "Two parts, total 175 questions in 2 hours 30 minutes",
+   "papers": [
+    {"paper": "Part A – Mathematics, General Intelligence & Reasoning, Basic Science & Engineering", "questions": 100, "marks": 100, "duration": "90 minutes", "negative": "1/3 mark per wrong answer", "note": "Counts for merit. Minimum pass: UR/EWS 40%, OBC-NCL 30%, SC 30%, ST 25%."},
+    {"paper": "Part B – Trade test (from your ITI trade / engineering-linked trade)", "questions": 75, "marks": 75, "duration": "60 minutes", "negative": "1/3 mark per wrong answer", "note": "Qualifying only – 35% for all categories; Part B marks not used for merit"}
+   ]},
+  {"name": "Computer Based Aptitude Test (CBAT)", "nature": "About 8 times the community-wise vacancies called on Part A merit (if Part B is cleared). Psychological test batteries in English and Hindi only, no negative marking. Minimum T-score of 42 in each test battery separately for all categories. Merit = CBT-2 Part A (50%) + CBAT (50%) in CEN 01/2026.", "papers": []},
+  {"name": "Document Verification & Medical Examination", "nature": "Candidates equal to the vacancies called on combined merit and zone/post preference; A-1 medical standard required", "papers": []}
+ ],
+ "syllabus": [
+  {"paper": "CBT-1 – Mathematics", "units": [
+   {"title": "Arithmetic", "topics": ["Number system, BODMAS, decimals, fractions, square root", "LCM and HCF", "Ratio & proportion, percentages", "Profit & loss, simple and compound interest", "Time & work, pipes & cistern, time & distance", "Age calculations, calendar & clock"]},
+   {"title": "Algebra, geometry and statistics", "topics": ["Algebra", "Geometry and trigonometry", "Mensuration", "Elementary statistics"]}
+  ]},
+  {"paper": "CBT-1 – Mental Ability", "units": [
+   {"title": "Reasoning", "topics": ["Analogies, classification, similarities and differences", "Alphabetical and number series", "Coding-decoding, mathematical operations", "Relationships, directions, jumbling", "Syllogism, Venn diagram", "Data interpretation and sufficiency", "Conclusions and decision making, statement–arguments and assumptions", "Analytical reasoning"]}
+  ]},
+  {"paper": "CBT-1 – General Science", "units": [
+   {"title": "Class 10 level science", "topics": ["Physics: motion, force, work-energy, electricity, light, sound, magnetism", "Chemistry: matter, reactions, acids-bases-salts, metals and non-metals, carbon compounds", "Life sciences: cell, life processes, human body, health and environment"]}
+  ]},
+  {"paper": "CBT-2 Part A – Mathematics and General Intelligence & Reasoning", "units": [
+   {"title": "Mathematics", "topics": ["Same chapters as CBT-1 at a higher level: arithmetic, algebra, geometry, trigonometry, mensuration, statistics"]},
+   {"title": "General Intelligence & Reasoning", "topics": ["Same topics as CBT-1 Mental Ability at a higher level"]}
+  ]},
+  {"paper": "CBT-2 Part A – Basic Science & Engineering", "units": [
+   {"title": "Engineering drawing", "topics": ["Projections and views", "Drawing instruments, lines and geometric figures", "Symbolic representation"]},
+   {"title": "Applied physics", "topics": ["Units and measurements", "Mass, weight and density", "Work, power and energy", "Speed and velocity", "Heat and temperature", "Levers and simple machines"]},
+   {"title": "Electricity and safety", "topics": ["Basic electricity", "Occupational safety and health", "Environment education", "IT literacy"]}
+  ]},
+  {"paper": "CBT-2 Part B – Trade", "units": [
+   {"title": "Trade syllabus as prescribed by DGT (dgt.gov.in)", "topics": ["ITI/Act Apprentice candidates: questions from their own trade", "Electrical engineering diploma/degree: choose Electrician, Instrument Mechanic, Wireman, Armature & Coil Winder or Refrigeration & AC Mechanic", "Electronics: Electronics Mechanic or Mechanic (Radio & TV)", "Mechanical: Fitter, Mechanic (Motor Vehicle), Tractor Mechanic, Mechanic (Diesel), Turner, Machinist, Refrigeration & AC Mechanic, Heat Engine or Millwright/Maintenance Mechanic", "Automobile: Mechanic (Motor Vehicle), Tractor Mechanic, Mechanic (Diesel), Heat Engine or Refrigeration & AC Mechanic"]}
+  ]},
+  {"paper": "CBAT – Computer Based Aptitude Test", "units": [
+   {"title": "Psychological test batteries (RDSO)", "topics": ["Psychological aptitude test batteries designed by RDSO for safety-category posts; each battery must be cleared separately", "Details and practice information on the RDSO website (Traffic & Psychology – Candidate's Corner)", "Minimum T-score 42 in each battery; no negative marking"]}
+  ]}
+ ],
+ "strategy": {
+  "intro": "RRB ALP is a technical exam with three very different tests: maths–reasoning–science (CBT-1 and Part A), your ITI trade (Part B) and psychological aptitude (CBAT). Plan 5–6 months and keep your trade knowledge fresh throughout, because Part B and CBAT eliminate many candidates who clear the earlier stages.",
+  "phases": [
+   {"title": "Month 1–2: CBT-1 foundation", "tasks": ["Cover all maths chapters listed in the CEN", "Practise all reasoning topics daily", "Read NCERT Class 9–10 Physics, Chemistry and Biology with short notes"]},
+   {"title": "Month 3: CBT-1 mocks", "tasks": ["Full CBT-1 mock (75 questions, 60 minutes) every 2–3 days", "Analyse mistakes; solve previous ALP CBT-1 papers"]},
+   {"title": "Month 4: Part A Basic Science & Engineering", "tasks": ["Study engineering drawing basics, units, work-power-energy, heat, basic electricity, levers and simple machines", "Revise occupational safety, environment and IT literacy", "Take Part A mocks of 100 questions in 90 minutes"]},
+   {"title": "Month 5: Part B trade and CBAT", "tasks": ["Revise your ITI trade theory from the DGT syllabus", "Solve trade-wise MCQs daily", "Read the CBAT information on the RDSO website and practise aptitude-test style questions regularly"]},
+   {"title": "Throughout: Medical readiness", "tasks": ["Get an eye check-up early – A-1 needs 6/6 without glasses and colour vision", "Keep ITI/diploma certificates and caste/EBC documents ready"]}
+  ],
+  "tips": [
+   "Check your eyesight before applying – the A-1 medical standard is strict, and LASIK-treated candidates are not eligible.",
+   "CBT-1 marks are not counted in the final panel, but you must rank high enough in your RRB to be among about 15 times the vacancies.",
+   "Part B needs only 35%, but it is compulsory – do not ignore your trade.",
+   "CBAT carries 50% weightage in the final merit (CEN 01/2026) – regular practice of aptitude tests can make a big difference.",
+   "With 1/3 negative marking in CBT-1 and CBT-2, avoid blind guessing; CBAT has no negative marking.",
+   "Choose your RRB carefully – all shortlisting is RRB-wise and cannot be changed later."
+  ]
+ },
+ "books": [
+  {"subject": "General Science", "items": [["NCERT Science (Classes 9–10)", "NCERT"]]},
+  {"subject": "Mathematics", "items": [["Quantitative Aptitude for Competitive Examinations", "R.S. Aggarwal"], ["Magical Book on Quicker Maths", "M. Tyra"]]},
+  {"subject": "Reasoning", "items": [["A Modern Approach to Verbal & Non-Verbal Reasoning", "R.S. Aggarwal"]]},
+  {"subject": "Trade (Part B)", "items": [["Trade theory books for your ITI trade", "NIMI (National Instructional Media Institute)"]]}
+ ],
+ "notes": [],
+ "mock_exam_keys": ["rrb-alp-cbt-1"],
+ "mock_topics": ["Physics", "Chemistry", "Biology", "Number System", "Simplification", "Percentage", "Profit & Loss", "Simple Interest", "Ratio & Proportion", "Average", "Time & Work", "Speed Time Distance", "Algebra", "Geometry", "Mensuration", "Trigonometry", "Analogy", "Classification", "Coding-Decoding", "Blood Relation", "Direction", "Order & Ranking"],
+ "pyq_keywords": ["RRB ALP", "Assistant Loco Pilot"],
+ "job_search": "RRB ALP",
+ "faqs": [
+  ["What is the qualification for RRB ALP?", "10th pass plus ITI (or Course Completed Act Apprenticeship) in a notified trade such as Fitter, Electrician or Mechanic (Diesel), or 10th plus a 3-year diploma (or degree) in Mechanical, Electrical, Electronics or Automobile Engineering."],
+  ["What is the age limit for RRB ALP?", "18 to 30 years as on 01.07.2026 for CEN 01/2026, with 3 years' relaxation for OBC (NCL), 5 years for SC/ST and other relaxations as per the CEN."],
+  ["What is the RRB ALP CBT-1 pattern?", "75 questions in 60 minutes on Mathematics, Mental Ability and General Science, 1 mark each, with 1/3 negative marking. It is a screening test."],
+  ["Is Part B of CBT-2 counted for merit?", "No. Part B (75 trade questions in 60 minutes) is only qualifying – you need 35%. Merit uses Part A marks and CBAT scores."],
+  ["What is the qualifying score in CBAT?", "A minimum T-score of 42 in each test battery separately, for all categories. CBAT has no negative marking and is held only in English and Hindi."],
+  ["How is the final RRB ALP merit made?", "In CEN 01/2026, CBT-2 Part A marks and CBAT scores are given 50:50 weightage, and candidates equal to the vacancies are called for DV and medical examination."],
+  ["Can a candidate with spectacles or LASIK apply for ALP?", "The A-1 standard needs 6/6 vision without glasses, and candidates who have had LASIK or other refractive surgery are not eligible."],
+  ["Are Employment Junction RRB ALP mock tests free?", "Yes – the full ALP CBT-1 mock and topic-wise tests are completely free."]
+ ],
+ "sources": ["https://www.rrbcdg.gov.in/uploads/2026/01-ALP/012026ALP-CEN.pdf", "https://www.rrbcdg.gov.in/uploads/2026/01-ALP/012026ALP-IndicativeNotice.pdf", "https://rrb.indianrailways.gov.in"],
+ "last_checked": "2026-11-29"
+}

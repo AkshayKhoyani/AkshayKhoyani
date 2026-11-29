@@ -1,0 +1,136 @@
+{
+ "slug": "sbi-po",
+ "name": "SBI PO – Recruitment of Probationary Officers in State Bank of India",
+ "short": "SBI PO",
+ "group": "Banking",
+ "order": 30,
+ "body": "State Bank of India – Central Recruitment & Promotion Department (CRPD)",
+ "website": "https://sbi.co.in/web/careers",
+ "tagline": "India's most prestigious bank PO exam – free SBI PO guide: three-phase pattern, syllabus, strategy, books and FAQs.",
+ "about": [
+  "SBI PO is the exam conducted by the Central Recruitment & Promotion Department of the State Bank of India to recruit Probationary Officers – the bank's entry-level officers in Junior Management Grade Scale-I. The 2026–27 cycle (Advertisement CRPD/PO/2026-27/09) notified 1,500 vacancies, including backlog posts.",
+  "Selection happens in three phases: Phase I Preliminary exam (screening), Phase II Main exam (objective + descriptive, 230 marks) and Phase III – a Psychometric Test followed by a Group Exercise and a Personal Interview. Final merit is made only from Phase II and Phase III, normalised to 75 and 25 marks respectively.",
+  "SBI POs start on a basic pay of ₹48,480 (with four advance increments) in the scale ₹48,480–85,920; the advertisement estimated a CTC of about ₹21.97 lakh a year at Mumbai. Selected officers are on probation for two years and must sign a service bond of ₹2 lakh to serve at least three years – so the job offers excellent growth, but the competition is very high."
+ ],
+ "posts": ["Probationary Officer (PO) – Junior Management Grade Scale-I, State Bank of India"],
+ "calendar": [
+  ["Notification & online application", "usually June – July (2026: 18 June – 8 July)"],
+  ["Pre-Exam Training (SC/ST/OBC/PwBD)", "usually July"],
+  ["Phase I – Preliminary exam", "usually August"],
+  ["Phase II – Main exam", "usually September"],
+  ["Phase III – Psychometric Test, Group Exercise & Interview", "usually October – November"],
+  ["Final result", "usually November – December"]
+ ],
+ "eligibility": {
+  "Qualification": "Graduation in any discipline from a recognised university or an equivalent qualification. Final-year/semester students may apply provisionally but must show proof of passing by the date fixed in the advertisement (30.09.2026 for the 2026–27 cycle). Integrated Dual Degree holders must have passed by the same date.",
+  "Age limit": "21 to 30 years (2026–27: as on 01.04.2026). Upper age relaxation: OBC (NCL) 3 years, SC/ST 5 years, PwBD 10 years (Gen/EWS), 13 years (OBC), 15 years (SC/ST), ex-servicemen / ECO / SSCO with at least 5 years' service 5 years.",
+  "Number of attempts": "General/EWS: 6 · General (PwBD)/EWS (PwBD)/OBC/OBC (PwBD): 9 · SC/ST and SC/ST (PwBD): no limit. Appearing in the Main exam counts as an attempt; appearing only in Prelims does not.",
+  "Credit history (CIBIL)": "Candidates with a record of default on loans or credit card dues that is not regularised before the offer of appointment are not eligible – check your CIBIL report before applying.",
+  "Application fee": "₹750 for General/EWS/OBC; nil for SC/ST/PwBD (2026–27) – check the latest advertisement."
+ },
+ "stages": [
+  {"name": "Phase I – Preliminary Examination (online)", "nature": "Objective, 100 marks, 1 hour, separately timed sections; no sectional cut-off. About 10 times the vacancies (category-wise) are called for Mains. Marks not counted in final merit.",
+   "papers": [
+    {"paper": "English Language", "questions": 40, "marks": "", "duration": "20 minutes", "negative": "1/4 of the marks of the question", "note": "English only. The three sections together carry 100 marks for 100 questions."},
+    {"paper": "Quantitative Aptitude", "questions": 30, "marks": "", "duration": "20 minutes", "negative": "1/4 of the marks of the question", "note": "English & Hindi"},
+    {"paper": "Reasoning Ability", "questions": 30, "marks": "", "duration": "20 minutes", "negative": "1/4 of the marks of the question", "note": "English & Hindi"}
+   ]},
+  {"name": "Phase II – Main Examination (online)", "nature": "Objective test (200 marks, 3 hours) + Descriptive test (30 marks, 30 minutes) = 230 marks, 3 hours 30 minutes. Minimum marks required in every section and in total; about 3 times the vacancies are called for Phase III.",
+   "papers": [
+    {"paper": "Reasoning & Computer Aptitude", "questions": 40, "marks": 60, "duration": "50 minutes", "negative": "1/4 of the marks of the question", "note": ""},
+    {"paper": "Data Analysis & Interpretation", "questions": 30, "marks": 60, "duration": "45 minutes", "negative": "1/4 of the marks of the question", "note": ""},
+    {"paper": "General / Economy / Banking Awareness", "questions": 60, "marks": 60, "duration": "45 minutes", "negative": "1/4 of the marks of the question", "note": ""},
+    {"paper": "English Language", "questions": 40, "marks": 20, "duration": "40 minutes", "negative": "1/4 of the marks of the question", "note": ""},
+    {"paper": "Descriptive Test – Communication Skills", "questions": 3, "marks": 30, "duration": "30 minutes", "negative": "Not applicable", "note": "Typed on computer right after the objective test: E-mail (1 of 2), Situation Analysis (1 of 2), Report Writing or Précis Writing (1 of 2)"}
+   ]},
+  {"name": "Phase III – Psychometric Test, Group Exercise & Personal Interview", "nature": "Psychometric Test (mandatory, for personality profiling – results placed before the interview panel; may be held in remote proctored mode). Group Exercise 20 marks + Interview 30 marks = 50 marks, with minimum qualifying marks decided by the bank.",
+   "papers": [
+    {"paper": "Group Exercise", "marks": 20, "note": ""},
+    {"paper": "Personal Interview", "marks": 30, "note": ""}
+   ]},
+  {"name": "Final selection", "nature": "Candidates must pass Phase II and Phase III separately. Phase II (230) is normalised to 75 and Phase III (50) to 25 – final merit out of 100, category-wise. Prelims marks are not added.", "papers": []}
+ ],
+ "syllabus": [
+  {"paper": "Phase I – English Language", "units": [
+   {"title": "Reading Comprehension", "topics": ["Passages with inference, vocabulary and main-idea questions"]},
+   {"title": "Grammar and usage", "topics": ["Error spotting", "Sentence improvement", "Fill in the blanks", "Word usage"]},
+   {"title": "Verbal ability", "topics": ["Cloze test", "Para jumbles / sentence rearrangement", "Synonyms and antonyms in context"]}
+  ]},
+  {"paper": "Phase I – Quantitative Aptitude", "units": [
+   {"title": "Data Interpretation", "topics": ["Table, bar, line, pie and caselet DI"]},
+   {"title": "Calculation-based", "topics": ["Simplification and approximation", "Number series", "Quadratic equations / quantity comparison"]},
+   {"title": "Arithmetic", "topics": ["Percentage, ratio, average, ages", "Profit & loss, simple and compound interest", "Time & work, speed, time & distance, boats & streams", "Mixture & alligation, mensuration, probability, permutation & combination"]}
+  ]},
+  {"paper": "Phase I – Reasoning Ability", "units": [
+   {"title": "Puzzles and seating arrangement", "topics": ["Linear, circular, floor, box and scheduling puzzles"]},
+   {"title": "Other topics", "topics": ["Syllogism", "Inequality", "Blood relations", "Direction sense", "Order & ranking", "Coding-decoding", "Alphanumeric series"]}
+  ]},
+  {"paper": "Phase II – Reasoning & Computer Aptitude", "units": [
+   {"title": "Reasoning", "topics": ["Complex puzzles and arrangements", "Logical reasoning: statements, assumptions, arguments, courses of action, cause and effect", "Data sufficiency, input-output, coded inequality"]},
+   {"title": "Computer Aptitude", "topics": ["Computer fundamentals, hardware and software", "Operating systems, MS Office basics", "Internet, networking and cyber security basics", "Database, shortcuts and abbreviations"]}
+  ]},
+  {"paper": "Phase II – Data Analysis & Interpretation", "units": [
+   {"title": "Data Interpretation", "topics": ["Mixed and radar graphs, caselet and missing-data DI", "Data sufficiency"]},
+   {"title": "Advanced arithmetic", "topics": ["Arithmetic word problems at a higher level", "Probability, permutation & combination", "Quantity comparison"]}
+  ]},
+  {"paper": "Phase II – General / Economy / Banking Awareness", "units": [
+   {"title": "Current affairs", "topics": ["National and international news of the last 6–8 months", "Appointments, awards, summits, reports and indices"]},
+   {"title": "Banking and financial awareness", "topics": ["RBI functions, monetary policy and recent circulars", "Banking terms, NPAs, capital adequacy, digital payments", "Financial inclusion schemes and regulators (SEBI, IRDAI, PFRDA, NABARD)"]},
+   {"title": "Economy", "topics": ["Inflation, GDP, fiscal policy, Union Budget, Economic Survey", "International organisations: IMF, World Bank, WTO, ADB"]}
+  ]},
+  {"paper": "Phase II – English Language", "units": [
+   {"title": "Reading and vocabulary", "topics": ["Long RC passages", "Cloze test, fillers, word usage"]},
+   {"title": "Grammar and structure", "topics": ["Error detection and correction", "Para jumbles, paragraph completion, odd sentence"]}
+  ]},
+  {"paper": "Phase II – Descriptive Test (Communication Skills)", "units": [
+   {"title": "E-mail writing", "topics": ["Formal e-mail with clear subject, purpose and polite tone"]},
+   {"title": "Situation analysis", "topics": ["Analysing a workplace or customer situation and suggesting practical action"]},
+   {"title": "Report writing / Précis writing", "topics": ["Structured report on a given issue, or summarising a passage within the word limit"]}
+  ]},
+  {"paper": "Phase III – Group Exercise & Interview", "units": [
+   {"title": "Group Exercise", "topics": ["Team discussion/activity on a topic or case – listening, leadership and clear communication"]},
+   {"title": "Personal Interview", "topics": ["Your background, graduation subject and home state", "Banking, SBI, economy and current issues", "Situational and motivation questions"]}
+  ]}
+ ],
+ "strategy": {
+  "intro": "SBI PO is tougher than most bank exams: English has the most Prelims questions, Mains has a 60-question awareness section and a descriptive paper, and Phase III tests communication. Plan 6–8 months and prepare all three phases in parallel.",
+  "phases": [
+   {"title": "Month 1–2: Foundation", "tasks": ["Build calculation speed with tables, squares and percentage–fraction values", "Finish all arithmetic chapters and basic reasoning topics", "Read an English editorial daily and maintain a vocabulary list", "Start a daily current affairs and banking notebook"]},
+   {"title": "Month 3–4: Prelims focus", "tasks": ["Daily sectional tests with 20-minute timers", "Full Prelims mock every 2–3 days with detailed analysis", "Special practice on English (40 questions in 20 minutes)"]},
+   {"title": "Month 5–6: Mains focus", "tasks": ["Practise high-level puzzles, arguments and data sufficiency", "Prepare computer aptitude basics", "Solve caselet and missing-data DI", "Type one e-mail, one situation analysis and one précis/report every alternate day"]},
+   {"title": "Last 4–6 weeks: Mocks", "tasks": ["Alternate full Prelims and full Mains mocks", "Revise 6–8 months of banking and economy news weekly", "Work on your error notebook"]},
+   {"title": "After Mains: Phase III", "tasks": ["Practise group discussions with friends on banking and social topics", "Prepare answers about yourself, your state, SBI and current economy", "Take the psychometric test honestly – there are no 'right' answers, but you must answer all questions"]}
+  ],
+  "tips": [
+   "Prelims has no sectional cut-off – you can maximise score from your strongest section, but do not ignore any section completely.",
+   "Mains needs minimum marks in every section including the descriptive test, so prepare all of them.",
+   "General/Economy/Banking Awareness is 60 questions in 45 minutes – it is the fastest scoring section if your current affairs are strong.",
+   "English carries only 20 marks in Mains but 40 questions in Prelims; strong English decides your Prelims result.",
+   "Check your CIBIL report before applying – unpaid loan or card dues can cost you the offer letter.",
+   "In the Group Exercise, speak to add value, give others space and summarise well; quality matters more than quantity."
+  ]
+ },
+ "books": [
+  {"subject": "Quantitative Aptitude & DI", "items": [["Quantitative Aptitude for Competitive Examinations", "R.S. Aggarwal"], ["Fast Track Objective Arithmetic", "Rajesh Verma"], ["Magical Book on Quicker Maths", "M. Tyra"]]},
+  {"subject": "Reasoning", "items": [["A Modern Approach to Verbal & Non-Verbal Reasoning", "R.S. Aggarwal"], ["Analytical Reasoning", "M.K. Pandey"]]},
+  {"subject": "English & Descriptive", "items": [["Objective General English", "S.P. Bakshi"], ["High School English Grammar & Composition", "Wren & Martin"], ["Word Power Made Easy", "Norman Lewis"]]},
+  {"subject": "Banking & Economy", "items": [["Union Budget and Economic Survey (latest)", "Government of India"], ["RBI press releases and monetary policy statements", "Reserve Bank of India (rbi.org.in)"]]}
+ ],
+ "notes": [],
+ "mock_exam_keys": [],
+ "mock_topics": ["English Grammar", "English Vocabulary", "Data Interpretation", "Number Series", "Simplification", "Percentage", "Profit & Loss", "Simple Interest", "Ratio & Proportion", "Average", "Time & Work", "Speed Time Distance", "Coding-Decoding", "Blood Relation", "Direction", "Order & Ranking", "Inequality", "Banking", "Economy", "Current Affairs"],
+ "pyq_keywords": ["SBI PO"],
+ "job_search": "SBI PO",
+ "faqs": [
+  ["What is the age limit for SBI PO?", "21 to 30 years (as on 1 April for the 2026–27 cycle), with 3 years' relaxation for OBC (NCL), 5 years for SC/ST and 10–15 years for PwBD depending on category."],
+  ["How many attempts are allowed in SBI PO?", "6 for General/EWS, 9 for OBC and General/EWS (PwBD), and no limit for SC/ST. Only appearing in the Main exam counts as an attempt."],
+  ["Is there a sectional cut-off in SBI PO Prelims?", "No. SBI PO Prelims has no sectional cut-off; candidates are shortlisted on total marks, about 10 times the vacancies in each category. Mains does have section-wise minimum marks."],
+  ["What is asked in the SBI PO descriptive test?", "Three typed questions on communication skills: an e-mail, a situation analysis and either a report or a précis – each with a choice of two topics – for 30 marks in 30 minutes."],
+  ["What happens in SBI PO Phase III?", "A psychometric test (mandatory), then a Group Exercise of 20 marks and a Personal Interview of 30 marks."],
+  ["How is the final SBI PO merit list made?", "Mains (230 marks) is converted to 75 and Phase III (50 marks) to 25; the final list is made out of 100. Prelims marks are not counted."],
+  ["Can final-year students apply for SBI PO?", "Yes, provisionally – but you must produce proof of passing graduation by the date given in the advertisement if called for the interview."],
+  ["Is there a service bond for SBI PO?", "Yes. As per the 2026–27 advertisement, selected candidates sign a ₹2 lakh bond to serve the bank for at least 3 years, and are on probation for 2 years."]
+ ],
+ "sources": ["https://sbi.bank.in/web/careers/current-openings", "https://sbi.bank.in/documents/77530/57941334/23062026_SBI+_+Detailed+Advt.+PO+26-27_09+-+Hindi.pdf/0f0ff4e1-2ef6-1e3f-719f-bb95ec1a2e13", "https://sbi.bank.in/documents/77530/57941334/22072026_SBI+%28PO%29+PRE+IH+Eng+2026.pdf/5518888e-7662-47a8-e916-00b1957ca830", "https://sbi.bank.in/webfiles/uploads/files_2627/10/Important_Notice_for_Psychometric_Test.pdf"],
+ "last_checked": "2026-11-29"
+}

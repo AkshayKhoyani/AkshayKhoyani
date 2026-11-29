@@ -21,7 +21,7 @@
  "calendar": [
   ["Notification & online application", "as per the SSC calendar – usually mid-year (the 2026 notice came on 7 September 2026, with a month to apply)"],
   ["Application correction window", "usually about a week after the last date"],
-  ["Tier 1 (CBE)", "usually 2–3 months after the notice (2026 cycle: 30 November to 31 December 2026)"],
+  ["Tier 1 (CBE)", "usually 2–3 months after the notice (2026 cycle: 3 to 31 December 2026)"],
   ["Tier 1 answer key & result", "answer key soon after the exam; result usually 2–3 months later"],
   ["Tier 2 (CBE + skill/typing test)", "usually 2–4 months after the Tier 1 result"],
   ["Option form, FRTA & final result", "usually a few months after Tier 2 – watch the notices on ssc.gov.in"]
@@ -145,7 +145,7 @@
  ],
  "sources": [
   "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_chsle_2026.pdf",
-  "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_01102026.pdf",
+  "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice_23112026.pdf",
   "https://ssc.gov.in"
  ],
  "last_checked": "2026-11-29"

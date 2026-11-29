@@ -1,0 +1,109 @@
+{
+ "slug": "rrb-ntpc",
+ "name": "RRB NTPC – Non-Technical Popular Categories (Graduate and Under Graduate) Recruitment",
+ "short": "RRB NTPC",
+ "group": "Railway",
+ "order": 10,
+ "body": "Railway Recruitment Boards (RRBs), Ministry of Railways",
+ "website": "https://www.rrbcdg.gov.in",
+ "tagline": "Railway clerk, ticket and goods train manager jobs for 12th pass and graduates – free RRB NTPC guide, syllabus, strategy and mock tests.",
+ "about": [
+  "RRB NTPC (Non-Technical Popular Categories) is the recruitment run by the 21 Railway Recruitment Boards through two Centralised Employment Notifications (CENs) – one for Graduate-level posts and one for Under Graduate (12th pass) posts. The latest cycle is CEN 06/2026 (Graduate, 3,548 posts) and CEN 07/2026 (Under Graduate, 1,688 posts).",
+  "Graduate posts in CEN 06/2026 are Chief Commercial cum Ticket Supervisor (Level 6), Goods Train Manager, Junior Accounts Assistant cum Typist and Senior Clerk cum Typist (Level 5). Under Graduate posts in CEN 07/2026 are Commercial cum Ticket Clerk (Level 3), Accounts Clerk cum Typist, Junior Clerk cum Typist and Trains Clerk (Level 2). Earlier cycles also included Station Master and Traffic Assistant, which need an extra Computer Based Aptitude Test (CBAT).",
+  "Selection is through a 1st stage CBT (screening), a 2nd stage CBT, and then Document Verification and Medical Examination. In CEN 06/2026 and 07/2026 the typing skill test has been dispensed with, and no CBAT post is notified – so the 2nd stage CBT decides the merit. You apply to only one RRB, and its vacancies are what you compete for."
+ ],
+ "posts": [
+  "Chief Commercial cum Ticket Supervisor – Level 6 (₹35,400), Graduate",
+  "Goods Train Manager – Level 5 (₹29,200), Graduate",
+  "Junior Accounts Assistant cum Typist – Level 5 (₹29,200), Graduate",
+  "Senior Clerk cum Typist – Level 5 (₹29,200), Graduate",
+  "Station Master – Level 6 (in some cycles; not in CEN 06/2026)",
+  "Commercial cum Ticket Clerk – Level 3 (₹21,700), Under Graduate",
+  "Accounts Clerk cum Typist – Level 2 (₹19,900), Under Graduate",
+  "Junior Clerk cum Typist – Level 2 (₹19,900), Under Graduate",
+  "Trains Clerk – Level 2 (₹19,900), Under Graduate"
+ ],
+ "calendar": [
+  ["Indicative notice in Employment News", "usually a few weeks before applications (2026 cycle: 26.09.2026)"],
+  ["Online application – Graduate CEN", "2026 cycle: 08.10.2026 to 06.11.2026"],
+  ["Online application – Under Graduate CEN", "2026 cycle: 15.10.2026 to 13.11.2026"],
+  ["1st stage CBT", "as notified by RRBs – usually some months after applications close"],
+  ["2nd stage CBT", "usually a few months after the CBT-1 result"],
+  ["Document Verification & Medical Examination", "after the CBT-2 result"]
+ ],
+ "eligibility": {
+  "Qualification – Graduate posts": "A degree from a recognised university or its equivalent (CEN 06/2026). You must already have it on the closing date; candidates awaiting results should not apply.",
+  "Qualification – Under Graduate posts": "12th (+2 stage) or equivalent with at least 50% marks in aggregate; the 50% condition does not apply to SC/ST, PwBD, ex-servicemen and candidates with qualifications higher than 12th (CEN 07/2026).",
+  "Age limit": "Graduate posts: 18 to 33 years; Under Graduate posts: 18 to 30 years – both as on 01.01.2027 in the 2026 cycle. Upper age relaxation: OBC (NCL) 3 years, SC/ST 5 years, PwBD 10/13/15 years (UR-EWS/OBC/SC-ST), ex-servicemen and serving railway staff as per the CEN.",
+  "Medical standard": "Post-wise: A2 for Goods Train Manager, B2 for Chief Commercial cum Ticket Supervisor and Commercial cum Ticket Clerk, C2 for clerk cum typist posts, A3 for Trains Clerk. Check the vision standards in the CEN before choosing posts.",
+  "Application fee": "₹500 (₹400 refunded after appearing in CBT-1); ₹250 for SC/ST/ex-servicemen/PwBD/female/transgender/minorities/EBC (refunded after appearing in CBT-1).",
+  "One RRB only": "You can apply to only one RRB; applying to more than one leads to rejection of all applications."
+ },
+ "stages": [
+  {"name": "1st Stage CBT (CBT-1)", "nature": "Screening – common for all posts; normalised marks used to shortlist about 15 times the vacancies (community-wise, RRB-wise) for CBT-2",
+   "papers": [
+    {"paper": "CBT-1: General Awareness (40) + Mathematics (30) + General Intelligence & Reasoning (30)", "questions": 100, "marks": 100, "duration": "90 minutes (120 minutes for eligible PwBD with scribe)", "negative": "1/3 mark per wrong answer", "note": "Minimum qualifying: UR/EWS 40%, OBC-NCL 30%, SC 30%, ST 25% (2 marks relaxation for PwBD if needed)"}
+   ]},
+  {"name": "2nd Stage CBT (CBT-2)", "nature": "Merit stage – normalised marks used to shortlist candidates for Document Verification (1:1 to vacancies)",
+   "papers": [
+    {"paper": "CBT-2: General Awareness (50) + Mathematics (35) + General Intelligence & Reasoning (35)", "questions": 120, "marks": 120, "duration": "90 minutes (120 minutes for eligible PwBD with scribe)", "negative": "1/3 mark per wrong answer", "note": "Same qualifying percentages as CBT-1; section-wise numbers are indicative"}
+   ]},
+  {"name": "Typing Skill Test / CBAT (post-specific)", "nature": "In CEN 06/2026 and 07/2026 the Computer Based Typing Skill Test has been dispensed with – typing proficiency is assessed after joining. No CBAT post (Station Master/Traffic Assistant) is in these CENs. In earlier cycles, typist posts had a qualifying typing test and CBAT posts had an aptitude test with a minimum T-score of 42 in each battery – check the CEN of your cycle.", "papers": []},
+  {"name": "Document Verification & Medical Examination", "nature": "Original documents checked; medical fitness as per the post's medical standard (A2/A3/B2/C2) under the Indian Railway Medical Manual", "papers": []}
+ ],
+ "syllabus": [
+  {"paper": "CBT-1 and CBT-2 – Mathematics", "units": [
+   {"title": "Arithmetic", "topics": ["Number system, decimals, fractions, LCM and HCF", "Ratio & proportion, percentage", "Profit & loss, simple and compound interest", "Time & work, time & distance"]},
+   {"title": "Algebra, geometry and statistics", "topics": ["Elementary algebra", "Geometry and trigonometry", "Mensuration", "Elementary statistics (mean, median, mode)"]}
+  ]},
+  {"paper": "CBT-1 and CBT-2 – General Intelligence & Reasoning", "units": [
+   {"title": "Verbal and non-verbal reasoning", "topics": ["Analogies, similarities and differences", "Completion of number and alphabet series", "Coding-decoding, mathematical operations", "Relationships (blood relations), jumbling"]},
+   {"title": "Analytical reasoning", "topics": ["Syllogism, Venn diagrams", "Puzzles and seating", "Data sufficiency", "Statement–conclusion and statement–course of action", "Decision making, maps and interpretation of graphs"]}
+  ]},
+  {"paper": "CBT-1 and CBT-2 – General Awareness", "units": [
+   {"title": "Current affairs and static GK", "topics": ["Current events of national and international importance", "Games and sports", "Famous personalities, common abbreviations", "Flagship government programmes", "Important government and public sector organisations", "UN and other world organisations"]},
+   {"title": "History, culture and polity", "topics": ["History of India and the freedom struggle", "Art and culture, Indian literature, monuments and places", "Indian polity and governance – Constitution and political system"]},
+   {"title": "Geography, economy and environment", "topics": ["Physical, social and economic geography of India and the world", "Indian economy", "Flora and fauna of India", "Environmental issues concerning India and the world", "Transport systems in India"]},
+   {"title": "Science and technology", "topics": ["General science and life science up to Class 10 (CBSE)", "Scientific and technological developments including India's space and nuclear programmes", "Basics of computers and computer applications"]}
+  ]}
+ ],
+ "strategy": {
+  "intro": "RRB NTPC is a speed-and-coverage exam: 100–120 questions in 90 minutes with 1/3 negative marking. General Awareness has the most questions, so daily GK reading is as important as maths practice. Most aspirants need 4–6 months for CBT-1 and should keep preparing for CBT-2 without a break.",
+  "phases": [
+   {"title": "Month 1–2: Foundation", "tasks": ["Cover all maths chapters from the CEN list with basic questions", "Learn reasoning topics: analogy, series, coding, blood relation, syllogism, Venn diagrams", "Read NCERT Science (Class 9–10) and make one-page notes per chapter", "Start a daily current affairs habit (15–20 minutes)"]},
+   {"title": "Month 3: GK depth", "tasks": ["Study history, polity, geography and economy from one standard GK book", "Revise static GK lists: sports, awards, organisations, monuments", "Take topic-wise tests on Employment Junction after each chapter"]},
+   {"title": "Month 4–5: CBT-1 mocks", "tasks": ["Full CBT-1 mock (100 questions, 90 minutes) every 2–3 days", "Analyse errors; revise weak topics the same day", "Solve previous RRB NTPC shift papers – the question style repeats"]},
+   {"title": "After CBT-1: CBT-2 preparation", "tasks": ["Increase difficulty in maths and reasoning", "Revise the last 12 months of current affairs", "Practise 120-question mocks in 90 minutes to build speed"]}
+  ],
+  "tips": [
+   "General Awareness is 40 of 100 questions in CBT-1 and 50 of 120 in CBT-2 – the single biggest section.",
+   "Science questions come from Class 10 (CBSE) level – NCERT books are enough for most of them.",
+   "With 1/3 negative marking, attempt only when you can eliminate options; blind guessing lowers your score.",
+   "Choose your RRB carefully – you compete only for that RRB's vacancies and cannot change it later.",
+   "Choose posts that match your eyesight: Goods Train Manager needs A2 vision standard without glasses.",
+   "Previous year shift papers are the best guide – RRB repeats topics and question styles."
+  ]
+ },
+ "books": [
+  {"subject": "General Awareness", "items": [["Lucent's General Knowledge", "Lucent Publications"], ["NCERT Science (Classes 9–10)", "NCERT"]]},
+  {"subject": "Mathematics", "items": [["Quantitative Aptitude for Competitive Examinations", "R.S. Aggarwal"], ["Magical Book on Quicker Maths", "M. Tyra"]]},
+  {"subject": "Reasoning", "items": [["A Modern Approach to Verbal & Non-Verbal Reasoning", "R.S. Aggarwal"]]}
+ ],
+ "notes": [],
+ "mock_exam_keys": ["rrb-ntpc-graduate-cbt-1", "rrb-ntpc-undergraduate-cbt-1"],
+ "mock_topics": ["Ancient History", "Medieval History", "Modern History", "Art & Culture", "Constitution & Panchayati Raj", "Indian Geography", "World Geography", "Economy", "Environment", "Physics", "Chemistry", "Biology", "Static GK", "Current Affairs", "Number System", "Simplification", "Percentage", "Profit & Loss", "Simple Interest", "Ratio & Proportion", "Average", "Time & Work", "Speed Time Distance", "Algebra", "Geometry", "Mensuration", "Trigonometry", "Analogy", "Classification", "Coding-Decoding", "Blood Relation", "Direction", "Order & Ranking"],
+ "pyq_keywords": ["RRB NTPC"],
+ "job_search": "RRB NTPC",
+ "faqs": [
+  ["What is the age limit for RRB NTPC?", "In the 2026 cycle: 18–33 years for Graduate posts and 18–30 years for Under Graduate posts, as on 01.01.2027, with 3 years' relaxation for OBC (NCL), 5 years for SC/ST and more for PwBD and ex-servicemen."],
+  ["What is the qualification for RRB NTPC Under Graduate posts?", "12th (+2) pass with at least 50% marks; the 50% rule does not apply to SC/ST, PwBD, ex-servicemen and those with higher qualifications."],
+  ["Is there a typing test in RRB NTPC?", "Not in CEN 06/2026 and CEN 07/2026 – the typing skill test has been dispensed with and typing proficiency will be assessed after joining. Earlier cycles had a qualifying typing test, so always check your CEN."],
+  ["What is the negative marking in RRB NTPC?", "1/3 mark is deducted for every wrong answer in both CBT-1 and CBT-2."],
+  ["Is CBT-1 counted in the final merit?", "No. CBT-1 is a screening test; shortlisting for Document Verification is based on CBT-2 normalised marks (plus CBAT/typing only where such posts are notified)."],
+  ["What are the minimum qualifying marks in RRB NTPC?", "UR and EWS 40%, OBC (NCL) 30%, SC 30% and ST 25%, with a possible 2-mark relaxation for PwBD candidates."],
+  ["Can I apply to more than one RRB?", "No. You can apply to only one RRB through one online application; multiple applications are rejected."],
+  ["Are Employment Junction RRB NTPC mock tests free?", "Yes – full CBT-1 mocks for both Graduate and Under Graduate levels and all topic-wise tests are free."]
+ ],
+ "sources": ["https://rrb.indianrailways.gov.in", "https://www.rrbcdg.gov.in", "https://www.rrbapply.gov.in"],
+ "last_checked": "2026-11-29"
+}
