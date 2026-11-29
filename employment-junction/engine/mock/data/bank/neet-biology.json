@@ -1,0 +1,3369 @@
+[
+ {
+  "q": "Which of the following is the lowest category in the taxonomic hierarchy?",
+  "o": [
+   "Genus",
+   "Species",
+   "Family",
+   "Order"
+  ],
+  "a": 1,
+  "e": "Species is the basic and lowest taxonomic category; genus, family and order are progressively higher categories.",
+  "topic": "Biology – Diversity of Living World",
+  "level": "easy"
+ },
+ {
+  "q": "The system of binomial nomenclature was provided by:",
+  "o": [
+   "R.H. Whittaker",
+   "Aristotle",
+   "Ernst Mayr",
+   "Carolus Linnaeus"
+  ],
+  "a": 3,
+  "e": "Carolus Linnaeus introduced binomial nomenclature, in which every organism has a generic name and a specific epithet.",
+  "topic": "Biology – Diversity of Living World",
+  "level": "easy"
+ },
+ {
+  "q": "In the scientific name Mangifera indica, the word 'indica' denotes the:",
+  "o": [
+   "Genus",
+   "Family",
+   "Specific epithet",
+   "Order"
+  ],
+  "a": 2,
+  "e": "In binomial nomenclature the first word is the genus (Mangifera) and the second word is the specific epithet (indica).",
+  "topic": "Biology – Diversity of Living World",
+  "level": "easy"
+ },
+ {
+  "q": "The five kingdom classification was proposed by:",
+  "o": [
+   "R.H. Whittaker",
+   "Carolus Linnaeus",
+   "Aristotle",
+   "Ernst Haeckel"
+  ],
+  "a": 0,
+  "e": "R.H. Whittaker (1969) proposed the five kingdoms Monera, Protista, Fungi, Plantae and Animalia.",
+  "topic": "Biology – Diversity of Living World",
+  "level": "easy"
+ },
+ {
+  "q": "Which of the following statements about archaebacteria is correct?",
+  "o": [
+   "They are photosynthetic autotrophs containing chlorophyll a like green plants",
+   "Their cell wall is made of cellulose",
+   "They live in extreme habitats, and methanogens among them occur in the guts of ruminant animals",
+   "They possess a well-defined nucleus bounded by a nuclear membrane"
+  ],
+  "a": 2,
+  "e": "Archaebacteria (halophiles, thermoacidophiles, methanogens) live in harsh habitats; methanogens in the rumen of cattle produce methane. They are prokaryotes with a distinctive cell wall structure.",
+  "topic": "Biology – Diversity of Living World",
+  "level": "medium"
+ },
+ {
+  "q": "Heterocysts present in cyanobacteria such as Nostoc and Anabaena are specialised for:",
+  "o": [
+   "Nitrogen fixation",
+   "Asexual reproduction",
+   "Food storage",
+   "Gaseous exchange"
+  ],
+  "a": 0,
+  "e": "Some filamentous cyanobacteria have specialised cells called heterocysts that fix atmospheric nitrogen.",
+  "topic": "Biology – Diversity of Living World",
+  "level": "medium"
+ },
+ {
+  "q": "Organisms that completely lack a cell wall and are the smallest living cells known are:",
+  "o": [
+   "Chlamydomonas",
+   "Euglena",
+   "Mycoplasma",
+   "Nostoc"
+  ],
+  "a": 2,
+  "e": "Mycoplasma lack a cell wall, are the smallest known living cells and can survive without oxygen.",
+  "topic": "Biology – Diversity of Living World",
+  "level": "easy"
+ },
+ {
+  "q": "The cell walls of diatoms are embedded with ______, which makes them indestructible and forms 'diatomaceous earth'.",
+  "o": [
+   "Calcium carbonate",
+   "Cellulose only",
+   "Chitin",
+   "Silica"
+  ],
+  "a": 3,
+  "e": "Diatom walls form two overlapping shells embedded with silica; their accumulated walls form diatomaceous earth.",
+  "topic": "Biology – Diversity of Living World",
+  "level": "medium"
+ },
+ {
+  "q": "Euglenoids lack a cell wall; instead they have a protein-rich layer called:",
+  "o": [
+   "Frustule",
+   "Pellicle",
+   "Glycocalyx",
+   "Mesosome"
+  ],
+  "a": 1,
+  "e": "Euglenoids have a protein-rich pellicle that makes their body flexible.",
+  "topic": "Biology – Diversity of Living World",
+  "level": "medium"
+ },
+ {
+  "q": "Match the classes of fungi with their examples: a. Phycomycetes  b. Ascomycetes  c. Basidiomycetes  d. Deuteromycetes; i. Puccinia  ii. Alternaria  iii. Albugo  iv. Claviceps – choose the correct pairs:",
+  "o": [
+   "a-iii, b-iv, c-ii, d-i",
+   "a-i, b-ii, c-iii, d-iv",
+   "a-iii, b-iv, c-i, d-ii",
+   "a-iv, b-iii, c-i, d-ii"
+  ],
+  "a": 2,
+  "e": "Albugo is a phycomycete, Claviceps an ascomycete (sac fungus), Puccinia a basidiomycete (rust) and Alternaria a deuteromycete (imperfect fungus).",
+  "topic": "Biology – Diversity of Living World",
+  "level": "medium"
+ },
+ {
+  "q": "Which of the following statements about viroids is correct?",
+  "o": [
+   "They were discovered by D.J. Ivanowsky",
+   "They are free RNA molecules that lack a protein coat",
+   "They are infectious proteins that cause mad cow disease",
+   "They contain DNA enclosed in a protein coat"
+  ],
+  "a": 1,
+  "e": "T.O. Diener (1971) discovered viroids, which cause potato spindle tuber disease; they consist of free RNA without a protein coat and have low molecular weight.",
+  "topic": "Biology – Diversity of Living World",
+  "level": "medium"
+ },
+ {
+  "q": "Lichens are symbiotic associations between:",
+  "o": [
+   "Algae and bacteria",
+   "Algae and fungi",
+   "Bacteria and fungi",
+   "Fungi and roots of higher plants"
+  ],
+  "a": 1,
+  "e": "In lichens the algal partner (phycobiont) prepares food and the fungal partner (mycobiont) provides shelter and absorbs mineral nutrients and water.",
+  "topic": "Biology – Diversity of Living World",
+  "level": "easy"
+ },
+ {
+  "q": "In bryophytes, the main plant body is:",
+  "o": [
+   "Diploid and is the sporophyte",
+   "Haploid and is the sporophyte",
+   "Haploid and is the gametophyte",
+   "Diploid and is the gametophyte"
+  ],
+  "a": 2,
+  "e": "The plant body of bryophytes is the haploid gametophyte; the sporophyte is not free-living and is attached to the gametophyte.",
+  "topic": "Biology – Diversity of Living World",
+  "level": "medium"
+ },
+ {
+  "q": "Agar, used to grow microbes and in jellies, is obtained from:",
+  "o": [
+   "Chlorella and Spirulina",
+   "Gelidium and Gracilaria",
+   "Laminaria and Sargassum",
+   "Spirogyra and Ulothrix"
+  ],
+  "a": 1,
+  "e": "Agar is obtained from the red algae Gelidium and Gracilaria; algin and carrageen come from brown and red algae respectively.",
+  "topic": "Biology – Diversity of Living World",
+  "level": "medium"
+ },
+ {
+  "q": "The first terrestrial plants to possess vascular tissues (xylem and phloem) are the:",
+  "o": [
+   "Gymnosperms",
+   "Bryophytes",
+   "Algae",
+   "Pteridophytes"
+  ],
+  "a": 3,
+  "e": "Pteridophytes are the first terrestrial plants with vascular tissues xylem and phloem.",
+  "topic": "Biology – Diversity of Living World",
+  "level": "easy"
+ },
+ {
+  "q": "Which of the following statements about gymnosperms is correct?",
+  "o": [
+   "Pinus roots lack any fungal association",
+   "The male and female gametophytes of gymnosperms are free-living",
+   "The ovules of gymnosperms are enclosed in an ovary wall",
+   "Coralloid roots of Cycas are associated with nitrogen-fixing cyanobacteria"
+  ],
+  "a": 3,
+  "e": "In gymnosperms ovules are naked and the gametophytes are not free-living; Pinus roots have fungal association (mycorrhiza) and Cycas coralloid roots harbour N₂-fixing cyanobacteria.",
+  "topic": "Biology – Diversity of Living World",
+  "level": "medium"
+ },
+ {
+  "q": "Match the algal class with its stored food: a. Chlorophyceae  b. Phaeophyceae  c. Rhodophyceae; i. Floridean starch  ii. Starch  iii. Mannitol or laminarin – choose the correct pairs:",
+  "o": [
+   "a-ii, b-iii, c-i",
+   "a-i, b-iii, c-ii",
+   "a-ii, b-i, c-iii",
+   "a-iii, b-ii, c-i"
+  ],
+  "a": 0,
+  "e": "Green algae store starch, brown algae store mannitol or laminarin, and red algae store floridean starch, which is similar to amylopectin and glycogen.",
+  "topic": "Biology – Diversity of Living World",
+  "level": "hard"
+ },
+ {
+  "q": "Comb plates that help in locomotion are characteristic of phylum:",
+  "o": [
+   "Ctenophora",
+   "Coelenterata",
+   "Porifera",
+   "Echinodermata"
+  ],
+  "a": 0,
+  "e": "Ctenophores (sea walnuts or comb jellies, e.g., Pleurobrachia) have eight external rows of ciliated comb plates for locomotion.",
+  "topic": "Biology – Diversity of Living World",
+  "level": "easy"
+ },
+ {
+  "q": "Flame cells, which help in osmoregulation and excretion, are found in:",
+  "o": [
+   "Platyhelminthes",
+   "Annelida",
+   "Aschelminthes",
+   "Arthropoda"
+  ],
+  "a": 0,
+  "e": "Specialised flame cells in flatworms (e.g., Taenia, Fasciola) help in osmoregulation and excretion.",
+  "topic": "Biology – Diversity of Living World",
+  "level": "easy"
+ },
+ {
+  "q": "Animals in which the body cavity is not lined by mesoderm, but mesoderm is present as scattered pouches between ectoderm and endoderm, belong to:",
+  "o": [
+   "Platyhelminthes",
+   "Mollusca",
+   "Annelida",
+   "Aschelminthes"
+  ],
+  "a": 3,
+  "e": "Such a body cavity is a pseudocoelom; roundworms (Aschelminthes) are pseudocoelomates.",
+  "topic": "Biology – Diversity of Living World",
+  "level": "medium"
+ },
+ {
+  "q": "The water vascular system, which helps in locomotion, capture of food and respiration, is characteristic of:",
+  "o": [
+   "Hemichordata",
+   "Mollusca",
+   "Porifera",
+   "Echinodermata"
+  ],
+  "a": 3,
+  "e": "The water vascular system is a distinctive feature of echinoderms such as starfish and sea urchins.",
+  "topic": "Biology – Diversity of Living World",
+  "level": "easy"
+ },
+ {
+  "q": "Which of the following statements about vertebrate classes is correct?",
+  "o": [
+   "Aves possess teeth in their jaws",
+   "In Chondrichthyes the notochord is persistent throughout life",
+   "Osteichthyes have placoid scales on the skin",
+   "Chondrichthyes possess an air bladder that regulates buoyancy"
+  ],
+  "a": 1,
+  "e": "Cartilaginous fishes have a persistent notochord, placoid scales and no air bladder; bony fishes have cycloid or ctenoid scales; birds have toothless beaks.",
+  "topic": "Biology – Diversity of Living World",
+  "level": "medium"
+ },
+ {
+  "q": "The leech Hirudinaria belongs to phylum:",
+  "o": [
+   "Annelida",
+   "Aschelminthes",
+   "Platyhelminthes",
+   "Mollusca"
+  ],
+  "a": 0,
+  "e": "Annelids such as Nereis, Pheretima (earthworm) and Hirudinaria (blood-sucking leech) are metamerically segmented coelomates.",
+  "topic": "Biology – Diversity of Living World",
+  "level": "easy"
+ },
+ {
+  "q": "The file-like rasping organ for feeding, called radula, is characteristic of:",
+  "o": [
+   "Mollusca",
+   "Arthropoda",
+   "Echinodermata",
+   "Annelida"
+  ],
+  "a": 0,
+  "e": "The mouth of molluscs contains a radula, a file-like rasping organ for feeding.",
+  "topic": "Biology – Diversity of Living World",
+  "level": "medium"
+ },
+ {
+  "q": "Which of the following pairs of organism and phylum is INCORRECTLY matched?",
+  "o": [
+   "Ancylostoma – Aschelminthes",
+   "Pleurobrachia – Ctenophora",
+   "Physalia – Coelenterata",
+   "Sycon – Coelenterata"
+  ],
+  "a": 3,
+  "e": "Sycon (Scypha) is a sponge belonging to Porifera; Physalia (Portuguese man-of-war) is a coelenterate, Pleurobrachia a ctenophore and Ancylostoma (hookworm) an aschelminth.",
+  "topic": "Biology – Diversity of Living World",
+  "level": "hard"
+ },
+ {
+  "q": "The hanging structures that support a banyan tree are:",
+  "o": [
+   "Pneumatophores",
+   "Stilt roots",
+   "Prop roots",
+   "Tap roots"
+  ],
+  "a": 2,
+  "e": "In the banyan tree, adventitious roots grow down from branches as prop roots that support the tree; stilt roots occur in maize and sugarcane.",
+  "topic": "Biology – Structural Organisation",
+  "level": "easy"
+ },
+ {
+  "q": "In plants such as Rhizophora growing in swampy areas, roots that come out of the ground and grow vertically upwards help in:",
+  "o": [
+   "Mechanical support",
+   "Vegetative propagation",
+   "Storage of food",
+   "Getting oxygen for respiration"
+  ],
+  "a": 3,
+  "e": "These are pneumatophores, which help mangrove roots obtain oxygen for respiration.",
+  "topic": "Biology – Structural Organisation",
+  "level": "medium"
+ },
+ {
+  "q": "Whorled phyllotaxy, where more than two leaves arise at a node, is seen in:",
+  "o": [
+   "Mustard",
+   "China rose",
+   "Guava",
+   "Alstonia"
+  ],
+  "a": 3,
+  "e": "Alstonia shows whorled phyllotaxy; China rose and mustard show alternate, and guava and Calotropis show opposite phyllotaxy.",
+  "topic": "Biology – Structural Organisation",
+  "level": "medium"
+ },
+ {
+  "q": "Match the type of placentation with the example: a. Axile  b. Parietal  c. Free central  d. Basal; i. Dianthus  ii. Marigold  iii. Lemon  iv. Argemone – choose the correct pairs:",
+  "o": [
+   "a-iv, b-iii, c-i, d-ii",
+   "a-i, b-ii, c-iii, d-iv",
+   "a-iii, b-iv, c-ii, d-i",
+   "a-iii, b-iv, c-i, d-ii"
+  ],
+  "a": 3,
+  "e": "Axile placentation occurs in China rose, tomato and lemon; parietal in mustard and Argemone; free central in Dianthus and Primrose; basal in sunflower and marigold.",
+  "topic": "Biology – Structural Organisation",
+  "level": "medium"
+ },
+ {
+  "q": "Vexillary (papilionaceous) aestivation is characteristic of the flowers of:",
+  "o": [
+   "China rose",
+   "Cassia",
+   "Calotropis",
+   "Pea"
+  ],
+  "a": 3,
+  "e": "In pea and bean the large standard petal overlaps two wings, which overlap two keel petals (vexillary). China rose shows twisted, Calotropis valvate and Cassia imbricate aestivation.",
+  "topic": "Biology – Structural Organisation",
+  "level": "medium"
+ },
+ {
+  "q": "In flowers of the family Fabaceae, the androecium is usually:",
+  "o": [
+   "Six stamens, tetradynamous",
+   "Five stamens, epipetalous",
+   "Ten stamens, diadelphous (9 + 1)",
+   "Six stamens in two whorls, epitepalous"
+  ],
+  "a": 2,
+  "e": "Fabaceae flowers have ten diadelphous stamens with the ovary superior, monocarpellary and unilocular.",
+  "topic": "Biology – Structural Organisation",
+  "level": "medium"
+ },
+ {
+  "q": "Which of the following plants belongs to the family Solanaceae?",
+  "o": [
+   "Sesbania",
+   "Asparagus",
+   "Petunia",
+   "Mustard"
+  ],
+  "a": 2,
+  "e": "Petunia (ornamental) belongs to Solanaceae along with potato, tomato and brinjal; Sesbania is Fabaceae, Asparagus Liliaceae and mustard Brassicaceae.",
+  "topic": "Biology – Structural Organisation",
+  "level": "medium"
+ },
+ {
+  "q": "In mango, which is a drupe, the edible part of the fruit is the:",
+  "o": [
+   "Endosperm",
+   "Fleshy mesocarp",
+   "Stony endocarp",
+   "Fibrous mesocarp"
+  ],
+  "a": 1,
+  "e": "In mango the pericarp has a thin epicarp, a fleshy edible mesocarp and a stony hard endocarp; in coconut the mesocarp is fibrous.",
+  "topic": "Biology – Structural Organisation",
+  "level": "medium"
+ },
+ {
+  "q": "When stamens are attached to the petals, as in brinjal, they are called:",
+  "o": [
+   "Epipetalous",
+   "Monoadelphous",
+   "Polyadelphous",
+   "Epiphyllous"
+  ],
+  "a": 0,
+  "e": "Stamens attached to petals are epipetalous (brinjal); those attached to perianth are epiphyllous (lily).",
+  "topic": "Biology – Structural Organisation",
+  "level": "easy"
+ },
+ {
+  "q": "The Casparian strips present on the radial and inner tangential walls of the endodermis of roots are made of:",
+  "o": [
+   "Lignin",
+   "Suberin",
+   "Cutin",
+   "Pectin"
+  ],
+  "a": 1,
+  "e": "Endodermal cells have a deposit of water-impermeable, waxy suberin in the form of Casparian strips.",
+  "topic": "Biology – Structural Organisation",
+  "level": "medium"
+ },
+ {
+  "q": "Which of the following statements about the monocot stem is correct?",
+  "o": [
+   "Vascular bundles are conjoint, closed and scattered, each surrounded by a sclerenchymatous bundle sheath",
+   "The hypodermis is collenchymatous, as in the dicot stem",
+   "Phloem parenchyma is abundant in the vascular bundles",
+   "Vascular bundles are arranged in a ring and are open"
+  ],
+  "a": 0,
+  "e": "In a monocot stem the numerous scattered bundles are conjoint and closed with a sclerenchymatous sheath; the hypodermis is sclerenchymatous, phloem parenchyma is absent and there is a large parenchymatous ground tissue.",
+  "topic": "Biology – Structural Organisation",
+  "level": "hard"
+ },
+ {
+  "q": "The polyarch condition (usually more than six xylem bundles) is characteristic of the:",
+  "o": [
+   "Dicot stem",
+   "Monocot root",
+   "Monocot stem",
+   "Dicot root"
+  ],
+  "a": 1,
+  "e": "Dicot roots usually have two to four xylem bundles, whereas monocot roots have more than six (polyarch).",
+  "topic": "Biology – Structural Organisation",
+  "level": "medium"
+ },
+ {
+  "q": "Bulliform cells present on the adaxial epidermis of grass leaves help in:",
+  "o": [
+   "Secretion of salts",
+   "Exchange of gases",
+   "Photosynthesis",
+   "Rolling of leaves to minimise water loss"
+  ],
+  "a": 3,
+  "e": "When bulliform cells lose turgor under water stress, the leaves curl inwards, reducing water loss.",
+  "topic": "Biology – Structural Organisation",
+  "level": "medium"
+ },
+ {
+  "q": "In the dicot stem, the interfascicular cambium develops from:",
+  "o": [
+   "Cells of the endodermis",
+   "Cells of the pericycle",
+   "Cells of the medullary rays",
+   "Cells of the pith"
+  ],
+  "a": 2,
+  "e": "The cells of the medullary rays adjoining the intrafascicular cambium become meristematic to form the interfascicular cambium, completing a cambial ring.",
+  "topic": "Biology – Structural Organisation",
+  "level": "medium"
+ },
+ {
+  "q": "Which of the following statements about heartwood is correct?",
+  "o": [
+   "It is dark coloured, does not conduct water and is rich in tannins, resins and other organic compounds",
+   "It is the peripheral, light-coloured secondary xylem that conducts water",
+   "It is the secondary phloem of old stems",
+   "It is formed from the cork cambium"
+  ],
+  "a": 0,
+  "e": "Heartwood is the central, dark, non-conducting secondary xylem with deposited organic compounds; sapwood is the peripheral, lighter, conducting part.",
+  "topic": "Biology – Structural Organisation",
+  "level": "medium"
+ },
+ {
+  "q": "Lens-shaped openings in the bark of woody trees that permit exchange of gases are:",
+  "o": [
+   "Stomata",
+   "Pits",
+   "Hydathodes",
+   "Lenticels"
+  ],
+  "a": 3,
+  "e": "Lenticels formed by the phellogen in place of cork cells allow gaseous exchange between the outer atmosphere and the internal tissue.",
+  "topic": "Biology – Structural Organisation",
+  "level": "easy"
+ },
+ {
+  "q": "Which of the following is a lateral meristem?",
+  "o": [
+   "Cork cambium",
+   "Intercalary meristem",
+   "Root apical meristem",
+   "Shoot apical meristem"
+  ],
+  "a": 0,
+  "e": "Lateral meristems such as fascicular cambium, interfascicular cambium and cork cambium are responsible for secondary growth.",
+  "topic": "Biology – Structural Organisation",
+  "level": "easy"
+ },
+ {
+  "q": "Cuboidal epithelium with microvilli (brush border) on the free surface is found in the:",
+  "o": [
+   "Proximal convoluted tubule of the nephron",
+   "Inner lining of the trachea",
+   "Air sacs of the lungs",
+   "Walls of blood vessels"
+  ],
+  "a": 0,
+  "e": "Simple cuboidal epithelium occurs in ducts of glands and tubular parts of nephrons; in the PCT it bears microvilli. Blood vessels and air sacs have squamous epithelium.",
+  "topic": "Biology – Structural Organisation",
+  "level": "medium"
+ },
+ {
+  "q": "Match the cell junction with its function: a. Tight junction  b. Adhering junction  c. Gap junction; i. Cementing neighbouring cells together  ii. Rapid transfer of ions and molecules between cells  iii. Stopping substances from leaking across a tissue – choose the correct pairs:",
+  "o": [
+   "a-ii, b-i, c-iii",
+   "a-iii, b-ii, c-i",
+   "a-iii, b-i, c-ii",
+   "a-i, b-iii, c-ii"
+  ],
+  "a": 2,
+  "e": "Tight junctions prevent leakage, adhering junctions cement cells together and gap junctions connect the cytoplasm of adjoining cells for rapid transfer.",
+  "topic": "Biology – Structural Organisation",
+  "level": "medium"
+ },
+ {
+  "q": "Tendons and ligaments are examples of:",
+  "o": [
+   "Dense irregular connective tissue",
+   "Adipose tissue",
+   "Dense regular connective tissue",
+   "Loose areolar connective tissue"
+  ],
+  "a": 2,
+  "e": "In dense regular tissue, collagen fibres lie in parallel rows between fibroblasts, as in tendons (muscle to bone) and ligaments (bone to bone).",
+  "topic": "Biology – Structural Organisation",
+  "level": "medium"
+ },
+ {
+  "q": "Which of the following statements about cardiac muscle tissue is correct?",
+  "o": [
+   "It is striated and involuntary, and its cells are joined by intercalated discs",
+   "It lacks cell junctions between fibres",
+   "Its fibres are unbranched and multinucleated like skeletal muscle",
+   "It is non-striated and voluntary"
+  ],
+  "a": 0,
+  "e": "Cardiac muscle is striated, branched and involuntary; intercalated discs (fusion of plasma membranes with communication junctions) allow the cells to contract as a unit.",
+  "topic": "Biology – Structural Organisation",
+  "level": "medium"
+ },
+ {
+  "q": "Neuroglial cells, which protect and support neurons, make up:",
+  "o": [
+   "More than one-half the volume of neural tissue in the body",
+   "About one-tenth of the volume of neural tissue",
+   "Only the myelin sheath of peripheral nerves",
+   "The grey matter exclusively"
+  ],
+  "a": 0,
+  "e": "NCERT states that neuroglial cells make up more than one-half the volume of neural tissue in our body.",
+  "topic": "Biology – Structural Organisation",
+  "level": "hard"
+ },
+ {
+  "q": "In the cockroach, the Malpighian tubules are located:",
+  "o": [
+   "At the junction of the midgut and hindgut",
+   "At the anterior end of the hindgut near the rectum only",
+   "At the junction of the foregut and midgut",
+   "Around the crop"
+  ],
+  "a": 0,
+  "e": "About 100–150 yellow, filamentous Malpighian tubules lie at the junction of midgut and hindgut and help remove excretory products from the haemolymph.",
+  "topic": "Biology – Structural Organisation",
+  "level": "hard"
+ },
+ {
+  "q": "In which of the following is the flower epigynous, with the ovary inferior?",
+  "o": [
+   "Guava",
+   "Mustard",
+   "China rose",
+   "Plum"
+  ],
+  "a": 0,
+  "e": "Guava, cucumber and ray florets of sunflower are epigynous; mustard and China rose are hypogynous; plum, rose and peach are perigynous.",
+  "topic": "Biology – Structural Organisation",
+  "level": "medium"
+ },
+ {
+  "q": "The statement 'Omnis cellula-e cellula' (all cells arise from pre-existing cells) was given by:",
+  "o": [
+   "Theodor Schwann",
+   "Rudolf Virchow",
+   "Robert Brown",
+   "Matthias Schleiden"
+  ],
+  "a": 1,
+  "e": "Rudolf Virchow (1855) explained that cells divide and new cells form from pre-existing cells, modifying the cell theory of Schleiden and Schwann.",
+  "topic": "Biology – Cell Biology",
+  "level": "easy"
+ },
+ {
+  "q": "The fluid mosaic model of the plasma membrane was proposed by:",
+  "o": [
+   "Singer and Nicolson",
+   "Schleiden and Schwann",
+   "Hershey and Chase",
+   "Watson and Crick"
+  ],
+  "a": 0,
+  "e": "Singer and Nicolson (1972) proposed the fluid mosaic model, in which the quasi-fluid lipid bilayer allows lateral movement of proteins.",
+  "topic": "Biology – Cell Biology",
+  "level": "easy"
+ },
+ {
+  "q": "Prokaryotic ribosomes are of the type:",
+  "o": [
+   "70S, made of 50S and 30S subunits",
+   "80S, made of 50S and 30S subunits",
+   "70S, made of 60S and 40S subunits",
+   "80S, made of 60S and 40S subunits"
+  ],
+  "a": 0,
+  "e": "In prokaryotes ribosomes are 70S with 50S and 30S subunits; eukaryotic cytoplasmic ribosomes are 80S (60S + 40S). S is the sedimentation coefficient (Svedberg unit).",
+  "topic": "Biology – Cell Biology",
+  "level": "medium"
+ },
+ {
+  "q": "Mesosomes in bacterial cells are:",
+  "o": [
+   "Membrane-bound organelles for photosynthesis",
+   "Infoldings of the plasma membrane that help in cell wall formation, DNA replication and respiration",
+   "Small circular extra-chromosomal DNA",
+   "Reserve food granules in the cytoplasm"
+  ],
+  "a": 1,
+  "e": "Mesosomes are extensions of the plasma membrane (vesicles, tubules, lamellae) that help in wall formation, DNA replication and distribution to daughter cells, respiration and secretion.",
+  "topic": "Biology – Cell Biology",
+  "level": "medium"
+ },
+ {
+  "q": "Which of the following statements about the Golgi apparatus is correct?",
+  "o": [
+   "It is the site of protein synthesis",
+   "It is the important site of formation of glycoproteins and glycolipids",
+   "Its cis face is the maturing face and trans face is the forming face",
+   "It is absent in animal cells"
+  ],
+  "a": 1,
+  "e": "The cis (forming) face receives materials from the ER and the trans (maturing) face releases them; the Golgi packages materials and forms glycoproteins and glycolipids.",
+  "topic": "Biology – Cell Biology",
+  "level": "medium"
+ },
+ {
+  "q": "The hydrolytic enzymes of lysosomes are optimally active at:",
+  "o": [
+   "Any pH equally",
+   "Neutral pH",
+   "Alkaline pH",
+   "Acidic pH"
+  ],
+  "a": 3,
+  "e": "Lysosomes contain lipases, proteases and carbohydrases that are optimally active at acidic pH.",
+  "topic": "Biology – Cell Biology",
+  "level": "medium"
+ },
+ {
+  "q": "In animal cells, lipid-like steroidal hormones are synthesised in the:",
+  "o": [
+   "Lysosomes",
+   "Rough endoplasmic reticulum",
+   "Golgi apparatus",
+   "Smooth endoplasmic reticulum"
+  ],
+  "a": 3,
+  "e": "The SER is the major site of lipid synthesis; in animal cells lipid-like steroidal hormones are made in the SER.",
+  "topic": "Biology – Cell Biology",
+  "level": "easy"
+ },
+ {
+  "q": "Match the chromosome type with the position of its centromere: a. Metacentric  b. Sub-metacentric  c. Acrocentric  d. Telocentric; i. Terminal  ii. Close to its end, forming one extremely short and one very long arm  iii. Middle, forming two equal arms  iv. Slightly away from the middle, forming one shorter and one longer arm – choose the correct pairs:",
+  "o": [
+   "a-iii, b-iv, c-ii, d-i",
+   "a-iii, b-ii, c-iv, d-i",
+   "a-iv, b-iii, c-ii, d-i",
+   "a-iii, b-iv, c-i, d-ii"
+  ],
+  "a": 0,
+  "e": "Centromere in the middle = metacentric; slightly away = sub-metacentric; close to the end = acrocentric; terminal = telocentric.",
+  "topic": "Biology – Cell Biology",
+  "level": "medium"
+ },
+ {
+  "q": "According to NCERT, the membrane of human erythrocytes has approximately:",
+  "o": [
+   "25% protein and 75% lipids",
+   "52% protein and 40% lipids",
+   "40% protein and 52% lipids",
+   "70% protein and 20% lipids"
+  ],
+  "a": 1,
+  "e": "Biochemical studies showed that the erythrocyte membrane has approximately 52 per cent protein and 40 per cent lipids.",
+  "topic": "Biology – Cell Biology",
+  "level": "hard"
+ },
+ {
+  "q": "The axoneme of eukaryotic cilia and flagella has a microtubule arrangement of:",
+  "o": [
+   "9 + 2",
+   "9 + 0",
+   "9 + 3",
+   "8 + 2"
+  ],
+  "a": 0,
+  "e": "The axoneme has nine doublets of peripheral microtubules and a pair of centrally located microtubules (9 + 2 array).",
+  "topic": "Biology – Cell Biology",
+  "level": "easy"
+ },
+ {
+  "q": "Lipids have molecular weights below 800 Da, yet they appear in the acid-insoluble (macromolecular) fraction of a tissue homogenate because:",
+  "o": [
+   "They are arranged into structures such as cell membranes that form insoluble vesicles on grinding",
+   "They are covalently bonded to proteins in all cells",
+   "They are precipitated by the acid as salts",
+   "They are polymers of fatty acids with very high molecular weight"
+  ],
+  "a": 0,
+  "e": "Lipids are not strictly macromolecules; when the tissue is ground, membranes break into vesicles that are not water-soluble, so lipids appear in the acid-insoluble pool.",
+  "topic": "Biology – Cell Biology",
+  "level": "hard"
+ },
+ {
+  "q": "The most abundant protein in the animal world and the most abundant protein in the whole biosphere are, respectively:",
+  "o": [
+   "Collagen and haemoglobin",
+   "Collagen and RuBisCO",
+   "Haemoglobin and RuBisCO",
+   "RuBisCO and collagen"
+  ],
+  "a": 1,
+  "e": "Collagen is the most abundant animal protein, while ribulose bisphosphate carboxylase-oxygenase (RuBisCO) is the most abundant protein in the biosphere.",
+  "topic": "Biology – Cell Biology",
+  "level": "medium"
+ },
+ {
+  "q": "A peptide bond is formed between:",
+  "o": [
+   "The carboxyl groups of two amino acids",
+   "The amino groups of two amino acids",
+   "The carboxyl group of one amino acid and the amino group of the next, with loss of water",
+   "The R groups of two amino acids"
+  ],
+  "a": 2,
+  "e": "Amino acids are linked by a peptide bond formed when the –COOH of one amino acid reacts with the –NH₂ of the next, releasing a water molecule (dehydration).",
+  "topic": "Biology – Cell Biology",
+  "level": "easy"
+ },
+ {
+  "q": "Malonate inhibits the enzyme succinic dehydrogenase because:",
+  "o": [
+   "It denatures the enzyme by breaking peptide bonds",
+   "It closely resembles the substrate succinate and competes for the active site",
+   "It binds the enzyme permanently at an allosteric site",
+   "It removes the co-factor from the enzyme"
+  ],
+  "a": 1,
+  "e": "Malonate is a competitive inhibitor; its structure resembles succinate, so it competes with the substrate for the substrate-binding site.",
+  "topic": "Biology – Cell Biology",
+  "level": "medium"
+ },
+ {
+  "q": "Match the enzyme class with the reaction it catalyses: a. Transferases  b. Hydrolases  c. Lyases  d. Ligases; i. Linking together of two compounds  ii. Removal of groups forming double bonds (non-hydrolytic)  iii. Hydrolysis of ester, ether, peptide and other bonds  iv. Transfer of a group other than hydrogen between substrates – choose the correct pairs:",
+  "o": [
+   "a-iii, b-iv, c-ii, d-i",
+   "a-ii, b-iii, c-iv, d-i",
+   "a-iv, b-iii, c-i, d-ii",
+   "a-iv, b-iii, c-ii, d-i"
+  ],
+  "a": 3,
+  "e": "Transferases transfer groups, hydrolases hydrolyse bonds, lyases remove groups forming double bonds without hydrolysis, and ligases join two compounds (e.g., C–O, C–S, C–N bonds).",
+  "topic": "Biology – Cell Biology",
+  "level": "medium"
+ },
+ {
+  "q": "The coenzymes NAD and NADP contain the vitamin:",
+  "o": [
+   "Riboflavin",
+   "Vitamin C",
+   "Niacin",
+   "Thiamine"
+  ],
+  "a": 2,
+  "e": "Coenzymes nicotinamide adenine dinucleotide (NAD) and NADP contain the vitamin niacin.",
+  "topic": "Biology – Cell Biology",
+  "level": "medium"
+ },
+ {
+  "q": "In a human cell in culture that divides once in about 24 hours, the M phase lasts for only about:",
+  "o": [
+   "12 hours",
+   "6 hours",
+   "1 hour",
+   "11 hours"
+  ],
+  "a": 2,
+  "e": "Of the ~24 h cell cycle of human cells in culture, the actual cell division (M phase) lasts only about an hour; interphase takes more than 95% of the time.",
+  "topic": "Biology – Cell Biology",
+  "level": "medium"
+ },
+ {
+  "q": "Which of the following statements about the S phase of the cell cycle is correct?",
+  "o": [
+   "Both DNA content and chromosome number double",
+   "Chromosome number doubles but DNA content remains the same",
+   "DNA content doubles from 2C to 4C, but chromosome number remains the same",
+   "The cell stops all metabolic activity"
+  ],
+  "a": 2,
+  "e": "During S phase DNA replicates; if initial DNA is 2C it becomes 4C, but the number of chromosomes does not change (2n remains 2n).",
+  "topic": "Biology – Cell Biology",
+  "level": "medium"
+ },
+ {
+  "q": "The correct sequence of the substages of prophase I of meiosis is:",
+  "o": [
+   "Leptotene → Pachytene → Zygotene → Diakinesis → Diplotene",
+   "Zygotene → Leptotene → Pachytene → Diplotene → Diakinesis",
+   "Leptotene → Zygotene → Pachytene → Diplotene → Diakinesis",
+   "Leptotene → Zygotene → Diplotene → Pachytene → Diakinesis"
+  ],
+  "a": 2,
+  "e": "Prophase I is divided into leptotene, zygotene, pachytene, diplotene and diakinesis in that order.",
+  "topic": "Biology – Cell Biology",
+  "level": "medium"
+ },
+ {
+  "q": "Crossing over between non-sister chromatids of homologous chromosomes occurs during ______ and is catalysed by ______.",
+  "o": [
+   "Diakinesis; recombinase",
+   "Pachytene; recombinase",
+   "Zygotene; ligase",
+   "Diplotene; helicase"
+  ],
+  "a": 1,
+  "e": "Recombination nodules appear in pachytene, where crossing over takes place with the help of the enzyme recombinase.",
+  "topic": "Biology – Cell Biology",
+  "level": "medium"
+ },
+ {
+  "q": "Which of the following statements about meiosis is correct?",
+  "o": [
+   "The synaptonemal complex forms during zygotene and dissolves during diplotene, when chiasmata become visible",
+   "Chiasmata are first seen during leptotene",
+   "The synaptonemal complex forms during diplotene and dissolves during zygotene",
+   "Terminalisation of chiasmata is completed during pachytene"
+  ],
+  "a": 0,
+  "e": "Synapsis with synaptonemal complex occurs in zygotene; in diplotene the complex dissolves and homologues separate except at chiasmata; terminalisation occurs in diakinesis.",
+  "topic": "Biology – Cell Biology",
+  "level": "hard"
+ },
+ {
+  "q": "How many successive mitotic divisions are needed to produce 128 cells from a single cell?",
+  "o": [
+   "64",
+   "8",
+   "127",
+   "7"
+  ],
+  "a": 3,
+  "e": "Each mitotic division doubles the cell number, so 2ⁿ = 128 gives n = log₂128 = 7.",
+  "topic": "Biology – Cell Biology",
+  "level": "medium"
+ },
+ {
+  "q": "Cells that do not divide further exit the G₁ phase to enter an inactive stage called:",
+  "o": [
+   "G₂ phase",
+   "S phase",
+   "Quiescent stage (G₀)",
+   "Cytokinesis"
+  ],
+  "a": 2,
+  "e": "Cells in G₀ remain metabolically active but no longer proliferate unless called on to do so.",
+  "topic": "Biology – Cell Biology",
+  "level": "easy"
+ },
+ {
+  "q": "In plant cells, cytokinesis takes place by:",
+  "o": [
+   "Formation of a cell plate that develops into the middle lamella",
+   "Formation of a cleavage furrow that deepens inwards",
+   "Budding",
+   "Breaking of the cell wall"
+  ],
+  "a": 0,
+  "e": "Plant cells are enclosed by a rigid wall, so cytokinesis occurs by a cell plate formed from the centre outwards, which becomes the middle lamella.",
+  "topic": "Biology – Cell Biology",
+  "level": "easy"
+ },
+ {
+  "q": "Which of the following is a nucleoside rather than a nucleotide?",
+  "o": [
+   "Uridylic acid",
+   "Adenosine",
+   "Guanylic acid",
+   "Adenylic acid"
+  ],
+  "a": 1,
+  "e": "A nitrogen base attached to a sugar forms a nucleoside (adenosine); when a phosphate is esterified to it, it becomes a nucleotide (adenylic acid).",
+  "topic": "Biology – Cell Biology",
+  "level": "medium"
+ },
+ {
+  "q": "In chloroplasts, the light reactions and the dark (biosynthetic) reactions occur respectively in the:",
+  "o": [
+   "Thylakoid membranes of grana and the stroma",
+   "Outer membrane and the inner membrane",
+   "Stroma and the thylakoid membranes",
+   "Stroma and the outer membrane"
+  ],
+  "a": 0,
+  "e": "Light reactions (trapping light, making ATP and NADPH) occur in the membrane system; enzymatic reactions that fix CO₂ occur in the stroma.",
+  "topic": "Biology – Plant Physiology",
+  "level": "easy"
+ },
+ {
+  "q": "The reaction centre chlorophyll a of Photosystem II has an absorption peak at:",
+  "o": [
+   "700 nm",
+   "680 nm",
+   "660 nm",
+   "720 nm"
+  ],
+  "a": 1,
+  "e": "PS I reaction centre is P700 and PS II reaction centre is P680, named after their absorption peaks.",
+  "topic": "Biology – Plant Physiology",
+  "level": "easy"
+ },
+ {
+  "q": "Splitting of water during photosynthesis is associated with:",
+  "o": [
+   "Photosystem I, in the stroma",
+   "Photosystem II, on the inner side of the thylakoid membrane",
+   "Photosystem I, on the stromal side of the thylakoid",
+   "The Calvin cycle in the stroma"
+  ],
+  "a": 1,
+  "e": "The water-splitting complex is associated with PS II and lies on the inner (lumen) side of the membrane of the thylakoid, releasing O₂, H⁺ and electrons.",
+  "topic": "Biology – Plant Physiology",
+  "level": "medium"
+ },
+ {
+  "q": "Which of the following statements about cyclic photophosphorylation is correct?",
+  "o": [
+   "Water is split and oxygen is evolved",
+   "It occurs only in the grana thylakoids",
+   "Only PS I is functional, and only ATP (no NADPH) is synthesised",
+   "Both PS I and PS II are involved and NADPH is formed"
+  ],
+  "a": 2,
+  "e": "In cyclic flow electrons from PS I are cycled back through the ETS; it occurs in the stroma lamellae, which lack PS II and NADP reductase, so only ATP is formed.",
+  "topic": "Biology – Plant Physiology",
+  "level": "medium"
+ },
+ {
+  "q": "During chemiosmosis in chloroplasts, protons accumulate in the:",
+  "o": [
+   "Lumen of the thylakoid",
+   "Stroma",
+   "Intermembrane space of the mitochondrion",
+   "Cytoplasm"
+  ],
+  "a": 0,
+  "e": "Water splitting inside the lumen, H⁺ transport by the ETS into the lumen and NADP reduction in the stroma create a proton gradient across the thylakoid; ATP forms as protons flow back through ATP synthase.",
+  "topic": "Biology – Plant Physiology",
+  "level": "medium"
+ },
+ {
+  "q": "To produce one molecule of glucose through the Calvin cycle, the number of ATP and NADPH molecules required is:",
+  "o": [
+   "3 ATP and 2 NADPH",
+   "18 ATP and 12 NADPH",
+   "6 ATP and 6 NADPH",
+   "12 ATP and 18 NADPH"
+  ],
+  "a": 1,
+  "e": "Fixing one CO₂ needs 3 ATP and 2 NADPH; glucose needs 6 turns, so 6 × 3 = 18 ATP and 6 × 2 = 12 NADPH.",
+  "topic": "Biology – Plant Physiology",
+  "level": "hard"
+ },
+ {
+  "q": "In C₄ plants, the primary CO₂ acceptor and the first stable product in mesophyll cells are, respectively:",
+  "o": [
+   "Phosphoenolpyruvate and oxaloacetic acid",
+   "Oxaloacetic acid and phosphoenolpyruvate",
+   "Pyruvate and malic acid",
+   "RuBP and 3-phosphoglyceric acid"
+  ],
+  "a": 0,
+  "e": "In mesophyll cells of C₄ plants, PEP (3C) accepts CO₂ via PEP carboxylase to form oxaloacetic acid (4C).",
+  "topic": "Biology – Plant Physiology",
+  "level": "medium"
+ },
+ {
+  "q": "Which feature is characteristic of the bundle sheath cells in Kranz anatomy?",
+  "o": [
+   "They have thin walls with large intercellular spaces",
+   "They have a large number of chloroplasts, thick walls impervious to gaseous exchange and no intercellular spaces",
+   "They contain PEP carboxylase but lack RuBisCO",
+   "They lack chloroplasts entirely"
+  ],
+  "a": 1,
+  "e": "Bundle sheath cells of C₄ plants are rich in chloroplasts, have thick gas-impervious walls, no intercellular spaces, and contain RuBisCO but lack PEPcase.",
+  "topic": "Biology – Plant Physiology",
+  "level": "medium"
+ },
+ {
+  "q": "Which of the following statements about photorespiration is correct?",
+  "o": [
+   "It results in the formation of two molecules of PGA from one RuBP",
+   "It produces more ATP and NADPH than normal photosynthesis",
+   "It is common in C₄ plants",
+   "It occurs in C₃ plants when RuBisCO binds O₂, and it produces neither ATP nor NADPH"
+  ],
+  "a": 3,
+  "e": "In photorespiration RuBP + O₂ gives one PGA and one phosphoglycolate; there is no synthesis of sugars, ATP or NADPH, and it is absent in C₄ plants due to high CO₂ concentration at the RuBisCO site.",
+  "topic": "Biology – Plant Physiology",
+  "level": "medium"
+ },
+ {
+  "q": "'If a chemical process is affected by more than one factor, its rate will be determined by the factor which is nearest to its minimal value.' This is the law of limiting factors given by:",
+  "o": [
+   "Calvin",
+   "Hatch and Slack",
+   "Blackman",
+   "Priestley"
+  ],
+  "a": 2,
+  "e": "Blackman's (1905) law of limiting factors states that the rate is determined by the factor nearest its minimal value.",
+  "topic": "Biology – Plant Physiology",
+  "level": "easy"
+ },
+ {
+  "q": "Glycolysis, the partial oxidation of glucose into pyruvic acid, occurs in the:",
+  "o": [
+   "Cytoplasm",
+   "Inner mitochondrial membrane",
+   "Chloroplast stroma",
+   "Mitochondrial matrix"
+  ],
+  "a": 0,
+  "e": "Glycolysis (EMP pathway) occurs in the cytoplasm of all living organisms; one glucose gives two pyruvic acid molecules.",
+  "topic": "Biology – Plant Physiology",
+  "level": "easy"
+ },
+ {
+  "q": "The net gain of ATP directly from glycolysis of one glucose molecule is:",
+  "o": [
+   "8 ATP",
+   "38 ATP",
+   "4 ATP",
+   "2 ATP"
+  ],
+  "a": 3,
+  "e": "Four ATP are produced by substrate-level phosphorylation but two ATP are used in phosphorylating glucose and fructose-6-phosphate, so net = 4 − 2 = 2 ATP.",
+  "topic": "Biology – Plant Physiology",
+  "level": "easy"
+ },
+ {
+  "q": "The first reaction of the Krebs cycle is the condensation of:",
+  "o": [
+   "Acetyl CoA with oxaloacetic acid to form citric acid, catalysed by citrate synthase",
+   "Citric acid with water to form isocitrate",
+   "Acetyl CoA with α-ketoglutaric acid to form succinic acid",
+   "Pyruvic acid with oxaloacetic acid to form malic acid"
+  ],
+  "a": 0,
+  "e": "The TCA cycle starts when the acetyl group condenses with OAA and water to yield citric acid, catalysed by citrate synthase, releasing CoA.",
+  "topic": "Biology – Plant Physiology",
+  "level": "medium"
+ },
+ {
+  "q": "For the complete oxidation of tripalmitin: 2(C₅₁H₉₈O₆) + 145 O₂ → 102 CO₂ + 98 H₂O + energy. The respiratory quotient is approximately:",
+  "o": [
+   "0.9",
+   "1.4",
+   "1.0",
+   "0.7"
+  ],
+  "a": 3,
+  "e": "RQ = volume of CO₂ evolved / volume of O₂ consumed = 102/145 ≈ 0.70.",
+  "topic": "Biology – Plant Physiology",
+  "level": "hard"
+ },
+ {
+  "q": "When carbohydrates are used as the respiratory substrate and are completely oxidised, the RQ is:",
+  "o": [
+   "0.7",
+   "1",
+   "0.9",
+   "Infinity"
+  ],
+  "a": 1,
+  "e": "C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O, so RQ = 6 CO₂ / 6 O₂ = 1.",
+  "topic": "Biology – Plant Physiology",
+  "level": "easy"
+ },
+ {
+  "q": "In the mitochondrial electron transport system, the final acceptor of electrons is:",
+  "o": [
+   "Cytochrome c",
+   "Oxygen, which accepts electrons from complex IV (cytochrome c oxidase)",
+   "NAD⁺, at complex I",
+   "Ubiquinone"
+  ],
+  "a": 1,
+  "e": "Electrons pass through complexes I–IV; oxygen acts as the final hydrogen and electron acceptor, forming water.",
+  "topic": "Biology – Plant Physiology",
+  "level": "medium"
+ },
+ {
+  "q": "According to NCERT, oxidation of one molecule of NADH and one molecule of FADH₂ through the ETS gives rise to, respectively:",
+  "o": [
+   "1 ATP and 1 ATP",
+   "3 ATP and 2 ATP",
+   "4 ATP and 2 ATP",
+   "2 ATP and 3 ATP"
+  ],
+  "a": 1,
+  "e": "One NADH oxidised gives 3 ATP, while one FADH₂ produces 2 ATP; on this basis the net gain per glucose in aerobic respiration is 38 ATP.",
+  "topic": "Biology – Plant Physiology",
+  "level": "medium"
+ },
+ {
+  "q": "Respiration is considered an amphibolic pathway because:",
+  "o": [
+   "It is involved in both breakdown (catabolism) and synthesis (anabolism) of substances",
+   "It produces both ATP and NADPH",
+   "It occurs both in the presence and absence of oxygen",
+   "It occurs in both plants and animals"
+  ],
+  "a": 0,
+  "e": "Respiratory intermediates are withdrawn for synthesis of fatty acids, amino acids etc., while substrates are also broken down, so the pathway is amphibolic.",
+  "topic": "Biology – Plant Physiology",
+  "level": "medium"
+ },
+ {
+  "q": "In alcoholic fermentation by yeast, pyruvic acid is converted into CO₂ and ethanol by the enzymes:",
+  "o": [
+   "Citrate synthase and aconitase",
+   "Lactate dehydrogenase and pyruvate kinase",
+   "Pyruvic acid decarboxylase and alcohol dehydrogenase",
+   "Hexokinase and aldolase"
+  ],
+  "a": 2,
+  "e": "In yeast, pyruvic acid decarboxylase removes CO₂ to form acetaldehyde, which alcohol dehydrogenase reduces to ethanol using NADH.",
+  "topic": "Biology – Plant Physiology",
+  "level": "medium"
+ },
+ {
+  "q": "Match the plant growth regulator with its discovery: a. Auxin  b. Gibberellin  c. Cytokinin (kinetin)  d. Ethylene; i. Autoclaved herring sperm DNA  ii. 'Bakane' disease of rice seedlings  iii. Human urine  iv. Ripened oranges hastening the ripening of stored unripe bananas – choose the correct pairs:",
+  "o": [
+   "a-iii, b-ii, c-i, d-iv",
+   "a-ii, b-iii, c-i, d-iv",
+   "a-i, b-ii, c-iii, d-iv",
+   "a-iii, b-ii, c-iv, d-i"
+  ],
+  "a": 0,
+  "e": "Auxin was first isolated from human urine; gibberellins from Gibberella fujikuroi causing bakane; kinetin from autoclaved herring sperm DNA; the volatile substance from oranges was ethylene.",
+  "topic": "Biology – Plant Physiology",
+  "level": "medium"
+ },
+ {
+  "q": "Spraying gibberellins on juvenile conifers and the 'bolting' of rosette plants like cabbage demonstrate that gibberellins:",
+  "o": [
+   "Induce apical dominance",
+   "Promote internode elongation and hasten maturity",
+   "Promote senescence and abscission",
+   "Cause stomatal closure"
+  ],
+  "a": 1,
+  "e": "Gibberellins cause internode elongation just before flowering (bolting) and hasten maturity in juvenile conifers, leading to early seed production.",
+  "topic": "Biology – Plant Physiology",
+  "level": "medium"
+ },
+ {
+  "q": "Removal of the shoot tip (decapitation) results in growth of lateral buds. This is widely applied in tea plantations and hedge-making and shows that apical dominance is caused by:",
+  "o": [
+   "Abscisic acid",
+   "Cytokinin",
+   "Ethylene",
+   "Auxin"
+  ],
+  "a": 3,
+  "e": "Auxin from the growing apical bud inhibits lateral buds (apical dominance); decapitation removes this inhibition.",
+  "topic": "Biology – Plant Physiology",
+  "level": "medium"
+ },
+ {
+  "q": "Ethephon, the most widely used compound as a source of ethylene, is used to:",
+  "o": [
+   "Delay leaf senescence",
+   "Promote bolting in cabbage",
+   "Hasten fruit ripening and promote female flowers in cucumbers",
+   "Induce seed dormancy"
+  ],
+  "a": 2,
+  "e": "Ethephon in aqueous solution is absorbed and slowly releases ethylene, which hastens fruit ripening (e.g., tomatoes, apples), accelerates abscission and promotes female flowers in cucumbers.",
+  "topic": "Biology – Plant Physiology",
+  "level": "medium"
+ },
+ {
+  "q": "Which plant hormone is called the 'stress hormone' because it increases tolerance to various stresses and causes stomatal closure?",
+  "o": [
+   "Indole-3-acetic acid",
+   "Abscisic acid",
+   "Gibberellic acid",
+   "Zeatin"
+  ],
+  "a": 1,
+  "e": "ABA inhibits growth, stimulates stomatal closure, induces seed dormancy and increases tolerance to stresses.",
+  "topic": "Biology – Plant Physiology",
+  "level": "easy"
+ },
+ {
+  "q": "A plant organ grows geometrically according to W₁ = W₀e^(rt). If W₀ = 5 g and r = 0.1 per day, its weight after 10 days will be approximately:",
+  "o": [
+   "10.0 g",
+   "13.6 g",
+   "50.0 g",
+   "6.0 g"
+  ],
+  "a": 1,
+  "e": "W₁ = 5 × e^(0.1 × 10) = 5 × e¹ = 5 × 2.718 ≈ 13.6 g.",
+  "topic": "Biology – Plant Physiology",
+  "level": "hard"
+ },
+ {
+  "q": "Formation of interfascicular cambium and cork cambium from fully differentiated parenchyma cells is an example of:",
+  "o": [
+   "Dedifferentiation",
+   "Differentiation",
+   "Senescence",
+   "Redifferentiation"
+  ],
+  "a": 0,
+  "e": "Living differentiated cells that have lost the capacity to divide can regain it; NCERT cites interfascicular cambium and cork cambium formation from parenchyma as dedifferentiation.",
+  "topic": "Biology – Plant Physiology",
+  "level": "hard"
+ },
+ {
+  "q": "A person has tidal volume 500 mL, inspiratory reserve volume 3000 mL, expiratory reserve volume 1100 mL and residual volume 1200 mL. The total lung capacity is:",
+  "o": [
+   "5800 mL",
+   "3500 mL",
+   "4100 mL",
+   "4600 mL"
+  ],
+  "a": 0,
+  "e": "TLC = TV + IRV + ERV + RV = 500 + 3000 + 1100 + 1200 = 5800 mL (vital capacity would be 4600 mL).",
+  "topic": "Biology – Human Physiology",
+  "level": "hard"
+ },
+ {
+  "q": "The partial pressures of O₂ and CO₂ in alveolar air are approximately (in mm Hg):",
+  "o": [
+   "pO₂ 104 and pCO₂ 40",
+   "pO₂ 40 and pCO₂ 45",
+   "pO₂ 95 and pCO₂ 45",
+   "pO₂ 159 and pCO₂ 0.3"
+  ],
+  "a": 0,
+  "e": "NCERT gives alveolar pO₂ = 104 mm Hg and pCO₂ = 40 mm Hg; atmospheric air has 159 and 0.3, and tissues 40 and 45.",
+  "topic": "Biology – Human Physiology",
+  "level": "medium"
+ },
+ {
+  "q": "Which of the following statements about transport of gases in blood is correct?",
+  "o": [
+   "About 97% of O₂ is carried dissolved in plasma",
+   "About 20% of O₂ is carried as bicarbonate",
+   "About 97% of O₂ is transported by RBCs and about 70% of CO₂ is carried as bicarbonate",
+   "About 70% of CO₂ is carried as carbamino-haemoglobin"
+  ],
+  "a": 2,
+  "e": "About 97% of O₂ is transported by RBCs (3% in plasma); CO₂ is carried 20–25% as carbamino-haemoglobin, about 70% as bicarbonate and about 7% dissolved in plasma.",
+  "topic": "Biology – Human Physiology",
+  "level": "medium"
+ },
+ {
+  "q": "Under normal physiological conditions, every 100 mL of oxygenated blood delivers to the tissues about:",
+  "o": [
+   "5 mL of O₂",
+   "1 mL of O₂",
+   "4 mL of O₂",
+   "20 mL of O₂"
+  ],
+  "a": 0,
+  "e": "NCERT: every 100 mL of oxygenated blood can deliver around 5 mL of O₂ to tissues, and every 100 mL of deoxygenated blood delivers about 4 mL of CO₂ to the alveoli.",
+  "topic": "Biology – Human Physiology",
+  "level": "hard"
+ },
+ {
+  "q": "The respiratory rhythm centre and the pneumotaxic centre are located respectively in the:",
+  "o": [
+   "Medulla and pons",
+   "Hypothalamus and medulla",
+   "Pons and medulla",
+   "Cerebrum and cerebellum"
+  ],
+  "a": 0,
+  "e": "The respiratory rhythm centre is in the medulla; the pneumotaxic centre in the pons moderates it and can reduce the duration of inspiration.",
+  "topic": "Biology – Human Physiology",
+  "level": "medium"
+ },
+ {
+  "q": "A chronic disorder in which alveolar walls are damaged, reducing the respiratory surface, and whose major cause is cigarette smoking is:",
+  "o": [
+   "Bronchitis",
+   "Silicosis",
+   "Emphysema",
+   "Asthma"
+  ],
+  "a": 2,
+  "e": "Emphysema damages alveolar walls and decreases respiratory surface; cigarette smoking is a major cause.",
+  "topic": "Biology – Human Physiology",
+  "level": "easy"
+ },
+ {
+  "q": "The most abundant and the least abundant leucocytes in human blood are, respectively:",
+  "o": [
+   "Monocytes and lymphocytes",
+   "Neutrophils and basophils",
+   "Basophils and neutrophils",
+   "Lymphocytes and eosinophils"
+  ],
+  "a": 1,
+  "e": "Neutrophils form 60–65% of WBCs; basophils are the least, about 0.5–1%.",
+  "topic": "Biology – Human Physiology",
+  "level": "medium"
+ },
+ {
+  "q": "Erythroblastosis foetalis can occur when:",
+  "o": [
+   "An Rh-negative mother carries an Rh-positive foetus in a subsequent pregnancy",
+   "An Rh-negative mother carries an Rh-negative foetus",
+   "The mother is of blood group O and the foetus of group AB in the first pregnancy",
+   "An Rh-positive mother carries an Rh-negative foetus"
+  ],
+  "a": 0,
+  "e": "Anti-Rh antibodies formed in the Rh⁻ mother after the first delivery can cross the placenta in the next pregnancy and destroy foetal Rh⁺ RBCs, causing severe anaemia and jaundice.",
+  "topic": "Biology – Human Physiology",
+  "level": "medium"
+ },
+ {
+  "q": "If the stroke volume is 70 mL and the heart rate is 72 beats per minute, the cardiac output is:",
+  "o": [
+   "142 mL per minute",
+   "7200 mL per minute",
+   "504 mL per minute",
+   "5040 mL per minute (about 5 L)"
+  ],
+  "a": 3,
+  "e": "Cardiac output = stroke volume × heart rate = 70 mL × 72 = 5040 mL/min ≈ 5 litres per minute.",
+  "topic": "Biology – Human Physiology",
+  "level": "medium"
+ },
+ {
+  "q": "The pacemaker of the human heart, which normally generates 70–75 action potentials per minute, is the:",
+  "o": [
+   "Atrio-ventricular node",
+   "Sino-atrial node",
+   "Purkinje fibres",
+   "Bundle of His"
+  ],
+  "a": 1,
+  "e": "The SAN in the right upper corner of the right atrium generates the maximum number of action potentials (70–75/min) and initiates the heartbeat.",
+  "topic": "Biology – Human Physiology",
+  "level": "easy"
+ },
+ {
+  "q": "Match the ECG wave with the event it represents: a. P wave  b. QRS complex  c. T wave; i. Repolarisation of ventricles  ii. Depolarisation of atria  iii. Depolarisation of ventricles – choose the correct pairs:",
+  "o": [
+   "a-i, b-iii, c-ii",
+   "a-iii, b-ii, c-i",
+   "a-ii, b-iii, c-i",
+   "a-ii, b-i, c-iii"
+  ],
+  "a": 2,
+  "e": "P wave = atrial depolarisation, QRS = ventricular depolarisation (initiates ventricular contraction), T wave = return of ventricles to normal (repolarisation).",
+  "topic": "Biology – Human Physiology",
+  "level": "medium"
+ },
+ {
+  "q": "If the glomerular filtration rate is 125 mL per minute, the volume of filtrate formed by the kidneys per day is about:",
+  "o": [
+   "1800 litres",
+   "180 litres",
+   "18 litres",
+   "1.5 litres"
+  ],
+  "a": 1,
+  "e": "125 mL/min × 1440 min/day = 180,000 mL = 180 L per day; about 99% of it is reabsorbed.",
+  "topic": "Biology – Human Physiology",
+  "level": "medium"
+ },
+ {
+  "q": "Match the mode of excretion with the animals: a. Ammonotelic  b. Ureotelic  c. Uricotelic; i. Mammals and marine fishes  ii. Reptiles, birds and land snails  iii. Bony fishes and aquatic amphibians – choose the correct pairs:",
+  "o": [
+   "a-i, b-iii, c-ii",
+   "a-iii, b-ii, c-i",
+   "a-ii, b-i, c-iii",
+   "a-iii, b-i, c-ii"
+  ],
+  "a": 3,
+  "e": "Bony fishes, aquatic amphibians and aquatic insects are ammonotelic; mammals, many terrestrial amphibians and marine fishes are ureotelic; reptiles, birds, land snails and insects are uricotelic.",
+  "topic": "Biology – Human Physiology",
+  "level": "medium"
+ },
+ {
+  "q": "Which of the following statements about nephrons is correct?",
+  "o": [
+   "Juxtamedullary nephrons have very long loops of Henle that run deep into the medulla",
+   "Cortical nephrons have very long loops of Henle",
+   "The glomerulus is located in the medulla",
+   "The vasa recta is well developed in cortical nephrons"
+  ],
+  "a": 0,
+  "e": "In most nephrons (cortical) the loop of Henle is short; in juxtamedullary nephrons it is very long, and the vasa recta is absent or highly reduced in cortical nephrons.",
+  "topic": "Biology – Human Physiology",
+  "level": "medium"
+ },
+ {
+  "q": "Which of the following statements about the loop of Henle is correct?",
+  "o": [
+   "Both limbs are freely permeable to water",
+   "The ascending limb concentrates the filtrate by reabsorbing water",
+   "The descending limb is permeable to water but almost impermeable to electrolytes, while the ascending limb is impermeable to water",
+   "The descending limb is impermeable to water but permeable to electrolytes"
+  ],
+  "a": 2,
+  "e": "The descending limb concentrates the filtrate by losing water; the ascending limb, impermeable to water, allows transport of electrolytes, so the filtrate gets diluted as it ascends.",
+  "topic": "Biology – Human Physiology",
+  "level": "hard"
+ },
+ {
+  "q": "A fall in glomerular blood flow activates the juxtaglomerular cells to release:",
+  "o": [
+   "Aldosterone, directly from the JG cells",
+   "Renin, which converts angiotensinogen to angiotensin I",
+   "ADH, which increases water reabsorption",
+   "ANF, which causes vasodilation"
+  ],
+  "a": 1,
+  "e": "JG cells release renin; angiotensinogen → angiotensin I → angiotensin II, which raises blood pressure and stimulates the adrenal cortex to release aldosterone.",
+  "topic": "Biology – Human Physiology",
+  "level": "medium"
+ },
+ {
+  "q": "Atrial natriuretic factor (ANF) released from the atrial walls of the heart:",
+  "o": [
+   "Causes vasodilation and decreases blood pressure",
+   "Increases water reabsorption from the collecting duct",
+   "Stimulates renin release",
+   "Causes vasoconstriction and increases blood pressure"
+  ],
+  "a": 0,
+  "e": "ANF acts as a check on the renin–angiotensin mechanism; it causes vasodilation and thereby decreases blood pressure.",
+  "topic": "Biology – Human Physiology",
+  "level": "medium"
+ },
+ {
+  "q": "A sarcomere, the functional unit of muscle contraction, is the portion of a myofibril between:",
+  "o": [
+   "Two successive M lines",
+   "An A band and the next I band",
+   "Two successive Z lines",
+   "Two successive H zones"
+  ],
+  "a": 2,
+  "e": "Thin filaments are attached to the Z line, and the portion of myofibril between two successive Z lines is the sarcomere.",
+  "topic": "Biology – Human Physiology",
+  "level": "medium"
+ },
+ {
+  "q": "During contraction of skeletal muscle:",
+  "o": [
+   "The A bands shorten while the I bands remain the same",
+   "The thick filaments themselves shorten",
+   "Both A and I bands lengthen",
+   "The I bands get reduced while the A bands retain their length"
+  ],
+  "a": 3,
+  "e": "Thin filaments slide over thick filaments towards the centre; Z lines are pulled inward, so the sarcomere and I bands shorten while the A band length stays constant.",
+  "topic": "Biology – Human Physiology",
+  "level": "hard"
+ },
+ {
+  "q": "During muscle contraction, Ca²⁺ released from the sarcoplasmic reticulum binds to:",
+  "o": [
+   "Acetylcholine receptors on the sarcolemma",
+   "Troponin on actin filaments, unmasking the active sites for myosin",
+   "Tropomyosin, causing its degradation",
+   "Myosin heads, which then split ATP"
+  ],
+  "a": 1,
+  "e": "Increased Ca²⁺ binds a subunit of troponin, removing the masking of active sites on actin so myosin heads can bind and form cross-bridges.",
+  "topic": "Biology – Human Physiology",
+  "level": "medium"
+ },
+ {
+  "q": "In humans, the 8th, 9th and 10th pairs of ribs:",
+  "o": [
+   "Do not articulate directly with the sternum but join the seventh rib through hyaline cartilage (vertebrochondral ribs)",
+   "Are attached directly to the sternum (true ribs)",
+   "Are not connected ventrally at all (floating ribs)",
+   "Are attached to the cervical vertebrae"
+  ],
+  "a": 0,
+  "e": "The first seven pairs are true ribs; the 8th–10th are vertebrochondral (false) ribs; the last two pairs (11th and 12th) are floating ribs.",
+  "topic": "Biology – Human Physiology",
+  "level": "medium"
+ },
+ {
+  "q": "Match the disorder with its description: a. Myasthenia gravis  b. Gout  c. Osteoporosis  d. Tetany; i. Inflammation of joints due to accumulation of uric acid crystals  ii. Rapid spasms in muscle due to low Ca²⁺ in body fluid  iii. Autoimmune disorder affecting the neuromuscular junction  iv. Age-related decrease in bone mass, often due to decreased oestrogen – choose the correct pairs:",
+  "o": [
+   "a-i, b-iii, c-iv, d-ii",
+   "a-iii, b-i, c-iv, d-ii",
+   "a-iv, b-i, c-iii, d-ii",
+   "a-iii, b-i, c-ii, d-iv"
+  ],
+  "a": 1,
+  "e": "Myasthenia gravis is autoimmune at the neuromuscular junction; gout is due to uric acid crystals; osteoporosis is reduced bone mass; tetany is muscle spasm due to low Ca²⁺.",
+  "topic": "Biology – Human Physiology",
+  "level": "medium"
+ },
+ {
+  "q": "In a resting neuron, the sodium–potassium pump transports:",
+  "o": [
+   "3 Na⁺ outwards for 2 K⁺ into the cell",
+   "Equal numbers of Na⁺ and K⁺ in both directions",
+   "3 K⁺ outwards for 2 Na⁺ into the cell",
+   "2 Na⁺ outwards for 3 K⁺ into the cell"
+  ],
+  "a": 0,
+  "e": "The Na⁺/K⁺ pump moves 3 Na⁺ out for every 2 K⁺ in, so the outer surface becomes positively charged relative to the inside (resting potential).",
+  "topic": "Biology – Human Physiology",
+  "level": "medium"
+ },
+ {
+  "q": "The two cerebral hemispheres of the human brain are connected by a tract of nerve fibres called the:",
+  "o": [
+   "Corpus callosum",
+   "Medulla oblongata",
+   "Pons",
+   "Cerebellum"
+  ],
+  "a": 0,
+  "e": "The cerebrum is divided into left and right hemispheres connected by the corpus callosum.",
+  "topic": "Biology – Human Physiology",
+  "level": "easy"
+ },
+ {
+  "q": "Match the gland with its hormone: a. Pineal  b. Thymus  c. Adrenal medulla  d. α-cells of pancreatic islets; i. Glucagon  ii. Thymosins  iii. Melatonin  iv. Adrenaline and noradrenaline – choose the correct pairs:",
+  "o": [
+   "a-iii, b-ii, c-iv, d-i",
+   "a-iii, b-ii, c-i, d-iv",
+   "a-ii, b-iii, c-iv, d-i",
+   "a-iv, b-ii, c-iii, d-i"
+  ],
+  "a": 0,
+  "e": "The pineal secretes melatonin; the thymus thymosins; the adrenal medulla catecholamines (adrenaline, noradrenaline); α-cells of the islets of Langerhans secrete glucagon.",
+  "topic": "Biology – Human Physiology",
+  "level": "medium"
+ },
+ {
+  "q": "Underproduction of hormones by the adrenal cortex alters carbohydrate metabolism, causing acute weakness and fatigue. This disease is:",
+  "o": [
+   "Acromegaly",
+   "Grave's disease",
+   "Addison's disease",
+   "Cushing's syndrome"
+  ],
+  "a": 2,
+  "e": "NCERT describes Addison's disease as resulting from underproduction of adrenal cortex hormones.",
+  "topic": "Biology – Human Physiology",
+  "level": "medium"
+ },
+ {
+  "q": "Exophthalmic goitre (Grave's disease) is a form of:",
+  "o": [
+   "Hyperthyroidism",
+   "Diabetes insipidus",
+   "Hypoparathyroidism",
+   "Hypothyroidism"
+  ],
+  "a": 0,
+  "e": "Grave's disease is hyperthyroidism characterised by enlargement of the thyroid gland, protrusion of the eyeballs and increased metabolic rate.",
+  "topic": "Biology – Human Physiology",
+  "level": "easy"
+ },
+ {
+  "q": "Which of the following statements about the mechanism of hormone action is correct?",
+  "o": [
+   "Protein hormones bind membrane-bound receptors and generate second messengers such as cAMP, whereas steroid hormones interact with intracellular receptors",
+   "Protein hormones enter the nucleus and directly regulate gene expression",
+   "Iodothyronines bind only membrane-bound receptors",
+   "Steroid hormones always act through second messengers such as cAMP"
+  ],
+  "a": 0,
+  "e": "Hormones that interact with membrane-bound receptors (proteins, peptides) act via second messengers (cAMP, IP₃, Ca²⁺); steroid hormones and iodothyronines bind intracellular receptors and regulate gene expression.",
+  "topic": "Biology – Human Physiology",
+  "level": "hard"
+ },
+ {
+  "q": "In the wall of a microsporangium, the innermost layer that nourishes the developing pollen grains is the:",
+  "o": [
+   "Epidermis",
+   "Tapetum",
+   "Middle layer",
+   "Endothecium"
+  ],
+  "a": 1,
+  "e": "The microsporangium wall has epidermis, endothecium, middle layers and tapetum; the tapetum nourishes developing pollen grains.",
+  "topic": "Biology – Reproduction",
+  "level": "medium"
+ },
+ {
+  "q": "The exine of a pollen grain is made of sporopollenin, which:",
+  "o": [
+   "Is easily degraded by most enzymes",
+   "Is one of the most resistant organic materials known, withstanding high temperatures and strong acids and alkalis",
+   "Is made of cellulose and pectin",
+   "Is present uniformly, including at the germ pores"
+  ],
+  "a": 1,
+  "e": "Sporopollenin is highly resistant and no known enzyme degrades it; it is absent at germ pores. The intine is made of cellulose and pectin.",
+  "topic": "Biology – Reproduction",
+  "level": "easy"
+ },
+ {
+  "q": "In over 60 per cent of angiosperms, pollen grains are shed at the:",
+  "o": [
+   "Tetrad stage",
+   "Single-celled microspore stage",
+   "2-celled stage",
+   "3-celled stage"
+  ],
+  "a": 2,
+  "e": "In over 60% of angiosperms pollen is shed at the 2-celled stage (vegetative and generative cell); in the rest the generative cell divides first and pollen is shed at the 3-celled stage.",
+  "topic": "Biology – Reproduction",
+  "level": "hard"
+ },
+ {
+  "q": "The typical (Polygonum-type) embryo sac of angiosperms at maturity is:",
+  "o": [
+   "7-celled and 8-nucleate",
+   "8-celled and 7-nucleate",
+   "8-celled and 8-nucleate",
+   "7-celled and 7-nucleate"
+  ],
+  "a": 0,
+  "e": "Three free-nuclear mitoses give 8 nuclei; six are enclosed in cells (egg apparatus and antipodals) and two polar nuclei lie in the central cell, so 7 cells and 8 nuclei.",
+  "topic": "Biology – Reproduction",
+  "level": "medium"
+ },
+ {
+  "q": "How many meiotic divisions are required to produce 100 seeds in an angiosperm?",
+  "o": [
+   "125",
+   "50",
+   "100",
+   "200"
+  ],
+  "a": 0,
+  "e": "Each seed needs one male gamete (from a pollen grain) and one egg. 100 pollen grains need 100/4 = 25 meioses; 100 eggs need 100 meioses (one functional megaspore per meiosis). Total = 25 + 100 = 125.",
+  "topic": "Biology – Reproduction",
+  "level": "hard"
+ },
+ {
+  "q": "Plants such as Viola, Oxalis and Commelina produce two types of flowers. The flowers that do not open at all are called:",
+  "o": [
+   "Cleistogamous flowers",
+   "Unisexual flowers",
+   "Dioecious flowers",
+   "Chasmogamous flowers"
+  ],
+  "a": 0,
+  "e": "Cleistogamous flowers never open; anthers and stigma lie close together, ensuring autogamy and assured seed set even without pollinators.",
+  "topic": "Biology – Reproduction",
+  "level": "medium"
+ },
+ {
+  "q": "Geitonogamy is:",
+  "o": [
+   "Transfer of pollen to the stigma of a flower on a different plant",
+   "Transfer of pollen to the stigma of the same flower",
+   "Development of fruit without fertilisation",
+   "Transfer of pollen to the stigma of another flower of the same plant; functionally cross-pollination but genetically similar to autogamy"
+  ],
+  "a": 3,
+  "e": "In geitonogamy pollen comes from the same plant, so although a pollinating agent is involved, the pollen is genetically identical.",
+  "topic": "Biology – Reproduction",
+  "level": "medium"
+ },
+ {
+  "q": "Which of the following is a marine seagrass that is water-pollinated?",
+  "o": [
+   "Zostera",
+   "Water lily",
+   "Lotus",
+   "Water hyacinth"
+  ],
+  "a": 0,
+  "e": "Vallisneria, Hydrilla and the marine seagrass Zostera are water-pollinated; in water hyacinth and water lily, pollination is by insects or wind.",
+  "topic": "Biology – Reproduction",
+  "level": "easy"
+ },
+ {
+  "q": "In angiosperms, double fertilisation involves:",
+  "o": [
+   "Syngamy and triple fusion",
+   "Triple fusion and apomixis",
+   "Syngamy and polyembryony",
+   "Two syngamies"
+  ],
+  "a": 0,
+  "e": "One male gamete fuses with the egg (syngamy) and the other with the two polar nuclei forming the triploid primary endosperm nucleus (triple fusion).",
+  "topic": "Biology – Reproduction",
+  "level": "easy"
+ },
+ {
+  "q": "The water of a tender coconut and the surrounding white kernel represent, respectively:",
+  "o": [
+   "Free-nuclear endosperm and cellular endosperm",
+   "Nucellus and cotyledons",
+   "Perisperm and endosperm",
+   "Cellular endosperm and free-nuclear endosperm"
+  ],
+  "a": 0,
+  "e": "Coconut water is free-nuclear endosperm made of thousands of nuclei; the white kernel is cellular endosperm.",
+  "topic": "Biology – Reproduction",
+  "level": "medium"
+ },
+ {
+  "q": "Residual, persistent nucellus in the seed, called perisperm, is found in:",
+  "o": [
+   "Wheat and maize",
+   "Black pepper and beet",
+   "Castor and coconut",
+   "Pea and groundnut"
+  ],
+  "a": 1,
+  "e": "In some seeds like black pepper and beet, remnants of the nucellus persist as perisperm.",
+  "topic": "Biology – Reproduction",
+  "level": "medium"
+ },
+ {
+  "q": "Apomixis, the production of seeds without fertilisation, is commonly seen in:",
+  "o": [
+   "Bryophytes",
+   "All legumes",
+   "Some species of Asteraceae and grasses",
+   "Gymnosperms only"
+  ],
+  "a": 2,
+  "e": "Apomixis is a form of asexual reproduction mimicking sexual reproduction, seen in some species of Asteraceae and grasses.",
+  "topic": "Biology – Reproduction",
+  "level": "medium"
+ },
+ {
+  "q": "Development of fruits without fertilisation, as in banana, is called:",
+  "o": [
+   "Parthenogenesis",
+   "Parthenocarpy",
+   "Apomixis",
+   "Polyembryony"
+  ],
+  "a": 1,
+  "e": "Parthenocarpic fruits like banana develop without fertilisation; it can be induced by growth hormones and such fruits are seedless.",
+  "topic": "Biology – Reproduction",
+  "level": "easy"
+ },
+ {
+  "q": "In the human testis, the cells that synthesise and secrete androgens are the:",
+  "o": [
+   "Leydig (interstitial) cells",
+   "Spermatids",
+   "Spermatogonia",
+   "Sertoli cells"
+  ],
+  "a": 0,
+  "e": "Leydig cells in the interstitial spaces secrete androgens; Sertoli cells provide nutrition to germ cells.",
+  "topic": "Biology – Reproduction",
+  "level": "easy"
+ },
+ {
+  "q": "In human spermatogenesis, the number of chromosomes in a primary spermatocyte, a secondary spermatocyte and a spermatid are, respectively:",
+  "o": [
+   "46, 23 and 46",
+   "46, 46 and 23",
+   "23, 23 and 23",
+   "46, 23 and 23"
+  ],
+  "a": 3,
+  "e": "Primary spermatocytes (2n = 46) undergo meiosis I to form haploid secondary spermatocytes (23), which undergo meiosis II to form haploid spermatids (23).",
+  "topic": "Biology – Reproduction",
+  "level": "medium"
+ },
+ {
+  "q": "In a 28-day menstrual cycle, ovulation occurs at about day 14, induced by:",
+  "o": [
+   "A fall in oestrogen",
+   "A rise in progesterone",
+   "The LH surge",
+   "A fall in FSH"
+  ],
+  "a": 2,
+  "e": "Both LH and FSH peak in the middle of the cycle; the rapid secretion of LH (LH surge) induces rupture of the Graafian follicle and release of the ovum.",
+  "topic": "Biology – Reproduction",
+  "level": "easy"
+ },
+ {
+  "q": "Which of the following statements about human oogenesis is correct?",
+  "o": [
+   "Each primary oocyte gives rise to four functional ova",
+   "The secondary oocyte completes its second meiotic division only after entry of a sperm",
+   "Oogonia are formed continuously after puberty",
+   "The primary oocyte completes meiosis I before birth"
+  ],
+  "a": 1,
+  "e": "Oogonia form during foetal life; primary oocytes are arrested in prophase I until puberty; meiosis II of the secondary oocyte is completed only on sperm entry, forming the ovum and a second polar body.",
+  "topic": "Biology – Reproduction",
+  "level": "medium"
+ },
+ {
+  "q": "Which of the following hormones is produced by the ovary, and not by the placenta, during the later phase of pregnancy?",
+  "o": [
+   "Relaxin",
+   "Human chorionic gonadotropin",
+   "Human placental lactogen",
+   "Progestogens"
+  ],
+  "a": 0,
+  "e": "Placenta secretes hCG, hPL, oestrogens and progestogens; in the later phase of pregnancy relaxin is secreted by the ovary.",
+  "topic": "Biology – Reproduction",
+  "level": "hard"
+ },
+ {
+  "q": "In humans, the sex of the baby is determined by:",
+  "o": [
+   "The sperm, since it may carry either an X or a Y chromosome",
+   "The number of autosomes in the ovum",
+   "The ovum, since it may carry either X or Y",
+   "The mother's age"
+  ],
+  "a": 0,
+  "e": "All ova carry X; 50% of sperms carry X and 50% carry Y, so the father's sperm determines the sex.",
+  "topic": "Biology – Reproduction",
+  "level": "easy"
+ },
+ {
+  "q": "The embryo with 8 to 16 blastomeres, formed during cleavage of the zygote, is called the:",
+  "o": [
+   "Trophoblast",
+   "Blastocyst",
+   "Gastrula",
+   "Morula"
+  ],
+  "a": 3,
+  "e": "Mitotic divisions of the zygote form 2, 4, 8, 16 daughter cells (blastomeres); the 8–16 celled embryo is a morula, which develops into the blastocyst.",
+  "topic": "Biology – Reproduction",
+  "level": "medium"
+ },
+ {
+  "q": "Saheli, the non-steroidal oral contraceptive pill to be taken once a week, was developed by scientists at:",
+  "o": [
+   "IARI, New Delhi",
+   "Central Drug Research Institute (CDRI), Lucknow",
+   "ICMR, Pune",
+   "AIIMS, New Delhi"
+  ],
+  "a": 1,
+  "e": "Saheli, a once-a-week non-steroidal preparation with very few side effects, was developed at CDRI, Lucknow.",
+  "topic": "Biology – Reproduction",
+  "level": "medium"
+ },
+ {
+  "q": "Match the intrauterine device with its type: a. Lippes loop  b. Multiload 375  c. LNG-20; i. Hormone-releasing IUD  ii. Non-medicated IUD  iii. Copper-releasing IUD – choose the correct pairs:",
+  "o": [
+   "a-ii, b-iii, c-i",
+   "a-i, b-iii, c-ii",
+   "a-iii, b-ii, c-i",
+   "a-ii, b-i, c-iii"
+  ],
+  "a": 0,
+  "e": "Lippes loop is non-medicated; CuT, Cu7 and Multiload 375 are copper-releasing; Progestasert and LNG-20 are hormone-releasing IUDs.",
+  "topic": "Biology – Reproduction",
+  "level": "medium"
+ },
+ {
+  "q": "Medical termination of pregnancy (MTP) is considered relatively safe during:",
+  "o": [
+   "The third trimester",
+   "The first trimester, i.e., up to 12 weeks of pregnancy",
+   "The second trimester only",
+   "Any stage of pregnancy equally"
+  ],
+  "a": 1,
+  "e": "NCERT states MTPs are considered relatively safe during the first trimester, i.e., up to 12 weeks; second-trimester abortions are much more risky.",
+  "topic": "Biology – Reproduction",
+  "level": "medium"
+ },
+ {
+  "q": "In assisted reproductive technology, transfer of a zygote or an early embryo with up to 8 blastomeres into the fallopian tube is called:",
+  "o": [
+   "GIFT",
+   "ZIFT",
+   "IUT",
+   "ICSI"
+  ],
+  "a": 1,
+  "e": "ZIFT transfers the zygote or early embryo (up to 8 blastomeres) into the fallopian tube; IUT transfers embryos with more than 8 blastomeres into the uterus; GIFT transfers an ovum; ICSI injects a sperm into the ovum.",
+  "topic": "Biology – Reproduction",
+  "level": "hard"
+ },
+ {
+  "q": "Which of the following sexually transmitted infections is NOT completely curable?",
+  "o": [
+   "Chlamydiasis",
+   "Syphilis",
+   "Genital herpes",
+   "Gonorrhoea"
+  ],
+  "a": 2,
+  "e": "Except for hepatitis B, genital herpes and HIV infections, other STIs are completely curable if detected early and treated properly.",
+  "topic": "Biology – Reproduction",
+  "level": "medium"
+ },
+ {
+  "q": "Lactational amenorrhoea as a natural method of contraception is effective only up to a maximum period of:",
+  "o": [
+   "One month following parturition",
+   "Two years following parturition",
+   "Six months following parturition",
+   "Twelve months following parturition"
+  ],
+  "a": 2,
+  "e": "Ovulation and the cycle do not occur during intense lactation; this method is effective only up to a maximum of six months after parturition.",
+  "topic": "Biology – Reproduction",
+  "level": "medium"
+ },
+ {
+  "q": "In Mendel's monohybrid cross between pure tall (TT) and pure dwarf (tt) pea plants, the F₂ genotypic ratio is:",
+  "o": [
+   "9 : 3 : 3 : 1",
+   "3 TT : 1 tt",
+   "1 TT : 2 Tt : 1 tt",
+   "1 TT : 1 tt"
+  ],
+  "a": 2,
+  "e": "Tt × Tt gives TT, Tt, tT, tt = 1 TT : 2 Tt : 1 tt; the phenotypic ratio is 3 tall : 1 dwarf.",
+  "topic": "Biology – Genetics & Evolution",
+  "level": "easy"
+ },
+ {
+  "q": "In a dihybrid cross between plants heterozygous for two independently assorting genes (AaBb × AaBb), the fraction of F₂ progeny that is homozygous recessive for both traits (aabb) is:",
+  "o": [
+   "9/16",
+   "1/4",
+   "3/16",
+   "1/16"
+  ],
+  "a": 3,
+  "e": "Each gene gives aa with probability 1/4, so aabb = 1/4 × 1/4 = 1/16; the F₂ phenotypic ratio is 9 : 3 : 3 : 1.",
+  "topic": "Biology – Genetics & Evolution",
+  "level": "medium"
+ },
+ {
+  "q": "A test cross of a heterozygous tall pea plant (Tt) with a dwarf plant (tt) gives tall and dwarf progeny in the ratio:",
+  "o": [
+   "1 : 2 : 1",
+   "3 : 1",
+   "All tall",
+   "1 : 1"
+  ],
+  "a": 3,
+  "e": "Tt × tt gives Tt and tt in equal numbers, i.e., 1 tall : 1 dwarf.",
+  "topic": "Biology – Genetics & Evolution",
+  "level": "easy"
+ },
+ {
+  "q": "In snapdragon (Antirrhinum), a cross between true-breeding red (RR) and white (rr) flowered plants gives pink F₁. The F₂ phenotypic ratio is:",
+  "o": [
+   "9 red : 3 pink : 3 pink : 1 white",
+   "3 red : 1 white",
+   "1 red : 1 white",
+   "1 red : 2 pink : 1 white"
+  ],
+  "a": 3,
+  "e": "This is incomplete dominance; Rr × Rr gives 1 RR (red) : 2 Rr (pink) : 1 rr (white), so the phenotypic ratio equals the genotypic ratio.",
+  "topic": "Biology – Genetics & Evolution",
+  "level": "medium"
+ },
+ {
+  "q": "The number of genetically different gametes produced by an individual of genotype AaBbCc (genes on different chromosomes) is:",
+  "o": [
+   "16",
+   "8",
+   "6",
+   "3"
+  ],
+  "a": 1,
+  "e": "Number of gamete types = 2ⁿ where n is the number of heterozygous gene pairs; 2³ = 8.",
+  "topic": "Biology – Genetics & Evolution",
+  "level": "medium"
+ },
+ {
+  "q": "In a cross AaBbCc × AaBbCc (independent assortment), the proportion of offspring with the genotype aabbcc is:",
+  "o": [
+   "1/64",
+   "1/16",
+   "1/8",
+   "1/27"
+  ],
+  "a": 0,
+  "e": "Probability of aa, bb and cc is 1/4 each, so (1/4)³ = 1/64.",
+  "topic": "Biology – Genetics & Evolution",
+  "level": "hard"
+ },
+ {
+  "q": "A man of blood group A (genotype IᴬI) marries a woman of blood group B (genotype IᴮI). The probability that their child has blood group O is:",
+  "o": [
+   "3/4",
+   "1/2",
+   "1/4",
+   "0"
+  ],
+  "a": 2,
+  "e": "Gametes: Iᴬ or I from the man and Iᴮ or I from the woman give IᴬIᴮ, IᴬI, IᴮI and II in equal proportions; only II (group O) = 1/4.",
+  "topic": "Biology – Genetics & Evolution",
+  "level": "medium"
+ },
+ {
+  "q": "A woman who is a carrier for colour blindness marries a man with normal vision. The proportion of their sons expected to be colour-blind is:",
+  "o": [
+   "None",
+   "1/2",
+   "1/4",
+   "All sons"
+  ],
+  "a": 1,
+  "e": "Sons receive X from the mother: half get the X carrying the allele (colour-blind) and half the normal X, so 1/2 of sons are colour-blind.",
+  "topic": "Biology – Genetics & Evolution",
+  "level": "medium"
+ },
+ {
+  "q": "A haemophilic man marries a woman who is homozygous normal. Their daughters will be:",
+  "o": [
+   "All carriers",
+   "All haemophilic",
+   "All normal non-carriers",
+   "Half haemophilic and half normal"
+  ],
+  "a": 0,
+  "e": "Each daughter receives the father's only X (carrying the haemophilia allele) and a normal X from the mother, so all daughters are carriers; sons are normal.",
+  "topic": "Biology – Genetics & Evolution",
+  "level": "medium"
+ },
+ {
+  "q": "The progeny of a cross between AaBb and aabb (independent assortment) will show the phenotypic ratio:",
+  "o": [
+   "1 : 1 : 1 : 1",
+   "1 : 2 : 1",
+   "9 : 3 : 3 : 1",
+   "3 : 1"
+  ],
+  "a": 0,
+  "e": "AaBb gives four gamete types AB, Ab, aB, ab in equal proportion; aabb gives only ab, so the four phenotypes appear in 1 : 1 : 1 : 1 ratio (dihybrid test cross).",
+  "topic": "Biology – Genetics & Evolution",
+  "level": "medium"
+ },
+ {
+  "q": "In the F₂ generation of a dihybrid cross (AaBb × AaBb), the fraction of offspring that are heterozygous for both genes (AaBb) is:",
+  "o": [
+   "1/8",
+   "1/16",
+   "9/16",
+   "1/4"
+  ],
+  "a": 3,
+  "e": "P(Aa) = 1/2 and P(Bb) = 1/2, so P(AaBb) = 1/2 × 1/2 = 1/4 (4 out of 16 boxes of the Punnett square).",
+  "topic": "Biology – Genetics & Evolution",
+  "level": "hard"
+ },
+ {
+  "q": "In Morgan's experiments on Drosophila, which pair of genes showed the higher recombination frequency?",
+  "o": [
+   "Yellow body and white eye (37.2%)",
+   "White eye and miniature wing (37.2%)",
+   "Yellow body and white eye (98.7%)",
+   "White eye and miniature wing (1.3%)"
+  ],
+  "a": 1,
+  "e": "Genes for yellow body and white eyes were tightly linked (1.3% recombination), while white eye and miniature wing showed 37.2% recombination, being loosely linked.",
+  "topic": "Biology – Genetics & Evolution",
+  "level": "hard"
+ },
+ {
+  "q": "Which of the following statements about sex determination is correct?",
+  "o": [
+   "In grasshoppers, the male has XY chromosomes",
+   "In humans, the female is heterogametic",
+   "In birds, the female is heterogametic (ZW) and the male is homogametic (ZZ)",
+   "In birds, the male is heterogametic (ZW)"
+  ],
+  "a": 2,
+  "e": "Birds show female heterogamety (ZW female, ZZ male); grasshoppers show XO type with males having only one X; in humans males are XY (heterogametic).",
+  "topic": "Biology – Genetics & Evolution",
+  "level": "medium"
+ },
+ {
+  "q": "Match the disorder with its chromosomal constitution: a. Down's syndrome  b. Klinefelter's syndrome  c. Turner's syndrome; i. 45 with XO  ii. Trisomy of chromosome 21  iii. 47 with XXY – choose the correct pairs:",
+  "o": [
+   "a-ii, b-i, c-iii",
+   "a-i, b-iii, c-ii",
+   "a-iii, b-ii, c-i",
+   "a-ii, b-iii, c-i"
+  ],
+  "a": 3,
+  "e": "Down's syndrome is trisomy 21; Klinefelter's is 47, XXY; Turner's is 45, X0.",
+  "topic": "Biology – Genetics & Evolution",
+  "level": "medium"
+ },
+ {
+  "q": "Sickle-cell anaemia results from a single base substitution in the β-globin gene that causes:",
+  "o": [
+   "Replacement of valine by glutamic acid at the sixth position",
+   "Deletion of the sixth amino acid",
+   "Replacement of glutamic acid by lysine at the first position",
+   "Replacement of glutamic acid by valine at the sixth position of the β-globin chain"
+  ],
+  "a": 3,
+  "e": "The codon GAG changes to GUG, so glutamic acid (Glu) is substituted by valine (Val) at the sixth position of the β-globin chain.",
+  "topic": "Biology – Genetics & Evolution",
+  "level": "medium"
+ },
+ {
+  "q": "If a double-stranded DNA molecule contains 20% adenine, the percentage of cytosine in it is:",
+  "o": [
+   "60%",
+   "30%",
+   "40%",
+   "20%"
+  ],
+  "a": 1,
+  "e": "By Chargaff's rule A = T = 20%, so G + C = 100 − 40 = 60% and C = 30%.",
+  "topic": "Biology – Genetics & Evolution",
+  "level": "easy"
+ },
+ {
+  "q": "A diploid human cell has about 6.6 × 10⁹ bp of DNA. Taking the distance between two consecutive base pairs as 0.34 nm, the approximate length of this DNA is:",
+  "o": [
+   "0.22 m",
+   "22 m",
+   "1.1 mm",
+   "2.2 m"
+  ],
+  "a": 3,
+  "e": "Length = 6.6 × 10⁹ × 0.34 × 10⁻⁹ m = 2.244 m ≈ 2.2 m.",
+  "topic": "Biology – Genetics & Evolution",
+  "level": "hard"
+ },
+ {
+  "q": "In the Meselson and Stahl experiment, E. coli grown in ¹⁵N medium was transferred to ¹⁴N medium. After two generations, the DNA extracted would be:",
+  "o": [
+   "All heavy",
+   "All hybrid",
+   "Half hybrid (¹⁵N/¹⁴N) and half light (¹⁴N/¹⁴N)",
+   "One-quarter hybrid and three-quarters light"
+  ],
+  "a": 2,
+  "e": "Semi-conservative replication gives all hybrid DNA after one generation; after the second, equal amounts of hybrid and light DNA are found.",
+  "topic": "Biology – Genetics & Evolution",
+  "level": "medium"
+ },
+ {
+  "q": "Match the gene of the lac operon with its product: a. i gene  b. z gene  c. y gene  d. a gene; i. Permease  ii. Transacetylase  iii. Repressor  iv. β-galactosidase – choose the correct pairs:",
+  "o": [
+   "a-iv, b-iii, c-i, d-ii",
+   "a-iii, b-iv, c-i, d-ii",
+   "a-iii, b-i, c-iv, d-ii",
+   "a-iii, b-iv, c-ii, d-i"
+  ],
+  "a": 1,
+  "e": "The i gene codes for the repressor; z for β-galactosidase (hydrolyses lactose), y for permease (increases permeability to β-galactosides) and a for transacetylase.",
+  "topic": "Biology – Genetics & Evolution",
+  "level": "medium"
+ },
+ {
+  "q": "Which of the following statements about the genetic code is correct?",
+  "o": [
+   "The code is overlapping and has commas",
+   "UAA, UAG and AUG are stop codons",
+   "Of the 64 codons, 64 code for amino acids",
+   "Of the 64 codons, 61 code for amino acids and 3 are stop codons"
+  ],
+  "a": 3,
+  "e": "The code is a triplet, with 61 codons for amino acids and 3 stop codons (UAA, UAG, UGA); AUG codes for methionine and is also the initiator codon; the code is non-overlapping and comma-less.",
+  "topic": "Biology – Genetics & Evolution",
+  "level": "medium"
+ },
+ {
+  "q": "In eukaryotes, RNA polymerase III is responsible for the transcription of:",
+  "o": [
+   "28S, 18S and 5.8S rRNAs",
+   "Heterogeneous nuclear RNA (precursor of mRNA)",
+   "Only mitochondrial genes",
+   "tRNA, 5S rRNA and snRNAs"
+  ],
+  "a": 3,
+  "e": "RNA polymerase I transcribes rRNAs (28S, 18S, 5.8S), RNA polymerase II transcribes hnRNA, and RNA polymerase III transcribes tRNA, 5S rRNA and snRNAs.",
+  "topic": "Biology – Genetics & Evolution",
+  "level": "hard"
+ },
+ {
+  "q": "In the Hershey–Chase experiment, bacteria infected with viruses grown on radioactive phosphorus became radioactive, while those infected with viruses grown on radioactive sulphur did not. This showed that:",
+  "o": [
+   "RNA is the genetic material of all viruses",
+   "DNA, not protein, enters the bacterium and is the genetic material",
+   "Protein is the genetic material",
+   "DNA is replicated semi-conservatively"
+  ],
+  "a": 1,
+  "e": "³²P labels DNA and ³⁵S labels protein; only the radioactive DNA entered the bacteria, proving DNA is the genetic material.",
+  "topic": "Biology – Genetics & Evolution",
+  "level": "medium"
+ },
+ {
+  "q": "According to the Human Genome Project, which of the following statements is correct?",
+  "o": [
+   "The human genome contains about 3164.7 billion bp",
+   "The Y chromosome has the most genes",
+   "Over 50% of the genome codes for proteins",
+   "Chromosome 1 has the most genes (2968) and the Y chromosome has the fewest (231)"
+  ],
+  "a": 3,
+  "e": "The human genome contains 3164.7 million bp; less than 2% codes for proteins; chromosome 1 has the most genes (2968) and Y the fewest (231).",
+  "topic": "Biology – Genetics & Evolution",
+  "level": "hard"
+ },
+ {
+  "q": "In S.L. Miller's experiment (1953), the mixture used in a closed flask with electric discharge at 800 °C was:",
+  "o": [
+   "CH₄, H₂, NH₃ and water vapour",
+   "CO₂, O₂, N₂ and water vapour",
+   "H₂, O₂, N₂ and CO₂",
+   "CH₄, O₂, NH₃ and CO₂"
+  ],
+  "a": 0,
+  "e": "Miller created electric discharge in a flask containing CH₄, H₂, NH₃ and water vapour at 800 °C and observed formation of amino acids.",
+  "topic": "Biology – Genetics & Evolution",
+  "level": "medium"
+ },
+ {
+  "q": "In a population in Hardy–Weinberg equilibrium, the frequencies of alleles A and a are 0.7 and 0.3. The frequency of heterozygotes (Aa) is:",
+  "o": [
+   "0.21",
+   "0.09",
+   "0.42",
+   "0.49"
+  ],
+  "a": 2,
+  "e": "Heterozygote frequency = 2pq = 2 × 0.7 × 0.3 = 0.42.",
+  "topic": "Biology – Genetics & Evolution",
+  "level": "medium"
+ },
+ {
+  "q": "In a population in Hardy–Weinberg equilibrium, 16% of individuals show a recessive phenotype. The frequency of the dominant allele is:",
+  "o": [
+   "0.16",
+   "0.84",
+   "0.6",
+   "0.4"
+  ],
+  "a": 2,
+  "e": "q² = 0.16, so q = √0.16 = 0.4 and p = 1 − 0.4 = 0.6.",
+  "topic": "Biology – Genetics & Evolution",
+  "level": "hard"
+ },
+ {
+  "q": "Which of the following statements about evidences of evolution is correct?",
+  "o": [
+   "The forelimbs of whales, bats, cheetahs and humans are homologous organs and indicate divergent evolution",
+   "The eyes of octopus and mammals are homologous organs",
+   "The wings of butterflies and birds are homologous organs",
+   "Homologous organs indicate convergent evolution"
+  ],
+  "a": 0,
+  "e": "Forelimbs of these mammals share a similar anatomical structure (homology, divergent evolution); wings of butterfly and bird, and eyes of octopus and mammals, are analogous (convergent evolution).",
+  "topic": "Biology – Genetics & Evolution",
+  "level": "medium"
+ },
+ {
+  "q": "The evolution of different species of Darwin's finches on the Galapagos Islands from an original seed-eating ancestor is an example of:",
+  "o": [
+   "Convergent evolution",
+   "Adaptive radiation",
+   "Industrial melanism",
+   "Genetic drift"
+  ],
+  "a": 1,
+  "e": "Starting from a point in a geographical area and radiating to other habitats to give rise to different forms is adaptive radiation; Darwin's finches and Australian marsupials are examples.",
+  "topic": "Biology – Genetics & Evolution",
+  "level": "medium"
+ },
+ {
+  "q": "Typhoid fever is caused by ______ and can be confirmed by the ______ test.",
+  "o": [
+   "Haemophilus influenzae; ELISA",
+   "Streptococcus pneumoniae; ELISA",
+   "Salmonella typhi; Widal",
+   "Plasmodium vivax; Widal"
+  ],
+  "a": 2,
+  "e": "Salmonella typhi causes typhoid; it enters the small intestine through food and water and is confirmed by the Widal test.",
+  "topic": "Biology – Biology & Human Welfare",
+  "level": "easy"
+ },
+ {
+  "q": "Pneumonia in humans, in which the alveoli get filled with fluid, is caused by:",
+  "o": [
+   "Microsporum and Trichophyton",
+   "Salmonella typhi",
+   "Streptococcus pneumoniae and Haemophilus influenzae",
+   "Rhino viruses"
+  ],
+  "a": 2,
+  "e": "Bacteria such as Streptococcus pneumoniae and Haemophilus influenzae cause pneumonia, which infects the alveoli of the lungs.",
+  "topic": "Biology – Biology & Human Welfare",
+  "level": "medium"
+ },
+ {
+  "q": "The common cold is caused by:",
+  "o": [
+   "Rhino viruses",
+   "Entamoeba histolytica",
+   "Wuchereria bancrofti",
+   "Haemophilus influenzae"
+  ],
+  "a": 0,
+  "e": "Rhino viruses infect the nose and respiratory passage but not the lungs, causing the common cold.",
+  "topic": "Biology – Biology & Human Welfare",
+  "level": "easy"
+ },
+ {
+  "q": "The high fever and chill that recur every three to four days in malaria are due to the release of a toxic substance called:",
+  "o": [
+   "Haemozoin",
+   "Interferon",
+   "Serotonin",
+   "Histamine"
+  ],
+  "a": 0,
+  "e": "When RBCs rupture, Plasmodium releases haemozoin, which is responsible for the chill and high fever.",
+  "topic": "Biology – Biology & Human Welfare",
+  "level": "medium"
+ },
+ {
+  "q": "Which of the following statements about the life cycle of Plasmodium is correct?",
+  "o": [
+   "Sporozoites are formed in human RBCs",
+   "Fertilisation and development of the parasite take place in the intestine of the female Anopheles mosquito",
+   "Gametocytes develop in the salivary glands of the mosquito",
+   "Asexual reproduction occurs only in the mosquito"
+  ],
+  "a": 1,
+  "e": "Gametocytes taken up by the female Anopheles fuse in its intestine; sporozoites form and are stored in the salivary glands; asexual reproduction occurs in human liver cells and RBCs.",
+  "topic": "Biology – Biology & Human Welfare",
+  "level": "medium"
+ },
+ {
+  "q": "Amoebiasis (amoebic dysentery) is caused by ______, and ______ act as mechanical carriers.",
+  "o": [
+   "Entamoeba histolytica; houseflies",
+   "Wuchereria malayi; houseflies",
+   "Ascaris lumbricoides; mosquitoes",
+   "Plasmodium falciparum; female Anopheles"
+  ],
+  "a": 0,
+  "e": "Entamoeba histolytica is a protozoan parasite of the large intestine; houseflies carry the parasite from faeces to food and water.",
+  "topic": "Biology – Biology & Human Welfare",
+  "level": "medium"
+ },
+ {
+  "q": "Elephantiasis (filariasis), causing chronic inflammation of the lymphatic vessels of the lower limbs, is caused by:",
+  "o": [
+   "Plasmodium, transmitted by female Anopheles",
+   "Trichophyton, transmitted through towels",
+   "Ascaris, transmitted through contaminated water",
+   "Wuchereria bancrofti and W. malayi, transmitted by female mosquito vectors"
+  ],
+  "a": 3,
+  "e": "Filarial worms Wuchereria live in lymphatic vessels for many years; the pathogens are transmitted by the bite of female mosquito vectors.",
+  "topic": "Biology – Biology & Human Welfare",
+  "level": "medium"
+ },
+ {
+  "q": "Ringworm infections of the skin, nails and scalp are caused by fungi belonging to the genera:",
+  "o": [
+   "Rhizopus, Mucor and Albugo",
+   "Aspergillus, Penicillium and Trichoderma",
+   "Microsporum, Trichophyton and Epidermophyton",
+   "Monascus, Saccharomyces and Glomus"
+  ],
+  "a": 2,
+  "e": "Many fungi of the genera Microsporum, Trichophyton and Epidermophyton cause ringworm; heat and moisture help them grow.",
+  "topic": "Biology – Biology & Human Welfare",
+  "level": "medium"
+ },
+ {
+  "q": "Each antibody molecule consists of:",
+  "o": [
+   "One heavy and one light chain",
+   "Four peptide chains – two small light chains and two longer heavy chains (H₂L₂)",
+   "Four heavy chains",
+   "Two heavy chains only"
+  ],
+  "a": 1,
+  "e": "An antibody molecule has two light and two heavy chains, hence represented as H₂L₂.",
+  "topic": "Biology – Biology & Human Welfare",
+  "level": "medium"
+ },
+ {
+  "q": "Colostrum, the yellowish fluid secreted by the mother in the initial days of lactation, provides the infant with passive immunity because it contains abundant:",
+  "o": [
+   "Memory T cells",
+   "Interferons",
+   "IgA antibodies",
+   "IgE antibodies"
+  ],
+  "a": 2,
+  "e": "Colostrum has abundant IgA antibodies to protect the infant; this is passive immunity since ready-made antibodies are given.",
+  "topic": "Biology – Biology & Human Welfare",
+  "level": "medium"
+ },
+ {
+  "q": "The primary lymphoid organs in humans, where immature lymphocytes differentiate into antigen-sensitive lymphocytes, are:",
+  "o": [
+   "Appendix and spleen",
+   "Tonsils and Peyer's patches",
+   "Bone marrow and thymus",
+   "Spleen and lymph nodes"
+  ],
+  "a": 2,
+  "e": "Bone marrow and thymus are primary lymphoid organs; spleen, lymph nodes, tonsils, Peyer's patches and appendix are secondary lymphoid organs.",
+  "topic": "Biology – Biology & Human Welfare",
+  "level": "easy"
+ },
+ {
+  "q": "Allergic reactions involve antibodies of the ______ type and the release of chemicals like histamine and serotonin from ______.",
+  "o": [
+   "IgG; neutrophils",
+   "IgA; B lymphocytes",
+   "IgE; mast cells",
+   "IgM; red blood cells"
+  ],
+  "a": 2,
+  "e": "Allergy is an exaggerated response to allergens; IgE antibodies are produced and mast cells release histamine and serotonin.",
+  "topic": "Biology – Biology & Human Welfare",
+  "level": "medium"
+ },
+ {
+  "q": "Which of the following statements about HIV is correct?",
+  "o": [
+   "After entering the body it enters macrophages, where its RNA is converted to DNA by reverse transcriptase, and it then attacks helper T lymphocytes",
+   "It mainly infects red blood cells",
+   "It is diagnosed by the Widal test",
+   "It is a DNA virus that infects B lymphocytes only"
+  ],
+  "a": 0,
+  "e": "HIV is a retrovirus; macrophages act as an HIV factory, and the virus progressively decreases helper T-lymphocytes. ELISA is a widely used diagnostic test.",
+  "topic": "Biology – Biology & Human Welfare",
+  "level": "medium"
+ },
+ {
+  "q": "Cancer cells differ from normal cells in that cancer cells:",
+  "o": [
+   "Remain confined to their original location always",
+   "Show contact inhibition more strongly",
+   "Cannot divide",
+   "Have lost the property of contact inhibition"
+  ],
+  "a": 3,
+  "e": "Normal cells show contact inhibition; cancer cells lose it and divide continuously, forming tumours; malignant tumour cells can spread (metastasis).",
+  "topic": "Biology – Biology & Human Welfare",
+  "level": "medium"
+ },
+ {
+  "q": "Match the drug with its source: a. Heroin  b. Marijuana  c. Cocaine; i. Erythroxylum coca  ii. Acetylation of morphine from Papaver somniferum  iii. Cannabis sativa – choose the correct pairs:",
+  "o": [
+   "a-ii, b-i, c-iii",
+   "a-ii, b-iii, c-i",
+   "a-iii, b-ii, c-i",
+   "a-i, b-iii, c-ii"
+  ],
+  "a": 1,
+  "e": "Heroin (diacetylmorphine) is obtained by acetylation of morphine extracted from the latex of the poppy; marijuana is a cannabinoid from Cannabis sativa; cocaine comes from the coca plant Erythroxylum coca.",
+  "topic": "Biology – Biology & Human Welfare",
+  "level": "hard"
+ },
+ {
+  "q": "Lactic acid bacteria (LAB) that convert milk to curd also improve its nutritional quality by increasing:",
+  "o": [
+   "Vitamin C",
+   "Vitamin A",
+   "Vitamin K",
+   "Vitamin B₁₂"
+  ],
+  "a": 3,
+  "e": "Lactobacillus and other LAB produce acids that coagulate milk proteins and also increase vitamin B₁₂ in curd.",
+  "topic": "Biology – Biology & Human Welfare",
+  "level": "easy"
+ },
+ {
+  "q": "The large holes in Swiss cheese are due to production of a large amount of CO₂ by the bacterium:",
+  "o": [
+   "Acetobacter aceti",
+   "Streptococcus",
+   "Propionibacterium sharmanii",
+   "Lactobacillus"
+  ],
+  "a": 2,
+  "e": "Swiss cheese gets its large holes from CO₂ produced by Propionibacterium sharmanii; Roquefort cheese is ripened by specific fungi.",
+  "topic": "Biology – Biology & Human Welfare",
+  "level": "medium"
+ },
+ {
+  "q": "Match the bioactive molecule with the microbe that produces it: a. Statins  b. Cyclosporin A  c. Streptokinase; i. Streptococcus  ii. Trichoderma polysporum  iii. Monascus purpureus – choose the correct pairs:",
+  "o": [
+   "a-ii, b-iii, c-i",
+   "a-iii, b-ii, c-i",
+   "a-i, b-ii, c-iii",
+   "a-iii, b-i, c-ii"
+  ],
+  "a": 1,
+  "e": "Statins (blood-cholesterol lowering) are from the yeast Monascus purpureus; cyclosporin A (immunosuppressant) from the fungus Trichoderma polysporum; streptokinase (clot buster) from Streptococcus.",
+  "topic": "Biology – Biology & Human Welfare",
+  "level": "medium"
+ },
+ {
+  "q": "Penicillin, the first antibiotic, was discovered by:",
+  "o": [
+   "Edward Jenner",
+   "Robert Koch",
+   "Louis Pasteur",
+   "Alexander Fleming"
+  ],
+  "a": 3,
+  "e": "Alexander Fleming discovered penicillin from Penicillium notatum; Ernest Chain and Howard Florey later established its full potential as an antibiotic.",
+  "topic": "Biology – Biology & Human Welfare",
+  "level": "easy"
+ },
+ {
+  "q": "Which of the following statements about sewage treatment is correct?",
+  "o": [
+   "A higher BOD indicates a lower polluting potential",
+   "BOD measures the amount of oxygen consumed if all organic matter in one litre of water were oxidised by bacteria",
+   "Primary treatment is a biological process using aerobic flocs",
+   "Anaerobic sludge digesters produce mainly oxygen gas"
+  ],
+  "a": 1,
+  "e": "Primary treatment is physical removal of particles; secondary (biological) treatment uses flocs; BOD indicates polluting potential (higher BOD = more pollution); anaerobic sludge digesters produce biogas (methane, H₂S, CO₂).",
+  "topic": "Biology – Biology & Human Welfare",
+  "level": "medium"
+ },
+ {
+  "q": "Biogas, produced by methanogens such as Methanobacterium, consists predominantly of:",
+  "o": [
+   "Oxygen",
+   "Methane",
+   "Nitrogen",
+   "Hydrogen"
+  ],
+  "a": 1,
+  "e": "Biogas is a mixture of gases, predominantly methane, produced by microbial activity; it can be used as fuel.",
+  "topic": "Biology – Biology & Human Welfare",
+  "level": "easy"
+ },
+ {
+  "q": "Which microbial biocontrol agent is used against butterfly caterpillars?",
+  "o": [
+   "Glomus",
+   "Bacillus thuringiensis",
+   "Rhizobium",
+   "Methanobacterium"
+  ],
+  "a": 1,
+  "e": "Spores of Bacillus thuringiensis (Bt) sprayed on plants are eaten by insect larvae; the toxin released in the gut kills caterpillars without harming other insects.",
+  "topic": "Biology – Biology & Human Welfare",
+  "level": "medium"
+ },
+ {
+  "q": "Fungi of the genus Glomus forming mycorrhiza benefit plants mainly by:",
+  "o": [
+   "Producing methane",
+   "Killing caterpillars",
+   "Fixing atmospheric nitrogen in root nodules",
+   "Absorbing phosphorus from the soil and passing it to the plant"
+  ],
+  "a": 3,
+  "e": "Mycorrhizal fungi like Glomus absorb phosphorus from the soil; such plants also show resistance to root-borne pathogens and tolerance to salinity and drought.",
+  "topic": "Biology – Biology & Human Welfare",
+  "level": "medium"
+ },
+ {
+  "q": "Match the organic acid with the microbe used in its commercial production: a. Citric acid  b. Acetic acid  c. Butyric acid  d. Lactic acid; i. Lactobacillus  ii. Clostridium butylicum  iii. Acetobacter aceti  iv. Aspergillus niger – choose the correct pairs:",
+  "o": [
+   "a-i, b-iii, c-ii, d-iv",
+   "a-iv, b-ii, c-iii, d-i",
+   "a-iv, b-iii, c-ii, d-i",
+   "a-iii, b-iv, c-ii, d-i"
+  ],
+  "a": 2,
+  "e": "Aspergillus niger (fungus) produces citric acid, Acetobacter aceti acetic acid, Clostridium butylicum butyric acid and Lactobacillus lactic acid.",
+  "topic": "Biology – Biology & Human Welfare",
+  "level": "medium"
+ },
+ {
+  "q": "Bottled fruit juices are made clearer than homemade juices by the use of:",
+  "o": [
+   "Pectinases and proteases",
+   "Streptokinase",
+   "Lipases",
+   "Amylases and lipases only"
+  ],
+  "a": 0,
+  "e": "Pectinases and proteases are used to clarify bottled juices; lipases are used in detergent formulations to remove oily stains.",
+  "topic": "Biology – Biology & Human Welfare",
+  "level": "medium"
+ },
+ {
+  "q": "Which of the following statements about the vaccine against hepatitis B is correct?",
+  "o": [
+   "It is produced from yeast using recombinant DNA technology",
+   "It contains preformed antibodies",
+   "It is obtained from Penicillium",
+   "It is produced from attenuated whole virus grown in eggs"
+  ],
+  "a": 0,
+  "e": "Recombinant DNA technology allows antigenic polypeptides of pathogens to be produced in bacteria or yeast; the hepatitis B vaccine is produced from yeast.",
+  "topic": "Biology – Biology & Human Welfare",
+  "level": "medium"
+ },
+ {
+  "q": "The enzymes called 'molecular scissors' that cut DNA at specific sites are:",
+  "o": [
+   "Reverse transcriptases",
+   "Restriction endonucleases",
+   "DNA ligases",
+   "DNA polymerases"
+  ],
+  "a": 1,
+  "e": "Restriction endonucleases recognise specific base sequences and cut DNA at specific positions; DNA ligase joins the cut ends.",
+  "topic": "Biology – Biotechnology",
+  "level": "easy"
+ },
+ {
+  "q": "The first restriction endonuclease to be isolated, which always cut DNA at a particular point by recognising a specific sequence of six base pairs, was:",
+  "o": [
+   "Pvu I",
+   "BamHI",
+   "EcoRI",
+   "Hind II"
+  ],
+  "a": 3,
+  "e": "The first restriction endonuclease, Hind II, was isolated in 1968; it recognises a specific six base pair sequence.",
+  "topic": "Biology – Biotechnology",
+  "level": "medium"
+ },
+ {
+  "q": "In the name of the restriction enzyme EcoRI, the letter 'R' is derived from:",
+  "o": [
+   "The name of the strain",
+   "The order of discovery",
+   "The recognition sequence",
+   "The word 'restriction'"
+  ],
+  "a": 0,
+  "e": "E comes from the genus Escherichia, 'co' from the species coli, R from the strain (RY 13) and the Roman numeral I indicates the order in which it was isolated.",
+  "topic": "Biology – Biotechnology",
+  "level": "medium"
+ },
+ {
+  "q": "EcoRI recognises the sequence 5'-GAATTC-3' and cuts each strand between:",
+  "o": [
+   "T and C, producing sticky ends",
+   "A and T, producing blunt ends",
+   "The two A residues, producing blunt ends",
+   "G and A, producing sticky ends"
+  ],
+  "a": 3,
+  "e": "EcoRI cuts between G and A on both strands, leaving single-stranded overhanging (sticky) ends that can join with complementary ends made by the same enzyme.",
+  "topic": "Biology – Biotechnology",
+  "level": "medium"
+ },
+ {
+  "q": "Which of the following double-stranded sequences (5'→3' on one strand) is a palindrome of the type recognised by restriction enzymes?",
+  "o": [
+   "GAATTC",
+   "GATCCA",
+   "GAATCC",
+   "AGTTCA"
+  ],
+  "a": 0,
+  "e": "A palindrome reads the same on both strands in the 5'→3' direction; the complement of GAATTC read 5'→3' is also GAATTC, while the other three give different sequences.",
+  "topic": "Biology – Biotechnology",
+  "level": "medium"
+ },
+ {
+  "q": "In agarose gel electrophoresis, DNA fragments move towards the ______ and are visualised by staining with ______ followed by UV exposure.",
+  "o": [
+   "Cathode; methylene blue",
+   "Anode; ethidium bromide",
+   "Cathode; ethidium bromide",
+   "Anode; iodine"
+  ],
+  "a": 1,
+  "e": "DNA is negatively charged and moves to the anode; smaller fragments move farther. Stained with ethidium bromide, fragments appear as bright orange bands under UV light.",
+  "topic": "Biology – Biotechnology",
+  "level": "medium"
+ },
+ {
+  "q": "In the vector pBR322, a foreign DNA is ligated at the BamHI site. Recombinant transformants will:",
+  "o": [
+   "Grow on neither ampicillin nor tetracycline media",
+   "Grow on both ampicillin and tetracycline media",
+   "Grow on tetracycline-containing medium but not on ampicillin-containing medium",
+   "Grow on ampicillin-containing medium but not on tetracycline-containing medium"
+  ],
+  "a": 3,
+  "e": "The BamHI site lies in the tetracycline resistance gene; insertion inactivates it, so recombinants lose tetracycline resistance but retain ampicillin resistance (insertional inactivation).",
+  "topic": "Biology – Biotechnology",
+  "level": "hard"
+ },
+ {
+  "q": "In the blue-white selection method, recombinant colonies appear white because the insert:",
+  "o": [
+   "Activates the gene for β-galactosidase",
+   "Kills the host bacteria",
+   "Inactivates the gene for β-galactosidase, so no blue colour forms in the presence of a chromogenic substrate",
+   "Inactivates the ampicillin resistance gene"
+  ],
+  "a": 2,
+  "e": "Insertion of DNA into the lacZ (β-galactosidase) coding sequence causes insertional inactivation; such colonies give no colour, whereas non-recombinants give blue colonies.",
+  "topic": "Biology – Biotechnology",
+  "level": "medium"
+ },
+ {
+  "q": "The Ti plasmid used as a cloning vector in plants is obtained from:",
+  "o": [
+   "Agrobacterium tumefaciens",
+   "Bacillus thuringiensis",
+   "Escherichia coli",
+   "Thermus aquaticus"
+  ],
+  "a": 0,
+  "e": "Agrobacterium tumefaciens, a pathogen of dicot plants, delivers T-DNA via its Ti plasmid; the plasmid has been modified into a non-pathogenic cloning vector.",
+  "topic": "Biology – Biotechnology",
+  "level": "easy"
+ },
+ {
+  "q": "Bacterial cells are made competent to take up recombinant DNA by treating them with:",
+  "o": [
+   "Restriction enzymes",
+   "Ethidium bromide and UV light",
+   "A specific concentration of a divalent cation such as calcium, followed by heat shock at 42 °C",
+   "Lysozyme and chilled ethanol"
+  ],
+  "a": 2,
+  "e": "Treatment with divalent cations like Ca²⁺ increases efficiency of DNA entry; cells are incubated with DNA on ice, given a brief heat shock at 42 °C and then put back on ice.",
+  "topic": "Biology – Biotechnology",
+  "level": "medium"
+ },
+ {
+  "q": "The thermostable DNA polymerase used in PCR is obtained from:",
+  "o": [
+   "Escherichia coli",
+   "Agrobacterium tumefaciens",
+   "Bacillus thuringiensis",
+   "Thermus aquaticus"
+  ],
+  "a": 3,
+  "e": "Taq polymerase, isolated from the bacterium Thermus aquaticus, remains active during the high temperature used for denaturation of DNA.",
+  "topic": "Biology – Biotechnology",
+  "level": "easy"
+ },
+ {
+  "q": "Starting from one double-stranded DNA molecule, the number of copies produced after 30 cycles of PCR (assuming 100% efficiency) is about:",
+  "o": [
+   "1.07 × 10⁹",
+   "6.0 × 10⁴",
+   "30",
+   "900"
+  ],
+  "a": 0,
+  "e": "Each cycle doubles the DNA, so copies = 2³⁰ = 1,073,741,824 ≈ 1.07 × 10⁹ (NCERT notes about a billion copies).",
+  "topic": "Biology – Biotechnology",
+  "level": "medium"
+ },
+ {
+  "q": "Match the source cell with the enzyme used to break it open for DNA isolation: a. Bacterial cell  b. Plant cell  c. Fungal cell; i. Cellulase  ii. Chitinase  iii. Lysozyme – choose the correct pairs:",
+  "o": [
+   "a-iii, b-i, c-ii",
+   "a-i, b-iii, c-ii",
+   "a-iii, b-ii, c-i",
+   "a-ii, b-i, c-iii"
+  ],
+  "a": 0,
+  "e": "Lysozyme digests bacterial walls, cellulase plant cell walls and chitinase fungal cell walls.",
+  "topic": "Biology – Biotechnology",
+  "level": "medium"
+ },
+ {
+  "q": "The processes of separation and purification of a product after biosynthesis in a bioreactor are collectively called:",
+  "o": [
+   "Downstream processing",
+   "Upstream processing",
+   "Transformation",
+   "Insertional inactivation"
+  ],
+  "a": 0,
+  "e": "After biosynthesis, the product undergoes separation and purification (downstream processing) and is formulated with preservatives before marketing.",
+  "topic": "Biology – Biotechnology",
+  "level": "easy"
+ },
+ {
+  "q": "The most commonly used bioreactors, which provide a large surface area for oxygen transfer and contain an agitator, are of the:",
+  "o": [
+   "Stirred-tank type",
+   "Sparged-tank type",
+   "Fixed-bed type",
+   "Batch-tank type"
+  ],
+  "a": 0,
+  "e": "Stirred-tank reactors are usually cylindrical with a curved base for mixing; the stirrer mixes contents and makes oxygen available throughout.",
+  "topic": "Biology – Biotechnology",
+  "level": "easy"
+ },
+ {
+  "q": "The Bt toxin genes cryIAc and cryIIAb control ______, while cryIAb controls ______.",
+  "o": [
+   "Nematodes; cotton bollworms",
+   "Mosquitoes; corn borer",
+   "Corn borer; cotton bollworms",
+   "Cotton bollworms; corn borer"
+  ],
+  "a": 3,
+  "e": "Proteins encoded by cryIAc and cryIIAb control cotton bollworms; the protein encoded by cryIAb controls the corn borer.",
+  "topic": "Biology – Biotechnology",
+  "level": "hard"
+ },
+ {
+  "q": "Bt toxin does not kill the bacterium Bacillus thuringiensis itself because:",
+  "o": [
+   "The toxin is produced only after the bacterium dies",
+   "The bacterium has an antitoxin",
+   "It exists as an inactive protoxin that becomes active only in the alkaline pH of the insect gut",
+   "The bacterium stores the toxin outside the cell wall"
+  ],
+  "a": 2,
+  "e": "The Bt toxin protein exists as an inactive protoxin; in the alkaline gut of the insect it is solubilised and activated, binds midgut epithelial cells, creates pores and causes death.",
+  "topic": "Biology – Biotechnology",
+  "level": "medium"
+ },
+ {
+  "q": "Using RNA interference, tobacco plants have been protected against the nematode:",
+  "o": [
+   "Wuchereria bancrofti",
+   "Meloidogyne incognita",
+   "Ancylostoma duodenale",
+   "Ascaris lumbricoides"
+  ],
+  "a": 1,
+  "e": "Nematode-specific genes introduced via Agrobacterium produce sense and antisense RNA forming dsRNA, which silences the specific mRNA of Meloidogyne incognita so it cannot survive in transgenic roots.",
+  "topic": "Biology – Biotechnology",
+  "level": "medium"
+ },
+ {
+  "q": "In 1983, Eli Lilly produced human insulin using rDNA technology by:",
+  "o": [
+   "Preparing DNA sequences for chains A and B, producing them separately in E. coli and combining them by disulphide bonds",
+   "Producing insulin in transgenic cows",
+   "Extracting proinsulin from pig pancreas",
+   "Producing the C-peptide in E. coli and removing chains A and B"
+  ],
+  "a": 0,
+  "e": "Two DNA sequences for the A and B chains were introduced into plasmids of E. coli; the chains were produced separately, extracted and combined by creating disulphide bonds.",
+  "topic": "Biology – Biotechnology",
+  "level": "medium"
+ },
+ {
+  "q": "The first clinical gene therapy was given in 1990 to a 4-year-old girl suffering from:",
+  "o": [
+   "Sickle-cell anaemia",
+   "Haemophilia",
+   "Adenosine deaminase (ADA) deficiency",
+   "Cystic fibrosis"
+  ],
+  "a": 2,
+  "e": "ADA deficiency, caused by deletion of the gene for adenosine deaminase, was the first disorder treated by gene therapy in 1990.",
+  "topic": "Biology – Biotechnology",
+  "level": "medium"
+ },
+ {
+  "q": "The first transgenic cow, Rosie, produced milk containing:",
+  "o": [
+   "Bt toxin protein",
+   "Human insulin, at 2.4 grams per litre",
+   "Human α-lactalbumin, with protein content of 2.4 grams per litre",
+   "Human α-1-antitrypsin, at 24 grams per litre"
+  ],
+  "a": 2,
+  "e": "In 1997 Rosie produced human protein-enriched milk (2.4 g per litre) containing human α-lactalbumin, nutritionally more balanced for human babies than natural cow milk.",
+  "topic": "Biology – Biotechnology",
+  "level": "hard"
+ },
+ {
+  "q": "The Indian Government has set up an organisation to make decisions regarding the validity of GM research and the safety of introducing GM organisms for public services. It is the:",
+  "o": [
+   "Indian Council of Medical Research (ICMR)",
+   "Central Drug Research Institute (CDRI)",
+   "National Botanical Research Institute (NBRI)",
+   "Genetic Engineering Appraisal Committee (GEAC)"
+  ],
+  "a": 3,
+  "e": "GEAC decides on the validity of GM research and the safety of introducing GM organisms for public services.",
+  "topic": "Biology – Biotechnology",
+  "level": "medium"
+ },
+ {
+  "q": "ELISA, a technique used for early diagnosis of infections, is based on the principle of:",
+  "o": [
+   "Antigen–antibody interaction",
+   "Insertional inactivation",
+   "Gel electrophoresis of DNA",
+   "Amplification of nucleic acids"
+  ],
+  "a": 0,
+  "e": "ELISA detects the presence of antigens (proteins, glycoproteins) or antibodies synthesised against the pathogen, based on antigen–antibody interaction.",
+  "topic": "Biology – Biotechnology",
+  "level": "easy"
+ },
+ {
+  "q": "In E. coli cloning vectors, genes encoding resistance to antibiotics such as ampicillin, tetracycline, chloramphenicol or kanamycin serve as:",
+  "o": [
+   "Promoters for the inserted gene",
+   "Origins of replication",
+   "Recognition sites for restriction enzymes",
+   "Selectable markers to distinguish transformants from non-transformants"
+  ],
+  "a": 3,
+  "e": "Selectable markers help identify and eliminate non-transformants and selectively permit growth of transformants.",
+  "topic": "Biology – Biotechnology",
+  "level": "medium"
+ },
+ {
+  "q": "During isolation of DNA, the purified DNA finally precipitates out on addition of:",
+  "o": [
+   "Ethidium bromide",
+   "Ribonuclease",
+   "Lysozyme",
+   "Chilled ethanol"
+  ],
+  "a": 3,
+  "e": "After removing RNA and proteins (with ribonuclease and protease), chilled ethanol precipitates DNA as a collection of fine threads in suspension, which can be removed by spooling.",
+  "topic": "Biology – Biotechnology",
+  "level": "medium"
+ },
+ {
+  "q": "The logistic (Verhulst–Pearl) growth model of a population is described by:",
+  "o": [
+   "dN/dt = rN",
+   "dN/dt = rK",
+   "dN/dt = rN[(K − N)/K]",
+   "Nt = N0 + rt"
+  ],
+  "a": 2,
+  "e": "Logistic growth includes the carrying capacity K; exponential growth (unlimited resources) is dN/dt = rN.",
+  "topic": "Biology – Ecology",
+  "level": "medium"
+ },
+ {
+  "q": "In a pond there were 20 lotus plants last year, and through reproduction 8 new plants were added, taking the current population to 28. The birth rate is:",
+  "o": [
+   "8 offspring per lotus per year",
+   "1.4 offspring per lotus per year",
+   "0.4 offspring per lotus per year",
+   "0.28 offspring per lotus per year"
+  ],
+  "a": 2,
+  "e": "Birth rate = new individuals / initial population = 8/20 = 0.4 per lotus per year.",
+  "topic": "Biology – Ecology",
+  "level": "medium"
+ },
+ {
+  "q": "If 4 individuals in a laboratory population of 40 fruit flies died during a specified interval, say a week, the death rate is:",
+  "o": [
+   "4 individuals per fruit fly per week",
+   "0.4 individuals per fruit fly per week",
+   "0.1 individuals per fruit fly per week",
+   "10 individuals per fruit fly per week"
+  ],
+  "a": 2,
+  "e": "Death rate = 4/40 = 0.1 individuals per fruit fly per week.",
+  "topic": "Biology – Ecology",
+  "level": "easy"
+ },
+ {
+  "q": "An age pyramid of a population that is bell-shaped indicates that the population is:",
+  "o": [
+   "Declining",
+   "Extinct",
+   "Stable",
+   "Expanding"
+  ],
+  "a": 2,
+  "e": "Triangular pyramids indicate expanding populations, bell-shaped indicate stable and urn-shaped indicate declining populations.",
+  "topic": "Biology – Ecology",
+  "level": "medium"
+ },
+ {
+  "q": "Match the interaction with its effect on species A and B: a. Mutualism  b. Competition  c. Commensalism  d. Amensalism; i. + and 0  ii. − and 0  iii. + and +  iv. − and − – choose the correct pairs:",
+  "o": [
+   "a-iv, b-iii, c-i, d-ii",
+   "a-iii, b-iv, c-i, d-ii",
+   "a-iii, b-iv, c-ii, d-i",
+   "a-i, b-iv, c-iii, d-ii"
+  ],
+  "a": 1,
+  "e": "Mutualism benefits both (+/+); competition harms both (−/−); commensalism benefits one with no effect on the other (+/0); amensalism harms one with no effect on the other (−/0).",
+  "topic": "Biology – Ecology",
+  "level": "medium"
+ },
+ {
+  "q": "'Two closely related species competing for the same resources cannot co-exist indefinitely and the competitively inferior one will be eliminated eventually.' This is:",
+  "o": [
+   "Verhulst–Pearl logistic principle",
+   "Allen's rule",
+   "Gause's competitive exclusion principle",
+   "Rivet popper hypothesis"
+  ],
+  "a": 2,
+  "e": "This is Gause's competitive exclusion principle; resource partitioning (e.g., MacArthur's warblers) can allow co-existence.",
+  "topic": "Biology – Ecology",
+  "level": "medium"
+ },
+ {
+  "q": "The Mediterranean orchid Ophrys gets pollinated by a species of bee through:",
+  "o": [
+   "Wind carrying pollen to the bee",
+   "Providing egg-laying sites in its ovary",
+   "Sexual deceit, as a petal resembles the female bee and the male bee 'pseudocopulates' with it",
+   "Offering large amounts of nectar"
+  ],
+  "a": 2,
+  "e": "One petal of Ophrys bears an uncanny resemblance to the female bee; the male bee pseudocopulates with the flower and gets dusted with pollen.",
+  "topic": "Biology – Ecology",
+  "level": "medium"
+ },
+ {
+  "q": "The cuckoo lays its eggs in the nest of the crow and lets the host incubate them. This is an example of:",
+  "o": [
+   "Amensalism",
+   "Brood parasitism",
+   "Mutualism",
+   "Commensalism"
+  ],
+  "a": 1,
+  "e": "In brood parasitism the parasitic bird lays eggs in the host's nest; the cuckoo's eggs have evolved to resemble the host's in size and colour.",
+  "topic": "Biology – Ecology",
+  "level": "easy"
+ },
+ {
+  "q": "Which of the following is an example of commensalism?",
+  "o": [
+   "An orchid growing as an epiphyte on a mango branch",
+   "Fig trees and their pollinator wasps",
+   "Mycorrhizae between fungi and plant roots",
+   "Lichens formed by algae and fungi"
+  ],
+  "a": 0,
+  "e": "The orchid benefits while the mango tree derives no benefit (+/0); the other three are examples of mutualism.",
+  "topic": "Biology – Ecology",
+  "level": "easy"
+ },
+ {
+  "q": "If the gross primary productivity of an ecosystem is 100 kcal m⁻² yr⁻¹ and respiration losses are 30 kcal m⁻² yr⁻¹, the net primary productivity is:",
+  "o": [
+   "3.3 kcal m⁻² yr⁻¹",
+   "130 kcal m⁻² yr⁻¹",
+   "70 kcal m⁻² yr⁻¹",
+   "30 kcal m⁻² yr⁻¹"
+  ],
+  "a": 2,
+  "e": "NPP = GPP − R = 100 − 30 = 70 kcal m⁻² yr⁻¹; it is the biomass available for consumption by heterotrophs.",
+  "topic": "Biology – Ecology",
+  "level": "medium"
+ },
+ {
+  "q": "According to NCERT, the annual net primary productivity of the whole biosphere is approximately ______ (dry weight), of which the oceans contribute only ______.",
+  "o": [
+   "100 billion tons; 70 billion tons",
+   "55 billion tons; 170 billion tons",
+   "170 billion tons; 55 billion tons",
+   "170 million tons; 55 million tons"
+  ],
+  "a": 2,
+  "e": "Annual NPP of the biosphere is about 170 billion tons of organic matter; despite occupying about 70% of the surface, oceans account for only 55 billion tons.",
+  "topic": "Biology – Ecology",
+  "level": "hard"
+ },
+ {
+  "q": "If the producers of a food chain fix 10,000 J of energy, according to Lindeman's 10 per cent law the energy available to the tertiary consumers is:",
+  "o": [
+   "10 J",
+   "1 J",
+   "1000 J",
+   "100 J"
+  ],
+  "a": 0,
+  "e": "Only about 10% passes to each next level: 10,000 → 1000 (primary) → 100 (secondary) → 10 J (tertiary consumers).",
+  "topic": "Biology – Ecology",
+  "level": "medium"
+ },
+ {
+  "q": "Which of the following statements about ecological pyramids is correct?",
+  "o": [
+   "The pyramid of numbers is always upright",
+   "The pyramid of energy is always upright and can never be inverted",
+   "The pyramid of biomass in the sea is always upright",
+   "Ecological pyramids accommodate food webs and saprophytes"
+  ],
+  "a": 1,
+  "e": "Energy is always lost as heat at each step, so the energy pyramid is always upright; the biomass pyramid in the sea is generally inverted, and pyramids do not account for food webs or saprophytes.",
+  "topic": "Biology – Ecology",
+  "level": "medium"
+ },
+ {
+  "q": "The correct sequence of steps in the decomposition of detritus is:",
+  "o": [
+   "Fragmentation → catabolism → leaching → mineralisation → humification",
+   "Fragmentation → leaching → catabolism → humification → mineralisation",
+   "Leaching → fragmentation → catabolism → mineralisation → humification",
+   "Catabolism → fragmentation → leaching → humification → mineralisation"
+  ],
+  "a": 1,
+  "e": "Detritivores fragment detritus, soluble nutrients leach into soil, enzymes catabolise it, humus accumulates (humification) and is finally mineralised to release inorganic nutrients.",
+  "topic": "Biology – Ecology",
+  "level": "medium"
+ },
+ {
+  "q": "Which of the following statements about humus is correct?",
+  "o": [
+   "It is a crystalline substance that holds no nutrients",
+   "It decomposes very rapidly and is light coloured",
+   "It is dark coloured, amorphous, highly resistant to microbial action, decomposes extremely slowly and is colloidal",
+   "It is formed by leaching of water-soluble nutrients"
+  ],
+  "a": 2,
+  "e": "Humus is resistant to microbial action, decomposes very slowly, and being colloidal serves as a reservoir of nutrients.",
+  "topic": "Biology – Ecology",
+  "level": "medium"
+ },
+ {
+  "q": "Of the incident solar radiation, photosynthetically active radiation (PAR) forms ______, and plants capture only ______ of the PAR.",
+  "o": [
+   "Less than 50%; 30–40%",
+   "About 10%; 2–10%",
+   "Less than 50%; 2–10%",
+   "About 90%; 50%"
+  ],
+  "a": 2,
+  "e": "Less than 50% of incident solar radiation is PAR, and plants capture only 2–10 per cent of it; this small amount sustains the entire living world.",
+  "topic": "Biology – Ecology",
+  "level": "hard"
+ },
+ {
+  "q": "India has only 2.4 per cent of the world's land area, but its share of global species diversity is about:",
+  "o": [
+   "24 per cent",
+   "8.1 per cent",
+   "2.4 per cent",
+   "50 per cent"
+  ],
+  "a": 1,
+  "e": "India is one of the 12 mega-diversity countries, with an impressive 8.1 per cent of global species diversity.",
+  "topic": "Biology – Ecology",
+  "level": "medium"
+ },
+ {
+  "q": "In the species–area relationship log S = log C + Z log A, the value of Z for very large areas such as entire continents is found to be:",
+  "o": [
+   "Steeper, in the range of 0.6 to 1.2",
+   "Exactly 1",
+   "Always 0.1 to 0.2",
+   "Zero"
+  ],
+  "a": 0,
+  "e": "Z (slope) lies in the range 0.1–0.2 regardless of taxonomic group or region, but for very large areas like entire continents it is much steeper (0.6–1.2).",
+  "topic": "Biology – Ecology",
+  "level": "hard"
+ },
+ {
+  "q": "The 'rivet popper hypothesis', which uses the analogy of an airplane to explain the role of species in ecosystem functioning, was proposed by:",
+  "o": [
+   "David Tilman",
+   "Robert May",
+   "Paul Ehrlich",
+   "Alexander von Humboldt"
+  ],
+  "a": 2,
+  "e": "Paul Ehrlich compared an ecosystem to an airplane whose rivets are species; losing key species (rivets on wings) is a serious threat.",
+  "topic": "Biology – Ecology",
+  "level": "medium"
+ },
+ {
+  "q": "The introduction of the Nile perch into Lake Victoria in East Africa led to the extinction of more than 200 species of cichlid fish. This is an example of:",
+  "o": [
+   "Habitat fragmentation",
+   "Alien species invasion",
+   "Co-extinction",
+   "Over-exploitation"
+  ],
+  "a": 1,
+  "e": "The Nile perch is an alien (introduced) species; alien species invasions are one of the 'evil quartet' causes of biodiversity loss.",
+  "topic": "Biology – Ecology",
+  "level": "medium"
+ },
+ {
+  "q": "Which of the following is an ex situ method of biodiversity conservation?",
+  "o": [
+   "Sacred groves",
+   "Biosphere reserves",
+   "National parks",
+   "Cryopreservation of gametes of threatened species"
+  ],
+  "a": 3,
+  "e": "Ex situ conservation protects species outside their natural habitat, e.g., zoos, botanical gardens, seed banks and cryopreservation; the others are in situ methods.",
+  "topic": "Biology – Ecology",
+  "level": "medium"
+ },
+ {
+  "q": "Of the 34 biodiversity hotspots in the world, those that cover India's exceptionally high biodiversity regions are:",
+  "o": [
+   "Western Ghats, Thar desert and Sundarbans",
+   "Western Ghats and Sri Lanka, Indo-Burma, and Himalaya",
+   "Eastern Ghats, Deccan plateau and Himalaya",
+   "Indo-Gangetic plains, Western Ghats and Andaman"
+  ],
+  "a": 1,
+  "e": "Three of the 34 hotspots – Western Ghats and Sri Lanka, Indo-Burma and Himalaya – cover India's biodiversity-rich regions.",
+  "topic": "Biology – Ecology",
+  "level": "medium"
+ },
+ {
+  "q": "The historic Convention on Biological Diversity ('The Earth Summit') was held in 1992 at:",
+  "o": [
+   "Rio de Janeiro",
+   "Johannesburg",
+   "Stockholm",
+   "Kyoto"
+  ],
+  "a": 0,
+  "e": "The Earth Summit was held in Rio de Janeiro in 1992; the World Summit on Sustainable Development was held in Johannesburg in 2002.",
+  "topic": "Biology – Ecology",
+  "level": "medium"
+ },
+ {
+  "q": "The mass of living material present at a trophic level at a particular time is called the:",
+  "o": [
+   "Standing crop",
+   "Detritus",
+   "Secondary productivity",
+   "Net primary productivity"
+  ],
+  "a": 0,
+  "e": "Each trophic level has a certain mass of living material at a particular time called the standing crop, measured as biomass or number per unit area.",
+  "topic": "Biology – Ecology",
+  "level": "medium"
+ },
+ {
+  "q": "In the logistic growth curve, when the population density reaches the carrying capacity (N = K), the population growth rate becomes:",
+  "o": [
+   "Equal to r",
+   "Zero",
+   "Negative infinity",
+   "Maximum"
+  ],
+  "a": 1,
+  "e": "With N = K, (K − N)/K = 0, so dN/dt = rN × 0 = 0; the population reaches the asymptote.",
+  "topic": "Biology – Ecology",
+  "level": "easy"
+ },
+ {
+  "q": "The relationship between fig trees and the wasps that pollinate them is an example of:",
+  "o": [
+   "Parasitism",
+   "Amensalism",
+   "Mutualism",
+   "Competition"
+  ],
+  "a": 2,
+  "e": "The female wasp pollinates the fig inflorescence while searching for egg-laying sites; the fig offers the wasp egg-laying sites and food for its larvae, so both benefit.",
+  "topic": "Biology – Ecology",
+  "level": "medium"
+ }
+]
