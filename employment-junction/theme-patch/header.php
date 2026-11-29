@@ -63,7 +63,8 @@ $ejhd_nav   = array(
 	array( '/syllabus/', 'Syllabus', '' ),
 	array( '/exam-dates/', 'Exam Dates', '' ),
 	array( '/daily-current-affairs/', 'Current Affairs', '' ),
-	array( '/free-mock-test/', 'Mock Tests', 'hot' ),
+	array( '/competitive-exams/', 'Exam Prep', 'hot' ),
+	array( '/free-mock-test/', 'Mock Tests', '' ),
 	array( '/employment-news-this-week/', 'Employment News', '' ),
 );
 ?>
@@ -99,7 +100,7 @@ $ejhd_nav   = array(
 	<nav class="ejhd-nav" aria-label="Primary">
 		<ul>
 			<?php foreach ( $ejhd_nav as $ejhd_i ) :
-				$ejhd_on = ( '/' === $ejhd_i[0] ) ? ( '//' === $ejhd_path || '/' === $ejhd_path ) : ( 0 === strpos( $ejhd_path, $ejhd_i[0] ) || ( '/free-mock-test/' === $ejhd_i[0] && 0 === strpos( $ejhd_path, '/mock-test/' ) ) );
+				$ejhd_on = ( '/' === $ejhd_i[0] ) ? ( '//' === $ejhd_path || '/' === $ejhd_path ) : ( 0 === strpos( $ejhd_path, $ejhd_i[0] ) || ( '/free-mock-test/' === $ejhd_i[0] && 0 === strpos( $ejhd_path, '/mock-test/' ) ) || ( '/competitive-exams/' === $ejhd_i[0] && 0 === strpos( $ejhd_path, '/exam/' ) ) );
 				?>
 				<li><a class="<?php echo esc_attr( trim( $ejhd_i[2] . ( $ejhd_on ? ' on' : '' ) ) ); ?>" href="<?php echo esc_url( home_url( $ejhd_i[0] ) ); ?>"><?php echo esc_html( $ejhd_i[1] ); ?></a></li>
 			<?php endforeach; ?>

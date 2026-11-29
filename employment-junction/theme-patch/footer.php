@@ -38,6 +38,8 @@ $ejft_cols = array(
 		'/delhi-govt-jobs-2026/'         => 'Delhi',
 	),
 	'Exam Preparation' => array(
+		'/competitive-exams/'         => 'Competitive Exam Prep',
+		'/exam/upsc-cse/'             => 'UPSC (IAS) Preparation',
 		'/free-mock-test/'            => 'Free Mock Tests',
 		'/daily-current-affairs/'     => 'Daily Current Affairs',
 		'/syllabus/'                  => 'Syllabus & Exam Pattern',
