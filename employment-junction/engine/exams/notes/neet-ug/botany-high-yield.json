@@ -1,0 +1,193 @@
+{
+  "id": "botany-high-yield",
+  "order": 10,
+  "title": "NEET Botany High-Yield Notes (NCERT)",
+  "intro": "These notes cover the Botany chapters of the current (rationalised) NCERT Class 11 and 12 Biology books that give NEET its most frequent questions, with every fact kept at NCERT level. Read each section with the matching NCERT chapter open, mark the lines you keep forgetting, and use the quick revision list in the last week before the exam. They are also useful for board exams and other medical and agriculture entrance tests that follow NCERT.",
+  "sections": [
+    {
+      "h": "The Living World, Five Kingdoms and the Plant Kingdom",
+      "points": [
+        "Binomial nomenclature, given by Carolus Linnaeus, names every organism with two words – the genus (capital first letter) and the specific epithet – printed in italics or underlined separately when handwritten, as in Mangifera indica.",
+        "The taxonomic hierarchy runs Kingdom → Phylum (Division for plants) → Class → Order → Family → Genus → Species, with species as the basic unit; for man it is Animalia, Chordata, Mammalia, Primata, Hominidae, Homo, sapiens.",
+        "R.H. Whittaker (1969) proposed the five kingdoms – Monera, Protista, Fungi, Plantae and Animalia – using cell structure, body organisation, mode of nutrition, reproduction and phylogenetic relationships.",
+        "Archaebacteria live in harsh habitats: halophiles in salty areas, thermoacidophiles in hot springs and methanogens in marshes and the gut of ruminants, where they produce methane (biogas) from dung.",
+        "Cyanobacteria such as Nostoc and Anabaena fix nitrogen in specialised cells called heterocysts, while Mycoplasma has no cell wall, is the smallest known living cell and can survive without oxygen.",
+        "Among protists, diatoms (chrysophytes) are the chief producers in the oceans and their silica walls form diatomaceous earth, dinoflagellates like Gonyaulax cause red tides, and Euglena has a protein-rich pellicle instead of a cell wall.",
+        "Fungi have chitin cell walls; Phycomycetes (Mucor, Rhizopus, Albugo) have coenocytic hyphae, Ascomycetes (Aspergillus, Claviceps, Neurospora) form ascospores, Basidiomycetes (Agaricus, Ustilago, Puccinia) form basidiospores, and Deuteromycetes (Alternaria, Colletotrichum, Trichoderma) have no known sexual phase.",
+        "Viroids, discovered by T.O. Diener in 1971, are free RNA without a protein coat and cause potato spindle tuber disease; lichens are algae (phycobiont) and fungi (mycobiont) living together and do not grow in polluted areas.",
+        "Green algae (Chlorophyceae) have chlorophyll a and b and store starch, brown algae (Phaeophyceae) have chlorophyll a, c and fucoxanthin and store laminarin or mannitol, and red algae (Rhodophyceae) have phycoerythrin and store floridean starch.",
+        "Bryophytes, the amphibians of the plant kingdom, have a dominant gametophyte with a dependent sporophyte; pteridophytes are the first terrestrial plants with xylem and phloem; gymnosperms have naked ovules; in angiosperms ovules are enclosed in an ovary and double fertilisation occurs."
+      ]
+    },
+    {
+      "h": "Morphology and Anatomy of Flowering Plants",
+      "points": [
+        "Roots are modified for storage (carrot, turnip, sweet potato), support as prop roots (banyan) and stilt roots (maize, sugarcane), and respiration as pneumatophores (Rhizophora in swamps).",
+        "Stems are modified as tendrils (cucumber, pumpkin, grapevine), thorns (Citrus, Bougainvillea) and underground food-storing stems (potato, ginger, turmeric, Colocasia).",
+        "Phyllotaxy is alternate in china rose, mustard and sunflower, opposite in Calotropis and guava, and whorled in Alstonia.",
+        "Placentation is marginal in pea, axile in china rose, tomato and lemon, parietal in mustard and Argemone, free central in Dianthus and Primrose, and basal in sunflower and marigold.",
+        "Aestivation is valvate in Calotropis, twisted in china rose, lady's finger and cotton, imbricate in Cassia and gulmohur, and vexillary (papilionaceous) in pea and bean.",
+        "Xylem consists of tracheids, vessels, xylem fibres and xylem parenchyma, while phloem of angiosperms has sieve tube elements, companion cells, phloem parenchyma and phloem fibres; gymnosperms have albuminous cells and sieve cells instead.",
+        "Protoxylem lies towards the centre (endarch) in stems and towards the periphery (exarch) in roots; roots have radial vascular bundles, while stems and leaves have conjoint bundles.",
+        "Dicot stems have open conjoint bundles (with cambium) arranged in a ring, whereas monocot stems have closed bundles scattered in the ground tissue, each with a sclerenchymatous bundle sheath and water-containing cavities.",
+        "A dicot root usually has two to four xylem and phloem patches, whereas a monocot root has more than six (polyarch); the endodermis bears Casparian strips of suberin on its radial and inner tangential walls.",
+        "A dorsiventral (dicot) leaf has mesophyll differentiated into palisade and spongy parenchyma, while an isobilateral (monocot) leaf has stomata on both surfaces, undifferentiated mesophyll and, in grasses, bulliform cells and dumb-bell shaped guard cells."
+      ]
+    },
+    {
+      "h": "Cell: The Unit of Life",
+      "points": [
+        "Schleiden (1838) and Schwann (1839) proposed the cell theory, and Rudolf Virchow (1855) added that new cells arise from pre-existing cells (Omnis cellula-e cellula).",
+        "Mycoplasma is the smallest cell (about 0.3 µm), bacteria are 3 to 5 µm and human red blood cells are about 7.0 µm in diameter.",
+        "The prokaryotic cell envelope has three layers – glycocalyx, cell wall and plasma membrane – and infoldings of the membrane called mesosomes help in wall formation, DNA replication, respiration and secretion.",
+        "The fluid mosaic model of the plasma membrane was proposed by Singer and Nicolson in 1972; the quasi-fluid lipid layer lets proteins move laterally.",
+        "Prokaryotes have 70S ribosomes (50S + 30S subunits) and eukaryotes have 80S ribosomes (60S + 40S subunits), where S stands for the Svedberg unit of sedimentation.",
+        "The Golgi apparatus has a cis (forming) face and a trans (maturing) face and is the main site of glycoprotein and glycolipid formation; lysosomes contain hydrolytic enzymes that work best at acidic pH.",
+        "Mitochondria are double-membraned with inner folds called cristae, and they contain their own single circular DNA, a few RNA molecules and 70S ribosomes; chloroplasts likewise have their own DNA and 70S ribosomes.",
+        "Cilia and flagella have a 9+2 arrangement of microtubules in the axoneme, while centrioles and basal bodies have a cartwheel arrangement of nine peripheral triplet fibrils.",
+        "Based on the position of the centromere, chromosomes are metacentric (middle), sub-metacentric (slightly away from middle), acrocentric (close to one end) or telocentric (terminal)."
+      ]
+    },
+    {
+      "h": "Cell Cycle and Cell Division",
+      "points": [
+        "A typical human cell in culture divides about once in 24 hours, while yeast completes its cell cycle in about 90 minutes.",
+        "Interphase occupies more than 95 per cent of the cell cycle and has three phases: G1 (growth), S (DNA synthesis, DNA content doubles from 2C to 4C but chromosome number stays the same) and G2 (preparation for division).",
+        "Cells that stop dividing exit G1 and enter an inactive stage called the quiescent stage (G0), where they remain metabolically active.",
+        "In mitosis, chromosomes condense in prophase, align at the metaphase plate in metaphase (best stage to study chromosome morphology), sister chromatids separate in anaphase, and nuclear envelopes re-form in telophase.",
+        "In plant cells cytokinesis occurs by cell plate formation from the centre outwards, while animal cells divide by a furrow in the plasma membrane; if karyokinesis is not followed by cytokinesis a multinucleate condition results, as in the free-nuclear endosperm of coconut.",
+        "Prophase I of meiosis has five stages: leptotene, zygotene (synapsis with synaptonemal complex formation; the paired chromosomes are called bivalents or tetrads), pachytene, diplotene and diakinesis.",
+        "Crossing over takes place in pachytene at recombination nodules and is catalysed by the enzyme recombinase.",
+        "In diplotene the synaptonemal complex dissolves and X-shaped chiasmata become visible; in oocytes of some vertebrates diplotene can last for months or years; diakinesis shows terminalisation of chiasmata.",
+        "Meiosis I is reductional (homologous chromosomes separate) while meiosis II resembles mitosis; meiosis keeps the chromosome number constant across generations and increases genetic variability."
+      ]
+    },
+    {
+      "h": "Photosynthesis in Higher Plants",
+      "points": [
+        "Priestley (1770) showed that plants restore air that a burning candle or a mouse would spoil, Jan Ingenhousz showed that sunlight is essential for this, and Julius von Sachs (1854) showed that glucose is made in the green parts and stored as starch.",
+        "T.W. Engelmann, using a prism and aerobic bacteria on the alga Cladophora, found that oxygen was released mainly in blue and red light, giving the first action spectrum; Cornelius van Niel showed that the oxygen evolved by green plants comes from water.",
+        "The reaction centre of Photosystem I is chlorophyll a with an absorption peak at 700 nm (P700), and that of Photosystem II absorbs at 680 nm (P680).",
+        "Splitting of water is linked with PS II and releases oxygen, protons and electrons on the inner side of the thylakoid membrane; in non-cyclic photophosphorylation both photosystems work in series (Z scheme) and form ATP and NADPH.",
+        "Cyclic photophosphorylation involves only PS I, forms ATP but no NADPH, and occurs in the stroma lamellae, which lack PS II and NADP reductase.",
+        "ATP is made by chemiosmosis: protons build up in the lumen and flow back to the stroma through the CF0 channel of ATP synthase, whose CF1 part makes ATP.",
+        "The Calvin cycle has three stages – carboxylation of RuBP by RuBisCO, reduction and regeneration of RuBP – and its first stable product is the 3-carbon compound 3-phosphoglyceric acid (PGA).",
+        "Each CO2 fixed needs 3 ATP and 2 NADPH, so making one glucose molecule needs 6 turns of the cycle, 18 ATP and 12 NADPH.",
+        "C4 plants (such as maize and sorghum) have Kranz anatomy; PEP carboxylase in mesophyll cells fixes CO2 into the 4-carbon oxaloacetic acid (OAA), while bundle sheath cells, rich in RuBisCO and lacking PEPcase, run the Calvin cycle.",
+        "In photorespiration RuBisCO binds O2 instead of CO2, so no sugar, ATP or NADPH is produced and fixed carbon is lost as CO2; it does not occur in C4 plants, and Blackman's law of limiting factors (1905) explains how the slowest factor controls the rate of photosynthesis."
+      ]
+    },
+    {
+      "h": "Respiration in Plants",
+      "points": [
+        "Glycolysis (the EMP pathway, after Embden, Meyerhof and Parnas) occurs in the cytoplasm of all living organisms and breaks one glucose into two molecules of pyruvic acid.",
+        "Pyruvic acid is converted to lactic acid in animal muscle under low oxygen, to ethanol and CO2 in yeast during fermentation, and yeasts poison themselves to death when alcohol concentration reaches about 13 per cent.",
+        "In aerobic respiration, pyruvic acid enters the mitochondrial matrix and is converted to acetyl CoA by pyruvate dehydrogenase, releasing CO2 and forming NADH.",
+        "The Krebs (citric acid / TCA) cycle, worked out by Hans Krebs, starts when acetyl CoA joins oxaloacetic acid to form citric acid in a reaction catalysed by citrate synthase.",
+        "For each pyruvic acid oxidised, the link reaction and Krebs cycle together give 4 NADH, 1 FADH2 and 1 ATP (through GTP), with three molecules of CO2 released.",
+        "The electron transport system lies in the inner mitochondrial membrane; electrons from NADH enter through complex I (NADH dehydrogenase), from FADH2 through complex II, pass via ubiquinone, cytochromes and cytochrome c oxidase (complex IV), and oxygen is the final hydrogen acceptor forming water.",
+        "ATP is synthesised by complex V (ATP synthase), whose F0 part forms the proton channel and F1 part is the site of ATP synthesis.",
+        "As per NCERT, one NADH gives 3 ATP and one FADH2 gives 2 ATP, so complete aerobic breakdown of one glucose gives a net gain of 38 ATP.",
+        "Respiration is called an amphibolic pathway because it is used both for breaking down (catabolism) and for building up (anabolism) of molecules such as fatty acids and amino acids.",
+        "Respiratory quotient (RQ = CO2 evolved ÷ O2 consumed) is 1 for carbohydrates, less than 1 for fats (about 0.7 for tripalmitin) and about 0.9 for proteins."
+      ]
+    },
+    {
+      "h": "Plant Growth and Development",
+      "points": [
+        "Growth has three phases – meristematic, elongation and maturation – and the total growth plotted against time gives a sigmoid (S-shaped) curve.",
+        "In arithmetic growth only one daughter cell keeps dividing and growth follows Lt = L0 + rt; in geometric growth both cells divide and growth follows W1 = W0 e^(rt), where r is the relative growth rate.",
+        "Plants show plasticity, for example heterophylly in cotton, coriander and larkspur (leaves of juvenile and mature plants differ) and in buttercup (leaves in air and water differ due to environment).",
+        "Charles and Francis Darwin observed phototropic bending of canary grass coleoptiles, and F.W. Went isolated auxin from Avena coleoptile tips; IAA and IBA are natural auxins while NAA and 2,4-D are synthetic.",
+        "Auxins cause apical dominance, initiate rooting in stem cuttings, induce parthenocarpy (as in tomato), prevent premature fruit and leaf drop, and 2,4-D is used to kill dicot weeds.",
+        "Gibberellins were found from the fungus Gibberella fujikuroi, which causes the bakanae (foolish seedling) disease of rice studied by E. Kurosawa; more than 100 gibberellins are known and GA3 was the first to be discovered.",
+        "Gibberellins increase the length of grape stalks, elongate and improve the shape of apples, increase sugarcane yield by as much as 20 tonnes per acre, speed up malting in brewing, and cause bolting in beet and cabbage.",
+        "Cytokinin was first found as kinetin from autoclaved herring sperm DNA by Skoog and Miller, and zeatin was isolated from corn kernels and coconut milk; cytokinins promote cell division, delay leaf senescence and help overcome apical dominance.",
+        "Ethylene is a gaseous PGR that promotes fruit ripening and the respiratory climacteric, horizontal growth of seedlings, apical hook formation, rapid internode elongation in deep water rice, and is used to synchronise flowering in pineapple; ethephon is its common source.",
+        "Abscisic acid (ABA) is the stress hormone: it inhibits growth, closes stomata, induces seed dormancy and acts as an antagonist of gibberellins; it was earlier identified as inhibitor-B, abscission II and dormin."
+      ]
+    },
+    {
+      "h": "Sexual Reproduction in Flowering Plants",
+      "points": [
+        "A typical anther is bilobed, dithecous and tetrasporangiate, and the microsporangium wall has four layers – epidermis, endothecium, middle layers and tapetum, which nourishes developing pollen and has cells with dense cytoplasm and often more than one nucleus.",
+        "The outer pollen wall (exine) is made of sporopollenin, one of the most resistant organic materials known, and has germ pores where sporopollenin is absent; the inner wall is the intine.",
+        "In over 60 per cent of angiosperms pollen is shed at the 2-celled stage (vegetative and generative cell); pollen of rice and wheat stays viable for about 30 minutes, and pollen can be stored for years in liquid nitrogen at −196 °C.",
+        "In most flowering plants the embryo sac develops from a single functional megaspore (monosporic development) and, when mature, is 8-nucleate and 7-celled: three antipodals, two synergids with a filiform apparatus, one egg and a central cell with two polar nuclei.",
+        "Autogamy is pollination within the same flower, geitonogamy is between flowers of the same plant (genetically like autogamy), and xenogamy is between different plants; cleistogamous flowers of Viola, Oxalis and Commelina never open and ensure assured seed set.",
+        "Water pollination occurs in Vallisneria, Hydrilla and the marine seagrass Zostera, whereas water hyacinth and water lily, though aquatic, are pollinated by insects or wind; Amorphophallus has a flower about 6 feet tall, and the moth and Yucca depend on each other for their life cycles.",
+        "In double fertilisation, one male gamete fuses with the egg (syngamy) to form the diploid zygote, and the other fuses with the two polar nuclei (triple fusion) to form the triploid primary endosperm nucleus.",
+        "The most common type of endosperm is free-nuclear first, as in the coconut water, which is free-nuclear endosperm, while the white kernel around it is cellular endosperm.",
+        "Albuminous seeds such as wheat, maize, barley and castor retain endosperm, while non-albuminous seeds such as pea and groundnut do not; a persistent nucellus called perisperm is found in black pepper and beet.",
+        "Apple, strawberry and cashew are false fruits because the thalamus contributes to fruit formation; apomixis gives seeds without fertilisation, and polyembryony is common in Citrus and mango; a lupine (Lupinus arcticus) seed germinated after about 10,000 years and a date palm seed (Phoenix dactylifera) after about 2000 years."
+      ]
+    },
+    {
+      "h": "Principles of Inheritance and Variation",
+      "points": [
+        "Gregor Mendel worked on the garden pea from 1856 to 1863 using seven pairs of contrasting traits; a monohybrid cross gives a 3:1 phenotypic and 1:2:1 genotypic ratio in F2, and a dihybrid cross gives 9:3:3:1.",
+        "A test cross (crossing with the homozygous recessive parent) reveals the genotype of an organism; Mendel's laws are dominance, segregation and independent assortment.",
+        "Incomplete dominance is seen in flower colour of snapdragon (Antirrhinum), where the F2 phenotypic and genotypic ratios are both 1:2:1 (red : pink : white).",
+        "ABO blood groups are controlled by gene I with three alleles (IA, IB and i), giving six genotypes and four phenotypes; IA and IB are codominant, and this is also an example of multiple alleles.",
+        "Sutton and Boveri proposed the chromosomal theory of inheritance, and T.H. Morgan used Drosophila to discover linkage; he found 1.3 per cent recombination between genes for yellow body and white eye but 37.2 per cent between white eye and miniature wing, and his student Sturtevant used recombination frequency to map genes.",
+        "Henking (1891) first saw the X body; grasshoppers show XO type, humans and Drosophila show XY type (male heterogamety), and birds show ZW type, where the female is heterogametic.",
+        "In honey bees, females develop from fertilised eggs (diploid, 32 chromosomes) and males (drones) from unfertilised eggs by parthenogenesis (haploid, 16 chromosomes) – the haplodiploid system.",
+        "Sickle-cell anaemia is autosomal recessive and results from replacement of glutamic acid by valine at the sixth position of the β-globin chain, due to GAG changing to GUG; phenylketonuria is an autosomal recessive error of metabolism.",
+        "Haemophilia and colour blindness are sex-linked recessive disorders; colour blindness occurs in about 8 per cent of males and only about 0.4 per cent of females; thalassemia is autosomal recessive, with α-thalassemia linked to chromosome 16 and β-thalassemia to chromosome 11.",
+        "Down's syndrome is trisomy of chromosome 21 (first described by Langdon Down in 1866), Klinefelter's syndrome is 47, XXY (male with gynaecomastia and sterility), and Turner's syndrome is 45, X0 (sterile female with rudimentary ovaries)."
+      ]
+    },
+    {
+      "h": "Molecular Basis of Inheritance",
+      "points": [
+        "Watson and Crick proposed the double helix model of DNA in 1953 based on X-ray diffraction data of Wilkins and Rosalind Franklin; the pitch of the helix is 3.4 nm with about 10 base pairs per turn, so adjacent base pairs are about 0.34 nm apart.",
+        "Bacteriophage φX174 has 5386 nucleotides, lambda phage has 48502 base pairs, E. coli has 4.6 × 10⁶ bp and the haploid human genome has about 3.3 × 10⁹ bp; a diploid human cell's DNA would be about 2.2 metres long.",
+        "In eukaryotes, about 200 bp of DNA wraps around a histone octamer to form a nucleosome; loosely packed, active euchromatin stains light and densely packed, inactive heterochromatin stains dark.",
+        "Griffith (1928) observed transformation in Streptococcus pneumoniae, Avery, MacLeod and McCarty identified DNA as the transforming principle, and Hershey and Chase (1952) used radioactive phosphorus and sulphur in bacteriophages to prove that DNA is the genetic material.",
+        "Meselson and Stahl (1958) grew E. coli in ¹⁵N medium and used caesium chloride density gradient centrifugation to prove that DNA replicates semiconservatively; Taylor later showed the same in Vicia faba.",
+        "DNA polymerase works only in the 5'→3' direction, so the lagging strand is made discontinuously as Okazaki fragments, which are joined by DNA ligase.",
+        "In eukaryotes RNA polymerase I makes rRNAs (28S, 18S, 5.8S), RNA polymerase II makes hnRNA (precursor of mRNA) and RNA polymerase III makes tRNA, 5S rRNA and snRNAs; hnRNA undergoes splicing (removal of introns), capping (methyl guanosine triphosphate at the 5' end) and tailing (poly-A at the 3' end).",
+        "The genetic code is triplet, has 64 codons of which 61 code for amino acids and 3 (UAA, UAG, UGA) are stop codons; AUG codes for methionine and is the initiator codon; the code is unambiguous, degenerate, nearly universal and read without commas.",
+        "tRNA is the adapter molecule with a clover-leaf secondary structure (inverted L in 3-D); in bacteria the 23S rRNA acts as the ribozyme that forms peptide bonds during translation.",
+        "In the lac operon proposed by Jacob and Monod, the i gene codes for the repressor, z codes β-galactosidase, y codes permease and a codes transacetylase; lactose acts as the inducer by inactivating the repressor, which is negative regulation; the Human Genome Project (1990–2003) found about 30,000 genes and less than 2 per cent of the genome coding for proteins."
+      ]
+    },
+    {
+      "h": "Ecology: Populations, Ecosystem and Biodiversity",
+      "points": [
+        "Population growth is given by Nt+1 = Nt + [(B + I) − (D + E)]; exponential growth follows dN/dt = rN (J-shaped curve), and logistic growth follows dN/dt = rN(K − N)/K (Verhulst–Pearl, S-shaped curve), where K is the carrying capacity.",
+        "NCERT gives the intrinsic rate of natural increase r as 0.015 for the Norway rat, 0.12 for the flour beetle and 0.0205 for the human population of India in 1981.",
+        "Interactions are mutualism (+/+), competition (−/−), predation and parasitism (+/−), commensalism (+/0) and amensalism (−/0); examples include the orchid on a mango branch and cattle egret with cattle (commensalism), fig and its wasp (mutualism), and the cuckoo laying eggs in the crow's nest (brood parasitism).",
+        "Gause's competitive exclusion principle says two closely related species competing for the same resources cannot coexist indefinitely; MacArthur showed that five closely related warbler species avoid competition through resource partitioning.",
+        "In an ecosystem, net primary productivity (NPP) = gross primary productivity (GPP) − respiration losses (R); annual NPP of the whole biosphere is about 170 billion tons dry weight, of which the oceans produce only about 55 billion tons despite covering about 70 per cent of the surface.",
+        "Less than 50 per cent of incident solar radiation is photosynthetically active radiation (PAR), and plants capture only 2–10 per cent of PAR; about 10 per cent of energy passes from one trophic level to the next.",
+        "Decomposition involves fragmentation, leaching, catabolism, humification and mineralisation; it is fast when the detritus is rich in nitrogen and water-soluble sugars and slow when rich in lignin and chitin.",
+        "The pyramid of energy is always upright, while the pyramid of biomass in the sea is generally inverted because the biomass of fishes far exceeds that of phytoplankton.",
+        "India has only 2.4 per cent of the world's land area but about 8.1 per cent of global species diversity and is one of the 12 megadiversity countries; the species–area relationship is log S = log C + Z log A, with Z usually 0.1–0.2 but 0.6–1.2 for very large areas such as continents.",
+        "The 'Evil Quartet' causes of biodiversity loss are habitat loss and fragmentation, over-exploitation, alien species invasions (e.g. Nile perch in Lake Victoria, Parthenium, Lantana, water hyacinth, African catfish Clarias gariepinus) and co-extinctions; India's biodiversity hotspots are the Western Ghats and Sri Lanka, Indo-Burma and the Himalaya, and sacred groves (e.g. Khasi and Jaintia Hills, Aravalli Hills, Western Ghats) are a form of in situ conservation."
+      ]
+    }
+  ],
+  "quick_revision": [
+    "Five-kingdom classification: R.H. Whittaker, 1969 – Monera, Protista, Fungi, Plantae, Animalia.",
+    "Viroids: T.O. Diener, 1971 – free RNA, potato spindle tuber disease.",
+    "Red algae store floridean starch; brown algae store laminarin or mannitol; green algae store starch.",
+    "Placentation: marginal – pea; parietal – mustard; free central – Dianthus; basal – sunflower.",
+    "Prokaryotic ribosome 70S (50S + 30S); eukaryotic ribosome 80S (60S + 40S).",
+    "Fluid mosaic model: Singer and Nicolson, 1972.",
+    "Crossing over: pachytene, enzyme recombinase; chiasmata visible in diplotene.",
+    "PS I reaction centre P700; PS II reaction centre P680; water splitting linked with PS II.",
+    "One glucose in Calvin cycle: 6 turns, 18 ATP, 12 NADPH; first product PGA (3C).",
+    "C4 first product: oxaloacetic acid (4C); PEPcase in mesophyll, RuBisCO in bundle sheath.",
+    "NCERT ATP count: 1 NADH = 3 ATP, 1 FADH2 = 2 ATP; net 38 ATP per glucose (aerobic).",
+    "Bakanae disease of rice: Gibberella fujikuroi; ABA = stress hormone; ethylene = ripening hormone.",
+    "Mature embryo sac: 8-nucleate, 7-celled; PEN is triploid (3n).",
+    "Water pollination: Vallisneria, Hydrilla, Zostera; cleistogamy: Viola, Oxalis, Commelina.",
+    "Morgan's recombination: yellow–white 1.3%; white–miniature 37.2%.",
+    "Sickle-cell: Glu → Val at 6th position of β-globin (GAG → GUG).",
+    "Stop codons UAA, UAG, UGA; start codon AUG (methionine).",
+    "Semiconservative replication: Meselson and Stahl, 1958, ¹⁵N and CsCl gradient.",
+    "Logistic growth: dN/dt = rN(K − N)/K; exponential: dN/dt = rN.",
+    "India: 2.4% of world land area, about 8.1% of species diversity; three hotspots."
+  ]
+}
