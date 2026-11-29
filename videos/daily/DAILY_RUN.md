@@ -4,27 +4,36 @@ User ka order (27 Nov 2026). Repo `AkshayKhoyani/AkshayKhoyani`, branch `claude/
 ## Schedule (IST), user ka order 29 Nov 2026: shaam 5:30 + 8:30 ki jagah EK lambi 7 PM reel
 | Slot | Run shuru | Post (lagbhag) | Reel |
 |---|---|---|---|
-| A (combo) | Mon–Fri 6:11 PM | ~7:00 PM | **"Aaj kya hua + Kal kya hoga"** (neeche format). FII/DII ~6 PM aa jata hai, wo bhi daalo |
-| W | Sunday 7:51 PM | ~8:30–9 PM | **"Agle hafte ke dhamake"**: agle hafte ki zaroori dates + hafte ka recap. Agar is hafte ka weekly reel pehle hi post ho chuka (LOG.md dekho), to skip |
+| A (combo) | Mon–Thu 6:11 PM | ~7:00 PM | **"Aaj kya hua + Kal kya hoga"** (neeche format). FII/DII ~6 PM aa jata hai, wo bhi daalo |
+| W | **Friday 6:41 PM** (user 29 Nov) | **~7:30 PM** | **"Agle hafte ke dhamake"** (sabse hit format, 27 Nov wala 61K views): hafte ka recap (Friday close + hafte ka badlaav) + agle hafte ki zaroori dates. Friday ko A combo NAHI banta, ye hi us din ki reel hai. Sunday ko kuch nahi |
 | B (8:30 PM) | BAND (A combo mein mil gaya) | | |
 | N, subah, dopahar | BAND | | user baad mein batayega |
 
+> **Slot W trigger ka prompt** "Sun 8:30" likhta hai, par ab wo Friday 7:30 PM par chalta hai; is file ka format sahi hai.
 > **Slot A trigger ka prompt purana hai** (5:30 PM, "30-45 sec, aaj ka close"). Wo ab is file ke 29 Nov wale combo format se override hota hai: 60–90 sec, PART 1 + PART 2. Agar prompt aur ye file alag kahein, to ye file sahi hai.
 
 ### A combo reel ka format (60–90 sec, lambi chalegi; videos/daily/FORMATS_TV.md dekho)
-Hook (0–2s): dono dates bolo, jaise "1 December ko market mein kya hua, aur 2 December ko kya hone wala hai".
+#### HOOK (0–2 sec), sabse zaroori (A combo aur W dono)
+Niyam: pehle frame se hi bada text + awaaz, koi logo/intro nahi. Bola hua hook max ~8 shabd. Usme ek **asli number ya date** + ek **khula sawaal (open loop)** ho, jiska jawab reel ke end mein mile. Screen ka bada text = hook ke 3–5 shabd.
+Din ke hisaab se hook chuno:
+1. **Bada move (Nifty/Sensex ±1% se zyada):** shock number pehle. "Sensex 989 point dhadaam! Aur 2 December ko ek aur dhamaka..."
+2. **Kal bada event (RBI, Fed, GDP, bada result, expiry):** event pehle. "Ruko! 2 December ko market se pehle ye jaan lo."
+3. **Shaant din:** ulta sawaal. "Market aaj chup kyun tha? Asli khel 2 December ko hai."
+4. **W weekly:** number + dhamake count, jaisa viral reel: "Agle hafte market mein 4 bade dhamake! Pehla 7 December ko hi."
+Open loop zinda rakho: "aakhri wali khabar sabse badi hai", "teesra point miss mat karna". Har chapter card par chhota counter ("2/5").
+Mana: jhootha darr ya lalach ("crash aane wala hai", "paisa double"), bina source ka number, prediction. Shock sirf sach number se.
 Chapter cards screen par ("PART 1: AAJ KA HISAAB" / "PART 2: KAL KA PLAN") taaki viewer ko pata rahe aage kya aa raha hai.
 - PART 1 (aaj ka hisaab, us din ka close): Sensex/Nifty close + %, Bank Nifty/midcap, sabse upar/neeche sector, 2–3 top gainers/losers, girne/chadhne ki 2–3 wajah, FII/DII provisional (2 sources milein to).
 - PART 2 (agle trading din ka plan, uski DATE bolo): results, economic data (India + US/global, IST time ke saath), RBI/Fed/IPO/expiry/F&O ban, 2–3 bade stocks in news (sirf khabar).
 - 7 PM par US market abhi khula nahi (8 PM IST khulta hai) aur subah ka GIFT Nifty abhi nahi pata. Isliye "kal market upar/neeche khulega" KABHI mat bolo. Sirf "aaj raat US mein ye data aayega" jaise events.
-- Friday ki reel: PART 2 = agle Monday (date ke saath). Agle din chhutti ho to agla trading din.
+- Agle din chhutti ho to PART 2 = agla trading din (date ke saath). Friday ko combo nahi, W weekly.
 - NSE aaj band tha: PART 1 skip, sirf PART 2 (chhoti reel).
 - Levels/targets/kharido-becho/prediction kabhi nahi.
 
 **Timing review (har Sunday W run ke saath):** `GET graph.facebook.com/v21.0/17841415627923533/media?fields=timestamp,like_count,comments_count` se
 pichle 2 hafte ke posts ka IST time vs likes/comments dekho. Koi slot lagatar kam chale aur doosra time behtar dikhe, to LOG.md mein likho aur final report mein user ko suggest karo (trigger khud mat badlo).
 
-Har run sirf apne slot ki EK reel banata hai. Weekday par **sirf 1 market reel (7 PM combo)**; Sunday ko W.
+Har run sirf apne slot ki EK reel banata hai. Mon–Thu: 7 PM combo. Friday: 7:30 PM weekly W. Sat/Sun: market reel nahi.
 
 ## Har reel ke steps
 1. `git pull`; `cd videos/engine && npm install` (pehli baar).
