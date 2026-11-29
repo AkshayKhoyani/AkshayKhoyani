@@ -173,7 +173,8 @@ export async function run() {
   const last = fj.tl.lines.length - 1;
   FJ.brandBadge(fj, E(0), L(last));
   FJ.tag(fj, 'not advice');
-  FJ.endCard(fj, L(last), { cta: spec.cta || 'Follow karo 🔔', note: spec.endNote || 'Not investment advice.' });
+  FJ.endCard(fj, Math.max(L(last), T - 1.5), { // branding sirf aakhri ~1.5 sec (user rule)
+    cta: spec.cta || 'Follow karo 🔔', note: spec.endNote || 'Not investment advice.' });
   // pointers to Instagram's own Follow / Like / Comment / Share (user request 29 Nov); no fake buttons
   const PLAN = [['like', 0.18 * T, 0.18 * T + 2.0], ['follow', 0.42 * T, 0.42 * T + 2.2], ['share', 0.66 * T, 0.66 * T + 2.2, spec.shareLabel || 'SHARE karo ✈️'],
     ['comment', L(last) + 0.3, L(last) + 2.3], ['follow', L(last) + 2.3, T]];
