@@ -1,0 +1,128 @@
+{
+ "slug": "upsc-cse",
+ "name": "UPSC Civil Services Examination (IAS, IPS, IFS)",
+ "short": "UPSC CSE",
+ "group": "UPSC & State PSC",
+ "order": 10,
+ "body": "Union Public Service Commission (UPSC)",
+ "website": "https://upsc.gov.in",
+ "tagline": "India's toughest and most respected exam – complete free guide: syllabus, pattern, strategy, notes, PYQs and mock tests.",
+ "about": [
+  "The Civil Services Examination (CSE) is conducted every year by the Union Public Service Commission (UPSC) to recruit officers for the All India Services and the Central Civil Services – including the Indian Administrative Service (IAS), Indian Police Service (IPS), Indian Foreign Service (IFS) and Indian Revenue Service (IRS).",
+  "The exam has three stages – Preliminary (objective), Main (descriptive) and Personality Test (interview). Only the marks of the Main exam and the interview decide the final rank; Prelims is a screening test.",
+  "Lakhs of graduates apply every year, but only around a thousand vacancies are filled, so the exam rewards a clear strategy, NCERT-level basics, regular answer writing and steady revision more than long hours alone."
+ ],
+ "posts": ["Indian Administrative Service (IAS)", "Indian Police Service (IPS)", "Indian Foreign Service (IFS)", "Indian Revenue Service (IRS – Income Tax / Customs & Indirect Taxes)", "Indian Audit and Accounts Service", "Indian Railway Management Service", "Indian Postal Service", "Indian Information Service", "Indian Trade Service", "Central Armed Police Forces and other Group A & Group B Central Services"],
+ "calendar": [["Notification & online application", "usually January – February"], ["Preliminary Examination", "usually late May / June"], ["Main Examination", "usually September"], ["Personality Test (Interview)", "usually January – April of the next year"], ["Final result", "usually April – May"]],
+ "eligibility": {
+  "Qualification": "A degree from a recognised university (final-year students can apply but must show proof of passing before the Main exam application).",
+  "Age limit": "21 to 32 years for General / EWS candidates, counted as on 1 August of the exam year. Upper age relaxation: OBC 3 years (35), SC/ST 5 years (37), PwBD 10 years over the category limit, and other relaxations as per the notification.",
+  "Number of attempts": "General / EWS: 6 · OBC: 9 · SC/ST: unlimited within the age limit · PwBD (General/EWS/OBC): 9. Appearing in any one paper of Prelims counts as an attempt.",
+  "Nationality": "IAS, IPS and IFS: citizens of India only. Other services: as per the nationality rules in the notification."
+ },
+ "stages": [
+  {"name": "Preliminary Examination", "nature": "Objective (MCQ) – screening only; marks are not added to the final merit",
+   "papers": [
+    {"paper": "General Studies Paper I", "questions": 100, "marks": 200, "duration": "2 hours", "negative": "1/3 of the marks of the question (0.66)", "note": "Decides who qualifies for Mains (cut-off)"},
+    {"paper": "General Studies Paper II (CSAT)", "questions": 80, "marks": 200, "duration": "2 hours", "negative": "1/3 of the marks of the question (0.83)", "note": "Qualifying – minimum 33% (66 marks)"}
+   ]},
+  {"name": "Main Examination", "nature": "Descriptive (written) – 9 papers; 7 papers (1750 marks) count for merit",
+   "papers": [
+    {"paper": "Paper A – Indian Language (from the 8th Schedule)", "marks": 300, "duration": "3 hours", "note": "Qualifying – minimum 25%"},
+    {"paper": "Paper B – English", "marks": 300, "duration": "3 hours", "note": "Qualifying – minimum 25%"},
+    {"paper": "Paper I – Essay", "marks": 250, "duration": "3 hours", "note": "Two essays"},
+    {"paper": "Paper II – General Studies I", "marks": 250, "duration": "3 hours", "note": "Heritage & culture, history, geography, society"},
+    {"paper": "Paper III – General Studies II", "marks": 250, "duration": "3 hours", "note": "Polity, governance, social justice, international relations"},
+    {"paper": "Paper IV – General Studies III", "marks": 250, "duration": "3 hours", "note": "Economy, technology, environment, security, disaster management"},
+    {"paper": "Paper V – General Studies IV", "marks": 250, "duration": "3 hours", "note": "Ethics, integrity and aptitude"},
+    {"paper": "Paper VI – Optional Subject Paper 1", "marks": 250, "duration": "3 hours", "note": "One optional subject from the list in the notification"},
+    {"paper": "Paper VII – Optional Subject Paper 2", "marks": 250, "duration": "3 hours", "note": ""}
+   ]},
+  {"name": "Personality Test (Interview)", "nature": "275 marks – final merit = Mains (1750) + Interview (275) = 2025 marks", "papers": []}
+ ],
+ "syllabus": [
+  {"paper": "Prelims – General Studies Paper I", "units": [
+   {"title": "Current events of national and international importance", "topics": ["Government schemes and policies", "Important bills, Acts and Supreme Court judgments", "International summits, organisations and India's relations", "Science, environment and economy in the news"]},
+   {"title": "History of India and Indian National Movement", "topics": ["Ancient India: Indus Valley, Vedic age, Mauryas, Guptas, Sangam age", "Medieval India: Delhi Sultanate, Vijayanagara, Mughals, Bhakti and Sufi movements", "Modern India: British expansion, 1857, socio-religious reforms", "National Movement: INC, Gandhian phase, revolutionaries, Partition and Independence", "Art and culture: architecture, painting, dance, music, literature"]},
+   {"title": "Indian and World Geography", "topics": ["Physical geography: geomorphology, climatology, oceanography", "Indian geography: physiography, rivers, monsoon, soils, natural vegetation", "Economic geography: agriculture, minerals, industries, transport", "World geography: continents, important places, straits and maps"]},
+   {"title": "Indian Polity and Governance", "topics": ["Constitution: Preamble, Fundamental Rights, DPSP, Fundamental Duties", "Parliament, President, Prime Minister, Council of Ministers", "Judiciary, federalism, centre–state relations", "Panchayati Raj and municipalities", "Constitutional and statutory bodies", "Public policy, rights issues and governance"]},
+   {"title": "Economic and Social Development", "topics": ["National income, inflation, money and banking", "Budget, fiscal policy and taxation", "Poverty, inclusion, demographics", "Social sector initiatives", "External sector: BoP, trade, WTO, IMF, World Bank"]},
+   {"title": "Environmental Ecology, Biodiversity and Climate Change", "topics": ["Ecology and ecosystems", "Biodiversity, protected areas, species in the news", "Climate change, conventions (UNFCCC, CBD, Ramsar, CITES)", "Pollution and environmental laws"]},
+   {"title": "General Science", "topics": ["Physics, chemistry and biology basics (NCERT level)", "Space, defence and nuclear technology", "Biotechnology, health and diseases", "IT, communications and emerging technologies"]}
+  ]},
+  {"paper": "Prelims – General Studies Paper II (CSAT)", "units": [
+   {"title": "Comprehension", "topics": ["Reading passages and answering inference-based questions"]},
+   {"title": "Interpersonal skills including communication skills", "topics": []},
+   {"title": "Logical reasoning and analytical ability", "topics": ["Syllogism, statements and assumptions, arrangements, puzzles"]},
+   {"title": "Decision making and problem solving", "topics": []},
+   {"title": "General mental ability", "topics": ["Series, coding, directions, blood relations, clocks and calendars"]},
+   {"title": "Basic numeracy (Class X level)", "topics": ["Number system, percentage, ratio, averages, time and work, speed–distance, probability"]},
+   {"title": "Data interpretation (Class X level)", "topics": ["Charts, graphs, tables and data sufficiency"]}
+  ]},
+  {"paper": "Mains – Essay", "units": [{"title": "Essays on multiple topics", "topics": ["Two essays (about 1000–1200 words each) chosen from two sections", "Tests clarity of thought, structure and expression"]}]},
+  {"paper": "Mains – General Studies I", "units": [
+   {"title": "Indian Heritage and Culture", "topics": ["Art forms, literature and architecture from ancient to modern times"]},
+   {"title": "History", "topics": ["Modern Indian history from the mid-18th century", "The Freedom Struggle – stages and contributors", "Post-independence consolidation and reorganisation", "World history from the 18th century: industrial revolution, world wars, colonisation, decolonisation, political philosophies"]},
+   {"title": "Indian Society", "topics": ["Diversity of India", "Role of women, population and poverty", "Globalisation and Indian society", "Social empowerment, communalism, regionalism and secularism"]},
+   {"title": "Geography", "topics": ["Salient features of world physical geography", "Distribution of key natural resources", "Location of industries", "Earthquakes, tsunami, volcanoes, cyclones and other phenomena", "Changes in critical geographical features (water bodies, ice caps, flora and fauna)"]}
+  ]},
+  {"paper": "Mains – General Studies II", "units": [
+   {"title": "Indian Constitution and Polity", "topics": ["Historical underpinnings, evolution, features, amendments, basic structure", "Functions of Union and States, federal issues, devolution to local levels", "Separation of powers, dispute redressal", "Parliament and State Legislatures", "Executive and Judiciary", "Representation of People's Act", "Constitutional, statutory, regulatory and quasi-judicial bodies"]},
+   {"title": "Governance", "topics": ["Government policies and interventions", "Development processes – NGOs, SHGs, civil society", "Welfare schemes for vulnerable sections", "Health, education and human resources", "Transparency, accountability, e-governance, citizens charters", "Role of civil services in a democracy"]},
+   {"title": "Social Justice", "topics": ["Poverty and hunger", "Mechanisms and institutions for vulnerable sections"]},
+   {"title": "International Relations", "topics": ["India and its neighbourhood", "Bilateral, regional and global groupings", "Effect of policies of developed and developing countries on India", "Indian diaspora", "Important international institutions and agencies"]}
+  ]},
+  {"paper": "Mains – General Studies III", "units": [
+   {"title": "Economy", "topics": ["Planning, resource mobilisation, growth and employment", "Inclusive growth", "Government budgeting", "Agriculture: cropping patterns, irrigation, MSP, PDS, food processing, land reforms", "Effects of liberalisation, infrastructure, investment models"]},
+   {"title": "Science and Technology", "topics": ["Developments and applications in everyday life", "Achievements of Indians in S&T", "IT, space, computers, robotics, nano-technology, biotechnology, IPR"]},
+   {"title": "Environment", "topics": ["Conservation, pollution and degradation", "Environmental impact assessment"]},
+   {"title": "Disaster Management", "topics": ["Disaster and disaster management"]},
+   {"title": "Internal Security", "topics": ["Extremism and development", "External state and non-state actors", "Communication networks, media, social networks and cyber security", "Money laundering, border management, organised crime and terrorism", "Security forces and agencies and their mandate"]}
+  ]},
+  {"paper": "Mains – General Studies IV (Ethics, Integrity and Aptitude)", "units": [
+   {"title": "Ethics and Human Interface", "topics": ["Essence, determinants and consequences of ethics", "Lessons from great leaders, reformers and administrators", "Role of family, society and education in values"]},
+   {"title": "Attitude and Aptitude", "topics": ["Attitude: content, structure, influence", "Aptitude and foundational values for civil services: integrity, impartiality, objectivity, dedication, empathy, tolerance"]},
+   {"title": "Emotional intelligence and moral thinkers", "topics": ["Emotional intelligence in administration", "Contributions of moral thinkers and philosophers from India and the world"]},
+   {"title": "Public service values and probity", "topics": ["Ethical concerns and dilemmas in public institutions", "Laws, rules, regulations and conscience", "Accountability, ethical governance, codes of ethics and conduct", "Right to Information, work culture, corruption"]},
+   {"title": "Case studies", "topics": ["Case studies on all the above issues"]}
+  ]}
+ ],
+ "strategy": {
+  "intro": "UPSC is a 12–15 month project for most first-time aspirants. The plan below is a proven structure – adjust the months to your own start date, but keep the order: basics first, then standard books, answer writing alongside, and at least three revisions before Prelims.",
+  "phases": [
+   {"title": "Months 1–3: Foundation (NCERTs + newspaper habit)", "tasks": ["Read NCERT History, Geography, Polity and Economy books of classes 6–12 once, making short notes", "Start reading one national newspaper daily for 45–60 minutes; note only exam-relevant points", "Read the full UPSC syllabus and keep it printed on your desk", "Attempt the last 5 years' Prelims papers once just to understand the level – do not worry about the score"]},
+   {"title": "Months 4–7: Standard books + optional", "tasks": ["Cover one standard book per subject (Polity, Modern History, Economy, Geography, Environment, Art & Culture)", "Choose your optional subject by interest and background; finish its first reading", "Start writing 2–3 Mains answers daily from GS topics you have covered", "Attempt topic-wise mock tests on Employment Junction after finishing each subject"]},
+   {"title": "Months 8–10: Mains-focused integration", "tasks": ["Revise all GS subjects with your notes, link static topics with current affairs", "Write one full essay every week", "Prepare Ethics (GS IV) theory and practise case studies", "Finish the optional syllabus completely and solve its previous papers"]},
+   {"title": "Months 11–12 (before Prelims): Prelims mode", "tasks": ["Stop new material; revise notes 2–3 times", "Attempt full-length Prelims mocks twice a week and analyse every mistake", "Practise CSAT papers – the 33% cut-off is not a formality", "Revise the last 12–18 months of current affairs"]},
+   {"title": "After Prelims: Mains and Interview", "tasks": ["Join a Mains answer-writing routine immediately after Prelims", "Write full-length GS and optional mock papers in 3 hours", "After Mains: prepare your DAF (detailed application form) topics, current issues and mock interviews"]}
+  ],
+  "tips": ["Make the syllabus your checklist – if a topic is not in the syllabus, skip it.", "Limit sources: one good book per subject, revised many times, beats ten books read once.", "Prelims and Mains preparation go together for most subjects – study each topic for both MCQs and answers.", "Analyse previous year questions (PYQs) before reading any subject – they show what UPSC really asks.", "Keep revision notes short (one page per topic) so that the last-month revision is possible.", "Health and consistency matter: 7–8 focused hours daily for a year beats 14 hours for a month."]
+ },
+ "books": [
+  {"subject": "Foundation", "items": [["NCERT History, Geography, Polity & Economics (Classes 6–12)", "NCERT"]]},
+  {"subject": "Polity", "items": [["Indian Polity", "M. Laxmikanth"]]},
+  {"subject": "Modern History", "items": [["A Brief History of Modern India", "Rajiv Ahir (Spectrum)"], ["India's Struggle for Independence", "Bipan Chandra"]]},
+  {"subject": "Art & Culture", "items": [["Indian Art and Culture", "Nitin Singhania"]]},
+  {"subject": "Geography", "items": [["Certificate Physical and Human Geography", "G.C. Leong"], ["School Atlas", "Oxford"]]},
+  {"subject": "Economy", "items": [["Indian Economy", "Ramesh Singh"], ["Economic Survey & Union Budget (latest)", "Government of India"]]},
+  {"subject": "Environment", "items": [["Environment", "Shankar IAS Academy"]]},
+  {"subject": "Ethics (GS IV)", "items": [["Lexicon for Ethics, Integrity & Aptitude", "Chronicle"]]},
+  {"subject": "CSAT", "items": [["Quantitative Aptitude for Competitive Examinations", "R.S. Aggarwal"], ["A Modern Approach to Verbal & Non-Verbal Reasoning", "R.S. Aggarwal"]]}
+ ],
+ "notes": [],
+ "mock_exam_keys": ["upsc-cse-prelims-gs-1"],
+ "mock_topics": ["Polity", "Constitution & Panchayati Raj", "Ancient History", "Medieval History", "Modern History", "Art & Culture", "Indian Geography", "World Geography", "Economy", "Environment", "Physics", "Chemistry", "Biology", "Current Affairs", "Static GK"],
+ "pyq_keywords": ["UPSC"],
+ "job_search": "UPSC",
+ "faqs": [
+  ["What is the age limit for UPSC CSE?", "21 to 32 years for General/EWS candidates as on 1 August of the exam year, with 3 years' relaxation for OBC, 5 years for SC/ST and 10 years for PwBD."],
+  ["How many attempts are allowed in UPSC CSE?", "6 for General/EWS, 9 for OBC and PwBD (General/EWS/OBC), and unlimited (within the age limit) for SC/ST candidates."],
+  ["Are Prelims marks counted in the final UPSC rank?", "No. Prelims is only a screening test. The final merit is based on the Main exam (1750 marks) and the interview (275 marks) – 2025 marks in total."],
+  ["Is CSAT (GS Paper II) qualifying?", "Yes. You need at least 33% (66 out of 200) in CSAT; your Prelims cut-off is calculated only on GS Paper I."],
+  ["Can a final-year student apply for UPSC?", "Yes. Final-year students can apply for Prelims but must submit proof of passing the degree with the Main exam application."],
+  ["Which books are best for UPSC preparation?", "Start with NCERTs (classes 6–12), then one standard book per subject such as Laxmikanth for Polity and Spectrum for Modern History. See our complete book list."],
+  ["Are the Employment Junction UPSC notes and mock tests free?", "Yes – all notes, syllabus pages, previous year papers and mock tests on Employment Junction are 100% free, with no login."]
+ ],
+ "sources": ["https://upsc.gov.in/examinations/active-exams", "https://upsc.gov.in/examinations/exam-calendar"],
+ "last_checked": "2026-11-29"
+}
