@@ -19,12 +19,30 @@
   "Offices include central ministries/departments, constitutional and statutory bodies and tribunals (LDC posts in BRO are for men only and have physical standards)"
  ],
  "calendar": [
-  ["Notification & online application", "as per the SSC calendar – usually mid-year (the 2026 notice came on 7 September 2026, with a month to apply)"],
-  ["Application correction window", "usually about a week after the last date"],
-  ["Tier 1 (CBE)", "usually 2–3 months after the notice (2026 cycle: 3 to 31 December 2026)"],
-  ["Tier 1 answer key & result", "answer key soon after the exam; result usually 2–3 months later"],
-  ["Tier 2 (CBE + skill/typing test)", "usually 2–4 months after the Tier 1 result"],
-  ["Option form, FRTA & final result", "usually a few months after Tier 2 – watch the notices on ssc.gov.in"]
+  [
+   "Notification & online application",
+   "as per the SSC calendar – usually mid-year (the 2026 notice came on 7 September 2026, with a month to apply)"
+  ],
+  [
+   "Application correction window",
+   "usually about a week after the last date"
+  ],
+  [
+   "Tier 1 (CBE)",
+   "usually 2–3 months after the notice (2026 cycle: 3 to 31 December 2026)"
+  ],
+  [
+   "Tier 1 answer key & result",
+   "answer key soon after the exam; result usually 2–3 months later"
+  ],
+  [
+   "Tier 2 (CBE + skill/typing test)",
+   "usually 2–4 months after the Tier 1 result"
+  ],
+  [
+   "Option form, FRTA & final result",
+   "usually a few months after Tier 2 – watch the notices on ssc.gov.in"
+  ]
  ],
  "eligibility": {
   "Qualification": "Class 12 (10+2) pass or equivalent from a recognised board, by the cut-off date given in the notice (07-10-2026 in the 2026 notice). Candidates appearing in Class 12 can apply if they pass by that date.",
@@ -35,81 +53,395 @@
   "Application fee": "₹100. No fee for women and for SC, ST, PwBD and eligible Ex-Servicemen candidates."
  },
  "stages": [
-  {"name": "Tier 1 – Computer Based Examination", "nature": "Objective MCQ – shortlisting for Tier 2 (not counted in final merit). Parts II–IV in English, Hindi and the regional language chosen in the form; English part in English.",
+  {
+   "name": "Tier 1 – Computer Based Examination",
+   "nature": "Objective MCQ – shortlisting for Tier 2 (not counted in final merit). Parts II–IV in English, Hindi and the regional language chosen in the form; English part in English.",
    "papers": [
-    {"paper": "English Language (Basic Knowledge)", "questions": 25, "marks": 50, "duration": "15 min sectional timer", "negative": "0.50 per wrong answer", "note": ""},
-    {"paper": "General Intelligence", "questions": 25, "marks": 50, "duration": "15 min sectional timer", "negative": "0.50 per wrong answer", "note": ""},
-    {"paper": "Quantitative Aptitude (Basic Arithmetic Skill)", "questions": 25, "marks": 50, "duration": "15 min sectional timer", "negative": "0.50 per wrong answer", "note": ""},
-    {"paper": "General Awareness", "questions": 25, "marks": 50, "duration": "15 min sectional timer", "negative": "0.50 per wrong answer", "note": "Total: 100 questions, 200 marks, 60 minutes (80 minutes for scribe-eligible candidates)"}
-   ]},
-  {"name": "Tier 2 – Session I (Sections I, II and III)", "nature": "Objective CBE, 2 hours 15 minutes; every section must be qualified. Final merit = Section I + Section II marks.",
+    {
+     "paper": "English Language (Basic Knowledge)",
+     "questions": 25,
+     "marks": 50,
+     "duration": "15 min sectional timer",
+     "negative": "0.50 per wrong answer",
+     "note": ""
+    },
+    {
+     "paper": "General Intelligence",
+     "questions": 25,
+     "marks": 50,
+     "duration": "15 min sectional timer",
+     "negative": "0.50 per wrong answer",
+     "note": ""
+    },
+    {
+     "paper": "Quantitative Aptitude (Basic Arithmetic Skill)",
+     "questions": 25,
+     "marks": 50,
+     "duration": "15 min sectional timer",
+     "negative": "0.50 per wrong answer",
+     "note": ""
+    },
+    {
+     "paper": "General Awareness",
+     "questions": 25,
+     "marks": 50,
+     "duration": "15 min sectional timer",
+     "negative": "0.50 per wrong answer",
+     "note": "Total: 100 questions, 200 marks, 60 minutes (80 minutes for scribe-eligible candidates)"
+    }
+   ]
+  },
+  {
+   "name": "Tier 2 – Session I (Sections I, II and III)",
+   "nature": "Objective CBE, 2 hours 15 minutes; every section must be qualified. Final merit = Section I + Section II marks.",
    "papers": [
-    {"paper": "Section I – Mathematical Abilities (30 Q) + Reasoning & General Intelligence (30 Q)", "questions": 60, "marks": 180, "duration": "1 hour (30 min sectional timer each)", "negative": "1 mark per wrong answer", "note": "3 marks per question"},
-    {"paper": "Section II – English Language & Comprehension (40 Q) + General Awareness (20 Q)", "questions": 60, "marks": 180, "duration": "1 hour (40 min English + 20 min GA)", "negative": "1 mark per wrong answer", "note": "3 marks per question"},
-    {"paper": "Section III – Computer Knowledge Test", "questions": 15, "marks": 45, "duration": "15 minutes", "negative": "1 mark per wrong answer", "note": "Qualifying only"}
-   ]},
-  {"name": "Tier 2 – Session II (Section IV: Skill Test / Typing Test)", "nature": "Qualifying only, held on the same day as Session I",
+    {
+     "paper": "Section I – Mathematical Abilities (30 Q) + Reasoning & General Intelligence (30 Q)",
+     "questions": 60,
+     "marks": 180,
+     "duration": "1 hour (30 min sectional timer each)",
+     "negative": "1 mark per wrong answer",
+     "note": "3 marks per question"
+    },
+    {
+     "paper": "Section II – English Language & Comprehension (40 Q) + General Awareness (20 Q)",
+     "questions": 60,
+     "marks": 180,
+     "duration": "1 hour (40 min English + 20 min GA)",
+     "negative": "1 mark per wrong answer",
+     "note": "3 marks per question"
+    },
+    {
+     "paper": "Section III – Computer Knowledge Test",
+     "questions": 15,
+     "marks": 45,
+     "duration": "15 minutes",
+     "negative": "1 mark per wrong answer",
+     "note": "Qualifying only"
+    }
+   ]
+  },
+  {
+   "name": "Tier 2 – Session II (Section IV: Skill Test / Typing Test)",
+   "nature": "Qualifying only, held on the same day as Session I",
    "papers": [
-    {"paper": "Part A – Skill Test for DEO in the offices needing Science + Maths", "questions": "Data entry", "marks": "Qualifying", "duration": "15 minutes", "negative": "", "note": "Speed of 15,000 key depressions per hour; English passage of about 3700–4000 key depressions"},
-    {"paper": "Part B – Skill Test for other DEO posts", "questions": "Data entry", "marks": "Qualifying", "duration": "15 minutes", "negative": "", "note": "Speed of 8,000 key depressions per hour; English passage of about 2000–2200 key depressions"},
-    {"paper": "Part C – Typing Test for LDC/JSA", "questions": "Typing", "marks": "Qualifying", "duration": "10 minutes", "negative": "", "note": "35 words per minute in English or 30 wpm in Hindi (medium chosen in the form; Hindi typing in Mangal font only)"}
-   ]},
-  {"name": "Option form, Document Verification & allocation", "nature": "No interview. Online option-cum-preference form, First Round of Tentative Allocation (FRTA) and final result on merit-cum-preference; documents are verified by the user departments.", "papers": []}
+    {
+     "paper": "Part A – Skill Test for DEO in the offices needing Science + Maths",
+     "questions": "Data entry",
+     "marks": "Qualifying",
+     "duration": "15 minutes",
+     "negative": "",
+     "note": "Speed of 15,000 key depressions per hour; English passage of about 3700–4000 key depressions"
+    },
+    {
+     "paper": "Part B – Skill Test for other DEO posts",
+     "questions": "Data entry",
+     "marks": "Qualifying",
+     "duration": "15 minutes",
+     "negative": "",
+     "note": "Speed of 8,000 key depressions per hour; English passage of about 2000–2200 key depressions"
+    },
+    {
+     "paper": "Part C – Typing Test for LDC/JSA",
+     "questions": "Typing",
+     "marks": "Qualifying",
+     "duration": "10 minutes",
+     "negative": "",
+     "note": "35 words per minute in English or 30 wpm in Hindi (medium chosen in the form; Hindi typing in Mangal font only)"
+    }
+   ]
+  },
+  {
+   "name": "Option form, Document Verification & allocation",
+   "nature": "No interview. Online option-cum-preference form, First Round of Tentative Allocation (FRTA) and final result on merit-cum-preference; documents are verified by the user departments.",
+   "papers": []
+  }
  ],
  "syllabus": [
-  {"paper": "Tier 1 – English Language (Basic Knowledge)", "units": [
-   {"title": "Grammar & usage", "topics": ["Spot the error, fill in the blanks", "Improvement of sentences", "Active/passive voice", "Direct/indirect narration"]},
-   {"title": "Vocabulary", "topics": ["Synonyms/homonyms and antonyms", "Spellings / detecting misspelt words", "Idioms & phrases", "One-word substitution"]},
-   {"title": "Comprehension", "topics": ["Shuffling of sentence parts and sentences in a passage", "Cloze passage", "Comprehension passage"]}
-  ]},
-  {"paper": "Tier 1 – General Intelligence", "units": [
-   {"title": "Verbal & number reasoning", "topics": ["Semantic analogy, symbolic/number analogy", "Semantic and symbolic/number classification", "Semantic series, number series, trends", "Coding and decoding, numerical and symbolic operations", "Word building, drawing inferences, problem solving"]},
-   {"title": "Non-verbal reasoning", "topics": ["Figural analogy, classification and series", "Space orientation, Venn diagrams", "Punched hole / pattern folding and unfolding, figural pattern completion", "Embedded figures"]},
-   {"title": "Other abilities", "topics": ["Critical thinking", "Emotional intelligence and social intelligence"]}
-  ]},
-  {"paper": "Tier 1 – Quantitative Aptitude (Basic Arithmetic Skill)", "units": [
-   {"title": "Number system & arithmetic", "topics": ["Whole numbers, decimals, fractions, relationship between numbers", "Percentage, ratio & proportion, square roots, averages", "Simple & compound interest, profit & loss, discount", "Partnership, mixture & alligation, time & distance, time & work"]},
-   {"title": "Algebra & geometry", "topics": ["Basic algebraic identities, elementary surds, graphs of linear equations", "Triangle and its centres, congruence and similarity", "Circle, chords, tangents and angles"]},
-   {"title": "Mensuration & trigonometry", "topics": ["Triangle, quadrilaterals, regular polygons, circle", "Prism, cone, cylinder, sphere, hemisphere, cuboid, pyramid", "Trigonometric ratios, identities, complementary angles, simple heights & distances"]},
-   {"title": "Statistical charts", "topics": ["Tables, histogram, frequency polygon, bar diagram and pie chart"]}
-  ]},
-  {"paper": "Tier 1 – General Awareness", "units": [
-   {"title": "Current affairs", "topics": ["Important national and international events", "Sports, awards, appointments, government schemes"]},
-   {"title": "History, culture & geography", "topics": ["History and culture of India", "Geography of India and neighbouring countries"]},
-   {"title": "Economy & general policy", "topics": ["Economic scene, budget and banking basics", "Constitution and general polity"]},
-   {"title": "Everyday science", "topics": ["Scientific aspects of everyday observation", "Scientific research and technology in the news"]}
-  ]},
-  {"paper": "Tier 2 – Mathematical Abilities", "units": [
-   {"title": "Same areas as Tier 1, at a higher level", "topics": ["Number systems and fundamental arithmetic operations", "Algebra, geometry, mensuration and trigonometry", "Statistics & probability: tables and graphs, mean, median, mode, standard deviation, simple probability"]}
-  ]},
-  {"paper": "Tier 2 – Reasoning & General Intelligence", "units": [
-   {"title": "Verbal and non-verbal reasoning", "topics": ["Analogy, classification and series (semantic, number and figural)", "Coding-decoding, symbolic operations, trends", "Space orientation, Venn diagrams, paper folding, embedded figures", "Critical thinking, problem solving, emotional and social intelligence"]}
-  ]},
-  {"paper": "Tier 2 – English Language & Comprehension", "units": [
-   {"title": "Grammar & vocabulary", "topics": ["Vocabulary, grammar, sentence structure, synonyms and antonyms", "Error spotting, fill in the blanks, sentence improvement", "Idioms, one-word substitution, spellings", "Voice and narration"]},
-   {"title": "Comprehension", "topics": ["Sentence/para shuffling and cloze passage", "Two or more passages – one simple story/book based and one on a current affairs editorial or report"]}
-  ]},
-  {"paper": "Tier 2 – General Awareness", "units": [
-   {"title": "Same scope as Tier 1", "topics": ["Current events and everyday science", "History, culture, geography, economic scene, general policy and scientific research of India and neighbours"]}
-  ]},
-  {"paper": "Tier 2 – Computer Knowledge Test", "units": [
-   {"title": "Computer basics", "topics": ["Organisation of a computer, CPU, input/output devices", "Memory and its organisation, backup devices, ports", "Windows Explorer and keyboard shortcuts"]},
-   {"title": "Software", "topics": ["Windows operating system", "MS Word, MS Excel and PowerPoint basics"]},
-   {"title": "Internet & e-mail", "topics": ["Web browsing, searching, downloading and uploading", "Managing e-mail, e-banking"]},
-   {"title": "Networking & cyber security", "topics": ["Networking devices and protocols", "Hacking, virus, worms, Trojans and preventive measures"]}
-  ]},
-  {"paper": "Tier 2 – Skill Test / Typing Test", "units": [
-   {"title": "DEO skill test", "topics": ["Typing a given English passage on computer in 15 minutes", "8,000 key depressions per hour (most DEO posts) or 15,000 per hour (DEO in the specified ministries)"]},
-   {"title": "LDC/JSA typing test", "topics": ["10-minute typing test in English (35 wpm) or Hindi (30 wpm)", "Hindi typing must be done in Mangal font", "PwBD candidates certified unable to type may be exempted, as per the notice"]}
-  ]}
+  {
+   "paper": "Tier 1 – English Language (Basic Knowledge)",
+   "units": [
+    {
+     "title": "Grammar & usage",
+     "topics": [
+      "Spot the error, fill in the blanks",
+      "Improvement of sentences",
+      "Active/passive voice",
+      "Direct/indirect narration"
+     ]
+    },
+    {
+     "title": "Vocabulary",
+     "topics": [
+      "Synonyms/homonyms and antonyms",
+      "Spellings / detecting misspelt words",
+      "Idioms & phrases",
+      "One-word substitution"
+     ]
+    },
+    {
+     "title": "Comprehension",
+     "topics": [
+      "Shuffling of sentence parts and sentences in a passage",
+      "Cloze passage",
+      "Comprehension passage"
+     ]
+    }
+   ]
+  },
+  {
+   "paper": "Tier 1 – General Intelligence",
+   "units": [
+    {
+     "title": "Verbal & number reasoning",
+     "topics": [
+      "Semantic analogy, symbolic/number analogy",
+      "Semantic and symbolic/number classification",
+      "Semantic series, number series, trends",
+      "Coding and decoding, numerical and symbolic operations",
+      "Word building, drawing inferences, problem solving"
+     ]
+    },
+    {
+     "title": "Non-verbal reasoning",
+     "topics": [
+      "Figural analogy, classification and series",
+      "Space orientation, Venn diagrams",
+      "Punched hole / pattern folding and unfolding, figural pattern completion",
+      "Embedded figures"
+     ]
+    },
+    {
+     "title": "Other abilities",
+     "topics": [
+      "Critical thinking",
+      "Emotional intelligence and social intelligence"
+     ]
+    }
+   ]
+  },
+  {
+   "paper": "Tier 1 – Quantitative Aptitude (Basic Arithmetic Skill)",
+   "units": [
+    {
+     "title": "Number system & arithmetic",
+     "topics": [
+      "Whole numbers, decimals, fractions, relationship between numbers",
+      "Percentage, ratio & proportion, square roots, averages",
+      "Simple & compound interest, profit & loss, discount",
+      "Partnership, mixture & alligation, time & distance, time & work"
+     ]
+    },
+    {
+     "title": "Algebra & geometry",
+     "topics": [
+      "Basic algebraic identities, elementary surds, graphs of linear equations",
+      "Triangle and its centres, congruence and similarity",
+      "Circle, chords, tangents and angles"
+     ]
+    },
+    {
+     "title": "Mensuration & trigonometry",
+     "topics": [
+      "Triangle, quadrilaterals, regular polygons, circle",
+      "Prism, cone, cylinder, sphere, hemisphere, cuboid, pyramid",
+      "Trigonometric ratios, identities, complementary angles, simple heights & distances"
+     ]
+    },
+    {
+     "title": "Statistical charts",
+     "topics": [
+      "Tables, histogram, frequency polygon, bar diagram and pie chart"
+     ]
+    }
+   ]
+  },
+  {
+   "paper": "Tier 1 – General Awareness",
+   "units": [
+    {
+     "title": "Current affairs",
+     "topics": [
+      "Important national and international events",
+      "Sports, awards, appointments, government schemes"
+     ]
+    },
+    {
+     "title": "History, culture & geography",
+     "topics": [
+      "History and culture of India",
+      "Geography of India and neighbouring countries"
+     ]
+    },
+    {
+     "title": "Economy & general policy",
+     "topics": [
+      "Economic scene, budget and banking basics",
+      "Constitution and general polity"
+     ]
+    },
+    {
+     "title": "Everyday science",
+     "topics": [
+      "Scientific aspects of everyday observation",
+      "Scientific research and technology in the news"
+     ]
+    }
+   ]
+  },
+  {
+   "paper": "Tier 2 – Mathematical Abilities",
+   "units": [
+    {
+     "title": "Same areas as Tier 1, at a higher level",
+     "topics": [
+      "Number systems and fundamental arithmetic operations",
+      "Algebra, geometry, mensuration and trigonometry",
+      "Statistics & probability: tables and graphs, mean, median, mode, standard deviation, simple probability"
+     ]
+    }
+   ]
+  },
+  {
+   "paper": "Tier 2 – Reasoning & General Intelligence",
+   "units": [
+    {
+     "title": "Verbal and non-verbal reasoning",
+     "topics": [
+      "Analogy, classification and series (semantic, number and figural)",
+      "Coding-decoding, symbolic operations, trends",
+      "Space orientation, Venn diagrams, paper folding, embedded figures",
+      "Critical thinking, problem solving, emotional and social intelligence"
+     ]
+    }
+   ]
+  },
+  {
+   "paper": "Tier 2 – English Language & Comprehension",
+   "units": [
+    {
+     "title": "Grammar & vocabulary",
+     "topics": [
+      "Vocabulary, grammar, sentence structure, synonyms and antonyms",
+      "Error spotting, fill in the blanks, sentence improvement",
+      "Idioms, one-word substitution, spellings",
+      "Voice and narration"
+     ]
+    },
+    {
+     "title": "Comprehension",
+     "topics": [
+      "Sentence/para shuffling and cloze passage",
+      "Two or more passages – one simple story/book based and one on a current affairs editorial or report"
+     ]
+    }
+   ]
+  },
+  {
+   "paper": "Tier 2 – General Awareness",
+   "units": [
+    {
+     "title": "Same scope as Tier 1",
+     "topics": [
+      "Current events and everyday science",
+      "History, culture, geography, economic scene, general policy and scientific research of India and neighbours"
+     ]
+    }
+   ]
+  },
+  {
+   "paper": "Tier 2 – Computer Knowledge Test",
+   "units": [
+    {
+     "title": "Computer basics",
+     "topics": [
+      "Organisation of a computer, CPU, input/output devices",
+      "Memory and its organisation, backup devices, ports",
+      "Windows Explorer and keyboard shortcuts"
+     ]
+    },
+    {
+     "title": "Software",
+     "topics": [
+      "Windows operating system",
+      "MS Word, MS Excel and PowerPoint basics"
+     ]
+    },
+    {
+     "title": "Internet & e-mail",
+     "topics": [
+      "Web browsing, searching, downloading and uploading",
+      "Managing e-mail, e-banking"
+     ]
+    },
+    {
+     "title": "Networking & cyber security",
+     "topics": [
+      "Networking devices and protocols",
+      "Hacking, virus, worms, Trojans and preventive measures"
+     ]
+    }
+   ]
+  },
+  {
+   "paper": "Tier 2 – Skill Test / Typing Test",
+   "units": [
+    {
+     "title": "DEO skill test",
+     "topics": [
+      "Typing a given English passage on computer in 15 minutes",
+      "8,000 key depressions per hour (most DEO posts) or 15,000 per hour (DEO in the specified ministries)"
+     ]
+    },
+    {
+     "title": "LDC/JSA typing test",
+     "topics": [
+      "10-minute typing test in English (35 wpm) or Hindi (30 wpm)",
+      "Hindi typing must be done in Mangal font",
+      "PwBD candidates certified unable to type may be exempted, as per the notice"
+     ]
+    }
+   ]
+  }
  ],
  "strategy": {
   "intro": "CHSL is very competitive because lakhs of 12th-pass and graduate candidates apply for a limited number of posts. A focused 4–6 month plan works well: strong arithmetic and English, daily GA, and regular typing practice from the very first month.",
   "phases": [
-   {"title": "Month 1: Basics and typing start", "tasks": ["Learn tables up to 30, squares up to 50 and cubes up to 20", "Finish percentage, ratio, average, profit & loss and interest", "Revise English grammar rules (tenses, articles, prepositions, subject–verb agreement)", "Start typing practice – 15 minutes daily on a computer keyboard"]},
-   {"title": "Months 2–3: Full syllabus coverage", "tasks": ["Complete algebra, geometry, mensuration and trigonometry", "Cover every reasoning topic including non-verbal figures", "Read Lucent GK and NCERT science (classes 6–10); keep a current affairs notebook", "Take topic-wise mock tests on Employment Junction after each chapter"]},
-   {"title": "Month 4: Tier 1 mocks", "tasks": ["Attempt full-length Tier 1 mocks with the 15-minute sectional timer", "Solve SSC CHSL previous year papers shift-wise", "Maintain an error notebook and revise it every Sunday"]},
-   {"title": "After Tier 1: Tier 2 preparation", "tasks": ["Practise 3-mark questions carefully – 1 mark is cut for every wrong answer", "Read one English passage daily for comprehension", "Learn MS Office, internet and cyber security basics for the Computer Knowledge Test", "Reach 35 wpm (English) or 30 wpm (Hindi) comfortably, or the DEO speed if you want DEO"]}
+   {
+    "title": "Month 1: Basics and typing start",
+    "tasks": [
+     "Learn tables up to 30, squares up to 50 and cubes up to 20",
+     "Finish percentage, ratio, average, profit & loss and interest",
+     "Revise English grammar rules (tenses, articles, prepositions, subject–verb agreement)",
+     "Start typing practice – 15 minutes daily on a computer keyboard"
+    ]
+   },
+   {
+    "title": "Months 2–3: Full syllabus coverage",
+    "tasks": [
+     "Complete algebra, geometry, mensuration and trigonometry",
+     "Cover every reasoning topic including non-verbal figures",
+     "Read Lucent GK and NCERT science (classes 6–10); keep a current affairs notebook",
+     "Take topic-wise mock tests on Employment Junction after each chapter"
+    ]
+   },
+   {
+    "title": "Month 4: Tier 1 mocks",
+    "tasks": [
+     "Attempt full-length Tier 1 mocks with the 15-minute sectional timer",
+     "Solve SSC CHSL previous year papers shift-wise",
+     "Maintain an error notebook and revise it every Sunday"
+    ]
+   },
+   {
+    "title": "After Tier 1: Tier 2 preparation",
+    "tasks": [
+     "Practise 3-mark questions carefully – 1 mark is cut for every wrong answer",
+     "Read one English passage daily for comprehension",
+     "Learn MS Office, internet and cyber security basics for the Computer Knowledge Test",
+     "Reach 35 wpm (English) or 30 wpm (Hindi) comfortably, or the DEO speed if you want DEO"
+    ]
+   }
   ],
   "tips": [
    "Tier 1 has only 15 minutes per section – attempt easy questions first and do not get stuck.",
@@ -121,32 +453,180 @@
   ]
  },
  "books": [
-  {"subject": "Quantitative Aptitude", "items": [["Quantitative Aptitude for Competitive Examinations", "R.S. Aggarwal"], ["Fast Track Objective Arithmetic", "Rajesh Verma (Arihant)"]]},
-  {"subject": "Reasoning", "items": [["A Modern Approach to Verbal & Non-Verbal Reasoning", "R.S. Aggarwal"]]},
-  {"subject": "English", "items": [["Objective General English", "S.P. Bakshi (Arihant)"], ["High School English Grammar and Composition", "Wren & Martin"]]},
-  {"subject": "General Awareness", "items": [["Lucent's General Knowledge", "Lucent Publications"], ["NCERT Science & Social Science (Classes 6–10)", "NCERT"]]},
-  {"subject": "Computer Knowledge", "items": [["Objective Computer Awareness", "Arihant"]]},
-  {"subject": "Previous Year Papers", "items": [["SSC CHSL Chapter-wise Solved Papers", "Kiran Prakashan"]]}
+  {
+   "subject": "Quantitative Aptitude",
+   "items": [
+    [
+     "Quantitative Aptitude for Competitive Examinations",
+     "R.S. Aggarwal"
+    ],
+    [
+     "Fast Track Objective Arithmetic",
+     "Rajesh Verma (Arihant)"
+    ]
+   ]
+  },
+  {
+   "subject": "Reasoning",
+   "items": [
+    [
+     "A Modern Approach to Verbal & Non-Verbal Reasoning",
+     "R.S. Aggarwal"
+    ]
+   ]
+  },
+  {
+   "subject": "English",
+   "items": [
+    [
+     "Objective General English",
+     "S.P. Bakshi (Arihant)"
+    ],
+    [
+     "High School English Grammar and Composition",
+     "Wren & Martin"
+    ]
+   ]
+  },
+  {
+   "subject": "General Awareness",
+   "items": [
+    [
+     "Lucent's General Knowledge",
+     "Lucent Publications"
+    ],
+    [
+     "NCERT Science & Social Science (Classes 6–10)",
+     "NCERT"
+    ]
+   ]
+  },
+  {
+   "subject": "Computer Knowledge",
+   "items": [
+    [
+     "Objective Computer Awareness",
+     "Arihant"
+    ]
+   ]
+  },
+  {
+   "subject": "Previous Year Papers",
+   "items": [
+    [
+     "SSC CHSL Chapter-wise Solved Papers",
+     "Kiran Prakashan"
+    ]
+   ]
+  }
  ],
  "notes": [],
- "mock_exam_keys": ["ssc-chsl-tier-1"],
- "mock_topics": ["Percentage", "Profit & Loss", "Simple Interest", "Ratio & Proportion", "Average", "Time & Work", "Speed Time Distance", "Number System", "Simplification", "Algebra", "Geometry", "Mensuration", "Trigonometry", "Data Interpretation", "Analogy", "Classification", "Number Series", "Coding-Decoding", "Blood Relation", "Direction", "Order & Ranking", "English Grammar", "English Vocabulary", "Ancient History", "Medieval History", "Modern History", "Art & Culture", "Constitution & Panchayati Raj", "Indian Geography", "World Geography", "Economy", "Physics", "Chemistry", "Biology", "Static GK", "Current Affairs"],
- "pyq_keywords": ["SSC CHSL", "Combined Higher Secondary"],
+ "mock_exam_keys": [
+  "ssc-chsl-tier-1"
+ ],
+ "mock_topics": [
+  "Percentage",
+  "Profit & Loss",
+  "Simple Interest",
+  "Ratio & Proportion",
+  "Average",
+  "Time & Work",
+  "Speed Time Distance",
+  "Number System",
+  "Simplification",
+  "Algebra",
+  "Geometry",
+  "Mensuration",
+  "Trigonometry",
+  "Data Interpretation",
+  "Analogy",
+  "Classification",
+  "Number Series",
+  "Coding-Decoding",
+  "Blood Relation",
+  "Direction",
+  "Order & Ranking",
+  "English Grammar",
+  "English Vocabulary",
+  "Ancient History",
+  "Medieval History",
+  "Modern History",
+  "Art & Culture",
+  "Constitution & Panchayati Raj",
+  "Indian Geography",
+  "World Geography",
+  "Economy",
+  "Physics",
+  "Chemistry",
+  "Biology",
+  "Static GK",
+  "Current Affairs"
+ ],
+ "pyq_keywords": [
+  "SSC CHSL",
+  "Combined Higher Secondary"
+ ],
  "job_search": "SSC CHSL",
  "faqs": [
-  ["What is the qualification for SSC CHSL?", "Class 12 pass or equivalent from a recognised board. For DEO posts in the Ministry of Consumer Affairs, Food & Public Distribution, SSC and the Ministry of Culture, Class 12 must be in Science with Mathematics."],
-  ["What is the age limit for SSC CHSL?", "18 to 27 years as on 1 August of the exam year, with 5 years' relaxation for SC/ST, 3 years for OBC and 10 years for PwBD (more for PwBD of reserved categories)."],
-  ["Which posts are filled through CHSL now?", "As per the 2026 notice, Lower Division Clerk / Junior Secretariat Assistant (Level 2) and Data Entry Operator / DEO Grade 'A' (Level 4–5). Postal/Sorting Assistant posts now come through CGL."],
-  ["Is there negative marking in SSC CHSL?", "Yes. Tier 1: 0.50 mark per wrong answer (2 marks per question). Tier 2 Sections I–III: 1 mark per wrong answer (3 marks per question)."],
-  ["Are Tier 1 marks counted in the final merit?", "No. Tier 1 is for shortlisting. Final merit is based on Sections I and II of Tier 2, subject to qualifying the Computer Knowledge Test and the skill/typing test."],
-  ["What typing speed is needed for LDC/JSA?", "35 words per minute in English or 30 words per minute in Hindi, tested for 10 minutes on computer. Hindi typing must be in Mangal font."],
-  ["Is there an interview in SSC CHSL?", "No. There is no interview; selection is on Tier 2 marks and post preferences."],
-  ["Are Employment Junction SSC CHSL mock tests free?", "Yes. All CHSL Tier 1 full mocks, topic tests and study pages on Employment Junction are free, with no login."]
+  [
+   "What is the qualification for SSC CHSL?",
+   "Class 12 pass or equivalent from a recognised board. For DEO posts in the Ministry of Consumer Affairs, Food & Public Distribution, SSC and the Ministry of Culture, Class 12 must be in Science with Mathematics."
+  ],
+  [
+   "What is the age limit for SSC CHSL?",
+   "18 to 27 years as on 1 August of the exam year, with 5 years' relaxation for SC/ST, 3 years for OBC and 10 years for PwBD (more for PwBD of reserved categories)."
+  ],
+  [
+   "Which posts are filled through CHSL now?",
+   "As per the 2026 notice, Lower Division Clerk / Junior Secretariat Assistant (Level 2) and Data Entry Operator / DEO Grade 'A' (Level 4–5). Postal/Sorting Assistant posts now come through CGL."
+  ],
+  [
+   "Is there negative marking in SSC CHSL?",
+   "Yes. Tier 1: 0.50 mark per wrong answer (2 marks per question). Tier 2 Sections I–III: 1 mark per wrong answer (3 marks per question)."
+  ],
+  [
+   "Are Tier 1 marks counted in the final merit?",
+   "No. Tier 1 is for shortlisting. Final merit is based on Sections I and II of Tier 2, subject to qualifying the Computer Knowledge Test and the skill/typing test."
+  ],
+  [
+   "What typing speed is needed for LDC/JSA?",
+   "35 words per minute in English or 30 words per minute in Hindi, tested for 10 minutes on computer. Hindi typing must be in Mangal font."
+  ],
+  [
+   "Is there an interview in SSC CHSL?",
+   "No. There is no interview; selection is on Tier 2 marks and post preferences."
+  ],
+  [
+   "Are Employment Junction SSC CHSL mock tests free?",
+   "Yes. All CHSL Tier 1 full mocks, topic tests and study pages on Employment Junction are free, with no login."
+  ]
  ],
  "sources": [
   "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_chsle_2026.pdf",
   "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/notice_23112026.pdf",
   "https://ssc.gov.in"
  ],
- "last_checked": "2026-11-29"
+ "last_checked": "2026-11-29",
+ "linked_notes": [
+  [
+   "ssc-cgl",
+   "quantitative-aptitude"
+  ],
+  [
+   "ssc-cgl",
+   "reasoning"
+  ],
+  [
+   "ssc-cgl",
+   "english-grammar"
+  ],
+  [
+   "ssc-cgl",
+   "general-awareness"
+  ],
+  [
+   "ibps-po",
+   "computer-awareness"
+  ]
+ ]
 }

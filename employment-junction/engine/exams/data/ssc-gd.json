@@ -24,12 +24,30 @@
   "All posts: Pay Level 3 (₹21,700–69,100)"
  ],
  "calendar": [
-  ["Notification & online application", "usually late in the year (the 2026 notice came on 1 December 2025; applications till 31 December 2025)"],
-  ["Application correction window", "usually about a week after the last date"],
-  ["Computer Based Examination", "usually early in the following year (2026 cycle: 27 April to end of May 2026)"],
-  ["Answer key & CBE result", "answer key a few weeks after the exam; result a few months later"],
-  ["PET/PST", "conducted by the CAPFs after the CBE result (2026 cycle: from about November 2026)"],
-  ["DME/DV and final result", "after PET/PST – check ssc.gov.in and the nodal CAPF (CRPF) website"]
+  [
+   "Notification & online application",
+   "usually late in the year (the 2026 notice came on 1 December 2025; applications till 31 December 2025)"
+  ],
+  [
+   "Application correction window",
+   "usually about a week after the last date"
+  ],
+  [
+   "Computer Based Examination",
+   "usually early in the following year (2026 cycle: 27 April to end of May 2026)"
+  ],
+  [
+   "Answer key & CBE result",
+   "answer key a few weeks after the exam; result a few months later"
+  ],
+  [
+   "PET/PST",
+   "conducted by the CAPFs after the CBE result (2026 cycle: from about November 2026)"
+  ],
+  [
+   "DME/DV and final result",
+   "after PET/PST – check ssc.gov.in and the nodal CAPF (CRPF) website"
+  ]
  ],
  "eligibility": {
   "Qualification": "Matriculation / Class 10 pass from a recognised board on or before the cut-off date (01-01-2026 in the 2026 notice). Candidates without the qualification on that date are not eligible.",
@@ -41,61 +59,267 @@
   "Application fee": "₹100. No fee for women and for SC, ST and eligible Ex-Servicemen candidates."
  },
  "stages": [
-  {"name": "Computer Based Examination (CBE)", "nature": "One objective paper of Matriculation level in English, Hindi and 13 regional languages. Minimum to be shortlisted: UR 30%, OBC/EWS 25%, others 20% (without NCC bonus).",
+  {
+   "name": "Computer Based Examination (CBE)",
+   "nature": "One objective paper of Matriculation level in English, Hindi and 13 regional languages. Minimum to be shortlisted: UR 30%, OBC/EWS 25%, others 20% (without NCC bonus).",
    "papers": [
-    {"paper": "Part A – General Intelligence and Reasoning", "questions": 20, "marks": 40, "duration": "60 minutes (whole paper)", "negative": "0.25 per wrong answer", "note": "2 marks per question"},
-    {"paper": "Part B – General Knowledge and General Awareness", "questions": 20, "marks": 40, "duration": "60 minutes (whole paper)", "negative": "0.25 per wrong answer", "note": ""},
-    {"paper": "Part C – Elementary Mathematics", "questions": 20, "marks": 40, "duration": "60 minutes (whole paper)", "negative": "0.25 per wrong answer", "note": ""},
-    {"paper": "Part D – English / Hindi", "questions": 20, "marks": 40, "duration": "60 minutes (whole paper)", "negative": "0.25 per wrong answer", "note": "Attempt either English or Hindi; total 80 questions, 160 marks"}
-   ]},
-  {"name": "Physical Efficiency Test (PET) – race", "nature": "Qualifying; about 8 times the vacancies are called State-, area- and category-wise. Ex-Servicemen are exempt from PET (only measurements recorded). No appeal against the race result.",
+    {
+     "paper": "Part A – General Intelligence and Reasoning",
+     "questions": 20,
+     "marks": 40,
+     "duration": "60 minutes (whole paper)",
+     "negative": "0.25 per wrong answer",
+     "note": "2 marks per question"
+    },
+    {
+     "paper": "Part B – General Knowledge and General Awareness",
+     "questions": 20,
+     "marks": 40,
+     "duration": "60 minutes (whole paper)",
+     "negative": "0.25 per wrong answer",
+     "note": ""
+    },
+    {
+     "paper": "Part C – Elementary Mathematics",
+     "questions": 20,
+     "marks": 40,
+     "duration": "60 minutes (whole paper)",
+     "negative": "0.25 per wrong answer",
+     "note": ""
+    },
+    {
+     "paper": "Part D – English / Hindi",
+     "questions": 20,
+     "marks": 40,
+     "duration": "60 minutes (whole paper)",
+     "negative": "0.25 per wrong answer",
+     "note": "Attempt either English or Hindi; total 80 questions, 160 marks"
+    }
+   ]
+  },
+  {
+   "name": "Physical Efficiency Test (PET) – race",
+   "nature": "Qualifying; about 8 times the vacancies are called State-, area- and category-wise. Ex-Servicemen are exempt from PET (only measurements recorded). No appeal against the race result.",
    "papers": [
-    {"paper": "Male (other than Ladakh region)", "duration": "5 km in 24 minutes", "note": ""},
-    {"paper": "Female (other than Ladakh region)", "duration": "1.6 km in 8½ minutes", "note": ""},
-    {"paper": "Male – Ladakh region", "duration": "1.6 km in 7 minutes", "note": ""},
-    {"paper": "Female – Ladakh region", "duration": "800 metres in 5 minutes", "note": ""}
-   ]},
-  {"name": "Physical Standard Test (PST)", "nature": "Qualifying; measured after the race. Relaxation needs the certificate in the notice's prescribed format (ST candidates: valid ST certificate). An appeal against height/chest can be made the same day.",
+    {
+     "paper": "Male (other than Ladakh region)",
+     "duration": "5 km in 24 minutes",
+     "note": ""
+    },
+    {
+     "paper": "Female (other than Ladakh region)",
+     "duration": "1.6 km in 8½ minutes",
+     "note": ""
+    },
+    {
+     "paper": "Male – Ladakh region",
+     "duration": "1.6 km in 7 minutes",
+     "note": ""
+    },
+    {
+     "paper": "Female – Ladakh region",
+     "duration": "800 metres in 5 minutes",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "name": "Physical Standard Test (PST)",
+   "nature": "Qualifying; measured after the race. Relaxation needs the certificate in the notice's prescribed format (ST candidates: valid ST certificate). An appeal against height/chest can be made the same day.",
    "papers": [
-    {"paper": "Height – general", "note": "Male 170 cm, Female 157 cm"},
-    {"paper": "Height – Scheduled Tribes", "note": "Male 162.5 cm, Female 150 cm (ST of North-Eastern States: 157 / 147.5 cm; ST of LWE-affected districts: 160 / 147.5 cm)"},
-    {"paper": "Height – Garhwalis, Kumaonis, Dogras, Marathas and candidates of Assam, Himachal Pradesh, J&K and Ladakh", "note": "Male 165 cm, Female 155 cm"},
-    {"paper": "Height – Arunachal Pradesh, Manipur, Meghalaya, Mizoram, Nagaland, Sikkim, Tripura", "note": "Male 162.5 cm, Female 152.5 cm"},
-    {"paper": "Height – Gorkha Territorial Administration (Darjeeling, Kalimpong, Kurseong and listed mouzas)", "note": "Male 157 cm, Female 152.5 cm"},
-    {"paper": "Chest – Male", "note": "80 cm unexpanded with minimum 5 cm expansion (ST: 76 cm; Garhwali/Kumaoni/Dogra/Maratha, Assam, HP, J&K, Ladakh: 78 cm; NE States and GTA: 77 cm – all with 5 cm expansion). Not measured for women."},
-    {"paper": "Weight", "note": "Proportionate to height and age as per medical standards"}
-   ]},
-  {"name": "Detailed Medical Examination (DME) & Document Verification", "nature": "About 2 times the vacancies are called from those who clear PET/PST. Conducted by the CAPFs; Review Medical Examination for those declared unfit. Domicile, age, qualification, category and NCC certificates are checked.", "papers": []},
-  {"name": "Final merit & force allocation", "nature": "On normalised CBE marks plus NCC bonus marks, State/area/category-wise, and the order of force preferences given in the application form (all seven forces must be ranked).", "papers": []}
+    {
+     "paper": "Height – general",
+     "note": "Male 170 cm, Female 157 cm"
+    },
+    {
+     "paper": "Height – Scheduled Tribes",
+     "note": "Male 162.5 cm, Female 150 cm (ST of North-Eastern States: 157 / 147.5 cm; ST of LWE-affected districts: 160 / 147.5 cm)"
+    },
+    {
+     "paper": "Height – Garhwalis, Kumaonis, Dogras, Marathas and candidates of Assam, Himachal Pradesh, J&K and Ladakh",
+     "note": "Male 165 cm, Female 155 cm"
+    },
+    {
+     "paper": "Height – Arunachal Pradesh, Manipur, Meghalaya, Mizoram, Nagaland, Sikkim, Tripura",
+     "note": "Male 162.5 cm, Female 152.5 cm"
+    },
+    {
+     "paper": "Height – Gorkha Territorial Administration (Darjeeling, Kalimpong, Kurseong and listed mouzas)",
+     "note": "Male 157 cm, Female 152.5 cm"
+    },
+    {
+     "paper": "Chest – Male",
+     "note": "80 cm unexpanded with minimum 5 cm expansion (ST: 76 cm; Garhwali/Kumaoni/Dogra/Maratha, Assam, HP, J&K, Ladakh: 78 cm; NE States and GTA: 77 cm – all with 5 cm expansion). Not measured for women."
+    },
+    {
+     "paper": "Weight",
+     "note": "Proportionate to height and age as per medical standards"
+    }
+   ]
+  },
+  {
+   "name": "Detailed Medical Examination (DME) & Document Verification",
+   "nature": "About 2 times the vacancies are called from those who clear PET/PST. Conducted by the CAPFs; Review Medical Examination for those declared unfit. Domicile, age, qualification, category and NCC certificates are checked.",
+   "papers": []
+  },
+  {
+   "name": "Final merit & force allocation",
+   "nature": "On normalised CBE marks plus NCC bonus marks, State/area/category-wise, and the order of force preferences given in the application form (all seven forces must be ranked).",
+   "papers": []
+  }
  ],
  "syllabus": [
-  {"paper": "Part A – General Intelligence and Reasoning", "units": [
-   {"title": "Analytical and pattern skills (mostly non-verbal)", "topics": ["Analogies", "Similarities and differences (classification)", "Spatial visualisation and spatial orientation", "Visual memory, discrimination and observation", "Relationship concepts (blood relations, directions)"]},
-   {"title": "Series & coding", "topics": ["Arithmetic number series", "Non-verbal (figure) series", "Coding and decoding", "Arithmetical reasoning and figural classification"]}
-  ]},
-  {"paper": "Part B – General Knowledge and General Awareness", "units": [
-   {"title": "Current events", "topics": ["Important national and international events", "Sports, awards, appointments, schemes"]},
-   {"title": "India and its neighbours", "topics": ["History and culture", "Geography", "Economic scene"]},
-   {"title": "Polity", "topics": ["General polity and the Indian Constitution"]},
-   {"title": "Everyday science", "topics": ["Scientific aspects of daily-life observation", "Scientific research in the news"]}
-  ]},
-  {"paper": "Part C – Elementary Mathematics", "units": [
-   {"title": "Numbers", "topics": ["Number systems", "Computation of whole numbers, decimals and fractions", "Relationship between numbers", "Fundamental arithmetical operations"]},
-   {"title": "Arithmetic", "topics": ["Percentages", "Ratio and proportion", "Averages", "Interest", "Profit and loss, discount", "Time and distance", "Time and work"]},
-   {"title": "Mensuration", "topics": ["Area and perimeter of plane figures", "Surface area and volume of basic solids"]}
-  ]},
-  {"paper": "Part D – English (or Hindi)", "units": [
-   {"title": "Basic English (types commonly asked)", "topics": ["Basic comprehension of a passage", "Synonyms, antonyms and vocabulary", "Error spotting and fill in the blanks", "Idioms and one-word substitution"]},
-   {"title": "Basic Hindi, if chosen (types commonly asked)", "topics": ["गद्यांश (comprehension) पर प्रश्न", "पर्यायवाची, विलोम शब्द", "मुहावरे और लोकोक्तियाँ", "संधि, समास, वाक्य शुद्धि"]}
-  ]}
+  {
+   "paper": "Part A – General Intelligence and Reasoning",
+   "units": [
+    {
+     "title": "Analytical and pattern skills (mostly non-verbal)",
+     "topics": [
+      "Analogies",
+      "Similarities and differences (classification)",
+      "Spatial visualisation and spatial orientation",
+      "Visual memory, discrimination and observation",
+      "Relationship concepts (blood relations, directions)"
+     ]
+    },
+    {
+     "title": "Series & coding",
+     "topics": [
+      "Arithmetic number series",
+      "Non-verbal (figure) series",
+      "Coding and decoding",
+      "Arithmetical reasoning and figural classification"
+     ]
+    }
+   ]
+  },
+  {
+   "paper": "Part B – General Knowledge and General Awareness",
+   "units": [
+    {
+     "title": "Current events",
+     "topics": [
+      "Important national and international events",
+      "Sports, awards, appointments, schemes"
+     ]
+    },
+    {
+     "title": "India and its neighbours",
+     "topics": [
+      "History and culture",
+      "Geography",
+      "Economic scene"
+     ]
+    },
+    {
+     "title": "Polity",
+     "topics": [
+      "General polity and the Indian Constitution"
+     ]
+    },
+    {
+     "title": "Everyday science",
+     "topics": [
+      "Scientific aspects of daily-life observation",
+      "Scientific research in the news"
+     ]
+    }
+   ]
+  },
+  {
+   "paper": "Part C – Elementary Mathematics",
+   "units": [
+    {
+     "title": "Numbers",
+     "topics": [
+      "Number systems",
+      "Computation of whole numbers, decimals and fractions",
+      "Relationship between numbers",
+      "Fundamental arithmetical operations"
+     ]
+    },
+    {
+     "title": "Arithmetic",
+     "topics": [
+      "Percentages",
+      "Ratio and proportion",
+      "Averages",
+      "Interest",
+      "Profit and loss, discount",
+      "Time and distance",
+      "Time and work"
+     ]
+    },
+    {
+     "title": "Mensuration",
+     "topics": [
+      "Area and perimeter of plane figures",
+      "Surface area and volume of basic solids"
+     ]
+    }
+   ]
+  },
+  {
+   "paper": "Part D – English (or Hindi)",
+   "units": [
+    {
+     "title": "Basic English (types commonly asked)",
+     "topics": [
+      "Basic comprehension of a passage",
+      "Synonyms, antonyms and vocabulary",
+      "Error spotting and fill in the blanks",
+      "Idioms and one-word substitution"
+     ]
+    },
+    {
+     "title": "Basic Hindi, if chosen (types commonly asked)",
+     "topics": [
+      "गद्यांश (comprehension) पर प्रश्न",
+      "पर्यायवाची, विलोम शब्द",
+      "मुहावरे और लोकोक्तियाँ",
+      "संधि, समास, वाक्य शुद्धि"
+     ]
+    }
+   ]
+  }
  ],
  "strategy": {
   "intro": "SSC GD has a short written paper (80 questions in 60 minutes) but a tough physical test, and both decide your chance. Plan 3–4 months: the written test at Class 10 level, plus daily running so you can finish 5 km in well under 24 minutes (men) or 1.6 km in under 8½ minutes (women).",
   "phases": [
-   {"title": "Month 1: Basics + start running", "tasks": ["Revise Class 6–10 arithmetic: number system, percentage, ratio, average, profit & loss, interest, time & work, mensuration", "Cover reasoning basics – analogy, classification, series, coding, figures", "Read NCERT Class 6–10 Social Science and Science for GK", "Begin with 2–3 km jogging daily and build stamina slowly"]},
-   {"title": "Month 2: Full syllabus + timed running", "tasks": ["Finish all GK topics with Lucent GK; add current affairs of the last 6–12 months", "Choose English or Hindi for Part D and practise its grammar and vocabulary daily", "Take topic-wise tests on Employment Junction", "Run the full PET distance 3–4 times a week with a stopwatch"]},
-   {"title": "Month 3: Mock tests", "tasks": ["Attempt full-length GD mocks (80 questions in 60 minutes) every alternate day", "Solve SSC GD previous year papers shift-wise", "Keep an error notebook for GK and maths"]},
-   {"title": "After the CBE: PET/PST and medical", "tasks": ["Continue running daily – PET is held a few months after the CBE", "Keep domicile, caste, NCC and 10th certificates ready in the prescribed formats", "Get a basic health check (eyes, teeth, flat foot, knock knee) before the DME"]}
+   {
+    "title": "Month 1: Basics + start running",
+    "tasks": [
+     "Revise Class 6–10 arithmetic: number system, percentage, ratio, average, profit & loss, interest, time & work, mensuration",
+     "Cover reasoning basics – analogy, classification, series, coding, figures",
+     "Read NCERT Class 6–10 Social Science and Science for GK",
+     "Begin with 2–3 km jogging daily and build stamina slowly"
+    ]
+   },
+   {
+    "title": "Month 2: Full syllabus + timed running",
+    "tasks": [
+     "Finish all GK topics with Lucent GK; add current affairs of the last 6–12 months",
+     "Choose English or Hindi for Part D and practise its grammar and vocabulary daily",
+     "Take topic-wise tests on Employment Junction",
+     "Run the full PET distance 3–4 times a week with a stopwatch"
+    ]
+   },
+   {
+    "title": "Month 3: Mock tests",
+    "tasks": [
+     "Attempt full-length GD mocks (80 questions in 60 minutes) every alternate day",
+     "Solve SSC GD previous year papers shift-wise",
+     "Keep an error notebook for GK and maths"
+    ]
+   },
+   {
+    "title": "After the CBE: PET/PST and medical",
+    "tasks": [
+     "Continue running daily – PET is held a few months after the CBE",
+     "Keep domicile, caste, NCC and 10th certificates ready in the prescribed formats",
+     "Get a basic health check (eyes, teeth, flat foot, knock knee) before the DME"
+    ]
+   }
   ],
   "tips": [
    "You get only 45 seconds per question – solve easy maths and reasoning first.",
@@ -107,27 +331,146 @@
   ]
  },
  "books": [
-  {"subject": "Elementary Mathematics", "items": [["Quantitative Aptitude for Competitive Examinations", "R.S. Aggarwal"], ["Fast Track Objective Arithmetic", "Rajesh Verma (Arihant)"]]},
-  {"subject": "Reasoning", "items": [["A Modern Approach to Verbal & Non-Verbal Reasoning", "R.S. Aggarwal"]]},
-  {"subject": "General Knowledge", "items": [["Lucent's General Knowledge", "Lucent Publications"], ["NCERT Social Science & Science (Classes 6–10)", "NCERT"]]},
-  {"subject": "English", "items": [["Objective General English", "S.P. Bakshi (Arihant)"]]},
-  {"subject": "Hindi", "items": [["Samanya Hindi", "Lucent Publications"]]},
-  {"subject": "Previous Year Papers", "items": [["SSC GD Constable Solved Papers", "Kiran Prakashan"]]}
+  {
+   "subject": "Elementary Mathematics",
+   "items": [
+    [
+     "Quantitative Aptitude for Competitive Examinations",
+     "R.S. Aggarwal"
+    ],
+    [
+     "Fast Track Objective Arithmetic",
+     "Rajesh Verma (Arihant)"
+    ]
+   ]
+  },
+  {
+   "subject": "Reasoning",
+   "items": [
+    [
+     "A Modern Approach to Verbal & Non-Verbal Reasoning",
+     "R.S. Aggarwal"
+    ]
+   ]
+  },
+  {
+   "subject": "General Knowledge",
+   "items": [
+    [
+     "Lucent's General Knowledge",
+     "Lucent Publications"
+    ],
+    [
+     "NCERT Social Science & Science (Classes 6–10)",
+     "NCERT"
+    ]
+   ]
+  },
+  {
+   "subject": "English",
+   "items": [
+    [
+     "Objective General English",
+     "S.P. Bakshi (Arihant)"
+    ]
+   ]
+  },
+  {
+   "subject": "Hindi",
+   "items": [
+    [
+     "Samanya Hindi",
+     "Lucent Publications"
+    ]
+   ]
+  },
+  {
+   "subject": "Previous Year Papers",
+   "items": [
+    [
+     "SSC GD Constable Solved Papers",
+     "Kiran Prakashan"
+    ]
+   ]
+  }
  ],
  "notes": [],
- "mock_exam_keys": ["ssc-gd-constable"],
- "mock_topics": ["Number System", "Simplification", "Percentage", "Profit & Loss", "Simple Interest", "Ratio & Proportion", "Average", "Time & Work", "Speed Time Distance", "Mensuration", "Analogy", "Classification", "Number Series", "Coding-Decoding", "Blood Relation", "Direction", "Order & Ranking", "English Grammar", "English Vocabulary", "Ancient History", "Medieval History", "Modern History", "Art & Culture", "Constitution & Panchayati Raj", "Indian Geography", "World Geography", "Economy", "Physics", "Chemistry", "Biology", "Static GK", "Current Affairs"],
- "pyq_keywords": ["SSC GD", "Constable (GD)", "GD Constable"],
+ "mock_exam_keys": [
+  "ssc-gd-constable"
+ ],
+ "mock_topics": [
+  "Number System",
+  "Simplification",
+  "Percentage",
+  "Profit & Loss",
+  "Simple Interest",
+  "Ratio & Proportion",
+  "Average",
+  "Time & Work",
+  "Speed Time Distance",
+  "Mensuration",
+  "Analogy",
+  "Classification",
+  "Number Series",
+  "Coding-Decoding",
+  "Blood Relation",
+  "Direction",
+  "Order & Ranking",
+  "English Grammar",
+  "English Vocabulary",
+  "Ancient History",
+  "Medieval History",
+  "Modern History",
+  "Art & Culture",
+  "Constitution & Panchayati Raj",
+  "Indian Geography",
+  "World Geography",
+  "Economy",
+  "Physics",
+  "Chemistry",
+  "Biology",
+  "Static GK",
+  "Current Affairs"
+ ],
+ "pyq_keywords": [
+  "SSC GD",
+  "Constable (GD)",
+  "GD Constable"
+ ],
  "job_search": "SSC GD",
  "faqs": [
-  ["What is the qualification for SSC GD Constable?", "Matriculation (Class 10) pass from a recognised board on or before the cut-off date (1 January of the exam year in the 2026 notice)."],
-  ["What is the age limit for SSC GD?", "18 to 23 years as on 1 January of the exam year, with 5 years' relaxation for SC/ST and 3 years for OBC, plus other relaxations listed in the notice."],
-  ["What is the SSC GD exam pattern?", "One computer based paper of 80 questions (20 each from Reasoning, GK, Elementary Maths and English/Hindi), 2 marks each, total 160 marks, in 60 minutes, with 0.25 mark negative per wrong answer."],
-  ["What is the running test in SSC GD?", "Men must run 5 km in 24 minutes and women 1.6 km in 8½ minutes. For candidates of the Ladakh region it is 1.6 km in 7 minutes (men) and 800 m in 5 minutes (women)."],
-  ["What is the height required for SSC GD?", "170 cm for men and 157 cm for women in general, with lower standards for ST, hill-region, North-Eastern and GTA candidates (for example 162.5 cm / 150 cm for ST). Men also need 80 cm chest with 5 cm expansion."],
-  ["Is there bonus for NCC in SSC GD?", "Yes. NCC 'C' certificate holders get 5%, 'B' 3% and 'A' 2% of the maximum marks, added to their normalised CBE score."],
-  ["Is NCB Sepoy included in SSC GD every year?", "No. NCB Sepoy posts were part of the 2025 exam, but the 2026 notice covered only CAPFs, SSF and Assam Rifles. Check the latest notice for the posts of your cycle."],
-  ["Are Employment Junction SSC GD mock tests free?", "Yes. All SSC GD full mocks, topic tests and study pages on Employment Junction are free, with no login."]
+  [
+   "What is the qualification for SSC GD Constable?",
+   "Matriculation (Class 10) pass from a recognised board on or before the cut-off date (1 January of the exam year in the 2026 notice)."
+  ],
+  [
+   "What is the age limit for SSC GD?",
+   "18 to 23 years as on 1 January of the exam year, with 5 years' relaxation for SC/ST and 3 years for OBC, plus other relaxations listed in the notice."
+  ],
+  [
+   "What is the SSC GD exam pattern?",
+   "One computer based paper of 80 questions (20 each from Reasoning, GK, Elementary Maths and English/Hindi), 2 marks each, total 160 marks, in 60 minutes, with 0.25 mark negative per wrong answer."
+  ],
+  [
+   "What is the running test in SSC GD?",
+   "Men must run 5 km in 24 minutes and women 1.6 km in 8½ minutes. For candidates of the Ladakh region it is 1.6 km in 7 minutes (men) and 800 m in 5 minutes (women)."
+  ],
+  [
+   "What is the height required for SSC GD?",
+   "170 cm for men and 157 cm for women in general, with lower standards for ST, hill-region, North-Eastern and GTA candidates (for example 162.5 cm / 150 cm for ST). Men also need 80 cm chest with 5 cm expansion."
+  ],
+  [
+   "Is there bonus for NCC in SSC GD?",
+   "Yes. NCC 'C' certificate holders get 5%, 'B' 3% and 'A' 2% of the maximum marks, added to their normalised CBE score."
+  ],
+  [
+   "Is NCB Sepoy included in SSC GD every year?",
+   "No. NCB Sepoy posts were part of the 2025 exam, but the 2026 notice covered only CAPFs, SSF and Assam Rifles. Check the latest notice for the posts of your cycle."
+  ],
+  [
+   "Are Employment Junction SSC GD mock tests free?",
+   "Yes. All SSC GD full mocks, topic tests and study pages on Employment Junction are free, with no login."
+  ]
  ],
  "sources": [
   "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_CTGD_2026.pdf",
@@ -135,5 +478,27 @@
   "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Final%20Result_CTGD2025_Write-up_15012026.pdf",
   "https://ssc.gov.in"
  ],
- "last_checked": "2026-11-29"
+ "last_checked": "2026-11-29",
+ "linked_notes": [
+  [
+   "ssc-cgl",
+   "quantitative-aptitude"
+  ],
+  [
+   "ssc-cgl",
+   "reasoning"
+  ],
+  [
+   "ssc-cgl",
+   "english-grammar"
+  ],
+  [
+   "ssc-cgl",
+   "general-awareness"
+  ],
+  [
+   "rrb-ntpc",
+   "general-science"
+  ]
+ ]
 }

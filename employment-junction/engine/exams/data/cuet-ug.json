@@ -359,5 +359,23 @@
   "https://cdnbbsr.s3waas.gov.in/s3d1a21da7bca4abff8b0b61b87597de73/uploads/2026/01/2026011697237004.pdf",
   "https://www.ctuap.ac.in/wp-content/uploads/2026/01/CUET-UG-2026-Information-Bulletin.pdf"
  ],
- "last_checked": "2026-11-29"
+ "last_checked": "2026-11-29",
+ "linked_notes": [
+  [
+   "ssc-cgl",
+   "general-awareness"
+  ],
+  [
+   "ssc-cgl",
+   "reasoning"
+  ],
+  [
+   "ssc-cgl",
+   "quantitative-aptitude"
+  ],
+  [
+   "ssc-cgl",
+   "english-grammar"
+  ]
+ ]
 }

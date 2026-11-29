@@ -45,7 +45,7 @@ SUBPAGES = [("", "🏠 Overview"), ("syllabus", "📚 Syllabus"), ("exam-pattern
 
 
 def subnav(d, cur):
-    items = SUBPAGES + ([("notes", "📝 Free Notes")] if d.get("notes") else [])
+    items = SUBPAGES + ([("notes", "📝 Free Notes")] if d.get("notes") or d.get("_linked") else [])
     href = lambda s: page_slug(d, s) if s != "notes" else page_slug(d, "") + "#notes"
     return '<div class="ejx-sub">' + "".join(f'<a class="{"on" if s == cur else ""}" href="{href(s)}">{l}</a>' for s, l in items) + "</div>"
 
@@ -57,7 +57,7 @@ def hero(d, title, sub, tag):
     return (f'<div class="ejx-hero"><span class="ejx-tag">{tag} · {YEAR}</span><h2>{E(title)}</h2><p>{E(sub)}</p>'
             '<div class="ejx-st">' + f"<div><b>{len(d['stages'])}</b><small>Stages</small></div>"
             + f"<div><b>{E(d['body'].split('(')[-1].rstrip(')') if '(' in d['body'] else d['short'])}</b><small>Conducted by</small></div>"
-            + f"<div><b>{len(d.get('notes', []))}</b><small>Free notes</small></div><div><b>FREE</b><small>Everything</small></div></div>"
+            + f"<div><b>{len(d.get('notes', [])) + len(d.get('_linked', []))}</b><small>Free notes</small></div><div><b>FREE</b><small>Everything</small></div></div>"
             f'<div class="ejx-bt"><a class="ejx-go" href="{page_slug(d, "mock-tests")}">🎯 Free Mock Tests</a><a class="ejx-gl" href="{page_slug(d, "syllabus")}">📚 Full Syllabus</a></div></div>')
 
 
@@ -133,6 +133,12 @@ def load_notes(d):
     extra = [json.load(open(f)) for f in sorted(glob.glob(os.path.join(HERE, "notes", d["slug"], "*.json")))]
     have = {n["id"] for n in d.get("notes", [])}
     d["notes"] = d.get("notes", []) + sorted([n for n in extra if n["id"] not in have], key=lambda n: (n.get("order", 50), n["title"]))
+    # notes that live in another exam's hub (no duplicate pages): "linked_notes": [["ssc-cgl", "quantitative-aptitude"], ...]
+    d["_linked"] = []
+    for ex, nid in d.get("linked_notes", []):
+        f = os.path.join(HERE, "notes", ex, f"{nid}.json")
+        if os.path.exists(f):
+            d["_linked"].append({"title": json.load(open(f))["title"], "url": f"{SITE}/exam/{ex}/notes-{nid}/"})
 
 
 def build_exam(d):
@@ -142,8 +148,9 @@ def build_exam(d):
     jobs = page_v3.site_posts_for(d.get("job_search") or s, lambda u: json.loads(wp_curl(u) or "[]"))
     elig = '<table class="ejx-t ejx-kv"><tbody>' + "".join(f"<tr><td>{E(k)}</td><td>{E(v)}</td></tr>" for k, v in d["eligibility"].items()) + "</tbody></table>"
     cal = '<table class="ejx-t ejx-kv"><tbody>' + "".join(f"<tr><td>{E(a)}</td><td>{E(b)}</td></tr>" for a, b in d.get("calendar", [])) + "</tbody></table>"
+    cards = [(page_slug(d, "notes-" + n["id"]), n["title"]) for n in d["notes"]] + [(x["url"], x["title"]) for x in d.get("_linked", [])]
     notes_list = ('<h2 id="notes">📝 Free Notes</h2><div class="ejx-hub">' + "".join(
-        f'<a href="{page_slug(d, "notes-" + n["id"])}"><span>📝</span><b>{E(n["title"])}</b><small>Free · quick revision included</small></a>' for n in d["notes"]) + "</div>") if d.get("notes") else ""
+        f'<a href="{u}"><span>📝</span><b>{E(t)}</b><small>Free · quick revision included</small></a>' for u, t in cards) + "</div>") if cards else ""
     hubcards = '<div class="ejx-hub">' + "".join(
         f'<a href="{page_slug(d, sl)}"><span>{lab.split(" ")[0]}</span><b>{E(s)} {E(" ".join(lab.split(" ")[1:]))}</b><small>{desc}</small></a>' for sl, lab, desc in [
             ("syllabus", "📚 Syllabus", "Paper-wise, topic-wise"), ("exam-pattern", "📋 Exam Pattern", "Stages, papers, marks"), ("eligibility", "🎓 Eligibility", "Age, attempts, qualification"),

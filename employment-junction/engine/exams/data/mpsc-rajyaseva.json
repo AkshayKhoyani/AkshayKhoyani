@@ -28,11 +28,26 @@
   "Deputy Superintendent of State Excise and other Group B gazetted posts listed in the scheme"
  ],
  "calendar": [
-  ["Advertisement for the Combined Preliminary Exam", "as per MPSC's tentative schedule of competitive examinations – usually once a year"],
-  ["Combined Preliminary Examination (Group A & B)", "date as per the advertisement / MPSC tentative schedule"],
-  ["State Services Main Examination", "usually a few months after the Prelims result"],
-  ["Interview", "after the Mains result"],
-  ["Final recommendation list", "after the interviews and the preference / opting-out process"]
+  [
+   "Advertisement for the Combined Preliminary Exam",
+   "as per MPSC's tentative schedule of competitive examinations – usually once a year"
+  ],
+  [
+   "Combined Preliminary Examination (Group A & B)",
+   "date as per the advertisement / MPSC tentative schedule"
+  ],
+  [
+   "State Services Main Examination",
+   "usually a few months after the Prelims result"
+  ],
+  [
+   "Interview",
+   "after the Mains result"
+  ],
+  [
+   "Final recommendation list",
+   "after the interviews and the preference / opting-out process"
+  ]
  ],
  "eligibility": {
   "Qualification": "A degree from a recognised university (or a qualification declared equivalent by the Maharashtra government). Some posts need a specific degree – e.g. Assistant Director (Finance & Accounts): commerce degree with at least 55% / CA / ICWA / MBA (Finance); Assistant RTO: degree in mechanical or automobile engineering plus driving licences; Deputy Director of Industries (Technical): engineering/technology or science degree. Final-year students can take the Prelims but must pass the degree before the last date of the Mains application.",
@@ -42,81 +57,407 @@
   "Nationality": "Citizen of India."
  },
  "stages": [
-  {"name": "Maharashtra Civil Services Gazetted Group A & B Combined Preliminary Examination", "nature": "Objective (MCQ) – 400 marks; screening only, marks not counted in the final merit. About 12 times the posts (category-wise) are called for Mains.",
+  {
+   "name": "Maharashtra Civil Services Gazetted Group A & B Combined Preliminary Examination",
+   "nature": "Objective (MCQ) – 400 marks; screening only, marks not counted in the final merit. About 12 times the posts (category-wise) are called for Mains.",
    "papers": [
-    {"paper": "Paper 1 – General Studies", "questions": 100, "marks": 200, "duration": "2 hours", "negative": "1/4 of the marks of the question", "note": "Degree level; Marathi and English. The cut-off for Mains is decided on this paper. Number of questions as seen in recent papers."},
-    {"paper": "Paper 2 – CSAT (Aptitude)", "questions": 80, "marks": 200, "duration": "2 hours", "negative": "1/4 of the marks of the question – except the 'decision making and problem solving' questions", "note": "Qualifying – minimum 33%. Number of questions as seen in recent papers."}
-   ]},
-  {"name": "State Services Main Examination (from 2027 onwards)", "nature": "Descriptive (conventional) – 7 compulsory papers; 5 papers (1250 marks) count for merit. Optional subjects removed from 2027 (MPSC notice of 25 June 2026).",
+    {
+     "paper": "Paper 1 – General Studies",
+     "questions": 100,
+     "marks": 200,
+     "duration": "2 hours",
+     "negative": "1/4 of the marks of the question",
+     "note": "Degree level; Marathi and English. The cut-off for Mains is decided on this paper. Number of questions as seen in recent papers."
+    },
+    {
+     "paper": "Paper 2 – CSAT (Aptitude)",
+     "questions": 80,
+     "marks": 200,
+     "duration": "2 hours",
+     "negative": "1/4 of the marks of the question – except the 'decision making and problem solving' questions",
+     "note": "Qualifying – minimum 33%. Number of questions as seen in recent papers."
+    }
+   ]
+  },
+  {
+   "name": "State Services Main Examination (from 2027 onwards)",
+   "nature": "Descriptive (conventional) – 7 compulsory papers; 5 papers (1250 marks) count for merit. Optional subjects removed from 2027 (MPSC notice of 25 June 2026).",
    "papers": [
-    {"paper": "Paper 1 – Marathi (language)", "marks": 300, "duration": "3 hours", "note": "Qualifying – minimum 25%; Class X standard; answered in Marathi"},
-    {"paper": "Paper 2 – English (language)", "marks": 300, "duration": "3 hours", "note": "Qualifying – minimum 25%; essay, comprehension, precis, usage and vocabulary"},
-    {"paper": "Paper 3 – Essay", "marks": 250, "duration": "3 hours", "note": "Marathi or English; one topic from each of two sections"},
-    {"paper": "Paper 4 – General Studies I", "marks": 250, "duration": "3 hours", "note": "Heritage, history, society and geography"},
-    {"paper": "Paper 5 – General Studies II", "marks": 250, "duration": "3 hours", "note": "Polity, governance, social justice, international relations"},
-    {"paper": "Paper 6 – General Studies III", "marks": 250, "duration": "3 hours", "note": "Economy, agriculture, science & technology, environment, disaster management, security"},
-    {"paper": "Paper 7 – General Studies IV", "marks": 250, "duration": "3 hours", "note": "Ethics, integrity and aptitude, with case studies"}
-   ]},
-  {"name": "Interview", "nature": "175 marks from the State Services Main Exam 2027 onwards (MPSC corrigendum of 22 July 2026). About 3 times the posts are called; candidates also need a minimum percentile in the written exam (open 35, backward classes 30, orphans 30, PwD and eligible sportspersons 20). Final merit = 1250 + 175 = 1425 marks.", "papers": []}
+    {
+     "paper": "Paper 1 – Marathi (language)",
+     "marks": 300,
+     "duration": "3 hours",
+     "note": "Qualifying – minimum 25%; Class X standard; answered in Marathi"
+    },
+    {
+     "paper": "Paper 2 – English (language)",
+     "marks": 300,
+     "duration": "3 hours",
+     "note": "Qualifying – minimum 25%; essay, comprehension, precis, usage and vocabulary"
+    },
+    {
+     "paper": "Paper 3 – Essay",
+     "marks": 250,
+     "duration": "3 hours",
+     "note": "Marathi or English; one topic from each of two sections"
+    },
+    {
+     "paper": "Paper 4 – General Studies I",
+     "marks": 250,
+     "duration": "3 hours",
+     "note": "Heritage, history, society and geography"
+    },
+    {
+     "paper": "Paper 5 – General Studies II",
+     "marks": 250,
+     "duration": "3 hours",
+     "note": "Polity, governance, social justice, international relations"
+    },
+    {
+     "paper": "Paper 6 – General Studies III",
+     "marks": 250,
+     "duration": "3 hours",
+     "note": "Economy, agriculture, science & technology, environment, disaster management, security"
+    },
+    {
+     "paper": "Paper 7 – General Studies IV",
+     "marks": 250,
+     "duration": "3 hours",
+     "note": "Ethics, integrity and aptitude, with case studies"
+    }
+   ]
+  },
+  {
+   "name": "Interview",
+   "nature": "175 marks from the State Services Main Exam 2027 onwards (MPSC corrigendum of 22 July 2026). About 3 times the posts are called; candidates also need a minimum percentile in the written exam (open 35, backward classes 30, orphans 30, PwD and eligible sportspersons 20). Final merit = 1250 + 175 = 1425 marks.",
+   "papers": []
+  }
  ],
  "syllabus": [
-  {"paper": "Prelims – Paper 1: General Studies (200 marks)", "units": [
-   {"title": "Current events of state, national and international importance", "topics": ["Maharashtra government schemes, budget and appointments", "National policies, Acts and judgments", "International events, organisations and India's relations"]},
-   {"title": "History of India (with special reference to Maharashtra) and the Indian National Movement", "topics": ["Ancient and medieval India – including Satavahanas, Yadavas and the Maratha state", "Modern India – British rule, 1857, social and religious reform movements (Phule, Shahu Maharaj, Ambedkar, Agarkar, Ranade)", "Freedom struggle – national and in Maharashtra; Samyukta Maharashtra movement"]},
-   {"title": "Maharashtra, India and World Geography – physical, social and economic", "topics": ["Physiography, rivers, climate, soils and natural vegetation", "Agriculture, irrigation, minerals, industries and transport", "Population, migration and urbanisation", "World geography basics and maps"]},
-   {"title": "Maharashtra and India – Polity and Governance", "topics": ["Constitution, political system and federalism", "Panchayati Raj and urban local bodies (with Maharashtra's structure)", "Public policy and rights issues"]},
-   {"title": "Economic and Social Development", "topics": ["Sustainable development, poverty and inclusion", "Demographics and social sector initiatives", "Basic macroeconomics, banking, budget and the Maharashtra economy"]},
-   {"title": "Environmental ecology, biodiversity and climate change", "topics": ["General issues – no subject specialisation required", "Protected areas and biodiversity of Maharashtra"]},
-   {"title": "General Science", "topics": ["Physics, chemistry, biology and everyday science", "Health, technology and space"]}
-  ]},
-  {"paper": "Prelims – Paper 2: CSAT (200 marks, qualifying 33%)", "units": [
-   {"title": "Comprehension", "topics": []},
-   {"title": "Interpersonal skills including communication skills", "topics": []},
-   {"title": "Logical reasoning and analytical ability", "topics": []},
-   {"title": "Decision making and problem solving", "topics": ["No negative marking for these questions"]},
-   {"title": "General mental ability", "topics": []},
-   {"title": "Basic numeracy and data interpretation (Class X level)", "topics": ["Numbers, orders of magnitude, charts, graphs, tables and data sufficiency"]},
-   {"title": "Marathi and English language comprehension (Class X/XII level)", "topics": []}
-  ]},
-  {"paper": "Mains – Paper 1: Marathi and Paper 2: English (qualifying, 300 marks each)", "units": [
-   {"title": "Marathi", "topics": ["Essay, comprehension and precis in Marathi", "Grammar, usage, vocabulary and translation"]},
-   {"title": "English", "topics": ["Essay (100 marks)", "Comprehension of a given passage (75 marks)", "Precis writing (75 marks)", "Usage and vocabulary (2 × 25 marks)"]}
-  ]},
-  {"paper": "Mains – Paper 3: Essay (250 marks)", "units": [{"title": "Two essays", "topics": ["The paper has two sections with four topics each; one essay is written from each section", "Tests structure, clarity of argument and expression"]}]},
-  {"paper": "Mains – General Studies I", "units": [
-   {"title": "Indian heritage and culture", "topics": ["Art forms, literature and architecture from ancient to modern times", "Cultural heritage of Maharashtra – forts, caves, saints and the Bhakti movement"]},
-   {"title": "History", "topics": ["Modern Indian history from the mid-18th century and the freedom struggle", "Social reformers and reform movements in Maharashtra", "Post-independence consolidation and the formation of Maharashtra", "World history – revolutions, world wars, colonisation and decolonisation"]},
-   {"title": "Indian society", "topics": ["Diversity, role of women, population and poverty", "Urbanisation, globalisation, communalism, regionalism and secularism"]},
-   {"title": "Geography", "topics": ["World physical geography and distribution of resources", "Geography of India and Maharashtra – physiography, climate, rivers, agriculture, industries", "Earthquakes, cyclones, floods, droughts and other phenomena"]}
-  ]},
-  {"paper": "Mains – General Studies II", "units": [
-   {"title": "Constitution and polity", "topics": ["Evolution, features, amendments and basic structure", "Union and State legislature, executive and judiciary", "Federalism and devolution to local bodies – Maharashtra's Panchayati Raj and urban bodies", "Constitutional, statutory and regulatory bodies"]},
-   {"title": "Governance", "topics": ["Government policies and their design", "Transparency, accountability, e-governance and citizen charters", "Role of civil services; NGOs, SHGs and civil society"]},
-   {"title": "Social justice", "topics": ["Welfare schemes for vulnerable sections", "Health, education and human resources", "Poverty and hunger"]},
-   {"title": "International relations", "topics": ["India and its neighbours", "Bilateral, regional and global groupings", "Indian diaspora and international institutions"]}
-  ]},
-  {"paper": "Mains – General Studies III", "units": [
-   {"title": "Economy", "topics": ["Growth, planning, employment and inclusive growth", "Budgeting and taxation", "Economy of Maharashtra", "Infrastructure and investment models"]},
-   {"title": "Agriculture", "topics": ["Cropping patterns, irrigation, MSP, PDS and food processing", "Land reforms and agricultural marketing"]},
-   {"title": "Science and technology", "topics": ["Developments and everyday applications", "IT, space, biotechnology and IPR"]},
-   {"title": "Environment and disaster management", "topics": ["Conservation, pollution and environmental impact assessment", "Disaster management with Maharashtra examples (droughts, floods)"]},
-   {"title": "Internal security", "topics": ["Extremism, cyber security, money laundering and border management", "Security forces and their mandates"]}
-  ]},
-  {"paper": "Mains – General Studies IV (Ethics, Integrity and Aptitude)", "units": [
-   {"title": "Ethics and human interface", "topics": ["Determinants and consequences of ethics", "Lessons from leaders, reformers and administrators"]},
-   {"title": "Attitude, aptitude and emotional intelligence", "topics": ["Foundational values for civil service", "Emotional intelligence in administration"]},
-   {"title": "Thinkers, public service values and probity", "topics": ["Indian and world moral thinkers", "Ethical dilemmas, accountability, codes of conduct, RTI and corruption"]},
-   {"title": "Case studies", "topics": ["Section B of the paper has case studies (6 × 20 marks as per MPSC's paper structure)"]}
-  ]}
+  {
+   "paper": "Prelims – Paper 1: General Studies (200 marks)",
+   "units": [
+    {
+     "title": "Current events of state, national and international importance",
+     "topics": [
+      "Maharashtra government schemes, budget and appointments",
+      "National policies, Acts and judgments",
+      "International events, organisations and India's relations"
+     ]
+    },
+    {
+     "title": "History of India (with special reference to Maharashtra) and the Indian National Movement",
+     "topics": [
+      "Ancient and medieval India – including Satavahanas, Yadavas and the Maratha state",
+      "Modern India – British rule, 1857, social and religious reform movements (Phule, Shahu Maharaj, Ambedkar, Agarkar, Ranade)",
+      "Freedom struggle – national and in Maharashtra; Samyukta Maharashtra movement"
+     ]
+    },
+    {
+     "title": "Maharashtra, India and World Geography – physical, social and economic",
+     "topics": [
+      "Physiography, rivers, climate, soils and natural vegetation",
+      "Agriculture, irrigation, minerals, industries and transport",
+      "Population, migration and urbanisation",
+      "World geography basics and maps"
+     ]
+    },
+    {
+     "title": "Maharashtra and India – Polity and Governance",
+     "topics": [
+      "Constitution, political system and federalism",
+      "Panchayati Raj and urban local bodies (with Maharashtra's structure)",
+      "Public policy and rights issues"
+     ]
+    },
+    {
+     "title": "Economic and Social Development",
+     "topics": [
+      "Sustainable development, poverty and inclusion",
+      "Demographics and social sector initiatives",
+      "Basic macroeconomics, banking, budget and the Maharashtra economy"
+     ]
+    },
+    {
+     "title": "Environmental ecology, biodiversity and climate change",
+     "topics": [
+      "General issues – no subject specialisation required",
+      "Protected areas and biodiversity of Maharashtra"
+     ]
+    },
+    {
+     "title": "General Science",
+     "topics": [
+      "Physics, chemistry, biology and everyday science",
+      "Health, technology and space"
+     ]
+    }
+   ]
+  },
+  {
+   "paper": "Prelims – Paper 2: CSAT (200 marks, qualifying 33%)",
+   "units": [
+    {
+     "title": "Comprehension",
+     "topics": []
+    },
+    {
+     "title": "Interpersonal skills including communication skills",
+     "topics": []
+    },
+    {
+     "title": "Logical reasoning and analytical ability",
+     "topics": []
+    },
+    {
+     "title": "Decision making and problem solving",
+     "topics": [
+      "No negative marking for these questions"
+     ]
+    },
+    {
+     "title": "General mental ability",
+     "topics": []
+    },
+    {
+     "title": "Basic numeracy and data interpretation (Class X level)",
+     "topics": [
+      "Numbers, orders of magnitude, charts, graphs, tables and data sufficiency"
+     ]
+    },
+    {
+     "title": "Marathi and English language comprehension (Class X/XII level)",
+     "topics": []
+    }
+   ]
+  },
+  {
+   "paper": "Mains – Paper 1: Marathi and Paper 2: English (qualifying, 300 marks each)",
+   "units": [
+    {
+     "title": "Marathi",
+     "topics": [
+      "Essay, comprehension and precis in Marathi",
+      "Grammar, usage, vocabulary and translation"
+     ]
+    },
+    {
+     "title": "English",
+     "topics": [
+      "Essay (100 marks)",
+      "Comprehension of a given passage (75 marks)",
+      "Precis writing (75 marks)",
+      "Usage and vocabulary (2 × 25 marks)"
+     ]
+    }
+   ]
+  },
+  {
+   "paper": "Mains – Paper 3: Essay (250 marks)",
+   "units": [
+    {
+     "title": "Two essays",
+     "topics": [
+      "The paper has two sections with four topics each; one essay is written from each section",
+      "Tests structure, clarity of argument and expression"
+     ]
+    }
+   ]
+  },
+  {
+   "paper": "Mains – General Studies I",
+   "units": [
+    {
+     "title": "Indian heritage and culture",
+     "topics": [
+      "Art forms, literature and architecture from ancient to modern times",
+      "Cultural heritage of Maharashtra – forts, caves, saints and the Bhakti movement"
+     ]
+    },
+    {
+     "title": "History",
+     "topics": [
+      "Modern Indian history from the mid-18th century and the freedom struggle",
+      "Social reformers and reform movements in Maharashtra",
+      "Post-independence consolidation and the formation of Maharashtra",
+      "World history – revolutions, world wars, colonisation and decolonisation"
+     ]
+    },
+    {
+     "title": "Indian society",
+     "topics": [
+      "Diversity, role of women, population and poverty",
+      "Urbanisation, globalisation, communalism, regionalism and secularism"
+     ]
+    },
+    {
+     "title": "Geography",
+     "topics": [
+      "World physical geography and distribution of resources",
+      "Geography of India and Maharashtra – physiography, climate, rivers, agriculture, industries",
+      "Earthquakes, cyclones, floods, droughts and other phenomena"
+     ]
+    }
+   ]
+  },
+  {
+   "paper": "Mains – General Studies II",
+   "units": [
+    {
+     "title": "Constitution and polity",
+     "topics": [
+      "Evolution, features, amendments and basic structure",
+      "Union and State legislature, executive and judiciary",
+      "Federalism and devolution to local bodies – Maharashtra's Panchayati Raj and urban bodies",
+      "Constitutional, statutory and regulatory bodies"
+     ]
+    },
+    {
+     "title": "Governance",
+     "topics": [
+      "Government policies and their design",
+      "Transparency, accountability, e-governance and citizen charters",
+      "Role of civil services; NGOs, SHGs and civil society"
+     ]
+    },
+    {
+     "title": "Social justice",
+     "topics": [
+      "Welfare schemes for vulnerable sections",
+      "Health, education and human resources",
+      "Poverty and hunger"
+     ]
+    },
+    {
+     "title": "International relations",
+     "topics": [
+      "India and its neighbours",
+      "Bilateral, regional and global groupings",
+      "Indian diaspora and international institutions"
+     ]
+    }
+   ]
+  },
+  {
+   "paper": "Mains – General Studies III",
+   "units": [
+    {
+     "title": "Economy",
+     "topics": [
+      "Growth, planning, employment and inclusive growth",
+      "Budgeting and taxation",
+      "Economy of Maharashtra",
+      "Infrastructure and investment models"
+     ]
+    },
+    {
+     "title": "Agriculture",
+     "topics": [
+      "Cropping patterns, irrigation, MSP, PDS and food processing",
+      "Land reforms and agricultural marketing"
+     ]
+    },
+    {
+     "title": "Science and technology",
+     "topics": [
+      "Developments and everyday applications",
+      "IT, space, biotechnology and IPR"
+     ]
+    },
+    {
+     "title": "Environment and disaster management",
+     "topics": [
+      "Conservation, pollution and environmental impact assessment",
+      "Disaster management with Maharashtra examples (droughts, floods)"
+     ]
+    },
+    {
+     "title": "Internal security",
+     "topics": [
+      "Extremism, cyber security, money laundering and border management",
+      "Security forces and their mandates"
+     ]
+    }
+   ]
+  },
+  {
+   "paper": "Mains – General Studies IV (Ethics, Integrity and Aptitude)",
+   "units": [
+    {
+     "title": "Ethics and human interface",
+     "topics": [
+      "Determinants and consequences of ethics",
+      "Lessons from leaders, reformers and administrators"
+     ]
+    },
+    {
+     "title": "Attitude, aptitude and emotional intelligence",
+     "topics": [
+      "Foundational values for civil service",
+      "Emotional intelligence in administration"
+     ]
+    },
+    {
+     "title": "Thinkers, public service values and probity",
+     "topics": [
+      "Indian and world moral thinkers",
+      "Ethical dilemmas, accountability, codes of conduct, RTI and corruption"
+     ]
+    },
+    {
+     "title": "Case studies",
+     "topics": [
+      "Section B of the paper has case studies (6 × 20 marks as per MPSC's paper structure)"
+     ]
+    }
+   ]
+  }
  ],
  "strategy": {
   "intro": "Rajyaseva is now very close to UPSC in structure, but with a heavy Maharashtra flavour and a qualifying Marathi paper. With optional subjects removed from 2027, your rank depends on the Essay and four GS papers plus the 175-mark interview – so plan 12 months of integrated Prelims + Mains preparation with daily answer writing.",
   "phases": [
-   {"title": "Months 1–3: Foundation", "tasks": ["Read NCERTs (classes 6–12) for history, geography, polity, economy and science", "Read Maharashtra state board history and geography textbooks for state-specific basics", "Start daily newspaper reading (one Marathi + one English) and note Maharashtra news", "Solve the last 5 years' Rajyaseva Prelims papers to understand the level"]},
-   {"title": "Months 4–7: Standard books + Maharashtra focus", "tasks": ["Cover one standard book per subject – polity, modern history, economy, geography, environment", "Make separate notes on Maharashtra's history, reformers, geography, economy and local self-government", "Begin writing 2 GS answers daily (150 and 250 words)", "Take topic-wise mock tests after each subject"]},
-   {"title": "Months 8–10: Mains integration", "tasks": ["Revise GS I–III with current affairs links; prepare Ethics theory and case studies", "Write one full essay every week in your chosen medium", "Practise Marathi and English papers – essay, precis and comprehension – to clear the 25% bar safely", "Read the Maharashtra Economic Survey and state budget"]},
-   {"title": "Last 2 months before Prelims", "tasks": ["Stop new reading; revise notes 2–3 times", "Attempt full-length Prelims mocks twice a week and analyse mistakes", "Practise CSAT – the 33% qualifying mark is compulsory"]},
-   {"title": "After Prelims: Mains and Interview", "tasks": ["Write full-length GS and Essay mocks in 3 hours", "After Mains, prepare your profile, Maharashtra issues and current affairs for the 175-mark interview"]}
+   {
+    "title": "Months 1–3: Foundation",
+    "tasks": [
+     "Read NCERTs (classes 6–12) for history, geography, polity, economy and science",
+     "Read Maharashtra state board history and geography textbooks for state-specific basics",
+     "Start daily newspaper reading (one Marathi + one English) and note Maharashtra news",
+     "Solve the last 5 years' Rajyaseva Prelims papers to understand the level"
+    ]
+   },
+   {
+    "title": "Months 4–7: Standard books + Maharashtra focus",
+    "tasks": [
+     "Cover one standard book per subject – polity, modern history, economy, geography, environment",
+     "Make separate notes on Maharashtra's history, reformers, geography, economy and local self-government",
+     "Begin writing 2 GS answers daily (150 and 250 words)",
+     "Take topic-wise mock tests after each subject"
+    ]
+   },
+   {
+    "title": "Months 8–10: Mains integration",
+    "tasks": [
+     "Revise GS I–III with current affairs links; prepare Ethics theory and case studies",
+     "Write one full essay every week in your chosen medium",
+     "Practise Marathi and English papers – essay, precis and comprehension – to clear the 25% bar safely",
+     "Read the Maharashtra Economic Survey and state budget"
+    ]
+   },
+   {
+    "title": "Last 2 months before Prelims",
+    "tasks": [
+     "Stop new reading; revise notes 2–3 times",
+     "Attempt full-length Prelims mocks twice a week and analyse mistakes",
+     "Practise CSAT – the 33% qualifying mark is compulsory"
+    ]
+   },
+   {
+    "title": "After Prelims: Mains and Interview",
+    "tasks": [
+     "Write full-length GS and Essay mocks in 3 hours",
+     "After Mains, prepare your profile, Maharashtra issues and current affairs for the 175-mark interview"
+    ]
+   }
   ],
   "tips": [
    "Use the official MPSC syllabus and scheme as your checklist – the State Services Mains pattern changed in 2025 and again from 2027.",
@@ -128,34 +469,202 @@
   ]
  },
  "books": [
-  {"subject": "Foundation", "items": [["NCERT History, Geography, Polity & Economics (Classes 6–12)", "NCERT"], ["Maharashtra State Board History & Geography textbooks", "Maharashtra State Bureau of Textbook Production (Balbharati)"]]},
-  {"subject": "Polity", "items": [["Indian Polity", "M. Laxmikanth"]]},
-  {"subject": "Modern History", "items": [["A Brief History of Modern India", "Rajiv Ahir (Spectrum)"], ["India's Struggle for Independence", "Bipan Chandra"]]},
-  {"subject": "Geography", "items": [["Maharashtra Geography", "A.B. Savadi"], ["Certificate Physical and Human Geography", "G.C. Leong"]]},
-  {"subject": "Economy", "items": [["Indian Economy", "Ramesh Singh"], ["Economic Survey of Maharashtra (latest)", "Government of Maharashtra"]]},
-  {"subject": "Environment", "items": [["Environment", "Shankar IAS Academy"]]},
-  {"subject": "Ethics (GS IV)", "items": [["Lexicon for Ethics, Integrity & Aptitude", "Chronicle"]]},
-  {"subject": "CSAT", "items": [["Quantitative Aptitude for Competitive Examinations", "R.S. Aggarwal"], ["A Modern Approach to Verbal & Non-Verbal Reasoning", "R.S. Aggarwal"]]}
+  {
+   "subject": "Foundation",
+   "items": [
+    [
+     "NCERT History, Geography, Polity & Economics (Classes 6–12)",
+     "NCERT"
+    ],
+    [
+     "Maharashtra State Board History & Geography textbooks",
+     "Maharashtra State Bureau of Textbook Production (Balbharati)"
+    ]
+   ]
+  },
+  {
+   "subject": "Polity",
+   "items": [
+    [
+     "Indian Polity",
+     "M. Laxmikanth"
+    ]
+   ]
+  },
+  {
+   "subject": "Modern History",
+   "items": [
+    [
+     "A Brief History of Modern India",
+     "Rajiv Ahir (Spectrum)"
+    ],
+    [
+     "India's Struggle for Independence",
+     "Bipan Chandra"
+    ]
+   ]
+  },
+  {
+   "subject": "Geography",
+   "items": [
+    [
+     "Maharashtra Geography",
+     "A.B. Savadi"
+    ],
+    [
+     "Certificate Physical and Human Geography",
+     "G.C. Leong"
+    ]
+   ]
+  },
+  {
+   "subject": "Economy",
+   "items": [
+    [
+     "Indian Economy",
+     "Ramesh Singh"
+    ],
+    [
+     "Economic Survey of Maharashtra (latest)",
+     "Government of Maharashtra"
+    ]
+   ]
+  },
+  {
+   "subject": "Environment",
+   "items": [
+    [
+     "Environment",
+     "Shankar IAS Academy"
+    ]
+   ]
+  },
+  {
+   "subject": "Ethics (GS IV)",
+   "items": [
+    [
+     "Lexicon for Ethics, Integrity & Aptitude",
+     "Chronicle"
+    ]
+   ]
+  },
+  {
+   "subject": "CSAT",
+   "items": [
+    [
+     "Quantitative Aptitude for Competitive Examinations",
+     "R.S. Aggarwal"
+    ],
+    [
+     "A Modern Approach to Verbal & Non-Verbal Reasoning",
+     "R.S. Aggarwal"
+    ]
+   ]
+  }
  ],
  "notes": [],
- "mock_exam_keys": ["upsc-cse-prelims-gs-1"],
- "mock_topics": ["Maharashtra GK", "Constitution & Panchayati Raj", "Ancient History", "Medieval History", "Modern History", "Art & Culture", "Indian Geography", "World Geography", "Economy", "Environment", "Physics", "Chemistry", "Biology", "Current Affairs", "Static GK", "Data Interpretation", "Percentage", "Coding-Decoding", "Blood Relation"],
- "pyq_keywords": ["MPSC Rajyaseva", "Rajyaseva", "MPSC State Service"],
+ "mock_exam_keys": [
+  "upsc-cse-prelims-gs-1"
+ ],
+ "mock_topics": [
+  "Maharashtra GK",
+  "Constitution & Panchayati Raj",
+  "Ancient History",
+  "Medieval History",
+  "Modern History",
+  "Art & Culture",
+  "Indian Geography",
+  "World Geography",
+  "Economy",
+  "Environment",
+  "Physics",
+  "Chemistry",
+  "Biology",
+  "Current Affairs",
+  "Static GK",
+  "Data Interpretation",
+  "Percentage",
+  "Coding-Decoding",
+  "Blood Relation"
+ ],
+ "pyq_keywords": [
+  "MPSC Rajyaseva",
+  "Rajyaseva",
+  "MPSC State Service"
+ ],
  "job_search": "MPSC",
  "faqs": [
-  ["Is the MPSC Rajyaseva Mains descriptive now?", "Yes. MPSC confirmed (corrigendum dated 10 January 2025) that the State Services Main Examination is conducted in the conventional/descriptive format from 2025, on the lines of UPSC."],
-  ["Has MPSC removed the optional subject from Rajyaseva Mains?", "Yes. By its notice of 25 June 2026, MPSC removed both optional papers from the State Services Main Examination from 2027 onwards. Mains now has 7 compulsory papers: Marathi and English (qualifying, 300 each), Essay (250) and GS I–IV (250 each). Only Essay and GS (1250 marks) count for merit."],
-  ["What are the interview marks in MPSC Rajyaseva from 2027?", "175 marks. MPSC's corrigendum of 22 July 2026 fixed the interview at 175 marks for the State Services Main Exam 2027 and later, so the final merit total is 1425 (1250 + 175). Earlier it was 275."],
-  ["What is the age limit for MPSC Rajyaseva?", "19 to 38 years for the open category, up to 43 years for backward classes/EWS/orphans, eligible sportspersons and ex-servicemen, and up to 45 years for persons with disabilities – counted on the date given in the advertisement."],
-  ["Is there negative marking in MPSC Prelims?", "Yes – 1/4 of the marks of the question for each wrong answer, except the decision-making and problem-solving questions in Paper 2 (CSAT)."],
-  ["Is MPSC CSAT (Paper 2) qualifying?", "Yes. You need at least 33% in Paper 2; the cut-off for Mains is decided on Paper 1 marks."],
-  ["Is Rajyaseva Prelims separate from other gazetted exams?", "No. Under the reform announced by MPSC in August 2022 there is one 'Maharashtra Civil Services Gazetted Group A & B Combined Preliminary Examination' for State Services and other gazetted services; separate Mains are then held for each service based on the options you give."],
-  ["Are Employment Junction MPSC mock tests free?", "Yes – syllabus pages, notes, previous year papers and mock tests, including Maharashtra GK tests, are 100% free with no login."]
+  [
+   "Is the MPSC Rajyaseva Mains descriptive now?",
+   "Yes. MPSC confirmed (corrigendum dated 10 January 2025) that the State Services Main Examination is conducted in the conventional/descriptive format from 2025, on the lines of UPSC."
+  ],
+  [
+   "Has MPSC removed the optional subject from Rajyaseva Mains?",
+   "Yes. By its notice of 25 June 2026, MPSC removed both optional papers from the State Services Main Examination from 2027 onwards. Mains now has 7 compulsory papers: Marathi and English (qualifying, 300 each), Essay (250) and GS I–IV (250 each). Only Essay and GS (1250 marks) count for merit."
+  ],
+  [
+   "What are the interview marks in MPSC Rajyaseva from 2027?",
+   "175 marks. MPSC's corrigendum of 22 July 2026 fixed the interview at 175 marks for the State Services Main Exam 2027 and later, so the final merit total is 1425 (1250 + 175). Earlier it was 275."
+  ],
+  [
+   "What is the age limit for MPSC Rajyaseva?",
+   "19 to 38 years for the open category, up to 43 years for backward classes/EWS/orphans, eligible sportspersons and ex-servicemen, and up to 45 years for persons with disabilities – counted on the date given in the advertisement."
+  ],
+  [
+   "Is there negative marking in MPSC Prelims?",
+   "Yes – 1/4 of the marks of the question for each wrong answer, except the decision-making and problem-solving questions in Paper 2 (CSAT)."
+  ],
+  [
+   "Is MPSC CSAT (Paper 2) qualifying?",
+   "Yes. You need at least 33% in Paper 2; the cut-off for Mains is decided on Paper 1 marks."
+  ],
+  [
+   "Is Rajyaseva Prelims separate from other gazetted exams?",
+   "No. Under the reform announced by MPSC in August 2022 there is one 'Maharashtra Civil Services Gazetted Group A & B Combined Preliminary Examination' for State Services and other gazetted services; separate Mains are then held for each service based on the options you give."
+  ],
+  [
+   "Are Employment Junction MPSC mock tests free?",
+   "Yes – syllabus pages, notes, previous year papers and mock tests, including Maharashtra GK tests, are 100% free with no login."
+  ]
  ],
  "sources": [
   "https://mpsc.gov.in/examination_scheme/17",
   "https://mpsc.gov.in/announcement_and_circular/4",
   "https://mpsc.gov.in/home"
  ],
- "last_checked": "2026-11-29"
+ "last_checked": "2026-11-29",
+ "linked_notes": [
+  [
+   "upsc-cse",
+   "indian-polity"
+  ],
+  [
+   "upsc-cse",
+   "modern-history"
+  ],
+  [
+   "upsc-cse",
+   "ancient-medieval-history"
+  ],
+  [
+   "upsc-cse",
+   "art-culture"
+  ],
+  [
+   "upsc-cse",
+   "indian-geography"
+  ],
+  [
+   "upsc-cse",
+   "indian-economy"
+  ],
+  [
+   "upsc-cse",
+   "environment-ecology"
+  ],
+  [
+   "upsc-cse",
+   "science-technology"
+  ]
+ ]
 }

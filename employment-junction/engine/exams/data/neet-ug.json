@@ -745,5 +745,15 @@
   "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2026/07/20260716477215762.pdf",
   "https://mcc.nic.in/UGCounselling/"
  ],
- "last_checked": "2026-11-29"
+ "last_checked": "2026-11-29",
+ "linked_notes": [
+  [
+   "jee-main",
+   "physics-formulas"
+  ],
+  [
+   "jee-main",
+   "chemistry-key-facts"
+  ]
+ ]
 }

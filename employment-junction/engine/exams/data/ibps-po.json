@@ -12,14 +12,34 @@
   "Selection has four steps: an online Preliminary exam (screening), an online Main exam with objective tests and a descriptive paper, a Personality Test (self-report, mandatory but non-qualifying) and an Interview. The final merit is made from the Main exam and the Interview in the ratio 80:20; Prelims marks are not counted. Selected candidates are provisionally allotted to one of the banks.",
   "A PO joins in the officer cadre (Junior Management Grade Scale-I) on the pay scale ₹48,480–85,920 (starting basic ₹48,480) plus allowances and perquisites as per the bank's rules, and can rise to senior management through internal promotions. Because one exam opens doors to eleven banks, IBPS PO is among the most popular exams for graduates – speed, accuracy and regular mock practice decide the result."
  ],
- "posts": ["Probationary Officer (PO) / Management Trainee (MT) – Junior Management Grade Scale-I in the participating public sector banks"],
+ "posts": [
+  "Probationary Officer (PO) / Management Trainee (MT) – Junior Management Grade Scale-I in the participating public sector banks"
+ ],
  "calendar": [
-  ["Notification & online registration", "usually July (CRP PO/MT-XVI: 1–21 July 2026)"],
-  ["Pre-Exam Training (SC/ST/OBC/minority, if opted)", "usually August"],
-  ["Preliminary exam", "usually August"],
-  ["Main exam", "usually October"],
-  ["Personality Test & Interview", "usually November – December"],
-  ["Provisional allotment", "usually January of the next year"]
+  [
+   "Notification & online registration",
+   "usually July (CRP PO/MT-XVI: 1–21 July 2026)"
+  ],
+  [
+   "Pre-Exam Training (SC/ST/OBC/minority, if opted)",
+   "usually August"
+  ],
+  [
+   "Preliminary exam",
+   "usually August"
+  ],
+  [
+   "Main exam",
+   "usually October"
+  ],
+  [
+   "Personality Test & Interview",
+   "usually November – December"
+  ],
+  [
+   "Provisional allotment",
+   "usually January of the next year"
+  ]
  ],
  "eligibility": {
   "Qualification": "A degree (graduation) in any discipline from a recognised university or an equivalent qualification. You must already be a graduate (result declared) on the day you register and must state your graduation percentage in the online form.",
@@ -29,69 +49,347 @@
   "Application fee": "₹175 for SC/ST/PwBD and ₹850 for all others (CRP PO/MT-XVI) – check the latest notification."
  },
  "stages": [
-  {"name": "Preliminary Examination (online)", "nature": "Objective, screening only – each test is separately timed and you must clear the cut-off in each test; marks are not counted in the final merit",
+  {
+   "name": "Preliminary Examination (online)",
+   "nature": "Objective, screening only – each test is separately timed and you must clear the cut-off in each test; marks are not counted in the final merit",
    "papers": [
-    {"paper": "English Language", "questions": 30, "marks": 30, "duration": "20 minutes", "negative": "1/4 of the marks of the question", "note": "Medium: English"},
-    {"paper": "Quantitative Aptitude", "questions": 35, "marks": 30, "duration": "20 minutes", "negative": "1/4 of the marks of the question", "note": "English & Hindi"},
-    {"paper": "Reasoning Ability", "questions": 35, "marks": 40, "duration": "20 minutes", "negative": "1/4 of the marks of the question", "note": "English & Hindi"}
-   ]},
-  {"name": "Main Examination (online)", "nature": "Objective tests (200 marks, 160 minutes) + Descriptive paper (25 marks, 30 minutes) – total 3 hours 10 minutes; minimum score needed in each test and in total",
+    {
+     "paper": "English Language",
+     "questions": 30,
+     "marks": 30,
+     "duration": "20 minutes",
+     "negative": "1/4 of the marks of the question",
+     "note": "Medium: English"
+    },
+    {
+     "paper": "Quantitative Aptitude",
+     "questions": 35,
+     "marks": 30,
+     "duration": "20 minutes",
+     "negative": "1/4 of the marks of the question",
+     "note": "English & Hindi"
+    },
+    {
+     "paper": "Reasoning Ability",
+     "questions": 35,
+     "marks": 40,
+     "duration": "20 minutes",
+     "negative": "1/4 of the marks of the question",
+     "note": "English & Hindi"
+    }
+   ]
+  },
+  {
+   "name": "Main Examination (online)",
+   "nature": "Objective tests (200 marks, 160 minutes) + Descriptive paper (25 marks, 30 minutes) – total 3 hours 10 minutes; minimum score needed in each test and in total",
    "papers": [
-    {"paper": "Reasoning", "questions": 40, "marks": 60, "duration": "45 minutes", "negative": "1/4 of the marks of the question", "note": "English & Hindi"},
-    {"paper": "General / Economy / Banking Awareness / Digital / Financial Awareness including RBI circulars", "questions": 50, "marks": 60, "duration": "35 minutes", "negative": "1/4 of the marks of the question", "note": "English & Hindi"},
-    {"paper": "English Language", "questions": 40, "marks": 20, "duration": "35 minutes", "negative": "1/4 of the marks of the question", "note": "Medium: English"},
-    {"paper": "Data Analysis & Interpretation", "questions": 40, "marks": 60, "duration": "45 minutes", "negative": "1/4 of the marks of the question", "note": "English & Hindi"},
-    {"paper": "Descriptive Paper (Essay and Comprehension)", "questions": 2, "marks": 25, "duration": "30 minutes", "negative": "Not applicable", "note": "Typed in English; may be based on economic and social issues, banking and technology trends, current events, ethics; may be scored by an automated mechanism"}
-   ]},
-  {"name": "Personality Test (self-report)", "nature": "Non-qualifying but mandatory – your personality profile is placed before the interview panel. May be held in proctored mode or at exam centres.", "papers": []},
-  {"name": "Interview", "nature": "100 marks; minimum 40% (35% for SC/ST/OBC/PwBD). Final score = Main exam : Interview in the ratio 80:20. Conducted by participating banks, coordinated by a nodal bank in each State/UT.", "papers": []}
+    {
+     "paper": "Reasoning",
+     "questions": 40,
+     "marks": 60,
+     "duration": "45 minutes",
+     "negative": "1/4 of the marks of the question",
+     "note": "English & Hindi"
+    },
+    {
+     "paper": "General / Economy / Banking Awareness / Digital / Financial Awareness including RBI circulars",
+     "questions": 50,
+     "marks": 60,
+     "duration": "35 minutes",
+     "negative": "1/4 of the marks of the question",
+     "note": "English & Hindi"
+    },
+    {
+     "paper": "English Language",
+     "questions": 40,
+     "marks": 20,
+     "duration": "35 minutes",
+     "negative": "1/4 of the marks of the question",
+     "note": "Medium: English"
+    },
+    {
+     "paper": "Data Analysis & Interpretation",
+     "questions": 40,
+     "marks": 60,
+     "duration": "45 minutes",
+     "negative": "1/4 of the marks of the question",
+     "note": "English & Hindi"
+    },
+    {
+     "paper": "Descriptive Paper (Essay and Comprehension)",
+     "questions": 2,
+     "marks": 25,
+     "duration": "30 minutes",
+     "negative": "Not applicable",
+     "note": "Typed in English; may be based on economic and social issues, banking and technology trends, current events, ethics; may be scored by an automated mechanism"
+    }
+   ]
+  },
+  {
+   "name": "Personality Test (self-report)",
+   "nature": "Non-qualifying but mandatory – your personality profile is placed before the interview panel. May be held in proctored mode or at exam centres.",
+   "papers": []
+  },
+  {
+   "name": "Interview",
+   "nature": "100 marks; minimum 40% (35% for SC/ST/OBC/PwBD). Final score = Main exam : Interview in the ratio 80:20. Conducted by participating banks, coordinated by a nodal bank in each State/UT.",
+   "papers": []
+  }
  ],
  "syllabus": [
-  {"paper": "Prelims – English Language", "units": [
-   {"title": "Reading Comprehension", "topics": ["Passages on economy, banking, social issues and science", "Inference, main idea, tone and vocabulary-in-context questions"]},
-   {"title": "Grammar and usage", "topics": ["Error spotting", "Sentence improvement / phrase replacement", "Fill in the blanks (single and double)", "Word usage and correct sentence selection"]},
-   {"title": "Verbal ability", "topics": ["Cloze test", "Para jumbles / sentence rearrangement", "Odd sentence out, connectors and word swap"]}
-  ]},
-  {"paper": "Prelims – Quantitative Aptitude", "units": [
-   {"title": "Calculation-based questions", "topics": ["Simplification and approximation", "Number series (missing and wrong number)", "Quadratic equations – comparing two quantities"]},
-   {"title": "Data Interpretation", "topics": ["Tables, bar graphs, line graphs and pie charts", "Caselet (paragraph) DI", "Missing-data DI"]},
-   {"title": "Arithmetic", "topics": ["Percentage, ratio & proportion, averages", "Profit, loss & discount", "Simple and compound interest", "Time & work, pipes & cisterns", "Speed, time & distance, boats & streams", "Mixtures & alligation, ages, partnership", "Mensuration basics, probability, permutation & combination"]}
-  ]},
-  {"paper": "Prelims – Reasoning Ability", "units": [
-   {"title": "Puzzles and seating arrangement", "topics": ["Linear, circular and square seating", "Floor, box, month/day and scheduling puzzles"]},
-   {"title": "Other reasoning topics", "topics": ["Syllogism", "Inequality (direct and coded)", "Blood relations", "Direction sense", "Order & ranking", "Coding-decoding", "Alphanumeric series"]}
-  ]},
-  {"paper": "Mains – Reasoning", "units": [
-   {"title": "Higher-level puzzles and arrangement", "topics": ["Multi-variable and uncertain-number puzzles", "Arrangements combined with blood relation or direction"]},
-   {"title": "Logical reasoning", "topics": ["Statement and assumption / conclusion / course of action", "Strengthening and weakening arguments, cause and effect", "Syllogism, inequality, coding-decoding", "Data sufficiency", "Input-output (machine input)"]}
-  ]},
-  {"paper": "Mains – General / Economy / Banking Awareness", "units": [
-   {"title": "Current affairs", "topics": ["National and international news of the last 6–8 months", "Appointments, awards, sports, summits, reports and indices", "Government schemes and budget highlights"]},
-   {"title": "Banking and financial awareness", "topics": ["RBI – functions, monetary policy tools and recent circulars", "Types of banks, banking terms, NPAs, Basel norms", "Digital payments: UPI, NEFT, RTGS, IMPS, CBDC", "Financial inclusion schemes", "SEBI, IRDAI, PFRDA, NABARD, SIDBI and other regulators"]},
-   {"title": "Economy", "topics": ["Inflation, GDP, fiscal and monetary policy", "Union Budget and Economic Survey basics", "International bodies: IMF, World Bank, WTO, ADB, NDB"]},
-   {"title": "Static GK", "topics": ["Headquarters and heads of banks and organisations", "Important national parks, dams, capitals and currencies"]}
-  ]},
-  {"paper": "Mains – English Language", "units": [
-   {"title": "Reading and vocabulary", "topics": ["Long RC passages with vocabulary", "Cloze test and fillers", "Column-based sentence connection"]},
-   {"title": "Grammar and sentence structure", "topics": ["Error detection and sentence correction", "Para jumbles, paragraph completion and odd one out", "Phrase replacement and word usage"]}
-  ]},
-  {"paper": "Mains – Data Analysis & Interpretation", "units": [
-   {"title": "Data Interpretation", "topics": ["Tabular, bar, line, pie and radar charts", "Caselet and arithmetic-based DI", "Data sufficiency"]},
-   {"title": "Advanced arithmetic", "topics": ["Arithmetic word problems", "Probability, permutation & combination", "Quantity-based comparisons", "Number series and approximation"]}
-  ]},
-  {"paper": "Mains – Descriptive Paper (Essay and Comprehension)", "units": [
-   {"title": "Essay", "topics": ["Essay on economic, social, banking, technology or ethical issues", "Clear structure: introduction, main points with facts, conclusion"]},
-   {"title": "Comprehension / précis", "topics": ["Reading a passage and summarising or answering in your own words", "Correct grammar, word limit and typing speed"]}
-  ]}
+  {
+   "paper": "Prelims – English Language",
+   "units": [
+    {
+     "title": "Reading Comprehension",
+     "topics": [
+      "Passages on economy, banking, social issues and science",
+      "Inference, main idea, tone and vocabulary-in-context questions"
+     ]
+    },
+    {
+     "title": "Grammar and usage",
+     "topics": [
+      "Error spotting",
+      "Sentence improvement / phrase replacement",
+      "Fill in the blanks (single and double)",
+      "Word usage and correct sentence selection"
+     ]
+    },
+    {
+     "title": "Verbal ability",
+     "topics": [
+      "Cloze test",
+      "Para jumbles / sentence rearrangement",
+      "Odd sentence out, connectors and word swap"
+     ]
+    }
+   ]
+  },
+  {
+   "paper": "Prelims – Quantitative Aptitude",
+   "units": [
+    {
+     "title": "Calculation-based questions",
+     "topics": [
+      "Simplification and approximation",
+      "Number series (missing and wrong number)",
+      "Quadratic equations – comparing two quantities"
+     ]
+    },
+    {
+     "title": "Data Interpretation",
+     "topics": [
+      "Tables, bar graphs, line graphs and pie charts",
+      "Caselet (paragraph) DI",
+      "Missing-data DI"
+     ]
+    },
+    {
+     "title": "Arithmetic",
+     "topics": [
+      "Percentage, ratio & proportion, averages",
+      "Profit, loss & discount",
+      "Simple and compound interest",
+      "Time & work, pipes & cisterns",
+      "Speed, time & distance, boats & streams",
+      "Mixtures & alligation, ages, partnership",
+      "Mensuration basics, probability, permutation & combination"
+     ]
+    }
+   ]
+  },
+  {
+   "paper": "Prelims – Reasoning Ability",
+   "units": [
+    {
+     "title": "Puzzles and seating arrangement",
+     "topics": [
+      "Linear, circular and square seating",
+      "Floor, box, month/day and scheduling puzzles"
+     ]
+    },
+    {
+     "title": "Other reasoning topics",
+     "topics": [
+      "Syllogism",
+      "Inequality (direct and coded)",
+      "Blood relations",
+      "Direction sense",
+      "Order & ranking",
+      "Coding-decoding",
+      "Alphanumeric series"
+     ]
+    }
+   ]
+  },
+  {
+   "paper": "Mains – Reasoning",
+   "units": [
+    {
+     "title": "Higher-level puzzles and arrangement",
+     "topics": [
+      "Multi-variable and uncertain-number puzzles",
+      "Arrangements combined with blood relation or direction"
+     ]
+    },
+    {
+     "title": "Logical reasoning",
+     "topics": [
+      "Statement and assumption / conclusion / course of action",
+      "Strengthening and weakening arguments, cause and effect",
+      "Syllogism, inequality, coding-decoding",
+      "Data sufficiency",
+      "Input-output (machine input)"
+     ]
+    }
+   ]
+  },
+  {
+   "paper": "Mains – General / Economy / Banking Awareness",
+   "units": [
+    {
+     "title": "Current affairs",
+     "topics": [
+      "National and international news of the last 6–8 months",
+      "Appointments, awards, sports, summits, reports and indices",
+      "Government schemes and budget highlights"
+     ]
+    },
+    {
+     "title": "Banking and financial awareness",
+     "topics": [
+      "RBI – functions, monetary policy tools and recent circulars",
+      "Types of banks, banking terms, NPAs, Basel norms",
+      "Digital payments: UPI, NEFT, RTGS, IMPS, CBDC",
+      "Financial inclusion schemes",
+      "SEBI, IRDAI, PFRDA, NABARD, SIDBI and other regulators"
+     ]
+    },
+    {
+     "title": "Economy",
+     "topics": [
+      "Inflation, GDP, fiscal and monetary policy",
+      "Union Budget and Economic Survey basics",
+      "International bodies: IMF, World Bank, WTO, ADB, NDB"
+     ]
+    },
+    {
+     "title": "Static GK",
+     "topics": [
+      "Headquarters and heads of banks and organisations",
+      "Important national parks, dams, capitals and currencies"
+     ]
+    }
+   ]
+  },
+  {
+   "paper": "Mains – English Language",
+   "units": [
+    {
+     "title": "Reading and vocabulary",
+     "topics": [
+      "Long RC passages with vocabulary",
+      "Cloze test and fillers",
+      "Column-based sentence connection"
+     ]
+    },
+    {
+     "title": "Grammar and sentence structure",
+     "topics": [
+      "Error detection and sentence correction",
+      "Para jumbles, paragraph completion and odd one out",
+      "Phrase replacement and word usage"
+     ]
+    }
+   ]
+  },
+  {
+   "paper": "Mains – Data Analysis & Interpretation",
+   "units": [
+    {
+     "title": "Data Interpretation",
+     "topics": [
+      "Tabular, bar, line, pie and radar charts",
+      "Caselet and arithmetic-based DI",
+      "Data sufficiency"
+     ]
+    },
+    {
+     "title": "Advanced arithmetic",
+     "topics": [
+      "Arithmetic word problems",
+      "Probability, permutation & combination",
+      "Quantity-based comparisons",
+      "Number series and approximation"
+     ]
+    }
+   ]
+  },
+  {
+   "paper": "Mains – Descriptive Paper (Essay and Comprehension)",
+   "units": [
+    {
+     "title": "Essay",
+     "topics": [
+      "Essay on economic, social, banking, technology or ethical issues",
+      "Clear structure: introduction, main points with facts, conclusion"
+     ]
+    },
+    {
+     "title": "Comprehension / précis",
+     "topics": [
+      "Reading a passage and summarising or answering in your own words",
+      "Correct grammar, word limit and typing speed"
+     ]
+    }
+   ]
+  }
  ],
  "strategy": {
   "intro": "IBPS PO rewards speed with accuracy. Most serious aspirants need 5–7 months: build basics first, then shift to sectional and full mocks. Prepare for Prelims and Mains together, because Mains has the same subjects at a higher level plus awareness and a descriptive paper.",
   "phases": [
-   {"title": "Month 1–2: Basics and speed", "tasks": ["Learn tables up to 30, squares up to 50, cubes up to 25 and fraction–percentage values for fast calculation", "Cover all arithmetic chapters and practise 2 DI sets daily", "Learn every puzzle type and basic reasoning topics", "Read one English editorial daily and note 10 new words"]},
-   {"title": "Month 3–4: Prelims level practice", "tasks": ["Take one sectional test per subject daily with a strict 20-minute timer", "Attempt a full Prelims mock every 2–3 days and analyse mistakes", "Start daily banking and current affairs reading (last 6 months)"]},
-   {"title": "Month 5: Mains level", "tasks": ["Practise high-level puzzles, input-output, data sufficiency and arguments", "Solve caselet and missing-data DI daily", "Revise RBI circulars, schemes and financial awareness weekly"]},
-   {"title": "Final 4–6 weeks: Mocks and descriptive", "tasks": ["Alternate full Prelims and full Mains mocks", "Type one essay and one précis every alternate day within 30 minutes", "Revise your error notebook and current affairs capsules"]},
-   {"title": "After Mains: Interview", "tasks": ["Prepare introduction, graduation subject, home state and banking basics", "Read about the participating banks, recent banking news and government schemes", "Give at least two mock interviews"]}
+   {
+    "title": "Month 1–2: Basics and speed",
+    "tasks": [
+     "Learn tables up to 30, squares up to 50, cubes up to 25 and fraction–percentage values for fast calculation",
+     "Cover all arithmetic chapters and practise 2 DI sets daily",
+     "Learn every puzzle type and basic reasoning topics",
+     "Read one English editorial daily and note 10 new words"
+    ]
+   },
+   {
+    "title": "Month 3–4: Prelims level practice",
+    "tasks": [
+     "Take one sectional test per subject daily with a strict 20-minute timer",
+     "Attempt a full Prelims mock every 2–3 days and analyse mistakes",
+     "Start daily banking and current affairs reading (last 6 months)"
+    ]
+   },
+   {
+    "title": "Month 5: Mains level",
+    "tasks": [
+     "Practise high-level puzzles, input-output, data sufficiency and arguments",
+     "Solve caselet and missing-data DI daily",
+     "Revise RBI circulars, schemes and financial awareness weekly"
+    ]
+   },
+   {
+    "title": "Final 4–6 weeks: Mocks and descriptive",
+    "tasks": [
+     "Alternate full Prelims and full Mains mocks",
+     "Type one essay and one précis every alternate day within 30 minutes",
+     "Revise your error notebook and current affairs capsules"
+    ]
+   },
+   {
+    "title": "After Mains: Interview",
+    "tasks": [
+     "Prepare introduction, graduation subject, home state and banking basics",
+     "Read about the participating banks, recent banking news and government schemes",
+     "Give at least two mock interviews"
+    ]
+   }
   ],
   "tips": [
    "Each Prelims section has its own 20-minute timer – decide in mocks which question types you will attempt first in every section.",
@@ -103,26 +401,144 @@
   ]
  },
  "books": [
-  {"subject": "Quantitative Aptitude", "items": [["Quantitative Aptitude for Competitive Examinations", "R.S. Aggarwal"], ["Fast Track Objective Arithmetic", "Rajesh Verma"], ["Magical Book on Quicker Maths", "M. Tyra"]]},
-  {"subject": "Reasoning", "items": [["A Modern Approach to Verbal & Non-Verbal Reasoning", "R.S. Aggarwal"], ["Analytical Reasoning", "M.K. Pandey"]]},
-  {"subject": "English", "items": [["Objective General English", "S.P. Bakshi"], ["High School English Grammar & Composition", "Wren & Martin"], ["Word Power Made Easy", "Norman Lewis"]]},
-  {"subject": "Banking & Economy", "items": [["Union Budget and Economic Survey (latest)", "Government of India"], ["RBI press releases and monetary policy statements", "Reserve Bank of India (rbi.org.in)"]]}
+  {
+   "subject": "Quantitative Aptitude",
+   "items": [
+    [
+     "Quantitative Aptitude for Competitive Examinations",
+     "R.S. Aggarwal"
+    ],
+    [
+     "Fast Track Objective Arithmetic",
+     "Rajesh Verma"
+    ],
+    [
+     "Magical Book on Quicker Maths",
+     "M. Tyra"
+    ]
+   ]
+  },
+  {
+   "subject": "Reasoning",
+   "items": [
+    [
+     "A Modern Approach to Verbal & Non-Verbal Reasoning",
+     "R.S. Aggarwal"
+    ],
+    [
+     "Analytical Reasoning",
+     "M.K. Pandey"
+    ]
+   ]
+  },
+  {
+   "subject": "English",
+   "items": [
+    [
+     "Objective General English",
+     "S.P. Bakshi"
+    ],
+    [
+     "High School English Grammar & Composition",
+     "Wren & Martin"
+    ],
+    [
+     "Word Power Made Easy",
+     "Norman Lewis"
+    ]
+   ]
+  },
+  {
+   "subject": "Banking & Economy",
+   "items": [
+    [
+     "Union Budget and Economic Survey (latest)",
+     "Government of India"
+    ],
+    [
+     "RBI press releases and monetary policy statements",
+     "Reserve Bank of India (rbi.org.in)"
+    ]
+   ]
+  }
  ],
  "notes": [],
- "mock_exam_keys": ["ibps-po-prelims"],
- "mock_topics": ["English Grammar", "English Vocabulary", "Data Interpretation", "Number Series", "Simplification", "Percentage", "Profit & Loss", "Simple Interest", "Ratio & Proportion", "Average", "Time & Work", "Speed Time Distance", "Coding-Decoding", "Blood Relation", "Direction", "Order & Ranking", "Inequality", "Banking", "Economy", "Current Affairs"],
- "pyq_keywords": ["IBPS PO"],
+ "mock_exam_keys": [
+  "ibps-po-prelims"
+ ],
+ "mock_topics": [
+  "English Grammar",
+  "English Vocabulary",
+  "Data Interpretation",
+  "Number Series",
+  "Simplification",
+  "Percentage",
+  "Profit & Loss",
+  "Simple Interest",
+  "Ratio & Proportion",
+  "Average",
+  "Time & Work",
+  "Speed Time Distance",
+  "Coding-Decoding",
+  "Blood Relation",
+  "Direction",
+  "Order & Ranking",
+  "Inequality",
+  "Banking",
+  "Economy",
+  "Current Affairs"
+ ],
+ "pyq_keywords": [
+  "IBPS PO"
+ ],
  "job_search": "IBPS PO",
  "faqs": [
-  ["What is the age limit for IBPS PO?", "20 to 30 years (as on 1 July for CRP PO/MT-XVI), with 5 years' relaxation for SC/ST, 3 years for OBC (NCL) and 10 years for PwBD, as per the notification."],
-  ["Can final-year students apply for IBPS PO?", "No. You must already be a graduate with your result declared on the day you register, and you must enter your graduation percentage in the form."],
-  ["Are Prelims marks counted in the IBPS PO final merit?", "No. Prelims is only a screening test. Final merit is made from the Main exam and the Interview in the ratio 80:20."],
-  ["Is there sectional cut-off in IBPS PO Prelims?", "Yes. You must clear the minimum cut-off in each of the three tests, and in Mains you need a minimum in each test and in total."],
-  ["What is the negative marking in IBPS PO?", "One-fourth (0.25) of the marks assigned to the question is deducted for every wrong answer in both Prelims and Mains objective tests. Unanswered questions have no penalty."],
-  ["What is the Personality Test in IBPS PO?", "A self-report test taken after Mains. It is not qualifying, but appearing in it is compulsory to be called for the interview; your profile is shown to the interview panel."],
-  ["How many attempts are allowed in IBPS PO?", "IBPS does not set an attempt limit for PO. You can appear every year as long as you meet the age and qualification conditions."],
-  ["Are Employment Junction IBPS PO mock tests free?", "Yes – the full IBPS PO Prelims mock, topic-wise tests, syllabus and strategy pages are completely free."]
+  [
+   "What is the age limit for IBPS PO?",
+   "20 to 30 years (as on 1 July for CRP PO/MT-XVI), with 5 years' relaxation for SC/ST, 3 years for OBC (NCL) and 10 years for PwBD, as per the notification."
+  ],
+  [
+   "Can final-year students apply for IBPS PO?",
+   "No. You must already be a graduate with your result declared on the day you register, and you must enter your graduation percentage in the form."
+  ],
+  [
+   "Are Prelims marks counted in the IBPS PO final merit?",
+   "No. Prelims is only a screening test. Final merit is made from the Main exam and the Interview in the ratio 80:20."
+  ],
+  [
+   "Is there sectional cut-off in IBPS PO Prelims?",
+   "Yes. You must clear the minimum cut-off in each of the three tests, and in Mains you need a minimum in each test and in total."
+  ],
+  [
+   "What is the negative marking in IBPS PO?",
+   "One-fourth (0.25) of the marks assigned to the question is deducted for every wrong answer in both Prelims and Mains objective tests. Unanswered questions have no penalty."
+  ],
+  [
+   "What is the Personality Test in IBPS PO?",
+   "A self-report test taken after Mains. It is not qualifying, but appearing in it is compulsory to be called for the interview; your profile is shown to the interview panel."
+  ],
+  [
+   "How many attempts are allowed in IBPS PO?",
+   "IBPS does not set an attempt limit for PO. You can appear every year as long as you meet the age and qualification conditions."
+  ],
+  [
+   "Are Employment Junction IBPS PO mock tests free?",
+   "Yes – the full IBPS PO Prelims mock, topic-wise tests, syllabus and strategy pages are completely free."
+  ]
  ],
- "sources": ["https://www.ibps.in/wp-content/uploads/Detailed-Notification_CRP-PO-XVI_Final_V1_30.06.2026.pdf", "https://www.ibps.in"],
- "last_checked": "2026-11-29"
+ "sources": [
+  "https://www.ibps.in/wp-content/uploads/Detailed-Notification_CRP-PO-XVI_Final_V1_30.06.2026.pdf",
+  "https://www.ibps.in"
+ ],
+ "last_checked": "2026-11-29",
+ "linked_notes": [
+  [
+   "ssc-cgl",
+   "quantitative-aptitude"
+  ],
+  [
+   "ssc-cgl",
+   "english-grammar"
+  ]
+ ]
 }

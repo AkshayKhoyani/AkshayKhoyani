@@ -469,5 +469,19 @@
   "https://jeeadv.ac.in/documents/Result2026PressRelease.pdf",
   "https://jeeadv.ac.in/reports/2026.pdf"
  ],
- "last_checked": "2026-11-29"
+ "last_checked": "2026-11-29",
+ "linked_notes": [
+  [
+   "jee-main",
+   "maths-formulas"
+  ],
+  [
+   "jee-main",
+   "physics-formulas"
+  ],
+  [
+   "jee-main",
+   "chemistry-key-facts"
+  ]
+ ]
 }

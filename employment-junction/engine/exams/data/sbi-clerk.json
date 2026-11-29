@@ -12,13 +12,30 @@
   "Recruitment is State/UT-wise: you apply for one State/UT only and must know its specified local language. Selection has an online Preliminary exam, an online Main exam and, for those who did not study the local language in Class 10 or 12, a Local Language Proficiency Test. There is no interview – the final merit list is made only from the Main exam marks.",
   "A Junior Associate starts on a basic pay of ₹26,730 (₹24,050 plus two advance increments for graduates) in the scale ₹24,050–64,480; the advertisement estimated total starting emoluments of about ₹46,000 a month in a metro like Mumbai. Inter-state/inter-circle transfer is not allowed for the first five years, so choose your State carefully."
  ],
- "posts": ["Junior Associate (Customer Support & Sales) – clerical cadre, State Bank of India"],
+ "posts": [
+  "Junior Associate (Customer Support & Sales) – clerical cadre, State Bank of India"
+ ],
  "calendar": [
-  ["Notification & online application", "usually August (2026: 11–31 August)"],
-  ["Pre-Exam Training (SC/ST/OBC/ex-servicemen/PwBD)", "usually before Prelims"],
-  ["Preliminary exam", "usually September"],
-  ["Main exam", "usually November"],
-  ["Final result & Local Language Test", "usually early next year"]
+  [
+   "Notification & online application",
+   "usually August (2026: 11–31 August)"
+  ],
+  [
+   "Pre-Exam Training (SC/ST/OBC/ex-servicemen/PwBD)",
+   "usually before Prelims"
+  ],
+  [
+   "Preliminary exam",
+   "usually September"
+  ],
+  [
+   "Main exam",
+   "usually November"
+  ],
+  [
+   "Final result & Local Language Test",
+   "usually early next year"
+  ]
  ],
  "eligibility": {
   "Qualification": "Graduation in any discipline from a recognised university or an equivalent qualification. Final-year/semester students may apply provisionally but must show proof of passing by the date in the advertisement (31.12.2026 for the 2026–27 cycle).",
@@ -28,64 +45,291 @@
   "Application fee": "₹750 for General/OBC/EWS; nil for SC/ST/PwBD/XS/DXS (2026–27) – check the latest advertisement."
  },
  "stages": [
-  {"name": "Phase I – Preliminary Examination (online)", "nature": "Objective, 100 marks, 1 hour, separately timed sections. No minimum qualifying marks for sections or total; about 10 times the vacancies (category-wise) are shortlisted for Mains on aggregate marks.",
+  {
+   "name": "Phase I – Preliminary Examination (online)",
+   "nature": "Objective, 100 marks, 1 hour, separately timed sections. No minimum qualifying marks for sections or total; about 10 times the vacancies (category-wise) are shortlisted for Mains on aggregate marks.",
    "papers": [
-    {"paper": "English Language", "questions": 30, "marks": 30, "duration": "20 minutes", "negative": "1/4 of the marks of the question", "note": "Medium: English"},
-    {"paper": "Numerical Ability", "questions": 35, "marks": 35, "duration": "20 minutes", "negative": "1/4 of the marks of the question", "note": "English, Hindi and the language(s) listed for your State/UT"},
-    {"paper": "Reasoning Ability", "questions": 35, "marks": 35, "duration": "20 minutes", "negative": "1/4 of the marks of the question", "note": "English, Hindi and the language(s) listed for your State/UT"}
-   ]},
-  {"name": "Phase II – Main Examination (online)", "nature": "Objective – 190 questions, 200 marks, 2 hours 40 minutes, separately timed. Minimum aggregate percentage as decided by the bank (5% relaxation for SC/ST/OBC/PwBD/XS/DXS); no sectional minimum. Final merit is State-wise and category-wise on Mains marks only.",
+    {
+     "paper": "English Language",
+     "questions": 30,
+     "marks": 30,
+     "duration": "20 minutes",
+     "negative": "1/4 of the marks of the question",
+     "note": "Medium: English"
+    },
+    {
+     "paper": "Numerical Ability",
+     "questions": 35,
+     "marks": 35,
+     "duration": "20 minutes",
+     "negative": "1/4 of the marks of the question",
+     "note": "English, Hindi and the language(s) listed for your State/UT"
+    },
+    {
+     "paper": "Reasoning Ability",
+     "questions": 35,
+     "marks": 35,
+     "duration": "20 minutes",
+     "negative": "1/4 of the marks of the question",
+     "note": "English, Hindi and the language(s) listed for your State/UT"
+    }
+   ]
+  },
+  {
+   "name": "Phase II – Main Examination (online)",
+   "nature": "Objective – 190 questions, 200 marks, 2 hours 40 minutes, separately timed. Minimum aggregate percentage as decided by the bank (5% relaxation for SC/ST/OBC/PwBD/XS/DXS); no sectional minimum. Final merit is State-wise and category-wise on Mains marks only.",
    "papers": [
-    {"paper": "General / Financial Awareness", "questions": 50, "marks": 50, "duration": "35 minutes", "negative": "1/4 of the marks of the question", "note": ""},
-    {"paper": "General English", "questions": 40, "marks": 40, "duration": "35 minutes", "negative": "1/4 of the marks of the question", "note": "Medium: English"},
-    {"paper": "Quantitative Aptitude", "questions": 50, "marks": 50, "duration": "45 minutes", "negative": "1/4 of the marks of the question", "note": ""},
-    {"paper": "Reasoning Ability & Computer Aptitude", "questions": 50, "marks": 60, "duration": "45 minutes", "negative": "1/4 of the marks of the question", "note": ""}
-   ]},
-  {"name": "Phase III – Local Language Proficiency Test (LLPT)", "nature": "Only for provisionally selected candidates who did not study the specified local language in Class 10 or 12. Non-verbal objective (3 passages, 15 questions, 15 marks), non-verbal subjective (3 passages, 15 questions, 15 marks) and a verbal test (20 marks); minimum qualifying marks in each test as decided by the bank. Failing means no appointment.", "papers": []}
+    {
+     "paper": "General / Financial Awareness",
+     "questions": 50,
+     "marks": 50,
+     "duration": "35 minutes",
+     "negative": "1/4 of the marks of the question",
+     "note": ""
+    },
+    {
+     "paper": "General English",
+     "questions": 40,
+     "marks": 40,
+     "duration": "35 minutes",
+     "negative": "1/4 of the marks of the question",
+     "note": "Medium: English"
+    },
+    {
+     "paper": "Quantitative Aptitude",
+     "questions": 50,
+     "marks": 50,
+     "duration": "45 minutes",
+     "negative": "1/4 of the marks of the question",
+     "note": ""
+    },
+    {
+     "paper": "Reasoning Ability & Computer Aptitude",
+     "questions": 50,
+     "marks": 60,
+     "duration": "45 minutes",
+     "negative": "1/4 of the marks of the question",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "name": "Phase III – Local Language Proficiency Test (LLPT)",
+   "nature": "Only for provisionally selected candidates who did not study the specified local language in Class 10 or 12. Non-verbal objective (3 passages, 15 questions, 15 marks), non-verbal subjective (3 passages, 15 questions, 15 marks) and a verbal test (20 marks); minimum qualifying marks in each test as decided by the bank. Failing means no appointment.",
+   "papers": []
+  }
  ],
  "syllabus": [
-  {"paper": "Prelims – English Language", "units": [
-   {"title": "Reading Comprehension", "topics": ["Short passages with inference and vocabulary questions"]},
-   {"title": "Grammar", "topics": ["Error spotting", "Sentence improvement", "Fill in the blanks"]},
-   {"title": "Verbal ability", "topics": ["Cloze test", "Para jumbles", "Word usage"]}
-  ]},
-  {"paper": "Prelims – Numerical Ability", "units": [
-   {"title": "Calculation", "topics": ["Simplification and approximation", "Number series"]},
-   {"title": "Data Interpretation", "topics": ["Table, bar, line and pie chart DI"]},
-   {"title": "Arithmetic", "topics": ["Percentage, ratio, average, ages", "Profit & loss, simple and compound interest", "Time & work, speed, time & distance", "Mixture & alligation, mensuration basics"]}
-  ]},
-  {"paper": "Prelims – Reasoning Ability", "units": [
-   {"title": "Puzzles and seating", "topics": ["Linear, circular, floor and box puzzles"]},
-   {"title": "Other topics", "topics": ["Syllogism", "Inequality", "Blood relations", "Direction sense", "Order & ranking", "Coding-decoding", "Alphanumeric series"]}
-  ]},
-  {"paper": "Mains – General / Financial Awareness", "units": [
-   {"title": "Current affairs", "topics": ["National and international news of the last 6 months", "Awards, appointments, sports, summits"]},
-   {"title": "Banking and finance", "topics": ["RBI and monetary policy", "Banking terms, accounts, digital payments", "Government financial inclusion schemes", "Regulators and financial institutions"]},
-   {"title": "Static GK", "topics": ["Bank headquarters and taglines, capitals and currencies, important days"]}
-  ]},
-  {"paper": "Mains – General English", "units": [
-   {"title": "Reading and vocabulary", "topics": ["RC passages, cloze test, fillers"]},
-   {"title": "Grammar and structure", "topics": ["Error detection, sentence correction, para jumbles, connectors"]}
-  ]},
-  {"paper": "Mains – Quantitative Aptitude", "units": [
-   {"title": "Data Interpretation", "topics": ["Mixed graphs and caselet DI"]},
-   {"title": "Arithmetic and calculation", "topics": ["All arithmetic chapters at Mains level", "Number series, approximation, quadratic equations", "Probability and permutation–combination basics"]}
-  ]},
-  {"paper": "Mains – Reasoning Ability & Computer Aptitude", "units": [
-   {"title": "Reasoning", "topics": ["Puzzles and seating arrangement", "Syllogism, inequality, coding-decoding, input-output", "Statement-based logical reasoning, data sufficiency"]},
-   {"title": "Computer Aptitude", "topics": ["Computer fundamentals, hardware and software", "MS Office, internet and e-mail", "Networking and cyber security basics, shortcuts and abbreviations"]}
-  ]},
-  {"paper": "Local Language Proficiency Test", "units": [
-   {"title": "Specified local language of the State/UT", "topics": ["Reading passages and answering questions", "Written answers in the language", "Speaking/verbal test"]}
-  ]}
+  {
+   "paper": "Prelims – English Language",
+   "units": [
+    {
+     "title": "Reading Comprehension",
+     "topics": [
+      "Short passages with inference and vocabulary questions"
+     ]
+    },
+    {
+     "title": "Grammar",
+     "topics": [
+      "Error spotting",
+      "Sentence improvement",
+      "Fill in the blanks"
+     ]
+    },
+    {
+     "title": "Verbal ability",
+     "topics": [
+      "Cloze test",
+      "Para jumbles",
+      "Word usage"
+     ]
+    }
+   ]
+  },
+  {
+   "paper": "Prelims – Numerical Ability",
+   "units": [
+    {
+     "title": "Calculation",
+     "topics": [
+      "Simplification and approximation",
+      "Number series"
+     ]
+    },
+    {
+     "title": "Data Interpretation",
+     "topics": [
+      "Table, bar, line and pie chart DI"
+     ]
+    },
+    {
+     "title": "Arithmetic",
+     "topics": [
+      "Percentage, ratio, average, ages",
+      "Profit & loss, simple and compound interest",
+      "Time & work, speed, time & distance",
+      "Mixture & alligation, mensuration basics"
+     ]
+    }
+   ]
+  },
+  {
+   "paper": "Prelims – Reasoning Ability",
+   "units": [
+    {
+     "title": "Puzzles and seating",
+     "topics": [
+      "Linear, circular, floor and box puzzles"
+     ]
+    },
+    {
+     "title": "Other topics",
+     "topics": [
+      "Syllogism",
+      "Inequality",
+      "Blood relations",
+      "Direction sense",
+      "Order & ranking",
+      "Coding-decoding",
+      "Alphanumeric series"
+     ]
+    }
+   ]
+  },
+  {
+   "paper": "Mains – General / Financial Awareness",
+   "units": [
+    {
+     "title": "Current affairs",
+     "topics": [
+      "National and international news of the last 6 months",
+      "Awards, appointments, sports, summits"
+     ]
+    },
+    {
+     "title": "Banking and finance",
+     "topics": [
+      "RBI and monetary policy",
+      "Banking terms, accounts, digital payments",
+      "Government financial inclusion schemes",
+      "Regulators and financial institutions"
+     ]
+    },
+    {
+     "title": "Static GK",
+     "topics": [
+      "Bank headquarters and taglines, capitals and currencies, important days"
+     ]
+    }
+   ]
+  },
+  {
+   "paper": "Mains – General English",
+   "units": [
+    {
+     "title": "Reading and vocabulary",
+     "topics": [
+      "RC passages, cloze test, fillers"
+     ]
+    },
+    {
+     "title": "Grammar and structure",
+     "topics": [
+      "Error detection, sentence correction, para jumbles, connectors"
+     ]
+    }
+   ]
+  },
+  {
+   "paper": "Mains – Quantitative Aptitude",
+   "units": [
+    {
+     "title": "Data Interpretation",
+     "topics": [
+      "Mixed graphs and caselet DI"
+     ]
+    },
+    {
+     "title": "Arithmetic and calculation",
+     "topics": [
+      "All arithmetic chapters at Mains level",
+      "Number series, approximation, quadratic equations",
+      "Probability and permutation–combination basics"
+     ]
+    }
+   ]
+  },
+  {
+   "paper": "Mains – Reasoning Ability & Computer Aptitude",
+   "units": [
+    {
+     "title": "Reasoning",
+     "topics": [
+      "Puzzles and seating arrangement",
+      "Syllogism, inequality, coding-decoding, input-output",
+      "Statement-based logical reasoning, data sufficiency"
+     ]
+    },
+    {
+     "title": "Computer Aptitude",
+     "topics": [
+      "Computer fundamentals, hardware and software",
+      "MS Office, internet and e-mail",
+      "Networking and cyber security basics, shortcuts and abbreviations"
+     ]
+    }
+   ]
+  },
+  {
+   "paper": "Local Language Proficiency Test",
+   "units": [
+    {
+     "title": "Specified local language of the State/UT",
+     "topics": [
+      "Reading passages and answering questions",
+      "Written answers in the language",
+      "Speaking/verbal test"
+     ]
+    }
+   ]
+  }
  ],
  "strategy": {
   "intro": "SBI Clerk Prelims has no sectional cut-off, but the Mains is long (190 questions) and decides the final merit, so speed and stamina both matter. A 4–5 month plan works for most graduates.",
   "phases": [
-   {"title": "Month 1: Basics", "tasks": ["Learn tables, squares, cubes and percentage–fraction values", "Practise simplification, approximation and number series daily", "Cover basic reasoning topics and grammar rules"]},
-   {"title": "Month 2: Puzzles, DI and English", "tasks": ["Solve 3 puzzle/seating sets and 2 DI sets daily", "Read one English editorial daily", "Start current affairs and banking notes"]},
-   {"title": "Month 3: Prelims mocks", "tasks": ["Full Prelims mock daily or alternate days with sectional timers", "Analyse every mock and revise weak chapters"]},
-   {"title": "Month 4–5: Mains preparation", "tasks": ["Prepare computer aptitude basics", "Practise Mains-level reasoning and quant", "Revise 6 months of financial awareness weekly", "Attempt full 2 hr 40 min Mains mocks for stamina"]}
+   {
+    "title": "Month 1: Basics",
+    "tasks": [
+     "Learn tables, squares, cubes and percentage–fraction values",
+     "Practise simplification, approximation and number series daily",
+     "Cover basic reasoning topics and grammar rules"
+    ]
+   },
+   {
+    "title": "Month 2: Puzzles, DI and English",
+    "tasks": [
+     "Solve 3 puzzle/seating sets and 2 DI sets daily",
+     "Read one English editorial daily",
+     "Start current affairs and banking notes"
+    ]
+   },
+   {
+    "title": "Month 3: Prelims mocks",
+    "tasks": [
+     "Full Prelims mock daily or alternate days with sectional timers",
+     "Analyse every mock and revise weak chapters"
+    ]
+   },
+   {
+    "title": "Month 4–5: Mains preparation",
+    "tasks": [
+     "Prepare computer aptitude basics",
+     "Practise Mains-level reasoning and quant",
+     "Revise 6 months of financial awareness weekly",
+     "Attempt full 2 hr 40 min Mains mocks for stamina"
+    ]
+   }
   ],
   "tips": [
    "Prelims is shortlisted on total marks, so play to your strengths – but keep accuracy above 85% because of negative marking.",
@@ -97,26 +341,150 @@
   ]
  },
  "books": [
-  {"subject": "Quantitative Aptitude", "items": [["Quantitative Aptitude for Competitive Examinations", "R.S. Aggarwal"], ["Magical Book on Quicker Maths", "M. Tyra"]]},
-  {"subject": "Reasoning", "items": [["A Modern Approach to Verbal & Non-Verbal Reasoning", "R.S. Aggarwal"], ["Analytical Reasoning", "M.K. Pandey"]]},
-  {"subject": "English", "items": [["Objective General English", "S.P. Bakshi"], ["High School English Grammar & Composition", "Wren & Martin"]]},
-  {"subject": "General / Financial Awareness", "items": [["Lucent's General Knowledge", "Lucent Publications"], ["RBI press releases and monetary policy statements", "Reserve Bank of India (rbi.org.in)"]]}
+  {
+   "subject": "Quantitative Aptitude",
+   "items": [
+    [
+     "Quantitative Aptitude for Competitive Examinations",
+     "R.S. Aggarwal"
+    ],
+    [
+     "Magical Book on Quicker Maths",
+     "M. Tyra"
+    ]
+   ]
+  },
+  {
+   "subject": "Reasoning",
+   "items": [
+    [
+     "A Modern Approach to Verbal & Non-Verbal Reasoning",
+     "R.S. Aggarwal"
+    ],
+    [
+     "Analytical Reasoning",
+     "M.K. Pandey"
+    ]
+   ]
+  },
+  {
+   "subject": "English",
+   "items": [
+    [
+     "Objective General English",
+     "S.P. Bakshi"
+    ],
+    [
+     "High School English Grammar & Composition",
+     "Wren & Martin"
+    ]
+   ]
+  },
+  {
+   "subject": "General / Financial Awareness",
+   "items": [
+    [
+     "Lucent's General Knowledge",
+     "Lucent Publications"
+    ],
+    [
+     "RBI press releases and monetary policy statements",
+     "Reserve Bank of India (rbi.org.in)"
+    ]
+   ]
+  }
  ],
  "notes": [],
- "mock_exam_keys": ["sbi-clerk-prelims"],
- "mock_topics": ["English Grammar", "English Vocabulary", "Simplification", "Number Series", "Data Interpretation", "Percentage", "Profit & Loss", "Simple Interest", "Ratio & Proportion", "Average", "Time & Work", "Speed Time Distance", "Coding-Decoding", "Blood Relation", "Direction", "Order & Ranking", "Inequality", "Banking", "Current Affairs", "Static GK"],
- "pyq_keywords": ["SBI Clerk", "SBI Junior Associate"],
+ "mock_exam_keys": [
+  "sbi-clerk-prelims"
+ ],
+ "mock_topics": [
+  "English Grammar",
+  "English Vocabulary",
+  "Simplification",
+  "Number Series",
+  "Data Interpretation",
+  "Percentage",
+  "Profit & Loss",
+  "Simple Interest",
+  "Ratio & Proportion",
+  "Average",
+  "Time & Work",
+  "Speed Time Distance",
+  "Coding-Decoding",
+  "Blood Relation",
+  "Direction",
+  "Order & Ranking",
+  "Inequality",
+  "Banking",
+  "Current Affairs",
+  "Static GK"
+ ],
+ "pyq_keywords": [
+  "SBI Clerk",
+  "SBI Junior Associate"
+ ],
  "job_search": "SBI Clerk",
  "faqs": [
-  ["What is the age limit for SBI Clerk?", "20 to 28 years (as on 1 April for the 2026–27 cycle), with 3 years' relaxation for OBC, 5 years for SC/ST and 10–15 years for PwBD depending on category."],
-  ["Is there an interview in SBI Clerk?", "No. The final merit list is prepared State-wise and category-wise only on the Main exam marks; Prelims marks are not added."],
-  ["Is there a sectional cut-off in SBI Clerk?", "No. Prelims has no minimum marks for sections or total (shortlisting is on aggregate), and Mains needs only a minimum aggregate percentage decided by the bank."],
-  ["What is the negative marking in SBI Clerk?", "One-fourth of the marks assigned to a question is deducted for every wrong answer in both Prelims and Mains."],
-  ["Can final-year students apply for SBI Clerk?", "Yes, provisionally, but they must produce proof of passing graduation by the date in the advertisement (31.12.2026 for the 2026–27 cycle)."],
-  ["Who has to take the local language test?", "Provisionally selected candidates who did not study the specified local language in Class 10 or 12. Those with such a mark sheet are exempt."],
-  ["Can an SBI Junior Associate get an inter-state transfer?", "Not before completing 5 years of service; after that, only in exceptional cases at the bank's discretion."],
-  ["Are Employment Junction SBI Clerk mock tests free?", "Yes – the full SBI Clerk Prelims mock and all topic-wise tests are free."]
+  [
+   "What is the age limit for SBI Clerk?",
+   "20 to 28 years (as on 1 April for the 2026–27 cycle), with 3 years' relaxation for OBC, 5 years for SC/ST and 10–15 years for PwBD depending on category."
+  ],
+  [
+   "Is there an interview in SBI Clerk?",
+   "No. The final merit list is prepared State-wise and category-wise only on the Main exam marks; Prelims marks are not added."
+  ],
+  [
+   "Is there a sectional cut-off in SBI Clerk?",
+   "No. Prelims has no minimum marks for sections or total (shortlisting is on aggregate), and Mains needs only a minimum aggregate percentage decided by the bank."
+  ],
+  [
+   "What is the negative marking in SBI Clerk?",
+   "One-fourth of the marks assigned to a question is deducted for every wrong answer in both Prelims and Mains."
+  ],
+  [
+   "Can final-year students apply for SBI Clerk?",
+   "Yes, provisionally, but they must produce proof of passing graduation by the date in the advertisement (31.12.2026 for the 2026–27 cycle)."
+  ],
+  [
+   "Who has to take the local language test?",
+   "Provisionally selected candidates who did not study the specified local language in Class 10 or 12. Those with such a mark sheet are exempt."
+  ],
+  [
+   "Can an SBI Junior Associate get an inter-state transfer?",
+   "Not before completing 5 years of service; after that, only in exceptional cases at the bank's discretion."
+  ],
+  [
+   "Are Employment Junction SBI Clerk mock tests free?",
+   "Yes – the full SBI Clerk Prelims mock and all topic-wise tests are free."
+  ]
  ],
- "sources": ["https://sbi.bank.in/web/careers/current-openings", "https://sbi.bank.in/webfiles/uploads/files_2627/08/JA_2026_Detailed_Advt_Eng.pdf", "https://sbi.bank.in/webfiles/uploads/files_2627/11/SBI_Junior_Associates_Mains_IH_Eng_2026_27_17.pdf"],
- "last_checked": "2026-11-29"
+ "sources": [
+  "https://sbi.bank.in/web/careers/current-openings",
+  "https://sbi.bank.in/webfiles/uploads/files_2627/08/JA_2026_Detailed_Advt_Eng.pdf",
+  "https://sbi.bank.in/webfiles/uploads/files_2627/11/SBI_Junior_Associates_Mains_IH_Eng_2026_27_17.pdf"
+ ],
+ "last_checked": "2026-11-29",
+ "linked_notes": [
+  [
+   "ibps-po",
+   "banking-awareness"
+  ],
+  [
+   "ibps-po",
+   "reasoning-puzzles-di"
+  ],
+  [
+   "ibps-po",
+   "computer-awareness"
+  ],
+  [
+   "ssc-cgl",
+   "quantitative-aptitude"
+  ],
+  [
+   "ssc-cgl",
+   "english-grammar"
+  ]
+ ]
 }

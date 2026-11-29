@@ -18,12 +18,30 @@
   "Havaldar – Pay Level 1, Group 'C', in the Central Bureau of Narcotics (CBN), Department of Revenue"
  ],
  "calendar": [
-  ["Notification & online application", "usually June–July (the 2025 notice came on 26 June 2025); check ssc.gov.in for the next notice"],
-  ["Application correction window", "usually a few days after the last date"],
-  ["Computer Based Examination", "usually a few months after the notice (2025 cycle: from 4 February 2026)"],
-  ["Answer key & CBE result", "answer key soon after the exam; result a few months later"],
-  ["PET/PST for Havaldar", "after the CBE result, conducted by CBIC/CBN"],
-  ["Final result & allocation", "as per the latest notices on ssc.gov.in"]
+  [
+   "Notification & online application",
+   "usually June–July (the 2025 notice came on 26 June 2025); check ssc.gov.in for the next notice"
+  ],
+  [
+   "Application correction window",
+   "usually a few days after the last date"
+  ],
+  [
+   "Computer Based Examination",
+   "usually a few months after the notice (2025 cycle: from 4 February 2026)"
+  ],
+  [
+   "Answer key & CBE result",
+   "answer key soon after the exam; result a few months later"
+  ],
+  [
+   "PET/PST for Havaldar",
+   "after the CBE result, conducted by CBIC/CBN"
+  ],
+  [
+   "Final result & allocation",
+   "as per the latest notices on ssc.gov.in"
+  ]
  ],
  "eligibility": {
   "Qualification": "Matriculation (Class 10) or equivalent from a recognised board, passed on or before the cut-off date in the notice (01-08-2025 in the 2025 notice).",
@@ -35,54 +53,239 @@
   "Application fee": "₹100. No fee for women and for SC, ST, PwBD and eligible Ex-Servicemen candidates."
  },
  "stages": [
-  {"name": "Computer Based Examination – Session I", "nature": "Objective MCQ, 45 minutes (60 minutes for scribe-eligible candidates). Qualifying only – evaluated first; Session II is checked only if you qualify here. No negative marking.",
+  {
+   "name": "Computer Based Examination – Session I",
+   "nature": "Objective MCQ, 45 minutes (60 minutes for scribe-eligible candidates). Qualifying only – evaluated first; Session II is checked only if you qualify here. No negative marking.",
    "papers": [
-    {"paper": "Numerical and Mathematical Ability", "questions": 20, "marks": 60, "duration": "45 min for Session I", "negative": "None", "note": "3 marks per question"},
-    {"paper": "Reasoning Ability and Problem Solving", "questions": 20, "marks": 60, "duration": "45 min for Session I", "negative": "None", "note": "Minimum to qualify: UR 30%, OBC/EWS 25%, others 20%"}
-   ]},
-  {"name": "Computer Based Examination – Session II", "nature": "Held immediately after Session I on the same day, 45 minutes (60 for scribe-eligible). Merit for MTS and Havaldar is made only on Session II.",
+    {
+     "paper": "Numerical and Mathematical Ability",
+     "questions": 20,
+     "marks": 60,
+     "duration": "45 min for Session I",
+     "negative": "None",
+     "note": "3 marks per question"
+    },
+    {
+     "paper": "Reasoning Ability and Problem Solving",
+     "questions": 20,
+     "marks": 60,
+     "duration": "45 min for Session I",
+     "negative": "None",
+     "note": "Minimum to qualify: UR 30%, OBC/EWS 25%, others 20%"
+    }
+   ]
+  },
+  {
+   "name": "Computer Based Examination – Session II",
+   "nature": "Held immediately after Session I on the same day, 45 minutes (60 for scribe-eligible). Merit for MTS and Havaldar is made only on Session II.",
    "papers": [
-    {"paper": "General Awareness", "questions": 25, "marks": 75, "duration": "45 min for Session II", "negative": "1 mark per wrong answer", "note": "3 marks per question"},
-    {"paper": "English Language and Comprehension", "questions": 25, "marks": 75, "duration": "45 min for Session II", "negative": "1 mark per wrong answer", "note": "English only; total CBE = 90 questions, 270 marks, 90 minutes"}
-   ]},
-  {"name": "PET / PST (Havaldar only)", "nature": "Qualifying. About 7 candidates per vacancy are called on Session II merit; conducted by CBIC/CBN. Those who fail remain eligible for MTS on their CBE merit.",
+    {
+     "paper": "General Awareness",
+     "questions": 25,
+     "marks": 75,
+     "duration": "45 min for Session II",
+     "negative": "1 mark per wrong answer",
+     "note": "3 marks per question"
+    },
+    {
+     "paper": "English Language and Comprehension",
+     "questions": 25,
+     "marks": 75,
+     "duration": "45 min for Session II",
+     "negative": "1 mark per wrong answer",
+     "note": "English only; total CBE = 90 questions, 270 marks, 90 minutes"
+    }
+   ]
+  },
+  {
+   "name": "PET / PST (Havaldar only)",
+   "nature": "Qualifying. About 7 candidates per vacancy are called on Session II merit; conducted by CBIC/CBN. Those who fail remain eligible for MTS on their CBE merit.",
    "papers": [
-    {"paper": "PET – Walking (Male)", "duration": "1600 metres in 15 minutes", "note": ""},
-    {"paper": "PET – Walking (Female)", "duration": "1 km in 20 minutes", "note": ""},
-    {"paper": "PST – Male", "note": "Height 157.5 cm (relaxable by 5 cm for Garhwalis, Assamese, Gorkhas and ST); chest 81 cm fully expanded with minimum 5 cm expansion"},
-    {"paper": "PST – Female", "note": "Height 152 cm (relaxable by 2.5 cm) and weight 48 kg (relaxable by 2 kg) for Garhwalis, Assamese, Gorkhas and ST"}
-   ]},
-  {"name": "Final selection & Document Verification", "nature": "Allocation of post-cum-State/UT/CCA on Session II merit, your preferences and age group; documents verified by user departments.", "papers": []}
+    {
+     "paper": "PET – Walking (Male)",
+     "duration": "1600 metres in 15 minutes",
+     "note": ""
+    },
+    {
+     "paper": "PET – Walking (Female)",
+     "duration": "1 km in 20 minutes",
+     "note": ""
+    },
+    {
+     "paper": "PST – Male",
+     "note": "Height 157.5 cm (relaxable by 5 cm for Garhwalis, Assamese, Gorkhas and ST); chest 81 cm fully expanded with minimum 5 cm expansion"
+    },
+    {
+     "paper": "PST – Female",
+     "note": "Height 152 cm (relaxable by 2.5 cm) and weight 48 kg (relaxable by 2 kg) for Garhwalis, Assamese, Gorkhas and ST"
+    }
+   ]
+  },
+  {
+   "name": "Final selection & Document Verification",
+   "nature": "Allocation of post-cum-State/UT/CCA on Session II merit, your preferences and age group; documents verified by user departments.",
+   "papers": []
+  }
  ],
  "syllabus": [
-  {"paper": "Session I – Numerical and Mathematical Ability", "units": [
-   {"title": "Numbers & operations", "topics": ["Integers and whole numbers", "LCM and HCF", "Decimals and fractions, relationship between numbers", "Fundamental arithmetic operations and BODMAS", "Squares and square roots"]},
-   {"title": "Arithmetic", "topics": ["Percentage", "Ratio and proportion, direct and inverse proportion", "Averages", "Simple interest", "Profit and loss, discount", "Work and time", "Distance and time"]},
-   {"title": "Geometry & data", "topics": ["Area and perimeter of basic geometric figures", "Lines and angles", "Interpretation of simple graphs and data"]}
-  ]},
-  {"paper": "Session I – Reasoning Ability and Problem Solving", "units": [
-   {"title": "Verbal reasoning", "topics": ["Alpha-numeric series", "Coding and decoding", "Analogy", "Following directions", "Similarities and differences (classification)", "Jumbling (word/letter arrangement)"]},
-   {"title": "Problem solving", "topics": ["Problem solving and analysis", "Age calculations", "Calendar and clock"]},
-   {"title": "Non-verbal reasoning", "topics": ["Non-verbal reasoning based on diagrams and figures"]}
-  ]},
-  {"paper": "Session II – General Awareness (up to Class 10)", "units": [
-   {"title": "Social studies", "topics": ["History of India – ancient, medieval and modern", "Geography of India and the world", "Art and culture", "Civics – Constitution and government basics", "Economics basics"]},
-   {"title": "General science", "topics": ["Physics, chemistry and biology up to Class 10", "Human body, health and diseases"]},
-   {"title": "Environmental studies", "topics": ["Environment, ecology and pollution", "Natural resources and conservation"]},
-   {"title": "Basic general knowledge", "topics": ["Static GK such as important days, national symbols and organisations – useful revision for Class 10-level questions"]}
-  ]},
-  {"paper": "Session II – English Language and Comprehension", "units": [
-   {"title": "Basics of English", "topics": ["Vocabulary – synonyms and antonyms", "Grammar and sentence structure", "Correct usage, error spotting, fill in the blanks", "Spellings, idioms and one-word substitution"]},
-   {"title": "Comprehension", "topics": ["A simple paragraph with questions based on it"]}
-  ]}
+  {
+   "paper": "Session I – Numerical and Mathematical Ability",
+   "units": [
+    {
+     "title": "Numbers & operations",
+     "topics": [
+      "Integers and whole numbers",
+      "LCM and HCF",
+      "Decimals and fractions, relationship between numbers",
+      "Fundamental arithmetic operations and BODMAS",
+      "Squares and square roots"
+     ]
+    },
+    {
+     "title": "Arithmetic",
+     "topics": [
+      "Percentage",
+      "Ratio and proportion, direct and inverse proportion",
+      "Averages",
+      "Simple interest",
+      "Profit and loss, discount",
+      "Work and time",
+      "Distance and time"
+     ]
+    },
+    {
+     "title": "Geometry & data",
+     "topics": [
+      "Area and perimeter of basic geometric figures",
+      "Lines and angles",
+      "Interpretation of simple graphs and data"
+     ]
+    }
+   ]
+  },
+  {
+   "paper": "Session I – Reasoning Ability and Problem Solving",
+   "units": [
+    {
+     "title": "Verbal reasoning",
+     "topics": [
+      "Alpha-numeric series",
+      "Coding and decoding",
+      "Analogy",
+      "Following directions",
+      "Similarities and differences (classification)",
+      "Jumbling (word/letter arrangement)"
+     ]
+    },
+    {
+     "title": "Problem solving",
+     "topics": [
+      "Problem solving and analysis",
+      "Age calculations",
+      "Calendar and clock"
+     ]
+    },
+    {
+     "title": "Non-verbal reasoning",
+     "topics": [
+      "Non-verbal reasoning based on diagrams and figures"
+     ]
+    }
+   ]
+  },
+  {
+   "paper": "Session II – General Awareness (up to Class 10)",
+   "units": [
+    {
+     "title": "Social studies",
+     "topics": [
+      "History of India – ancient, medieval and modern",
+      "Geography of India and the world",
+      "Art and culture",
+      "Civics – Constitution and government basics",
+      "Economics basics"
+     ]
+    },
+    {
+     "title": "General science",
+     "topics": [
+      "Physics, chemistry and biology up to Class 10",
+      "Human body, health and diseases"
+     ]
+    },
+    {
+     "title": "Environmental studies",
+     "topics": [
+      "Environment, ecology and pollution",
+      "Natural resources and conservation"
+     ]
+    },
+    {
+     "title": "Basic general knowledge",
+     "topics": [
+      "Static GK such as important days, national symbols and organisations – useful revision for Class 10-level questions"
+     ]
+    }
+   ]
+  },
+  {
+   "paper": "Session II – English Language and Comprehension",
+   "units": [
+    {
+     "title": "Basics of English",
+     "topics": [
+      "Vocabulary – synonyms and antonyms",
+      "Grammar and sentence structure",
+      "Correct usage, error spotting, fill in the blanks",
+      "Spellings, idioms and one-word substitution"
+     ]
+    },
+    {
+     "title": "Comprehension",
+     "topics": [
+      "A simple paragraph with questions based on it"
+     ]
+    }
+   ]
+  }
  ],
  "strategy": {
   "intro": "MTS is a 10th-level exam, so the questions are not very hard – the competition is about accuracy and speed. A 3–4 month plan is enough for most candidates if you practise daily. Remember: Session I only has to be qualified, but Session II decides your rank and has 1-mark negative marking.",
   "phases": [
-   {"title": "Month 1: Basics", "tasks": ["Revise Class 6–10 maths: percentage, ratio, average, profit & loss, simple interest, time & work, area & perimeter", "Learn tables to 20, squares to 30 and BODMAS rules", "Start reading NCERT Class 6–10 Social Science and Science for GA", "Learn basic English grammar and 10 new words daily"]},
-   {"title": "Month 2: Full coverage", "tasks": ["Cover every reasoning topic – series, coding, analogy, directions, calendar, clock, non-verbal", "Read Lucent GK for history, polity, geography and science", "Practise synonyms, antonyms, idioms and comprehension daily", "Take topic-wise tests on Employment Junction after each chapter"]},
-   {"title": "Month 3: Mock tests", "tasks": ["Attempt full-length MTS mocks with two 45-minute sessions", "Solve SSC MTS previous year papers shift-wise", "Note every wrong GA and English answer in a notebook and revise it weekly"]},
-   {"title": "Last month: Session II focus (and PET for Havaldar)", "tasks": ["Push your Session II score – GA and English decide merit", "Avoid guessing in Session II; attempt only questions you are fairly sure of", "Havaldar aspirants: practise brisk walking (1.6 km in 15 min for men, 1 km in 20 min for women)"]}
+   {
+    "title": "Month 1: Basics",
+    "tasks": [
+     "Revise Class 6–10 maths: percentage, ratio, average, profit & loss, simple interest, time & work, area & perimeter",
+     "Learn tables to 20, squares to 30 and BODMAS rules",
+     "Start reading NCERT Class 6–10 Social Science and Science for GA",
+     "Learn basic English grammar and 10 new words daily"
+    ]
+   },
+   {
+    "title": "Month 2: Full coverage",
+    "tasks": [
+     "Cover every reasoning topic – series, coding, analogy, directions, calendar, clock, non-verbal",
+     "Read Lucent GK for history, polity, geography and science",
+     "Practise synonyms, antonyms, idioms and comprehension daily",
+     "Take topic-wise tests on Employment Junction after each chapter"
+    ]
+   },
+   {
+    "title": "Month 3: Mock tests",
+    "tasks": [
+     "Attempt full-length MTS mocks with two 45-minute sessions",
+     "Solve SSC MTS previous year papers shift-wise",
+     "Note every wrong GA and English answer in a notebook and revise it weekly"
+    ]
+   },
+   {
+    "title": "Last month: Session II focus (and PET for Havaldar)",
+    "tasks": [
+     "Push your Session II score – GA and English decide merit",
+     "Avoid guessing in Session II; attempt only questions you are fairly sure of",
+     "Havaldar aspirants: practise brisk walking (1.6 km in 15 min for men, 1 km in 20 min for women)"
+    ]
+   }
   ],
   "tips": [
    "Session I has no negative marking – attempt all 40 questions, but you only need to qualify it.",
@@ -94,31 +297,165 @@
   ]
  },
  "books": [
-  {"subject": "Mathematics", "items": [["Quantitative Aptitude for Competitive Examinations", "R.S. Aggarwal"], ["Fast Track Objective Arithmetic", "Rajesh Verma (Arihant)"]]},
-  {"subject": "Reasoning", "items": [["A Modern Approach to Verbal & Non-Verbal Reasoning", "R.S. Aggarwal"]]},
-  {"subject": "General Awareness", "items": [["NCERT Social Science & Science (Classes 6–10)", "NCERT"], ["Lucent's General Knowledge", "Lucent Publications"]]},
-  {"subject": "English", "items": [["Objective General English", "S.P. Bakshi (Arihant)"], ["High School English Grammar and Composition", "Wren & Martin"]]},
-  {"subject": "Previous Year Papers", "items": [["SSC MTS Chapter-wise Solved Papers", "Kiran Prakashan"]]}
+  {
+   "subject": "Mathematics",
+   "items": [
+    [
+     "Quantitative Aptitude for Competitive Examinations",
+     "R.S. Aggarwal"
+    ],
+    [
+     "Fast Track Objective Arithmetic",
+     "Rajesh Verma (Arihant)"
+    ]
+   ]
+  },
+  {
+   "subject": "Reasoning",
+   "items": [
+    [
+     "A Modern Approach to Verbal & Non-Verbal Reasoning",
+     "R.S. Aggarwal"
+    ]
+   ]
+  },
+  {
+   "subject": "General Awareness",
+   "items": [
+    [
+     "NCERT Social Science & Science (Classes 6–10)",
+     "NCERT"
+    ],
+    [
+     "Lucent's General Knowledge",
+     "Lucent Publications"
+    ]
+   ]
+  },
+  {
+   "subject": "English",
+   "items": [
+    [
+     "Objective General English",
+     "S.P. Bakshi (Arihant)"
+    ],
+    [
+     "High School English Grammar and Composition",
+     "Wren & Martin"
+    ]
+   ]
+  },
+  {
+   "subject": "Previous Year Papers",
+   "items": [
+    [
+     "SSC MTS Chapter-wise Solved Papers",
+     "Kiran Prakashan"
+    ]
+   ]
+  }
  ],
  "notes": [],
- "mock_exam_keys": ["ssc-mts"],
- "mock_topics": ["Number System", "Simplification", "Percentage", "Profit & Loss", "Simple Interest", "Ratio & Proportion", "Average", "Time & Work", "Speed Time Distance", "Mensuration", "Data Interpretation", "Analogy", "Classification", "Number Series", "Coding-Decoding", "Blood Relation", "Direction", "Order & Ranking", "English Grammar", "English Vocabulary", "Ancient History", "Medieval History", "Modern History", "Art & Culture", "Constitution & Panchayati Raj", "Geography", "Economy", "Environment", "Physics", "Chemistry", "Biology", "Static GK", "Current Affairs"],
- "pyq_keywords": ["SSC MTS", "Multi-Tasking", "Multi Tasking"],
+ "mock_exam_keys": [
+  "ssc-mts"
+ ],
+ "mock_topics": [
+  "Number System",
+  "Simplification",
+  "Percentage",
+  "Profit & Loss",
+  "Simple Interest",
+  "Ratio & Proportion",
+  "Average",
+  "Time & Work",
+  "Speed Time Distance",
+  "Mensuration",
+  "Data Interpretation",
+  "Analogy",
+  "Classification",
+  "Number Series",
+  "Coding-Decoding",
+  "Blood Relation",
+  "Direction",
+  "Order & Ranking",
+  "English Grammar",
+  "English Vocabulary",
+  "Ancient History",
+  "Medieval History",
+  "Modern History",
+  "Art & Culture",
+  "Constitution & Panchayati Raj",
+  "Geography",
+  "Economy",
+  "Environment",
+  "Physics",
+  "Chemistry",
+  "Biology",
+  "Static GK",
+  "Current Affairs"
+ ],
+ "pyq_keywords": [
+  "SSC MTS",
+  "Multi-Tasking",
+  "Multi Tasking"
+ ],
  "job_search": "SSC MTS",
  "faqs": [
-  ["What is the qualification for SSC MTS?", "Matriculation (Class 10) pass or equivalent from a recognised board on or before the cut-off date in the notice."],
-  ["What is the age limit for SSC MTS and Havaldar?", "18–25 years for most MTS posts and 18–27 years for Havaldar and a few MTS posts, as on 1 August of the exam year, with 5 years' relaxation for SC/ST, 3 for OBC and 10 for PwBD."],
-  ["Is there negative marking in SSC MTS?", "There is no negative marking in Session I. In Session II, 1 mark is deducted for each wrong answer (each question carries 3 marks)."],
-  ["Which session decides the merit?", "Only Session II (General Awareness + English). Session I (Maths + Reasoning) is qualifying – UR 30%, OBC/EWS 25% and others 20%."],
-  ["What is the PET for SSC Havaldar?", "Walking 1600 metres in 15 minutes for men and 1 km in 20 minutes for women, along with height/chest (men) and height/weight (women) standards."],
-  ["Is there a typing test or descriptive paper in SSC MTS?", "No. As per the latest notice, MTS selection is based only on the Computer Based Examination; Havaldar candidates also take PET/PST."],
-  ["Are MTS vacancies State-wise?", "Yes. MTS vacancies and cut-offs are State/UT-wise, category-wise and age-group-wise, so your State preference matters."],
-  ["Are Employment Junction SSC MTS mock tests free?", "Yes. All MTS full mocks, topic tests and study pages on Employment Junction are free, with no login."]
+  [
+   "What is the qualification for SSC MTS?",
+   "Matriculation (Class 10) pass or equivalent from a recognised board on or before the cut-off date in the notice."
+  ],
+  [
+   "What is the age limit for SSC MTS and Havaldar?",
+   "18–25 years for most MTS posts and 18–27 years for Havaldar and a few MTS posts, as on 1 August of the exam year, with 5 years' relaxation for SC/ST, 3 for OBC and 10 for PwBD."
+  ],
+  [
+   "Is there negative marking in SSC MTS?",
+   "There is no negative marking in Session I. In Session II, 1 mark is deducted for each wrong answer (each question carries 3 marks)."
+  ],
+  [
+   "Which session decides the merit?",
+   "Only Session II (General Awareness + English). Session I (Maths + Reasoning) is qualifying – UR 30%, OBC/EWS 25% and others 20%."
+  ],
+  [
+   "What is the PET for SSC Havaldar?",
+   "Walking 1600 metres in 15 minutes for men and 1 km in 20 minutes for women, along with height/chest (men) and height/weight (women) standards."
+  ],
+  [
+   "Is there a typing test or descriptive paper in SSC MTS?",
+   "No. As per the latest notice, MTS selection is based only on the Computer Based Examination; Havaldar candidates also take PET/PST."
+  ],
+  [
+   "Are MTS vacancies State-wise?",
+   "Yes. MTS vacancies and cut-offs are State/UT-wise, category-wise and age-group-wise, so your State preference matters."
+  ],
+  [
+   "Are Employment Junction SSC MTS mock tests free?",
+   "Yes. All MTS full mocks, topic tests and study pages on Employment Junction are free, with no login."
+  ]
  ],
  "sources": [
   "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_mts_2025.pdf",
   "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_16012026.pdf",
   "https://ssc.gov.in"
  ],
- "last_checked": "2026-11-29"
+ "last_checked": "2026-11-29",
+ "linked_notes": [
+  [
+   "ssc-cgl",
+   "quantitative-aptitude"
+  ],
+  [
+   "ssc-cgl",
+   "reasoning"
+  ],
+  [
+   "ssc-cgl",
+   "english-grammar"
+  ],
+  [
+   "ssc-cgl",
+   "general-awareness"
+  ]
+ ]
 }

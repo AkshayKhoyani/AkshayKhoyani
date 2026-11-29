@@ -355,5 +355,23 @@
   "https://www.rrbapply.gov.in"
  ],
  "last_checked": "2026-11-29",
- "official_verified": false
+ "official_verified": false,
+ "linked_notes": [
+  [
+   "ssc-cgl",
+   "quantitative-aptitude"
+  ],
+  [
+   "ssc-cgl",
+   "reasoning"
+  ],
+  [
+   "ssc-cgl",
+   "general-awareness"
+  ],
+  [
+   "ibps-po",
+   "computer-awareness"
+  ]
+ ]
 }
