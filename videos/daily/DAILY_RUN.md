@@ -6,6 +6,7 @@ User ka order (27 Nov 2026). Repo `AkshayKhoyani/AkshayKhoyani`, branch `claude/
 |---|---|---|---|
 | A (combo) | Mon–Thu 6:11 PM | ~7:00 PM | **"Aaj kya hua + Kal kya hoga"** (neeche format). FII/DII ~6 PM aa jata hai, wo bhi daalo |
 | W | **Friday 6:41 PM** (user 29 Nov) | **~7:30 PM** | **"Agle hafte ke dhamake"** (sabse hit format, 27 Nov wala 61K views): hafte ka recap (Friday close + hafte ka badlaav) + agle hafte ki zaroori dates. Friday ko A combo NAHI banta, ye hi us din ki reel hai. Sunday ko kuch nahi |
+| I (IPO) | **Saturday 6:11 PM** (user 29 Nov) | ~7:00 PM | **"Agle hafte ke IPO"**: agle Mon–Fri khulne/band hone wale mainboard IPO (format neeche). Sunday: abhi khaali, user batayega |
 | B (8:30 PM) | BAND (A combo mein mil gaya) | | |
 | N, subah, dopahar | BAND | | user baad mein batayega |
 
@@ -13,6 +14,14 @@ User ka order (27 Nov 2026). Repo `AkshayKhoyani/AkshayKhoyani`, branch `claude/
 > **Slot A trigger ka prompt purana hai** (5:30 PM, "30-45 sec, aaj ka close"). Wo ab is file ke 29 Nov wale combo format se override hota hai: PART 1 + PART 2 (brokerage) + PART 3 (kal ka plan), 75–100 sec. Agar prompt aur ye file alag kahein, to ye file sahi hai.
 
 ### A combo reel ka format (75–100 sec, lambi chalegi; videos/daily/FORMATS_TV.md dekho)
+### I: Saturday IPO reel ka format (example: videos/daily/2026-11-29/ipo-is-hafte/, 542 views/35 min, 7 saves; avg watch sirf 8.5s)
+- Agle hafte (Mon–Fri) khulne ya band hone wale **mainboard** IPO, har ek: naam, 1 line kaam, open–close date, price band, 1 lot (shares + ~₹), issue size, listing date. SME sirf tab jab koi bahut bada ho (1 line).
+- Har number 2 sources: Chittorgarh (chittorgarh.com/ipo/...) + IPO Watch (ipowatch.in/mainboard-ipo-2026/) ya NSE/BSE ya badi news site. Sirf 1 source mile to wo field mat dikhao.
+- Dates aane baaki wale bade IPO: aakhri card "Line mein: ..." (sirf naam).
+- GMP KABHI nahi (SEBI advisory 23 Nov 2026). "Apply karo / listing gain" nahi. Har frame: "RHP padho · Not investment advice".
+- Watch time badhane ke liye: hook mein count + "aakhri wala sabse bada/khaas hai" (sirf jab sach ho), har card ~4–5s, counter "1/5", sabse bada/charchit IPO aakhri mein.
+- 0 mainboard IPO ho to SME ki 3–4 badi + "line mein" wali chhoti reel; woh bhi na ho to skip + report.
+
 #### HOOK (0–2 sec), sabse zaroori (A combo aur W dono)
 Niyam: pehle frame se hi bada text + awaaz, koi logo/intro nahi. Bola hua hook max ~8 shabd. Usme ek **asli number ya date** + ek **khula sawaal (open loop)** ho, jiska jawab reel ke end mein mile. Screen ka bada text = hook ke 3–5 shabd.
 Din ke hisaab se hook chuno:
