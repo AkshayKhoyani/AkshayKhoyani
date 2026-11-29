@@ -275,3 +275,25 @@ TOPIC_ABOUT = {  # GK / language topic pages (keyword in title -> intro)
     "Gujarati": "ગુજરાતી ભાષા અને સાહિત્યના પ્રશ્નો GPSC, GSSSB, તલાટી, પોલીસ અને TET જેવી ગુજરાતની તમામ પરીક્ષાઓમાં પુછાય છે.",
     "Gujarat": "Gujarat GK covers the history, geography, culture, rulers, rivers, festivals and personalities of Gujarat — asked in all Gujarat government exams.",
 }
+
+# Book suggestions (well-known standard books) by section kind. Links are Amazon search links with our affiliate tag
+# (engine/affiliate.json -> {"amazon_tag": "xxxx-21"}); without a tag the links still work but earn nothing.
+BOOKS = [
+    (r"reason|intelligence|mental|iq", [("A Modern Approach to Verbal & Non-Verbal Reasoning", "R.S. Aggarwal"), ("Analytical Reasoning", "M.K. Pandey")]),
+    (r"quant|math|numer|arith|data interp", [("Quantitative Aptitude for Competitive Examinations", "R.S. Aggarwal"), ("Fast Track Objective Arithmetic", "Rajesh Verma (Arihant)")]),
+    (r"english", [("Objective General English", "S.P. Bakshi (Arihant)"), ("Word Power Made Easy", "Norman Lewis")]),
+    (r"hindi|हिं", [("Samanya Hindi", "Lucent"), ("Vastunishth Samanya Hindi", "Arihant")]),
+    (r"pedagog|child", [("Child Development and Pedagogy for CTET & TETs", "Arihant"), ("CTET Success Master Paper 1", "Arihant")]),
+    (r"computer", [("Objective Computer Awareness", "Arihant")]),
+    (r"constitution|polity", [("Indian Polity", "M. Laxmikanth")]),
+    (r"current", [("Manorama Yearbook", "Malayala Manorama")]),
+    (r"history|geograph|heritage|social", [("India's Ancient Past", "R.S. Sharma"), ("Certificate Physical and Human Geography", "G.C. Leong")]),
+    (r"science", [("Lucent's General Science", "Lucent")]),
+    (r"general|awareness|knowledge|gk|studies|banking|economy", [("Lucent's General Knowledge", "Lucent"), ("General Knowledge", "Manohar Pandey (Arihant)")]),
+]
+EXAM_BOOKS = {  # exam-specific previous-year / guide books (searched by name, no fixed edition)
+    "ssc": ("SSC Previous Year Solved Papers", "Kiran Prakashan"), "rrb": ("RRB NTPC / Group D Previous Year Solved Papers", "Kiran / Arihant"),
+    "ibps": ("IBPS / SBI Previous Year Solved Papers", "Arihant / Disha"), "sbi": ("SBI Clerk Previous Year Solved Papers", "Arihant / Disha"),
+    "ctet": ("CTET Previous Year Solved Papers", "Arihant"), "upsc": ("UPSC Prelims Previous Year Solved Papers", "Disha / Arihant"),
+    "police": ("Police Constable Previous Year Solved Papers", "Youth / Arihant"), "gujarat": ("Gujarat Competitive Exam Guide", "Yuva Upnishad / Liberty"),
+}

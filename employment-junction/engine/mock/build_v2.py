@@ -23,6 +23,8 @@ import sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE); sys.path.insert(0, os.path.dirname(HERE))
 import banks  # noqa: E402
+import guides_data  # noqa: E402
+import page_v3  # noqa: E402
 import gen2  # noqa: E402
 from build_tests import CSS_MIN, JS, SITE, curl  # noqa: E402
 
@@ -30,6 +32,7 @@ DATA = os.path.join(HERE, "data")
 ARGS = sys.argv
 PLAN = "--plan" in ARGS
 ONLY = set(ARGS[ARGS.index("--only") + 1].split(",")) if "--only" in ARGS else {"full", "pyq", "topic", "state"}
+ONLY_SLUG = set(ARGS[ARGS.index("--slug") + 1].split(",")) if "--slug" in ARGS else set()
 SETS = int(ARGS[ARGS.index("--sets") + 1]) if "--sets" in ARGS else 3
 
 
@@ -255,6 +258,7 @@ def catalog():
                 items.append({"kind": "full", "group": grp, "exam_key": key, "set": k, "slug": f"{key}-mock-test-{k}",
                               "title": f"{bp['exam']} Mock Test {k} – Full Length, Syllabus-wise", "label": bp["exam"], "char": ch, "theme": th,
                               "sections": [(s["name"], q) for s, (q, _) in zip(bp["sections"], built)], "minutes": mins, "pos": pos, "neg": neg,
+                              "bp": bp, "cover": [c for _, c in built],
                               "extra": (f"<h2>📋 {html.escape(bp['exam'])} – Exam Pattern</h2>" + pattern_table(bp, built) +
                                         f"<p>Marking: +{pos} per correct answer" + (f", −{neg} per wrong answer" if neg else ", no negative marking") +
                                         f"; time: {bp.get('duration_min')} minutes (official). Pattern from the official scheme" +
@@ -272,7 +276,7 @@ def catalog():
             items.append({"kind": "pyq", "group": grp, "slug": f"{slugify(p['file'])}-previous-year-paper", "label": p["exam"], "char": ch, "theme": th,
                           "title": f"{p['exam']} {p.get('paper', '')} {p['year']} – Previous Year Paper Mock Test (Official Answer Key)".replace("  ", " "),
                           "sections": list(secs.items()), "minutes": p.get("duration_min") or round(n * .9), "pos": p.get("marks_per_q") or 1,
-                          "neg": p.get("negative") or 0,
+                          "neg": p.get("negative") or 0, "pyq": p,
                           "extra": (f"<h2>📄 About this paper</h2><p>Real questions of <strong>{html.escape(p['exam'])} {p['year']}</strong> ({n} questions), answers as per the "
                                     f"<strong>official answer key</strong> released by {html.escape(p.get('board', 'the board'))}. Explanations are written by Employment Junction. "
                                     + (f'Official <a href="{html.escape(p["source_paper"])}" target="_blank" rel="noopener nofollow">question paper</a>' if p.get("source_paper") else "")
@@ -285,7 +289,7 @@ def catalog():
             sel = d.take([t], min(30, len(qs)), random.Random(seed_of(t)))
             items.append({"kind": "topic", "group": "Topic-wise", "slug": f"{slugify(t)}-mock-test", "label": f"{t} – all govt exams", "char": "student_result",
                           "theme": "gold", "title": f"{t} Mock Test – Topic-wise Practice", "sections": [(t, sel)], "minutes": max(10, round(len(sel) * .7)),
-                          "pos": 1, "neg": 0.25, "extra": ""})
+                          "pos": 1, "neg": 0.25, "extra": "", "pool_topic": t})
         for t in sorted(gen2.TOPIC_GENS):
             if t in ("Series", "Direction Sense", "Odd One Out", "Ages", "HCF & LCM", "Pipes & Cisterns", "Calendar & Clock", "Alphanumeric Series", "Discount",
                      "Problems on Age", "Ranking"):
@@ -298,7 +302,7 @@ def catalog():
             sec = "Quantitative Aptitude" if maths else "Reasoning"
             items.append({"kind": "topic", "group": "Topic-wise", "slug": f"{slugify(t)}-questions-mock-test", "label": f"{sec}: {t}",
                           "char": "admit_card" if maths else "answer_key", "theme": "sky" if maths else "violet",
-                          "title": f"{t} Questions – {sec} Mock Test (SSC, Railway, Bank)", "sections": [(t, qs)], "minutes": 20, "pos": 1, "neg": 0.25, "extra": ""})
+                          "title": f"{t} Questions – {sec} Mock Test (SSC, Railway, Bank)", "sections": [(t, qs)], "minutes": 20, "pos": 1, "neg": 0.25, "extra": "", "gen_topic": t})
     if "state" in ONLY:
         for t, qs in sorted(POOL.items()):
             if not (t.endswith(" GK") and t not in ("Static GK", "General Knowledge")) or len(qs) < 15:
@@ -307,8 +311,41 @@ def catalog():
             sel = Drawer("state-" + t).take([t] + (GUJ if state == "Gujarat" else []), min(30, len(qs)), random.Random(seed_of(t)))
             items.append({"kind": "state", "group": "State GK", "slug": f"{slugify(state)}-gk-mock-test", "label": f"{state} state exams (Police, PSC, SSB)",
                           "char": "police", "theme": "green", "title": f"{state} GK Mock Test – State Exams Practice", "sections": [(f"{state} GK", sel)],
-                          "minutes": max(10, round(len(sel) * .7)), "pos": 1, "neg": 0.25, "extra": ""})
+                          "minutes": max(10, round(len(sel) * .7)), "pos": 1, "neg": 0.25, "extra": "", "pool_topic": t})
     return items
+
+
+SITE_POSTS = {}
+BPS = json.load(open(os.path.join(DATA, "blueprints.json")))
+
+
+def extras_for(it, bps):
+    used = {q["q"] for _, qs in it["sections"] for q in qs}
+    ex = {"bp": it.get("bp"), "cover": it.get("cover"), "pyq": it.get("pyq"), "sample": [], "revision": [], "exams_using": []}
+    rng = random.Random(seed_of("sample", it["slug"]))
+    if it["kind"] == "full":
+        d = Drawer(it["exam_key"] + "-sample")
+        for sec in it["bp"]["sections"]:
+            got, _ = fill_section(sec, d, it["exam_key"] + "-sample", 99)
+            ex["sample"] += [q for q in got if q["q"] not in used][:2]
+        ex["sample"] = ex["sample"][:6]
+    elif it.get("gen_topic"):
+        ex["sample"] = [q for q in gen2.gen_topic(it["gen_topic"], seed_of("sample", it["gen_topic"]), 8) if q["q"] not in used][:5]
+    elif it.get("pool_topic"):
+        rest = [q for q in POOL.get(it["pool_topic"], []) if q["q"] not in used]
+        rng.shuffle(rest)
+        ex["sample"] = [shuffle(q, rng) for q in rest[:5]]
+        ex["revision"] = rest[5:17]
+    topic = it.get("gen_topic") or it.get("pool_topic")
+    if topic and it["kind"] == "topic":
+        for key, bp in bps.items():
+            if key.startswith("_") or "generic" in key:
+                continue
+            for sec in bp["sections"]:
+                if any(t == topic or topic in ALIAS.get(t, []) or t.startswith(topic.split(" ")[0]) for t in sec.get("topics", {})):
+                    ex["exams_using"].append(bp["exam"].split(" (")[0]); break
+        ex["exams_using"] = list(dict.fromkeys(ex["exams_using"]))
+    return ex
 
 
 def publish(items):
@@ -324,13 +361,20 @@ def publish(items):
     for it in items:
         by_group.setdefault((it["kind"], it.get("exam_key") or it["group"]), []).append(it)
     for it in items:
+        if ONLY_SLUG and it["slug"] not in ONLY_SLUG:
+            continue
         n = sum(len(q) for _, q in it["sections"])
         sibl = [x for x in by_group[(it["kind"], it.get("exam_key") or it["group"])] if x is not it][:4]
         nxt = [{"t": x["title"], "u": links[x["slug"]]} for x in sibl]
         title = f"{it['title']} ({n} Questions)"
         intro = (f"<p>Attempt this <strong>free online {html.escape(it['title'])}</strong> — {n} questions, {it['minutes']} minutes, instant score, section-wise "
                  f"analysis and full solutions. Best practice for <strong>{html.escape(it['label'])}</strong>.</p>")
-        content = intro + quiz_html(it["title"], it["label"], it["sections"], it["minutes"], it["pos"], it["neg"], nxt, links[it["slug"]]) + it["extra"] + HOWTO + footer_links(nxt)
+        quiz = quiz_html(it["title"], it["label"], it["sections"], it["minutes"], it["pos"], it["neg"], nxt, links[it["slug"]])
+        g = guides_data.EXAMS.get(it.get("exam_key") or "", {})
+        term = (g.get("search") or [None])[0] or (it["title"].split(" GK")[0] if it["kind"] == "state" else it.get("pyq", {}).get("exam", "").split(" ")[0] if it["kind"] == "pyq" else None)
+        if term and term not in SITE_POSTS:
+            SITE_POSTS[term] = page_v3.site_posts_for(term, lambda u: json.loads(curl(u) or "[]"))
+        content, seo = page_v3.page(it, quiz, nxt, SITE_POSTS.get(term, []) if term else [], extras_for(it, BPS))
         body = {"title": title, "slug": it["slug"], "status": "publish", "content": content,
                 "excerpt": f"Free online {it['title']}: {n} questions with timer, score and solutions."}
         ex = existing.get(it["slug"], {})
@@ -350,9 +394,7 @@ def publish(items):
             print("FAIL", it["slug"], str(r)[:200], flush=True); continue
         links[it["slug"]] = r["link"]
         curl("-X", "POST", f"{SITE}/wp-json/rankmath/v1/updateMeta", body={"objectType": "post", "objectID": r["id"], "meta": {
-            "rank_math_title": f"{it['title']} – Free Online Test | Employment Junction"[:70],
-            "rank_math_description": f"Free {it['title']}: {n} questions, timer, instant score and detailed solutions. Practice for {it['label']}."[:160],
-            "rank_math_focus_keyword": it["title"].split(" – ")[0]}})
+            "rank_math_title": seo["title"], "rank_math_description": seo["description"], "rank_math_focus_keyword": seo["keywords"]}})
         print("ok", it["kind"], r["link"], n, flush=True)
     idx = {"items": [{"slug": it["slug"], "kind": it["kind"], "group": it["group"], "exam_key": it.get("exam_key"), "title": it["title"],
                       "n": sum(len(q) for _, q in it["sections"]), "link": links[it["slug"]]} for it in items]}
