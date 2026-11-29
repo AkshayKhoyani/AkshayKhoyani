@@ -284,6 +284,7 @@ export function captions(fj, o = {}) {
   });
   chunks.forEach((c, i) => { c.s = c[0].s - 0.05; c.e = i + 1 < chunks.length ? Math.min(chunks[i + 1][0].s - 0.05, c[c.length - 1].e + 0.9) : c[c.length - 1].e + 0.8; });
   fj.overlays.push(t => {
+    if (o.hideIf && o.hideIf(t)) return;
     const c = chunks.find(c => t >= c.s && t < c.e);
     if (!c) return;
     const ctx = fj.ctx; ctx.font = F(600, size);

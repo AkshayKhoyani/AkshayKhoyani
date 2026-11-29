@@ -3,6 +3,7 @@
 // Everything is drawn in code (no AI images). One spec.json per reel; see engine/NEWSCITY.md.
 import * as FJ from '/engine/fj3d.js';
 import { mascot } from '/engine/mascot.js';
+import { engagement, isOn } from '/engine/engage.js';
 const { THREE, PAL } = FJ;
 const V = (x, y, z) => new THREE.Vector3(x, y, z);
 const M = c => new THREE.MeshLambertMaterial({ color: c, flatShading: true });
@@ -173,8 +174,11 @@ export async function run() {
   FJ.brandBadge(fj, E(0), L(last));
   FJ.tag(fj, 'not advice');
   FJ.endCard(fj, L(last), { cta: spec.cta || 'Follow karo 🔔', note: spec.endNote || 'Not investment advice.' });
-  FJ.captions(fj, { y: 1500 });
-  footer(fj, L(last));
+  // pointers to Instagram's own Follow / Like / Comment / Share (user request 29 Nov); no fake buttons
+  const PLAN = [['like', 0.18 * T, 0.18 * T + 2.0], ['follow', 0.42 * T, 0.42 * T + 2.2], ['share', 0.66 * T, 0.66 * T + 2.2, spec.shareLabel || 'SHARE karo ✈️'],
+    ['comment', L(last) + 0.3, L(last) + 2.3], ['follow', L(last) + 2.3, T]];
+  FJ.captions(fj, { y: 1500, hideIf: t => isOn(t, PLAN, 'share') });
+  fj.overlays.push(t => engagement(fj.ctx, t, { total: T, plan: PLAN }));
   const moods = (spec.mascot || []).map(m => ({ t0: m.line != null ? L(m.line) + (m.at || 0) * (E(m.line) - L(m.line)) : m.t0, t1: m.to != null ? L(m.line) + m.to * (E(m.line) - L(m.line)) : (m.line != null ? E(m.line) + 0.2 : m.t1), mood: m.mood }));
   await mascot(fj, { moods, appear: -1, pos: t => ({ x: 905, y: 1452, s: 0.7 }) });
   FJ.progressBar(fj);

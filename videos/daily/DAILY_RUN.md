@@ -39,6 +39,9 @@ Repeat violation par account suspend ho sakta hai, isliye VOICE (TTS) text mein 
 - Loan/udhaar se darana ya kisi ko pressure dena.
 Shak ho to line ko neutral, educational tone mein likho ("Business mein paisa ghoomta kaise hai?").
 
+## Engagement pointers (user request 29 Nov)
+Har reel mein apne nakli FOLLOW/REPOST button nahi. `engine/engage.js` se Instagram ke ASLI buttons ki taraf ishaara: 👇 Follow (neeche-baayein, username ke paas), 👉 Like ❤️ / Comment 💬 / Share ✈️ (daayein column). NEWS CITY mein ye pehle se laga hai; custom scene mein `engagement(ctx, t, { total, plan })` use karo aur share ke waqt captions chhupao (`isOn`).
+
 ## Kabhi mat karo
 - OpenAI / ChatGPT / Gemini ya koi aur paid AI API (images, voice, transcription). Sab visuals code se (NEWS CITY, mascot). Sirf ElevenLabs voice allowed.
 - Guaranteed return, buy/sell advice, target price ki salah, "market kal pakka girega/chadhega" jaisi prediction.
