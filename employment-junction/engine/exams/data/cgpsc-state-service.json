@@ -1,0 +1,671 @@
+{
+ "slug": "cgpsc-state-service",
+ "name": "CGPSC State Service Examination (Chhattisgarh PCS)",
+ "short": "CGPSC",
+ "group": "UPSC & State PSC",
+ "order": 80,
+ "body": "Chhattisgarh Public Service Commission (CGPSC), Raipur",
+ "website": "https://psc.cg.gov.in",
+ "tagline": "Chhattisgarh's state civil services exam – free guide to the pattern, full syllabus, strategy, PYQs and Chhattisgarh GK mock tests.",
+ "about": [
+  "The State Service Examination (Rajya Sewa Pariksha) is conducted every year by the Chhattisgarh Public Service Commission (CGPSC), Raipur, to recruit officers for the Chhattisgarh government – Deputy Collector, Deputy Superintendent of Police, State Tax officers, District Registrar, Naib Tahsildar, Janpad Panchayat CEO and many other Class I and Class II posts.",
+  "Selection is in three stages: an objective Preliminary exam (General Studies + Aptitude Test), a descriptive Main exam of seven papers (1400 marks) and an interview. Prelims is only a screening test – the final merit is prepared from Mains and interview marks.",
+  "Chhattisgarh GK carries big weight: Part 2 of Prelims Paper I is entirely about Chhattisgarh, the Aptitude paper tests Hindi and Chhattisgarhi language, and Mains has full sections on the history, geography, economy and society of Chhattisgarh. For example, the State Service Exam 2025 (advertisement no. 06/2025) was finally held for 265 posts across 20 services."
+ ],
+ "posts": [
+  "Deputy Collector",
+  "Deputy Superintendent of Police (DSP)",
+  "State Tax Officer / Assistant Commissioner of State Taxes",
+  "District Registrar and Sub Registrar",
+  "Chief Executive Officer, Janpad Panchayat",
+  "Naib Tahsildar",
+  "Assistant Director and other departmental officers",
+  "Excise, Jail, Cooperative and Food department posts listed in the advertisement"
+ ],
+ "calendar": [
+  [
+   "Notification & online application",
+   "usually November – December"
+  ],
+  [
+   "Preliminary Examination",
+   "usually February (e.g. 22 February 2026 for SSE 2025)"
+  ],
+  [
+   "Main Examination",
+   "usually May – June (four days)"
+  ],
+  [
+   "Interview",
+   "usually a few months after the Mains result"
+  ],
+  [
+   "Final result",
+   "after the interviews"
+  ]
+ ],
+ "eligibility": {
+  "Qualification": "A bachelor's degree from a recognised university. A few posts may need a specific degree or physical standards – see the advertisement.",
+  "Age limit": "Minimum 21 years. The upper age limit and relaxations for Chhattisgarh domiciles, SC/ST/OBC, women, government employees and other categories are given in each advertisement – check the latest notification.",
+  "Domicile and fee": "Candidates of other states can apply but get no reservation or domicile relaxation. In recent cycles the application was free for Chhattisgarh domiciles, while other-state candidates paid a fee – check the advertisement.",
+  "Language": "Knowledge of Hindi is expected; Prelims Paper II and Mains Paper I test Hindi and Chhattisgarhi language.",
+  "Nationality": "Citizen of India."
+ },
+ "stages": [
+  {
+   "name": "Preliminary Examination",
+   "nature": "Objective (MCQ, OMR) – screening only; marks are not counted in the final merit. Both papers are compulsory.",
+   "papers": [
+    {
+     "paper": "Paper I – General Studies (Part 1 India, Part 2 Chhattisgarh)",
+     "questions": 100,
+     "marks": 200,
+     "duration": "2 hours",
+     "negative": "1/3 of the marks of the question",
+     "note": "Merit for Mains is prepared on this paper; minimum 33% (23% for reserved categories)"
+    },
+    {
+     "paper": "Paper II – Aptitude Test",
+     "questions": 100,
+     "marks": 200,
+     "duration": "2 hours",
+     "negative": "1/3 of the marks of the question",
+     "note": "Qualifying – minimum 33% (23% for reserved categories); marks not added to the merit"
+    }
+   ]
+  },
+  {
+   "name": "Main Examination",
+   "nature": "Descriptive – 7 compulsory papers of 200 marks each (1400 marks). Every paper except the language paper can be written in Hindi or English. Minimum 33% in each paper (23% for reserved categories).",
+   "papers": [
+    {
+     "paper": "Paper I – Language (General Hindi, General English, Chhattisgarhi)",
+     "marks": 200,
+     "duration": "3 hours",
+     "note": ""
+    },
+    {
+     "paper": "Paper II – Essay",
+     "marks": 200,
+     "duration": "3 hours",
+     "note": "Essays on national/international issues and on Chhattisgarh issues"
+    },
+    {
+     "paper": "Paper III – General Studies I",
+     "marks": 200,
+     "duration": "3 hours",
+     "note": "History of India, Constitution & Public Administration, History of Chhattisgarh"
+    },
+    {
+     "paper": "Paper IV – General Studies II",
+     "marks": 200,
+     "duration": "3 hours",
+     "note": "General Science, Reasoning & Mental Ability, Applied Science"
+    },
+    {
+     "paper": "Paper V – General Studies III",
+     "marks": 200,
+     "duration": "3 hours",
+     "note": "Economy of India & Chhattisgarh, Geography of India and of Chhattisgarh"
+    },
+    {
+     "paper": "Paper VI – General Studies IV",
+     "marks": 200,
+     "duration": "3 hours",
+     "note": "Philosophy & Ethics, Sociology, Social aspects of Chhattisgarh"
+    },
+    {
+     "paper": "Paper VII – General Studies V",
+     "marks": 200,
+     "duration": "3 hours",
+     "note": "Welfare & development programmes and laws, events & organisations, human development"
+    }
+   ]
+  },
+  {
+   "name": "Interview / Personality Test",
+   "nature": "Interview marks are given in the advertisement (recent cycles: 100 marks). Final merit = Mains (1400) + Interview. Absence from any Mains paper or the interview means elimination.",
+   "papers": []
+  }
+ ],
+ "syllabus": [
+  {
+   "paper": "Prelims – Paper I, Part 1: General Studies (India)",
+   "units": [
+    {
+     "title": "History of India and the Indian National Movement",
+     "topics": [
+      "Ancient, medieval and modern India",
+      "Freedom struggle and national movement"
+     ]
+    },
+    {
+     "title": "Indian philosophy, art, literature and culture",
+     "topics": []
+    },
+    {
+     "title": "Physical, social and economic geography of India",
+     "topics": [
+      "Physiography, rivers, climate, soils, agriculture, minerals and industries",
+      "Population and urbanisation"
+     ]
+    },
+    {
+     "title": "Constitution of India and polity",
+     "topics": [
+      "Fundamental Rights, DPSP, Parliament, judiciary, federalism, local self-government"
+     ]
+    },
+    {
+     "title": "Indian economy",
+     "topics": [
+      "National income, planning, banking, budget and economic reforms"
+     ]
+    },
+    {
+     "title": "General science and technology",
+     "topics": []
+    },
+    {
+     "title": "Environment",
+     "topics": []
+    },
+    {
+     "title": "Current affairs and sports",
+     "topics": []
+    }
+   ]
+  },
+  {
+   "paper": "Prelims – Paper I, Part 2: General Knowledge of Chhattisgarh",
+   "units": [
+    {
+     "title": "History of Chhattisgarh and its contribution to the freedom movement",
+     "topics": []
+    },
+    {
+     "title": "Geography, climate, physical divisions, census, archaeological and tourist centres of Chhattisgarh",
+     "topics": []
+    },
+    {
+     "title": "Literature, music, dance, art and culture, idioms, proverbs, riddles and folk songs of Chhattisgarh",
+     "topics": []
+    },
+    {
+     "title": "Tribes, special traditions, teej and festivals of Chhattisgarh",
+     "topics": []
+    },
+    {
+     "title": "Economy, forests and agriculture of Chhattisgarh",
+     "topics": []
+    },
+    {
+     "title": "Administrative structure, local government and Panchayati Raj of Chhattisgarh",
+     "topics": []
+    },
+    {
+     "title": "Industry, energy, water and mineral resources of Chhattisgarh",
+     "topics": []
+    },
+    {
+     "title": "Current affairs of Chhattisgarh",
+     "topics": []
+    }
+   ]
+  },
+  {
+   "paper": "Prelims – Paper II: Aptitude Test (qualifying)",
+   "units": [
+    {
+     "title": "Comprehension",
+     "topics": []
+    },
+    {
+     "title": "Interpersonal skills including communication skills",
+     "topics": []
+    },
+    {
+     "title": "Logical reasoning and analytical ability",
+     "topics": []
+    },
+    {
+     "title": "Decision making and problem solving",
+     "topics": []
+    },
+    {
+     "title": "General mental ability",
+     "topics": []
+    },
+    {
+     "title": "Basic numeracy and data interpretation (Class X level)",
+     "topics": [
+      "Numbers, percentage, ratio, averages, interest; charts, graphs and tables"
+     ]
+    },
+    {
+     "title": "Hindi language knowledge (Class X level)",
+     "topics": [
+      "Questions are in Hindi without translation"
+     ]
+    },
+    {
+     "title": "Knowledge of Chhattisgarhi language",
+     "topics": [
+      "Questions are in Chhattisgarhi without translation"
+     ]
+    }
+   ]
+  },
+  {
+   "paper": "Mains – Paper I: Language",
+   "units": [
+    {
+     "title": "General Hindi",
+     "topics": [
+      "Comprehension, precis and report writing",
+      "Synonyms, antonyms, one-word substitution, sandhi, samas, prefixes–suffixes, tatsam–tadbhav, muhavare and lokoktiyan",
+      "Sentence and word correction",
+      "Official letters, circulars, notices and translation (Hindi ↔ English)",
+      "History of Hindi literature and Chhattisgarh's writers"
+     ]
+    },
+    {
+     "title": "General English",
+     "topics": [
+      "Comprehension and precis writing",
+      "Rearrangement and correction of sentences",
+      "Synonyms, antonyms, fill in the blanks, spelling correction",
+      "Vocabulary, idioms, tenses, prepositions, voice and parts of speech"
+     ]
+    },
+    {
+     "title": "Chhattisgarhi language",
+     "topics": [
+      "Development, history and literature of Chhattisgarhi and its major writers",
+      "Grammar – noun, pronoun, adjective, verb, tense, gender, number, sandhi and samas",
+      "Role of newspapers, radio and cinema in the language; Chhattisgarh Rajbhasha Aayog"
+     ]
+    }
+   ]
+  },
+  {
+   "paper": "Mains – Paper II: Essay",
+   "units": [
+    {
+     "title": "Part 1 – International and national issues",
+     "topics": [
+      "Two essays from the given options – cause, present situation with data, and way forward"
+     ]
+    },
+    {
+     "title": "Part 2 – Chhattisgarh state-level issues",
+     "topics": [
+      "Two essays from the given options on state problems and development"
+     ]
+    }
+   ]
+  },
+  {
+   "paper": "Mains – Paper III: General Studies I",
+   "units": [
+    {
+     "title": "Part 1 – History of India",
+     "topics": [
+      "Prehistory, Indus civilisation, Vedic age, Jainism and Buddhism, Mauryas, Guptas and South Indian dynasties",
+      "Sultanate, Mughals, Vijayanagara, Bhakti and Sufi movements, rise of the Marathas",
+      "Arrival of Europeans, British expansion, land revenue systems, decline of handicrafts, railways and constitutional development",
+      "Socio-religious reforms and the national movement up to Independence and the merger of princely states"
+     ]
+    },
+    {
+     "title": "Part 2 – Constitution and Public Administration",
+     "topics": [
+      "Constitutional evolution, Preamble, Fundamental Rights and Duties, DPSP",
+      "Executive, legislature, judiciary, PIL, judicial review; centre–state relations; emergency and amendments",
+      "Government of Chhattisgarh",
+      "Public administration – concepts, organisation, leadership, decision making, good governance, e-governance, district administration, Lokpal and Lokayukta, RTI"
+     ]
+    },
+    {
+     "title": "Part 3 – History of Chhattisgarh",
+     "topics": [
+      "Prehistoric and ancient Chhattisgarh – Vedic to Gupta period and regional dynasties",
+      "Kalachuri rule, Maratha period, British rule, princely states and zamindaris",
+      "1857 in Chhattisgarh, freedom movement, worker–peasant–tribal movements",
+      "Formation of Chhattisgarh state"
+     ]
+    }
+   ]
+  },
+  {
+   "paper": "Mains – Paper IV: General Studies II",
+   "units": [
+    {
+     "title": "Part 1 – General Science",
+     "topics": [
+      "Physics – light, electricity, photoelectric effect, solar cells, diodes",
+      "Chemistry – reactions and equilibrium, metals and metallurgy, non-metals, polymers, soaps and detergents",
+      "Biology – transport, heart, photosynthesis, respiration, digestion, nervous system, hormones, reproduction and genetics"
+     ]
+    },
+    {
+     "title": "Part 2 – Mathematics, reasoning and mental ability",
+     "topics": [
+      "Arithmetic, ratio, banking maths, LCM/HCF, Vedic maths, squares and roots",
+      "Indian mathematicians – Aryabhata to Ramanujan",
+      "Statistics – mean, median, mode, probability, data interpretation; profit–loss, percentage, time–speed–distance",
+      "Logical reasoning – series, coding, directions, statements, figures"
+     ]
+    },
+    {
+     "title": "Part 3 – Applied science",
+     "topics": [
+      "Information technology and computers in rural development and communication",
+      "Energy resources including nuclear energy in India",
+      "Science and technology in agriculture – crops, fertilisers, pest control",
+      "Biodiversity and conservation, pollution, solid waste management"
+     ]
+    }
+   ]
+  },
+  {
+   "paper": "Mains – Paper V: General Studies III",
+   "units": [
+    {
+     "title": "Part 1 – Economy of India and Chhattisgarh",
+     "topics": [
+      "National income, structural change, economic reforms, poverty and unemployment",
+      "Monetary policy, banking and NBFC reforms, public finance and fiscal deficit",
+      "Chhattisgarh – social backwardness, women's empowerment, rural development, state budget and tax structure, rural credit and cooperatives"
+     ]
+    },
+    {
+     "title": "Part 2 – Geography of India",
+     "topics": [
+      "Physical features, drainage, climate, soils, vegetation and forest policy",
+      "Population, literacy and urbanisation",
+      "Agriculture, irrigation, Green/White/Blue revolutions",
+      "Minerals, energy and industries"
+     ]
+    },
+    {
+     "title": "Part 3 – Geography of Chhattisgarh",
+     "topics": [
+      "Physical features, drainage, climate, soils, forests, national parks and sanctuaries",
+      "Population, Scheduled Tribe population, literacy and urbanisation",
+      "Agriculture, irrigation projects and farmer schemes",
+      "Minerals, energy, industries, transport and tourism"
+     ]
+    }
+   ]
+  },
+  {
+   "paper": "Mains – Paper VI: General Studies IV",
+   "units": [
+    {
+     "title": "Part 1 – Philosophy and ethics",
+     "topics": [
+      "Indian philosophy – Vedas, Upanishads, Gita, Charvaka, Jain, Buddhist, Sankhya, Yoga, Nyaya, Vaisheshika, Mimamsa, Advaita",
+      "Thinkers – Kautilya, Guru Nanak, Guru Ghasidas, Vallabhacharya, Vivekananda, Aurobindo, Gandhi, Ambedkar, Deendayal Upadhyaya",
+      "Western philosophers – Plato to Sartre",
+      "Ethics in administration – integrity, accountability, codes of conduct, corruption and whistle-blowing"
+     ]
+    },
+    {
+     "title": "Part 2 – Sociology",
+     "topics": [
+      "Basic concepts – society, community, institutions, groups, socialisation",
+      "Hindu social organisation, caste and class, social processes, social control and change",
+      "Indian social problems and social research methods"
+     ]
+    },
+    {
+     "title": "Part 3 – Social aspects of Chhattisgarh",
+     "topics": [
+      "Tribal social organisation, PVTGs, tribal development and constitutional provisions",
+      "Folk arts, folk literature, folk songs, dances, drama, fairs and festivals",
+      "Protected monuments, tourist places, national parks, waterfalls and caves of Bastar",
+      "Saints of Chhattisgarh and state awards"
+     ]
+    }
+   ]
+  },
+  {
+   "paper": "Mains – Paper VII: General Studies V",
+   "units": [
+    {
+     "title": "Part 1 – Welfare, development programmes and laws",
+     "topics": [
+      "Social legislation – human rights, protection of women, civil rights, SC/ST (prevention of atrocities), RTI, consumer protection and similar Acts",
+      "Welfare and development schemes of the Centre and Chhattisgarh"
+     ]
+    },
+    {
+     "title": "Part 2 – National and international events, sports and organisations",
+     "topics": [
+      "UN, IMF, WTO, SAARC, BRICS and other organisations",
+      "National and international sports and events"
+     ]
+    },
+    {
+     "title": "Part 3 – Human development, education and institutions",
+     "topics": [
+      "Human resource development, vocational education and employability",
+      "National and international educational institutions"
+     ]
+    }
+   ]
+  }
+ ],
+ "strategy": {
+  "intro": "CGPSC is won by candidates who pair standard GS books with excellent Chhattisgarh-specific knowledge and good Hindi writing. Plan for about 10–12 months: cover Prelims and Mains together, because most Mains papers simply go deeper into the same India + Chhattisgarh topics.",
+  "phases": [
+   {
+    "title": "Months 1–2: Foundation",
+    "tasks": [
+     "Download the latest advertisement and syllabus from psc.cg.gov.in and keep it as a checklist",
+     "Finish NCERT history, geography, polity, economy and science (classes 6–12)",
+     "Start daily current affairs – national plus Chhattisgarh news, budget and schemes",
+     "Solve the last 5 years' CGPSC Prelims papers to understand the level"
+    ]
+   },
+   {
+    "title": "Months 3–5: Chhattisgarh special + standard books",
+    "tasks": [
+     "Study Chhattisgarh history, geography, economy, tribes, folk culture, literature and administration in depth",
+     "Read one standard book per GS subject",
+     "Learn basic Chhattisgarhi vocabulary, idioms and grammar for Prelims Paper II and Mains Paper I",
+     "Take topic-wise MCQ tests – remember 1/3 negative marking"
+    ]
+   },
+   {
+    "title": "Months 6–8: Mains answer writing",
+    "tasks": [
+     "Write short (30–60 words), medium (100–125 words) and long answers daily",
+     "Cover philosophy, sociology and the law/welfare parts of GS IV and GS V",
+     "Practise maths and reasoning for GS II Part 2 – they are scoring",
+     "Write two essays (one national, one Chhattisgarh) every week"
+    ]
+   },
+   {
+    "title": "Months 9–10: Prelims revision",
+    "tasks": [
+     "Revise notes 2–3 times; focus on Chhattisgarh facts and the last 12 months of current affairs",
+     "Attempt full-length mocks of both papers; the Aptitude Test must still be cleared with 33% (23% reserved)"
+    ]
+   },
+   {
+    "title": "After Prelims: Mains and Interview",
+    "tasks": [
+     "Write full 3-hour mock papers",
+     "After Mains, prepare for the interview – your district, Chhattisgarh issues, your graduation subject and current affairs"
+    ]
+   }
+  ],
+  "tips": [
+   "Chhattisgarh GK is half of Prelims Paper I and a big part of Mains – keep a dedicated Chhattisgarh notebook.",
+   "Prelims has 1/3 negative marking in both papers; attempt only after eliminating options.",
+   "Do not take the Aptitude Test lightly – it is qualifying but failing it ends the attempt.",
+   "Mains questions come in short, medium and long formats; practise writing within word limits.",
+   "Hindi, English and Chhattisgarhi together make up the 200-mark language paper – revise grammar regularly.",
+   "Read the Chhattisgarh Economic Survey and state budget every year for economy and schemes."
+  ]
+ },
+ "books": [
+  {
+   "subject": "Foundation",
+   "items": [
+    [
+     "NCERT History, Geography, Polity, Economics & Science (Classes 6–12)",
+     "NCERT"
+    ]
+   ]
+  },
+  {
+   "subject": "Polity",
+   "items": [
+    [
+     "Indian Polity",
+     "M. Laxmikanth"
+    ]
+   ]
+  },
+  {
+   "subject": "Modern History",
+   "items": [
+    [
+     "A Brief History of Modern India",
+     "Rajiv Ahir (Spectrum)"
+    ]
+   ]
+  },
+  {
+   "subject": "Geography",
+   "items": [
+    [
+     "Certificate Physical and Human Geography",
+     "G.C. Leong"
+    ],
+    [
+     "School Atlas",
+     "Oxford"
+    ]
+   ]
+  },
+  {
+   "subject": "Economy",
+   "items": [
+    [
+     "Indian Economy",
+     "Ramesh Singh"
+    ],
+    [
+     "Chhattisgarh Economic Survey & State Budget (latest)",
+     "Government of Chhattisgarh"
+    ]
+   ]
+  },
+  {
+   "subject": "Environment",
+   "items": [
+    [
+     "Environment",
+     "Shankar IAS Academy"
+    ]
+   ]
+  },
+  {
+   "subject": "General Hindi",
+   "items": [
+    [
+     "Adhunik Hindi Vyakaran aur Rachna",
+     "Vasudev Nandan Prasad"
+    ]
+   ]
+  },
+  {
+   "subject": "Aptitude & Reasoning",
+   "items": [
+    [
+     "Quantitative Aptitude for Competitive Examinations",
+     "R.S. Aggarwal"
+    ],
+    [
+     "A Modern Approach to Verbal & Non-Verbal Reasoning",
+     "R.S. Aggarwal"
+    ]
+   ]
+  }
+ ],
+ "notes": [],
+ "mock_exam_keys": [
+  "upsc-cse-prelims-gs-1"
+ ],
+ "mock_topics": [
+  "Chhattisgarh GK",
+  "Constitution & Panchayati Raj",
+  "Ancient History",
+  "Medieval History",
+  "Modern History",
+  "Art & Culture",
+  "Indian Geography",
+  "Economy",
+  "Environment",
+  "Physics",
+  "Chemistry",
+  "Biology",
+  "Current Affairs",
+  "Static GK",
+  "Percentage",
+  "Profit & Loss",
+  "Average",
+  "Data Interpretation",
+  "Number Series",
+  "Coding-Decoding",
+  "Direction"
+ ],
+ "pyq_keywords": [
+  "CGPSC",
+  "Chhattisgarh PSC"
+ ],
+ "job_search": "CGPSC",
+ "faqs": [
+  [
+   "What is the CGPSC State Service exam pattern?",
+   "Prelims has two objective papers – General Studies and Aptitude Test – of 100 questions and 200 marks each. Mains has seven descriptive papers of 200 marks each (1400 marks), followed by an interview. Final merit is based on Mains + Interview."
+  ],
+  [
+   "Is there negative marking in CGPSC Prelims?",
+   "Yes – 1/3 of the marks of the question is deducted for each wrong answer."
+  ],
+  [
+   "Is CGPSC Prelims Paper II qualifying?",
+   "Yes. The Aptitude Test is qualifying – you need at least 33% (23% for reserved categories), but its marks are not added to the merit for Mains."
+  ],
+  [
+   "What are the minimum qualifying marks in CGPSC?",
+   "33% in each paper for unreserved candidates and 23% for reserved categories, in both Prelims and Mains papers."
+  ],
+  [
+   "Can I write CGPSC Mains in English?",
+   "Yes. All papers except the language paper can be answered in Hindi or English."
+  ],
+  [
+   "How many marks is the CGPSC interview?",
+   "The interview marks are given in each advertisement; in recent cycles the interview has carried 100 marks. Check the latest notification on psc.cg.gov.in."
+  ],
+  [
+   "Can candidates from other states apply for CGPSC?",
+   "Yes, but reservation and domicile-based age relaxations are only for Chhattisgarh domiciles. In recent cycles the application was free for Chhattisgarh domiciles."
+  ],
+  [
+   "Are Employment Junction CGPSC mock tests free?",
+   "Yes – all syllabus pages, notes, previous year papers and mock tests, including Chhattisgarh GK tests, are 100% free with no login."
+  ]
+ ],
+ "sources": [
+  "https://psc.cg.gov.in"
+ ],
+ "last_checked": "2026-11-29",
+ "official_verified": false
+}
