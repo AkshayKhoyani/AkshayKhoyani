@@ -6,7 +6,8 @@ User ka order (27 Nov 2026). Repo `AkshayKhoyani/AkshayKhoyani`, branch `claude/
 |---|---|---|---|
 | A (combo) | Mon–Thu 6:11 PM | ~7:00 PM | **"Aaj kya hua + Kal kya hoga"** (neeche format). FII/DII ~6 PM aa jata hai, wo bhi daalo |
 | W | **Friday 6:41 PM** (user 29 Nov) | **~7:30 PM** | **"Agle hafte ke dhamake"** (sabse hit format, 27 Nov wala 61K views): hafte ka recap (Friday close + hafte ka badlaav) + agle hafte ki zaroori dates. Friday ko A combo NAHI banta, ye hi us din ki reel hai. Sunday ko kuch nahi |
-| I (IPO) | **Saturday 6:11 PM** (user 29 Nov) | ~7:00 PM | **"Agle hafte ke IPO"**: agle Mon–Fri khulne/band hone wale mainboard IPO (format neeche). Sunday: abhi khaali, user batayega |
+| I (IPO) | **Saturday 6:11 PM** (user 29 Nov) | ~7:00 PM | **"Agle hafte ke IPO"**: agle Mon–Fri khulne/band hone wale mainboard IPO (format neeche). |
+| D (Dividend) | **Sunday 6:11 PM** (user 29 Nov) | ~7:00 PM | **"Is hafte Dividend, Bonus aur Split"**: agle Mon–Fri ki record/ex-date wale corporate actions (format neeche) |
 | B (8:30 PM) | BAND (A combo mein mil gaya) | | |
 | N, subah, dopahar | BAND | | user baad mein batayega |
 
@@ -21,6 +22,14 @@ User ka order (27 Nov 2026). Repo `AkshayKhoyani/AkshayKhoyani`, branch `claude/
 - GMP KABHI nahi (SEBI advisory 23 Nov 2026). "Apply karo / listing gain" nahi. Har frame: "RHP padho · Not investment advice".
 - Watch time badhane ke liye: hook mein count + "aakhri wala sabse bada/khaas hai" (sirf jab sach ho), har card ~4–5s, counter "1/5", sabse bada/charchit IPO aakhri mein.
 - 0 mainboard IPO ho to SME ki 3–4 badi + "line mein" wali chhoti reel; woh bhi na ho to skip + report.
+
+### D: Sunday "Dividend · Bonus · Split" reel ka format
+- Agle hafte (Mon–Fri) ki **ex-date/record date** wale corporate actions: dividend (₹ per share), bonus (ratio jaise 1:1), stock split (₹10 → ₹2 face value), rights. 5–7 sabse jaani-maani companies (Nifty 500 pehle; badi PSU/blue-chip ko upar). Har card: company + NSE code, kya mil raha hai, ex-date (din + date).
+- Sources (2 chahiye): weekly news lists ("stocks trading ex-dividend/bonus/split next week": Business Standard, Economic Times, Moneycontrol, BusinessToday, Zee Biz) + company ki exchange filing / NSE-BSE corporate action page. Ek hi source mile to wo company chhodo. Automated NSE/BSE API scraping mat karo; public pages/news padho.
+- Ek seekh line hamesha: "India mein T+1 hai, isliye ex-date aur record date aksar ek hi din. Ex-date ke din share ka bhaav lagbhag dividend jitna adjust ho sakta hai." (bonus/split mein bhaav ratio se adjust hota hai, value nahi badhti.)
+- Mana: "dividend ke liye kharido", "free paisa", yield ka laalach, prediction. Har frame "Not investment advice".
+- Hook example: "Agle hafte 6 companies paisa baant rahi hain! Aakhri wali mein 1:1 bonus." (sirf sach ho to)
+- Kam se kam 3 na milen to skip + report.
 
 #### HOOK (0–2 sec), sabse zaroori (A combo aur W dono)
 Niyam: pehle frame se hi bada text + awaaz, koi logo/intro nahi. Bola hua hook max ~8 shabd. Usme ek **asli number ya date** + ek **khula sawaal (open loop)** ho, jiska jawab reel ke end mein mile. Screen ka bada text = hook ke 3–5 shabd.
