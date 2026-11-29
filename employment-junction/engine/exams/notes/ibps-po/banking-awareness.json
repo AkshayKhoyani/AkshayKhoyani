@@ -1,0 +1,184 @@
+{
+ "id": "banking-awareness",
+ "order": 10,
+ "title": "Banking Awareness Notes for IBPS, SBI & RBI Exams",
+ "intro": "Banking awareness is asked in the General Awareness section of IBPS PO, IBPS Clerk, SBI PO, SBI Clerk, RBI Assistant and RBI Grade B exams, and also in interviews. These notes cover the history of Indian banking, the RBI and its tools, the types of banks, everyday banking terms, the major financial institutions, Basel norms and the financial regulators. Policy rates, deposit limits and office-holders change often, so learn the concept here and check the latest figures from RBI and newspaper sources just before your exam.",
+ "sections": [
+  {
+   "h": "History of Indian Banking",
+   "points": [
+    "The three Presidency Banks were the Bank of Bengal (1806, first started as the Bank of Calcutta), the Bank of Bombay (1840) and the Bank of Madras (1843).",
+    "The three Presidency Banks were merged in 1921 to form the Imperial Bank of India, which also performed some central-banking functions before the RBI existed.",
+    "On the recommendation of the All India Rural Credit Survey Committee (chaired by A.D. Gorwala), the Imperial Bank of India became the State Bank of India on 1 July 1955 under the SBI Act, 1955.",
+    "The Banking Regulation Act, 1949 is the main law that gives the RBI power to license, regulate and inspect banks in India.",
+    "On 19 July 1969 the government nationalised 14 major commercial banks, each having deposits of more than ₹50 crore, to spread banking to rural areas and priority sectors.",
+    "On 15 April 1980 six more private banks, each having deposits of more than ₹200 crore, were nationalised.",
+    "After the merger of New Bank of India with Punjab National Bank in 1993, the number of nationalised banks fell from 20 to 19, and later mergers have reduced it further.",
+    "The Lead Bank Scheme was introduced in 1969, under which one bank is given the lead responsibility for banking development in each district.",
+    "Regional Rural Banks were started on 2 October 1975, first through an ordinance and then under the Regional Rural Banks Act, 1976, on the advice of the Narasimham Working Group.",
+    "Since the 1991 reforms, the RBI has licensed new private sector banks, and in recent years it has also licensed small finance banks and payments banks."
+   ]
+  },
+  {
+   "h": "Important Banking Committees",
+   "points": [
+    "The first Narasimham Committee (1991) recommended financial sector reforms, including lower CRR and SLR, deregulated interest rates and entry of new private banks.",
+    "The second Narasimham Committee (1998) focused on banking sector reforms such as stronger capital adequacy, lower NPAs and merging of strong banks.",
+    "The Sukhamoy Chakravarty Committee (1985) reviewed the working of the monetary system in India.",
+    "The Urjit Patel Committee (2014) recommended a framework for monetary policy based on flexible inflation targeting with CPI inflation as the main anchor.",
+    "The Nachiket Mor Committee (2014) dealt with comprehensive financial services for small businesses and low-income households, and it suggested the idea of payments banks.",
+    "The P.J. Nayak Committee (2014) reviewed the governance of bank boards and suggested the creation of a Bank Boards Bureau.",
+    "The Malhotra Committee (1993) recommended reforms in the insurance sector, including opening it to private companies and setting up an independent regulator.",
+    "The CRAFICARD committee, chaired by B. Sivaraman, recommended the setting up of NABARD for agricultural and rural credit."
+   ]
+  },
+  {
+   "h": "Reserve Bank of India: Establishment and Structure",
+   "points": [
+    "The RBI was set up on the recommendation of the Hilton Young Commission (Royal Commission on Indian Currency and Finance, 1926).",
+    "The RBI was established on 1 April 1935 under the Reserve Bank of India Act, 1934.",
+    "The RBI's central office was first in Calcutta and was permanently moved to Bombay (now Mumbai) in 1937.",
+    "The RBI was started as a shareholders' bank and was nationalised on 1 January 1949, so it is now fully owned by the Government of India.",
+    "Sir Osborne Smith was the first Governor of the RBI, and C.D. Deshmukh was its first Indian Governor.",
+    "The RBI's affairs are managed by a Central Board of Directors headed by the Governor, with Deputy Governors and directors nominated by the government.",
+    "Under the amended RBI Act, monetary policy is decided by a six-member Monetary Policy Committee: three members from the RBI including the Governor, and three external members appointed by the government.",
+    "In the MPC each member has one vote, and in case of a tie the Governor has a second or casting vote.",
+    "The inflation target for the RBI is fixed by the central government in consultation with the RBI for a five-year period, so check the current target and band before the exam."
+   ]
+  },
+  {
+   "h": "Functions of the RBI",
+   "points": [
+    "The RBI is the bank of issue: Section 22 of the RBI Act gives it the sole right to issue currency notes in India, except the one-rupee note.",
+    "One-rupee notes and all coins are issued by the Government of India (Ministry of Finance), but they are put into circulation through the RBI.",
+    "India follows the Minimum Reserve System of note issue since 1957, under which the RBI must hold a minimum of ₹200 crore in gold and foreign exchange, of which at least ₹115 crore must be gold.",
+    "The RBI is the banker to the central and state governments: it manages their accounts, receipts, payments and public debt.",
+    "The RBI is the banker's bank: banks keep reserves with it and borrow from it, and it acts as the lender of last resort in times of crisis.",
+    "The RBI is the custodian of India's foreign exchange reserves and manages the exchange rate of the rupee, and it administers the Foreign Exchange Management Act (FEMA), 1999.",
+    "The RBI regulates and supervises commercial banks, cooperative banks, NBFCs and payment systems.",
+    "The RBI controls credit and the money supply through monetary policy to maintain price stability while keeping growth in mind."
+   ]
+  },
+  {
+   "h": "Monetary Policy Instruments (Concepts)",
+   "points": [
+    "Quantitative instruments change the total volume of credit in the economy, while qualitative (selective) instruments change the direction and use of credit.",
+    "Cash Reserve Ratio (CRR) is the share of a bank's Net Demand and Time Liabilities (NDTL) that it must keep as cash with the RBI, and the bank earns no interest on it.",
+    "Statutory Liquidity Ratio (SLR) is the share of NDTL that a bank must keep with itself in liquid assets such as cash, gold and approved government securities.",
+    "Repo rate is the rate at which the RBI lends short-term money to banks against government securities, and raising it makes borrowing costlier and reduces money supply.",
+    "Reverse repo is the rate at which the RBI absorbs surplus money from banks, and the Standing Deposit Facility (SDF) is a newer tool that absorbs liquidity without needing collateral.",
+    "Marginal Standing Facility (MSF) allows banks to borrow overnight from the RBI in an emergency at a rate above the repo rate, even by dipping into their SLR securities.",
+    "Bank rate is the rate at which the RBI gives long-term loans to banks without buying securities, and it is used to calculate penalties on shortfall in reserves.",
+    "Open Market Operations (OMO) are the buying and selling of government securities by the RBI: buying injects money, while selling absorbs money.",
+    "Qualitative tools include margin requirements on loans, credit rationing, moral suasion (persuading banks) and direct action against banks that do not follow RBI guidance.",
+    "To control inflation the RBI follows a tight (dear money) policy by raising rates, and to support growth it follows an easy (cheap money) policy by cutting rates."
+   ]
+  },
+  {
+   "h": "Types of Banks",
+   "points": [
+    "Scheduled banks are those included in the Second Schedule of the RBI Act, 1934, and they can borrow from the RBI and must follow its reserve rules.",
+    "Commercial banks are of four kinds: public sector banks, private sector banks, foreign banks and Regional Rural Banks.",
+    "Regional Rural Banks are owned jointly by the central government, the state government and a sponsor bank in the ratio 50:15:35.",
+    "Rural cooperative credit has a three-tier short-term structure: State Cooperative Bank at the top, District Central Cooperative Banks in the middle and Primary Agricultural Credit Societies at the village level.",
+    "Urban cooperative banks serve towns and cities, and cooperative banks are regulated jointly by the RBI and the Registrar of Cooperative Societies.",
+    "Small finance banks provide basic banking services such as deposits and small loans to small businesses, small farmers, micro industries and the unorganised sector.",
+    "Payments banks can accept small deposits up to a limit fixed by the RBI and offer remittances and debit cards, but they cannot give loans or issue credit cards.",
+    "Payments banks and small finance banks were licensed as 'differentiated banks' to increase financial inclusion.",
+    "A Non-Banking Financial Company (NBFC) can lend and invest but cannot accept demand deposits or issue cheques drawn on itself."
+   ]
+  },
+  {
+   "h": "Common Banking Terms",
+   "points": [
+    "A Non-Performing Asset (NPA) is a loan on which interest or principal remains overdue for more than 90 days.",
+    "NPAs are classified as sub-standard (NPA for up to 12 months), doubtful (sub-standard for 12 months) and loss assets (identified as uncollectible).",
+    "The SARFAESI Act, 2002 lets banks take possession of and sell securities of defaulting borrowers without court intervention, and the Insolvency and Bankruptcy Code, 2016 provides time-bound insolvency resolution.",
+    "Know Your Customer (KYC) is the process by which a bank verifies the identity and address of a customer using officially valid documents to prevent fraud and money laundering.",
+    "Demand deposits such as savings and current accounts can be withdrawn at any time, while time deposits such as fixed and recurring deposits are kept for a fixed period.",
+    "A current account is meant for businesses with many transactions and usually earns no interest, while a savings account is meant for individuals and earns interest.",
+    "CASA ratio is the share of current and savings account deposits in total deposits, and a higher CASA ratio means cheaper funds for the bank.",
+    "IFSC (Indian Financial System Code) is an 11-character code: the first four letters show the bank, the fifth character is zero and the last six identify the branch.",
+    "MICR (Magnetic Ink Character Recognition) code is a 9-digit code printed on cheques to help machines read and process them quickly.",
+    "Priority sector lending means banks must give a set share of their loans to sectors such as agriculture, MSMEs, education, housing and weaker sections."
+   ]
+  },
+  {
+   "h": "Payment Systems and Cheques",
+   "points": [
+    "NEFT (National Electronic Funds Transfer) settles transactions in half-hourly batches on a deferred net basis and has been available round the clock since December 2019.",
+    "RTGS (Real Time Gross Settlement) settles each large transaction individually and immediately, has a minimum amount of ₹2 lakh, and became available round the clock in December 2020.",
+    "NEFT and RTGS are owned and operated by the RBI, while IMPS, UPI, RuPay, NACH and AePS are run by the National Payments Corporation of India (NPCI), set up in 2008.",
+    "IMPS (Immediate Payment Service), launched in 2010, allows instant interbank transfers at any time using mobile, internet banking or ATMs.",
+    "UPI (Unified Payments Interface), launched in 2016, links bank accounts to a mobile app and allows instant payments using a virtual payment address or QR code.",
+    "A cheque has three parties: the drawer who writes it, the drawee bank that pays it and the payee who receives the money.",
+    "A bearer cheque can be paid to whoever presents it, an order cheque is paid only to the named person or to his order, and a crossed cheque (with two parallel lines) can only be credited to a bank account.",
+    "A post-dated cheque carries a future date, an ante-dated cheque carries an earlier date, and a cheque becomes stale if not presented within three months of its date.",
+    "Cheques are governed by the Negotiable Instruments Act, 1881, and Section 138 of this Act makes dishonour of a cheque for insufficient funds a criminal offence.",
+    "Cheque Truncation System (CTS) clears cheques using their electronic images instead of physically moving the paper cheque."
+   ]
+  },
+  {
+   "h": "Development Financial Institutions",
+   "points": [
+    "NABARD (National Bank for Agriculture and Rural Development) was set up on 12 July 1982 as the apex body for agricultural and rural credit.",
+    "NABARD refinances banks, RRBs and cooperative banks for rural lending, and it supervises RRBs and cooperative banks on behalf of the RBI.",
+    "SIDBI (Small Industries Development Bank of India) was set up on 2 April 1990 as the principal institution for financing and promoting MSMEs.",
+    "EXIM Bank (Export-Import Bank of India) was set up in 1982 under the EXIM Bank Act, 1981 to finance and promote India's foreign trade.",
+    "NHB (National Housing Bank) was set up on 9 July 1988 under the National Housing Bank Act, 1987 to promote housing finance institutions, and it was originally wholly owned by the RBI.",
+    "Today NHB supervises housing finance companies and refinances them, while their regulation has been moved to the RBI.",
+    "IDBI (Industrial Development Bank of India) was set up in 1964 as a development bank for industry and was later converted into a commercial bank.",
+    "MUDRA (Micro Units Development and Refinance Agency) was set up in 2015 as a subsidiary of SIDBI to refinance loans to micro enterprises."
+   ]
+  },
+  {
+   "h": "Basel Norms",
+   "points": [
+    "Basel norms are international banking rules framed by the Basel Committee on Banking Supervision, which works under the Bank for International Settlements (BIS) in Basel, Switzerland.",
+    "The BIS, established in 1930, is often called the 'central bank of central banks'.",
+    "Basel I (1988) focused mainly on credit risk and set a minimum capital of 8% of risk-weighted assets.",
+    "Basel II (2004) was built on three pillars: minimum capital requirements, supervisory review and market discipline through disclosure.",
+    "Basel III (2010) was framed after the 2008 global financial crisis to improve the quality and quantity of bank capital and liquidity.",
+    "Basel III added a capital conservation buffer, a countercyclical capital buffer, a leverage ratio, the Liquidity Coverage Ratio (LCR) and the Net Stable Funding Ratio (NSFR).",
+    "Capital to Risk-weighted Assets Ratio (CRAR), also called Capital Adequacy Ratio, compares a bank's capital with its risk-weighted assets, and the RBI's minimum is higher than the Basel minimum.",
+    "Tier 1 capital is core capital such as equity and disclosed reserves, while Tier 2 capital is supplementary capital such as revaluation reserves and subordinated debt."
+   ]
+  },
+  {
+   "h": "Insurance, Capital Market and Pension Regulators",
+   "points": [
+    "Life insurance was nationalised in 1956 when the Life Insurance Corporation of India (LIC) was formed under the LIC Act, 1956.",
+    "General insurance was nationalised in 1972 under the General Insurance Business (Nationalisation) Act, 1972.",
+    "IRDAI (Insurance Regulatory and Development Authority of India) was created under the IRDA Act, 1999 to regulate and promote the insurance sector and protect policyholders.",
+    "SEBI (Securities and Exchange Board of India) was set up in 1988 and got statutory powers through the SEBI Act, 1992.",
+    "SEBI regulates stock exchanges, brokers, mutual funds, public issues (IPOs) and protects investors in the securities market, and it took over commodity market regulation after the Forward Markets Commission merged with it in 2015.",
+    "The primary market is where new securities are issued for the first time, while the secondary market is where existing securities are traded on stock exchanges.",
+    "The Bombay Stock Exchange (BSE), founded in 1875, is Asia's oldest stock exchange, and its index Sensex has 30 stocks while NSE's Nifty 50 has 50 stocks.",
+    "PFRDA (Pension Fund Regulatory and Development Authority) was set up in 2003 and given statutory status by the PFRDA Act, 2013, and it regulates the National Pension System (NPS).",
+    "The RBI regulates banks, NBFCs and the money and forex markets, SEBI the securities market, IRDAI insurance and PFRDA pensions."
+   ]
+  }
+ ],
+ "quick_revision": [
+  "First bank nationalisation: 19 July 1969 – 14 banks (deposits above ₹50 crore).",
+  "Second bank nationalisation: 15 April 1980 – 6 banks (deposits above ₹200 crore).",
+  "Imperial Bank of India (1921) became SBI on 1 July 1955.",
+  "RBI: Hilton Young Commission → RBI Act 1934 → set up 1 April 1935 → nationalised 1 January 1949.",
+  "First RBI Governor: Sir Osborne Smith; first Indian Governor: C.D. Deshmukh.",
+  "Monetary Policy Committee: 6 members, Governor has the casting vote.",
+  "One-rupee notes and coins are issued by the Government of India, not the RBI.",
+  "CRR is kept with the RBI as cash; SLR is kept by the bank itself in liquid assets.",
+  "Repo up → loans costlier → money supply falls; OMO purchase → money supply rises.",
+  "NPA: overdue for more than 90 days.",
+  "RRB ownership: Centre 50 : State 15 : Sponsor bank 35.",
+  "Payments banks cannot lend or issue credit cards.",
+  "IFSC is 11 characters; MICR is 9 digits.",
+  "RTGS minimum ₹2 lakh; NEFT works in half-hourly batches.",
+  "NPCI (2008) runs UPI, IMPS, RuPay, NACH and AePS.",
+  "Cheque validity: 3 months; dishonour – Section 138, NI Act 1881.",
+  "NABARD 1982, EXIM Bank 1982, NHB 1988, SIDBI 1990.",
+  "Basel I 1988 (8% capital), Basel II 2004 (three pillars), Basel III 2010 (LCR, NSFR, leverage ratio).",
+  "SEBI statutory in 1992; IRDA Act 1999; PFRDA Act 2013.",
+  "BSE (1875) is Asia's oldest stock exchange; Sensex has 30 stocks."
+ ]
+}
