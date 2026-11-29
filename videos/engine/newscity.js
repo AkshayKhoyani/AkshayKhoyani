@@ -6,9 +6,11 @@ import { mascot } from '/engine/mascot.js';
 import { engagement, isOn } from '/engine/engage.js';
 import { applyTheme, decorate } from '/engine/cityThemes.js';
 import { WORLDS } from '/engine/worlds.js';
+import { realism, finalize, pbr } from '/engine/realism.js';
 const { THREE, PAL } = FJ;
 const V = (x, y, z) => new THREE.Vector3(x, y, z);
-const M = c => new THREE.MeshLambertMaterial({ color: c, flatShading: true });
+let REALM = false; // realistic PBR props when a 3D world is used
+const M = c => REALM ? pbr(c, { r: 0.55, m: 0.1 }) : new THREE.MeshLambertMaterial({ color: c, flatShading: true });
 const COL = { green: PAL.green, red: PAL.red, blue: PAL.blue, gold: PAL.gold, navy: PAL.navy };
 const col = c => COL[c] || c || PAL.gold;
 
@@ -20,6 +22,7 @@ export async function run() {
   const ROADX = 30, GAP = 78, Z0 = 100;
   const stops = spec.stops.map((s, i) => ({ ...s, z: Z0 - i * GAP }));
   const WORLD = spec.world && WORLDS[spec.world]; // optional different 3D place, engine/worlds.js
+  REALM = !!WORLD;
   if (!WORLD) {
     FJ.buildCity(fj, { seed: spec.seed || 11, reserved: stops.flatMap(s => [{ x: ROADX, z: s.z, r: 20 }, { x: ROADX, z: s.z + 34, r: 14 }]) });
     decorate(fj, TH);
@@ -39,7 +42,7 @@ export async function run() {
     const tex = new THREE.CanvasTexture(c); tex.colorSpace = THREE.SRGBColorSpace; tex.anisotropy = 4; return tex;
   }
   const plane = (g, tex, w, h, pos, rotY = 0) => {
-    const m = new THREE.Mesh(new THREE.PlaneGeometry(w, h), new THREE.MeshBasicMaterial({ map: tex, side: THREE.DoubleSide }));
+    const m = new THREE.Mesh(new THREE.PlaneGeometry(w, h), new THREE.MeshBasicMaterial({ map: tex, side: THREE.DoubleSide, toneMapped: false }));
     m.position.copy(pos); m.rotation.y = rotY; g.add(m); return m;
   };
   const platform = (g, y, z, w, d) => {
@@ -51,7 +54,7 @@ export async function run() {
   stripe.position.set(ROADX, 0.35, Z0 - GAP * (stops.length - 1) / 2); scene.add(stripe);
   }
   const WC = { fj, scene, stops, ROADX, Z0, GAP, tex: textTexture, plane };
-  if (WORLD) WORLD.build(WC);
+  if (WORLD) { WORLD.build(WC); realism(fj, WORLD.look || {}); }
 
   // ---------- gates ----------
   stops.forEach(s => {
@@ -166,6 +169,7 @@ export async function run() {
     g.scale.set(1, f, 1); g.position.y = 16 * k; g.rotation.y = 0;
   }));
 
+  if (WORLD) finalize(scene);
   // ---------- camera ----------
   const keys = [{ t: 0, pos: [30, 135, 270], at: [30, 0, -70] }];
   stops.forEach((s, i) => {

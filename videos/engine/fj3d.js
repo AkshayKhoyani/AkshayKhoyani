@@ -57,7 +57,7 @@ export async function boot() {
   };
   fj.render = t => {
     fj.updaters.forEach(u => u(t));
-    renderer.render(scene, camera);
+    if (fj.composer) fj.composer.render(); else renderer.render(scene, camera);
     ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.globalAlpha = 1;
     ctx.drawImage(glCanvas, 0, 0);
     fj.overlays.forEach(o => { ctx.save(); o(t); ctx.restore(); });

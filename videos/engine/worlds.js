@@ -6,8 +6,9 @@
 // Everything is code-drawn low-poly geometry; no images, no logos, no real brands.
 import * as FJ from '/engine/fj3d.js';
 import { points } from '/engine/cityThemes.js';
+import { pbr, TEX } from '/engine/realism.js';
 const { THREE } = FJ;
-const lam = c => new THREE.MeshLambertMaterial({ color: c, flatShading: true });
+const lam = (c, o) => pbr(c, o);
 const basic = c => new THREE.MeshBasicMaterial({ color: c });
 const rng = seed => { let s = seed; return () => (s = (s * 16807) % 2147483647) / 2147483647; };
 
@@ -23,10 +24,10 @@ function env(fj, o) {
 const box = (g, w, h, d, x, y, z, m) => { const b = new THREE.Mesh(new THREE.BoxGeometry(w, h, d), typeof m === 'string' ? lam(m) : m); b.position.set(x, y, z); g.add(b); return b; };
 const cyl = (g, rt, rb, h, x, y, z, m, seg = 10) => { const c = new THREE.Mesh(new THREE.CylinderGeometry(rt, rb, h, seg), typeof m === 'string' ? lam(m) : m); c.position.set(x, y, z); g.add(c); return c; };
 // instanced: items = [{p:[x,y,z], s:number|[sx,sy,sz], r:[rx,ry,rz], c:'#hex'}]
-function inst(g, geom, color, items) {
+function inst(g, geom, color, items, mo) {
   if (!items.length) return null;
   const colored = items.some(i => i.c);
-  const m = new THREE.InstancedMesh(geom, lam(colored ? '#ffffff' : color), items.length), o = new THREE.Object3D();
+  const m = new THREE.InstancedMesh(geom, lam(colored ? '#ffffff' : color, mo), items.length), o = new THREE.Object3D();
   items.forEach((it, i) => {
     o.position.set(...it.p); o.rotation.set(...(it.r || [0, 0, 0]));
     const s = it.s ?? 1; Array.isArray(s) ? o.scale.set(...s) : o.scale.setScalar(s); o.updateMatrix(); m.setMatrixAt(i, o.matrix);
@@ -48,13 +49,15 @@ function gateBoard(c, s, st) {
   c.scene.add(g); return g;
 }
 const range = c => { const zFar = c.Z0 - c.GAP * (c.stops.length + 4), zNear = 460; return { zFar, zNear, len: zNear - zFar, zc: (zNear + zFar) / 2 }; };
-const ground = (g, color, zc, y = 0) => { const m = new THREE.Mesh(new THREE.PlaneGeometry(4000, 4000), lam(color)); m.rotation.x = -Math.PI / 2; m.position.set(0, y, zc); g.add(m); return m; };
+const ground = (g, color, zc, y = 0, map) => { const m = new THREE.Mesh(new THREE.PlaneGeometry(4000, 4000), lam(color, map ? { map, rep: 260, r: 0.95 } : { rep: 200 })); m.rotation.x = -Math.PI / 2; m.position.set(0, y, zc); g.add(m); return m; };
 function trees(g, list, leaf = '#3f8f4f', trunk = '#7a5a3a') {
   inst(g, new THREE.CylinderGeometry(0.4, 0.5, 1, 5), trunk, list.map(([x, z, s, y = 0]) => ({ p: [x, y + 2 * s, z], s: [s, 4 * s, s] })));
-  inst(g, new THREE.IcosahedronGeometry(1, 0), leaf, list.map(([x, z, s, y = 0]) => ({ p: [x, y + 5.5 * s, z], s: 2.6 * s })));
+  const lc = new THREE.Color(leaf), L = [];
+  list.forEach(([x, z, s, y = 0], i) => [[0, 5.6, 0, 2.6], [1.3, 4.6, 0.6, 1.9], [-1.1, 4.8, -0.8, 2.0]].forEach(([dx, dy, dz, r], j) => L.push({ p: [x + dx * s, y + dy * s, z + dz * s], s: r * s, c: '#' + lc.clone().offsetHSL(0, 0, ((i * 7 + j * 3) % 9 - 4) * 0.012).getHexString() })));
+  inst(g, new THREE.IcosahedronGeometry(1, 1), leaf, L, { r: 0.9 });
 }
 function pines(g, list, col = '#2f6b45') {
-  inst(g, new THREE.ConeGeometry(1, 1, 6), col, list.map(([x, z, s, y = 0]) => ({ p: [x, y + 5 * s, z], s: [3 * s, 9 * s, 3 * s] })));
+  inst(g, new THREE.ConeGeometry(1, 1, 9), col, list.map(([x, z, s, y = 0]) => ({ p: [x, y + 5 * s, z], s: [3 * s, 9 * s, 3 * s] })));
   inst(g, new THREE.CylinderGeometry(0.4, 0.5, 1, 5), '#6b4f35', list.map(([x, z, s, y = 0]) => ({ p: [x, y + 0.8 * s, z], s: [s, 2 * s, s] })));
 }
 
@@ -62,16 +65,17 @@ function pines(g, list, col = '#2f6b45') {
 export const WORLDS = {
   // 1. Indian railway: fields, electric poles, passing train, yellow station-name boards
   rail: {
+    look: { sky: { elevation: 28, azimuth: 150, turbidity: 2, rayleigh: 2.6 }, haze: '#b9d3ea', fog: [320, 1200], sunI: 2.4, hemiI: 0.9 },
     name: 'Railway Safar', build(c) {
       const { fj } = c, R = rng(3), g = new THREE.Group(), { zFar, zNear, len, zc } = range(c), X = c.ROADX;
       env(fj, { sky: '#cfe8f7', fog: [240, 820], hemi: [0xffffff, 0x8fa36b, 1.6], sun: [0xfff4e0, 1.6] });
-      ground(g, '#9cc46b', zc);
+      ground(g, '#ffffff', zc, 0, 'grass');
       const fields = []; for (let z = zFar; z < zNear; z += 46) [-1, 1].forEach(k => { for (let i = 0; i < 4; i++) fields.push({ p: [X + k * (40 + i * 56), 0.15, z], s: [50, 0.3, 40], c: ['#e8c547', '#7fb24a', '#a6cf5b', '#d9b44a'][(i + Math.floor(z / 46)) & 3] }); });
       inst(g, new THREE.BoxGeometry(1, 1, 1), '#9cc46b', fields);
       [0, -22].forEach(dx => {
-        box(g, 13, 0.8, len, X + dx, 0.4, zc, '#8b8680');
-        const sl = []; for (let z = zFar; z < zNear; z += 2.4) sl.push({ p: [X + dx, 0.95, z] }); inst(g, new THREE.BoxGeometry(10, 0.35, 1.1), '#6b4a32', sl);
-        [-3.6, 3.6].forEach(k => box(g, 0.5, 0.6, len, X + dx + k, 1.3, zc, '#b8bec7'));
+        box(g, 13, 0.8, len, X + dx, 0.4, zc, lam('#9a958e', { map: 'rock', rep: 30 }));
+        const sl = []; for (let z = zFar; z < zNear; z += 2.4) sl.push({ p: [X + dx, 0.95, z] }); inst(g, new THREE.BoxGeometry(10, 0.35, 1.1), '#8a6a4a', sl, { map: 'wood' });
+        [-3.6, 3.6].forEach(k => box(g, 0.5, 0.6, len, X + dx + k, 1.3, zc, lam('#c9ced6', { m: 0.9, r: 0.28, map: false })));
       });
       const poles = []; for (let z = zFar; z < zNear; z += 32) poles.push({ p: [X + 12, 11, z] }, { p: [X - 34, 11, z] });
       inst(g, new THREE.BoxGeometry(0.8, 22, 0.8), '#6b7280', poles);
@@ -97,6 +101,7 @@ export const WORLDS = {
 
   // 2. Space: glowing star path, planets, asteroids, ring portals
   space: {
+    look: { exposure: 1.0, env: 0.3, bloom: [0.35, 0.4, 0.9], sunI: 2.2 },
     name: 'Space Mission', build(c) {
       const { fj } = c, R = rng(5), g = new THREE.Group(), { zFar, zNear, len, zc } = range(c), X = c.ROADX;
       env(fj, { sky: '#030712', fog: [400, 1400], hemi: [0xc7d2fe, 0x0b1020, 1.2], sun: [0xffffff, 1.4] });
@@ -107,7 +112,7 @@ export const WORLDS = {
       const planets = [[X - 150, 60, -80, 55, '#f97316', true], [X + 190, 120, -320, 75, '#60a5fa', false], [X - 120, 160, -560, 40, '#a78bfa', true], [X + 140, 40, 80, 30, '#34d399', false], [X + 60, 260, -900, 110, '#fbbf24', true]];
       const spin = [];
       planets.forEach(([x, y, z, r, col, ring]) => {
-        const p = new THREE.Mesh(new THREE.IcosahedronGeometry(r, 2), lam(col)); p.position.set(x, y, z); g.add(p); spin.push(p);
+        const pt = canvasTex(512, 256, (x, w, h) => { const c0 = new THREE.Color(col); for (let y = 0; y < h; y += 2) { const k = 0.75 + 0.25 * Math.sin(y * 0.09 + Math.sin(y * 0.021) * 4) + (Math.random() - 0.5) * 0.06; x.fillStyle = '#' + c0.clone().multiplyScalar(k).getHexString(); x.fillRect(0, y, w, 2); } }); const p = new THREE.Mesh(new THREE.SphereGeometry(r, 48, 32), lam('#ffffff', { map: pt, r: 0.9 })); p.position.set(x, y, z); g.add(p); spin.push(p);
         if (ring) { const rg = new THREE.Mesh(new THREE.TorusGeometry(r * 1.6, r * 0.08, 4, 48), basic('#fde68a')); rg.position.copy(p.position); rg.rotation.x = 1.25; g.add(rg); }
       });
       const ast = new THREE.Group(); const al = []; for (let i = 0; i < 140; i++) { const k = R() < 0.5 ? -1 : 1; al.push({ p: [X + k * (25 + R() * 160), 5 + R() * 90, zFar + R() * len], s: 1 + R() * 5, r: [R() * 3, R() * 3, 0], c: R() < 0.5 ? '#78716c' : '#57534e' }); }
@@ -125,11 +130,12 @@ export const WORLDS = {
 
   // 3. Ocean: animated waves, buoys, islands with palms, lighthouse gates, sailboat
   ocean: {
+    look: { sky: { elevation: 22, azimuth: 170, turbidity: 2, rayleigh: 2.6 }, haze: '#b9d3ea', fog: [320, 1200], sunI: 2.4, hemiI: 0.8, env: 0.8 },
     name: 'Samundar Safar', build(c) {
       const { fj } = c, R = rng(7), g = new THREE.Group(), { zFar, zNear, len, zc } = range(c), X = c.ROADX;
       env(fj, { sky: '#9fd8f0', fog: [260, 900], hemi: [0xffffff, 0x2a6f9a, 1.5], sun: [0xfff2d0, 1.7] });
       const geo = new THREE.PlaneGeometry(1600, len + 600, 80, 90); geo.rotateX(-Math.PI / 2); geo.translate(X, 0, zc);
-      const sea = new THREE.Mesh(geo, lam('#1d8fd1')); g.add(sea);
+      const sea = new THREE.Mesh(geo, lam('#0c5a8f', { r: 0.1, m: 0.3, map: false })); g.add(sea);
       const pos = geo.attributes.position, base = Float32Array.from(pos.array);
       fj.updaters.push(t => { for (let i = 0; i < pos.count; i++) { const x = base[i * 3], z = base[i * 3 + 2]; pos.array[i * 3 + 1] = Math.sin(x * 0.045 + t * 1.6) * 1.1 + Math.cos(z * 0.035 + t * 1.2) * 1.1; } pos.needsUpdate = true; geo.computeVertexNormals(); });
       const buoys = []; for (let z = zFar; z < zNear; z += 26) [-1, 1].forEach(k => buoys.push({ x: X + k * 16, z }));
@@ -137,7 +143,7 @@ export const WORLDS = {
       fj.updaters.push(t => { bg.position.y = Math.sin(t * 2) * 0.5; });
       for (let i = 0; i < 12; i++) {
         const k = i % 2 ? -1 : 1, x = X + k * (70 + R() * 160), z = zFar + R() * len, r = 14 + R() * 18;
-        cyl(g, r * 0.7, r, 4, x, 1, z, '#f1d9a6', 9);
+        cyl(g, r * 0.7, r, 4, x, 1, z, lam('#ffffff', { map: 'sand', rep: 3 }), 16);
         const palms = []; for (let j = 0; j < 4; j++) palms.push([x + (R() - 0.5) * r, z + (R() - 0.5) * r, 1.3, 2]); trees(g, palms, '#2f9e55', '#8a6a45');
       }
       const boat = new THREE.Group(); box(boat, 6, 2.5, 16, 0, 1.5, 0, '#ffffff'); const sail = new THREE.Mesh(new THREE.ConeGeometry(6, 16, 3), lam('#fef3c7')); sail.position.y = 11; sail.scale.z = 0.15; boat.add(sail);
@@ -150,6 +156,7 @@ export const WORLDS = {
 
   // 4. Mountain road: terrain, pines, snow peaks, milestone gates
   mountain: {
+    look: { sky: { elevation: 38, azimuth: 140, turbidity: 2, rayleigh: 2.6 }, haze: '#b9d3ea', fog: [300, 1100], sunI: 2.5, hemiI: 0.8 },
     name: 'Pahadi Raasta', build(c) {
       const { fj } = c, R = rng(9), g = new THREE.Group(), { zFar, zNear, len, zc } = range(c), X = c.ROADX;
       env(fj, { sky: '#cde3f0', fog: [260, 900], hemi: [0xffffff, 0x6b8f6b, 1.5], sun: [0xfff8e8, 1.6] });
@@ -158,24 +165,25 @@ export const WORLDS = {
       const pos = geo.attributes.position, cols = [];
       for (let i = 0; i < pos.count; i++) { const y = h(pos.getX(i), pos.getZ(i)); pos.setY(i, y); const cc = new THREE.Color(y > 95 ? '#ffffff' : y > 60 ? '#8d8a80' : y > 4 ? '#5f9a52' : '#7aa860'); cols.push(cc.r, cc.g, cc.b); }
       geo.setAttribute('color', new THREE.Float32BufferAttribute(cols, 3)); geo.computeVertexNormals();
-      g.add(new THREE.Mesh(geo, new THREE.MeshLambertMaterial({ vertexColors: true, flatShading: true })));
-      box(g, 16, 0.4, len, X, 0.2, zc, '#3f444d');
+      g.add(new THREE.Mesh(geo, new THREE.MeshStandardMaterial({ vertexColors: true, roughness: 0.95, map: TEX.rock(40) })));
+      box(g, 16, 0.4, len, X, 0.2, zc, lam('#ffffff', { map: 'asphalt', rep: 20 }));
       const dash = []; for (let z = zFar; z < zNear; z += 9) dash.push({ p: [X, 0.5, z] }); inst(g, new THREE.BoxGeometry(0.5, 0.1, 4), '#facc15', dash);
       const rail = []; for (let z = zFar; z < zNear; z += 4) [-1, 1].forEach(k => rail.push({ p: [X + k * 9, 1, z], c: (Math.round(z / 4) & 1) ? '#ffffff' : '#111827' })); inst(g, new THREE.BoxGeometry(0.6, 2, 0.6), '#ffffff', rail);
       const pl = []; for (let i = 0; i < 380; i++) { const x = X + (R() < 0.5 ? -1 : 1) * (28 + R() * 300), z = zFar + R() * len, y = h(x, z); if (y < 70) pl.push([x, z, 1 + R() * 1.2, y]); } pines(g, pl);
       c.scene.add(g);
     },
     gate: (c, s) => gateBoard(c, s, { bg: '#f8fafc', border: '#facc15', main: '#111827', sub: '#b45309', beamColor: '#f8fafc',
-      pillar: (g, x, z) => { box(g, 4, 34, 3, x, 17, z, '#f8fafc'); const cap = new THREE.Mesh(new THREE.CylinderGeometry(2, 2, 3, 12, 1, false, 0, Math.PI), lam('#facc15')); cap.rotation.z = Math.PI / 2; cap.rotation.y = Math.PI / 2; cap.position.set(x, 34, z); g.add(cap); } }),
+      pillar: (g, x, z) => { box(g, 4, 34, 3, x, 17, z, lam('#f1f1ee', { map: 'concrete' })); const cap = new THREE.Mesh(new THREE.CylinderGeometry(2, 2, 3, 12, 1, false, 0, Math.PI), lam('#facc15')); cap.rotation.z = Math.PI / 2; cap.rotation.y = Math.PI / 2; cap.position.set(x, 34, z); g.add(cap); } }),
   },
 
   // 5. Trading floor (indoor): ticker walls, desks with glowing monitors, LED gate boards
   floor: {
+    look: { exposure: 0.95, env: 0.6, bloom: [0.22, 0.4, 0.93], sunI: 1.4 },
     name: 'Trading Floor', build(c) {
       const { fj } = c, R = rng(11), g = new THREE.Group(), { zFar, zNear, len, zc } = range(c), X = c.ROADX;
       env(fj, { sky: '#0b1222', fog: [200, 700], hemi: [0xdbeafe, 0x0b1222, 1.3], sun: [0xffffff, 1.0] });
       const tl = []; for (let z = zFar; z < zNear; z += 10) for (let x = X - 70; x <= X + 70; x += 10) tl.push({ p: [x, 0, z], c: ((x + z) / 10 & 1) ? '#1f2937' : '#273449' });
-      inst(g, new THREE.BoxGeometry(10, 0.4, 10), '#1f2937', tl);
+      inst(g, new THREE.BoxGeometry(10, 0.4, 10), '#1f2937', tl, { r: 0.22, m: 0.35, map: false });
       const words = ['NIFTY ▲', 'SENSEX ▼', 'BANK ▲', 'IT ▼', 'AUTO ▲', 'FMCG ▲', 'METAL ▼', 'PHARMA ▲', 'ENERGY ▼', 'REALTY ▲'];
       const tick = canvasTex(2048, 128, (x, w, h) => { x.fillStyle = '#020617'; x.fillRect(0, 0, w, h); x.font = '900 70px Inter'; let px = 20; words.forEach(s => { x.fillStyle = s.includes('▲') ? '#22c55e' : '#ef4444'; x.fillText(s, px, 92); px += x.measureText(s).width + 70; }); });
       tick.wrapS = THREE.RepeatWrapping;
@@ -189,7 +197,7 @@ export const WORLDS = {
       });
       tick.repeat.x = len / 160; fj.updaters.push(t => { tick.offset.x = t * 0.15; });
       const desks = [], mons = []; for (let z = zFar; z < zNear; z += 14) [-1, 1].forEach(k => [24, 42, 60].forEach(d => { desks.push({ p: [X + k * d, 3, z] }); mons.push({ p: [X + k * d - 3, 7.5, z], c: R() < 0.5 ? '#22c55e' : '#38bdf8' }, { p: [X + k * d + 3, 7.5, z], c: R() < 0.5 ? '#ef4444' : '#38bdf8' }); }));
-      inst(g, new THREE.BoxGeometry(14, 6, 6), '#334155', desks);
+      inst(g, new THREE.BoxGeometry(14, 6, 6), '#475569', desks, { r: 0.4, m: 0.5 });
       const mm = inst(g, new THREE.BoxGeometry(5, 3.5, 0.4), '#38bdf8', mons); mm.material = new THREE.MeshBasicMaterial({ color: '#ffffff' });
       const lights = []; for (let z = zFar; z < zNear; z += 30) [-30, 0, 30].forEach(dx => lights.push({ p: [X + dx, 72, z] })); const lm = inst(g, new THREE.BoxGeometry(18, 0.6, 2), '#ffffff', lights); lm.material = basic('#e0f2fe');
       c.scene.add(g);
@@ -200,11 +208,12 @@ export const WORLDS = {
 
   // 6. Race track: kerbs, grandstands with crowd, start gantry with lights, zooming cars
   race: {
+    look: { sky: { elevation: 50, azimuth: 200, turbidity: 2, rayleigh: 2.6 }, haze: '#b9d3ea', fog: [320, 1200], sunI: 2.6, hemiI: 0.8 },
     name: 'Race Track', build(c) {
       const { fj } = c, R = rng(13), g = new THREE.Group(), { zFar, zNear, len, zc } = range(c), X = c.ROADX;
       env(fj, { sky: '#bae6fd', fog: [260, 900], hemi: [0xffffff, 0x5b8f4f, 1.6], sun: [0xffffff, 1.6] });
-      ground(g, '#5fa34f', zc);
-      box(g, 34, 0.4, len, X, 0.2, zc, '#2f3540');
+      ground(g, '#ffffff', zc, 0, 'grass');
+      box(g, 34, 0.4, len, X, 0.2, zc, lam('#ffffff', { map: 'asphalt', rep: 30 }));
       const kb = []; for (let z = zFar; z < zNear; z += 4) [-1, 1].forEach(k => kb.push({ p: [X + k * 18.5, 0.45, z], c: (Math.round(z / 4) & 1) ? '#ef4444' : '#ffffff' })); inst(g, new THREE.BoxGeometry(3, 0.5, 4), '#ef4444', kb);
       const dash = []; for (let z = zFar; z < zNear; z += 10) dash.push({ p: [X, 0.45, z] }); inst(g, new THREE.BoxGeometry(0.6, 0.1, 5), '#ffffff', dash);
       const crowd = [];
@@ -230,17 +239,18 @@ export const WORLDS = {
 
   // 7. Airport: runway lights, parked planes, control tower, departure-board gates, plane taking off
   airport: {
+    look: { sky: { elevation: 42, azimuth: 120, turbidity: 2, rayleigh: 2.6 }, haze: '#b9d3ea', fog: [320, 1200], sunI: 2.5, hemiI: 0.85, env: 0.8 },
     name: 'Airport Runway', build(c) {
       const { fj } = c, R = rng(15), g = new THREE.Group(), { zFar, zNear, len, zc } = range(c), X = c.ROADX;
       env(fj, { sky: '#dbeafe', fog: [260, 900], hemi: [0xffffff, 0x7a9a6a, 1.6], sun: [0xffffff, 1.6] });
-      ground(g, '#8fb26f', zc);
-      box(g, 44, 0.3, len, X, 0.15, zc, '#4b5563');
+      ground(g, '#e8f0d8', zc, 0, 'grass');
+      box(g, 44, 0.3, len, X, 0.15, zc, lam('#d4d4d4', { map: 'concrete', rep: 40 }));
       const ds = []; for (let z = zFar; z < zNear; z += 16) ds.push({ p: [X, 0.35, z] }); inst(g, new THREE.BoxGeometry(1, 0.1, 9), '#ffffff', ds);
       g.add(points(Math.floor(len / 8) * 2, i => [X + (i & 1 ? 23 : -23), 1, zFar + Math.floor(i / 2) * 8], 0xfde047, 3.5, 1));
       box(g, 30, 0.25, len, X + 60, 0.12, zc, '#6b7280');
       const plane = (col) => { const p = new THREE.Group(); const f = cyl(p, 2.2, 2.2, 26, 0, 3, 0, '#f8fafc', 12); f.rotation.x = Math.PI / 2; const nose = new THREE.Mesh(new THREE.SphereGeometry(2.2, 12, 8), lam('#f8fafc')); nose.position.set(0, 3, -13); p.add(nose); box(p, 28, 0.6, 5, 0, 2.6, 1, '#e5e7eb'); box(p, 0.6, 6, 4, 0, 7, 11, col); box(p, 10, 0.5, 3, 0, 4, 11.5, '#e5e7eb'); box(p, 4.6, 0.8, 26, 0, 3.6, 0, col); g.add(p); return p; };
       for (let i = 0; i < 6; i++) { const p = plane(['#ef4444', '#2563eb', '#f97316', '#16a34a'][i % 4]); p.position.set(X + 85 + (i % 2) * 12, 0, zFar + 80 + i * (len / 6)); p.rotation.y = Math.PI / 2; }
-      for (let z = zFar + 40; z < zNear; z += 160) { box(g, 20, 18, 120, X - 85, 9, z, '#cbd5e1'); box(g, 20.4, 6, 120.4, X - 85, 12, z, basic('#7dd3fc')); }
+      for (let z = zFar + 40; z < zNear; z += 160) { box(g, 20, 18, 120, X - 85, 9, z, '#cbd5e1'); box(g, 20.4, 6, 120.4, X - 85, 12, z, lam('#7dd3fc', { glass: true })); }
       cyl(g, 3, 4, 50, X - 60, 25, -150, '#e5e7eb'); cyl(g, 8, 6, 8, X - 60, 54, -150, basic('#7dd3fc')); cyl(g, 9, 9, 2, X - 60, 59, -150, '#475569');
       const fly = plane('#7c3aed'); fly.position.x = X; fj.updaters.push(t => { const u = (t * 0.08) % 1; fly.position.z = 380 - u * (len + 300); fly.position.y = Math.max(0, (u - 0.35) * 260); fly.rotation.x = u > 0.35 ? 0.18 : 0; });
       c.scene.add(g);
@@ -251,31 +261,33 @@ export const WORLDS = {
 
   // 8. Indian bazaar street: colourful shops, awnings, bunting, marigold toran gates
   bazaar: {
+    look: { sky: { elevation: 16, azimuth: 250, turbidity: 2, rayleigh: 2.6 }, haze: '#f0dcb8', fog: [260, 1000], sunColor: '#ffd8a0', sunI: 2.6, hemiI: 0.9 },
     name: 'Bazaar Gali', build(c) {
       const { fj } = c, R = rng(17), g = new THREE.Group(), { zFar, zNear, len, zc } = range(c), X = c.ROADX;
       env(fj, { sky: '#fde7b0', fog: [220, 800], hemi: [0xfff3d6, 0xa77b4f, 1.6], sun: [0xffe1a8, 1.6] });
-      ground(g, '#d8c3a0', zc);
+      ground(g, '#ffffff', zc, 0, 'tiles');
       const pv = []; for (let z = zFar; z < zNear; z += 6) for (let x = X - 18; x <= X + 18; x += 6) pv.push({ p: [x, 0.1, z], c: ((x + z) / 6 & 1) ? '#c8b08a' : '#bfa47c' }); inst(g, new THREE.BoxGeometry(5.8, 0.2, 5.8), '#c8b08a', pv);
       const shopC = ['#f97316', '#0ea5e9', '#e11d48', '#16a34a', '#facc15', '#a855f7', '#14b8a6', '#f43f5e'];
       const fac = [], aw = [], sg = [];
       for (let z = zFar; z < zNear; z += 16) [-1, 1].forEach(k => { const h = 18 + R() * 22, col = shopC[Math.floor(R() * 8)]; fac.push({ p: [X + k * 30, h / 2, z], s: [16, h, 15], c: col }); aw.push({ p: [X + k * 22.5, 9, z], s: [6, 0.6, 14], r: [0, 0, k * 0.35], c: shopC[Math.floor(R() * 8)] }); sg.push({ p: [X + k * 22.2, 14, z], s: [0.4, 3, 12], c: '#fef3c7' }); });
-      inst(g, new THREE.BoxGeometry(1, 1, 1), '#f97316', fac); inst(g, new THREE.BoxGeometry(1, 1, 1), '#e11d48', aw); inst(g, new THREE.BoxGeometry(1, 1, 1), '#fef3c7', sg);
+      inst(g, new THREE.BoxGeometry(1, 1, 1), '#f97316', fac, { map: 'facade' }); inst(g, new THREE.BoxGeometry(1, 1, 1), '#e11d48', aw); inst(g, new THREE.BoxGeometry(1, 1, 1), '#fef3c7', sg);
       const flags = []; const gz = c.stops.map(st => st.z + 36); for (let z = zFar; z < zNear; z += 22) { if (gz.some(q => Math.abs(q - z) < 30)) continue; for (let x = X - 21; x <= X + 21; x += 2.2) flags.push({ p: [x, 52 - Math.abs(x - X) * 0.12, z], r: [Math.PI, 0, 0], s: [1, 1.6, 0.2], c: shopC[Math.floor(R() * 8)] }); }
       inst(g, new THREE.ConeGeometry(0.9, 1.6, 3), '#f97316', flags);
       const carts = []; for (let i = 0; i < 26; i++) { const k = R() < 0.5 ? -1 : 1; carts.push({ p: [X + k * 15, 2.5, zFar + R() * len], c: shopC[Math.floor(R() * 8)] }); } inst(g, new THREE.BoxGeometry(5, 3, 7), '#f97316', carts);
       c.scene.add(g);
     },
     gate: (c, s) => gateBoard(c, s, { bg: '#7c2d12', border: '#fbbf24', beamColor: '#b45309',
-      pillar: (g, x, z) => { box(g, 2.6, 40, 2.6, x, 20, z, '#b45309'); for (let i = 0; i < 12; i++) { const m = new THREE.Mesh(new THREE.SphereGeometry(0.9, 8, 6), lam(i % 2 ? '#f97316' : '#facc15')); m.position.set(x, 4 + i * 3, z + 1.6); g.add(m); } },
+      pillar: (g, x, z) => { box(g, 2.6, 40, 2.6, x, 20, z, lam('#c08a5a', { map: 'wood', rep: 2 })); for (let i = 0; i < 12; i++) { const m = new THREE.Mesh(new THREE.SphereGeometry(0.9, 8, 6), lam(i % 2 ? '#f97316' : '#facc15')); m.position.set(x, 4 + i * 3, z + 1.6); g.add(m); } },
       extra: (g, x, z) => { for (let i = 0; i < 13; i++) { const m = new THREE.Mesh(new THREE.SphereGeometry(0.8, 8, 6), lam(i % 2 ? '#f97316' : '#facc15')); m.position.set(x - 12 + i * 2, 36.2 - Math.sin(i / 12 * Math.PI) * 2.5, z + 1.6); g.add(m); } } }),
   },
 
   // 9. Underwater: sand, corals, swaying seaweed, rising bubbles, fish schools, ruin-arch gates
   underwater: {
+    look: { haze: '#0b4a72', fog: [90, 460], exposure: 0.9, env: 0.35, bloom: [0.15, 0.4, 0.95], sunI: 1.3, hemiI: 1.0 },
     name: 'Samundar ke Neeche', build(c) {
       const { fj } = c, R = rng(19), g = new THREE.Group(), { zFar, zNear, len, zc } = range(c), X = c.ROADX;
       env(fj, { sky: '#0a4f7a', fog: [90, 460], hemi: [0x9ee7ff, 0x0b3550, 1.5], sun: [0xbff3ff, 1.2] });
-      ground(g, '#d9c48e', zc);
+      ground(g, '#b7a57c', zc, 0, 'sand');
       const cor = []; for (let i = 0; i < 260; i++) { const k = R() < 0.5 ? -1 : 1; cor.push({ p: [X + k * (16 + R() * 160), 2, zFar + R() * len], s: [1.5 + R() * 3, 2 + R() * 6, 1.5 + R() * 3], c: ['#f472b6', '#fb923c', '#a78bfa', '#facc15', '#f87171'][Math.floor(R() * 5)] }); }
       inst(g, new THREE.IcosahedronGeometry(1, 0), '#f472b6', cor);
       const weed = new THREE.Group(); const wl = []; for (let i = 0; i < 220; i++) { const k = R() < 0.5 ? -1 : 1; wl.push({ p: [X + k * (14 + R() * 120), 7, zFar + R() * len], s: [0.6, 14 + R() * 8, 0.6] }); } inst(weed, new THREE.BoxGeometry(1, 1, 1), '#16a34a', wl); g.add(weed);
@@ -284,7 +296,7 @@ export const WORLDS = {
       fj.updaters.push(t => { bub.position.y = (t * 9) % 40; });
       const fish = []; for (let s = 0; s < 6; s++) { const sg = new THREE.Group(); const fl = []; for (let i = 0; i < 18; i++) fl.push({ p: [(R() - 0.5) * 16, (R() - 0.5) * 8, (R() - 0.5) * 16], r: [0, 0, -Math.PI / 2], s: [1, 2.4, 1], c: s % 2 ? '#fbbf24' : '#38bdf8' }); inst(sg, new THREE.ConeGeometry(0.8, 1, 4), '#fbbf24', fl); g.add(sg); fish.push([sg, s]); }
       fj.updaters.push(t => fish.forEach(([sg, s]) => { const a = t * 0.4 + s; sg.position.set(X + Math.cos(a) * (40 + s * 10), 20 + s * 6, fj.camera.position.z - 120 - s * 40 + Math.sin(a) * 30); sg.rotation.y = -a; }));
-      const rays = canvasTex(64, 256, (x, w, h) => { const gr = x.createLinearGradient(0, 0, 0, h); gr.addColorStop(0, 'rgba(255,255,255,0.35)'); gr.addColorStop(1, 'rgba(255,255,255,0)'); x.fillStyle = gr; x.fillRect(0, 0, w, h); });
+      const rays = canvasTex(64, 256, (x, w, h) => { const gr = x.createLinearGradient(0, 0, 0, h); gr.addColorStop(0, 'rgba(200,240,255,0.14)'); gr.addColorStop(1, 'rgba(255,255,255,0)'); x.fillStyle = gr; x.fillRect(0, 0, w, h); });
       for (let i = 0; i < 30; i++) { const m = new THREE.Mesh(new THREE.PlaneGeometry(10, 120), new THREE.MeshBasicMaterial({ map: rays, transparent: true, depthWrite: false, side: THREE.DoubleSide })); m.position.set(X + (R() - 0.5) * 200, 60, zFar + R() * len); m.rotation.z = 0.25; g.add(m); }
       c.scene.add(g);
     },
@@ -294,13 +306,14 @@ export const WORLDS = {
 
   // 10. Saanp-Seedhi board game: giant tiles, ladders, snakes, rolling dice
   board: {
+    look: { sky: { elevation: 55, azimuth: 180, turbidity: 2, rayleigh: 2.6 }, haze: '#f3ead2', fog: [320, 1200], sunI: 2.3, hemiI: 1.0, env: 0.8 },
     name: 'Saanp Seedhi', build(c) {
       const { fj } = c, R = rng(21), g = new THREE.Group(), { zFar, zNear, len, zc } = range(c), X = c.ROADX;
       env(fj, { sky: '#fef3c7', fog: [260, 900], hemi: [0xffffff, 0xd4a373, 1.7], sun: [0xffffff, 1.4] });
       ground(g, '#a16207', zc, -1);
       const T = 14, cols = ['#ef4444', '#facc15', '#22c55e', '#3b82f6', '#ffffff'], tl = [];
       for (let z = zFar; z < zNear; z += T) for (let x = X - 140; x <= X + 140; x += T) tl.push({ p: [x, 0, z], c: cols[(Math.round(x / T) * 3 + Math.round(z / T)) % 5 + (0)] || '#ffffff' });
-      inst(g, new THREE.BoxGeometry(T - 0.6, 1, T - 0.6), '#ffffff', tl.map(t => ({ ...t, c: cols[Math.abs(Math.round(t.p[0] / T) * 3 + Math.round(t.p[2] / T)) % 5] })));
+      inst(g, new THREE.BoxGeometry(T - 0.6, 1, T - 0.6), '#ffffff', tl.map(t => ({ ...t, c: cols[Math.abs(Math.round(t.p[0] / T) * 3 + Math.round(t.p[2] / T)) % 5] })), { r: 0.3, m: 0.05, map: false });
       for (let i = 0; i < 9; i++) {
         const k = i % 2 ? -1 : 1, x = X + k * (34 + R() * 70), z = zFar + 60 + i * (len - 120) / 9, L2 = 40 + R() * 30, lg = new THREE.Group();
         [-2.5, 2.5].forEach(d => box(lg, 1, L2, 1, d, L2 / 2, 0, '#92400e')); for (let r = 3; r < L2; r += 4) box(lg, 5, 0.7, 0.7, 0, r, 0, '#b45309');
@@ -319,36 +332,38 @@ export const WORLDS = {
       c.scene.add(g);
     },
     gate: (c, s) => gateBoard(c, s, { bg: '#7c2d12', border: '#fde047', beamColor: '#92400e',
-      pillar: (g, x, z) => { box(g, 3, 40, 3, x, 20, z, '#b45309'); const top = new THREE.Mesh(new THREE.SphereGeometry(2.6, 10, 8), lam('#ef4444')); top.position.set(x, 46, z); g.add(top); } }),
+      pillar: (g, x, z) => { box(g, 3, 40, 3, x, 20, z, lam('#c08a5a', { map: 'wood', rep: 2 })); const top = new THREE.Mesh(new THREE.SphereGeometry(2.6, 10, 8), lam('#ef4444')); top.position.set(x, 46, z); g.add(top); } }),
   },
 
   // 11. Jungle trail: dense trees, river, rocks, fireflies, wooden arch gates
   jungle: {
+    look: { sky: { elevation: 32, azimuth: 160, turbidity: 2, rayleigh: 2.6 }, haze: '#bcd6c0', fog: [160, 720], sunColor: '#fff0c8', sunI: 2.4, hemiI: 0.9 },
     name: 'Jungle Safari', build(c) {
       const { fj } = c, R = rng(23), g = new THREE.Group(), { zFar, zNear, len, zc } = range(c), X = c.ROADX;
       env(fj, { sky: '#9fd3ae', fog: [140, 620], hemi: [0xe8ffe8, 0x2f4f2f, 1.4], sun: [0xfff3c4, 1.4] });
-      ground(g, '#2f6b3a', zc);
-      box(g, 18, 0.3, len, X, 0.15, zc, '#8b6b45');
-      box(g, 26, 0.35, len, X - 48, 0.2, zc, '#2b8fc9');
+      ground(g, '#b8d0a8', zc, 0, 'grass');
+      box(g, 18, 0.3, len, X, 0.15, zc, lam('#ffffff', { map: 'dirt', rep: 25 }));
+      box(g, 26, 0.35, len, X - 48, 0.2, zc, lam('#1f6f8f', { r: 0.08, m: 0.4, map: false }));
       const tl = []; for (let i = 0; i < 520; i++) { const k = R() < 0.5 ? -1 : 1; const d = 16 + R() * 220; if (k < 0 && d > 34 && d < 62) continue; tl.push([X + k * d, zFar + R() * len, 1.4 + R() * 1.8]); }
       trees(g, tl.slice(0, 300), '#2f8f46', '#5b3a1e'); pines(g, tl.slice(300), '#1f6b3a');
       const bush = []; for (let i = 0; i < 300; i++) { const k = R() < 0.5 ? -1 : 1; bush.push({ p: [X + k * (11 + R() * 40), 1, zFar + R() * len], s: 1.5 + R() * 2.5, c: R() < 0.5 ? '#3f9a4f' : '#4caf50' }); } inst(g, new THREE.IcosahedronGeometry(1, 0), '#3f9a4f', bush);
-      const rock = []; for (let i = 0; i < 80; i++) rock.push({ p: [X + (R() < 0.5 ? -1 : 1) * (12 + R() * 60), 1, zFar + R() * len], s: 1 + R() * 3, c: '#7c7c74' }); inst(g, new THREE.DodecahedronGeometry(1, 0), '#7c7c74', rock);
+      const rock = []; for (let i = 0; i < 80; i++) rock.push({ p: [X + (R() < 0.5 ? -1 : 1) * (12 + R() * 60), 1, zFar + R() * len], s: 1 + R() * 3, c: '#7c7c74' }); inst(g, new THREE.DodecahedronGeometry(1, 0), '#9a968c', rock, { map: 'rock' });
       const ff = points(600, () => [X + (R() - 0.5) * 120, 3 + R() * 30, zFar + R() * len], 0xfef08a, 2.6, 1); g.add(ff);
       fj.updaters.push(t => { ff.material.opacity = 0.55 + 0.45 * Math.sin(t * 5); ff.position.y = Math.sin(t) * 1.5; });
       c.scene.add(g);
     },
     gate: (c, s) => gateBoard(c, s, { bg: '#5b3a1e', border: '#a3e635', beamColor: '#6b4423', px: 14.5,
-      pillar: (g, x, z) => { cyl(g, 1.8, 2.2, 44, x, 22, z, '#6b4423', 8); for (let i = 0; i < 5; i++) { const v = new THREE.Mesh(new THREE.IcosahedronGeometry(1.6, 0), lam('#4caf50')); v.position.set(x + (i % 2 ? 1 : -1), 8 + i * 7, z + 1.5); g.add(v); } } }),
+      pillar: (g, x, z) => { cyl(g, 1.8, 2.2, 44, x, 22, z, lam('#ffffff', { map: 'wood', rep: 2 }), 12); for (let i = 0; i < 5; i++) { const v = new THREE.Mesh(new THREE.IcosahedronGeometry(1.6, 0), lam('#4caf50')); v.position.set(x + (i % 2 ? 1 : -1), 8 + i * 7, z + 1.5); g.add(v); } } }),
   },
 
   // 12. Neon hyper-tunnel: glowing ring arches, speed lines, pulse floor, holo gates
   tunnel: {
+    look: { exposure: 0.95, env: 0.4, bloom: [0.45, 0.4, 0.85], sunI: 1.0 },
     name: 'Neon Tunnel', build(c) {
       const { fj } = c, R = rng(25), g = new THREE.Group(), { zFar, zNear, len, zc } = range(c), X = c.ROADX;
       env(fj, { sky: '#020617', fog: [160, 620], hemi: [0xa5b4fc, 0x020617, 1.1], sun: [0xc4b5fd, 0.9] });
       ground(g, '#0b1026', zc);
-      box(g, 40, 0.3, len, X, 0.15, zc, '#111a3a');
+      box(g, 40, 0.3, len, X, 0.15, zc, lam('#111a3a', { r: 0.15, m: 0.7, map: false }));
       const rings = [], cols = ['#22d3ee', '#a855f7', '#f472b6', '#22c55e'];
       for (let z = zFar; z < zNear; z += 14) { const r = new THREE.Mesh(new THREE.TorusGeometry(46, 0.9, 6, 40, Math.PI), basic(cols[Math.abs(Math.round(z / 14)) % 4])); r.position.set(X, 0, z); g.add(r); rings.push(r); }
       fj.updaters.push(t => rings.forEach((r, i) => { const v = 0.5 + 0.5 * Math.sin(t * 4 - i * 0.5); r.scale.setScalar(1 + v * 0.03); }));

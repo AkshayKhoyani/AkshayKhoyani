@@ -17,4 +17,5 @@ Sirf jagah alag. Reel ke spec.json mein `"world": "<key>"` likho (na likho to or
 | 11 | jungle | Jungle safari (ghane ped, nadi, jugnu) | Lakdi ka arch | Small/midcap, "bull vs bear" |
 | 12 | tunnel | Neon tunnel (rangeen rings, speed lines) | Neon board | Tech/AI, fast rapid-fire reels |
 
-Preview: worlds_hook.png (pehla frame), worlds_gate.png (gate ke paas).
+Preview (realistic, 29 Nov): real_hook.png, real_gate.png. Purane low-poly: worlds_hook.png, worlds_gate.png.
+Realistic layer: `videos/engine/realism.js` (physical sky, PBR texture, sun shadows, reflections, ACES, halka bloom). World chuno to apne aap lagta hai.
