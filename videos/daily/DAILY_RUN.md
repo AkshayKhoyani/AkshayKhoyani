@@ -10,9 +10,9 @@ User ka order (27 Nov 2026). Repo `AkshayKhoyani/AkshayKhoyani`, branch `claude/
 | N, subah, dopahar | BAND | | user baad mein batayega |
 
 > **Slot W trigger ka prompt** "Sun 8:30" likhta hai, par ab wo Friday 7:30 PM par chalta hai; is file ka format sahi hai.
-> **Slot A trigger ka prompt purana hai** (5:30 PM, "30-45 sec, aaj ka close"). Wo ab is file ke 29 Nov wale combo format se override hota hai: 60–90 sec, PART 1 + PART 2. Agar prompt aur ye file alag kahein, to ye file sahi hai.
+> **Slot A trigger ka prompt purana hai** (5:30 PM, "30-45 sec, aaj ka close"). Wo ab is file ke 29 Nov wale combo format se override hota hai: 60–90 sec, PART 1 + PART 2 (brokerage) + PART 3 (kal ka plan), 75–100 sec. Agar prompt aur ye file alag kahein, to ye file sahi hai.
 
-### A combo reel ka format (60–90 sec, lambi chalegi; videos/daily/FORMATS_TV.md dekho)
+### A combo reel ka format (75–100 sec, lambi chalegi; videos/daily/FORMATS_TV.md dekho)
 #### HOOK (0–2 sec), sabse zaroori (A combo aur W dono)
 Niyam: pehle frame se hi bada text + awaaz, koi logo/intro nahi. Bola hua hook max ~8 shabd. Usme ek **asli number ya date** + ek **khula sawaal (open loop)** ho, jiska jawab reel ke end mein mile. Screen ka bada text = hook ke 3–5 shabd.
 Din ke hisaab se hook chuno:
@@ -22,12 +22,15 @@ Din ke hisaab se hook chuno:
 4. **W weekly:** number + dhamake count, jaisa viral reel: "Agle hafte market mein 4 bade dhamake! Pehla 7 December ko hi."
 Open loop zinda rakho: "aakhri wali khabar sabse badi hai", "teesra point miss mat karna". Har chapter card par chhota counter ("2/5").
 Mana: jhootha darr ya lalach ("crash aane wala hai", "paisa double"), bina source ka number, prediction. Shock sirf sach number se.
-Chapter cards screen par ("PART 1: AAJ KA HISAAB" / "PART 2: KAL KA PLAN") taaki viewer ko pata rahe aage kya aa raha hai.
+Chapter cards screen par ("PART 1: AAJ KA HISAAB" / "PART 2: BROKERAGE KI RAAY" / "PART 3: KAL KA PLAN") taaki viewer ko pata rahe aage kya aa raha hai.
 - PART 1 (aaj ka hisaab, us din ka close): Sensex/Nifty close + %, Bank Nifty/midcap, sabse upar/neeche sector, 2–3 top gainers/losers, girne/chadhne ki 2–3 wajah, FII/DII provisional (2 sources milein to).
-- PART 2 (agle trading din ka plan, uski DATE bolo): results, economic data (India + US/global, IST time ke saath), RBI/Fed/IPO/expiry/F&O ban, 2–3 bade stocks in news (sirf khabar).
+- PART 2 "BROKERAGE KI RAAY" (user 29 Nov; rapid-fire reel ka content yahan): 3–4 companies, har card ~4 sec. Card par: company ka naam + NSE code badge, brokerage firm ka naam (sirf text, asli logo NAHI), raay (Buy hara / Neutral-Hold grey / Sell-Reduce laal), target (sirf screen par), report date, aur **1 line wajah** jo report/news mein likhi ho (jaise "naye orders", "margin dabav"), khud ki banayi wajah nahi.
+  Chunav: sirf Nifty 100; report pichhle 1–3 trading din ki; source Business Standard Research Reports (business-standard.com/markets/research-report) ya 2 badi news sites; Buy ke saath kam se kam 1 Neutral/Sell (sab Buy nahi); pichhle 7 din mein dikhayi company repeat nahi (LOG.md); NSE code Yahoo .NS se verify. Example data: videos/daily/2026-11-29/brokerage-ki-raay/CONTENT.md.
+  Voice: "Tata Steel par Emkay ki raay Buy, wajah naye orders." "Kharido/becho", upside %, "paisa banega" kabhi nahi. Is part ke har frame par: "Brokerage ki raay hai, hamari salah nahi · Not investment advice · Source: <naam>, <date>".
+- PART 3 (agle trading din ka plan, uski DATE bolo): results, economic data (India + US/global, IST time ke saath), RBI/Fed/IPO/expiry/F&O ban, 2–3 bade stocks in news (sirf khabar).
 - 7 PM par US market abhi khula nahi (8 PM IST khulta hai) aur subah ka GIFT Nifty abhi nahi pata. Isliye "kal market upar/neeche khulega" KABHI mat bolo. Sirf "aaj raat US mein ye data aayega" jaise events.
-- Agle din chhutti ho to PART 2 = agla trading din (date ke saath). Friday ko combo nahi, W weekly.
-- NSE aaj band tha: PART 1 skip, sirf PART 2 (chhoti reel).
+- Agle din chhutti ho to PART 3 = agla trading din (date ke saath). Friday ko combo nahi, W weekly.
+- NSE aaj band tha: PART 1 skip, sirf PART 2 + 3. Nayi brokerage report na mile to PART 2 skip (purani mat dikhao).
 - Levels/targets/kharido-becho/prediction kabhi nahi.
 
 **Timing review (har Sunday W run ke saath):** `GET graph.facebook.com/v21.0/17841415627923533/media?fields=timestamp,like_count,comments_count` se
