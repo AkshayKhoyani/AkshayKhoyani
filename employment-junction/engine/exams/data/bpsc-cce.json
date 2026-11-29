@@ -1,0 +1,513 @@
+{
+ "slug": "bpsc-cce",
+ "name": "BPSC Integrated Combined Competitive Examination (CCE)",
+ "short": "BPSC CCE",
+ "group": "UPSC & State PSC",
+ "order": 40,
+ "body": "Bihar Public Service Commission (BPSC), Patna",
+ "website": "https://bpsc.bihar.gov.in",
+ "tagline": "Bihar's top civil services exam for SDM, DSP and other state posts – free guide to the BPSC CCE syllabus, pattern, strategy, books, PYQs and mock tests.",
+ "about": [
+  "The Integrated Combined Competitive Examination (CCE) is conducted by the Bihar Public Service Commission (BPSC), Patna, to fill posts in the Bihar Administrative Service, Bihar Police Service, Bihar Revenue Service and many other state services. Each cycle is numbered – for example the 70th and 71st CCE – and one exam recruits for a long list of posts.",
+  "Selection has three stages – a Preliminary exam (one objective General Studies paper, screening only), a Main exam (descriptive papers in General Hindi, General Studies, Essay and an optional subject) and an interview. In the current scheme General Hindi and the optional paper are only qualifying, while GS I, GS II and the Essay decide the written merit.",
+  "Bihar-specific knowledge runs through the whole syllabus – Bihar's history, geography, economy and its role in the freedom struggle are asked in both Prelims and Mains. With lakhs of applicants and a good number of posts every cycle, strong basics, Bihar GK and regular answer writing are the keys to selection."
+ ],
+ "posts": [
+  "Senior Deputy Collector / SDM (Bihar Administrative Service)",
+  "Deputy Superintendent of Police (Bihar Police Service)",
+  "Revenue Officer / Circle Officer posts (Bihar Revenue Service)",
+  "Block Development Officer (Bihar Rural Development Service)",
+  "Assistant Commissioner / State Tax Officer (Commercial Taxes)",
+  "Supply Inspector and Block Supply Officer",
+  "Labour Enforcement Officer",
+  "Block Panchayat Raj Officer",
+  "Child Development Project Officer",
+  "Other state and subordinate service posts listed in each CCE notification"
+ ],
+ "calendar": [
+  [
+   "Notification & online application",
+   "as per the BPSC exam calendar – check the latest notification"
+  ],
+  [
+   "Preliminary Examination",
+   "usually a few months after the application window"
+  ],
+  [
+   "Prelims result",
+   "usually 1–2 months after the exam"
+  ],
+  [
+   "Main Examination",
+   "usually 2–4 months after the Prelims result"
+  ],
+  [
+   "Interview",
+   "after the Mains result"
+  ],
+  [
+   "Final result",
+   "as announced by BPSC – check the official website"
+  ]
+ ],
+ "eligibility": {
+  "Qualification": "A graduate degree from a recognised university (or equivalent). Final-year students should check the notification for the cut-off date by which the degree must be completed.",
+  "Age limit": "Minimum age is 20, 21 or 22 years depending on the post. Maximum age is usually 37 years for Unreserved men, 40 years for Unreserved women and for BC/EBC (men and women), and 42 years for SC/ST (men and women) of Bihar. Age is counted on the date given in the notification (usually 1 August of the year); extra relaxation for PwBD and others as per rules.",
+  "Number of attempts": "No fixed limit on attempts – you can appear as long as you are within the age limit.",
+  "Nationality & domicile": "Citizen of India. Reservation and age relaxation are available only to permanent residents of Bihar in the reserved categories; others apply as Unreserved.",
+  "Physical standards": "Required for police and some other posts, as given in the notification."
+ },
+ "stages": [
+  {
+   "name": "Preliminary Examination",
+   "nature": "Objective (MCQ) – one paper; screening only, marks not added to the final merit",
+   "papers": [
+    {
+     "paper": "General Studies",
+     "questions": 150,
+     "marks": 150,
+     "duration": "2 hours",
+     "negative": "0.25 mark (one-fourth) deducted for each wrong answer",
+     "note": "Check the latest notification for OMR rules (such as any separate 'not attempted' option)"
+    }
+   ]
+  },
+  {
+   "name": "Main Examination",
+   "nature": "Written – GS I, GS II and Essay (900 marks) count for merit; General Hindi and the optional paper are qualifying",
+   "papers": [
+    {
+     "paper": "General Hindi",
+     "marks": 100,
+     "duration": "3 hours",
+     "note": "Qualifying – minimum 30%; marks not counted in merit"
+    },
+    {
+     "paper": "General Studies Paper I",
+     "marks": 300,
+     "duration": "3 hours",
+     "note": "Counted in merit"
+    },
+    {
+     "paper": "General Studies Paper II",
+     "marks": 300,
+     "duration": "3 hours",
+     "note": "Counted in merit"
+    },
+    {
+     "paper": "Essay",
+     "marks": 300,
+     "duration": "3 hours",
+     "note": "Counted in merit"
+    },
+    {
+     "paper": "Optional Subject",
+     "marks": 100,
+     "duration": "2 hours",
+     "negative": "as per the notification",
+     "note": "Objective type and qualifying only – minimum qualifying marks as fixed in the notification; one subject from the official list"
+    }
+   ]
+  },
+  {
+   "name": "Interview (Personality Test)",
+   "nature": "120 marks – final merit = Mains (900) + Interview (120) = 1020 marks",
+   "papers": []
+  }
+ ],
+ "syllabus": [
+  {
+   "paper": "Prelims – General Studies",
+   "units": [
+    {
+     "title": "General Science",
+     "topics": [
+      "Everyday physics, chemistry and biology",
+      "Health, diseases and nutrition",
+      "Basic science and technology"
+     ]
+    },
+    {
+     "title": "Current events of national and international importance",
+     "topics": [
+      "National and international news",
+      "Government schemes and policies",
+      "Current affairs of Bihar",
+      "Awards, sports, summits and organisations"
+     ]
+    },
+    {
+     "title": "History of India and salient features of the history of Bihar",
+     "topics": [
+      "Ancient India – including Magadh, Mauryas, Guptas, Nalanda and Vikramshila",
+      "Medieval India and Bihar under the Sultanate, Sher Shah and the Mughals",
+      "Modern India and Bihar under British rule"
+     ]
+    },
+    {
+     "title": "Indian National Movement and the role of Bihar",
+     "topics": [
+      "1857 revolt in Bihar (Kunwar Singh)",
+      "Champaran Satyagraha and Gandhian movements",
+      "Revolutionaries, peasant and tribal movements in Bihar",
+      "Leaders of Bihar in the freedom struggle"
+     ]
+    },
+    {
+     "title": "General Geography and geography of Bihar",
+     "topics": [
+      "Physical, social and economic geography of India and the world",
+      "Geographical divisions of Bihar",
+      "Major rivers of Bihar, floods and drought",
+      "Soils, agriculture, minerals and industries of Bihar"
+     ]
+    },
+    {
+     "title": "Indian Polity and Economy",
+     "topics": [
+      "Constitution, Union and State government, judiciary",
+      "Panchayati Raj and urban local bodies, with focus on Bihar",
+      "Basic economy – planning, budget, banking",
+      "Economy of Bihar and changes after independence"
+     ]
+    },
+    {
+     "title": "General Mental Ability",
+     "topics": [
+      "Reasoning – series, coding, analogy, directions, relations",
+      "Basic arithmetic and data interpretation"
+     ]
+    }
+   ]
+  },
+  {
+   "paper": "Mains – General Hindi (qualifying)",
+   "units": [
+    {
+     "title": "Hindi language skills (around Secondary level)",
+     "topics": [
+      "Essay writing in Hindi",
+      "Grammar – sandhi, samas, synonyms, antonyms, idioms, sentence correction",
+      "Precis writing (sankshepan)",
+      "Comprehension of an unseen passage"
+     ]
+    }
+   ]
+  },
+  {
+   "paper": "Mains – General Studies Paper I",
+   "units": [
+    {
+     "title": "Modern history of India and Indian culture",
+     "topics": [
+      "History of India from the mid-19th century",
+      "Freedom struggle and the role of Bihar",
+      "Indian culture – art, architecture, literature from ancient to modern times",
+      "Personalities and movements of Bihar"
+     ]
+    },
+    {
+     "title": "Current events of national and international importance",
+     "topics": [
+      "Major national and international events",
+      "Developments in Bihar"
+     ]
+    },
+    {
+     "title": "Statistical analysis, graphs and diagrams",
+     "topics": [
+      "Reading and drawing conclusions from statistics, tables, graphs and charts",
+      "Basic numerical ability for data-based questions"
+     ]
+    }
+   ]
+  },
+  {
+   "paper": "Mains – General Studies Paper II",
+   "units": [
+    {
+     "title": "Indian Polity",
+     "topics": [
+      "Constitution and political system of India",
+      "Political and administrative system of Bihar",
+      "Panchayati Raj and local governance",
+      "Recent issues and debates in polity"
+     ]
+    },
+    {
+     "title": "Indian Economy and Geography of India",
+     "topics": [
+      "Planning and economic development of India",
+      "Economy of Bihar – agriculture, industry, migration, finances",
+      "Physical, economic and social geography of India",
+      "Geography of Bihar"
+     ]
+    },
+    {
+     "title": "Role and impact of Science and Technology in the development of India and Bihar",
+     "topics": [
+      "Applications of science and technology",
+      "Developments in IT, space, energy and biotechnology",
+      "Science and technology initiatives for Bihar's development"
+     ]
+    }
+   ]
+  },
+  {
+   "paper": "Mains – Essay",
+   "units": [
+    {
+     "title": "Essay writing",
+     "topics": [
+      "Essays on topics of social, economic, political, environmental, science and Bihar-related themes",
+      "Number of essays and sections as given in the question paper",
+      "Tests clarity, structure, examples and expression"
+     ]
+    }
+   ]
+  },
+  {
+   "paper": "Mains – Optional Subject (qualifying)",
+   "units": [
+    {
+     "title": "One subject from the official list",
+     "topics": [
+      "Subjects include Agriculture, Animal Husbandry, Anthropology, Botany, Chemistry, Civil/Electrical/Mechanical Engineering, Commerce, Economics, Geography, Geology, History, Law, Management, Mathematics, Philosophy, Physics, Political Science, Psychology, Public Administration, Sociology, Statistics, Zoology and several language literatures – check the latest notification for the exact list",
+      "Objective (MCQ) paper based on the official syllabus of that subject"
+     ]
+    }
+   ]
+  },
+  {
+   "paper": "Interview",
+   "units": [
+    {
+     "title": "Personality test",
+     "topics": [
+      "Suitability for administrative service, awareness and leadership",
+      "Questions on Bihar, current affairs, your background and your subject"
+     ]
+    }
+   ]
+  }
+ ],
+ "strategy": {
+  "intro": "BPSC CCE is a Bihar-centric version of the UPSC pattern. A 10–12 month plan is enough for most first-timers if you cover NCERT basics early, keep a dedicated Bihar notebook and start answer writing well before Prelims, because the gap between Prelims and Mains is often short.",
+  "phases": [
+   {
+    "title": "Months 1–3: Foundation",
+    "tasks": [
+     "Read NCERT History, Geography, Polity, Economy and Science (classes 6–12) with short notes",
+     "Start a daily newspaper habit including a Bihar edition",
+     "Print the official BPSC syllabus and highlight Bihar-specific topics",
+     "Solve the last 5 BPSC Prelims papers once to understand the level"
+    ]
+   },
+   {
+    "title": "Months 4–6: Standard books + Bihar special",
+    "tasks": [
+     "Finish one standard book per subject",
+     "Build Bihar notes – history, freedom movement, geography, economy, schemes",
+     "Begin 2 Mains answers daily on GS I and GS II topics",
+     "Take topic-wise tests including Bihar GK"
+    ]
+   },
+   {
+    "title": "Months 7–8: Mains integration",
+    "tasks": [
+     "Practise statistics, graphs and data questions for GS I",
+     "Write one essay every week",
+     "Prepare the optional subject for its objective qualifying paper",
+     "Practise General Hindi grammar, precis and essay so it is never a risk"
+    ]
+   },
+   {
+    "title": "Months 9–10: Prelims mode",
+    "tasks": [
+     "Revise notes 2–3 times",
+     "Attempt full-length Prelims mocks twice a week (remember 0.25 negative marking)",
+     "Revise 12 months of national and Bihar current affairs"
+    ]
+   },
+   {
+    "title": "After Prelims: Mains and Interview",
+    "tasks": [
+     "Write full-length GS and Essay mocks in 3 hours",
+     "Add Bihar facts, data and examples to every answer",
+     "After Mains, prepare your bio-data, district questions and current issues; practise mock interviews"
+    ]
+   }
+  ],
+  "tips": [
+   "Bihar is in almost every unit of the syllabus – keep a separate Bihar notebook from day one.",
+   "GS I, GS II and Essay are 900 merit marks – answer writing practice matters more than extra reading.",
+   "Do not ignore General Hindi and the optional paper; failing either qualifying paper ends your chance.",
+   "Negative marking (0.25 per wrong answer) means fewer wild guesses in Prelims.",
+   "Statistics and graph questions in GS I are scoring – practise them weekly.",
+   "Read the Bihar Economic Survey and Bihar budget highlights every year before Mains."
+  ]
+ },
+ "books": [
+  {
+   "subject": "Foundation",
+   "items": [
+    [
+     "NCERT History, Geography, Polity & Economics (Classes 6–12)",
+     "NCERT"
+    ]
+   ]
+  },
+  {
+   "subject": "Polity",
+   "items": [
+    [
+     "Indian Polity",
+     "M. Laxmikanth"
+    ]
+   ]
+  },
+  {
+   "subject": "Modern History",
+   "items": [
+    [
+     "A Brief History of Modern India",
+     "Rajiv Ahir (Spectrum)"
+    ]
+   ]
+  },
+  {
+   "subject": "Geography",
+   "items": [
+    [
+     "Certificate Physical and Human Geography",
+     "G.C. Leong"
+    ],
+    [
+     "School Atlas",
+     "Oxford"
+    ]
+   ]
+  },
+  {
+   "subject": "Economy",
+   "items": [
+    [
+     "Indian Economy",
+     "Ramesh Singh"
+    ],
+    [
+     "Bihar Economic Survey (latest)",
+     "Finance Department, Government of Bihar"
+    ]
+   ]
+  },
+  {
+   "subject": "Bihar GK",
+   "items": [
+    [
+     "Bihar General Knowledge (Samanya Gyan)",
+     "Arihant Experts"
+    ]
+   ]
+  },
+  {
+   "subject": "General Studies",
+   "items": [
+    [
+     "Lucent's General Knowledge",
+     "Lucent Publications"
+    ]
+   ]
+  },
+  {
+   "subject": "General Hindi",
+   "items": [
+    [
+     "Samanya Hindi",
+     "Arihant / Lucent (any one standard book)"
+    ]
+   ]
+  },
+  {
+   "subject": "Mental Ability & Statistics",
+   "items": [
+    [
+     "Quantitative Aptitude for Competitive Examinations",
+     "R.S. Aggarwal"
+    ],
+    [
+     "A Modern Approach to Verbal & Non-Verbal Reasoning",
+     "R.S. Aggarwal"
+    ]
+   ]
+  }
+ ],
+ "notes": [],
+ "mock_exam_keys": [
+  "upsc-cse-prelims-gs-1"
+ ],
+ "mock_topics": [
+  "Bihar GK",
+  "Constitution & Panchayati Raj",
+  "Ancient History",
+  "Medieval History",
+  "Modern History",
+  "Art & Culture",
+  "Indian Geography",
+  "World Geography",
+  "Economy",
+  "Environment",
+  "Physics",
+  "Chemistry",
+  "Biology",
+  "Current Affairs",
+  "Static GK",
+  "Data Interpretation"
+ ],
+ "pyq_keywords": [
+  "BPSC CCE",
+  "BPSC Prelims",
+  "BPSC Mains",
+  "BPSC Combined"
+ ],
+ "job_search": "BPSC",
+ "faqs": [
+  [
+   "What is the age limit for BPSC CCE?",
+   "Minimum 20, 21 or 22 years depending on the post. Maximum usually 37 years for Unreserved men, 40 for Unreserved women and BC/EBC, and 42 for SC/ST candidates of Bihar, as per the latest notification."
+  ],
+  [
+   "Is there negative marking in BPSC Prelims?",
+   "Yes. In recent CCEs each wrong answer costs 0.25 mark (one-fourth), while each correct answer gets 1 mark. Unanswered questions get no marks."
+  ],
+  [
+   "Is the optional subject still counted in BPSC Mains?",
+   "No. In the current scheme the optional paper is an objective, qualifying paper of 100 marks; only GS I, GS II and the Essay (900 marks) count for merit."
+  ],
+  [
+   "Is General Hindi qualifying in BPSC Mains?",
+   "Yes. General Hindi (100 marks) is qualifying – you need at least 30%, and its marks are not added to the merit."
+  ],
+  [
+   "What is the total marks for BPSC final merit?",
+   "Mains merit papers (900 marks) plus the interview (120 marks) – 1020 marks in total. Prelims marks are not counted."
+  ],
+  [
+   "How many attempts are allowed in BPSC CCE?",
+   "There is no fixed limit on attempts – you can apply as long as you meet the age limit."
+  ],
+  [
+   "Do candidates from other states get reservation in BPSC?",
+   "No. Reservation and age relaxation are only for permanent residents of Bihar; candidates from other states apply in the Unreserved category."
+  ],
+  [
+   "Are Employment Junction BPSC mock tests free?",
+   "Yes – all syllabus pages, previous year papers, Bihar GK tests and mock tests on Employment Junction are free, with no login."
+  ]
+ ],
+ "sources": [
+  "https://bpsc.bihar.gov.in"
+ ],
+ "last_checked": "2026-11-29",
+ "official_verified": false
+}

@@ -68,11 +68,16 @@ def wrap(d, cur, title, sub, tag, body, faqs=None):
     cta = (f'<div class="ejx-ok">🎯 <b>Everything on Employment Junction is free</b> – syllabus, notes, previous year papers and mock tests. '
            f'Bookmark <a href="{page_slug(d, "")}"><b>{E(d["short"])} Hub</b></a> · <a href="{SITE}/daily-current-affairs/"><b>Daily Current Affairs</b></a> · '
            f'<a href="{SITE}/competitive-exams/"><b>All Competitive Exams</b></a></div>')
+    warn = ""
+    if d.get("official_verified") is False and cur in ("", "syllabus", "exam-pattern", "eligibility"):
+        warn = ('<div class="ejx-note">⚠️ <b>Please verify:</b> the official website of ' + E(d["body"]) + ' could not be reached while this page was prepared, '
+                'so the pattern and eligibility here are based on the latest notification as reported by reliable sources. Always confirm every detail in the '
+                f'official notification on <a href="{E(d["website"])}" target="_blank" rel="noopener nofollow">{E(urllib.parse.urlparse(d["website"]).netloc)}</a> before applying.</div>')
     src = ""
     if d.get("sources"):
         src = ('<p class="ejx-src">Sources: ' + " · ".join(f'<a href="{E(u)}" target="_blank" rel="noopener nofollow">{E(urllib.parse.urlparse(u).netloc)}</a>' for u in d["sources"])
                + f" · Last checked: {E(d.get('last_checked', ''))}. Always confirm dates and vacancies in the latest official notification.</p>")
-    return (f"<style>{page_v3.CSS}{XCSS}</style><div class=\"ejx\">{crumb}{hero(d, title, sub, tag)}{subnav(d, cur)}{body}{fq}{cta}{src}</div>{ld}")
+    return (f"<style>{page_v3.CSS}{XCSS}</style><div class=\"ejx\">{crumb}{hero(d, title, sub, tag)}{subnav(d, cur)}{warn}{body}{fq}{cta}{src}</div>{ld}")
 
 
 def tests_for(d):

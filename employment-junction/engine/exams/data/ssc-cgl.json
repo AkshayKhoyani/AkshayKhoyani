@@ -1,0 +1,184 @@
+{
+ "slug": "ssc-cgl",
+ "name": "SSC Combined Graduate Level Examination (CGL)",
+ "short": "SSC CGL",
+ "group": "SSC",
+ "order": 10,
+ "body": "Staff Selection Commission (SSC)",
+ "website": "https://ssc.gov.in",
+ "tagline": "The biggest graduate-level exam for Group B & C central government jobs – free guide to the Tier 1 & Tier 2 pattern, full syllabus, strategy, books and mock tests.",
+ "about": [
+  "The Combined Graduate Level Examination (CGL) is held every year by the Staff Selection Commission (SSC) to fill Group 'B' and Group 'C' posts in central ministries, departments, constitutional bodies and offices such as CBIC, CBDT, CAG, CBI, NIA, ED, Department of Posts and the Central Secretariat. Any graduate can apply, and one exam opens the door to more than 30 different posts from Pay Level 4 to Pay Level 8.",
+  "The exam is fully computer based and has two tiers. Tier 1 (100 questions, 1 hour) is only a screening test. Tier 2 decides the final merit: Paper I (Maths, Reasoning, English, General Awareness, a qualifying Computer Knowledge Test and a qualifying Data Entry Speed Test) is compulsory for everyone, Paper II (Statistics) is only for JSO and Statistical Investigator posts, and Paper III (Finance & Economics) is only for Assistant Audit Officer and Assistant Accounts Officer posts. There is no interview.",
+  "Posts are allotted on 'merit-cum-preference', so your Tier 2 score and the order of posts you choose in the online option form decide your job. Some posts (Inspector in CBIC/CBN, SI in CBI/NIA/NCB) also have physical and medical standards that are checked by the department after selection, so read the post-wise requirements before giving preferences."
+ ],
+ "posts": [
+  "Pay Level 8 (₹47,600–1,51,100): Assistant Audit Officer (Central & State cadre) and Assistant Accounts Officer (State cadre) in the Indian Audit & Accounts Department (C&AG)",
+  "Pay Level 7 (₹44,900–1,42,400): Assistant Section Officer (CSS, Intelligence Bureau, Railways, MEA, AFHQ, MeitY and other ministries)",
+  "Pay Level 7: Inspector of Income Tax (CBDT)",
+  "Pay Level 7: Inspector – Central Excise, Preventive Officer and Examiner (CBIC)",
+  "Pay Level 7: Assistant Enforcement Officer (Directorate of Enforcement)",
+  "Pay Level 7: Sub Inspector (CBI)",
+  "Pay Level 7: Inspector Posts (Department of Posts) and Inspector (Central Bureau of Narcotics)",
+  "Pay Level 6 (₹35,400–1,12,400): Assistant / ASO in other ministries, Executive Assistant (CBIC), Research Assistant (NHRC), Divisional Accountant (C&AG)",
+  "Pay Level 6: Sub Inspector (NIA), Sub-Inspector / Junior Intelligence Officer (NCB), Junior Statistical Officer (MoSPI), Statistical Investigator Grade-II (MHA), Office Superintendent (CBDT), Section Head (DGFT)",
+  "Pay Level 5 (₹29,200–92,300): Auditor (C&AG, CGDA, other departments), Accountant / Junior Accountant (C&AG, CGA, other departments)",
+  "Pay Level 4 (₹25,500–81,100): Postal Assistant / Sorting Assistant, Senior Secretariat Assistant / UDC, Senior Administrative Assistant (MES), Tax Assistant (CBDT & CBIC), Sub-Inspector (CBN)"
+ ],
+ "calendar": [
+  ["Notification & online application", "usually around May–June (the 2026 notice came on 21 May 2026, with about a month to apply)"],
+  ["Application correction window", "usually about a week after the last date"],
+  ["Tier 1 (CBE)", "usually August–October (2026 cycle: 30 September to 30 October 2026)"],
+  ["Tier 1 answer key & result", "answer key soon after the exam; result usually 1–2 months later"],
+  ["Tier 2 (CBE)", "usually about 2–3 months after Tier 1 (2026 notice: tentatively December 2026)"],
+  ["Option-cum-preference form & final result / allocation", "usually a few months after Tier 2 – check the latest notices on ssc.gov.in"]
+ ],
+ "eligibility": {
+  "Qualification": "Bachelor's degree from a recognised university for all posts, held by the cut-off date in the notice (1 August in the 2026 notice). Final-year students can apply if they pass by that date.",
+  "Junior Statistical Officer (JSO)": "Any bachelor's degree with at least 60% marks in Mathematics in Class 12, OR a bachelor's degree with Statistics as one of the subjects.",
+  "Statistical Investigator Grade-II": "Bachelor's degree in Statistics, Mathematics, Economics, Demography, Population Studies, Operations Research, IT, Computer Science/Engineering/Technology/Application, Data Science or Artificial Intelligence (as per the 2026 notice).",
+  "AAO / AAO (State cadre)": "Any degree; State-cadre posts also need proficiency (matric level certificate) in the regional/official language of that State. CA, CMA, CS, M.Com, MBA (Finance) etc. are only 'desirable'.",
+  "Age limit": "Depends on the post, counted on 1 August of the exam year: 18–27 years (most Level 4–5 posts), 18–30 years (most Level 6–8 posts), 20–30 years (ASO in CSS/Railways/MEA/AFHQ, SI in CBI) and 18–32 years (JSO).",
+  "Age relaxation": "SC/ST 5 years, OBC 3 years, PwBD 10 years (13 for OBC, 15 for SC/ST), Ex-Servicemen 3 years after deducting military service, plus extra relaxation for central government employees and widows/divorced women for Group C posts – as per the notice.",
+  "Nationality": "Citizen of India, or a subject of Nepal/Bhutan, or a person of Indian origin migrated from the listed countries (with an eligibility certificate). BRO vacancies are for male candidates only.",
+  "Application fee": "₹100. No fee for women and for SC, ST, PwBD and eligible Ex-Servicemen candidates."
+ },
+ "stages": [
+  {"name": "Tier 1 – Computer Based Examination", "nature": "Objective MCQ – screening only (marks not added to final merit). Questions in English & Hindi (English section in English only).",
+   "papers": [
+    {"paper": "General Intelligence & Reasoning", "questions": 25, "marks": 50, "duration": "15 min sectional timer", "negative": "0.50 per wrong answer", "note": ""},
+    {"paper": "General Awareness", "questions": 25, "marks": 50, "duration": "15 min sectional timer", "negative": "0.50 per wrong answer", "note": ""},
+    {"paper": "Quantitative Aptitude", "questions": 25, "marks": 50, "duration": "15 min sectional timer", "negative": "0.50 per wrong answer", "note": "Class 10 level"},
+    {"paper": "English Comprehension", "questions": 25, "marks": 50, "duration": "15 min sectional timer", "negative": "0.50 per wrong answer", "note": "Total: 100 questions, 200 marks, 1 hour (80 minutes for scribe-eligible candidates)"}
+   ]},
+  {"name": "Tier 2 – Paper I (compulsory for all posts)", "nature": "Objective CBE in two sessions on the same day; every section must be qualified separately. Merit = Section I + Section II marks.",
+   "papers": [
+    {"paper": "Section I – Mathematical Abilities (30 Q) + Reasoning & General Intelligence (30 Q)", "questions": 60, "marks": 180, "duration": "1 hour (30 min sectional timer each)", "negative": "1 mark per wrong answer", "note": "3 marks per question; Maths at Matriculation level"},
+    {"paper": "Section II – English Language & Comprehension (45 Q) + General Awareness (25 Q)", "questions": 70, "marks": 210, "duration": "1 hour (40 min English + 20 min GA)", "negative": "1 mark per wrong answer", "note": "3 marks per question; English at 10+2 level"},
+    {"paper": "Section III – Computer Knowledge Test", "questions": 20, "marks": 60, "duration": "15 minutes", "negative": "1 mark per wrong answer", "note": "Qualifying only; higher cut-off for posts needing computer proficiency"},
+    {"paper": "Section IV – Data Entry Speed Test (DEST), Session II", "questions": "One data entry task", "marks": "Qualifying", "duration": "15 minutes", "negative": "Max errors allowed: UR 20%, OBC/EWS 25%, others 30%", "note": "About 2000 key depressions; higher standard for Tax Assistant, ASO (CSS/MEA/AFHQ), Inspector (CBIC), PA/SA etc."}
+   ]},
+  {"name": "Tier 2 – Paper II (Statistics)", "nature": "Only for candidates shortlisted for Junior Statistical Officer and Statistical Investigator Grade-II",
+   "papers": [
+    {"paper": "Statistics", "questions": 100, "marks": 200, "duration": "2 hours", "negative": "0.50 per wrong answer", "note": "Graduation level; merit for these posts = Paper I (Sec I + II) + Paper II"}
+   ]},
+  {"name": "Tier 2 – Paper III (General Studies – Finance & Economics)", "nature": "Only for candidates shortlisted for Assistant Audit Officer / Assistant Accounts Officer",
+   "papers": [
+    {"paper": "General Studies (Finance & Economics)", "questions": 100, "marks": 200, "duration": "2 hours", "negative": "0.50 per wrong answer", "note": "Part A Finance & Accounts (80 marks), Part B Economics & Governance (120 marks); merit = Paper I (Sec I + II) + Paper III"}
+   ]},
+  {"name": "Option form, Document Verification & allocation", "nature": "No interview. Online option-cum-preference form, then First Round of Tentative Allocation (FRTA) and final result on merit-cum-preference. Documents, physical and medical standards are checked by the user department.", "papers": []}
+ ],
+ "syllabus": [
+  {"paper": "Tier 1 – General Intelligence & Reasoning", "units": [
+   {"title": "Verbal reasoning", "topics": ["Semantic analogy, semantic classification and semantic series", "Word building and dictionary-style arrangement", "Coding and decoding, small & capital letter/number coding", "Blood relations, directions, order and ranking", "Statement–conclusion, syllogistic reasoning and drawing inferences"]},
+   {"title": "Number & symbolic reasoning", "topics": ["Symbolic/number analogy and classification", "Number series and missing numbers", "Numerical and symbolic operations, trends", "Arithmetical reasoning"]},
+   {"title": "Non-verbal reasoning", "topics": ["Figural analogy, classification and series", "Space orientation and space visualisation", "Venn diagrams", "Punched-hole / paper folding and unfolding, figural pattern completion", "Embedded figures, mirror and water images"]},
+   {"title": "Matching & other skills", "topics": ["Indexing, address matching, date and city matching", "Classification of centre codes / roll numbers", "Critical thinking, emotional intelligence and social intelligence", "Problem solving, analysis, judgement and decision making"]}
+  ]},
+  {"paper": "Tier 1 – General Awareness", "units": [
+   {"title": "Current events", "topics": ["National and international news of the last 6–12 months", "Government schemes, appointments, awards, sports, summits"]},
+   {"title": "History & culture of India", "topics": ["Ancient, medieval and modern Indian history", "Freedom struggle", "Art, culture, dances, festivals and monuments"]},
+   {"title": "Geography", "topics": ["Physical geography of India and the world", "Rivers, soils, climate, resources and neighbouring countries"]},
+   {"title": "Polity & economy", "topics": ["Constitution, Parliament, judiciary and constitutional bodies", "Basic economy: budget, banking, national income, economic scene"]},
+   {"title": "Everyday science & scientific research", "topics": ["Physics, chemistry and biology of daily life", "Space, defence, technology and health in the news"]},
+   {"title": "Static GK", "topics": ["Important days, books & authors, firsts, headquarters of organisations"]}
+  ]},
+  {"paper": "Tier 1 – Quantitative Aptitude (Class 10 level)", "units": [
+   {"title": "Arithmetic", "topics": ["Whole numbers, decimals, fractions, relationship between numbers", "Percentage, ratio & proportion, square roots, averages", "Simple and compound interest, profit & loss, discount", "Partnership, mixture & alligation", "Time & distance, time & work"]},
+   {"title": "Algebra", "topics": ["Basic algebraic identities and elementary surds", "Graphs of linear equations"]},
+   {"title": "Geometry", "topics": ["Triangle and its centres, congruence and similarity", "Circle: chords, tangents, angles subtended by chords, common tangents"]},
+   {"title": "Mensuration", "topics": ["Triangle, quadrilaterals, regular polygons, circle", "Prism, cone, cylinder, sphere, hemisphere, cuboid, pyramid"]},
+   {"title": "Trigonometry", "topics": ["Trigonometric ratios, degree and radian measure", "Standard identities, complementary angles", "Heights and distances"]},
+   {"title": "Data handling", "topics": ["Histogram, frequency polygon, bar diagram and pie chart"]}
+  ]},
+  {"paper": "Tier 1 – English Comprehension", "units": [
+   {"title": "Understanding correct English", "topics": ["Reading comprehension and cloze passages", "Error spotting, sentence improvement, fill in the blanks", "Synonyms, antonyms, one-word substitution, idioms & phrases, spellings", "Sentence rearrangement (para jumbles), voice and narration"]}
+  ]},
+  {"paper": "Tier 2 Paper I – Section I: Mathematical Abilities", "units": [
+   {"title": "Number systems & arithmetic", "topics": ["Whole numbers, decimals, fractions, relationship between numbers", "Percentages, ratio & proportion, square roots, averages", "Simple & compound interest, profit & loss, discount, partnership, mixture & alligation", "Time & distance, time & work"]},
+   {"title": "Algebra & geometry", "topics": ["School algebra identities, elementary surds, graphs of linear equations", "Triangles and their centres, congruence, similarity; circles, chords and tangents"]},
+   {"title": "Mensuration & trigonometry", "topics": ["2D figures and 3D solids (prism, cone, cylinder, sphere, pyramid, cuboid)", "Trigonometric ratios, identities, complementary angles, simple heights & distances"]},
+   {"title": "Statistics & probability", "topics": ["Tables and graphs: histogram, frequency polygon, bar diagram, pie chart", "Mean, median, mode and standard deviation", "Simple probability"]}
+  ]},
+  {"paper": "Tier 2 Paper I – Section I: Reasoning & General Intelligence", "units": [
+   {"title": "Verbal and non-verbal reasoning", "topics": ["Semantic, symbolic/number and figural analogy, classification and series", "Coding-decoding, numerical and symbolic operations, trends", "Space orientation, Venn diagrams, drawing inferences", "Paper folding/punched hole, figural pattern completion, embedded figures", "Critical thinking, problem solving, emotional and social intelligence, word building"]}
+  ]},
+  {"paper": "Tier 2 Paper I – Section II: English Language & Comprehension (10+2 level)", "units": [
+   {"title": "Grammar & vocabulary", "topics": ["Vocabulary, grammar, sentence structure", "Spot the error, fill in the blanks, sentence improvement", "Synonyms/homonyms, antonyms, misspelt words", "Idioms & phrases, one-word substitution", "Active/passive voice, direct/indirect narration"]},
+   {"title": "Comprehension skills", "topics": ["Shuffling of sentence parts and of sentences in a passage", "Cloze passage", "Three or more comprehension passages – at least one simple story/book based and others on current affairs reports or editorials"]}
+  ]},
+  {"paper": "Tier 2 Paper I – Section II: General Awareness", "units": [
+   {"title": "Same scope as Tier 1, deeper level", "topics": ["Current events and everyday science", "History, culture and geography of India and neighbouring countries", "Economic scene, general policy and scientific research"]}
+  ]},
+  {"paper": "Tier 2 Paper I – Section III: Computer Knowledge Test", "units": [
+   {"title": "Computer basics", "topics": ["Organisation of a computer, CPU, input/output devices", "Computer memory and its organisation, backup devices, ports", "Windows Explorer and keyboard shortcuts"]},
+   {"title": "Software", "topics": ["Windows operating system", "Basics of MS Word, MS Excel and PowerPoint"]},
+   {"title": "Internet & e-mail", "topics": ["Web browsing and searching, downloading and uploading", "Managing an e-mail account, e-banking"]},
+   {"title": "Networking & cyber security", "topics": ["Networking devices and protocols", "Security threats – hacking, virus, worms, Trojans – and preventive measures"]}
+  ]},
+  {"paper": "Tier 2 Paper I – Section IV: Data Entry Speed Test", "units": [
+   {"title": "Typing an English passage on computer", "topics": ["About 2000 key depressions in 15 minutes", "Accuracy is judged by the percentage of errors (qualifying only)", "PwBD-OH candidates may get exemption only for some posts, as per the notice"]}
+  ]},
+  {"paper": "Tier 2 Paper II – Statistics (JSO / SI Gr-II only)", "units": [
+   {"title": "Data and descriptive statistics", "topics": ["Primary and secondary data, methods of collection, tabulation, graphs and frequency distributions", "Mean, median, mode; quartiles, deciles, percentiles", "Range, quartile deviation, mean deviation, standard deviation, relative dispersion", "Moments, skewness and kurtosis"]},
+   {"title": "Correlation & regression", "topics": ["Scatter diagram, correlation coefficient, regression lines", "Spearman's rank correlation, association of attributes", "Multiple and partial correlation (three variables)"]},
+   {"title": "Probability & distributions", "topics": ["Definitions of probability, conditional and compound probability, Bayes' theorem", "Random variables, expectation and variance, higher moments", "Binomial, Poisson, Normal and Exponential distributions; joint distribution of two discrete variables"]},
+   {"title": "Sampling & inference", "topics": ["Population and sample, sampling and non-sampling errors", "Random, stratified, multistage, cluster, systematic, purposive, quota sampling", "Point and interval estimation, properties of estimators, methods of estimation", "Testing of hypothesis: Z, t, chi-square and F tests, confidence intervals"]},
+   {"title": "Applied statistics", "topics": ["Analysis of variance (one-way and two-way)", "Time series: components, trend and seasonal variation", "Index numbers: construction, formulae, base shifting, cost of living index"]}
+  ]},
+  {"paper": "Tier 2 Paper III – General Studies: Finance & Economics (AAO only)", "units": [
+   {"title": "Part A – Finance & Accounts (80 marks)", "topics": ["Nature, scope and limitations of financial accounting; concepts, conventions and GAAP", "Single and double entry, books of original entry, journal, ledger, trial balance", "Bank reconciliation, rectification of errors", "Manufacturing, trading, profit & loss appropriation accounts and balance sheet", "Capital vs revenue expenditure, depreciation, valuation of inventories", "Non-profit organisation accounts, receipts & payments, income & expenditure", "Bills of exchange, self-balancing ledgers"]},
+   {"title": "Part B – Economics & Governance (120 marks)", "topics": ["Comptroller & Auditor General – constitutional provisions and role", "Finance Commission – role and functions", "Basic economics: scope, central problems, production possibility curve", "Demand and supply, elasticity, consumer behaviour (Marshallian and indifference curve)", "Production and cost: law of variable proportions, returns to scale", "Market forms: perfect competition, monopoly, monopolistic competition, oligopoly", "Indian economy: sectors, national income, population, poverty and unemployment, infrastructure", "Economic reforms since 1991 – LPG and disinvestment", "Money and banking: RBI, commercial banks, RRBs, payment banks, monetary/fiscal policy", "Budget, fiscal deficit, balance of payments, FRBM Act 2003", "Role of IT in governance"]}
+  ]}
+ ],
+ "strategy": {
+  "intro": "Most serious aspirants need 6–9 months for CGL. Because Tier 1 is only a filter and Tier 2 decides your post, prepare for both together – the Tier 2 Maths, Reasoning, English and GA syllabus is the same as Tier 1, only deeper and with 1-mark negative marking.",
+  "phases": [
+   {"title": "Months 1–2: Basics", "tasks": ["Finish arithmetic chapters (percentage, ratio, profit & loss, interest, time & work, speed–distance) with tables, squares and cubes memorised", "Read one English grammar book chapter by chapter and start a daily vocabulary list", "Cover reasoning topic by topic – analogy, series, coding, blood relation, direction, non-verbal", "Start Lucent GK and a daily 20-minute current affairs habit"]},
+   {"title": "Months 3–4: Advance maths + GA depth", "tasks": ["Study algebra, geometry, mensuration and trigonometry – these carry heavy weight in Tier 2", "Revise NCERT science (classes 6–10) and history/polity basics for GA", "Take one sectional test daily and topic-wise mock tests on Employment Junction", "Learn MS Office, internet and cyber security basics for the Computer Knowledge Test"]},
+   {"title": "Months 5–6: Tier 1 mock phase", "tasks": ["Attempt full-length Tier 1 mocks 3–4 times a week in a 60-minute sitting with sectional timers", "Analyse every mock: note wrong questions in an error notebook", "Solve SSC previous year papers – SSC repeats patterns and even questions", "Practise typing 15 minutes daily so DEST is not a last-minute worry"]},
+   {"title": "After Tier 1: Tier 2 mode", "tasks": ["Practise 3-mark questions with 1-mark negative – accuracy matters more than attempts", "Read comprehension passages and editorials daily for the 45-question English part", "Revise static GK and 12 months of current affairs", "JSO/AAO aspirants: complete Paper II Statistics or Paper III Finance & Economics with previous papers"]},
+   {"title": "Before final allocation", "tasks": ["Study the post-wise physical/medical standards and job profiles", "Fill the option-cum-preference form carefully – it cannot be changed later", "Keep all certificates (degree, category, EWS, PwBD) ready for document verification"]}
+  ],
+  "tips": [
+   "Speed + accuracy: in Tier 1 you have just 15 minutes per section – practise with the sectional timer on.",
+   "Maths and English decide Tier 2 ranks; give them about 60% of your study time.",
+   "Do not guess blindly in Tier 2 – a wrong answer costs 1 mark against 3 marks for a right one.",
+   "Every section of Tier 2 Paper I must be qualified separately, so do not ignore the Computer Knowledge Test or GA.",
+   "Typing practice of 15 minutes a day for two months is enough for DEST; higher standards apply to Tax Assistant, ASO and Inspector posts.",
+   "Rank your post preferences after reading job profiles, posting and promotion – a higher post is not always the best fit for you."
+  ]
+ },
+ "books": [
+  {"subject": "Quantitative Aptitude", "items": [["Quantitative Aptitude for Competitive Examinations", "R.S. Aggarwal"], ["Fast Track Objective Arithmetic", "Rajesh Verma (Arihant)"], ["Advance Maths", "Rakesh Yadav"]]},
+  {"subject": "Reasoning", "items": [["A Modern Approach to Verbal & Non-Verbal Reasoning", "R.S. Aggarwal"], ["Analytical Reasoning", "M.K. Pandey"]]},
+  {"subject": "English", "items": [["Objective General English", "S.P. Bakshi (Arihant)"], ["High School English Grammar and Composition", "Wren & Martin"], ["Word Power Made Easy", "Norman Lewis"]]},
+  {"subject": "General Awareness", "items": [["Lucent's General Knowledge", "Lucent Publications"], ["NCERT Science, History, Geography & Polity (Classes 6–10)", "NCERT"]]},
+  {"subject": "Computer Knowledge", "items": [["Objective Computer Awareness", "Arihant"]]},
+  {"subject": "Paper II – Statistics", "items": [["Fundamentals of Mathematical Statistics", "S.C. Gupta & V.K. Kapoor"]]},
+  {"subject": "Paper III – Finance & Economics", "items": [["NCERT Accountancy (Classes 11–12) and Economics (Classes 11–12)", "NCERT"], ["Indian Economy", "Ramesh Singh"], ["Indian Polity (CAG, Finance Commission chapters)", "M. Laxmikanth"]]},
+  {"subject": "Previous Year Papers", "items": [["SSC CGL Chapter-wise Solved Papers", "Kiran Prakashan"]]}
+ ],
+ "notes": [],
+ "mock_exam_keys": ["ssc-cgl-tier-1"],
+ "mock_topics": ["Percentage", "Profit & Loss", "Simple Interest", "Ratio & Proportion", "Average", "Time & Work", "Speed Time Distance", "Number System", "Simplification", "Algebra", "Geometry", "Mensuration", "Trigonometry", "Height & Distance", "Statistics", "Data Interpretation", "Analogy", "Classification", "Number Series", "Coding-Decoding", "Blood Relation", "Direction", "Order & Ranking", "English Grammar", "English Vocabulary", "Ancient History", "Medieval History", "Modern History", "Art & Culture", "Constitution & Panchayati Raj", "Indian Geography", "World Geography", "Economy", "Physics", "Chemistry", "Biology", "Static GK", "Current Affairs"],
+ "pyq_keywords": ["SSC CGL", "Combined Graduate Level"],
+ "job_search": "SSC CGL",
+ "faqs": [
+  ["What is the qualification for SSC CGL?", "A bachelor's degree in any subject from a recognised university. Only Junior Statistical Officer (60% in Class 12 Maths or Statistics in degree) and Statistical Investigator Grade-II (degree in Statistics, Maths, Economics, Computer Science and other listed subjects) need specific subjects."],
+  ["What is the age limit for SSC CGL?", "It depends on the post: 18–27, 18–30, 20–30 or 18–32 years as on 1 August of the exam year, with 5 years' relaxation for SC/ST, 3 years for OBC and 10 years for PwBD."],
+  ["Are Tier 1 marks counted in the final merit?", "No. Tier 1 is only for shortlisting. The final merit is made from Tier 2 – Sections I and II of Paper I, plus Paper II or Paper III for the JSO/SI Gr-II and AAO posts."],
+  ["What is the negative marking in SSC CGL?", "Tier 1: 0.50 mark per wrong answer (2 marks per question). Tier 2 Paper I: 1 mark per wrong answer (3 marks per question). Tier 2 Paper II and Paper III: 0.50 mark per wrong answer."],
+  ["Is there an interview in SSC CGL?", "No. There is no interview for any CGL post. Selection is on Tier 2 marks and your post preferences."],
+  ["What is DEST in SSC CGL?", "The Data Entry Speed Test is Section IV of Tier 2 Paper I – typing about 2000 key depressions in 15 minutes. It is qualifying, and higher standards apply for posts like Tax Assistant, ASO and Inspector."],
+  ["Who has to write Paper II and Paper III?", "Paper II (Statistics) only for candidates shortlisted for JSO and Statistical Investigator Grade-II; Paper III (Finance & Economics) only for those shortlisted for Assistant Audit Officer / Assistant Accounts Officer."],
+  ["Are Employment Junction SSC CGL mock tests free?", "Yes. All CGL Tier 1 full mocks, topic-wise tests, notes and syllabus pages on Employment Junction are free, with no login."]
+ ],
+ "sources": [
+  "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf",
+  "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Important%20Notice%202026_cgle_2026_12092026.pdf",
+  "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Tentative_vacancy_CGLE2026_24092026.pdf",
+  "https://ssc.gov.in"
+ ],
+ "last_checked": "2026-11-29"
+}
