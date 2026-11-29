@@ -21,6 +21,7 @@ from collections import Counter
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import ats  # noqa: E402
+import image  # noqa: E402
 
 SITE = "https://employmentjunction.in"
 API = SITE + "/wp-json/wp/v2"
@@ -83,12 +84,14 @@ def pages_by_slug():
     return out
 
 
-def upsert(slug, title, content, seo_title, desc, pages, parent=0):
+def upsert(slug, title, content, seo_title, desc, pages, parent=0, media=None):
     if DRY:
         print("DRY", slug, len(content))
         return f"{SITE}/{HUB_SLUG}/{slug}/" if parent else f"{SITE}/{slug}/"
     pid = pages.get(slug, {}).get("id")
     body = {"title": title, "slug": slug, "status": "publish", "content": content, "parent": parent}
+    if media:
+        body["featured_media"] = media
     r = json.loads(curl("-X", "POST", f"{API}/pages/{pid}" if pid else f"{API}/pages", body=body) or "{}")
     if "id" not in r:
         print("FAILED", slug, str(r)[:300])
@@ -98,6 +101,18 @@ def upsert(slug, title, content, seo_title, desc, pages, parent=0):
         "rank_math_title": seo_title, "rank_math_description": desc, "rank_math_focus_keyword": f"{title.split(' Careers')[0]} careers"}})
     print("updated" if pid else "created", r["link"])
     return r["link"]
+
+
+def upload_image(path, title, alt):
+    if DRY:
+        return None
+    r = json.loads(curl("-X", "POST", f"{API}/media", "-H", "Content-Type: image/jpeg",
+                        "-H", f'Content-Disposition: attachment; filename="{os.path.basename(path)}"', "--data-binary", "@" + path) or "{}")
+    if "id" not in r:
+        print("image upload FAILED", str(r)[:200])
+        return None
+    curl("-X", "POST", f"{API}/media/{r['id']}", body={"title": title, "alt_text": alt})
+    return r["id"]
 
 
 def city(loc):
@@ -208,11 +223,15 @@ def main():
         upsert(HUB_SLUG, f"Private Jobs in India {YEAR}", "<p>Updating…</p>", f"Private Jobs in India {YEAR} – Latest Company Jobs (Daily)",
                "Latest private company jobs in India from official career sites – banks, IT, pharma, FMCG, hotels, logistics and more.", pages)
         hub_id = pages.get(HUB_SLUG, {}).get("id")
+    if not DRY:
+        image.logo_mod.grab_all([c for c in live if not ONLY or c["slug"] in ONLY])
     rows = []
     for c in live:
         slug = c["slug"] + "-careers"
         snap_f = os.path.join(DATA, c["slug"] + ".json")
-        snap = json.load(open(snap_f)) if os.path.exists(snap_f) else {}
+        raw = json.load(open(snap_f)) if os.path.exists(snap_f) else {}
+        meta = raw if "jobs" in raw else {"jobs": raw}
+        snap = meta["jobs"]
         link = pages.get(slug, {}).get("link") or f"{SITE}/{HUB_SLUG}/{slug}/"
         if ONLY and c["slug"] not in ONLY:
             rows.append((c, link, len(snap)))
@@ -226,13 +245,22 @@ def main():
         new_ids = set() if first_run else {j["url"] for j in jobs if j["url"] not in snap}
         seen = {j["url"]: snap.get(j["url"]) or TODAY.isoformat() for j in jobs}
         name = c["name"]
+        cities = [k for k, _ in Counter(city(j["location"]) for j in jobs).most_common() if k != "Other India"]
+        t = image.tier(len(jobs))
+        if not DRY and (not meta.get("media") or meta.get("tier") != t):  # new page or the "N+ jobs" figure changed
+            img = os.path.join("/tmp", c["slug"] + "-careers.jpg")
+            image.render(c, len(jobs), cities, img)
+            mid = upload_image(img, f"{name} Careers {YEAR}", f"{name} careers {YEAR} – jobs in India")
+            if mid:
+                meta["media"], meta["tier"] = mid, t
         link = upsert(slug, f"{name} Careers {YEAR} – Latest Jobs in India",
                       company_page(c, jobs, new_ids, seen),
                       f"{name} Careers {YEAR}: {len(jobs)} Jobs in India – Apply Online",
                       f"{name} jobs in India {YEAR}: {len(jobs)} current openings with location and official apply link, updated daily.",
-                      pages, parent=hub_id or 0) or link
+                      pages, parent=hub_id or 0, media=meta.get("media")) or link
         if not DRY:
-            json.dump(seen, open(snap_f, "w"), indent=0)
+            meta["jobs"] = seen
+            json.dump(meta, open(snap_f, "w"), indent=0)
         rows.append((c, link, len(jobs)))
     if "--no-hub" not in sys.argv:
         upsert(HUB_SLUG, f"Private Jobs in India {YEAR}", hub_page(rows, extra),
