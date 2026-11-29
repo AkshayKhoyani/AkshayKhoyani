@@ -40,7 +40,7 @@ export function applyTheme(key) {
 }
 
 const rnd = (() => { let s = 99; return () => (s = (s * 16807) % 2147483647) / 2147483647; })();
-function points(n, f, color, size, opacity = 1) {
+export function points(n, f, color, size, opacity = 1) {
   const pos = new Float32Array(n * 3); for (let i = 0; i < n; i++) { const p = f(i); pos.set(p, i * 3); }
   const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.BufferAttribute(pos, 3));
   const c = document.createElement('canvas'); c.width = c.height = 64; const x = c.getContext('2d');
