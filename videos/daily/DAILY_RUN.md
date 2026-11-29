@@ -10,7 +10,7 @@ User ka order (27 Nov 2026). Repo `AkshayKhoyani/AkshayKhoyani`, branch `claude/
 | N, subah, dopahar | BAND | | user baad mein batayega |
 
 > **Slot W trigger ka prompt** "Sun 8:30" likhta hai, par ab wo Friday 7:30 PM par chalta hai; is file ka format sahi hai.
-> **Slot A trigger ka prompt purana hai** (5:30 PM, "30-45 sec, aaj ka close"). Wo ab is file ke 29 Nov wale combo format se override hota hai: 60–90 sec, PART 1 + PART 2 (brokerage) + PART 3 (kal ka plan), 75–100 sec. Agar prompt aur ye file alag kahein, to ye file sahi hai.
+> **Slot A trigger ka prompt purana hai** (5:30 PM, "30-45 sec, aaj ka close"). Wo ab is file ke 29 Nov wale combo format se override hota hai: PART 1 + PART 2 (brokerage) + PART 3 (kal ka plan), 75–100 sec. Agar prompt aur ye file alag kahein, to ye file sahi hai.
 
 ### A combo reel ka format (75–100 sec, lambi chalegi; videos/daily/FORMATS_TV.md dekho)
 #### HOOK (0–2 sec), sabse zaroori (A combo aur W dono)
