@@ -4,6 +4,7 @@ import * as THREE from 'three';
 import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
 import { RoundedBoxGeometry } from 'three/addons/geometries/RoundedBoxGeometry.js';
 import { character } from '/engine/cast.js';
+import { engagement, isOn } from '/engine/engage.js';
 
 const W = 1080, H = 1920;
 const tl = await (await fetch('./timeline.json')).json();
@@ -159,6 +160,8 @@ window.renderFrame = t => {
   x.setTransform(1, 0, 0, 1, 0, 0); x.globalAlpha = 1; x.drawImage(glc, 0, 0);
   beats(t);
   if (t < BRAND) fj.overlays.forEach(o => { x.save(); o(t); x.restore(); });
-  captions(t); if (t < BRAND) { footer(t); chrome(t); } branding(t);
+  const PLAN = [['like', LS(1), LS(1) + 2.0], ['follow', LS(4) + 0.1, LS(4) + 2.3], ['share', LS(5) + 4.6, LS(5) + 6.6, 'Parents ko SHARE ✈️'], ['comment', LS(7) + 1.0, LS(7) + 3.2], ['follow', BRAND + 0.3, T]];
+  if (!isOn(t, PLAN, 'share')) captions(t); if (t < BRAND) chrome(t); branding(t);
+  engagement(x, t, { total: T, plan: PLAN });
 };
 renderFrame(0); window.READY = true;
