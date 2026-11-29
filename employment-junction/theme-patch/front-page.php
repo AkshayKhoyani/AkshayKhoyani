@@ -74,7 +74,8 @@ $ejh_last_update = $ejh_latest ? ejh_ago( $ejh_latest[0], $ejh_now ) : '';
 @keyframes ejhfloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-18px)}}
 .ejh-hero .w{position:relative}.ejh-live{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:999px;padding:6px 14px;font-size:13px;font-weight:700}.ejh-live i{width:9px;height:9px;border-radius:50%;background:#22c55e;box-shadow:0 0 0 0 rgba(34,197,94,.7);animation:ejhping 1.6s infinite}
 @keyframes ejhping{70%{box-shadow:0 0 0 10px rgba(34,197,94,0)}100%{box-shadow:0 0 0 0 rgba(34,197,94,0)}}
-.ejh h1{color:#fff;font-size:clamp(26px,5.4vw,46px);line-height:1.12;font-weight:900;margin:14px 0 8px;letter-spacing:-.5px}.ejh h1 span{background:linear-gradient(90deg,#ffd60a,#ff9f1c);-webkit-background-clip:text;background-clip:text;color:transparent}
+.ejh h1{color:#fff;font-family:"Noto Sans Devanagari","Mukta",Inter,system-ui,sans-serif;font-size:clamp(28px,4.8vw,46px);line-height:1.25;font-weight:800;margin:14px 0 8px;letter-spacing:0}
+.ejh-sub b{color:#fff;font-weight:700}.ejh-search{display:none!important}.ejh-trust{display:flex;flex-wrap:wrap;gap:8px 16px;margin:0 0 16px;font-size:13.5px;font-weight:700;color:#bbf7d0}.ejh h1 span{background:linear-gradient(90deg,#ffd60a,#ff9f1c);-webkit-background-clip:text;background-clip:text;color:transparent}
 .ejh-sub{color:#c7d6f2;margin:0 0 16px;font-size:15.5px;max-width:640px}
 .ejh-search{display:flex;background:#fff;border-radius:14px;padding:5px;max-width:620px;box-shadow:0 12px 30px rgba(0,0,0,.3)}.ejh-search input{flex:1;min-width:0;border:0;outline:0;font-size:16px;padding:10px 12px;color:#0f172a;background:transparent}.ejh-search button{border:0;border-radius:10px;background:linear-gradient(90deg,var(--y),var(--o));color:#071a3d;font-weight:900;padding:0 18px;cursor:pointer;font-size:15px}
 .ejh-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:16px;max-width:520px}.ejh-stats div{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);border-radius:12px;padding:8px 10px}.ejh-stats b{display:block;font-size:20px;color:var(--y);line-height:1.1}.ejh-stats span{font-size:12px;color:#c7d6f2}
@@ -120,11 +121,11 @@ $ejh_last_update = $ejh_latest ? ejh_ago( $ejh_latest[0], $ejh_now ) : '';
 
 <div class="ejh">
 	<section class="ejh-hero">
-		<span class="ejh-orb a"></span><span class="ejh-orb b"></span>
 		<div class="w">
 			<span class="ejh-live"><i></i> LIVE · Last update: <?php echo esc_html( $ejh_last_update ); ?></span>
-			<h1>Sarkari Naukri ki <span>har khabar</span>, sabse pehle.</h1>
-			<p class="ejh-sub">Latest Govt Jobs, Result, Admit Card, Answer Key, Syllabus &amp; Free Mock Test — roz update, official link ke saath.</p>
+			<h1>सरकारी नौकरी की <span>हर ख़बर</span>, सबसे पहले</h1>
+			<p class="ejh-sub">India's trusted portal for <b>Govt Jobs, Results, Admit Cards, Answer Keys, Syllabus</b> &amp; <b>Free Mock Tests</b> — updated every day with the official link.</p>
+			<div class="ejh-trust"><span>✔ Official links</span><span>✔ Daily updates</span><span>✔ 100% free</span></div>
 			<form class="ejh-search" role="search" method="get" action="<?php echo esc_url( home_url( '/' ) ); ?>">
 				<input type="search" name="s" placeholder="Job, exam ya board search karein… (e.g. SSC, Police)" aria-label="Search">
 				<button type="submit">Search</button>
