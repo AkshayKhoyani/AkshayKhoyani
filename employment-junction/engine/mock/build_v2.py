@@ -283,7 +283,7 @@ def catalog():
                                     + (f' · <a href="{html.escape(p["source_key"])}" target="_blank" rel="noopener nofollow">answer key</a>' if p.get("source_key") else "") + ".</p>")})
     if "topic" in ONLY:
         for t, qs in sorted(POOL.items()):
-            if len(qs) < 20 or t in LEGACY.values() or t.endswith(" GK") and t != "Static GK":
+            if len(qs) < (12 if re.match(r"(Physics|Chemistry|Biology|Maths) – ", t) else 20) or t in LEGACY.values() or t.endswith(" GK") and t != "Static GK":
                 continue
             d = Drawer("topic-" + t)
             sel = d.take([t], min(30, len(qs)), random.Random(seed_of(t)))

@@ -10,7 +10,7 @@
  "about": [
   "NEET (UG) is the national entrance test for admission to undergraduate medical courses in India – MBBS, BDS, BAMS, BSMS, BUMS and BHMS. It is conducted by the National Testing Agency (NTA) on behalf of the National Medical Commission (NMC) and the Ministry of Health & Family Welfare, and every medical college in the country – government, private, deemed, AIIMS and JIPMER – admits students on the basis of the NEET rank.",
   "It is a single-day, single-shift, pen-and-paper (OMR) test of 3 hours with 180 compulsory multiple-choice questions from Physics, Chemistry and Biology (Botany & Zoology) for 720 marks. A correct answer gets +4 and a wrong answer −1. The NEET score is also used for B.Sc. Nursing (including Military Nursing Service), BVSc & AH (15% VCI quota) and some other allied courses.",
-  "More than 20 lakh students appear every year, which makes NEET one of the largest exams in the world. Biology carries half the marks, and almost every question is based on NCERT class 11 and 12 textbooks – so a deep, line-by-line command of NCERT plus a lot of timed practice is the surest route to a good rank."
+  "Close to 20 lakh students appear every year (about 20 lakh in 2026), which makes NEET one of the largest exams in the world. Biology carries half the marks, and almost every question is based on NCERT class 11 and 12 textbooks – so a deep, line-by-line command of NCERT plus a lot of timed practice is the surest route to a good rank."
  ],
  "posts": [
   "MBBS (Bachelor of Medicine and Bachelor of Surgery)",
@@ -658,8 +658,49 @@
   }
  ],
  "notes": [],
- "mock_exam_keys": [],
- "mock_topics": [],
+ "mock_exam_keys": [
+  "neet-ug"
+ ],
+ "mock_topics": [
+  "Physics – Units & Measurement",
+  "Physics – Kinematics",
+  "Physics – Laws of Motion",
+  "Physics – Work, Energy & Power",
+  "Physics – Rotational Motion",
+  "Physics – Gravitation",
+  "Physics – Properties of Matter",
+  "Physics – Thermodynamics & Kinetic Theory",
+  "Physics – Oscillations & Waves",
+  "Physics – Electrostatics",
+  "Physics – Current Electricity",
+  "Physics – Magnetism & EMI",
+  "Physics – AC & EM Waves",
+  "Physics – Optics",
+  "Physics – Modern Physics",
+  "Physics – Semiconductors",
+  "Chemistry – Basic Concepts & Mole Concept",
+  "Chemistry – Atomic Structure",
+  "Chemistry – Periodic Table & Chemical Bonding",
+  "Chemistry – Thermodynamics & Equilibrium",
+  "Chemistry – Redox & Electrochemistry",
+  "Chemistry – Solutions & Chemical Kinetics",
+  "Chemistry – s, p, d & f Block Elements",
+  "Chemistry – Coordination Compounds",
+  "Chemistry – GOC & Hydrocarbons",
+  "Chemistry – Haloalkanes, Alcohols & Ethers",
+  "Chemistry – Aldehydes, Ketones, Acids & Amines",
+  "Chemistry – Biomolecules",
+  "Biology – Diversity of Living World",
+  "Biology – Structural Organisation",
+  "Biology – Cell Biology",
+  "Biology – Plant Physiology",
+  "Biology – Human Physiology",
+  "Biology – Reproduction",
+  "Biology – Genetics & Evolution",
+  "Biology – Biology & Human Welfare",
+  "Biology – Biotechnology",
+  "Biology – Ecology"
+ ],
  "pyq_keywords": [],
  "job_search": "NEET",
  "faqs": [

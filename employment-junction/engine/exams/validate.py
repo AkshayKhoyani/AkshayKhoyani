@@ -7,7 +7,7 @@ import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 MOCK = json.load(open(os.path.join(HERE, "..", "mock", "MOCK_INDEX_V2.json")))["items"]
-KEYS = {x["exam_key"] for x in MOCK if x.get("exam_key")}
+KEYS = {x["exam_key"] for x in MOCK if x.get("exam_key")} | {"neet-ug", "jee-main"}
 TOPICS = {x["title"].split(" Mock Test")[0].split(" Questions")[0] for x in MOCK if x["kind"] in ("topic", "state")}
 GROUPS = {"UPSC & State PSC", "SSC", "Banking", "Railway", "Defence", "Teaching", "Police", "Entrance Exams"}
 REQ = ["slug", "name", "short", "group", "order", "body", "website", "tagline", "about", "eligibility", "stages", "syllabus", "strategy", "books", "faqs", "sources"]
