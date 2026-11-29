@@ -114,7 +114,7 @@
   "a": 1,
   "e": "Euglenoids have a protein-rich pellicle that makes their body flexible.",
   "topic": "Biology – Diversity of Living World",
-  "level": "medium"
+  "level": "easy"
  },
  {
   "q": "Match the classes of fungi with their examples: a. Phycomycetes  b. Ascomycetes  c. Basidiomycetes  d. Deuteromycetes; i. Puccinia  ii. Alternaria  iii. Albugo  iv. Claviceps – choose the correct pairs:",
@@ -127,7 +127,7 @@
   "a": 2,
   "e": "Albugo is a phycomycete, Claviceps an ascomycete (sac fungus), Puccinia a basidiomycete (rust) and Alternaria a deuteromycete (imperfect fungus).",
   "topic": "Biology – Diversity of Living World",
-  "level": "medium"
+  "level": "hard"
  },
  {
   "q": "Which of the following statements about viroids is correct?",
@@ -309,7 +309,7 @@
   "a": 0,
   "e": "The mouth of molluscs contains a radula, a file-like rasping organ for feeding.",
   "topic": "Biology – Diversity of Living World",
-  "level": "medium"
+  "level": "easy"
  },
  {
   "q": "Which of the following pairs of organism and phylum is INCORRECTLY matched?",
@@ -374,7 +374,7 @@
   "a": 3,
   "e": "Axile placentation occurs in China rose, tomato and lemon; parietal in mustard and Argemone; free central in Dianthus and Primrose; basal in sunflower and marigold.",
   "topic": "Biology – Structural Organisation",
-  "level": "medium"
+  "level": "hard"
  },
  {
   "q": "Vexillary (papilionaceous) aestivation is characteristic of the flowers of:",
@@ -491,7 +491,7 @@
   "a": 3,
   "e": "When bulliform cells lose turgor under water stress, the leaves curl inwards, reducing water loss.",
   "topic": "Biology – Structural Organisation",
-  "level": "medium"
+  "level": "easy"
  },
  {
   "q": "In the dicot stem, the interfascicular cambium develops from:",
@@ -582,7 +582,7 @@
   "a": 2,
   "e": "In dense regular tissue, collagen fibres lie in parallel rows between fibroblasts, as in tendons (muscle to bone) and ligaments (bone to bone).",
   "topic": "Biology – Structural Organisation",
-  "level": "medium"
+  "level": "easy"
  },
  {
   "q": "Which of the following statements about cardiac muscle tissue is correct?",
@@ -712,7 +712,7 @@
   "a": 3,
   "e": "Lysosomes contain lipases, proteases and carbohydrases that are optimally active at acidic pH.",
   "topic": "Biology – Cell Biology",
-  "level": "medium"
+  "level": "easy"
  },
  {
   "q": "In animal cells, lipid-like steroidal hormones are synthesised in the:",
@@ -738,7 +738,7 @@
   "a": 0,
   "e": "Centromere in the middle = metacentric; slightly away = sub-metacentric; close to the end = acrocentric; terminal = telocentric.",
   "topic": "Biology – Cell Biology",
-  "level": "medium"
+  "level": "hard"
  },
  {
   "q": "According to NCERT, the membrane of human erythrocytes has approximately:",
@@ -829,7 +829,7 @@
   "a": 3,
   "e": "Transferases transfer groups, hydrolases hydrolyse bonds, lyases remove groups forming double bonds without hydrolysis, and ligases join two compounds (e.g., C–O, C–S, C–N bonds).",
   "topic": "Biology – Cell Biology",
-  "level": "medium"
+  "level": "hard"
  },
  {
   "q": "The coenzymes NAD and NADP contain the vitamin:",
@@ -842,7 +842,7 @@
   "a": 2,
   "e": "Coenzymes nicotinamide adenine dinucleotide (NAD) and NADP contain the vitamin niacin.",
   "topic": "Biology – Cell Biology",
-  "level": "medium"
+  "level": "easy"
  },
  {
   "q": "In a human cell in culture that divides once in about 24 hours, the M phase lasts for only about:",
@@ -1063,7 +1063,7 @@
   "a": 1,
   "e": "Bundle sheath cells of C₄ plants are rich in chloroplasts, have thick gas-impervious walls, no intercellular spaces, and contain RuBisCO but lack PEPcase.",
   "topic": "Biology – Plant Physiology",
-  "level": "medium"
+  "level": "hard"
  },
  {
   "q": "Which of the following statements about photorespiration is correct?",
@@ -1219,7 +1219,7 @@
   "a": 0,
   "e": "Auxin was first isolated from human urine; gibberellins from Gibberella fujikuroi causing bakane; kinetin from autoclaved herring sperm DNA; the volatile substance from oranges was ethylene.",
   "topic": "Biology – Plant Physiology",
-  "level": "medium"
+  "level": "hard"
  },
  {
   "q": "Spraying gibberellins on juvenile conifers and the 'bolting' of rosette plants like cabbage demonstrate that gibberellins:",
@@ -1245,7 +1245,7 @@
   "a": 3,
   "e": "Auxin from the growing apical bud inhibits lateral buds (apical dominance); decapitation removes this inhibition.",
   "topic": "Biology – Plant Physiology",
-  "level": "medium"
+  "level": "easy"
  },
  {
   "q": "Ethephon, the most widely used compound as a source of ethylene, is used to:",
@@ -1336,7 +1336,7 @@
   "a": 2,
   "e": "About 97% of O₂ is transported by RBCs (3% in plasma); CO₂ is carried 20–25% as carbamino-haemoglobin, about 70% as bicarbonate and about 7% dissolved in plasma.",
   "topic": "Biology – Human Physiology",
-  "level": "medium"
+  "level": "hard"
  },
  {
   "q": "Under normal physiological conditions, every 100 mL of oxygenated blood delivers to the tissues about:",
@@ -1518,7 +1518,7 @@
   "a": 0,
   "e": "ANF acts as a check on the renin–angiotensin mechanism; it causes vasodilation and thereby decreases blood pressure.",
   "topic": "Biology – Human Physiology",
-  "level": "medium"
+  "level": "easy"
  },
  {
   "q": "A sarcomere, the functional unit of muscle contraction, is the portion of a myofibril between:",
@@ -1583,7 +1583,7 @@
   "a": 1,
   "e": "Myasthenia gravis is autoimmune at the neuromuscular junction; gout is due to uric acid crystals; osteoporosis is reduced bone mass; tetany is muscle spasm due to low Ca²⁺.",
   "topic": "Biology – Human Physiology",
-  "level": "medium"
+  "level": "hard"
  },
  {
   "q": "In a resting neuron, the sodium–potassium pump transports:",
@@ -1622,7 +1622,7 @@
   "a": 0,
   "e": "The pineal secretes melatonin; the thymus thymosins; the adrenal medulla catecholamines (adrenaline, noradrenaline); α-cells of the islets of Langerhans secrete glucagon.",
   "topic": "Biology – Human Physiology",
-  "level": "medium"
+  "level": "hard"
  },
  {
   "q": "Underproduction of hormones by the adrenal cortex alters carbohydrate metabolism, causing acute weakness and fatigue. This disease is:",
@@ -1752,7 +1752,7 @@
   "a": 3,
   "e": "In geitonogamy pollen comes from the same plant, so although a pollinating agent is involved, the pollen is genetically identical.",
   "topic": "Biology – Reproduction",
-  "level": "medium"
+  "level": "hard"
  },
  {
   "q": "Which of the following is a marine seagrass that is water-pollinated?",
@@ -1921,7 +1921,7 @@
   "a": 3,
   "e": "Mitotic divisions of the zygote form 2, 4, 8, 16 daughter cells (blastomeres); the 8–16 celled embryo is a morula, which develops into the blastocyst.",
   "topic": "Biology – Reproduction",
-  "level": "medium"
+  "level": "easy"
  },
  {
   "q": "Saheli, the non-steroidal oral contraceptive pill to be taken once a week, was developed by scientists at:",
@@ -1934,7 +1934,7 @@
   "a": 1,
   "e": "Saheli, a once-a-week non-steroidal preparation with very few side effects, was developed at CDRI, Lucknow.",
   "topic": "Biology – Reproduction",
-  "level": "medium"
+  "level": "easy"
  },
  {
   "q": "Match the intrauterine device with its type: a. Lippes loop  b. Multiload 375  c. LNG-20; i. Hormone-releasing IUD  ii. Non-medicated IUD  iii. Copper-releasing IUD – choose the correct pairs:",
@@ -1947,7 +1947,7 @@
   "a": 0,
   "e": "Lippes loop is non-medicated; CuT, Cu7 and Multiload 375 are copper-releasing; Progestasert and LNG-20 are hormone-releasing IUDs.",
   "topic": "Biology – Reproduction",
-  "level": "medium"
+  "level": "hard"
  },
  {
   "q": "Medical termination of pregnancy (MTP) is considered relatively safe during:",
@@ -2233,7 +2233,7 @@
   "a": 2,
   "e": "Semi-conservative replication gives all hybrid DNA after one generation; after the second, equal amounts of hybrid and light DNA are found.",
   "topic": "Biology – Genetics & Evolution",
-  "level": "medium"
+  "level": "hard"
  },
  {
   "q": "Match the gene of the lac operon with its product: a. i gene  b. z gene  c. y gene  d. a gene; i. Permease  ii. Transacetylase  iii. Repressor  iv. β-galactosidase – choose the correct pairs:",
@@ -2246,7 +2246,7 @@
   "a": 1,
   "e": "The i gene codes for the repressor; z for β-galactosidase (hydrolyses lactose), y for permease (increases permeability to β-galactosides) and a for transacetylase.",
   "topic": "Biology – Genetics & Evolution",
-  "level": "medium"
+  "level": "hard"
  },
  {
   "q": "Which of the following statements about the genetic code is correct?",
@@ -2363,7 +2363,7 @@
   "a": 1,
   "e": "Starting from a point in a geographical area and radiating to other habitats to give rise to different forms is adaptive radiation; Darwin's finches and Australian marsupials are examples.",
   "topic": "Biology – Genetics & Evolution",
-  "level": "medium"
+  "level": "easy"
  },
  {
   "q": "Typhoid fever is caused by ______ and can be confirmed by the ______ test.",
@@ -2532,7 +2532,7 @@
   "a": 0,
   "e": "HIV is a retrovirus; macrophages act as an HIV factory, and the virus progressively decreases helper T-lymphocytes. ELISA is a widely used diagnostic test.",
   "topic": "Biology – Biology & Human Welfare",
-  "level": "medium"
+  "level": "hard"
  },
  {
   "q": "Cancer cells differ from normal cells in that cancer cells:",
@@ -2584,7 +2584,7 @@
   "a": 2,
   "e": "Swiss cheese gets its large holes from CO₂ produced by Propionibacterium sharmanii; Roquefort cheese is ripened by specific fungi.",
   "topic": "Biology – Biology & Human Welfare",
-  "level": "medium"
+  "level": "easy"
  },
  {
   "q": "Match the bioactive molecule with the microbe that produces it: a. Statins  b. Cyclosporin A  c. Streptokinase; i. Streptococcus  ii. Trichoderma polysporum  iii. Monascus purpureus – choose the correct pairs:",
@@ -2649,7 +2649,7 @@
   "a": 1,
   "e": "Spores of Bacillus thuringiensis (Bt) sprayed on plants are eaten by insect larvae; the toxin released in the gut kills caterpillars without harming other insects.",
   "topic": "Biology – Biology & Human Welfare",
-  "level": "medium"
+  "level": "easy"
  },
  {
   "q": "Fungi of the genus Glomus forming mycorrhiza benefit plants mainly by:",
@@ -2675,7 +2675,7 @@
   "a": 2,
   "e": "Aspergillus niger (fungus) produces citric acid, Acetobacter aceti acetic acid, Clostridium butylicum butyric acid and Lactobacillus lactic acid.",
   "topic": "Biology – Biology & Human Welfare",
-  "level": "medium"
+  "level": "hard"
  },
  {
   "q": "Bottled fruit juices are made clearer than homemade juices by the use of:",
@@ -2870,7 +2870,7 @@
   "a": 0,
   "e": "Lysozyme digests bacterial walls, cellulase plant cell walls and chitinase fungal cell walls.",
   "topic": "Biology – Biotechnology",
-  "level": "medium"
+  "level": "hard"
  },
  {
   "q": "The processes of separation and purification of a product after biosynthesis in a bioreactor are collectively called:",
@@ -3026,7 +3026,7 @@
   "a": 3,
   "e": "After removing RNA and proteins (with ribonuclease and protease), chilled ethanol precipitates DNA as a collection of fine threads in suspension, which can be removed by spooling.",
   "topic": "Biology – Biotechnology",
-  "level": "medium"
+  "level": "easy"
  },
  {
   "q": "The logistic (Verhulst–Pearl) growth model of a population is described by:",
@@ -3091,7 +3091,7 @@
   "a": 1,
   "e": "Mutualism benefits both (+/+); competition harms both (−/−); commensalism benefits one with no effect on the other (+/0); amensalism harms one with no effect on the other (−/0).",
   "topic": "Biology – Ecology",
-  "level": "medium"
+  "level": "hard"
  },
  {
   "q": "'Two closely related species competing for the same resources cannot co-exist indefinitely and the competitively inferior one will be eliminated eventually.' This is:",
@@ -3208,7 +3208,7 @@
   "a": 1,
   "e": "Detritivores fragment detritus, soluble nutrients leach into soil, enzymes catabolise it, humus accumulates (humification) and is finally mineralised to release inorganic nutrients.",
   "topic": "Biology – Ecology",
-  "level": "medium"
+  "level": "hard"
  },
  {
   "q": "Which of the following statements about humus is correct?",
@@ -3247,7 +3247,7 @@
   "a": 1,
   "e": "India is one of the 12 mega-diversity countries, with an impressive 8.1 per cent of global species diversity.",
   "topic": "Biology – Ecology",
-  "level": "medium"
+  "level": "easy"
  },
  {
   "q": "In the species–area relationship log S = log C + Z log A, the value of Z for very large areas such as entire continents is found to be:",
@@ -3325,7 +3325,7 @@
   "a": 0,
   "e": "The Earth Summit was held in Rio de Janeiro in 1992; the World Summit on Sustainable Development was held in Johannesburg in 2002.",
   "topic": "Biology – Ecology",
-  "level": "medium"
+  "level": "easy"
  },
  {
   "q": "The mass of living material present at a trophic level at a particular time is called the:",
@@ -3364,6 +3364,6 @@
   "a": 2,
   "e": "The female wasp pollinates the fig inflorescence while searching for egg-laying sites; the fig offers the wasp egg-laying sites and food for its larvae, so both benefit.",
   "topic": "Biology – Ecology",
-  "level": "medium"
+  "level": "easy"
  }
 ]

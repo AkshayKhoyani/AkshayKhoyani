@@ -1,0 +1,430 @@
+{
+ "slug": "jee-advanced",
+ "name": "Joint Entrance Examination (Advanced) – JEE Advanced",
+ "short": "JEE Advanced",
+ "group": "Entrance Exams",
+ "order": 30,
+ "body": "Indian Institutes of Technology (organised by one IIT each year under the Joint Admission Board; JEE Advanced 2027 – IIT Delhi)",
+ "website": "https://jeeadv.ac.in",
+ "tagline": "The entrance exam for the IITs – free guide to JEE Advanced eligibility, the two-paper pattern, syllabus and preparation strategy.",
+ "about": [
+  "JEE (Advanced) is the entrance examination for undergraduate programmes – B.Tech, BS, dual degree, integrated M.Tech and B.Arch – at all the Indian Institutes of Technology (IITs). It is conducted every year by one of the IITs on behalf of the Joint Admission Board; JEE (Advanced) 2026 was organised by IIT Roorkee and JEE (Advanced) 2027 is being organised by IIT Delhi.",
+  "Only the top 2,50,000 candidates (all categories) of the B.E./B.Tech paper of JEE (Main) can register. The exam has two compulsory papers of 3 hours each, held on the same day in computer-based mode. Each paper has Physics, Chemistry and Mathematics, and the question types (single-correct MCQ, multiple-correct with partial marks, numerical answers, matching lists) and marking scheme change from year to year.",
+  "JEE (Advanced) is known for testing deep understanding and problem-solving rather than memory. IIT seats are allotted through JoSAA counselling using the JEE (Advanced) rank, and candidates must also meet the Class 12 performance criterion (75% aggregate or top 20 percentile of their board). Only two attempts in two consecutive years are allowed, so planning the attempt matters."
+ ],
+ "posts": [
+  "B.Tech (4-year) programmes at all IITs",
+  "BS (4-year) programmes in sciences and economics at IITs",
+  "Dual degree (B.Tech + M.Tech) and integrated M.Tech / M.Sc. programmes",
+  "B.Arch at IITs (after qualifying the Architecture Aptitude Test – AAT)",
+  "Seat allotment through JoSAA on the basis of the JEE (Advanced) rank"
+ ],
+ "calendar": [
+  [
+   "JEE (Main) Session 1 & 2",
+   "usually January and April (conducted by NTA)"
+  ],
+  [
+   "JEE (Advanced) registration",
+   "usually late April – early May, after the JEE (Main) result (for 2026: 23 April to 2 May 2026)"
+  ],
+  [
+   "Admit card",
+   "usually about a week before the exam"
+  ],
+  [
+   "Exam (Paper 1 and Paper 2 on the same day)",
+   "usually a Sunday in the second half of May; Paper 1 09:00–12:00 and Paper 2 14:30–17:30 IST (2026 exam: 17 May 2026)"
+  ],
+  [
+   "Candidate responses & provisional answer key",
+   "usually within 1–2 weeks of the exam"
+  ],
+  [
+   "Result",
+   "usually early June (2026 result: 1 June 2026)"
+  ],
+  [
+   "AAT (for B.Arch) and JoSAA counselling",
+   "usually June – July"
+  ]
+ ],
+ "eligibility": {
+  "Criterion A1 – Performance in JEE (Main)": "Be among the top 2,50,000 successful candidates (all categories) in the B.E./B.Tech paper of JEE (Main) of the same year. The split is OPEN 40.5%, GEN-EWS 10%, OBC-NCL 27%, SC 15% and ST 7.5%, with 5% horizontal reservation for PwD in each (for 2027: OPEN 1,01,250 · GEN-EWS 25,000 · OBC-NCL 67,500 · SC 37,500 · ST 18,750, including PwD). The number can be slightly higher because of tied scores.",
+  "Criterion A2 – Age limit": "For JEE (Advanced) 2027: born on or after 1 October 2002. SC, ST and PwD candidates get 5 years' relaxation (born on or after 1 October 1997).",
+  "Criterion A3 – Number of attempts": "Maximum two attempts in two consecutive years.",
+  "Criterion A4 – Class 12 appearance": "You must have appeared in Class 12 (or equivalent) for the first time in 2026 or 2027 with Physics, Chemistry and Mathematics as compulsory subjects (for JEE Advanced 2027). Those who first appeared in 2025 or earlier are not eligible, except candidates of boards that declared 2024-25 results on or after 12 June 2025.",
+  "Criterion A5 – Earlier IIT admission": "You must not have been admitted to an IIT/IISc programme earlier (even if you left it). Candidates admitted only to an IIT preparatory course for the first time in the previous year, or who did not report / withdrew before the last JoSAA round, can appear.",
+  "Class 12 performance for admission": "To get an IIT seat you must have at least 75% aggregate in Class 12 (65% for SC, ST and PwD) or be within the category-wise top 20 percentile of your board, with PCM compulsory (calculated on Physics, Chemistry, Mathematics, a language and one other subject).",
+  "Foreign nationals / OCI-PIO (F)": "Can register directly without JEE (Main), subject to the age, attempts and Class 12 criteria; seats are supernumerary (up to 10% programme-wise)."
+ },
+ "stages": [
+  {
+   "name": "JEE (Main) – Screening",
+   "nature": "Conducted by NTA; the top 2,50,000 candidates of the B.E./B.Tech paper become eligible to register for JEE (Advanced)",
+   "papers": []
+  },
+  {
+   "name": "JEE (Advanced) – Paper 1 and Paper 2 (both compulsory)",
+   "nature": "Computer Based Test, two 3-hour papers on the same day. Each paper has three parts – Physics, Chemistry and Mathematics. The number of questions, types and marking scheme are announced fresh every year and can change. The figures below are of JEE (Advanced) 2026 (official JIC report): 180 marks per paper, 360 in total",
+   "papers": [
+    {
+     "paper": "Paper 1 (09:00–12:00)",
+     "questions": 48,
+     "marks": 180,
+     "duration": "3 hours",
+     "negative": "Yes for MCQ, MSQ and matching-list questions; none for numerical answers (2026)",
+     "note": "Per subject (2026): 4 single-correct MCQs (+3/−1), 4 multiple-correct MSQs (+4 with partial marks, −1), 4 numerical-answer questions (+4, no negative), 4 matching-list questions (+4/−1) = 16 questions, 60 marks"
+    },
+    {
+     "paper": "Paper 2 (14:30–17:30)",
+     "questions": 54,
+     "marks": 180,
+     "duration": "3 hours",
+     "negative": "Yes for MCQ and MSQ; none for numerical answers (2026)",
+     "note": "Per subject (2026): 4 MCQs (+3/−1), 5 MSQs (+4 partial, −1), 5 numerical (+4) and 4 numerical (+2) = 18 questions, 60 marks"
+    }
+   ]
+  },
+  {
+   "name": "Architecture Aptitude Test (AAT) – only for B.Arch",
+   "nature": "Optional; only JEE (Advanced) qualified candidates who want B.Arch at IITs register for it after the result. Qualifying in nature – the seat is still allotted on the JEE (Advanced) rank",
+   "papers": []
+  },
+  {
+   "name": "JoSAA Seat Allotment",
+   "nature": "IIT seats are allotted through the Joint Seat Allocation Authority on the basis of the category-wise JEE (Advanced) rank, choices filled, and the Class 12 performance criterion",
+   "papers": []
+  }
+ ],
+ "syllabus": [
+  {
+   "paper": "Mathematics",
+   "units": [
+    {
+     "title": "Sets, Relations and Functions",
+     "topics": [
+      "Sets, relations, equivalence relations",
+      "Functions – one-one, onto, composition, inverse; graphs of standard functions"
+     ]
+    },
+    {
+     "title": "Algebra",
+     "topics": [
+      "Complex numbers – algebra, modulus and argument, geometric meaning",
+      "Quadratic equations – roots and coefficients, nature of roots",
+      "Arithmetic, geometric and harmonic progressions, sums of finite series",
+      "Logarithms, permutations and combinations, binomial theorem for positive integral index"
+     ]
+    },
+    {
+     "title": "Matrices",
+     "topics": [
+      "Algebra of matrices, determinants and their properties",
+      "Adjoint, inverse and solution of linear equations"
+     ]
+    },
+    {
+     "title": "Probability and Statistics",
+     "topics": [
+      "Addition and multiplication rules, conditional probability, Bayes' theorem, independence",
+      "Mean, median, mode, variance and standard deviation"
+     ]
+    },
+    {
+     "title": "Trigonometry",
+     "topics": [
+      "Trigonometric functions, identities and equations",
+      "Inverse trigonometric functions; properties of triangles"
+     ]
+    },
+    {
+     "title": "Analytical Geometry",
+     "topics": [
+      "Two dimensions: straight lines, pair of lines, circles, parabola, ellipse, hyperbola, locus",
+      "Three dimensions: lines and planes, distance and angles, skew lines"
+     ]
+    },
+    {
+     "title": "Differential Calculus",
+     "topics": [
+      "Limits, continuity and differentiability",
+      "Derivatives of all standard functions, chain rule",
+      "Tangents and normals, increasing/decreasing functions, maxima and minima, Rolle's and mean value theorems"
+     ]
+    },
+    {
+     "title": "Integral Calculus",
+     "topics": [
+      "Indefinite and definite integrals and their properties, fundamental theorem of calculus",
+      "Area under curves",
+      "Formation and solution of first-order differential equations"
+     ]
+    },
+    {
+     "title": "Vectors",
+     "topics": [
+      "Addition, dot and cross products, scalar and vector triple products and their geometric meaning"
+     ]
+    }
+   ]
+  },
+  {
+   "paper": "Physics",
+   "units": [
+    {
+     "title": "General Physics",
+     "topics": [
+      "Units, dimensions, significant figures and errors",
+      "Standard experiments – Vernier callipers, screw gauge, pendulum, Young's modulus, surface tension, viscosity, resonance tube, specific heat, focal length, metre bridge, Ohm's law"
+     ]
+    },
+    {
+     "title": "Mechanics",
+     "topics": [
+      "Kinematics, Newton's laws, friction, work–energy, momentum and collisions",
+      "Rigid-body rotation, moment of inertia, angular momentum, rolling",
+      "Gravitation, satellites and Kepler's laws",
+      "Elasticity, fluids – pressure, buoyancy, Bernoulli, viscosity, surface tension",
+      "SHM, waves on strings, sound, beats, Doppler effect"
+     ]
+    },
+    {
+     "title": "Thermal Physics",
+     "topics": [
+      "Thermal expansion, calorimetry, heat conduction and radiation, Newton's law of cooling",
+      "Kinetic theory, specific heats, first and second laws of thermodynamics, Carnot engine"
+     ]
+    },
+    {
+     "title": "Electricity and Magnetism",
+     "topics": [
+      "Electrostatics – Coulomb's law, field, potential, Gauss's law, capacitors",
+      "Current electricity – Ohm's law, Kirchhoff's laws, RC circuits",
+      "Magnetic effect of current, Biot–Savart and Ampere's laws, force and torque",
+      "Electromagnetic induction, self and mutual inductance, LR, LC and LCR AC circuits"
+     ]
+    },
+    {
+     "title": "Electromagnetic Waves",
+     "topics": [
+      "Characteristics and spectrum of electromagnetic waves"
+     ]
+    },
+    {
+     "title": "Optics",
+     "topics": [
+      "Reflection and refraction, lenses, prisms, total internal reflection, optical instruments",
+      "Wave optics – Young's double-slit interference, single-slit diffraction, polarisation"
+     ]
+    },
+    {
+     "title": "Modern Physics",
+     "topics": [
+      "Atomic nucleus, radioactive decay, binding energy, fission and fusion",
+      "Photoelectric effect, Bohr's model of hydrogen-like atoms, X-rays, de Broglie wavelength"
+     ]
+    }
+   ]
+  },
+  {
+   "paper": "Chemistry",
+   "units": [
+    {
+     "title": "Physical Chemistry",
+     "topics": [
+      "General topics – mole concept, stoichiometry, oxidation states",
+      "Gases and liquids, atomic structure, chemical bonding",
+      "Chemical thermodynamics, chemical and ionic equilibrium",
+      "Electrochemistry, chemical kinetics",
+      "Solid state, solutions and surface chemistry"
+     ]
+    },
+    {
+     "title": "Inorganic Chemistry",
+     "topics": [
+      "Classification of elements and periodicity; hydrogen",
+      "s-block, p-block, d-block and f-block elements",
+      "Coordination compounds",
+      "Isolation of metals, principles of qualitative analysis, environmental chemistry"
+     ]
+    },
+    {
+     "title": "Organic Chemistry",
+     "topics": [
+      "Basic principles – hybridisation, isomerism, IUPAC names, reactive intermediates, electronic effects",
+      "Alkanes, alkenes, alkynes and benzene",
+      "Alkyl halides, alcohols, phenols, ethers, aldehydes, ketones, carboxylic acids and derivatives, amines and diazonium salts, haloarenes",
+      "Biomolecules, polymers and chemistry in everyday life",
+      "Practical organic chemistry – detection of elements and functional groups"
+     ]
+    }
+   ]
+  }
+ ],
+ "strategy": {
+  "intro": "JEE Advanced comes about 4–6 weeks after JEE Main Session 2, but nobody can prepare for it in those weeks alone – it must be built over Class 11 and 12. Read concepts deeply, solve multi-concept problems, and practise the unusual question formats (multiple-correct with partial marks, matching lists, numericals) under time pressure.",
+  "phases": [
+   {
+    "title": "Class 11 year: Concept depth",
+    "tasks": [
+     "Study each chapter from NCERT, then a standard reference book, then solve advanced-level problems",
+     "Mechanics and calculus need the most time – do not rush them",
+     "Maintain a short-notes file of results, tricks and common mistakes"
+    ]
+   },
+   {
+    "title": "Class 12 year (till December): Complete syllabus",
+    "tasks": [
+     "Finish electricity & magnetism, optics, modern physics; organic reaction mechanisms; integral calculus, vectors, 3D and probability",
+     "Solve previous JEE Advanced (and old IIT-JEE) papers chapter-wise",
+     "Revise Class 11 topics every month so they are not forgotten"
+    ]
+   },
+   {
+    "title": "January – April: JEE Main + boards",
+    "tasks": [
+     "Appear in both JEE Main sessions to secure a top-2,50,000 position",
+     "Keep solving 1–2 Advanced-level problem sets a week",
+     "Score at least 75% in boards (or be in your board's top 20 percentile)"
+    ]
+   },
+   {
+    "title": "Last 4–6 weeks: Advanced mode",
+    "tasks": [
+     "Solve full Paper 1 + Paper 2 on the same day, 3 hours each, at the real exam timings",
+     "Practise the latest year's marking scheme – partial marks in MSQs reward careful selection",
+     "Revise formulae and notes; avoid new topics in the last 10 days"
+    ]
+   }
+  ],
+  "tips": [
+   "Read the instructions of every section on exam day – the marking scheme changes each year.",
+   "In multiple-correct questions, mark only the options you are sure of; partial marks are better than −1 or −2.",
+   "Numerical-answer questions often carry no negative marking – always attempt them.",
+   "Both papers count equally and together; do not let a tough Paper 1 spoil your Paper 2.",
+   "Aim for a balanced score – the rank list needs minimum marks in each subject as well as the aggregate.",
+   "Since only two attempts are allowed in consecutive years, take your first attempt seriously."
+  ]
+ },
+ "books": [
+  {
+   "subject": "Foundation",
+   "items": [
+    [
+     "Mathematics, Physics and Chemistry textbooks for Classes 11 and 12",
+     "NCERT"
+    ]
+   ]
+  },
+  {
+   "subject": "Physics",
+   "items": [
+    [
+     "Concepts of Physics (Vol. 1 & 2)",
+     "H.C. Verma"
+    ],
+    [
+     "Problems in General Physics",
+     "I.E. Irodov"
+    ],
+    [
+     "Fundamentals of Physics",
+     "Halliday, Resnick & Walker"
+    ]
+   ]
+  },
+  {
+   "subject": "Mathematics",
+   "items": [
+    [
+     "The Elements of Coordinate Geometry",
+     "S.L. Loney"
+    ],
+    [
+     "Higher Algebra",
+     "Hall & Knight"
+    ],
+    [
+     "Problems Plus in IIT Mathematics",
+     "A. Das Gupta"
+    ]
+   ]
+  },
+  {
+   "subject": "Chemistry",
+   "items": [
+    [
+     "Concise Inorganic Chemistry",
+     "J.D. Lee"
+    ],
+    [
+     "Organic Chemistry",
+     "Morrison & Boyd"
+    ],
+    [
+     "Physical Chemistry",
+     "P.W. Atkins"
+    ]
+   ]
+  },
+  {
+   "subject": "Practice",
+   "items": [
+    [
+     "Previous years' JEE (Advanced) papers with official answer keys",
+     "jeeadv.ac.in archive"
+    ]
+   ]
+  }
+ ],
+ "notes": [],
+ "mock_exam_keys": [],
+ "mock_topics": [],
+ "pyq_keywords": [],
+ "job_search": "JEE Advanced",
+ "faqs": [
+  [
+   "How many candidates can appear in JEE Advanced?",
+   "The top 2,50,000 successful candidates (all categories) in the B.E./B.Tech paper of JEE (Main), split by category (OPEN 40.5%, EWS 10%, OBC-NCL 27%, SC 15%, ST 7.5%, with 5% PwD in each)."
+  ],
+  [
+   "How many attempts are allowed in JEE Advanced?",
+   "A maximum of two attempts in two consecutive years."
+  ],
+  [
+   "What is the age limit for JEE Advanced 2027?",
+   "Born on or after 1 October 2002; SC, ST and PwD candidates get 5 years' relaxation (born on or after 1 October 1997)."
+  ],
+  [
+   "Are both papers of JEE Advanced compulsory?",
+   "Yes. Paper 1 and Paper 2 are both compulsory, each of 3 hours, held on the same day in CBT mode. You must appear in both to be ranked."
+  ],
+  [
+   "What is the JEE Advanced exam pattern?",
+   "It changes every year. In 2026, Paper 1 had 16 questions per subject and Paper 2 had 18 per subject, with 60 marks per subject in each paper (360 total), mixing single-correct, multiple-correct, numerical and matching-list questions."
+  ],
+  [
+   "Is 75% in Class 12 compulsory for IITs?",
+   "You need either 75% aggregate (65% for SC/ST/PwD) in Class 12 or a place in the top 20 percentile of your board, with PCM compulsory."
+  ],
+  [
+   "Which IIT conducts JEE Advanced 2027?",
+   "IIT Delhi is the organising institute for JEE (Advanced) 2027 (JEE Advanced 2026 was organised by IIT Roorkee)."
+  ],
+  [
+   "Is the B.Arch at IITs through JEE Advanced?",
+   "Yes. After qualifying JEE (Advanced) you must also clear the Architecture Aptitude Test (AAT) to be eligible for B.Arch seats."
+  ]
+ ],
+ "sources": [
+  "https://jeeadv.ac.in/",
+  "https://jeeadv.ac.in/eligibility.html",
+  "https://jeeadv.ac.in/admission_criteria.html",
+  "https://jeeadv.ac.in/imp_dates.html",
+  "https://jeeadv.ac.in/documents/exam_date.pdf",
+  "https://jeeadv.ac.in/documents/Result2026PressRelease.pdf",
+  "https://jeeadv.ac.in/reports/2026.pdf"
+ ],
+ "last_checked": "2026-11-29"
+}
