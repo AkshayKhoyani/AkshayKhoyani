@@ -4,6 +4,7 @@
 import * as FJ from '/engine/fj3d.js';
 import { mascot } from '/engine/mascot.js';
 import { engagement, isOn } from '/engine/engage.js';
+import { applyTheme, decorate } from '/engine/cityThemes.js';
 const { THREE, PAL } = FJ;
 const V = (x, y, z) => new THREE.Vector3(x, y, z);
 const M = c => new THREE.MeshLambertMaterial({ color: c, flatShading: true });
@@ -12,11 +13,13 @@ const col = c => COL[c] || c || PAL.gold;
 
 export async function run() {
   const spec = await (await fetch('./spec.json')).json();
+  const TH = applyTheme(spec.theme); // optional look, engine/cityThemes.js
   const fj = await FJ.boot();
   const { L, E, A, scene } = fj, T = fj.tl.total;
   const ROADX = 30, GAP = 78, Z0 = 100;
   const stops = spec.stops.map((s, i) => ({ ...s, z: Z0 - i * GAP }));
   FJ.buildCity(fj, { seed: spec.seed || 11, reserved: stops.flatMap(s => [{ x: ROADX, z: s.z, r: 20 }, { x: ROADX, z: s.z + 34, r: 14 }]) });
+  decorate(fj, TH);
 
   function textTexture(lines, o = {}) {
     const { w = 1024, h = 256, bg = PAL.navy, border = PAL.gold } = o;
