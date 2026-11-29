@@ -1,7 +1,7 @@
 """Build Exam Prep hubs (ej_exam) from engine/exams/data/<slug>.json – see SCHEMA.md.
 
-Usage: python3 engine/exams/build.py [slug ...] [--landing-only] [--no-images]
-  no slugs = every data file; always rebuilds the /competitive-exams/ landing page at the end.
+Usage: python3 engine/exams/build.py <slug> [slug ...] | --all | --landing-only
+  (no arguments = nothing is published; --all = every data file); always rebuilds the /competitive-exams/ landing page at the end.
 """
 import glob
 import html
@@ -232,6 +232,8 @@ def landing():
 
 
 def main():
+    if not ARGS and not ({"--all", "--landing-only"} & set(sys.argv)):
+        raise SystemExit("Nothing published. Usage: build.py <slug> [<slug> ...] | --all | --landing-only")
     if "--landing-only" not in sys.argv:
         files = [os.path.join(HERE, "data", f"{s}.json") for s in ARGS] or sorted(glob.glob(os.path.join(HERE, "data", "*.json")))
         for f in files:

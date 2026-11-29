@@ -1,0 +1,134 @@
+{
+ "slug": "ctet",
+ "name": "CTET – Central Teacher Eligibility Test",
+ "short": "CTET",
+ "group": "Teaching",
+ "order": 10,
+ "body": "Central Board of Secondary Education (CBSE)",
+ "website": "https://ctet.nic.in",
+ "tagline": "Qualify once, stay eligible for life to teach Classes 1–8 in KVS, NVS and other central schools – free CTET guide: syllabus, pattern, strategy and mock tests.",
+ "about": [
+  "The Central Teacher Eligibility Test (CTET) is conducted by CBSE on behalf of the Government of India under the Right to Education Act. Passing the TET is one of the essential conditions for being appointed as a teacher for Classes I to VIII.",
+  "There are two papers: Paper I for those who want to teach Classes I–V (primary stage) and Paper II for Classes VI–VIII (elementary stage). Each paper has 150 one-mark multiple-choice questions in 2½ hours with no negative marking. You may appear in one or both papers. A score of 60% or more (90 out of 150) is treated as a TET pass as per NCTE.",
+  "CTET applies to Central Government schools such as Kendriya Vidyalayas, Navodaya Vidyalayas and Central Tibetan Schools, schools under the UTs listed by CBSE, and CBSE-affiliated schools; unaided private schools and some states may also accept it. The CTET certificate is now valid for life, and you may reappear any number of times to improve your score."
+ ],
+ "posts": [
+  "Primary Teacher (PRT) – Classes I to V (Paper I)",
+  "Trained Graduate Teacher / Upper Primary Teacher – Classes VI to VIII (Paper II)",
+  "Eligibility for teacher recruitment in KVS, NVS, Central Tibetan Schools and UT schools",
+  "Eligibility for teaching Classes I–VIII in CBSE-affiliated and many private schools"
+ ],
+ "calendar": [
+  ["Information bulletin & online application", "usually twice a year, about 2–3 months before the exam (e.g. the September 2026 bulletin was released on 11 May 2026)"],
+  ["Exam", "usually one edition in the first half and one in the second half of the year (the 22nd edition was scheduled for 12–13 December 2026)"],
+  ["Admit card", "usually 2 days before the exam; city intimation about 15 days before"],
+  ["Answer key challenge", "usually 2–4 weeks after the exam"],
+  ["Result", "usually 4–8 weeks after the exam"]
+ ],
+ "eligibility": {
+  "Minimum qualification": "As notified by NCTE in its 'Minimum Qualifications' regulations (amended from time to time) and the recruitment rules of the employer. CBSE asks candidates to check their eligibility on ncte.gov.in before applying.",
+  "Paper I (Classes I–V) – usual route": "Senior Secondary (Class 12) with the required percentage plus a recognised elementary teacher-education course such as the 2-year D.El.Ed. or the 4-year B.El.Ed., or other qualifications accepted by NCTE.",
+  "Paper II (Classes VI–VIII) – usual route": "Graduation plus a recognised teacher-education qualification such as the 2-year D.El.Ed. or a B.Ed. (with the required percentage), or a 4-year integrated course (B.A./B.Sc.Ed., B.El.Ed.) or other qualifications accepted by NCTE.",
+  "Relaxation in marks": "Up to 5% relaxation in the qualifying marks of the minimum educational qualification for SC/ST/OBC/differently-abled candidates, as notified by NCTE.",
+  "Age limit": "The CTET information bulletin does not fix any age limit for appearing; age limits apply at the time of recruitment as per the employer's rules.",
+  "Attempts & validity": "No limit on the number of attempts. The qualifying certificate is valid for life for all categories.",
+  "Application fee": "General/OBC (NCL): ₹1000 for one paper, ₹1200 for both papers. SC/ST/Differently-abled: ₹500 for one paper, ₹600 for both. GST as applicable (fee as per the latest bulletin)."
+ },
+ "stages": [
+  {"name": "Paper I – Primary Stage (Classes I–V)", "nature": "Objective MCQ, OMR based, bilingual (Hindi/English); 1 mark per question; pass mark 60%",
+   "papers": [
+    {"paper": "Child Development and Pedagogy", "questions": 30, "marks": 30, "duration": "2½ hours (whole paper)", "negative": "None", "note": "Focus on learners aged 6–11 years"},
+    {"paper": "Language I (compulsory)", "questions": 30, "marks": 30, "negative": "None", "note": "Language of your choice; tests proficiency in the medium of instruction"},
+    {"paper": "Language II (compulsory)", "questions": 30, "marks": 30, "negative": "None", "note": "Must be different from Language I"},
+    {"paper": "Mathematics", "questions": 30, "marks": 30, "negative": "None", "note": "15 content + 15 pedagogy"},
+    {"paper": "Environmental Studies", "questions": 30, "marks": 30, "negative": "None", "note": "15 content + 15 pedagogy"}
+   ]},
+  {"name": "Paper II – Elementary Stage (Classes VI–VIII)", "nature": "Objective MCQ, OMR based, bilingual (Hindi/English); 1 mark per question; pass mark 60%",
+   "papers": [
+    {"paper": "Child Development and Pedagogy", "questions": 30, "marks": 30, "duration": "2½ hours (whole paper)", "negative": "None", "note": "Focus on learners aged 11–14 years"},
+    {"paper": "Language I (compulsory)", "questions": 30, "marks": 30, "negative": "None", "note": ""},
+    {"paper": "Language II (compulsory)", "questions": 30, "marks": 30, "negative": "None", "note": ""},
+    {"paper": "Mathematics and Science (for Maths & Science teachers)", "questions": 60, "marks": 60, "negative": "None", "note": "Maths 30 (20 content + 10 pedagogy) + Science 30 (20 content + 10 pedagogy)"},
+    {"paper": "OR Social Studies/Social Science (for Social Studies teachers)", "questions": 60, "marks": 60, "negative": "None", "note": "40 content + 20 pedagogy; other teachers choose either this or Maths & Science"}
+   ]}
+ ],
+ "syllabus": [
+  {"paper": "Child Development and Pedagogy (Paper I & II – 30 questions)", "units": [
+   {"title": "Child Development (15 questions)", "topics": ["Concept of development and its relationship with learning", "Principles of child development; influence of heredity and environment", "Socialisation – teachers, parents and peers", "Piaget, Kohlberg and Vygotsky – ideas and critical perspectives", "Child-centred and progressive education", "Critical view of intelligence; multi-dimensional intelligence", "Language and thought", "Gender as a social construct; gender roles and bias in education", "Individual differences based on language, caste, gender, community, religion etc.", "Assessment for learning vs assessment of learning; school-based assessment; CCE", "Framing good questions to check readiness, deepen learning and assess achievement"]},
+   {"title": "Inclusive Education and Children with Special Needs (5 questions)", "topics": ["Learners from disadvantaged and deprived backgrounds", "Children with learning difficulties and impairments", "Talented, creative and specially-abled learners"]},
+   {"title": "Learning and Pedagogy (10 questions)", "topics": ["How children think and learn; why children 'fail' in school", "Basic processes of teaching and learning; learning as a social activity", "Child as a problem solver and 'scientific investigator'", "Alternative conceptions; children's errors as steps in learning", "Cognition and emotions; motivation and learning", "Personal and environmental factors that affect learning"]}
+  ]},
+  {"paper": "Language I and Language II (Paper I & II – 30 questions each)", "units": [
+   {"title": "Comprehension (15 questions)", "topics": ["Language I: two unseen passages – one prose or drama and one poem – with questions on comprehension, inference, grammar and verbal ability", "Language II: two unseen prose passages (literary, narrative, scientific or discursive) with comprehension, grammar and verbal ability questions"]},
+   {"title": "Pedagogy of Language Development (15 questions)", "topics": ["Learning and acquisition of language", "Principles of language teaching", "Role of listening and speaking; language as a tool", "Role of grammar in learning a language", "Challenges of teaching in a diverse classroom; language difficulties, errors and disorders", "Language skills and evaluating listening, speaking, reading and writing", "Teaching-learning materials – textbooks, multimedia, multilingual classroom resources", "Remedial teaching"]},
+   {"title": "Language options", "topics": ["Choose any two different languages from the CTET list – English, Hindi, Assamese, Bengali, Garo, Gujarati, Kannada, Khasi, Malayalam, Manipuri, Marathi, Mizo, Nepali, Odia, Punjabi, Sanskrit, Tamil, Telugu, Tibetan, Urdu, Bodo, Dogri, Kashmiri, Konkani, Maithili, Santhali and Sindhi"]}
+  ]},
+  {"paper": "Paper I – Mathematics (30 questions)", "units": [
+   {"title": "Content (15 questions)", "topics": ["Geometry; shapes and spatial understanding; solids around us", "Numbers; addition and subtraction; multiplication; division", "Measurement; weight; time; volume", "Data handling; patterns; money"]},
+   {"title": "Pedagogical issues (15 questions)", "topics": ["Nature of mathematics and logical thinking; children's reasoning patterns", "Place of mathematics in the curriculum; language of mathematics", "Community mathematics", "Formal and informal evaluation", "Problems of teaching; error analysis", "Diagnostic and remedial teaching"]}
+  ]},
+  {"paper": "Paper I – Environmental Studies (30 questions)", "units": [
+   {"title": "Content (15 questions)", "topics": ["Family and friends – relationships, work and play, animals, plants", "Food", "Shelter", "Water", "Travel", "Things we make and do"]},
+   {"title": "Pedagogical issues (15 questions)", "topics": ["Concept, scope and significance of EVS; integrated EVS", "EVS and environmental education; learning principles", "Relation with science and social science", "Approaches to presenting concepts; activities, experiments and discussion", "CCE; teaching material and aids; problems"]}
+  ]},
+  {"paper": "Paper II – Mathematics and Science (60 questions)", "units": [
+   {"title": "Mathematics content (20 questions)", "topics": ["Number system – knowing our numbers, playing with numbers, whole numbers, integers, fractions", "Algebra – introduction to algebra, ratio and proportion", "Geometry – basic 2-D ideas, elementary shapes (2-D and 3-D), symmetry, constructions", "Mensuration", "Data handling"]},
+   {"title": "Mathematics pedagogy (10 questions)", "topics": ["Nature of mathematics/logical thinking", "Place of mathematics in curriculum; language of mathematics", "Community mathematics; evaluation", "Remedial teaching; problems of teaching"]},
+   {"title": "Science content (20 questions)", "topics": ["Food – sources, components, cleaning food", "Materials of daily use", "The world of the living", "Moving things, people and ideas", "How things work – electric current and circuits, magnets", "Natural phenomena", "Natural resources"]},
+   {"title": "Science pedagogy (10 questions)", "topics": ["Nature and structure of science; aims and objectives", "Understanding and appreciating science", "Approaches and integrated approach", "Observation, experiment and discovery (method of science); innovation", "Text material and aids", "Evaluation – cognitive, psychomotor, affective; problems; remedial teaching"]}
+  ]},
+  {"paper": "Paper II – Social Studies / Social Science (60 questions)", "units": [
+   {"title": "History (part of 40 content questions)", "topics": ["When, where and how; earliest societies; first farmers and herders; first cities", "Early states; new ideas; the first empire; contacts with distant lands", "Political developments; culture and science", "New kings and kingdoms; Sultans of Delhi; architecture; creation of an empire", "Social change; regional cultures", "Establishment of Company power; rural life and society; colonialism and tribal societies", "Revolt of 1857–58; women and reform; challenging the caste system", "The nationalist movement; India after independence"]},
+   {"title": "Geography (part of 40 content questions)", "topics": ["Geography as a social study and as a science", "Earth in the solar system; the globe", "Environment – natural and human", "Air; water", "Human environment – settlement, transport and communication", "Resources – natural and human; agriculture"]},
+   {"title": "Social and Political Life (part of 40 content questions)", "topics": ["Diversity; government; local government; making a living", "Democracy; state government; understanding media; unpacking gender", "The Constitution; parliamentary government; the judiciary", "Social justice and the marginalised"]},
+   {"title": "Pedagogical issues (20 questions)", "topics": ["Concept and nature of Social Science/Social Studies", "Classroom processes, activities and discourse", "Developing critical thinking; enquiry and empirical evidence", "Problems of teaching Social Science", "Primary and secondary sources; project work", "Evaluation"]}
+  ]}
+ ],
+ "strategy": {
+  "intro": "CTET is a test of teaching understanding more than memory: almost half of every paper is pedagogy. Most candidates can prepare well in 3–4 months by combining NCERT content (Classes I–VIII) with pedagogy concepts and a lot of previous-paper practice. There is no negative marking, so attempt every question.",
+  "phases": [
+   {"title": "Weeks 1–3: Child Development & Pedagogy first", "tasks": ["Study the CDP syllabus line by line – development principles, Piaget, Vygotsky, Kohlberg, inclusive education, assessment", "Make one-page notes of each theorist's stages and key terms", "Read the ideas of NCF 2005, RTE Act 2009 and NEP 2020 on learning, assessment and the role of the teacher", "Solve CDP questions from previous CTET papers daily"]},
+   {"title": "Weeks 4–7: Subject content from NCERT", "tasks": ["Paper I: NCERT Maths and EVS books of Classes I–V", "Paper II: NCERT Maths and Science (or History, Geography, Social and Political Life) of Classes VI–VIII", "Note key facts and examples in a small notebook", "Take topic-wise tests on Employment Junction after each unit"]},
+   {"title": "Weeks 8–10: Subject pedagogy and languages", "tasks": ["Study the pedagogy part of each subject – nature of the subject, approaches, evaluation, remedial teaching", "Practise unseen passages and poems in both chosen languages", "Learn language pedagogy terms – acquisition vs learning, skills (LSRW), remedial teaching"]},
+   {"title": "Weeks 11–14: Mock tests and revision", "tasks": ["Solve the last 8–10 CTET papers in 2½ hours", "Take full-length CTET mock tests on Employment Junction twice a week", "Revise your notes on theorists, NCF/NEP ideas and pedagogy terms", "Aim for at least 100/150 in mocks to be safe above the 90-mark pass line"]}
+  ],
+  "tips": [
+   "About half of each paper is pedagogy – choose the most child-centred, activity-based and inclusive option when in doubt.",
+   "There is no negative marking, so never leave a question blank.",
+   "Language I and Language II are compulsory; pick the two languages you read most comfortably.",
+   "Paper II candidates must choose Maths & Science or Social Studies – choose based on the subject you will teach.",
+   "Previous papers repeat concepts (Piaget's stages, Vygotsky's ZPD, formative assessment, inclusive education) – learn them deeply.",
+   "If you want to teach both primary and upper primary classes, appear in both papers in the same edition."
+  ]
+ },
+ "books": [
+  {"subject": "Child Development & Pedagogy", "items": [["Child Development and Pedagogy for CTET & TETs", "Arihant"]]},
+  {"subject": "Content (NCERT)", "items": [["NCERT Mathematics and EVS (Classes I–V)", "NCERT"], ["NCERT Mathematics, Science and Social Science (Classes VI–VIII)", "NCERT"]]},
+  {"subject": "Paper I complete guide", "items": [["CTET Success Master Paper-I (Class I–V)", "Arihant"]]},
+  {"subject": "Paper II complete guide", "items": [["CTET Success Master Paper-II Mathematics & Science", "Arihant"], ["CTET Success Master Paper-II Social Studies/Social Science", "Arihant"]]},
+  {"subject": "Previous papers", "items": [["CTET Solved Papers (Paper I & II)", "Arihant"]]}
+ ],
+ "notes": [],
+ "mock_exam_keys": ["ctet-paper-1", "ctet-paper-2-maths-science", "ctet-paper-2-social-studies"],
+ "mock_topics": ["Child Development & Pedagogy", "NEP 2020", "English Grammar", "English Vocabulary", "Environment", "Biology", "Physics", "Chemistry", "Ancient History", "Medieval History", "Modern History", "Indian Geography", "Constitution & Panchayati Raj", "Number System", "Geometry", "Mensuration", "Algebra"],
+ "pyq_keywords": ["CTET"],
+ "job_search": "CTET",
+ "faqs": [
+  ["What is the passing mark in CTET?", "60% or more, i.e. 90 out of 150, as per NCTE. School managements may give concessions to SC/ST, OBC and differently-abled candidates as per their reservation policy."],
+  ["Is there negative marking in CTET?", "No. Each question carries 1 mark and there is no negative marking."],
+  ["How long is the CTET certificate valid?", "For life, for all categories. You can also reappear later to improve your score."],
+  ["Which CTET paper should I give?", "Paper I to teach Classes I–V, Paper II to teach Classes VI–VIII. To teach both levels, appear in both papers."],
+  ["Is there an age limit for CTET?", "The CTET bulletin does not fix an age limit for appearing in the test; age limits apply when you apply for a teaching job, as per the recruiting organisation's rules."],
+  ["What is the CTET fee?", "General/OBC (NCL): ₹1000 for one paper and ₹1200 for both. SC/ST/Differently-abled: ₹500 for one paper and ₹600 for both (as per the latest bulletin)."],
+  ["Does CTET guarantee a job?", "No. CTET is an eligibility test; it is one of the conditions for appointment. Jobs are given through separate recruitments by KVS, NVS, state governments and schools."],
+  ["Are Employment Junction's CTET mock tests free?", "Yes – full CTET Paper I and Paper II mock tests, topic tests and guides are free with no login."]
+ ],
+ "sources": [
+  "https://ctet.nic.in/",
+  "https://ctet.nic.in/information-bulletin/",
+  "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/05/202605111250310617.pdf",
+  "https://cdnbbsr.s3waas.gov.in/s3443dec3062d0286986e21dc0631734c9/uploads/2026/09/20260914325514446.pdf",
+  "https://ncte.gov.in"
+ ],
+ "last_checked": "2026-11-29"
+}

@@ -1,0 +1,120 @@
+{
+ "slug": "up-police-constable",
+ "name": "UP Police Constable (Constable Civil Police & Equivalent Posts) Recruitment",
+ "short": "UP Police Constable",
+ "group": "Police",
+ "order": 10,
+ "body": "Uttar Pradesh Police Recruitment & Promotion Board (UPPRPB)",
+ "website": "https://uppbpb.gov.in",
+ "tagline": "India's biggest constable recruitment – free UP Police Constable guide: syllabus, exam pattern, physical standards, strategy and mock tests.",
+ "about": [
+  "The Uttar Pradesh Police Recruitment & Promotion Board (UPPRPB), Lucknow, recruits Constables (Aarakshi) for the UP Police through direct recruitment. The latest drive, 'Direct Recruitment-2025', advertised 32,679 posts on 31 December 2025 – Constable Civil Police (men and women), Constable PAC/Armed Police, Constable UP Special Security Force, women Constables for the women battalions, Mounted Police Constables and Jail Warders (men and women).",
+  "Selection has four steps: an offline OMR written exam of 150 questions for 300 marks, document verification and physical standard test (DV/PST), a qualifying physical efficiency test (PET – a timed run) and a medical test. The final selection is made on written-exam merit cum the order of post preference given in the form, as per reservation rules.",
+  "The posts are in Pay Level 3 (₹21,700–69,100). The written test covers General Knowledge (including special questions on Uttar Pradesh), General Hindi, Numerical & Mental Ability and Reasoning – all at about Class 12 level – so a disciplined plan of a few months is enough for a well-prepared candidate."
+ ],
+ "posts": [
+  "Constable Civil Police (Male/Female)",
+  "Constable PAC / Armed Police (Male)",
+  "Constable UP Special Security Force (Male)",
+  "Female Constable – Women Battalions (Lucknow, Badaun, Gorakhpur)",
+  "Constable Mounted Police (Male)",
+  "Jail Warder (Male)",
+  "Jail Warder (Female)"
+ ],
+ "calendar": [
+  ["Notification & online application", "irregular – depends on vacancies (Recruitment-2025: notified 31 December 2025; applications till 30 January 2026)"],
+  ["Written exam", "usually 4–6 months after the application window (Recruitment-2025: 8, 9 and 10 June 2026 in 6 shifts)"],
+  ["Answer key & objections", "usually 1–3 weeks after the written exam"],
+  ["DV/PST", "usually 2–3 months after the written exam"],
+  ["PET", "usually after DV/PST"],
+  ["Final result", "usually 3–5 months after the written exam (Recruitment-2025: 14 October 2026)"]
+ ],
+ "eligibility": {
+  "Nationality": "Citizen of India, or a Tibetan refugee who came before 1 January 1962 to settle permanently, or a person of Indian origin who migrated from specified countries – the latter two need an eligibility certificate.",
+  "Educational qualification": "Class 12 (Intermediate) pass from a board established by law in India, or an equivalent qualification. Candidates still appearing in Class 12 are not eligible.",
+  "Preferential qualifications": "No extra marks, but used to break ties: NIELIT/DOEACC 'O' level certificate, at least 2 years in the Territorial Army, or NCC 'B' certificate.",
+  "Age limit (as per rules)": "Men 18–22 years and women 18–25 years, counted on 1 July of the recruitment year. Upper age relaxation of 5 years for SC, ST and OBC (Uttar Pradesh domicile only) and other relaxations as per rules.",
+  "Age limit – Recruitment-2025 (one-time 3-year relaxation)": "A one-time 3-year relaxation for all categories was given by corrigendum dated 5 January 2026. General/EWS men: born 2 July 2000 to 1 July 2007; General/EWS women: 2 July 1997 to 1 July 2007; SC/ST/OBC men: 2 July 1995 to 1 July 2007; SC/ST/OBC women: 2 July 1992 to 1 July 2007.",
+  "Height (PST)": "Men: 168 cm for General, OBC and SC; 160 cm for ST. Women: 152 cm for General, OBC and SC; 147 cm for ST.",
+  "Chest (men only)": "General, OBC and SC: 79 cm unexpanded and at least 84 cm expanded; ST: 77 cm unexpanded and at least 82 cm expanded. A minimum expansion of 5 cm is compulsory.",
+  "Weight (women only)": "Minimum 40 kg.",
+  "Physical efficiency (PET)": "Men must complete a 4.8 km run in 25 minutes; women must complete a 2.4 km run in 14 minutes. PET is qualifying only.",
+  "Application fee": "Recruitment-2025: ₹500 for General/EWS/OBC and ₹400 for SC/ST candidates."
+ },
+ "stages": [
+  {"name": "Written Examination", "nature": "Offline, OMR based, objective – 150 questions × 2 marks = 300 marks; questions in Hindi and English except General Hindi; normalisation when held in several shifts",
+   "papers": [
+    {"paper": "General Knowledge + General Hindi + Numerical & Mental Ability + Mental Aptitude, IQ & Reasoning", "questions": 150, "marks": 300, "duration": "2 hours", "negative": "No negative marking was stated in the official written-exam notice for Recruitment-2025 (check the notice of each new recruitment)", "note": "Minimum to qualify: 30% (Unreserved), 25% (EWS and OBC), 20% (SC/ST). Subject-wise question split is not fixed in the notice; recent papers had about 37–38 questions per subject."}
+   ]},
+  {"name": "Document Verification & Physical Standard Test (DV/PST)", "nature": "Qualifying – height, chest (men) and weight (women) measured by the board's team; earlier or private measurements are not accepted", "papers": []},
+  {"name": "Physical Efficiency Test (PET)", "nature": "Qualifying – men 4.8 km in 25 minutes, women 2.4 km in 14 minutes", "papers": []},
+  {"name": "Medical Examination & Final Selection", "nature": "Final selection on written-exam merit cum order of post preference, as per reservation", "papers": []}
+ ],
+ "syllabus": [
+  {"paper": "General Knowledge (Saamanya Gyan)", "units": [
+   {"title": "Static GK", "topics": ["General science", "History of India", "Indian Constitution", "Indian economy and culture", "Indian agriculture, commerce and trade", "Population, environment and urbanisation", "Geography of India, world geography and natural resources"]},
+   {"title": "Uttar Pradesh special", "topics": ["Education, culture and social customs of Uttar Pradesh", "Revenue, police and general administration in Uttar Pradesh"]},
+   {"title": "Security and society", "topics": ["Human rights", "Internal security and terrorism", "Cyber crime", "Social media communication"]},
+   {"title": "Current affairs and general awareness", "topics": ["India and its neighbours", "Current events of national and international importance", "National and international organisations", "Demonetisation and its impact; Goods and Services Tax", "Awards and honours; countries, capitals and currencies", "Important days; research and discoveries; books and authors"]}
+  ]},
+  {"paper": "General Hindi (Saamanya Hindi)", "units": [
+   {"title": "Hindi language and literature", "topics": ["Hindi and other Indian languages", "Famous poets and writers and their works", "Awards in Hindi literature", "Unseen passage (apathit bodh)"]},
+   {"title": "Hindi grammar (vyakaran)", "topics": ["Varnamala; tatsam-tadbhav", "Paryayvachi, vilom, anekarthi shabd and vakyansh ke liye ek shabd", "Samroopi bhinnarthak shabd; ashuddh vakyon ko shuddh karna", "Ling, vachan, karak, sarvanam, visheshan, kriya, kaal, vachya, avyay", "Upsarg, pratyay, sandhi, samas, viram chinh", "Muhavare and lokoktiyan", "Ras, chhand and alankar"]}
+  ]},
+  {"paper": "Numerical & Mental Ability", "units": [
+   {"title": "Arithmetic", "topics": ["Number system, simplification, decimals and fractions", "HCF and LCM", "Ratio and proportion, percentage", "Profit and loss, discount", "Simple and compound interest, partnership", "Average, time and work, time and distance", "Use of tables and graphs, mensuration", "Arithmetical computations and analytical tasks"]},
+   {"title": "Mental ability", "topics": ["Logical diagrams; symbol-relationship interpretation", "Perception test; word formation test", "Letter and number series; word and alphabet analogy", "Common sense test; direction sense test", "Logical interpretation of data; forcefulness of argument; determining implied meanings"]}
+  ]},
+  {"paper": "Mental Aptitude, IQ & Reasoning Ability", "units": [
+   {"title": "Mental aptitude and IQ", "topics": ["Relationship and analogy tests", "Spotting the odd one out; series completion", "Coding and decoding; direction sense; blood relations", "Problems based on alphabet; time sequence test", "Venn diagrams and chart-type tests; mathematical ability test; arranging in order"]},
+   {"title": "Reasoning", "topics": ["Analogies, similarities and differences", "Space visualisation; visual memory; discrimination; observation", "Problem solving, analysis, judgement and decision making", "Relationship concepts; arithmetical reasoning", "Verbal and figure classification; arithmetical number series", "Dealing with abstract ideas and symbols"]}
+  ]}
+ ],
+ "strategy": {
+  "intro": "UP Police Constable is a high-competition exam where a few marks change your rank. The written test decides the merit, while PST and PET are qualifying – so prepare the written paper seriously and keep your running practice going from the first day.",
+  "phases": [
+   {"title": "Month 1: Basics", "tasks": ["Read the official syllabus (Appendix-1 of the notice) and note all four subjects", "Revise Class 8–10 maths basics: percentage, ratio, average, interest, time and work", "Start Hindi grammar topic by topic – sandhi, samas, muhavare, paryayvachi, vilom", "Begin running 2–3 km daily (men) or 1–2 km (women) and build up slowly"]},
+   {"title": "Months 2–3: Full syllabus", "tasks": ["Cover GK from one standard book – history, polity, geography, economy, science", "Read Uttar Pradesh GK separately – districts, culture, festivals, administration, schemes", "Practise reasoning daily – analogy, series, coding-decoding, blood relation, direction", "Take topic-wise mock tests on Employment Junction after each topic"]},
+   {"title": "Month 4: Practice and speed", "tasks": ["Solve previous UP Police Constable papers in 2 hours", "Take the full UP Police Constable mock test on Employment Junction every week", "Revise current affairs of the last 8–12 months", "Men: practise 4.8 km in under 25 minutes; women: 2.4 km in under 14 minutes"]},
+   {"title": "Last 3–4 weeks", "tasks": ["Two full mocks per week and careful analysis", "Revise Hindi grammar rules and UP GK notes daily", "Keep documents (Class 10 and 12 certificates, caste/domicile, EWS) ready for DV/PST"]}
+  ],
+  "tips": [
+   "Minimum qualifying marks are 30% for Unreserved, 25% for EWS/OBC and 20% for SC/ST – but the real cut-off is much higher, so aim high.",
+   "General Hindi is scoring; most questions are direct grammar rules and muhavare.",
+   "Uttar Pradesh GK (districts, culture, administration) appears every year – keep separate notes.",
+   "Check the negative-marking rule in the written-exam notice of your recruitment – it has changed between recruitments.",
+   "PET is pass/fail; practise the full distance in time well before the exam, not after the result.",
+   "Use only the official website uppbpb.gov.in for notices – the board warns against fake news and paper-leak rumours."
+  ]
+ },
+ "books": [
+  {"subject": "Complete guide", "items": [["UP Police Constable Guide (Hindi)", "Arihant"]]},
+  {"subject": "General Hindi", "items": [["Samanya Hindi", "Dr. Vasudev Nandan Prasad"], ["Lucent's Samanya Hindi", "Lucent Publications"]]},
+  {"subject": "General Knowledge", "items": [["Lucent's Samanya Gyan", "Lucent Publications"], ["Uttar Pradesh Samanya Gyan", "Arihant"]]},
+  {"subject": "Numerical Ability", "items": [["Quantitative Aptitude for Competitive Examinations", "R.S. Aggarwal"]]},
+  {"subject": "Reasoning", "items": [["A Modern Approach to Verbal & Non-Verbal Reasoning", "R.S. Aggarwal"]]}
+ ],
+ "notes": [],
+ "mock_exam_keys": ["up-police-constable"],
+ "mock_topics": ["Uttar Pradesh GK", "Current Affairs", "Static GK", "Ancient History", "Medieval History", "Modern History", "Art & Culture", "Constitution & Panchayati Raj", "Indian Geography", "World Geography", "Economy", "Physics", "Chemistry", "Biology", "Number System", "Simplification", "Percentage", "Profit & Loss", "Simple Interest", "Ratio & Proportion", "Average", "Time & Work", "Speed Time Distance", "Mensuration", "Analogy", "Classification", "Coding-Decoding", "Blood Relation", "Direction", "Order & Ranking"],
+ "pyq_keywords": ["UP Police"],
+ "job_search": "UP Police Constable",
+ "faqs": [
+  ["What is the qualification for UP Police Constable?", "Class 12 (Intermediate) pass from a recognised board. Candidates still appearing in Class 12 cannot apply."],
+  ["What is the age limit for UP Police Constable?", "As per rules, men 18–22 years and women 18–25 years on 1 July of the recruitment year, with 5 years' relaxation for SC/ST/OBC of UP. For Recruitment-2025 a one-time 3-year extra relaxation was given to all categories."],
+  ["What is the UP Police Constable exam pattern?", "One offline OMR paper of 150 questions (2 marks each, 300 marks) in 2 hours, covering General Knowledge, General Hindi, Numerical & Mental Ability and Mental Aptitude/IQ/Reasoning."],
+  ["Is there negative marking in UP Police Constable?", "The official written-exam notice for Recruitment-2025 did not state any negative marking. Rules have differed between recruitments, so always check the notice of your recruitment."],
+  ["What is the height required for UP Police Constable?", "Men: 168 cm (General/OBC/SC) or 160 cm (ST). Women: 152 cm (General/OBC/SC) or 147 cm (ST). Men also need chest 79–84 cm (ST 77–82 cm) with at least 5 cm expansion; women need a minimum weight of 40 kg."],
+  ["How much running is there in the UP Police PET?", "Men must run 4.8 km in 25 minutes and women 2.4 km in 14 minutes. The PET is qualifying only."],
+  ["How is the final merit decided?", "On the marks of the written exam (normalised if held in several shifts) and your order of post preference, as per reservation – DV/PST, PET and medical are qualifying."],
+  ["Is the Employment Junction UP Police mock test free?", "Yes – the full UP Police Constable mock test, topic tests including Uttar Pradesh GK, and this guide are free with no login."]
+ ],
+ "sources": [
+  "https://uppbpb.gov.in/Home/Notice",
+  "https://uppbpb.gov.in/FilesUploaded/Notice/CONSTABLE-VIGYAPTIc7be0cc8-3365-471e-9237-447c528d341a.pdf",
+  "https://uppbpb.gov.in/FilesUploaded/Notice/20260105182150533dbb2e665-07ea-428e-972a-9f75e7701fcf.pdf",
+  "https://uppbpb.gov.in/FilesUploaded/Notice/CONST-25OMRVIGGYAPTI05-02-2026590e47bd-d973-4a45-9007-b2a0a048b4f4.pdf",
+  "https://uppbpb.gov.in/FilesUploaded/Notice/IMG_00012c883b76-d826-4ad7-8263-f1fb7cecdcff.pdf"
+ ],
+ "last_checked": "2026-11-29"
+}

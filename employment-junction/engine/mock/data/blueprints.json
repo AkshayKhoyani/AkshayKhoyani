@@ -2617,9 +2617,9 @@
   "sections": [
    {
     "name": "Mathematics",
-    "questions": 20,
+    "questions": 23,
     "topics": {
-     "Number System": 2,
+     "Number System": 5,
      "Simplification": 1,
      "HCF & LCM": 1,
      "Percentage": 1,
@@ -2642,11 +2642,11 @@
    },
    {
     "name": "General Intelligence and Reasoning",
-    "questions": 25,
+    "questions": 29,
     "topics": {
      "Analogy": 2,
      "Classification": 2,
-     "Series": 3,
+     "Series": 7,
      "Coding-Decoding": 2,
      "Mathematical Operations": 2,
      "Blood Relation": 2,
@@ -2663,31 +2663,17 @@
    },
    {
     "name": "Basic Science and Engineering",
-    "questions": 20,
+    "questions": 23,
     "topics": {
-     "Physics": 8,
+     "Physics": 11,
      "Chemistry": 6,
      "Biology": 6
     },
     "weight_basis": "estimated from recent papers",
     "note": "Physics/Chemistry/Biology plus engineering drawing, units, measurement, work-power-energy, heat; mapped to Physics/Chemistry/Biology"
-   },
-   {
-    "name": "General Awareness on Current Affairs",
-    "questions": 10,
-    "topics": {
-     "Polity": 1,
-     "Indian Geography": 1,
-     "Modern History": 1,
-     "Economy": 1,
-     "Static GK": 1,
-     "Computer": 1,
-     "Current Affairs": 4
-    },
-    "weight_basis": "estimated from recent papers"
    }
   ],
-  "notes": "75 Q, 60 min, 1/3 negative (official). CBT-1 is qualifying. Topic weights estimated."
+  "notes": "As per CEN 01/2026, CBT-1 (75 questions, 60 minutes, -1/3) covers Mathematics, General Intelligence & Reasoning and Basic Science & Engineering only (General Awareness removed). The notice does not publish the section-wise split, so the split here is estimated from the earlier pattern."
  },
  "ibps-po-prelims": {
   "exam": "IBPS PO Prelims (CRP PO/MT-XVI)",

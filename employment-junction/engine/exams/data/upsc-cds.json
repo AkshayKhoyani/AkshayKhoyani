@@ -1,0 +1,140 @@
+{
+ "slug": "upsc-cds",
+ "name": "UPSC Combined Defence Services Examination (CDS)",
+ "short": "UPSC CDS",
+ "group": "Defence",
+ "order": 20,
+ "body": "Union Public Service Commission (UPSC)",
+ "website": "https://upsc.gov.in",
+ "tagline": "The graduate's gateway to IMA, INA, Air Force Academy and OTA – free CDS guide: syllabus, exam pattern, SSB, strategy and practice tests.",
+ "about": [
+  "The Combined Defence Services Examination (CDS) is conducted by UPSC twice a year for graduates who want to become commissioned officers. It fills seats at the Indian Military Academy (IMA) Dehradun, Indian Naval Academy (INA) Ezhimala, Air Force Academy (AFA) Hyderabad and Officers' Training Academy (OTA) Chennai.",
+  "IMA, INA and AFA lead to a Permanent Commission and need three written papers – English, General Knowledge and Elementary Mathematics. OTA leads to a Short Service Commission (Non-Technical) for men and women and needs only English and General Knowledge. Written qualifiers then face a Services Selection Board (SSB) interview and a medical test.",
+  "The written exam is objective and of graduate level (Maths is of Class 10 level), but the competition is tough because seats are few – usually a few hundred per cycle. Good English, steady GK and SSB-ready personality decide the final merit."
+ ],
+ "posts": [
+  "Indian Military Academy (IMA), Dehradun – Permanent Commission in the Army",
+  "Indian Naval Academy (INA), Ezhimala – Executive Branch (General Service/Hydro)",
+  "Air Force Academy (AFA), Hyderabad – Flying Branch (Pre-Flying training)",
+  "Officers' Training Academy (OTA), Chennai – Short Service Commission (Non-Technical) for Men",
+  "Officers' Training Academy (OTA), Chennai – Short Service Commission (Non-Technical) for Women"
+ ],
+ "calendar": [
+  ["CDS (I) notification & online application", "usually December"],
+  ["CDS (I) written exam", "usually April"],
+  ["CDS (II) notification & online application", "usually May – June"],
+  ["CDS (II) written exam", "usually September (CDS-II 2026 was held on 13 September 2026)"],
+  ["Written result", "usually about a month after the exam"],
+  ["SSB interviews", "a few months after the written result (OTA-only candidates are usually called later than IMA/INA/AFA candidates)"],
+  ["Course commencement", "IMA/INA/AFA courses usually start in January (CDS-I) or July (CDS-II) of the next year; OTA courses usually start in April or October"]
+ ],
+ "eligibility": {
+  "IMA (age & status)": "19 to 24 years; unmarried men only (exact birth dates are given in each notification – for CDS-II 2026: born not earlier than 1 July 2003 and not later than 1 July 2008).",
+  "INA (age & status)": "19 to 24 years; unmarried men only.",
+  "AFA (age & status)": "20 to 24 years as on the course start date (up to 26 years for holders of a valid DGCA Commercial Pilot Licence). Candidates below 25 must be unmarried; marriage is not allowed during training.",
+  "OTA – SSC Men (age & status)": "19 to 25 years; unmarried men only.",
+  "OTA – SSC Women (age & status)": "19 to 25 years; unmarried women, or issueless widows/divorcees who have not remarried. In the CDS-II 2026 notification women were considered only for OTA (SSC Women Non-Technical).",
+  "Qualification – IMA & OTA": "Degree of a recognised university or equivalent.",
+  "Qualification – INA": "Degree in Engineering, or B.Sc. with Physics as a core/elective subject (with Physics and Mathematics at 10+2).",
+  "Qualification – AFA": "Degree of a recognised university with Physics and Mathematics at 10+2 level, or Bachelor of Engineering.",
+  "Final-year students": "Can apply; proof of passing the degree must be submitted by the dates fixed for each academy in the notification.",
+  "Nationality": "Citizen of India, or a subject of Nepal, or a person of Indian origin who migrated from specified countries to settle in India (with certificate of eligibility where required).",
+  "Physical & medical standards": "As per the Joint Order Manual of Medical Standards for Entry into Armed Forces (joinindianarmy.nic.in). AFA candidates must also clear CPSS (pilot aptitude test).",
+  "Application fee": "₹200 (usually). Women and SC/ST candidates are exempted; OBC/EWS candidates pay the full fee."
+ },
+ "stages": [
+  {"name": "Written Examination – for IMA, INA and AFA", "nature": "Objective (MCQ), OMR based – 300 marks",
+   "papers": [
+    {"paper": "English (Code 11)", "questions": 120, "marks": 100, "duration": "2 hours", "negative": "1/3 of the marks of the question", "note": "Set in English only"},
+    {"paper": "General Knowledge (Code 12)", "questions": 120, "marks": 100, "duration": "2 hours", "negative": "1/3 of the marks of the question", "note": "Set in Hindi and English"},
+    {"paper": "Elementary Mathematics (Code 13)", "questions": 100, "marks": 100, "duration": "2 hours", "negative": "1/3 of the marks of the question", "note": "Matriculation (Class 10) standard; set in Hindi and English"}
+   ]},
+  {"name": "Written Examination – for OTA only", "nature": "Objective (MCQ) – 200 marks",
+   "papers": [
+    {"paper": "English (Code 11)", "questions": 120, "marks": 100, "duration": "2 hours", "negative": "1/3 of the marks of the question", "note": ""},
+    {"paper": "General Knowledge (Code 12)", "questions": 120, "marks": 100, "duration": "2 hours", "negative": "1/3 of the marks of the question", "note": "No Maths paper for OTA"}
+   ]},
+  {"name": "SSB Intelligence and Personality Test", "nature": "300 marks for IMA/INA/AFA and 200 marks for OTA (equal to the written marks); two-stage process",
+   "papers": [
+    {"paper": "Stage I – Officer Intelligence Rating (OIR) tests + Picture Perception & Description Test (PP&DT)", "note": "Screening stage"},
+    {"paper": "Stage II – Interview, Group Testing Officer tasks, Psychology tests and Conference", "note": "Over about 4 days"},
+    {"paper": "CPSS (Computerised Pilot Selection System)", "note": "For AFA (flying) candidates; AFA must be the first choice"}
+   ]},
+  {"name": "Medical Examination & Final Merit", "nature": "Separate merit lists per academy on written + SSB marks, subject to medical fitness and order of preference", "papers": []}
+ ],
+ "syllabus": [
+  {"paper": "English (Code 11)", "units": [
+   {"title": "Understanding of English and workmanlike use of words", "topics": ["Spotting errors and sentence improvement", "Fill in the blanks (prepositions, articles, tenses)", "Synonyms, antonyms and vocabulary in context", "Ordering of words and sentences", "Reading comprehension passages", "Idioms and phrases, one-word substitution, cloze test"]}
+  ]},
+  {"paper": "General Knowledge (Code 12)", "units": [
+   {"title": "Current events", "topics": ["National and international events", "Defence news, sports, awards, summits and organisations", "Government schemes and reports"]},
+   {"title": "Everyday science (as expected of an educated person)", "topics": ["Physics, chemistry and biology of daily life", "Human body, health and diseases", "Space, technology and inventions"]},
+   {"title": "History of India", "topics": ["Ancient, medieval and modern Indian history", "Indian national movement", "Art and culture basics"]},
+   {"title": "Geography", "topics": ["Physical geography of India and the world", "Resources, agriculture and industries", "Maps, rivers, mountains and important places"]},
+   {"title": "Polity and economy (commonly asked)", "topics": ["Indian Constitution, Parliament, judiciary and Panchayati Raj", "Basic economic concepts, budget and banking"]}
+  ]},
+  {"paper": "Elementary Mathematics (Code 13) – Class 10 level", "units": [
+   {"title": "Arithmetic", "topics": ["Number system – natural, integers, rational and real numbers; fundamental operations, square roots, decimal fractions", "Unitary method, time and distance, time and work", "Percentages, simple and compound interest, profit and loss", "Ratio and proportion, variation"]},
+   {"title": "Elementary Number Theory", "topics": ["Division algorithm; prime and composite numbers", "Tests of divisibility by 2, 3, 4, 5, 9 and 11", "Multiples and factors; factorisation theorem; HCF and LCM; Euclidean algorithm", "Logarithms to base 10, laws of logarithms, use of log tables"]},
+   {"title": "Algebra", "topics": ["Basic operations, simple factors, remainder theorem, HCF and LCM of polynomials", "Theory of polynomials; quadratic equations and relation between roots and coefficients (real roots only)", "Simultaneous linear equations in two unknowns – analytical and graphical; linear inequations in two variables", "Practical problems leading to such equations", "Set language and notation; rational expressions and conditional identities; laws of indices"]},
+   {"title": "Trigonometry", "topics": ["sin, cos and tan for angles between 0° and 90°", "Values at 0°, 30°, 45°, 60° and 90°", "Simple trigonometric identities and trigonometric tables", "Simple heights and distances"]},
+   {"title": "Geometry", "topics": ["Lines and angles, plane figures", "Angles at a point, parallel lines, sides and angles of a triangle", "Congruent and similar triangles; concurrence of medians and altitudes", "Properties of parallelogram, rectangle and square", "Circles – properties including tangents and normals; loci"]},
+   {"title": "Mensuration", "topics": ["Areas of square, rectangle, parallelogram, triangle and circle and composite figures (field book)", "Surface area and volume of cuboids", "Lateral surface and volume of right circular cones and cylinders", "Surface area and volume of spheres"]},
+   {"title": "Statistics", "topics": ["Collection and tabulation of data", "Frequency polygons, histograms, bar charts and pie charts", "Measures of central tendency"]}
+  ]},
+  {"paper": "SSB – Intelligence and Personality Test", "units": [
+   {"title": "Stage I", "topics": ["Officer Intelligence Rating tests", "Picture Perception and Description Test with group discussion"]},
+   {"title": "Stage II", "topics": ["Psychology tests (TAT, WAT, SRT, Self Description)", "GTO tasks (group discussion, planning exercise, obstacles, command task, lecturette)", "Personal interview", "Conference"]}
+  ]}
+ ],
+ "strategy": {
+  "intro": "CDS is a graduate-level paper, but the Maths is only Class 10 level and English carries equal weight. Most toppers prepare in 5–6 months alongside college or a job. Keep English and GK daily, Maths on alternate days (skip Maths only if you are applying for OTA alone), and start SSB preparation before the written result.",
+  "phases": [
+   {"title": "Month 1: Basics", "tasks": ["Read the official syllabus and decide your academies (IMA/INA/AFA/OTA) – this decides whether you need Maths", "Revise Class 9–10 NCERT Maths, especially geometry, mensuration and trigonometry", "Start a daily English routine: grammar rules + 20 words + one comprehension", "Read NCERT History, Geography and Science (Classes 6–10) for GK basics"]},
+   {"title": "Months 2–3: Full coverage", "tasks": ["Finish arithmetic, algebra and number theory with timed practice", "Cover polity, economy, modern history and geography from one standard GK book", "Attempt topic-wise tests on Employment Junction after each chapter", "Keep a current-affairs notebook (defence exercises, appointments, awards, summits)"]},
+   {"title": "Months 4–5: Previous papers and mocks", "tasks": ["Solve at least the last 8–10 years of CDS papers for each subject", "Take full-length mocks in 2 hours and analyse every wrong answer", "With 1/3 negative marking, train yourself to skip doubtful questions", "Revise GK notes and the last 6–8 months of current affairs"]},
+   {"title": "Last 3–4 weeks", "tasks": ["Two full mocks per week per paper", "Daily revision of formulas, vocabulary list and GK one-liners", "Keep all three papers in mind – they are held on the same day"]},
+   {"title": "After the written exam: SSB", "tasks": ["Practise OIR, PP&DT stories, TAT/WAT/SRT daily", "Prepare to talk about your graduation subject, job (if any), hobbies and current affairs", "Build running stamina for GTO tasks", "Get a basic medical check and correct minor problems early"]}
+  ],
+  "tips": [
+   "English decides many CDS selections – 120 questions in 2 hours need fast reading, so read an English newspaper every day.",
+   "Elementary Maths is Class 10 level; practice speed and accuracy rather than advanced topics.",
+   "If you want Air Force, AFA must be your first choice – a later preference for AFA is treated as invalid.",
+   "OTA-only candidates write just English and GK, but the cut-off for OTA is usually competitive – do not take it lightly.",
+   "SSB marks equal the written marks (300 or 200), so the interview can change your final rank completely.",
+   "Previous year papers show that GK questions repeat themes – history, geography, science and defence current affairs."
+  ]
+ },
+ "books": [
+  {"subject": "Complete guide", "items": [["Pathfinder CDS Combined Defence Services Entrance Examination", "Arihant"]]},
+  {"subject": "Elementary Mathematics", "items": [["NCERT Mathematics (Classes 9–10)", "NCERT"], ["Quantitative Aptitude for Competitive Examinations", "R.S. Aggarwal"]]},
+  {"subject": "English", "items": [["Objective General English", "S.P. Bakshi (Arihant)"], ["Word Power Made Easy", "Norman Lewis"]]},
+  {"subject": "General Knowledge", "items": [["Lucent's General Knowledge", "Lucent Publications"], ["NCERT History, Geography and Science (Classes 6–10)", "NCERT"], ["Indian Polity", "M. Laxmikanth"]]},
+  {"subject": "Previous papers", "items": [["CDS Chapterwise-Sectionwise Solved Papers", "Arihant"]]},
+  {"subject": "SSB Interview", "items": [["SSB Interview: The Complete Guide", "Dr. N.K. Natarajan (Arihant)"]]}
+ ],
+ "notes": [],
+ "mock_exam_keys": [],
+ "mock_topics": ["English Grammar", "English Vocabulary", "Current Affairs", "Ancient History", "Medieval History", "Modern History", "Indian Geography", "World Geography", "Constitution & Panchayati Raj", "Economy", "Physics", "Chemistry", "Biology", "Number System", "Percentage", "Profit & Loss", "Simple Interest", "Ratio & Proportion", "Time & Work", "Speed Time Distance", "Algebra", "Geometry", "Mensuration", "Trigonometry"],
+ "pyq_keywords": ["CDS"],
+ "job_search": "CDS",
+ "faqs": [
+  ["What is the age limit for CDS?", "IMA and INA: 19–24 years; AFA: 20–24 years (26 with a valid Commercial Pilot Licence); OTA: 19–25 years. Exact birth-date windows are given in each notification."],
+  ["Is there a Maths paper for OTA?", "No. OTA candidates write only English and General Knowledge (200 marks). IMA, INA and AFA candidates also write Elementary Mathematics (total 300 marks)."],
+  ["How many questions are there in each CDS paper?", "English and General Knowledge have 120 questions each and Elementary Mathematics has 100 questions; each paper carries 100 marks and lasts 2 hours."],
+  ["Is there negative marking in CDS?", "Yes. One-third of the marks assigned to a question is deducted for every wrong answer. Blank answers carry no penalty."],
+  ["Can final-year students apply for CDS?", "Yes, they can apply but must submit proof of passing the degree by the dates fixed in the notification for each academy."],
+  ["Can women apply for CDS?", "Yes, for the Short Service Commission (Non-Technical) course at OTA Chennai. In the CDS-II 2026 notification women were considered only for OTA, so check the latest notification for any change."],
+  ["How is the final CDS merit list made?", "On the total of written marks and SSB marks, which carry equal weight (300 + 300 for IMA/INA/AFA, 200 + 200 for OTA), subject to medical fitness and your order of preference."],
+  ["Are Employment Junction's CDS resources free?", "Yes – topic-wise mock tests, previous papers and all guides on Employment Junction are free with no login."]
+ ],
+ "sources": [
+  "https://upsc.gov.in/active-examinations/combined-defence-services-examination-ii-2026/",
+  "https://www.upsc.gov.in/uploads/2026/06/Notif-CDS-II-2026-Engl-200526-1.pdf",
+  "https://www.upsc.gov.in/uploads/2026/09/QP-CDSE-II-26-ENGLISH-140926.pdf",
+  "https://www.upsc.gov.in/uploads/2026/09/QP-CDSE-II-26-GENERAL-KNOWLEDGE-140926.pdf",
+  "https://www.upsc.gov.in/uploads/2026/09/QP-CDSE-II-26-ELEMENTARY-MATHEMATICS-140926.pdf",
+  "https://joinindianarmy.nic.in"
+ ],
+ "last_checked": "2026-11-29"
+}
