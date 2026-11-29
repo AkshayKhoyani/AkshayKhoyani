@@ -15,3 +15,4 @@
 - 2026-11-27 (W, weekly 30 Nov–9 Dec) agle-hafte-4-dhamake: NEWS CITY + Junction Bhai, Bunty v4, posted https://www.instagram.com/reel/DgQEkilILnB/ (main session). Is hafte ka weekly ho gaya; 29 Nov Sunday W run skip kare.
 - 2026-11-28 20:00 skit 'paisa ghumao' (Chintu/Paaji/EMI Bhoot, voices Bunty/Viraj/Niraj): posted https://www.instagram.com/reel/DgSeMRaMkVc/ ; first comment added.
 - 2026-11-29 00:05 brokerage rapid-fire (12 shares, game-show stadium theme) posted as TRIAL reel (manual graduation): https://www.instagram.com/reel/DgS5eB3PuqP/ ; story skipped (trial); first comment added.
+- 2026-11-29 ~14:30 story reel 'Sharma Uncle ki FD' (insurance pillar, 3 voices, engagement pointers) posted MAIN feed: https://www.instagram.com/reel/DgUteLizmpa/ + story + first comment. jsDelivr pe 2207076, GitHub raw se chala (ig_post ab dono try karta hai).

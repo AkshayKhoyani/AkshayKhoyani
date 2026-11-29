@@ -28,15 +28,21 @@ sha = subprocess.run(["git", "rev-parse", "HEAD"], capture_output=True, text=Tru
 rel = os.path.relpath(os.path.abspath(mp4), subprocess.run(["git", "rev-parse", "--show-toplevel"], capture_output=True, text=True, check=True).stdout.strip())
 url = f"https://cdn.jsdelivr.net/gh/AkshayKhoyani/AkshayKhoyani@{sha}/" + urllib.parse.quote(rel)
 print("video url", url)
-cid = call("POST", f"{IG}/media", {"media_type": "REELS", "video_url": url,
-                                     "caption": open(cap_file).read().strip(), "share_to_feed": "true"})["id"]
-print("container", cid)
-for _ in range(60):
-    st = call("GET", f"{cid}?fields=status_code,status")
-    print(st["status_code"])
-    if st["status_code"] in ("FINISHED", "ERROR", "EXPIRED"):
+# Meta's fetcher sometimes fails (error 2207076) on one host: try jsDelivr, then GitHub raw
+URLS = [url, f"https://raw.githubusercontent.com/AkshayKhoyani/AkshayKhoyani/{sha}/" + urllib.parse.quote(rel)]
+for url in URLS:
+    print("trying", url)
+    cid = call("POST", f"{IG}/media", {"media_type": "REELS", "video_url": url,
+                                         "caption": open(cap_file).read().strip(), "share_to_feed": "true"})["id"]
+    print("container", cid)
+    for _ in range(60):
+        st = call("GET", f"{cid}?fields=status_code,status")
+        print(st["status_code"])
+        if st["status_code"] in ("FINISHED", "ERROR", "EXPIRED"):
+            break
+        time.sleep(10)
+    if st["status_code"] == "FINISHED":
         break
-    time.sleep(10)
 if st["status_code"] != "FINISHED":
     raise SystemExit(f"Upload failed: {st}")
 if "--publish" in sys.argv:
