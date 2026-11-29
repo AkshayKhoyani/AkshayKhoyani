@@ -35,7 +35,8 @@ HUB_SLUG = "private-jobs"
 SHOW = 150  # rows on a company page
 TH = 'style="padding: 9px; border: 1px solid #ddd;"'
 HEAD = '<tr style="background: #0b5ed7; color: #fff;">'
-TABLE = '<table style="width: 100%; border-collapse: collapse; font-size: 15px;"><tbody>'
+TABLE = ('<div style="overflow-x: auto; max-width: 100%; -webkit-overflow-scrolling: touch;">'
+         '<table style="width: 100%; border-collapse: collapse; font-size: 15px;"><tbody>')
 INDUSTRY_ORDER = ["Banking & Finance", "IT & Tech", "E-commerce & Startups", "Consulting", "Pharma & Healthcare",
                   "FMCG, Food & Beverage", "Hotels, Tourism & Airlines", "Logistics", "Garments, Textile & Retail",
                   "Oil, Gas & Energy", "Telecom", "Automobile", "Manufacturing & Engineering"]
@@ -148,7 +149,7 @@ def company_page(c, jobs, new_ids, open_since):
                + (f'<tr><td {TH}><strong>Top locations</strong></td><td {TH}>{esc(top)}</td></tr>' if top else "")
                + f'<tr><td {TH}><strong>How to apply</strong></td><td {TH}>Online, on the official career site</td></tr>'
                + f'<tr><td {TH}><strong>Official careers page</strong></td><td {TH}><a href="{esc(c["careers"])}" target="_blank" rel="noopener nofollow">{esc(c["careers"])}</a></td></tr>'
-               + "</tbody></table>")
+               + "</tbody></table></div>")
     out.append(f"<h2>Latest {esc(name)} Job Openings in India</h2>")
     if jobs:
         rows = [HEAD + f"<th {TH}>Job Title</th><th {TH}>Location</th><th {TH}>Posted</th><th {TH}>Apply</th></tr>"]
@@ -159,7 +160,7 @@ def company_page(c, jobs, new_ids, open_since):
             rows.append(f'<tr{bg}><td {TH}>{esc(j["title"])}{new}{dept}</td><td {TH}>{esc(j["location"])}</td>'
                         f'<td {TH}>{fmt(j.get("posted") or open_since.get(j["url"], ""))}</td>'
                         f'<td {TH}><a href="{esc(j["url"])}" target="_blank" rel="noopener nofollow"><strong>Apply</strong></a></td></tr>')
-        out.append(TABLE + "".join(rows) + "</tbody></table>")
+        out.append(TABLE + "".join(rows) + "</tbody></table></div>")
         if n > SHOW:
             out.append(f'<p>Showing the latest {SHOW} of {n} openings. See all on the <a href="{esc(c["careers"])}" target="_blank" rel="noopener nofollow">official {esc(name)} career site</a>.</p>')
     else:
@@ -199,7 +200,7 @@ def hub_page(rows, extra):
             for i, (c, link, n) in enumerate(items):
                 bg = ' style="background: #f6f6f6;"' if i % 2 else ""
                 t.append(f'<tr{bg}><td {TH}><a href="{link}"><strong>{esc(c["name"])} Careers</strong></a></td><td {TH}>{esc(c.get("sub", ""))}</td><td {TH}>{n}</td></tr>')
-            out.append(TABLE + "".join(t) + "</tbody></table>")
+            out.append(TABLE + "".join(t) + "</tbody></table></div>")
         more = sorted((c for c in extra if (c.get("industry") or "Other") == ind), key=lambda c: c["name"])
         if more:
             out.append("<p><strong>More official career sites:</strong> " + " · ".join(

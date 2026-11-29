@@ -75,15 +75,18 @@ def workday(c):
                 walk(v, param)
             elif param and v.get("id"):
                 d = (v.get("descriptor") or "").strip()
-                if d.lower() == "india":
+                if d.lower() == "india" and "country" in param.lower():
                     facets.setdefault("_country", (param, []))[1].append(v["id"])
-                elif india(d) and "loc" in param.lower():
+                elif india(d) and ("loc" in param.lower() or "city" in param.lower()):
                     facets.setdefault(param, []).append(v["id"])
     for f in first.get("facets") or []:
         walk(f)
     if "_country" in facets:
         param, ids = facets.pop("_country")
         facets = {param: ids}
+    elif facets:  # several location facets list the same cities -> one is enough (AND-ing them can return nothing)
+        k = next(iter(facets))
+        facets = {k: facets[k]}
     search = "" if facets else "India"
     out, off = [], 0
     while off < MAX:
@@ -183,7 +186,165 @@ def ashby(c):
     return out
 
 
-FETCH = {"workday": workday, "oracle": oracle, "greenhouse": greenhouse, "lever": lever, "smartrecruiters": smartrecruiters, "ashby": ashby}
+# ---------- Eightfold (new "pcsx" API and old "apply/v2" API) ----------
+def eightfold(c):
+    out, start = [], 0
+    host, dom = c["host"], c["domain"]
+    while start < MAX:
+        if c.get("v2"):
+            d = curl(f"https://{host}/api/apply/v2/jobs?domain={dom}&location=India&num=100&start={start}") or {}
+            items, total = d.get("positions") or [], d.get("count") or 0
+        else:
+            d = (curl(f"https://{host}/api/pcsx/search?domain={dom}&query=&location=India&start={start}") or {}).get("data") or {}
+            items, total = d.get("positions") or [], d.get("count") or 0
+        if not items:
+            break
+        for j in items:
+            locs = j.get("locations") or [j.get("location") or ""]
+            loc = " / ".join(l if isinstance(l, str) else str(l) for l in locs[:3])
+            if not any(india(l if isinstance(l, str) else str(l)) for l in locs):
+                continue
+            u = j.get("canonicalPositionUrl") or j.get("positionUrl") or ""
+            ts = j.get("postedTs") or j.get("t_create")
+            out.append({"title": (j.get("name") or "").strip(), "location": loc,
+                        "posted": dt.datetime.fromtimestamp(ts, dt.timezone.utc).date().isoformat() if isinstance(ts, (int, float)) and ts > 0 else "",
+                        "url": u if u.startswith("http") else f"https://{host}{u}", "dept": j.get("department") or ""})
+        start += len(items)
+        if start >= total:
+            break
+    return out
+
+
+# ---------- Phenom career sites ----------
+def phenom(c):
+    out, frm = [], 0
+    while frm < MAX:
+        d = curl(f"https://{c['host']}/widgets", {"lang": c.get("lang", "en_global"), "deviceType": "desktop", "country": c.get("country", "global"),
+                                                  "pageName": "search-results", "ddoKey": "refineSearch", "from": frm, "size": 50, "jobs": True,
+                                                  "counts": True, "all_fields": ["country", "city"], "selected_fields": {"country": ["India"]},
+                                                  "keywords": "", "global": True, "siteType": "external"}) or {}
+        r = d.get("refineSearch") or {}
+        items = (r.get("data") or {}).get("jobs") or []
+        if not items:
+            break
+        for j in items:
+            ml = [x for x in (j.get("multi_location") or []) if india(x)]
+            loc = " / ".join(ml[:3]) or j.get("cityStateCountry") or j.get("location") or "India"
+            if not india(loc + " " + (j.get("country") or "")):
+                continue
+            out.append({"title": (j.get("title") or "").strip(), "location": loc, "posted": (j.get("postedDate") or "")[:10],
+                        "url": f"https://{c['host']}/{c.get('country', 'global')}/{c.get('lang', 'en_global').split('_')[0]}/job/{j.get('jobId')}/"
+                               + re.sub(r"[^A-Za-z0-9]+", "-", j.get("title") or "job").strip("-"), "dept": j.get("category") or ""})
+        frm += len(items)
+        if frm >= (r.get("totalHits") or 0):
+            break
+    return out
+
+
+# ---------- iCIMS / Jibe career sites ----------
+def jibe(c):
+    out, page = [], 1
+    while len(out) < MAX:
+        d = curl(f"https://{c['host']}/api/jobs?location=India&page={page}&limit=100") or {}
+        items = d.get("jobs") or []
+        if not items:
+            break
+        for j in items:
+            j = j.get("data") or j
+            loc = j.get("full_location") or j.get("city") or ""
+            if not india(loc + " " + (j.get("country") or "")):
+                continue
+            out.append({"title": (j.get("title") or "").strip(), "location": loc, "posted": (j.get("posted_date") or j.get("create_date") or "")[:10],
+                        "url": j.get("apply_url") or f"https://{c['host']}/jobs/{j.get('req_id') or j.get('slug')}", "dept": (j.get("category") or [""])[0] if isinstance(j.get("category"), list) else (j.get("category") or "")})
+        page += 1
+        if len(items) < 100:
+            break
+    return out
+
+
+# ---------- SAP SuccessFactors career sites (RSS, 20 items per query -> several city queries) ----------
+def sfrss(c):
+    import xml.etree.ElementTree as ET
+    out = []
+    for kw in ("India", "Bengaluru", "Bangalore", "Mumbai", "Chennai", "Pune", "Hyderabad", "Gurugram", "Gurgaon", "Noida", "Delhi", "Kolkata"):
+        r = subprocess.run(["curl", "-s", "-L", "--max-time", "40", "-A", "Mozilla/5.0 (compatible; EJ-Jobs/1.0)",
+                            f"https://{c['host']}/services/rss/job/?locale=en_US&keywords={kw}"], capture_output=True, text=True).stdout
+        try:
+            items = ET.fromstring(r.encode()).iter("item")
+        except Exception:
+            continue
+        for it in items:
+            t = (it.findtext("title") or "").strip()
+            m = re.match(r"(.*)\s+\(([^()]*)\)\s*$", t)
+            title, loc = (m.group(1), m.group(2)) if m else (t, "")
+            if not india(loc.replace(", IN", ", India")):
+                continue
+            pd = it.findtext("pubDate") or ""
+            try:
+                posted = dt.datetime.strptime(pd[:16], "%a, %d %b %Y").date().isoformat()
+            except Exception:
+                posted = ""
+            out.append({"title": title, "location": loc.replace(", IN", ", India"), "posted": posted, "url": (it.findtext("link") or "").strip(), "dept": ""})
+    return out
+
+
+# ---------- Amazon (amazon.jobs) ----------
+def amazon(c):
+    out, off = [], 0
+    while off < MAX:
+        d = curl(f"https://www.amazon.jobs/en/search.json?normalized_country_code%5B%5D=IND&result_limit=100&offset={off}") or {}
+        items = d.get("jobs") or []
+        if not items:
+            break
+        for j in items:
+            try:
+                posted = dt.datetime.strptime(j.get("posted_date", ""), "%B %d, %Y").date().isoformat()
+            except Exception:
+                posted = ""
+            out.append({"title": (j.get("title") or "").strip(), "location": j.get("normalized_location") or j.get("location") or "India",
+                        "posted": posted, "url": "https://www.amazon.jobs" + (j.get("job_path") or ""), "dept": j.get("job_category") or ""})
+        off += 100
+        if off >= (d.get("hits") or 0):
+            break
+    return out
+
+
+def _mdy(v):
+    for f in ("%m/%d/%y", "%m/%d/%Y", "%Y-%m-%d"):
+        try:
+            return dt.datetime.strptime(v[:10], f).date().isoformat()
+        except Exception:
+            pass
+    return ""
+
+
+# ---------- SAP SuccessFactors Career Site Builder (JSON API) ----------
+def sfcsb(c):
+    out, page = [], 0
+    while len(out) < MAX and page < 60:
+        d = curl(f"https://{c['host']}/services/recruiting/v1/jobs", {"locale": c.get("locale", "en_US"), "pageNumber": page, "sortBy": "date",
+                 "keywords": "", "location": c.get("location", "India"), "facetFilters": {}, "brand": "", "skills": [], "categoryId": 0,
+                 "alertId": "", "rcmCandidateId": ""}) or {}
+        items = d.get("jobSearchResult") or []
+        if not items:
+            break
+        for it in items:
+            r = it.get("response") or {}
+            locs = r.get("sfstd_jobLocation_obj") or r.get("jobLocationShort") or []
+            loc = ", ".join(x if isinstance(x, str) else str(x) for x in (locs if isinstance(locs, list) else [locs]))
+            ctry = " ".join(" ".join(v) if isinstance(v, list) else str(v) for k, v in r.items() if "ountry" in k and v)
+            if not india(loc + " " + ctry):
+                continue
+            out.append({"title": (r.get("unifiedStandardTitle") or "").strip(), "location": loc or "India",
+                        "posted": _mdy(r.get("unifiedStandardStart") or ""),
+                        "url": f"https://{c['host']}/job/{r.get('urlTitle')}/{r.get('id')}-{c.get('locale', 'en_US')}", "dept": ""})
+        page += 1
+    return out
+
+
+FETCH = {"workday": workday, "oracle": oracle, "greenhouse": greenhouse, "lever": lever, "smartrecruiters": smartrecruiters, "ashby": ashby,
+         "eightfold": eightfold, "phenom": phenom, "jibe": jibe, "sfrss": sfrss,
+         "amazon": amazon, "sfcsb": sfcsb}
 
 
 def fetch(c):
