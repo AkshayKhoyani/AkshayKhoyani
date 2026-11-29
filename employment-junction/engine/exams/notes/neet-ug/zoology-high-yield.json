@@ -1,0 +1,178 @@
+{
+  "id": "zoology-high-yield",
+  "order": 20,
+  "title": "NEET Zoology High-Yield Notes (NCERT)",
+  "intro": "These notes cover the Zoology chapters of the current (rationalised) NCERT Class 11 and 12 Biology books, with the exact NCERT values for numbers such as lung volumes, blood counts and cardiac output that NEET asks again and again. Revise one section at a time alongside the NCERT chapter and its diagrams, then use the quick revision list for last-week recall. They also help with board exams and other entrance tests built on NCERT Biology.",
+  "sections": [
+    {
+      "h": "Animal Kingdom: Basis of Classification and Phyla",
+      "points": [
+        "Animals are classified by level of organisation (cellular in sponges, tissue in coelenterates, organ in platyhelminthes, organ system in the rest), symmetry, germ layers, coelom, segmentation and the presence of a notochord.",
+        "Coelenterates and ctenophores are diploblastic, while platyhelminthes to chordates are triploblastic; platyhelminthes are acoelomates, aschelminthes are pseudocoelomates, and annelids onwards are coelomates.",
+        "Porifera (Sycon, Spongilla, Euspongia) have a water canal system with ostia, spongocoel and osculum lined by choanocytes; they are hermaphrodite with internal fertilisation and indirect development.",
+        "Cnidarians (Physalia, Adamsia, Pennatula, Gorgonia, Meandrina) have stinging cnidoblasts and show polyp and medusa forms, which alternate in Obelia (metagenesis); ctenophores (Pleurobrachia, Ctenoplana) have eight rows of ciliated comb plates and show bioluminescence.",
+        "Platyhelminthes (Taenia, Fasciola) are dorsoventrally flattened flatworms with flame cells for excretion, and Planaria has high regeneration capacity; aschelminthes (Ascaris, Wuchereria, Ancylostoma) are roundworms with separate sexes.",
+        "Annelids (Nereis, Pheretima, Hirudinaria) show metameric segmentation and excrete through nephridia; arthropods, the largest phylum, have a chitinous exoskeleton, jointed appendages and Malpighian tubules, and Limulus (king crab) is a living fossil.",
+        "Molluscs (Pila, Pinctada, Sepia, Loligo, Octopus, Aplysia, Dentalium, Chaetopleura) form the second largest phylum and have a mantle, a calcareous shell in most and a rasping radula; echinoderms (Asterias, Echinus, Antedon, Cucumaria, Ophiura) have a water vascular system and radially symmetrical adults with bilaterally symmetrical larvae.",
+        "Hemichordates such as Balanoglossus and Saccoglossus have a body of proboscis, collar and trunk; all chordates have a notochord, a dorsal hollow nerve cord and paired pharyngeal gill slits at some stage.",
+        "In urochordates the notochord is present only in the larval tail, while in cephalochordates (Branchiostoma) it runs from head to tail and persists throughout life; cyclostomes (Petromyzon, Myxine) are jawless ectoparasites that migrate to fresh water to spawn and die after spawning.",
+        "Cartilaginous fishes (Scoliodon, Pristis, Carcharodon, Trygon, Torpedo) have placoid scales and no air bladder, bony fishes have an operculum and air bladder, amphibians and reptiles mostly have a 3-chambered heart (crocodiles have 4), birds have pneumatic bones and air sacs, and mammals have mammary glands and hair, with Ornithorhynchus being oviparous."
+      ]
+    },
+    {
+      "h": "Animal Tissues, Frog and Biomolecules",
+      "points": [
+        "Epithelium may be simple (squamous, cuboidal, columnar, ciliated) or compound, and cells are linked by tight junctions (stop leakage), adhering junctions (cement cells) and gap junctions (let ions and small molecules pass).",
+        "Dense regular connective tissue forms tendons (muscle to bone) and ligaments (bone to bone); cartilage cells (chondrocytes) and bone cells (osteocytes) lie in small cavities called lacunae, and blood is a fluid connective tissue.",
+        "Skeletal muscle is striated and voluntary, smooth muscle is non-striated and involuntary, and cardiac muscle is striated with intercalated discs that let cells contract as a unit; neuroglia make up more than half the volume of neural tissue.",
+        "The common Indian frog is Rana tigrina; frogs are cold-blooded, change colour for camouflage (mimicry), and pass summer and winter by aestivation and hibernation.",
+        "Frogs respire through moist skin in water (cutaneous respiration) and through lungs on land, have a three-chambered heart, are ureotelic, and show external fertilisation with a tadpole larval stage; males have vocal sacs and a copulatory pad on the first digit of the forelimbs.",
+        "Proteins are heteropolymers of 20 types of amino acids, which exist as zwitterions at certain pH; collagen is the most abundant protein in the animal world and RuBisCO is the most abundant protein in the whole biosphere.",
+        "Adult human haemoglobin has quaternary structure with four subunits – two α and two β; cellulose is a homopolymer of glucose, starch forms a helix that holds iodine (blue colour), inulin is a polymer of fructose and chitin forms the exoskeleton of arthropods.",
+        "Secondary metabolites include alkaloids (morphine, codeine), essential oils (lemon grass oil), toxins (abrin, ricin), lectins (concanavalin A), drugs (vinblastin, curcumin) and polymeric substances (rubber, gums, cellulose).",
+        "Enzymes are grouped into six classes – oxidoreductases/dehydrogenases, transferases, hydrolases, lyases, isomerases and ligases; carbonic anhydrase raises the rate of carbonic acid formation from about 200 molecules per hour to about 600,000 per second, about 10 million times.",
+        "Malonate competitively inhibits succinic dehydrogenase because it resembles succinate; cofactors include prosthetic groups (haem in peroxidase and catalase), coenzymes (NAD and NADP contain the vitamin niacin) and metal ions (zinc for carboxypeptidase)."
+      ]
+    },
+    {
+      "h": "Breathing and Exchange of Gases",
+      "points": [
+        "Humans breathe 12–16 times a minute; inspiration occurs when the diaphragm and external intercostal muscles contract, increasing the volume of the thoracic chamber.",
+        "Tidal volume is about 500 mL (6000–8000 mL per minute), inspiratory reserve volume 2500–3000 mL, expiratory reserve volume 1000–1100 mL, and residual volume 1100–1200 mL.",
+        "Inspiratory capacity = TV + IRV, expiratory capacity = TV + ERV, functional residual capacity = ERV + RV, vital capacity = ERV + TV + IRV, and total lung capacity = RV + ERV + TV + IRV (or VC + RV).",
+        "Partial pressure of O2 is 159 mm Hg in atmospheric air, 104 in alveoli, 40 in deoxygenated blood, 95 in oxygenated blood and 40 in tissues; pCO2 is 0.3 in air, 40 in alveoli, 45 in deoxygenated blood, 40 in oxygenated blood and 45 in tissues.",
+        "The solubility of CO2 is 20–25 times higher than that of O2, so more CO2 diffuses across the respiratory membrane per unit difference in partial pressure.",
+        "About 97 per cent of O2 is carried by RBCs as oxyhaemoglobin and 3 per cent dissolved in plasma; the oxygen dissociation curve is sigmoid, and every 100 mL of oxygenated blood delivers about 5 mL of O2 to tissues.",
+        "About 20–25 per cent of CO2 is carried as carbamino-haemoglobin, about 70 per cent as bicarbonate and about 7 per cent dissolved in plasma; every 100 mL of deoxygenated blood delivers about 4 mL of CO2 to the alveoli.",
+        "The respiratory rhythm centre is in the medulla, the pneumotaxic centre in the pons can moderate it, and a chemosensitive area next to the rhythm centre responds to CO2 and H⁺ ions.",
+        "Asthma is difficulty in breathing due to inflammation of bronchi and bronchioles, emphysema is a chronic disorder in which alveolar walls are damaged (cigarette smoking is a major cause), and occupational disorders arise from long exposure to dust in industries such as stone-grinding."
+      ]
+    },
+    {
+      "h": "Body Fluids and Circulation",
+      "points": [
+        "Plasma forms about 55 per cent of blood and is 90–92 per cent water with 6–8 per cent proteins (fibrinogen for clotting, globulins for defence, albumins for osmotic balance).",
+        "A healthy adult has 5 to 5.5 million RBCs per mm³ and 12–16 g haemoglobin per 100 mL of blood; RBCs live about 120 days and are destroyed in the spleen, the graveyard of RBCs.",
+        "WBCs number 6000–8000 per mm³; neutrophils are the most abundant (60–65 per cent), followed by lymphocytes (20–25), monocytes (6–8), eosinophils (2–3) and basophils, the least (0.5–1).",
+        "Platelets (thrombocytes) are cell fragments from megakaryocytes and number 1,50,000–3,50,000 per mm³; in clotting, thrombokinase converts prothrombin to thrombin, which converts fibrinogen to fibrin, and calcium ions play a very important role.",
+        "Group O is the universal donor and group AB the universal recipient; nearly 80 per cent of humans are Rh positive, and Rh incompatibility between an Rh−ve mother and Rh+ve foetus in later pregnancies can cause erythroblastosis foetalis.",
+        "Fishes have a 2-chambered heart, amphibians and reptiles (except crocodiles) a 3-chambered heart, and crocodiles, birds and mammals a 4-chambered heart with double circulation.",
+        "The SA node is the pacemaker and generates 70–75 action potentials per minute; the heart beats about 72 times per minute, so one cardiac cycle lasts about 0.8 second.",
+        "Stroke volume is about 70 mL, so cardiac output (stroke volume × heart rate) is about 5000 mL or 5 litres per minute in a healthy person.",
+        "The first heart sound 'lub' comes from closure of the tricuspid and bicuspid valves, and the second sound 'dub' from closure of the semilunar valves; in the ECG, the P wave shows atrial depolarisation, QRS ventricular depolarisation and T wave return of ventricles to normal.",
+        "Normal blood pressure is 120/80 mm Hg and repeated readings of 140/90 or higher indicate hypertension; coronary artery disease (atherosclerosis) is caused by deposits of calcium, fat, cholesterol and fibrous tissue in coronary arteries, and the hepatic portal vein carries blood from the intestine to the liver."
+      ]
+    },
+    {
+      "h": "Excretory Products and their Elimination",
+      "points": [
+        "Ammonotelic animals (many bony fishes, aquatic amphibians and aquatic insects) excrete ammonia, ureotelic animals (mammals, many terrestrial amphibians and marine fishes) excrete urea, and uricotelic animals (reptiles, birds, land snails and insects) excrete uric acid.",
+        "Each adult human kidney is 10–12 cm long, 5–7 cm wide, 2–3 cm thick and weighs 120–170 g on average, and contains about one million nephrons.",
+        "Glomerular filtration rate in a healthy person is about 125 mL per minute, or about 180 litres per day, and nearly 99 per cent of the filtrate is reabsorbed by the tubules.",
+        "The PCT reabsorbs nearly all essential nutrients and 70–80 per cent of electrolytes and water; the descending limb of Henle's loop is permeable to water but almost impermeable to electrolytes, while the ascending limb is impermeable to water.",
+        "Juxtamedullary nephrons have long loops of Henle and a well-developed vasa recta, while in cortical nephrons (the majority) the vasa recta is absent or highly reduced.",
+        "The countercurrent mechanism of Henle's loop and vasa recta, helped by NaCl and urea, maintains increasing osmolarity in the medullary interstitium from 300 mOsmolL⁻¹ in the cortex to about 1200 mOsmolL⁻¹ in the inner medulla.",
+        "ADH (vasopressin) increases water reabsorption from the distal tubule and collecting duct, the JG apparatus releases renin that activates the renin–angiotensin mechanism leading to aldosterone release, and atrial natriuretic factor (ANF) acts as a check on it by causing vasodilation.",
+        "An adult passes 1 to 1.5 litres of urine per day and excretes about 25–30 g of urea per day; glucose (glycosuria) and ketone bodies (ketonuria) in urine indicate diabetes mellitus.",
+        "Lungs remove about 200 mL of CO2 per minute, the liver secretes bile pigments (bilirubin, biliverdin) for elimination, and in kidney failure haemodialysis removes urea; renal calculi are stones of crystallised salts, and glomerulonephritis is inflammation of glomeruli."
+      ]
+    },
+    {
+      "h": "Locomotion and Movement; Neural Control",
+      "points": [
+        "A sarcomere is the part of a myofibril between two successive Z lines; the light I band contains actin and the dark A band contains myosin, and in the sliding filament theory the thin filaments slide over the thick ones so the I band shortens while the A band keeps its length.",
+        "Muscle contraction starts when acetylcholine is released at the neuromuscular junction; calcium ions released from the sarcoplasmic reticulum bind to troponin, unmask the active sites on actin, and myosin heads use ATP energy to form cross bridges.",
+        "The human skeleton has 206 bones; the skull has 22 bones (8 cranial and 14 facial), and the ear ossicles in each middle ear are malleus, incus and stapes.",
+        "The vertebral column has 26 vertebrae – 7 cervical, 12 thoracic, 5 lumbar, 1 sacral (fused) and 1 coccygeal (fused); there are 12 pairs of ribs, of which pairs 1–7 are true ribs, 8–10 are false (vertebrochondral) ribs and 11–12 are floating ribs.",
+        "Synovial joints include ball and socket (humerus and pectoral girdle), hinge (knee), pivot (atlas and axis), gliding (between carpals) and saddle (carpal and metacarpal of the thumb) joints, while skull bones meet at fibrous sutures.",
+        "Myasthenia gravis is an autoimmune disorder of the neuromuscular junction, tetany is rapid muscle spasm due to low Ca²⁺, osteoporosis is linked to decreased estrogen levels, and gout is joint inflammation due to accumulation of uric acid crystals.",
+        "Neurons are multipolar (cerebral cortex), bipolar (retina) or unipolar (embryonic stage); myelinated fibres have Schwann cells with gaps called nodes of Ranvier, and the cell body has Nissl's granules.",
+        "At rest the axonal membrane is polarised; the sodium–potassium pump moves 3 Na⁺ out for every 2 K⁺ brought into the cell, and a stimulus makes the membrane permeable to Na⁺, causing depolarisation.",
+        "At a chemical synapse, neurotransmitters released from synaptic vesicles cross the synaptic cleft and bind receptors on the post-synaptic membrane; electrical synapses are rare in our system.",
+        "The forebrain has the cerebrum (two hemispheres joined by the corpus callosum), thalamus and hypothalamus; the midbrain has the corpora quadrigemina; the hindbrain has the pons, cerebellum and medulla, and the midbrain, pons and medulla together form the brain stem."
+      ]
+    },
+    {
+      "h": "Chemical Coordination and Integration",
+      "points": [
+        "The hypothalamus makes releasing and inhibiting hormones (e.g. GnRH, somatostatin) that control the pituitary; the posterior pituitary (neurohypophysis) only stores and releases oxytocin and vasopressin made by the hypothalamus.",
+        "The pars distalis secretes GH, prolactin, TSH, ACTH, LH and FSH, and the pars intermedia secretes MSH; excess GH in adults causes acromegaly and low GH in childhood causes pituitary dwarfism, while low ADH causes diabetes insipidus.",
+        "The pineal gland secretes melatonin, which regulates the 24-hour (diurnal) rhythm; the thyroid secretes thyroxine (T4), triiodothyronine (T3) and thyrocalcitonin (TCT), which lowers blood calcium.",
+        "Iodine deficiency causes hypothyroidism and goitre, hypothyroidism during pregnancy causes cretinism in the child, and exophthalmic goitre (Graves' disease) is a form of hyperthyroidism.",
+        "Parathyroid hormone (PTH) is hypercalcemic and raises blood Ca²⁺; the thymus secretes thymosins for T-lymphocyte differentiation and degenerates in old individuals.",
+        "The adrenal medulla secretes the catecholamines adrenaline and noradrenaline (emergency or fight-or-flight hormones); the adrenal cortex secretes glucocorticoids such as cortisol, mineralocorticoids such as aldosterone and some androgens, and its underproduction causes Addison's disease.",
+        "The pancreas has about 1 to 2 million islets of Langerhans, forming only 1 to 2 per cent of pancreatic tissue; α-cells secrete glucagon (hyperglycemic) and β-cells secrete insulin (hypoglycemic), and prolonged hyperglycemia leads to diabetes mellitus.",
+        "Leydig cells of the testis secrete androgens such as testosterone; the ovary secretes estrogen from growing follicles and progesterone from the corpus luteum.",
+        "The atria secrete ANF, which lowers blood pressure; JG cells of the kidney secrete erythropoietin for RBC formation; the gut secretes gastrin, secretin, cholecystokinin (CCK) and gastric inhibitory peptide (GIP).",
+        "Protein hormones bind receptors on the cell membrane and act through second messengers such as cAMP, IP3 and Ca²⁺, while steroid hormones and iodothyronines enter the cell and bind intracellular receptors to regulate gene expression."
+      ]
+    },
+    {
+      "h": "Human Reproduction and Reproductive Health",
+      "points": [
+        "The scrotum keeps the testes 2–2.5 °C below body temperature; each testis has about 250 lobules, each with one to three seminiferous tubules lined by spermatogonia and Sertoli cells, with Leydig cells in the interstitial spaces.",
+        "A human male ejaculates about 200 to 300 million sperms; for normal fertility at least 60 per cent must have normal shape and size and at least 40 per cent must show vigorous motility.",
+        "Oogenesis begins in the foetal ovary, and at puberty only 60,000–80,000 primary follicles are left in each ovary; the secondary oocyte completes meiosis II only after a sperm enters it.",
+        "The menstrual cycle lasts about 28/29 days, ovulation occurs around the 14th day after an LH surge, menarche is the first menstruation at puberty and menopause occurs around 50 years of age.",
+        "Fertilisation occurs in the ampullary region of the fallopian tube; the 8–16 celled embryo is the morula, the blastocyst has an outer trophoblast and an inner cell mass, and the sex of the baby is decided by the sperm (X or Y).",
+        "The placenta secretes hCG, hPL, estrogens and progestogens, and the ovary secretes relaxin in later pregnancy; the heart forms after one month, limbs and digits by the end of the second month, most organ systems by 12 weeks, and first foetal movements and head hair appear in the fifth month.",
+        "Parturition is induced by a neuroendocrine fetal ejection reflex that releases oxytocin; colostrum, the milk of the first few days, contains IgA antibodies that protect the new-born.",
+        "Natural contraception includes periodic abstinence (days 10 to 17 of the cycle), withdrawal and lactational amenorrhea (effective up to a maximum of six months after parturition); Saheli, a once-a-week non-steroidal oral pill, was developed by CDRI, Lucknow.",
+        "IUDs may be non-medicated (Lippes loop), copper-releasing (CuT, Cu7, Multiload 375) or hormone-releasing (Progestasert, LNG-20); emergency contraception works within 72 hours, and MTPs are relatively safe in the first trimester (up to 12 weeks).",
+        "Hepatitis-B, genital herpes and HIV infections are not completely curable; in ZIFT an embryo with up to 8 blastomeres is transferred into the fallopian tube, in IUT an embryo with more than 8 blastomeres is transferred into the uterus, and ICSI injects a sperm directly into the ovum."
+      ]
+    },
+    {
+      "h": "Evolution; Human Health and Disease",
+      "points": [
+        "Earth formed about 4.5 billion years ago and life appeared about 4 billion years ago; in 1953 S.L. Miller created electric discharge in a closed flask with CH4, H2, NH3 and water vapour at 800 °C and obtained amino acids, supporting Oparin and Haldane's idea of chemical evolution.",
+        "Homologous organs (forelimbs of whales, bats, cheetah and humans; thorn of Bougainvillea and tendril of Cucurbita) show divergent evolution, while analogous organs (wings of butterfly and bird, eyes of octopus and mammals, flippers of penguins and dolphins, sweet potato and potato) show convergent evolution.",
+        "Industrial melanism in the peppered moth (Biston betularia) in England, Darwin's finches and Australian marsupials (adaptive radiation) are standard examples of natural selection; Hugo de Vries, working on evening primrose, proposed that large mutations (saltation) cause speciation.",
+        "Hardy–Weinberg equilibrium is p² + 2pq + q² = 1, and it is disturbed by gene migration (gene flow), genetic drift (including the founder effect), mutation, genetic recombination and natural selection, which may be stabilising, directional or disruptive.",
+        "Dryopithecus and Ramapithecus lived about 15 million years ago, Australopithecines about 2 million years ago in East African grasslands, Homo habilis had a brain of 650–800 cc, Homo erectus (about 1.5 million years ago) about 900 cc, and Neanderthal man (1,00,000–40,000 years ago) about 1400 cc; Homo sapiens arose in Africa.",
+        "Typhoid is caused by Salmonella typhi and confirmed by the Widal test; pneumonia by Streptococcus pneumoniae and Haemophilus influenzae; common cold by rhino viruses; amoebiasis by Entamoeba histolytica (houseflies are mechanical carriers); filariasis by Wuchereria; ringworm by Microsporum, Trichophyton and Epidermophyton.",
+        "Malaria is caused by Plasmodium (P. falciparum causes the most serious, malignant malaria); sporozoites, the infective stage, enter humans through the bite of the female Anopheles mosquito, and the toxin haemozoin causes the chill and high fever recurring every three to four days.",
+        "An antibody molecule has four peptide chains (H2L2); colostrum gives IgA and the foetus gets antibodies through the placenta (passive immunity), allergy involves IgE antibodies and release of histamine and serotonin from mast cells, and rheumatoid arthritis is an autoimmune disease.",
+        "Bone marrow and thymus are primary lymphoid organs, while spleen, lymph nodes, tonsils, Peyer's patches of the small intestine and appendix are secondary lymphoid organs; MALT forms about 50 per cent of the lymphoid tissue in the human body.",
+        "AIDS was first reported in 1981 and is caused by HIV, a retrovirus whose macrophages act as an HIV factory and which destroys helper T-lymphocytes; ELISA is the common diagnostic test, cancer cells lose contact inhibition and spread by metastasis, and α-interferon activates the immune system against tumours."
+      ]
+    },
+    {
+      "h": "Microbes in Human Welfare; Biotechnology Principles and Applications",
+      "points": [
+        "Lactic acid bacteria turn milk into curd and increase its vitamin B12; the large holes in Swiss cheese come from CO2 produced by Propionibacterium sharmanii, and Roquefort cheese is ripened by specific fungi.",
+        "Penicillin was discovered by Alexander Fleming from Penicillium notatum and its potential as an antibiotic was established by Ernest Chain and Howard Florey, the three sharing the 1945 Nobel Prize.",
+        "Aspergillus niger produces citric acid, Acetobacter aceti acetic acid, Clostridium butylicum butyric acid and Lactobacillus lactic acid; streptokinase from Streptococcus is a clot buster, cyclosporin A from Trichoderma polysporum is an immunosuppressant, and statins from Monascus purpureus lower blood cholesterol.",
+        "In sewage treatment, primary treatment removes solids physically and secondary (biological) treatment uses aerobic microbes forming flocs that reduce BOD; the activated sludge goes to anaerobic sludge digesters, where bacteria produce biogas containing methane, H2S and CO2.",
+        "Methanogens such as Methanobacterium make biogas and live in the rumen of cattle; biogas technology in India was developed mainly by IARI and KVIC; ladybirds control aphids, dragonflies control mosquitoes, Bacillus thuringiensis controls butterfly caterpillars, and Nucleopolyhedrovirus is used in narrow-spectrum insecticide treatment.",
+        "Biofertilisers include Rhizobium in root nodules of legumes, free-living Azospirillum and Azotobacter, mycorrhizal fungi such as Glomus that absorb phosphorus, and cyanobacteria such as Anabaena, Nostoc and Oscillatoria in paddy fields.",
+        "Stanley Cohen and Herbert Boyer made the first recombinant DNA in 1972 by linking an antibiotic resistance gene to a native plasmid of Salmonella typhimurium; in the name EcoRI, E is Escherichia, co is coli, R is strain RY13 and I is the order of discovery.",
+        "Restriction enzymes recognise palindromic sequences (EcoRI cuts GAATTC) and leave sticky ends; in agarose gel electrophoresis, negatively charged DNA moves towards the anode, is stained with ethidium bromide and seen as orange bands in UV light.",
+        "In pBR322, inserting DNA at BamHI inactivates tetracycline resistance and at PstI inactivates ampicillin resistance; with insertional inactivation of β-galactosidase, recombinant colonies stay colourless while non-recombinants turn blue; host cells are made competent with calcium ions and heat shock at 42 °C, and PCR uses thermostable Taq polymerase from Thermus aquaticus.",
+        "Bt cotton carries cry genes – cryIAc and cryIIAb control cotton bollworms and cryIAb controls corn borer – whose protoxin is activated by the alkaline pH of the insect gut; Eli Lilly prepared human insulin chains A and B in E. coli in 1983, the first gene therapy (1990) was given to a 4-year-old girl with ADA deficiency, and the first transgenic cow Rosie (1997) gave milk with human alpha-lactalbumin at 2.4 g per litre."
+      ]
+    }
+  ],
+  "quick_revision": [
+    "Largest phylum: Arthropoda; second largest: Mollusca; living fossil: Limulus.",
+    "Metagenesis: Obelia; comb plates (8 rows): ctenophores; flame cells: Platyhelminthes.",
+    "Notochord only in larval tail: Urochordata; throughout life: Cephalochordata.",
+    "Most abundant protein in animals: collagen; in the biosphere: RuBisCO.",
+    "TV 500 mL; IRV 2500–3000 mL; ERV 1000–1100 mL; RV 1100–1200 mL.",
+    "Alveolar pO2 104 and pCO2 40 mm Hg; CO2 is 20–25 times more soluble than O2.",
+    "O2 transport: 97% as oxyhaemoglobin, 3% in plasma; CO2: 70% bicarbonate, 20–25% carbamino, 7% dissolved.",
+    "RBC 5–5.5 million/mm³; WBC 6000–8000/mm³; platelets 1.5–3.5 lakh/mm³; Hb 12–16 g/100 mL.",
+    "Cardiac cycle 0.8 s; 72 beats/min; stroke volume 70 mL; cardiac output about 5 L/min.",
+    "GFR 125 mL/min = 180 L/day; about 99% reabsorbed; urine 1–1.5 L/day.",
+    "Medullary osmolarity: 300 mOsmol/L (cortex) to about 1200 mOsmol/L (inner medulla).",
+    "Skeleton 206 bones; skull 22; vertebrae 26; 12 pairs of ribs.",
+    "Na⁺–K⁺ pump: 3 Na⁺ out, 2 K⁺ in.",
+    "Islets of Langerhans: 1–2 million, 1–2% of pancreas; α – glucagon, β – insulin.",
+    "Normal fertility: 200–300 million sperms, ≥60% normal shape, ≥40% vigorous motility.",
+    "ZIFT: up to 8 blastomeres into fallopian tube; IUT: more than 8 into uterus.",
+    "Miller's experiment (1953): CH4, H2, NH3, water vapour, 800 °C → amino acids.",
+    "Hardy–Weinberg: p² + 2pq + q² = 1.",
+    "Swiss cheese holes: Propionibacterium sharmanii; statins: Monascus purpureus.",
+    "First recombinant DNA: Cohen and Boyer, 1972; Taq polymerase from Thermus aquaticus."
+  ]
+}
