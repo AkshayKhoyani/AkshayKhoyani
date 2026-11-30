@@ -121,3 +121,9 @@ def test_create_conflict_falls_back_to_update(monkeypatch):
     monkeypatch.setattr(td, "req", fake_req)
     post = td.save_tender({"title": "t"}, target=None, tender_id="T1", org_name="O")
     assert post["id"] == 77 and ("POST", "/wp/v2/tender/77") in calls
+
+
+def test_square_brackets_cannot_become_shortcodes():
+    html = td.render(S(intro=["See [td_hub limit=60] and [embed]x[/embed]"]))
+    assert "[td_hub" not in html and "[embed]" not in html
+    assert "&#91;td_hub limit=60&#93;" in html

@@ -100,7 +100,11 @@ function td_relay_gem_bids( $req ) {
 	curl_setopt_array( $c, array( CURLOPT_RETURNTRANSFER => true, CURLOPT_TIMEOUT => 45, CURLOPT_PROTOCOLS => CURLPROTO_HTTPS,
 		CURLOPT_COOKIEJAR => $jar, CURLOPT_COOKIEFILE => $jar, CURLOPT_USERAGENT => $ua, CURLOPT_POST => true,
 		CURLOPT_POSTFIELDS => http_build_query( array( 'payload' => $payload, 'csrf_bd_gem_nk' => $token ) ),
-		CURLOPT_HTTPHEADER => array( 'X-Requested-With: XMLHttpRequest', 'Referer: https://bidplus.gem.gov.in/all-bids' ) ) );
+		CURLOPT_HTTPHEADER => array( 'X-Requested-With: XMLHttpRequest', 'Referer: https://bidplus.gem.gov.in/all-bids' ),
+		CURLOPT_NOPROGRESS => false,
+		CURLOPT_PROGRESSFUNCTION => function ( $ch, $dl_total, $dl_now ) {
+			return $dl_now > TD_RELAY_MAX_BYTES ? 1 : 0; // abort oversized responses
+		} ) );
 	$body = curl_exec( $c );
 	$code = (int) curl_getinfo( $c, CURLINFO_HTTP_CODE );
 	curl_close( $c );
@@ -112,14 +116,15 @@ function td_relay_gem_bids( $req ) {
 	return $data;
 }
 
-function td_relay_rate_ok() {
-	$key  = 'td_relay_' . gmdate( 'YmdH' );
-	$used = (int) get_transient( $key );
-	if ( $used >= TD_RELAY_PER_HOUR ) {
-		return false;
-	}
-	set_transient( $key, $used + 1, HOUR_IN_SECONDS );
-	return true;
+/** Atomic hourly counter (single SQL increment, safe for parallel runs). */
+function td_relay_rate_ok( $limit = TD_RELAY_PER_HOUR ) {
+	global $wpdb;
+	$key = 'td_relay_' . gmdate( 'YmdH' );
+	add_option( $key, 0, '', 'no' ); // no-op when it already exists
+	delete_option( 'td_relay_' . gmdate( 'YmdH', time() - 2 * HOUR_IN_SECONDS ) ); // tidy an old counter
+	$wpdb->query( $wpdb->prepare( "UPDATE {$wpdb->options} SET option_value = option_value + 1 WHERE option_name = %s", $key ) );
+	$used = (int) $wpdb->get_var( $wpdb->prepare( "SELECT option_value FROM {$wpdb->options} WHERE option_name = %s", $key ) );
+	return $used <= $limit;
 }
 
 function td_relay_handle( $req ) {

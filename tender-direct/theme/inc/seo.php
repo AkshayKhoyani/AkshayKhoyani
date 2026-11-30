@@ -24,7 +24,10 @@ function td_faq_pairs( $html ) {
 	preg_match_all( '#<h3[^>]*>(.*?)</h3>\s*<p[^>]*>(.*?)</p>#is', $part, $m, PREG_SET_ORDER );
 	$out = array();
 	foreach ( $m as $row ) {
-		$out[] = array( trim( wp_strip_all_tags( $row[1] ) ), trim( wp_strip_all_tags( $row[2] ) ) );
+		$out[] = array(
+			trim( html_entity_decode( wp_strip_all_tags( $row[1] ), ENT_QUOTES | ENT_HTML5, 'UTF-8' ) ),
+			trim( html_entity_decode( wp_strip_all_tags( $row[2] ), ENT_QUOTES | ENT_HTML5, 'UTF-8' ) ),
+		);
 	}
 	return $out;
 }

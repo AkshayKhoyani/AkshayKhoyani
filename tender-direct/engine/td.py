@@ -25,7 +25,11 @@ API = SITE + "/wp-json"
 HERE = os.path.dirname(os.path.abspath(__file__))
 UA = "TD-Engine/1.0"
 PH = "see official tender document"
-e = html.escape
+def e(text, quote=True):
+    """HTML-escape, and neutralise [ ] so source text can never run as a WordPress shortcode."""
+    return html.escape(str(text), quote=quote).replace("[", "&#91;").replace("]", "&#93;")
+
+
 
 
 class Conflict(Exception):

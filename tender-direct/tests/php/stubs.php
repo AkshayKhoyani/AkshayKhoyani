@@ -8,3 +8,4 @@ function get_post_meta( $id, $key, $single = false ) { return isset( $GLOBALS['t
 function get_the_ID() { return 1; }
 function wp_timezone() { return new DateTimeZone( 'Asia/Kolkata' ); }
 function wp_date($f){return gmdate($f);}
+define( 'HOUR_IN_SECONDS', 3600 );

@@ -152,3 +152,8 @@ def test_free_filter_only_zero_fee():
     i = src.index("if ( ! empty( $_GET['free'] ) )")
     block = src[i:i + 400]
     assert "NOT EXISTS" not in block and "'value' => ''" not in block
+
+
+def test_faq_pairs_decode_entities():
+    out = seo("echo json_encode(td_faq_pairs('<h2>Frequently Asked Questions</h2><h3>What&#x27;s the EMD?</h3><p>Rs. 5,000 &amp; no fee</p>'), JSON_UNESCAPED_UNICODE);")
+    assert out == '[["What\'s the EMD?","Rs. 5,000 & no fee"]]'

@@ -47,3 +47,23 @@ def test_gem_payload_only_ongoing_bids():
     assert d["filter"]["bidStatusType"] == "ongoing_bids" and d["filter"]["sort"] == "Bid-Start-Date-Latest"
     bad = json.loads(php("echo td_relay_gem_payload(1, '', 'DROP TABLE');"))
     assert bad["filter"]["sort"] == "Bid-End-Date-Oldest"
+
+
+def test_rate_counter_is_atomic_db_increment():
+    out = php("""
+class FakeDB { public $options = 'wp_options'; public $q = array(); public $v = 0;
+  function prepare($s, ...$a) { return vsprintf(str_replace('%s', "'%s'", $s), $a); }
+  function query($s) { $this->q[] = $s; if (strpos($s, '+ 1') !== false) { $this->v++; } return 1; }
+  function get_var($s) { return $this->v; } }
+$GLOBALS['wpdb'] = new FakeDB();
+function add_option($k, $v = '', $d = '', $a = 'yes') { return true; } function delete_option($k) { return true; }
+for ($i = 0; $i < 3; $i++) { td_relay_rate_ok(1000); }
+echo count(array_filter($GLOBALS['wpdb']->q, function ($s) { return strpos($s, 'option_value + 1') !== false; })) . '|' . (td_relay_rate_ok(3) ? 'ok' : 'limited');
+""")
+    assert out == "3|limited"
+
+
+def test_gem_bids_listing_has_size_cap():
+    src = open(MU).read()
+    i = src.index("function td_relay_gem_bids")
+    assert "CURLOPT_PROGRESSFUNCTION" in src[i:i + 2500]
