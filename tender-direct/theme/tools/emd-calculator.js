@@ -43,7 +43,7 @@
 
   function withDefaults(v) {
     var o = {}; v = v || {};
-    fields.forEach(function (f) { o[f.id] = (v[f.id] === undefined || v[f.id] === null || v[f.id] === '') ? f.value : v[f.id]; });
+    fields.forEach(function (f) { o[f.id] = (v[f.id] === undefined || v[f.id] === null) ? f.value : v[f.id]; });
     return o;
   }
 

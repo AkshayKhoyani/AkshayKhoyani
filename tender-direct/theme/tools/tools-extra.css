@@ -1,0 +1,58 @@
+/* Tender Direct tools — extra UI for the custom tools (checklist, refund tracker, eligibility checker). */
+.tt-x{display:flex;flex-direction:column;gap:16px;color:var(--td-text)}
+.tt-x-box{border:1px solid var(--td-border);border-radius:16px;padding:16px 18px;background:var(--td-surface)}
+.tt-x-box h3{margin:0 0 10px;font-size:.8rem;font-weight:900;text-transform:uppercase;letter-spacing:.07em;color:#ff7a00}
+.tt-x-bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.tt-x-bar .tt-f{margin-bottom:0}
+.tt-x-grow{flex:1 1 220px}
+.tt-x-progress{height:12px;border-radius:999px;background:var(--td-surface-2);border:1px solid var(--td-border);overflow:hidden}
+.tt-x-progress span{display:block;height:100%;background:linear-gradient(90deg,#ff8a1f,#ff5e3a);transition:width .2s}
+.tt-x-progtxt{font-weight:800;font-size:.9rem;margin:6px 0 0}
+.tt-x-cats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.tt-x-item{display:flex;gap:10px;align-items:flex-start;padding:7px 0;border-bottom:1px dashed var(--td-border);font-size:.9rem;font-weight:600;cursor:pointer}
+.tt-x-item:last-child{border-bottom:0}
+.tt-x-item input{margin-top:3px;flex:none;width:17px;height:17px;accent-color:#ff7a00}
+.tt-x-item small{display:block;color:var(--td-muted);font-weight:500;font-size:.76rem}
+.tt-x-item.is-done>span{color:var(--td-muted);text-decoration:line-through}
+.tt-x-tabs{display:flex;flex-wrap:wrap;gap:8px}
+.tt-x-tabs button.is-on{background:#ff7a00;border-color:#ff7a00;color:#fff}
+.tt-x-ta{width:100%;min-height:340px;box-sizing:border-box;border:1px solid var(--td-border);border-radius:12px;padding:12px;font:inherit;font-size:.88rem;line-height:1.5;color:var(--td-text);background:var(--td-surface);resize:vertical}
+.tt-x-ta:focus{outline:none;border-color:#ff7a00;box-shadow:0 0 0 3px rgba(255,122,0,.15)}
+.tt-x-fields{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px 12px}
+.tt-x-fields .tt-f{margin-bottom:6px}
+.tt-x-cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;align-items:start}
+.tt-x-row{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr) minmax(0,1fr) auto;gap:8px;align-items:end;margin-bottom:8px}
+.tt-x-row .tt-f{margin-bottom:0}
+.tt-x-del{border:1px solid var(--td-border);background:var(--td-surface);color:var(--td-muted);border-radius:10px;padding:9px 11px;cursor:pointer;font:inherit;font-weight:800}
+.tt-x-del:hover{border-color:#dc2626;color:#dc2626}
+.tt-x-list{width:100%;border-collapse:collapse;font-size:.86rem}
+.tt-x-list th{text-align:left;font-size:.74rem;text-transform:uppercase;letter-spacing:.05em;color:var(--td-muted);padding:6px 6px;border-bottom:1px solid var(--td-border-strong)}
+.tt-x-list td{padding:8px 6px;border-bottom:1px dashed var(--td-border);vertical-align:top}
+.tt-x-list td.num{text-align:right;font-weight:800;font-variant-numeric:tabular-nums;white-space:nowrap}
+.tt-x-scroll{overflow-x:auto}
+.tt-x-badge{display:inline-block;border-radius:999px;padding:2px 9px;font-size:.74rem;font-weight:900;text-transform:uppercase;letter-spacing:.04em;white-space:nowrap;border:1px solid var(--td-border);color:var(--td-muted)}
+.tt-x-badge.pending{background:#eff6ff;border-color:#bfdbfe;color:#1e40af}
+.tt-x-badge.due,.tt-x-badge.relaxed{background:#fffbeb;border-color:#fde68a;color:#92400e}
+.tt-x-badge.overdue,.tt-x-badge.nogo{background:#fef2f2;border-color:#fecaca;color:#991b1b}
+.tt-x-badge.refunded,.tt-x-badge.go{background:#ecfdf5;border-color:#a7f3d0;color:#065f46}
+html.dark .tt-x-badge.pending{background:#0b1f44;border-color:#1e3a8a;color:#bfdbfe}
+html.dark .tt-x-badge.due,html.dark .tt-x-badge.relaxed{background:#3a2a05;border-color:#92400e;color:#fde68a}
+html.dark .tt-x-badge.overdue,html.dark .tt-x-badge.nogo{background:#3b0d0d;border-color:#7f1d1d;color:#fecaca}
+html.dark .tt-x-badge.refunded,html.dark .tt-x-badge.go{background:#062b1f;border-color:#065f46;color:#a7f3d0}
+.tt-x-acts{display:flex;flex-wrap:wrap;gap:6px}
+.tt-x-acts button,.tt-x-btn{border:1px solid var(--td-border);background:var(--td-surface);color:var(--td-text);border-radius:999px;padding:6px 12px;font:inherit;font-weight:700;font-size:.8rem;cursor:pointer}
+.tt-x-acts button:hover,.tt-x-btn:hover{border-color:#ff7a00;color:#ff7a00}
+.tt-x-btn.is-primary{background:#ff7a00;border-color:#ff7a00;color:#fff}
+.tt-x-crit{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 10px;align-items:start;padding:8px 0;border-bottom:1px dashed var(--td-border);font-size:.88rem}
+.tt-x-crit small{display:block;color:var(--td-muted);font-size:.8rem}
+.tt-x-print{display:none;white-space:pre-wrap;font-family:inherit;font-size:11pt;line-height:1.5}
+.tt-x-hidden{display:none!important}
+@media(max-width:900px){.tt-x-cats,.tt-x-cols{grid-template-columns:minmax(0,1fr)}.tt-x-fields{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.tt-x-fields{grid-template-columns:minmax(0,1fr)}.tt-x-row{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+@media print{
+  .tt-x-noprint,.tt-x-acts,.tt-x-bar button,.tt-x-del{display:none!important}
+  .tt-x-box{border:0;padding:0}
+  .tt-x-cats{grid-template-columns:1fr 1fr}
+  [data-print="text"] .tt-x>*{display:none!important}
+  [data-print="text"] .tt-x>.tt-x-print{display:block!important}
+}
