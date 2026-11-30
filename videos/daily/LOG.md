@@ -17,3 +17,4 @@
 - 2026-11-29 00:05 brokerage rapid-fire (12 shares, game-show stadium theme) posted as TRIAL reel (manual graduation): https://www.instagram.com/reel/DgS5eB3PuqP/ ; story skipped (trial); first comment added.
 - 2026-11-29 ~14:30 story reel 'Sharma Uncle ki FD' (insurance pillar, 3 voices, engagement pointers) posted MAIN feed: https://www.instagram.com/reel/DgUteLizmpa/ + story + first comment. jsDelivr pe 2207076, GitHub raw se chala (ig_post ab dono try karta hai).
 | 2026-11-29 | extra (user order) | IPO is hafte (5 IPO) | https://www.instagram.com/reel/DgU7LB8K-y-/ | voice | branding ab sirf aakhri 1.5s |
+| 2026-11-30 | A combo (Trading Floor) | 30-nov-hisaab-1-dec-plan (48s): PART 1 hisaab + PART 2 1 Dec plan (GDP 7.9%, MSCI, RBI 4 Dec) | NOT POSTED (user: baad mein post karenge) | el | Brokerage part skip (nayi Nifty100 report nahi / repeat); FII/DII 30 Nov abhi release nahi; chart/bank/globe props floor world mein camera ko kaala karte the → exchange prop |
