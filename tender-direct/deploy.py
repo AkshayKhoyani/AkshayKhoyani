@@ -94,7 +94,17 @@ def pull():
             print("pulled", lp + name)
 
 
+def upload_order(paths):
+    """inc/ modules first, templates next, functions.php (which requires them) last."""
+    def rank(p):
+        if p.endswith("theme/functions.php"):
+            return 2
+        return 0 if "/inc/" in p else 1
+    return sorted(paths, key=rank)
+
+
 def push(locals_):
+    locals_ = upload_order(locals_)
     abs_ = [os.path.join(HERE, p) for p in locals_]
     if not lint(abs_):
         sys.exit("php -l failed: nothing uploaded")

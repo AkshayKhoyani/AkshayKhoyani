@@ -273,3 +273,99 @@ img{max-width:100%;height:auto}
   .td-panel,.td-single-head,.td-side-card{box-shadow:none!important;border-color:#cbd5e1!important;break-inside:avoid}
   a{color:#000!important;text-decoration:none!important}
 }
+
+/* ===================== v4 premium layer ===================== */
+:root{--td-brand:#ff7a00;--td-navy:#0b2259;--td-ink:#0b1f4b}
+.td-logo .dot{background:linear-gradient(135deg,var(--td-brand),#ffb347);color:#fff;font-weight:900;font-size:1rem}
+.td-header{box-shadow:0 1px 0 var(--td-border)}
+.td-header-inner{height:62px;gap:14px}
+.td-hsearch{flex:1;max-width:520px;margin-left:auto;display:flex;align-items:center;gap:8px;background:var(--td-surface-2);border:1px solid var(--td-border);border-radius:12px;padding:0 12px;color:var(--td-muted)}
+.td-hsearch input{flex:1;min-width:0;border:0;background:transparent;padding:10px 0;font:inherit;color:var(--td-text);outline:none}
+.td-live{background:var(--td-ink);color:#dbe6ff;font-size:.82rem}
+.td-live-inner{display:flex;align-items:center;gap:8px;height:32px;white-space:nowrap;overflow-x:auto;scrollbar-width:none}
+.td-live-inner::-webkit-scrollbar{display:none}
+.td-live strong{color:#fff;letter-spacing:.06em}
+.td-live-dot{width:8px;height:8px;border-radius:50%;background:#22c55e;box-shadow:0 0 0 0 rgba(34,197,94,.7);animation:tdPulse 1.8s infinite;flex:none}
+@keyframes tdPulse{70%{box-shadow:0 0 0 8px rgba(34,197,94,0)}100%{box-shadow:0 0 0 0 rgba(34,197,94,0)}}
+.td-live-sep{opacity:.5}
+.td-menu{background:var(--td-surface);border-top:1px solid var(--td-border)}
+.td-menu-list{list-style:none;margin:0;padding:0;display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;white-space:nowrap}
+.td-menu-list::-webkit-scrollbar{display:none}
+.td-menu-list li{margin:0}
+.td-menu-list a{display:block;padding:10px 12px;font-weight:700;font-size:.88rem;color:var(--td-text-2);border-bottom:3px solid transparent}
+.td-menu-list a:hover{text-decoration:none;color:var(--td-text);border-bottom-color:var(--td-brand)}
+.td-menu-list .current-menu-item a{color:var(--td-brand);border-bottom-color:var(--td-brand)}
+
+.td-hero2{background:radial-gradient(900px 400px at 85% 0%,rgba(255,122,0,.22),transparent 60%),linear-gradient(135deg,#06122f,#0b2259 60%,#13306e);color:#fff;padding:46px 0 38px}
+.td-hero2 h1{font-size:2.6rem;line-height:1.12;margin:12px 0;letter-spacing:-.03em;font-weight:900;max-width:900px}
+.td-hero2 h1 .grad{background:linear-gradient(120deg,#ffd166,#ff7a00);-webkit-background-clip:text;background-clip:text;color:transparent}
+.td-hero2 p{color:#c9d6f5;font-size:1.06rem;max-width:760px;margin:0 0 20px}
+.td-pill{display:inline-block;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:999px;padding:5px 12px;font-size:.8rem;font-weight:700;color:#ffd166}
+.td-bigsearch{display:flex;align-items:center;gap:8px;background:#fff;border-radius:14px;padding:6px 6px 6px 14px;max-width:820px;box-shadow:0 20px 40px -20px rgba(0,0,0,.6);color:#64748b}
+.td-bigsearch input{flex:1;min-width:0;border:0;font:inherit;font-size:1rem;padding:10px 4px;outline:none;color:#0f172a;background:transparent}
+.td-bigsearch select{border:0;border-left:1px solid #e2e8f0;font:inherit;padding:10px;color:#0f172a;background:transparent;max-width:160px}
+.td-bigsearch .td-btn{padding:12px 20px;background:var(--td-brand)}
+.td-hero2 .td-hero-stats{justify-content:flex-start;margin-top:20px}
+.td-hero2 .td-stat{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.14);box-shadow:none}
+.td-hero2 .td-stat b{color:#fff}.td-hero2 .td-stat span{color:#b9c8ee}
+
+.td-hsec{margin:34px 0}
+.td-hsec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin-bottom:14px}
+.td-hsec-head h2{margin:0;font-size:1.45rem;letter-spacing:-.02em}
+.td-hsec-head p{margin:2px 0 0;color:var(--td-muted)}
+.td-more{font-weight:800;white-space:nowrap}
+.td-tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px}
+.td-tile{display:flex;flex-direction:column;gap:4px;background:var(--td-surface);border:1px solid var(--td-border);border-radius:14px;padding:16px;color:var(--td-text);transition:.2s}
+.td-tile:hover{text-decoration:none;transform:translateY(-3px);box-shadow:var(--td-shadow-lg);border-color:var(--td-brand)}
+.td-tile .ico{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;background:var(--td-primary-soft);color:var(--td-primary);margin-bottom:6px}
+.td-tile small{color:var(--td-muted);line-height:1.35}
+.td-tile .cnt{margin-top:auto;padding-top:8px;font-weight:800;color:var(--td-brand);font-size:.85rem}
+.td-states{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:8px}
+.td-state{display:flex;justify-content:space-between;align-items:center;gap:8px;background:var(--td-surface);border:1px solid var(--td-border);border-radius:10px;padding:10px 12px;color:var(--td-text);font-weight:600;font-size:.92rem}
+.td-state b{background:var(--td-brand);color:#fff;border-radius:999px;min-width:28px;text-align:center;padding:1px 8px;font-size:.8rem}
+.td-state.is-empty b{background:var(--td-surface-2);color:var(--td-muted)}
+.td-state:hover{text-decoration:none;border-color:var(--td-brand)}
+.td-cats{display:flex;flex-wrap:wrap;gap:8px}
+.td-catchip{display:inline-flex;align-items:center;gap:8px;background:var(--td-surface);border:1px solid var(--td-border);border-radius:999px;padding:8px 14px;color:var(--td-text);font-weight:700;font-size:.9rem}
+.td-catchip span{color:var(--td-muted);font-weight:600}
+.td-catchip:hover{text-decoration:none;border-color:var(--td-brand)}
+.td-trust{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
+.td-trust>div{background:var(--td-surface);border:1px solid var(--td-border);border-radius:14px;padding:16px}
+.td-trust p{margin:4px 0 0;color:var(--td-muted)}
+.td-mono{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:.88em;word-break:break-all}
+.td-countdown.closed,.td-deadline-box .big.closed{color:var(--td-muted)}
+.td-status-Closed{background:var(--td-surface-2);color:var(--td-muted)}
+.td-status-Awarded{background:rgba(5,150,105,.12);color:var(--td-success)}
+.td-side-card .td-btn-block{margin-top:10px;justify-content:center}
+.td-side-note{font-size:.78rem;color:var(--td-muted);margin:12px 0 0}
+.td-content{padding:22px}
+.td-content .tdp{--td-line:var(--td-border);--td-soft:var(--td-surface-2);--td-ink:var(--td-text)}
+.td-content .tdp-btn{color:#fff!important}
+html.dark .tdp-upd{background:#3a2d06;color:#ffe29a}
+html.dark .tdp-award{background:#06291f;color:#a7f3d0}
+.td-orgchip[data-org="Central Government"] .ico,.td-tile[data-org="Central Government"] .ico{background:rgba(255,122,0,.12);color:#ff7a00}
+.td-orgchip[data-org="State Government"] .ico,.td-tile[data-org="State Government"] .ico{background:rgba(245,158,11,.14);color:#d97706}
+.td-orgchip[data-org="Bank"] .ico,.td-tile[data-org="Bank"] .ico{background:rgba(14,165,233,.12);color:#0284c7}
+.td-orgchip[data-org="Municipal"] .ico,.td-tile[data-org="Municipal"] .ico{background:rgba(22,163,74,.12);color:#16a34a}
+.td-orgchip[data-org="Panchayat / Rural"] .ico,.td-tile[data-org="Panchayat / Rural"] .ico{background:rgba(101,163,13,.14);color:#65a30d}
+.td-orgchip[data-org="Education / Research"] .ico,.td-tile[data-org="Education / Research"] .ico{background:rgba(147,51,234,.12);color:#9333ea}
+@media(max-width:820px){
+  .td-hsearch{display:none}
+  #td-theme-toggle{margin-left:auto}
+  .td-tiles{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .td-tile{padding:12px}
+  .td-tile small{display:none}
+  .td-hero2{padding:30px 0 26px}
+  .td-hero2 h1{font-size:1.85rem}
+  .td-bigsearch{flex-wrap:wrap;padding:8px}
+  .td-bigsearch input{flex-basis:100%}
+  .td-bigsearch select{border-left:0;flex:1;max-width:none;background:#f1f5f9;border-radius:10px}
+  .td-hsec-head{flex-direction:column;align-items:flex-start}
+  .td-states{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .td-grid{grid-template-columns:minmax(0,1fr)}
+  .td-content{padding:14px}
+}
+.td-page{padding:34px 20px 60px}
+.td-footer-inner{padding:40px 20px 24px}
+.td-footer-bar{padding-left:20px;padding-right:20px}
+@media(max-width:820px){.td-page h1{font-size:1.6rem}.td-page .entry-content{padding:16px}}

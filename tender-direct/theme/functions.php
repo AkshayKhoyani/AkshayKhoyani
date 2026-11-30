@@ -7,7 +7,7 @@
 
 if ( ! defined( 'ABSPATH' ) ) { exit; }
 
-define( 'TD_VERSION', '4.0.0' );
+define( 'TD_VERSION', '4.1.2' );
 define( 'TD_DIR', get_template_directory() );
 define( 'TD_URI', get_template_directory_uri() );
 
@@ -36,11 +36,7 @@ function td_assets() {
 	wp_enqueue_style( 'tenderdirect', get_stylesheet_uri(), array(), TD_VERSION );
 
 	wp_enqueue_script( 'tenderdirect', TD_URI . '/assets/js/theme.js', array(), TD_VERSION, true );
-	wp_localize_script( 'tenderdirect', 'TD', array(
-		'restUrl' => esc_url_raw( rest_url( 'tenderdirect/v1/ai-summarize' ) ),
-		'nonce'   => wp_create_nonce( 'wp_rest' ),
-		'home'    => esc_url_raw( home_url( '/' ) ),
-	) );
+	wp_localize_script( 'tenderdirect', 'TD', array( 'home' => esc_url_raw( home_url( '/' ) ) ) );
 }
 add_action( 'wp_enqueue_scripts', 'td_assets' );
 
@@ -87,6 +83,6 @@ require_once TD_DIR . '/inc/cpt.php';
 require_once TD_DIR . '/inc/meta.php';
 require_once TD_DIR . '/inc/rest.php';
 require_once TD_DIR . '/inc/query.php';
-require_once TD_DIR . '/inc/ai.php';
 require_once TD_DIR . '/inc/importer.php';
 require_once TD_DIR . '/inc/seo.php';
+require_once TD_DIR . '/inc/shortcodes.php';

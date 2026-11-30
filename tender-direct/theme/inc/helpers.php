@@ -114,27 +114,8 @@ function td_get_category( $post_id = null ) {
  * Countdown chip data for a deadline (ISO date).
  * Returns array(text, class).
  */
-function td_countdown( $deadline ) {
-	if ( ! $deadline ) {
-		return array( 'text' => '', 'class' => '' );
-	}
-	$now  = current_time( 'timestamp' );
-	$ts   = strtotime( $deadline . ' 23:59:59' );
-	$days = (int) floor( ( $ts - $now ) / DAY_IN_SECONDS );
-
-	if ( $days < 0 ) {
-		return array( 'text' => 'Closed', 'class' => 'urgent' );
-	}
-	if ( $days === 0 ) {
-		return array( 'text' => 'Closes today', 'class' => 'urgent' );
-	}
-	if ( $days <= 3 ) {
-		return array( 'text' => $days . 'd left', 'class' => 'urgent' );
-	}
-	if ( $days <= 7 ) {
-		return array( 'text' => $days . 'd left', 'class' => 'soon' );
-	}
-	return array( 'text' => $days . 'd left', 'class' => '' );
+function td_countdown( $deadline, $time = '' ) {
+	return td_countdown_at( $deadline, $time, time() );
 }
 
 /** Convert a stored textarea (one item per line) to an array. */

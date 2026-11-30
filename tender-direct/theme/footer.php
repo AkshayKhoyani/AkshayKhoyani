@@ -12,17 +12,17 @@ if ( ! defined( 'ABSPATH' ) ) { exit; }
 	<div class="td-wrap td-footer-inner">
 		<div class="brand">
 			<a class="td-logo" href="<?php echo esc_url( home_url( '/' ) ); ?>" style="margin-bottom:10px">
-				<span class="dot"><?php echo td_icon( 'grid', 16 ); // phpcs:ignore ?></span>
+				<span class="dot">T</span>
 				<span>Tender<span class="in">Direct</span></span>
 			</a>
-			<p><?php esc_html_e( 'India\'s free tender details provider — Government, PSU, MNC, Pvt Ltd & Society tenders with zero viewing fees.', 'tenderdirect' ); ?></p>
+			<p><?php esc_html_e( 'India\'s free tender information portal — Central & State Govt, PSU, Bank, Municipal, Panchayat, Pvt Ltd and MNC tenders from official sources, updated every few hours.', 'tenderdirect' ); ?></p>
 		</div>
 
 		<div>
 			<h4><?php esc_html_e( 'Organisations', 'tenderdirect' ); ?></h4>
 			<ul>
 				<?php foreach ( td_org_types() as $slug => $cfg ) :
-					$term = get_term_by( 'name', $slug, 'org_type' );
+					$term = get_term_by( 'slug', $cfg['slug'], 'org_type' );
 					$url  = $term ? get_term_link( $term ) : '#';
 					if ( is_wp_error( $url ) ) { $url = '#'; } ?>
 					<li><a href="<?php echo esc_url( $url ); ?>"><?php echo esc_html( $cfg['label'] ); ?></a></li>
@@ -59,7 +59,7 @@ if ( ! defined( 'ABSPATH' ) ) { exit; }
 		</div>
 	</div>
 	<div class="td-footer-bar td-wrap">
-		&copy; <?php echo esc_html( gmdate( 'Y' ) ); ?> <?php bloginfo( 'name' ); ?>. <?php esc_html_e( 'All tender details are provided free of cost.', 'tenderdirect' ); ?>
+		&copy; <?php echo esc_html( gmdate( 'Y' ) ); ?> <?php bloginfo( 'name' ); ?>. <?php esc_html_e( 'Independent information portal — not affiliated with any government body. Always verify details in the official tender document.', 'tenderdirect' ); ?>
 	</div>
 </footer>
 

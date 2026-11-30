@@ -12,7 +12,8 @@ $verified = td_meta( 'is_verified' );
 $featured = td_meta( 'is_featured' );
 $status   = td_lifecycle_status();
 $deadline = td_meta( 'submission_deadline' );
-$cd       = td_countdown( $deadline );
+$cd       = td_countdown( $deadline, td_meta( 'deadline_time' ) );
+$na       = esc_html__( 'See notice', 'tenderdirect' );
 $city     = td_meta( 'location_city' );
 $state    = td_meta( 'location_state' );
 ?>
@@ -31,10 +32,11 @@ $state    = td_meta( 'location_state' );
 	</div>
 
 	<div class="td-card-meta">
-		<div><span class="k"><?php esc_html_e( 'Est. Value', 'tenderdirect' ); ?></span><span class="v"><?php echo wp_kses_post( td_format_inr( td_meta( 'estimated_value' ) ) ); ?></span></div>
-		<div><span class="k"><?php esc_html_e( 'EMD', 'tenderdirect' ); ?></span><span class="v"><?php echo wp_kses_post( td_format_inr( td_meta( 'emd_value' ) ) ); ?></span></div>
+		<div><span class="k"><?php esc_html_e( 'Value', 'tenderdirect' ); ?></span><span class="v"><?php $v = td_meta( 'estimated_value' ); echo '' === $v ? $na : wp_kses_post( td_format_inr( $v ) ); // phpcs:ignore ?></span></div>
+		<div><span class="k"><?php esc_html_e( 'EMD', 'tenderdirect' ); ?></span><span class="v"><?php $v = td_meta( 'emd_value' ); echo '' === $v ? $na : ( '0' === $v ? esc_html__( 'Nil', 'tenderdirect' ) : wp_kses_post( td_format_inr( $v ) ) ); // phpcs:ignore ?></span></div>
 		<div><span class="k"><?php esc_html_e( 'Location', 'tenderdirect' ); ?></span><span class="v"><?php echo esc_html( trim( $city . ( $city && $state ? ', ' : '' ) . $state ) ?: '—' ); ?></span></div>
 		<div><span class="k"><?php esc_html_e( 'Deadline', 'tenderdirect' ); ?></span><span class="v"><?php echo esc_html( $deadline ? date_i18n( 'd M Y', strtotime( $deadline ) ) : '—' ); ?></span></div>
+		<div><span class="k"><?php esc_html_e( 'Tender ID', 'tenderdirect' ); ?></span><span class="v td-mono"><?php echo esc_html( td_meta( 'tender_id' ) ?: td_meta( 'reference_no' ) ?: '—' ); ?></span></div>
 	</div>
 
 	<div class="td-card-foot">

@@ -56,3 +56,46 @@ function td_today_ist( $plus_days = 0 ) {
 	}
 	return $d->format( 'Y-m-d' );
 }
+
+/** "5 min ago" / "2 hours ago" / "3 days ago". */
+function td_rel_time( $ts, $now = null ) {
+	$now = null === $now ? time() : $now;
+	$d   = max( 0, $now - $ts );
+	if ( $d < 60 ) {
+		return 'just now';
+	}
+	if ( $d < 3600 ) {
+		return floor( $d / 60 ) . ' min ago';
+	}
+	if ( $d < DAY_IN_SECONDS ) {
+		$h = floor( $d / 3600 );
+		return $h . ( 1 == $h ? ' hour ago' : ' hours ago' );
+	}
+	$days = floor( $d / DAY_IN_SECONDS );
+	return $days . ( 1 == $days ? ' day ago' : ' days ago' );
+}
+
+/** URL slug for a state name: "Jammu & Kashmir" -> "jammu-kashmir". */
+function td_state_slug( $state ) {
+	return trim( preg_replace( '/[^a-z0-9]+/', '-', strtolower( str_replace( '&', ' ', $state ) ) ), '-' );
+}
+
+/** Countdown chip for a deadline date + optional time (IST). Returns array(text, class). */
+function td_countdown_at( $deadline, $time, $now ) {
+	$ts = td_deadline_ts( $deadline, $time );
+	if ( ! $ts ) {
+		return array( 'text' => '', 'class' => '' );
+	}
+	if ( $ts < $now ) {
+		return array( 'text' => 'Closed', 'class' => 'closed' );
+	}
+	$tz    = new DateTimeZone( 'Asia/Kolkata' );
+	$today = ( new DateTime( '@' . $now ) )->setTimezone( $tz )->format( 'Y-m-d' );
+	$dday  = ( new DateTime( '@' . $ts ) )->setTimezone( $tz )->format( 'Y-m-d' );
+	$days  = (int) ( ( strtotime( $dday ) - strtotime( $today ) ) / DAY_IN_SECONDS );
+	if ( 0 === $days ) {
+		return array( 'text' => 'Closes today', 'class' => 'urgent' );
+	}
+	$cls = $days <= 3 ? 'urgent' : ( $days <= 7 ? 'soon' : '' );
+	return array( 'text' => $days . 'd left', 'class' => $cls );
+}

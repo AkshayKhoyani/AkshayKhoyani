@@ -126,7 +126,8 @@ def main():
                ("Central Govt", home + "/org/government/"), ("State Govt", home + "/org/state-government/"),
                ("PSU", home + "/org/psu/"), ("Bank", home + "/org/bank/"), ("Municipal", home + "/org/municipal/"),
                ("Panchayat / Rural", home + "/org/panchayat-rural/"), ("Pvt Ltd", home + "/org/pvt-ltd/"),
-               ("MNC", home + "/org/mnc/"), ("Closing Soon", home + "/tender/?status=Closing+Soon")]
+               ("MNC", home + "/org/mnc/"), ("Closing Soon", home + "/closing-soon-tenders/"),
+               ("New Today", home + "/new-tenders-today/")]
     footer = [("About", home + "/about/"), ("Privacy Policy", home + "/privacy-policy/"),
               ("Disclaimer", home + "/disclaimer/"), ("Terms", home + "/terms-and-conditions/")]
     n1, pid = setup_menu("Primary", "primary", primary)

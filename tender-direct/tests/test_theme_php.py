@@ -54,3 +54,25 @@ def test_faq_pairs_from_content():
            "echo json_encode(td_faq_pairs($h));")
     r = subprocess.run(["php", "-r", src], capture_output=True, text=True)
     assert r.stdout.strip() == '[["Q1?","A1"],["Q2?","A2"]]', r.stderr
+
+
+def test_rel_time():
+    assert php("echo td_rel_time(1000, 1000 + 30);") == "just now"
+    assert php("echo td_rel_time(1000, 1000 + 5 * 60);") == "5 min ago"
+    assert php("echo td_rel_time(1000, 1000 + 2 * 3600 + 10);") == "2 hours ago"
+    assert php("echo td_rel_time(1000, 1000 + 3 * 86400);") == "3 days ago"
+
+
+def test_state_slug():
+    assert php("echo td_state_slug('Jammu & Kashmir');") == "jammu-kashmir"
+    assert php("echo td_state_slug('Dadra & Nagar Haveli and Daman & Diu');") == "dadra-nagar-haveli-and-daman-diu"
+
+
+def test_countdown_uses_deadline_time():
+    # deadline today 15:00 IST, now 10:00 IST -> closes today (not "Closed")
+    out = php(f"$c = td_countdown_at('2026-12-01', '15:00', {now('2026-12-01T04:30:00')}); echo $c['text'];")
+    assert out == "Closes today"
+    out = php(f"$c = td_countdown_at('2026-12-01', '15:00', {now('2026-12-01T10:00:00')}); echo $c['text'];")
+    assert out == "Closed"
+    out = php(f"$c = td_countdown_at('2026-12-11', '', {now('2026-12-01T04:30:00')}); echo $c['text'];")
+    assert out == "10d left"

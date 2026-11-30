@@ -20,16 +20,17 @@ $g_free   = ! empty( $_GET['free'] );
 $action = is_tax() ? get_term_link( get_queried_object() ) : ( get_post_type_archive_link( 'tender' ) ?: home_url( '/' ) );
 if ( is_wp_error( $action ) ) { $action = home_url( '/' ); }
 
-$show_hero = ( is_front_page() || is_post_type_archive( 'tender' ) ) && ! is_tax();
+$show_hero = is_post_type_archive( 'tender' ) && ! is_tax() && ! get_query_var( 'td_hide_hero' );
+$g_area   = isset( $_GET['area'] ) ? sanitize_text_field( wp_unslash( $_GET['area'] ) ) : '';
 ?>
 
 <?php if ( $show_hero ) : ?>
 <section class="td-hero td-wrap">
-	<h1><?php esc_html_e( 'Every tender in India,', 'tenderdirect' ); ?> <span class="grad"><?php esc_html_e( '100% free to view', 'tenderdirect' ); ?></span></h1>
-	<p><?php esc_html_e( 'Browse verified Government, PSU, MNC, Pvt Ltd and Society tenders — no portal fees, direct contacts, and AI-powered tender analysis on every listing.', 'tenderdirect' ); ?></p>
+	<h1><?php esc_html_e( 'All tenders', 'tenderdirect' ); ?> <span class="grad"><?php esc_html_e( 'across India', 'tenderdirect' ); ?></span></h1>
+	<p><?php esc_html_e( 'Filter by organisation, state, category, area and value. Every listing links to the official notice.', 'tenderdirect' ); ?></p>
 	<div class="td-hero-stats">
-		<div class="td-stat"><b><?php echo esc_html( td_org_count( 'ALL' ) ); ?></b><span><?php esc_html_e( 'Live Tenders', 'tenderdirect' ); ?></span></div>
-		<div class="td-stat"><b>5</b><span><?php esc_html_e( 'Org Types', 'tenderdirect' ); ?></span></div>
+		<div class="td-stat"><b><?php echo esc_html( td_open_count() ); ?></b><span><?php esc_html_e( 'Open Tenders', 'tenderdirect' ); ?></span></div>
+		<div class="td-stat"><b><?php echo esc_html( count( td_org_types() ) ); ?></b><span><?php esc_html_e( 'Org Types', 'tenderdirect' ); ?></span></div>
 		<div class="td-stat"><b><?php echo esc_html( count( td_categories() ) ); ?></b><span><?php esc_html_e( 'Categories', 'tenderdirect' ); ?></span></div>
 		<div class="td-stat"><b>&#8377;0</b><span><?php esc_html_e( 'Viewing Fee', 'tenderdirect' ); ?></span></div>
 	</div>
@@ -38,7 +39,7 @@ $show_hero = ( is_front_page() || is_post_type_archive( 'tender' ) ) && ! is_tax
 
 <div class="td-wrap">
 
-	<h2 class="td-section-title"><?php echo td_icon( 'shield', 18 ); // phpcs:ignore ?> <?php esc_html_e( 'Filter by organisation type', 'tenderdirect' ); ?></h2>
+	<h2 class="td-section-title" id="browse"><?php echo td_icon( 'shield', 18 ); // phpcs:ignore ?> <?php esc_html_e( 'Browse & filter all open tenders', 'tenderdirect' ); ?></h2>
 	<div class="td-orgrow">
 		<?php
 		// "All" chip.
@@ -100,6 +101,14 @@ $show_hero = ( is_front_page() || is_post_type_archive( 'tender' ) ) && ! is_tax
 				</select>
 			</div>
 			<div class="td-field">
+				<label for="td-area"><?php esc_html_e( 'Area', 'tenderdirect' ); ?></label>
+				<select class="td-select" id="td-area" name="area">
+					<option value=""><?php esc_html_e( 'Urban & Rural', 'tenderdirect' ); ?></option>
+					<option value="Urban" <?php selected( $g_area, 'Urban' ); ?>><?php esc_html_e( 'Urban', 'tenderdirect' ); ?></option>
+					<option value="Rural" <?php selected( $g_area, 'Rural' ); ?>><?php esc_html_e( 'Rural', 'tenderdirect' ); ?></option>
+				</select>
+			</div>
+			<div class="td-field">
 				<label for="td-sort"><?php esc_html_e( 'Sort by', 'tenderdirect' ); ?></label>
 				<select class="td-select" id="td-sort" name="sort">
 					<option value="deadline" <?php selected( $g_sort, 'deadline' ); ?>><?php esc_html_e( 'Deadline (soonest)', 'tenderdirect' ); ?></option>
@@ -114,7 +123,7 @@ $show_hero = ( is_front_page() || is_post_type_archive( 'tender' ) ) && ! is_tax
 				<label for="td-minval"><?php esc_html_e( 'Min value (₹)', 'tenderdirect' ); ?></label>
 				<input class="td-input" type="number" id="td-minval" name="minval" value="<?php echo esc_attr( $g_minval ); ?>" placeholder="0" step="100000">
 			</div>
-			<label class="td-check"><input type="checkbox" name="free" value="1" <?php checked( $g_free ); ?>> <?php esc_html_e( 'Free details only', 'tenderdirect' ); ?></label>
+			<label class="td-check"><input type="checkbox" name="free" value="1" <?php checked( $g_free ); ?>> <?php esc_html_e( 'No document fee', 'tenderdirect' ); ?></label>
 			<button class="td-btn td-btn-primary" type="submit"><?php echo td_icon( 'search', 15 ); // phpcs:ignore ?> <?php esc_html_e( 'Apply', 'tenderdirect' ); ?></button>
 			<a class="td-btn td-btn-ghost" href="<?php echo esc_url( $action ); ?>"><?php esc_html_e( 'Reset', 'tenderdirect' ); ?></a>
 			<span class="td-result-count">
