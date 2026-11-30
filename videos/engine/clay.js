@@ -119,3 +119,33 @@ export function studio(fj, o = {}) {
   if (o.focus !== false) { const bp = new BokehPass(scene, camera, { focus: o.focus || 20, aperture: o.aperture ?? 0.0022, maxblur: 0.006 }); comp.addPass(bp); fj.bokeh = bp; }
   comp.addPass(new OutputPass()); fj.composer = comp;
 }
+
+// ---------- Chintu (kid) ----------
+export function clayKid(parent, o = {}) {
+  const g = new THREE.Group(), skin = '#e3a47a', shirt = o.shirt || '#f97316';
+  mesh(g, G.pill(0.95, 1.0, 31), shirt, 0, 2.35, 0, { s3: [1, 1, 0.85] });
+  mesh(g, G.slab(1.2, 0.35, 0.1, 32), '#fde68a', 0, 2.6, 0.82);                                    // shirt stripe
+  const head = new THREE.Group(); head.position.set(0, 4.35, 0); g.add(head);
+  mesh(head, G.ball(1.35, 33), skin, 0, 0, 0, { s3: [1, 0.98, 0.95] });
+  mesh(head, G.ball(1.4, 34), '#2b1a10', 0, 0.45, -0.2, { s3: [1.0, 0.65, 0.98] });               // hair
+  mesh(head, G.ball(1.38, 35), o.cap || '#dc2626', 0, 0.75, -0.05, { s3: [1.02, 0.45, 1.02] });    // cap
+  mesh(head, G.slab(1.6, 0.18, 1.1, 36), o.cap || '#dc2626', 0, 0.62, 1.15, { r3: [0.15, 0, 0] }); // cap peak
+  const eyes = [-0.48, 0.48].map((x, i) => { mesh(head, G.ball(0.34, 37 + i), '#fafafa', x, 0.0, 1.08, { s3: [1, 1.2, 0.6] }); return mesh(head, G.ball(0.16, 39 + i), '#111111', x + 0.02, -0.02, 1.3, { cc: 0.6, r: 0.3 }); });
+  [-0.48, 0.48].forEach((x, i) => mesh(head, G.roll(0.06, 0.35, 41 + i), '#2a1a10', x, 0.42, 1.15, { r3: [0, 0, Math.PI / 2 + (i ? -0.2 : 0.2)] }));
+  mesh(head, G.ball(0.18, 43), '#d48a62', 0, -0.3, 1.3);
+  [-0.85, 0.85].forEach(x => mesh(head, G.ball(0.25, 44), '#f4a0a0', x, -0.35, 1.0, { s3: [1, 0.6, 0.4] }));   // cheeks
+  const mouth = mesh(head, new THREE.TorusGeometry(0.3, 0.07, 8, 24, Math.PI), '#7f1d1d', 0, -0.62, 1.12, { r3: [0, 0, Math.PI] });
+  const arms = [-1, 1].map(k => { const a = new THREE.Group(); a.position.set(k * 1.0, 3.0, 0); g.add(a); mesh(a, G.pill(0.3, 0.9, 45 + k), shirt, 0, -0.6, 0); mesh(a, G.ball(0.32, 47 + k), skin, 0, -1.3, 0); a.rotation.z = k * 0.25; return a; });
+  [-1, 1].forEach(k => { mesh(g, G.pill(0.36, 0.5, 49 + k), '#2563eb', k * 0.42, 1.05, 0); mesh(g, G.pill(0.26, 0.4, 51 + k), skin, k * 0.42, 0.55, 0); mesh(g, G.ball(0.42, 53 + k), '#f8fafc', k * 0.42, 0.22, 0.2, { s3: [1, 0.55, 1.4] }); });
+  parent.add(g); return { g, head, arms, mouth, eyes };
+}
+export function piggy(parent, color = '#f6a5c0') {
+  const pig = new THREE.Group(); parent.add(pig);
+  mesh(pig, G.ball(2.6, 40), color, 0, 2.8, 0, { s3: [1.2, 1, 1] });
+  mesh(pig, G.disc(0.9, 0.7, 41), '#ef8fae', 3.1, 2.7, 0, { r3: [0, 0, Math.PI / 2] });
+  [-0.3, 0.3].forEach(z => mesh(pig, G.ball(0.14, 42), '#7a2e44', 3.48, 2.7, z));
+  [-1, 1].forEach(z => { mesh(pig, G.cone(0.6, 1, 43), '#ef8fae', 1.9, 4.8, z * 0.9, { r3: [0, 0, -0.4] }); mesh(pig, G.ball(0.25, 44), '#111', 2.3, 3.6, z * 1.0); });
+  [[-1.6, -1], [-1.6, 1], [1.6, -1], [1.6, 1]].forEach(([x, z], i) => mesh(pig, G.pill(0.5, 0.6, 45 + i), '#ef8fae', x, 0.6, z));
+  mesh(pig, G.slab(1.4, 0.2, 0.3, 50), '#5b1d2f', 0, 5.55, 0);
+  return pig;
+}
