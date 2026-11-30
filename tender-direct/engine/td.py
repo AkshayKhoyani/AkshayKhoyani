@@ -243,6 +243,14 @@ def upload_image(path, title):
     sys.exit("image upload failed")
 
 
+def submit_indexnow(link):
+    """Ask Bing / Yandex (IndexNow, via Rank Math) to crawl a new or updated tender at once."""
+    try:
+        req("POST", "/rankmath/v1/in/submitUrls", {"urls": link})
+    except SystemExit as err:
+        print("IndexNow submit failed:", err)
+
+
 def needs_image(target, no_image, new_image):
     """New tenders get a featured image; updates keep the existing one unless --new-image."""
     if no_image:
@@ -277,6 +285,8 @@ def main():
     req("POST", "/rankmath/v1/updateMeta", {"objectType": "post", "objectID": post["id"], "meta": {
         "rank_math_title": s["seo"]["title"] + " | Tender Direct", "rank_math_description": s["seo"]["description"],
         "rank_math_focus_keyword": s["seo"]["keyword"]}})
+    if post["status"] == "publish":
+        submit_indexnow(post["link"])
     print(json.dumps({"id": post["id"], "status": post["status"], "link": post["link"], "media": media_id, "updated": bool(target)}))
 
 

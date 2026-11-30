@@ -90,3 +90,10 @@ def test_needs_image_only_for_new_or_forced():
     assert td.needs_image(target=45, no_image=False, new_image=False) is False
     assert td.needs_image(target=45, no_image=False, new_image=True) is True
     assert td.needs_image(target=None, no_image=True, new_image=False) is False
+
+
+def test_submit_indexnow_calls_rank_math(monkeypatch):
+    seen = []
+    monkeypatch.setattr(td, "req", lambda m, p, d=None, **k: seen.append((m, p, d)) or {})
+    td.submit_indexnow("https://tenderdirect.in/tender/x/")
+    assert seen == [("POST", "/rankmath/v1/in/submitUrls", {"urls": "https://tenderdirect.in/tender/x/"})]
