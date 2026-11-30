@@ -127,3 +127,19 @@ add_action( 'td_daily_purge', function () {
 		td_flush_counters();
 	}
 } );
+
+/** % of the bidding window already used (0 when the start is unknown, 100 once closed). */
+function td_deadline_progress( $published, $deadline, $time, $now ) {
+	$end = td_deadline_ts( $deadline, $time );
+	if ( ! $end ) {
+		return 0;
+	}
+	if ( $now >= $end ) {
+		return 100;
+	}
+	$start = $published ? td_deadline_ts( $published, '00:00' ) : 0;
+	if ( ! $start || $start >= $end ) {
+		return 0;
+	}
+	return (int) max( 0, min( 100, round( 100 * ( $now - $start ) / ( $end - $start ) ) ) );
+}

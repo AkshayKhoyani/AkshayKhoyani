@@ -157,3 +157,11 @@ def test_free_filter_only_zero_fee():
 def test_faq_pairs_decode_entities():
     out = seo("echo json_encode(td_faq_pairs('<h2>Frequently Asked Questions</h2><h3>What&#x27;s the EMD?</h3><p>Rs. 5,000 &amp; no fee</p>'), JSON_UNESCAPED_UNICODE);")
     assert out == '[["What\'s the EMD?","Rs. 5,000 & no fee"]]'
+
+
+def test_deadline_progress_percent():
+    # published 1 Dec 00:00 IST, deadline 11 Dec 23:59 IST; now 6 Dec ~12:00 IST -> about half
+    out = php(f"echo td_deadline_progress('2026-12-01', '2026-12-11', '', {now('2026-12-06T06:30:00')});")
+    assert 45 <= int(out) <= 55
+    assert php(f"echo td_deadline_progress('2026-12-01', '2026-12-11', '', {now('2026-12-20T00:00:00')});") == "100"
+    assert php(f"echo td_deadline_progress('', '2026-12-11', '', {now('2026-12-06T00:00:00')});") == "0"
