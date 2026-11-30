@@ -14,6 +14,10 @@ User ka order (27 Nov 2026). Repo `AkshayKhoyani/AkshayKhoyani`, branch `claude/
 > **Slot W trigger ka prompt** "Sun 8:30" likhta hai, par ab wo Friday 7:30 PM par chalta hai; is file ka format sahi hai.
 > **Slot A trigger ka prompt purana hai** (5:30 PM, "30-45 sec, aaj ka close"). Wo ab is file ke 29 Nov wale combo format se override hota hai: PART 1 + PART 2 (brokerage) + PART 3 (kal ka plan), 75–100 sec. Agar prompt aur ye file alag kahein, to ye file sahi hai.
 
+### 3D duniya (user 30 Nov 2026)
+Mon–Thu A combo reel ab **Trading Floor** duniya mein banegi: spec.json mein `"world": "floor"` (realistic layer apne aap lagta hai; `videos/styles/3d-worlds/README.md`). Baaki slots (W, I, D) abhi purane city look mein, jab tak user na bole.
+Realistic render lamba hai (~X min/45s, LOG dekho), isliye A trigger ab jaldi chalta hai.
+
 ### A combo reel ka format (75–100 sec, lambi chalegi; videos/daily/FORMATS_TV.md dekho)
 ### I: Saturday IPO reel ka format (example: videos/daily/2026-11-29/ipo-is-hafte/, 542 views/35 min, 7 saves; avg watch sirf 8.5s)
 - Agle hafte (Mon–Fri) khulne ya band hone wale **mainboard** IPO, har ek: naam, 1 line kaam, open–close date, price band, 1 lot (shares + ~₹), issue size, listing date. SME sirf tab jab koi bahut bada ho (1 line).
