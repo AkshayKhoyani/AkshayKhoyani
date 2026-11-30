@@ -55,6 +55,11 @@ Chapter cards screen par ("PART 1: AAJ KA HISAAB" / "PART 2: BROKERAGE KI RAAY" 
   Chunav: sirf Nifty 100; report pichhle 1–3 trading din ki; source Business Standard Research Reports (business-standard.com/markets/research-report) ya 2 badi news sites; Buy ke saath kam se kam 1 Neutral/Sell (sab Buy nahi); pichhle 7 din mein dikhayi company repeat nahi (LOG.md); NSE code Yahoo .NS se verify. Example data: videos/daily/2026-11-29/brokerage-ki-raay/CONTENT.md.
   Voice: "Tata Steel par Emkay ki raay Buy, wajah naye orders." "Kharido/becho", upside %, "paisa banega" kabhi nahi. Is part ke har frame par: "Brokerage ki raay hai, hamari salah nahi · Not investment advice · Source: <naam>, <date>".
 - PART 3 (agle trading din ka plan, uski DATE bolo): results, economic data (India + US/global, IST time ke saath), RBI/Fed/IPO/expiry/F&O ban, 2–3 bade stocks in news (sirf khabar).
+- **GALTI 30 Nov (user ne pakdi): "kal ka plan" khaali tha.** Usme GDP (us din ki khabar), MSCI (us din lagu) aur 4 Dec RBI daala, agle din ka kuch nahi. Ab PART 3 ka niyam:
+  - Kam se kam **3 cheezein jo SIRF agle trading din (date ke saath) hongi**, har ek ke saath time/IST jahan ho: India data (1 tareekh: auto sales, GST, PMI; jo sach mein us din aaye), US/global data IST time ke saath, IPO khulna/band/listing, bade results, F&O ban/expiry, 2–3 stocks in news (sirf khabar).
+  - Us din ki khabar (jaise aaj aaya GDP) PART 3 mein nahi; wo PART 1 mein "aaj market band hone ke baad aaya" ke roop mein.
+  - Har item ke liye chhota "dhyan kyun" (1 line, prediction nahi). PART 3 ko kam se kam ~20 sec do; Part 1 chhota karo agar zaroori.
+  - Kuch na mile to bhi khaali mat chhodo: agle din ke din-bhar ke events dhoondo (NSE/BSE corporate announcements, IPO calendar, economic calendar). Sirf aage ki tareekh (4 Dec RBI jaisi) "aage" line mein ek baar, mukhya item nahi.
 - 7 PM par US market abhi khula nahi (8 PM IST khulta hai) aur subah ka GIFT Nifty abhi nahi pata. Isliye "kal market upar/neeche khulega" KABHI mat bolo. Sirf "aaj raat US mein ye data aayega" jaise events.
 - Agle din chhutti ho to PART 3 = agla trading din (date ke saath). Friday ko combo nahi, W weekly.
 - NSE aaj band tha: PART 1 skip, sirf PART 2 + 3. Nayi brokerage report na mile to PART 2 skip (purani mat dikhao).
