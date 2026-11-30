@@ -30,12 +30,6 @@ html.dark .tt-warn{background:#3b0d0d;border-color:#7f1d1d;color:#fecaca}html.da
 .tt-note{font-size:.8rem;color:var(--td-muted);margin:8px 0 0}
 .tt-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
 .tt-disclaimer{font-size:.74rem;color:var(--td-muted);margin:12px 0 0}
-.tt-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:14px}
-.tt-card{display:flex;flex-direction:column;gap:8px;background:var(--td-surface);border:1px solid var(--td-border);border-radius:18px;padding:18px;color:var(--td-text);transition:.2s}
-.tt-card:hover{text-decoration:none;transform:translateY(-3px);border-color:#ff7a00;box-shadow:0 16px 32px -22px rgba(15,23,42,.4)}
-.tt-ico{width:44px;height:44px;border-radius:13px;display:grid;place-items:center;background:linear-gradient(135deg,#ff8a1f,#ff5e3a);color:#fff}
-.tt-card small{color:var(--td-muted);line-height:1.45}
-.tt-go{margin-top:auto;font-weight:800;color:#ff7a00}
 @media(max-width:900px){.tt-wrap{grid-template-columns:minmax(0,1fr)}.tt-result{position:static}}
 @media(max-width:560px){.tt-fields{grid-template-columns:minmax(0,1fr)}}
 @media print{.tt-form,.tt-actions,.td-header,.fx,.tp-mbar{display:none!important}.tt-wrap{grid-template-columns:1fr}}

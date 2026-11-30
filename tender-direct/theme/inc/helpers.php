@@ -31,7 +31,7 @@ function td_categories() {
 	return array(
 		'IT & Software', 'Construction & Infra', 'Roads & Bridges', 'Water & Sanitation', 'Electrical',
 		'Energy & Renewable', 'Healthcare & Medical', 'Railways', 'Defence & Security', 'Supply Chain & Freight',
-		'Vehicles & Transport', 'Facility Management', 'Printing & Stationery', 'Education & Skill', 'Consulting & Services', 'Food & Agriculture',
+		'Vehicles & Transport', 'Facility Management', 'Printing & Stationery', 'Education & Skill', 'Consulting & Services', 'Food & Agriculture', 'Textiles & Garments',
 	);
 }
 

@@ -44,18 +44,72 @@ function td_tool_shortcode( $atts ) {
 }
 add_shortcode( 'td_tool', 'td_tool_shortcode' );
 
-/** Tool card grid (hub page and homepage). */
+/** Tool groups for the hub and card colours: key => [label, one-line purpose, colour class, slugs]. */
+function td_tool_groups() {
+	return array(
+		'price' => array( 'Price your bid', 'Work out a rate that wins and still makes money.', 'g-orange', array( 'supply-bid-calculator', 'manpower-rate-calculator', 'road-work-cost-calculator', 'building-cost-estimator', 'space-licence-fee-calculator' ) ),
+		'win'   => array( 'Win at L1 & on GeM', 'Check how low you can go and where you stand against L1.', 'g-green', array( 'l1-margin-check', 'gem-bid-price-check' ) ),
+		'money' => array( 'EMD & bank guarantees', 'Know the deposit you need and get your money back on time.', 'g-blue', array( 'emd-calculator', 'emd-refund-tracker' ) ),
+		'docs'  => array( 'Eligibility & paperwork', 'Check if you qualify and never miss a document.', 'g-purple', array( 'tender-eligibility-checker', 'bid-document-checklist' ) ),
+	);
+}
+
+/** Group key of a tool ('price' when unknown). */
+function td_tool_group_of( $slug ) {
+	foreach ( td_tool_groups() as $k => $g ) {
+		if ( in_array( $slug, $g[3], true ) ) {
+			return $k;
+		}
+	}
+	return 'price';
+}
+
+/** One tool card. */
+function td_tool_card( $slug ) {
+	$tools = td_tools();
+	if ( ! isset( $tools[ $slug ] ) ) {
+		return '';
+	}
+	$t   = $tools[ $slug ];
+	$g   = td_tool_groups()[ td_tool_group_of( $slug ) ];
+	$kw  = strtolower( $t[0] . ' ' . $t[1] . ' ' . implode( ' ', array_diff( $t[3], array( '*' ) ) ) );
+	return '<a class="tt-card ' . esc_attr( $g[2] ) . '" href="' . esc_url( td_tool_url( $slug ) ) . '" data-kw="' . esc_attr( $kw ) . '">'
+		. '<span class="tt-card-top"><span class="tt-ico">' . td_icon( $t[2], 22 ) . '</span><span class="tt-tag">' . esc_html( $g[0] ) . '</span></span>'
+		. '<b class="tt-name">' . esc_html( $t[0] ) . '</b>'
+		. '<span class="tt-desc">' . esc_html( $t[1] ) . '</span>'
+		. '<span class="tt-foot"><span class="tt-free">✓ Free · No login</span><span class="tt-go">Open tool &rarr;</span></span></a>';
+}
+
+/** Tool card grid (homepage and anywhere a short list is wanted). */
 function td_tool_cards( $slugs = null ) {
 	$out = '<div class="tt-grid">';
-	foreach ( td_tools() as $slug => $t ) {
-		if ( $slugs && ! in_array( $slug, $slugs, true ) ) {
-			continue;
-		}
-		$out .= '<a class="tt-card" href="' . esc_url( td_tool_url( $slug ) ) . '"><span class="tt-ico">' . td_icon( $t[2], 22 ) . '</span><b>' . esc_html( $t[0] ) . '</b><small>' . esc_html( $t[1] ) . '</small><span class="tt-go">Open tool &rarr;</span></a>';
+	foreach ( $slugs ? $slugs : array_keys( td_tools() ) as $slug ) {
+		$out .= td_tool_card( $slug );
 	}
 	return $out . '</div>';
 }
-add_shortcode( 'td_tools_hub', function () { return td_tool_cards(); } );
+
+/** [td_tools_hub]: highlights, search, group chips, grouped cards, how-it-works and alerts CTA. */
+function td_tools_hub() {
+	$groups = td_tool_groups();
+	$out    = '<div class="th">';
+	$out   .= '<div class="th-stats"><div><b>' . count( td_tools() ) . '</b><span>free tools</span></div><div><b>₹0</b><span>no fee, ever</span></div><div><b>0</b><span>login needed</span></div><div><b>100%</b><span>runs in your browser</span></div></div>';
+	$out   .= '<div class="th-bar"><label class="th-search">' . td_icon( 'search', 18 ) . '<input type="search" placeholder="Find a tool: EMD, manpower, road, GeM, eligibility…" aria-label="Find a tool" data-th-search></label>';
+	$out   .= '<nav class="th-chips" aria-label="Tool groups">';
+	foreach ( $groups as $k => $g ) {
+		$out .= '<a class="th-chip ' . esc_attr( $g[2] ) . '" href="#tools-' . esc_attr( $k ) . '">' . esc_html( $g[0] ) . ' <small>' . count( $g[3] ) . '</small></a>';
+	}
+	$out .= '</nav></div>';
+	foreach ( $groups as $k => $g ) {
+		$out .= '<section class="th-group" id="tools-' . esc_attr( $k ) . '"><div class="th-head"><h2>' . esc_html( $g[0] ) . '</h2><p>' . esc_html( $g[1] ) . '</p></div>' . td_tool_cards( $g[3] ) . '</section>';
+	}
+	$out .= '<p class="th-none" hidden>No tool matches. Try "EMD", "rate" or "GeM".</p>';
+	$out .= '<section class="th-how"><h2>How the tools work</h2><ol><li><b>Open a tool</b><span>Pick the calculator for your tender — no sign-up.</span></li><li><b>Enter your numbers</b><span>Ready presets for common tenders; change anything.</span></li><li><b>Get the answer</b><span>Totals, warnings and a printable / shareable summary.</span></li></ol></section>';
+	$out .= '<section class="tr-cta"><div><h2>Found your rate? Now find the tender.</h2><p>Free alerts for your items and states, by email or browser notification.</p></div><a class="tp-btn tp-btn-main" href="' . esc_url( home_url( '/tender-alerts/' ) ) . '">🔔 Get free alerts</a></section>';
+	$out .= '<script>(function(){var i=document.querySelector("[data-th-search]");if(!i)return;var none=document.querySelector(".th-none");i.addEventListener("input",function(){var q=i.value.toLowerCase().trim(),n=0;document.querySelectorAll(".th .tt-card").forEach(function(c){var ok=!q||c.getAttribute("data-kw").indexOf(q)>-1;c.hidden=!ok;if(ok)n++;});document.querySelectorAll(".th-group").forEach(function(g){g.hidden=!g.querySelector(".tt-card:not([hidden])");});none.hidden=n>0;});})();</script>';
+	return $out . '</div>';
+}
+add_shortcode( 'td_tools_hub', 'td_tools_hub' );
 
 /** Tools worth suggesting for a tender (pure: title + category). Universal tools come last. */
 function td_tools_for( $title, $category, $max = 3 ) {
