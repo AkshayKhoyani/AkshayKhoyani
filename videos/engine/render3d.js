@@ -31,7 +31,8 @@ const server = http.createServer((req, res) => {
   const page = await browser.newPage({ viewport: { width: 1080, height: 1920 } });
   page.on('console', m => { if (!m.text().includes('GL Driver')) console.log('page:', m.text()); });
   page.on('pageerror', e => console.log('pageerror:', e.message));
-  await page.goto(`http://127.0.0.1:${port}/${rel}/index.html`);
+  const gl = process.env.GL_SCALE || '1';
+  await page.goto(`http://127.0.0.1:${port}/${rel}/index.html?gl=${gl}`);
   await page.waitForFunction(() => window.READY === true, null, { timeout: 120000 });
   const dur = await page.evaluate(() => window.DUR);
   const grab = async (t, fmt = 'image/jpeg') => {
@@ -65,7 +66,7 @@ const server = http.createServer((req, res) => {
     const N = Number(args[wi + 1]), per = Math.ceil(total / N), segs = [], t0 = Date.now();
     await Promise.all(Array.from({ length: N }, (_, k) => new Promise((res, rej) => {
       const seg = `${out}.part${k}.mp4`; segs.push(seg);
-      const c = spawn(process.execPath, [__filename, dir, '--range', `${k * per},${(k + 1) * per}`, '--out', seg], { stdio: 'inherit' });
+      const c = spawn(process.execPath, [__filename, dir, '--range', `${k * per},${(k + 1) * per}`, '--out', seg], { stdio: 'inherit', env: process.env });
       c.on('close', code => code === 0 ? res() : rej(new Error('worker ' + k + ' failed')));
     })));
     const list = `${out}.parts.txt`; fs.writeFileSync(list, segs.map(s => `file '${path.resolve(s)}'`).join('\n'));

@@ -26,9 +26,10 @@ const rng = seed => () => { seed = (seed * 16807) % 2147483647; return (seed - 1
 export async function boot() {
   const tl = await (await fetch('./timeline.json')).json();
   const glCanvas = document.createElement('canvas');
-  glCanvas.width = W; glCanvas.height = H;
+  const GS = Number(new URLSearchParams(location.search).get('gl') || 1); // 3D layer scale (overlays stay full-res)
+  glCanvas.width = Math.round(W * GS); glCanvas.height = Math.round(H * GS);
   const renderer = new THREE.WebGLRenderer({ canvas: glCanvas, antialias: true, preserveDrawingBuffer: true });
-  renderer.setPixelRatio(1); renderer.setSize(W, H, false);
+  renderer.setPixelRatio(1); renderer.setSize(glCanvas.width, glCanvas.height, false);
   const scene = new THREE.Scene();
   scene.background = new THREE.Color(PAL.sky);
   scene.fog = new THREE.Fog(PAL.sky, 220, 720);
@@ -59,7 +60,7 @@ export async function boot() {
     fj.updaters.forEach(u => u(t));
     if (fj.composer) fj.composer.render(); else renderer.render(scene, camera);
     ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.globalAlpha = 1;
-    ctx.drawImage(glCanvas, 0, 0);
+    ctx.imageSmoothingQuality = 'high'; ctx.drawImage(glCanvas, 0, 0, W, H);
     fj.overlays.forEach(o => { ctx.save(); o(t); ctx.restore(); });
   };
   window.DUR = tl.total;

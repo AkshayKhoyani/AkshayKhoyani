@@ -75,8 +75,8 @@ export function realism(fj, o = {}) {
     const fwd = new THREE.Vector3();
     fj.updaters.push(() => { camera.getWorldDirection(fwd); const tgt = camera.position.clone().addScaledVector(fwd, 90); tgt.y = 0; sun.target.position.copy(tgt); sun.position.copy(tgt).addScaledVector(sunDir, 400); });
   }
-  const comp = new EffectComposer(R); comp.setSize(FJ.W, FJ.H); comp.addPass(new RenderPass(scene, camera));
-  const b = o.bloom || (o.sky ? [0.1, 0.35, 0.98] : [0.28, 0.5, 0.88]); if (b[0] > 0) comp.addPass(new UnrealBloomPass(new THREE.Vector2(FJ.W / 4, FJ.H / 4), ...b));
+  const comp = new EffectComposer(R); comp.setSize(R.domElement.width, R.domElement.height); comp.addPass(new RenderPass(scene, camera));
+  const b = o.bloom || (o.sky ? [0.1, 0.35, 0.98] : [0.28, 0.5, 0.88]); if (b[0] > 0) comp.addPass(new UnrealBloomPass(new THREE.Vector2(R.domElement.width / 4, R.domElement.height / 4), ...b));
   comp.addPass(new OutputPass()); fj.composer = comp;
 }
 // call once the world is built: everything casts/receives shadows, text & glow stay un-tonemapped
