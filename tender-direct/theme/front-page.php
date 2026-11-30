@@ -173,6 +173,11 @@ function td_hhead( $kicker, $title, $sub, $url = '', $label = '' ) {
 		</div>
 	</section>
 
+	<section class="hx-sec">
+		<?php td_hhead( __( 'Free for every bidder', 'tenderdirect' ), __( 'Free tender tools & calculators', 'tenderdirect' ), __( 'Price your bid right — tools others charge for, free on Tender Direct', 'tenderdirect' ), home_url( '/tools/' ), __( 'All tools', 'tenderdirect' ) ); ?>
+		<?php echo td_tool_cards( array( 'manpower-rate-calculator', 'emd-calculator', 'road-work-cost-calculator', 'space-licence-fee-calculator', 'l1-margin-check', 'tender-eligibility-checker' ) ); // phpcs:ignore ?>
+	</section>
+
 	<section class="hx-sec hx-how">
 		<?php td_hhead( __( 'Simple & free', 'tenderdirect' ), __( 'How Tender Direct works', 'tenderdirect' ), '' ); ?>
 		<div class="hx-steps">

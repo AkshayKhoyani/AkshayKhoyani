@@ -143,6 +143,22 @@ function td_default_og_image() {
 }
 add_action( 'wp_head', 'td_default_og_image', 30 );
 
+/** WebApplication node for a free tool page. */
+function td_tool_app_schema( $name, $desc, $url ) {
+	return array(
+		'@type'               => 'WebApplication',
+		'@id'                 => $url . '#app',
+		'name'                => $name,
+		'description'         => $desc,
+		'url'                 => $url,
+		'applicationCategory' => 'BusinessApplication',
+		'operatingSystem'     => 'Any (web browser)',
+		'isAccessibleForFree' => true,
+		'offers'              => array( '@type' => 'Offer', 'price' => '0', 'priceCurrency' => 'INR' ),
+		'publisher'           => array( '@id' => home_url( '/' ) . '#organization' ),
+	);
+}
+
 /** Items (name, url) of a WP_Query. */
 function td_query_items( $q, $max = 30 ) {
 	$out = array();
@@ -167,6 +183,17 @@ function td_seo_head() {
 		$name  = is_tax() ? get_queried_object()->name . ' Tenders' : 'All Tenders';
 		$url   = is_tax() ? get_term_link( get_queried_object() ) : get_post_type_archive_link( 'tender' );
 		$graph = array_merge( $graph, td_collection_graph( $name, $url, td_query_items( $wp_query ) ) );
+	} elseif ( is_page() && has_shortcode( (string) get_post_field( 'post_content', get_the_ID() ), 'td_tool' ) ) {
+		$content = (string) get_post_field( 'post_content', get_the_ID() );
+		$graph[] = td_tool_app_schema( wp_strip_all_tags( get_the_title() ), wp_strip_all_tags( get_the_excerpt() ), get_permalink() );
+		$faq     = td_faq_pairs( $content );
+		if ( $faq ) {
+			$q = array();
+			foreach ( $faq as $pair ) {
+				$q[] = array( '@type' => 'Question', 'name' => $pair[0], 'acceptedAnswer' => array( '@type' => 'Answer', 'text' => $pair[1] ) );
+			}
+			$graph[] = array( '@type' => 'FAQPage', '@id' => get_permalink() . '#faq', 'mainEntity' => $q );
+		}
 	} elseif ( is_page() && has_shortcode( (string) get_post_field( 'post_content', get_the_ID() ), 'td_hub' ) ) {
 		preg_match( '/\[td_hub([^\]]*)\]/', get_post_field( 'post_content', get_the_ID() ), $m );
 		$q     = td_hub_query( shortcode_parse_atts( isset( $m[1] ) ? $m[1] : '' ) );

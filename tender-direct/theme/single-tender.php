@@ -131,6 +131,14 @@ while ( have_posts() ) :
 				</div>
 				<?php endif; ?>
 
+				<div class="tp-card tp-tools">
+					<h3><?php esc_html_e( 'Free tools for this tender', 'tenderdirect' ); ?></h3>
+					<?php $tl = td_tools(); foreach ( td_tools_for( get_the_title(), $cat ) as $ts ) : ?>
+						<a class="tp-tool" href="<?php echo esc_url( td_tool_url( $ts ) ); ?>"><span class="tt-ico"><?php echo td_icon( $tl[ $ts ][2], 18 ); // phpcs:ignore ?></span><span><b><?php echo esc_html( $tl[ $ts ][0] ); ?></b></span></a>
+					<?php endforeach; ?>
+					<a class="tp-tools-all" href="<?php echo esc_url( home_url( '/tools/' ) ); ?>"><?php esc_html_e( 'All free tools', 'tenderdirect' ); ?> &rarr;</a>
+				</div>
+
 				<div class="tp-card tp-meta">
 					<h3><?php esc_html_e( 'At a glance', 'tenderdirect' ); ?></h3>
 					<dl>

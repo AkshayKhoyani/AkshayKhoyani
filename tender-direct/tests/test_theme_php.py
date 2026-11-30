@@ -194,3 +194,12 @@ def test_tools_for_airport_kiosk_and_road():
 
 def test_tools_for_unrelated_falls_back_to_universal():
     assert tools("echo implode(',', td_tools_for('EOI for GIS system', 'X'));") == "emd-calculator,bid-document-checklist,l1-margin-check"
+
+
+def test_tool_app_schema():
+    import json
+    out = seo("echo json_encode(td_tool_app_schema('Manpower Rate Calculator', 'Per-person rate', 'https://tenderdirect.in/tools/manpower-rate-calculator/'));")
+    d = json.loads(out)
+    assert d["@type"] == "WebApplication" and d["isAccessibleForFree"] is True
+    assert d["offers"]["price"] == "0" and d["offers"]["priceCurrency"] == "INR"
+    assert d["url"].endswith("/manpower-rate-calculator/")

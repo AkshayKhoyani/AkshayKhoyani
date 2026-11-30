@@ -44,6 +44,7 @@ $quick = array(
 	array( __( 'New Tenders Today', 'tenderdirect' ), home_url( '/new-tenders-today/' ) ),
 	array( __( 'Closing Soon', 'tenderdirect' ), home_url( '/closing-soon-tenders/' ) ),
 	array( __( 'Big Value Tenders', 'tenderdirect' ), home_url( '/big-value-tenders/' ) ),
+	array( __( 'Free Tender Tools', 'tenderdirect' ), home_url( '/tools/' ) ),
 	array( __( 'About Us', 'tenderdirect' ), home_url( '/about/' ) ),
 	array( __( 'Privacy Policy', 'tenderdirect' ), home_url( '/privacy-policy/' ) ),
 	array( __( 'Disclaimer', 'tenderdirect' ), home_url( '/disclaimer/' ) ),

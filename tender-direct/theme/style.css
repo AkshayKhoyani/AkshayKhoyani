@@ -739,3 +739,14 @@ html.dark .tp-content .tdp-hi{background:#2a1606;border-color:#7c2d12;color:#fed
 @media(max-width:900px){.hx-stats{grid-template-columns:repeat(2,1fr)}.hx-stat-big{grid-column:1/-1}}
 .hx-stats b span{font-size:inherit;color:inherit;font-weight:inherit;letter-spacing:inherit}
 .hx-stat-big b span{-webkit-text-fill-color:transparent}
+
+/* Tools on tender page + tool pages */
+.tp-tool{display:flex;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid var(--td-border);color:var(--td-text)}
+.tp-tool:hover{text-decoration:none;color:#ff7a00}
+.tp-tool .tt-ico{width:34px;height:34px;border-radius:10px;flex:none}
+.tp-tool b{font-size:.9rem;line-height:1.3}
+.tp-tools-all{display:inline-block;margin-top:10px;font-weight:800;color:#ff7a00}
+.td-page-tool{max-width:1680px}
+.td-page-tool .entry-content{padding:26px}
+.td-page-tool .entry-content>p:first-child{font-size:1.06rem;max-width:900px}
+.hx-sec .tt-grid{grid-template-columns:repeat(auto-fill,minmax(300px,1fr))}
