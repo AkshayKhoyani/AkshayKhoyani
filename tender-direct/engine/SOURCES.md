@@ -17,7 +17,7 @@ GeM and CPPP block this cloud, so they are read through `relay.py`, which goes t
   - The bid PDF has: bid end date/time, opening date, ministry/department/organisation, item category, quantity, turnover, experience, EMD (often "No"), ePBG, MSE relaxation, consignee location (state/city), and buyer ATC.
   - GeM bid PDFs rarely state an estimated value, so leave it null unless it is stated.
 - **CPPP:** `relay.fetch("https://eprocure.gov.in/cppp/...")`. The listing paths still need to be worked out. Tender detail pages are captcha-protected, so skip those.
-- **Limits:** the relay allows 300 requests per hour. Be economical: about 10 listing calls plus about 20 PDFs per run.
+- **Limits:** the relay allows 1000 requests per hour, shared by all runs. Use about 30 listing calls plus about 40 PDFs per run at most.
 
 ## Reachable – use these
 
@@ -67,3 +67,17 @@ When a tender on a reachable site is a GeM or CPPP bid, use the bid PDF that the
 - About 30% Pvt Ltd / MNC.
 
 Rotate states and org types using `COVERAGE.json`. Unfilled private slots go to government tenders.
+
+## More source types (owner decision, 30 Nov 2026: tenders from every state and every sector)
+
+- **Newspaper / e-paper tender ads.** Departments, municipalities, panchayats, hospitals and companies publish "Tender Notice", "e-Tender Notice", "NIT" and "Short Tender Notice" ads in newspapers. Search for e-paper pages, e.g. `"tender notice" <district> e-paper December 2026`.
+  - Common e-papers: Gujarat Samachar, Sandesh, Divya Bhaskar, Dainik Bhaskar, Lokmat, Rajasthan Patrika, Amar Ujala, Hindustan, Dainik Jagran, Assam Tribune, Times of India, Indian Express, The Hindu, Deccan Herald, Eenadu, Mathrubhumi, Anandabazar.
+  - Read the ad image or PDF. When the ad gives a portal and Tender ID, also check the portal listing.
+- **District NIC websites** (`<district>.nic.in`, Notices → Tenders): zila parishad, DRDA, collectorate, hospital and municipal tender PDFs for every state. These are the best route to state, rural and panchayat tenders while state e-procurement portals are blocked.
+- **Sector sites:**
+  - Hospitals: AIIMS, state medical colleges, ESIC, state health missions.
+  - Tourism: state tourism development corporations, ITDC.
+  - Food: FCI, state civil supplies corporations, dairy co-ops such as Amul, mid-day meal.
+  - Education: universities, IITs, NITs, Kendriya Vidyalaya.
+  - Also: ports, airports, metro rails, smart-city SPVs, cooperative banks, state transport corporations, water boards.
+- **Issuer social media.** The official X, Facebook or LinkedIn pages of departments and companies often post tender notices with a PDF. Use only the issuer's own verified account.

@@ -1,15 +1,34 @@
-# Content run – what the scheduled task does (every 4 hours)
+# Content run – what the scheduled tasks do
 
-Goal: every run adds fresh, accurate tender pages from official sources and keeps existing pages current. Target: **15–30 new or updated tender pages per run**, quality first.
+Goal: every run adds fresh, accurate tender pages from issuer sources and keeps existing pages current. Target: **20–30 new or updated tender pages per run**, quality first.
+
+## Build-up mode (owner decision, 30 Nov 2026)
+
+Four scheduled tasks run **every hour**, each on its own **slice**. The slice is named in the task prompt. Stay inside your slice so parallel runs do not publish the same tender.
+
+| Slice | What | Main sources |
+|---|---|---|
+| **A – GeM** | Any buyer on GeM: central ministries, PSUs, state departments, universities, hospitals, all states | `relay.gem_bids` + bid PDFs |
+| **B – State & local** | State government departments, municipal bodies, panchayat / rural, district offices, all 36 states and UTs | District NIC sites, municipal sites, state department sites, newspaper / e-paper tender ads, the MP / Telangana portals |
+| **C – PSU, bank & institutions** | PSUs, banks / financial, education / research, hospitals (govt), tourism corporations, ports, airports, metro | Their own tender pages (Coal India, AAI, ISRO, IITs, AIIMS, SBI, PNB, RBI…), newspaper ads |
+| **D – Private & food** | Pvt Ltd, MNC, private hospitals and hotels, food / agri / dairy companies and co-ops, FCI and state civil supplies | Company tender / EOI / vendor pages (Tata Power via Playwright…), newspaper ads, the issuer's own social posts |
+
+- **Rotate states:** in slices A, B and C, rotate through all 36 states and UTs so each one gets tenders within the first few days. Track this in `runs/<slice>-coverage.json` (state → last run date).
+- **Target:** once the site has **1500 published tenders** (`X-WP-Total` header of `GET /wp/v2/tender?per_page=1`), switch to maintenance: about 10 changes per run, focused on updates, corrigenda, awards and new tenders in thin states. Say "TARGET REACHED" in the report.
+- **Parallel safety:**
+  - Before publishing each spec, `td.py` looks up the Tender ID. Never edit another slice's spec files.
+  - Each slice writes follow-ups and coverage only to `runs/<slice>-pending.md` and `runs/<slice>-coverage.json`.
+  - Only slice A runs `hubs.py`, on its first run of each IST day and whenever a state got its first tender. Slices B–D just list such states in their report.
+  - **Git:** commit only your slice's files and your new specs. Then run `git pull --no-rebase && git push`. If the merge conflicts in a file that is not yours, keep the remote version (`git checkout --theirs <file>`), commit and push.
 
 1. **Get the latest engine.**
    `git fetch origin <branch> && git checkout <branch> && git pull`. The branch is given in the task prompt.
-2. **Read the rules and follow-ups.** Read `SEO_PLAYBOOK.md` (rules) and `PENDING.md`. Do the PENDING items whose information is now out.
+2. **Read the rules and follow-ups.** Read `SEO_PLAYBOOK.md` (rules), `PENDING.md` and `runs/<slice>-pending.md`. Do the items whose information is now out.
 3. **Check the WordPress connection.**
    `curl -s -A TD-Engine/1.0 https://tenderdirect.in/wp-json/wp/v2/users/me?context=edit` must return 200 (the proxy injects the Application Password). If it returns 401/403, stop and report that the Application Password must be saved again. Change nothing.
 4. **List what the site already has.**
    Run `GET /wp-json/wp/v2/tender?per_page=100&status=publish&context=edit&_fields=id,slug,meta` (page through all results) and collect the existing `_td_tender_id` values. Never create a second page for a Tender ID; update the existing one instead.
-5. **Pick this run's mix from `COVERAGE.json`.**
+5. **Pick this run's mix from `runs/<slice>-coverage.json`** (create it if missing).
    - Prefer states and org types that were covered least recently.
    - Soft mix: about 40% local (municipal / panchayat / state depts), about 30% central / PSU / bank, about 30% Pvt Ltd / MNC.
 6. **Discover tenders** from the reachable sources in `SOURCES.md`.
@@ -26,8 +45,8 @@ Goal: every run adds fresh, accurate tender pages from official sources and keep
    - **Gaps:** fill "see official tender document" fields once the official source states them.
 10. **Refresh hubs.** On the first run of the day (IST), and whenever a new state got its first tender, run `python3 hubs.py`.
 11. **Record follow-ups and coverage.**
-    - Update `COVERAGE.json` (last run time per state and org type).
-    - Add follow-ups to `PENDING.md` (e.g. "pre-bid on 14 Dec – check corrigendum for X").
+    - Update `runs/<slice>-coverage.json` (last run date per state).
+    - Add follow-ups to `runs/<slice>-pending.md` (e.g. "pre-bid on 14 Dec – check corrigendum for X").
     - Add what you learned about sources to `SOURCES.md`.
 12. **Commit and push** to the branch. If the push is refused, say so in one line and continue.
 13. **Report** briefly in Hinglish (Roman script):

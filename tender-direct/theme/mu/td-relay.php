@@ -12,7 +12,7 @@ if ( ! defined( 'ABSPATH' ) ) { exit; }
 
 const TD_RELAY_HOSTS     = array( 'bidplus.gem.gov.in', 'gem.gov.in', 'eprocure.gov.in' );
 const TD_RELAY_MAX_BYTES = 15728640; // 15 MB
-const TD_RELAY_PER_HOUR  = 300;
+const TD_RELAY_PER_HOUR  = 1000;
 
 /** True only for https URLs on an allowlisted host, default port, no credentials. */
 function td_relay_allowed( $url ) {

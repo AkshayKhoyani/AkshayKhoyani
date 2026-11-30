@@ -4,9 +4,15 @@ Every tender page the engine publishes must follow this playbook. `spec.py` enfo
 
 ## Owner rules (strict)
 
-1. **Official sources only.** Every fact on a page must come from the issuing organisation's own notice, tender document (NIT/RFP/EOI/bid PDF) or official portal page. You must have read that source in this run.
+1. **Issuer sources only.** Every fact on a page must come from something the issuing organisation itself published, and you must have read it in this run. Allowed sources (owner decision, 30 Nov 2026):
+   - the issuer's notice, tender document (NIT/RFP/EOI/bid PDF) or official portal page
+   - a tender advertisement the issuer placed in a newspaper or e-paper
+   - a post on the issuer's own verified social-media account
+   - any PDF published by the issuer, e.g. on a district NIC website
+
+   When the source is a newspaper ad, put the newspaper name and date in `sections` and link the e-paper page. When the source is a social post, link the post and also link the issuer's own document if the post links one.
 2. **Never guess.** If a figure (value, EMD, fee, date, turnover, experience) is not stated, write `see official tender document`. In the spec, money fields not stated are `null`. Use `0` only when the document says *Nil / Not required / Exempted*.
-3. **No aggregators.** TenderTiger, Tender247, TendersInfo, BidDetail, TendersOnTime, BidAssist, TenderDetail and similar sites are protected compilations. You may use them only to *discover* that a tender exists. Never copy from them, never link them and never cite them. `spec.py` rejects their links.
+3. **No aggregators.** TenderTiger, Tender247, TendersInfo, BidDetail, TendersOnTime, BidAssist, TenderDetail and similar sites are protected compilations. You may use them only to *discover* that a tender exists. Never copy from them, never link them and never cite them. `spec.py` rejects their links. Third-party social posts or news articles that merely repeat a tender count as discovery only: the facts must come from the issuer's own notice or ad.
 4. **No captcha bypass, no logins.** Read only what is publicly reachable. Use the relay only for GeM and CPPP public pages. Skip a tender if its details sit behind a captcha or login and no open official copy exists.
 5. **Minimum to publish.** All of these must come from the official source; otherwise skip the tender, and add it to PENDING if it looks important:
    - organisation name
