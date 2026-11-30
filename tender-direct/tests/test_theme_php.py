@@ -165,3 +165,10 @@ def test_deadline_progress_percent():
     assert 45 <= int(out) <= 55
     assert php(f"echo td_deadline_progress('2026-12-01', '2026-12-11', '', {now('2026-12-20T00:00:00')});") == "100"
     assert php(f"echo td_deadline_progress('', '2026-12-11', '', {now('2026-12-06T00:00:00')});") == "0"
+
+
+def test_crore_total_format():
+    assert php("echo td_crore_label(123456789012);") == "₹12,346 Cr"
+    assert php("echo td_crore_label(254300000);") == "₹25.4 Cr"
+    assert php("echo td_crore_label(0);") == "₹0"
+    assert php("echo td_crore_number(254300000);") == "25.4"

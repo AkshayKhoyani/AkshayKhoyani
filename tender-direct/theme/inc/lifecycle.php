@@ -143,3 +143,13 @@ function td_deadline_progress( $published, $deadline, $time, $now ) {
 	}
 	return (int) max( 0, min( 100, round( 100 * ( $now - $start ) / ( $end - $start ) ) ) );
 }
+
+/** Crore figure for big totals: 254300000 -> "25.4", 123456789012 -> "12,346". */
+function td_crore_number( $rupees ) {
+	$cr = $rupees / 10000000;
+	return $cr >= 100 ? number_format( round( $cr ) ) : rtrim( rtrim( number_format( $cr, 1 ), '0' ), '.' );
+}
+
+function td_crore_label( $rupees ) {
+	return $rupees > 0 ? '₹' . td_crore_number( $rupees ) . ' Cr' : '₹0';
+}

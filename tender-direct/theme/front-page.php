@@ -12,6 +12,7 @@ $archive = get_post_type_archive_link( 'tender' ) ?: home_url( '/' );
 $today   = td_today_ist();
 $states  = td_state_counts();
 $open_n  = td_open_count();
+$live    = td_live_totals();
 $open_mq = array( array( 'key' => '_td_submission_deadline', 'value' => $today, 'compare' => '>=', 'type' => 'DATE' ) );
 
 $latest = td_tender_query( array( 'posts_per_page' => 9, 'orderby' => 'date', 'order' => 'DESC', 'meta_query' => $open_mq ) );
@@ -35,7 +36,14 @@ function td_hhead( $kicker, $title, $sub, $url = '', $label = '' ) {
 	<div class="hx-glow" aria-hidden="true"></div>
 	<div class="td-wrap hx-hero-grid">
 		<div class="hx-hero-copy">
-			<span class="hx-pill"><span class="td-live-dot"></span> <?php echo esc_html( sprintf( _n( '%s open tender right now', '%s open tenders right now', $open_n, 'tenderdirect' ), number_format_i18n( $open_n ) ) ); ?></span>
+			<span class="hx-pill"><span class="td-live-dot"></span> <?php
+				if ( $live['value'] > 0 ) {
+					/* translators: 1: crore amount, 2: number of tenders */
+					echo esc_html( sprintf( __( '%1$s worth of tenders live · %2$s open now', 'tenderdirect' ), td_crore_label( $live['value'] ) . '+', number_format_i18n( $open_n ) ) );
+				} else {
+					echo esc_html( sprintf( _n( '%s open tender right now', '%s open tenders right now', $open_n, 'tenderdirect' ), number_format_i18n( $open_n ) ) );
+				}
+			?></span>
 			<h1><?php esc_html_e( 'Find the right tender,', 'tenderdirect' ); ?><br><span class="grad"><?php esc_html_e( 'before the last date.', 'tenderdirect' ); ?></span></h1>
 			<p class="hx-lead"><?php esc_html_e( 'Every Government, PSU, Bank, Municipal, Panchayat, Pvt Ltd and MNC tender in India — value, EMD, last date, eligibility and the official link on one clean page. Free. No registration.', 'tenderdirect' ); ?></p>
 
@@ -84,11 +92,24 @@ function td_hhead( $kicker, $title, $sub, $url = '', $label = '' ) {
 
 	<div class="td-wrap">
 		<div class="hx-stats">
-			<div><b><?php echo esc_html( number_format_i18n( $open_n ) ); ?></b><span><?php esc_html_e( 'Open tenders', 'tenderdirect' ); ?></span></div>
-			<div><b><?php echo esc_html( count( $states ) ); ?></b><span><?php esc_html_e( 'States & UTs covered', 'tenderdirect' ); ?></span></div>
-			<div><b><?php echo esc_html( count( td_org_types() ) ); ?></b><span><?php esc_html_e( 'Organisation types', 'tenderdirect' ); ?></span></div>
+			<div class="hx-stat-big"><b>&#8377;<span data-count="<?php echo esc_attr( td_crore_number( $live['value'] ) ); ?>"><?php echo esc_html( td_crore_number( $live['value'] ) ); ?></span> Cr+</b><span><?php echo esc_html( sprintf( __( 'Worth of tenders live now (stated value of %s tenders)', 'tenderdirect' ), number_format_i18n( $live['with_value'] ) ) ); ?></span></div>
+			<div><b><span data-count="<?php echo (int) $open_n; ?>"><?php echo esc_html( number_format_i18n( $open_n ) ); ?></span></b><span><?php esc_html_e( 'Open tenders', 'tenderdirect' ); ?></span></div>
+			<div><b><span data-count="<?php echo (int) $live['today']; ?>"><?php echo esc_html( $live['today'] ); ?></span></b><span><?php esc_html_e( 'Added today', 'tenderdirect' ); ?></span></div>
+			<div><b><span data-count="<?php echo esc_attr( count( $states ) ); ?>"><?php echo esc_html( count( $states ) ); ?></span></b><span><?php esc_html_e( 'States & UTs covered', 'tenderdirect' ); ?></span></div>
 			<div><b>&#8377;0</b><span><?php esc_html_e( 'Viewing fee, forever', 'tenderdirect' ); ?></span></div>
 		</div>
+		<script>
+		(function(){ /* count-up once the stats scroll into view */
+			if (window.matchMedia('(prefers-reduced-motion: reduce)').matches || !('IntersectionObserver' in window)) return;
+			var els = document.querySelectorAll('.hx-stats [data-count]');
+			var io = new IntersectionObserver(function (es) { es.forEach(function (e) { if (!e.isIntersecting) return; io.unobserve(e.target);
+				var el = e.target, raw = el.getAttribute('data-count').replace(/,/g, ''), end = parseFloat(raw), dec = (raw.split('.')[1] || '').length, t0 = performance.now();
+				(function step(t) { var k = Math.min(1, (t - t0) / 1200), v = end * (1 - Math.pow(1 - k, 3));
+					el.textContent = v.toLocaleString('en-IN', { minimumFractionDigits: dec, maximumFractionDigits: dec }); if (k < 1) requestAnimationFrame(step); })(t0);
+			}); }, { threshold: .4 });
+			els.forEach(function (el) { io.observe(el); });
+		})();
+		</script>
 	</div>
 </section>
 

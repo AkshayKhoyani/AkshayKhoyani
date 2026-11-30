@@ -48,6 +48,10 @@ $td_last    = td_last_update_ts();
 			<span><?php echo $td_last ? esc_html( sprintf( __( 'Last update: %s', 'tenderdirect' ), td_rel_time( $td_last ) ) ) : esc_html__( 'Updated every few hours', 'tenderdirect' ); ?></span>
 			<span class="td-live-sep">·</span>
 			<span><?php echo esc_html( sprintf( _n( '%s open tender', '%s open tenders', td_open_count(), 'tenderdirect' ), number_format_i18n( td_open_count() ) ) ); ?></span>
+			<?php $td_lt = td_live_totals(); if ( $td_lt['value'] > 0 ) : ?>
+			<span class="td-live-sep">·</span>
+			<span class="td-live-val"><?php echo esc_html( sprintf( __( '%s worth live', 'tenderdirect' ), td_crore_label( $td_lt['value'] ) . '+' ) ); ?></span>
+			<?php endif; ?>
 			<span class="td-live-sep">·</span>
 			<span><?php esc_html_e( '100% free · Official sources only', 'tenderdirect' ); ?></span>
 		</div>

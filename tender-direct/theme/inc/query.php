@@ -159,8 +159,33 @@ function td_state_counts() {
 	return $c;
 }
 
+/**
+ * Live totals for the homepage: sum of stated tender values of open tenders, how many have a value,
+ * and how many tenders were added today (IST). Cached 10 min.
+ */
+function td_live_totals() {
+	$t = get_transient( 'td_live_totals' );
+	if ( false === $t ) {
+		global $wpdb;
+		$row = $wpdb->get_row( $wpdb->prepare(
+			"SELECT COALESCE(SUM(CAST(v.meta_value AS DECIMAL(20,2))),0) AS total, COUNT(v.meta_value) AS n
+			 FROM {$wpdb->posts} p
+			 JOIN {$wpdb->postmeta} d ON d.post_id = p.ID AND d.meta_key = '_td_submission_deadline'
+			 JOIN {$wpdb->postmeta} v ON v.post_id = p.ID AND v.meta_key = '_td_estimated_value' AND v.meta_value <> ''
+			 WHERE p.post_type = 'tender' AND p.post_status = 'publish' AND d.meta_value >= %s", td_today_ist() ) );
+		$today_start = ( new DateTime( td_today_ist() . ' 00:00:00', new DateTimeZone( 'Asia/Kolkata' ) ) )->getTimestamp();
+		$today = (int) $wpdb->get_var( $wpdb->prepare(
+			"SELECT COUNT(*) FROM {$wpdb->posts} WHERE post_type = 'tender' AND post_status = 'publish' AND post_date_gmt >= %s",
+			gmdate( 'Y-m-d H:i:s', $today_start ) ) );
+		$t = array( 'value' => (float) $row->total, 'with_value' => (int) $row->n, 'today' => $today );
+		set_transient( 'td_live_totals', $t, 10 * MINUTE_IN_SECONDS );
+	}
+	return $t;
+}
+
 /** Drop the cached counters whenever a tender is saved. */
 function td_flush_counters() {
+	delete_transient( 'td_live_totals' );
 	delete_transient( 'td_last_update_ts' );
 	delete_transient( 'td_open_count' );
 	delete_transient( 'td_state_counts' );
