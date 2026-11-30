@@ -259,7 +259,10 @@
           var b = parseBackup(String(rd.result)), have = {}, added = 0;
           entries.forEach(function (x) { have[x.id] = 1; });
           b.entries.forEach(function (x) { if (!have[x.id]) { entries.push(x); added++; } });
-          if (b.profile) { Object.keys(profile).length || (profile = b.profile); }
+          if (b.profile && !Object.keys(profile).length) {
+            profile = b.profile;
+            Array.prototype.forEach.call(root.querySelectorAll('[data-p]'), function (el) { el.value = profile[el.getAttribute('data-p')] || ''; });
+          }
           save(); draw(); msg('Imported ' + added + ' new entr' + (added === 1 ? 'y' : 'ies') + ' (duplicates skipped).');
         } catch (er) { msg('Could not read that file: ' + er.message, true); }
         ev.target.value = '';
@@ -276,7 +279,7 @@
         if (!(parseFloat(v.amount) > 0)) { msg('Enter the amount.', true); return; }
         if (editing) { var j = find(editing); v.id = editing; v.refunded = j >= 0 ? entries[j].refunded : false; if (j >= 0) entries[j] = clean(v); }
         else entries.push(clean(v));
-        save(); resetForm(); draw(); msg(editing === null ? 'Saved.' : '');
+        save(); resetForm(); draw(); msg('Saved.');
       }
       if (a === 'cancel') resetForm();
       if (a === 'edit' && e) {

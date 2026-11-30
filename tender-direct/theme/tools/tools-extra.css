@@ -42,7 +42,7 @@ html.dark .tt-x-badge.refunded,html.dark .tt-x-badge.go{background:#062b1f;borde
 .tt-x-acts{display:flex;flex-wrap:wrap;gap:6px}
 .tt-x-acts button,.tt-x-btn{border:1px solid var(--td-border);background:var(--td-surface);color:var(--td-text);border-radius:999px;padding:6px 12px;font:inherit;font-weight:700;font-size:.8rem;cursor:pointer}
 .tt-x-acts button:hover,.tt-x-btn:hover{border-color:#ff7a00;color:#ff7a00}
-.tt-x-btn.is-primary{background:#ff7a00;border-color:#ff7a00;color:#fff}
+.tt-x-btn.is-primary,.tt-x-acts button.is-primary{background:#ff7a00;border-color:#ff7a00;color:#fff}
 .tt-x-crit{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 10px;align-items:start;padding:8px 0;border-bottom:1px dashed var(--td-border);font-size:.88rem}
 .tt-x-crit small{display:block;color:var(--td-muted);font-size:.8rem}
 .tt-x-print{display:none;white-space:pre-wrap;font-family:inherit;font-size:11pt;line-height:1.5}

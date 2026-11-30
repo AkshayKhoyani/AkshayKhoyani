@@ -37,6 +37,7 @@ function td_tool_shortcode( $atts ) {
 		return '';
 	}
 	wp_enqueue_style( 'td-tools', TD_URI . '/tools/tools.css', array(), TD_VERSION );
+	wp_enqueue_style( 'td-tools-extra', TD_URI . '/tools/tools-extra.css', array( 'td-tools' ), TD_VERSION );
 	wp_enqueue_script( 'td-tools-core', TD_URI . '/tools/core.js', array(), TD_VERSION, true );
 	wp_enqueue_script( 'td-tool-' . $a['slug'], TD_URI . '/tools/' . $a['slug'] . '.js', array( 'td-tools-core' ), TD_VERSION, true );
 	return '<div class="tt-app" id="td-tool" data-tool="' . esc_attr( $a['slug'] ) . '"><noscript>Please enable JavaScript to use this calculator.</noscript></div>';
