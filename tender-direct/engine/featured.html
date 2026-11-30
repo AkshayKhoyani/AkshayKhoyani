@@ -1,0 +1,48 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1536px;height:1024px;overflow:hidden}
+body{font-family:"Inter","Segoe UI","DejaVu Sans",Arial,sans-serif;color:#fff;background:#071537}
+.bg{position:absolute;inset:0;background:radial-gradient(1200px 700px at 85% 15%,var(--acc2) 0%,transparent 60%),linear-gradient(135deg,#06122f 0%,#0b2259 55%,#0a1a44 100%)}
+.grid{position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);background-size:64px 64px}
+.slash{position:absolute;right:-120px;top:-60px;width:620px;height:1200px;background:var(--acc);opacity:.92;transform:rotate(18deg)}
+.icon{position:absolute;right:120px;top:300px;width:420px;height:420px;border-radius:50%;background:rgba(6,18,47,.9);display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 18px rgba(255,255,255,.12),0 40px 80px rgba(0,0,0,.45)}
+.icon svg{width:230px;height:230px;stroke:#fff;stroke-width:1.6}
+.logo{position:absolute;left:72px;top:60px;display:flex;align-items:center;gap:16px;background:#fff;color:#0b2259;border-radius:18px;padding:14px 24px;font-weight:900;font-size:38px;letter-spacing:-.5px}
+.logo i{display:inline-flex;width:52px;height:52px;border-radius:12px;background:var(--acc);color:#fff;align-items:center;justify-content:center;font-style:normal;font-size:30px}
+.sticker{position:absolute;left:72px;top:190px;background:#ffd166;color:#111;font-weight:900;font-size:34px;padding:12px 26px;border-radius:12px;transform:rotate(-2deg);box-shadow:0 10px 24px rgba(0,0,0,.35)}
+.org{position:absolute;left:76px;top:292px;font-size:34px;font-weight:700;color:#cfe0ff;max-width:860px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+h1{position:absolute;left:72px;top:350px;width:880px;font-size:78px;line-height:1.08;font-weight:900;letter-spacing:-1.5px;text-shadow:0 6px 24px rgba(0,0,0,.35)}
+.chips{position:absolute;left:72px;bottom:150px;display:flex;gap:18px;flex-wrap:wrap;width:900px}
+.chip{background:#fff;color:#0b2259;border-radius:16px;padding:14px 22px;min-width:240px}
+.chip small{display:block;font-size:22px;font-weight:800;color:#5b6b95;letter-spacing:.5px}
+.chip b{font-size:36px;font-weight:900}
+.chip.hot{background:#d62828;color:#fff}.chip.hot small{color:#ffd6d6}
+.foot{position:absolute;left:72px;bottom:64px;font-size:28px;font-weight:700;color:#9fb6e8}
+.foot b{color:#ffd166}
+</style></head>
+<body>
+<div class="bg"></div><div class="grid"></div><div class="slash"></div>
+<div class="icon" id="icon"></div>
+<div class="logo"><i>T</i>TENDER DIRECT</div>
+<div class="sticker" id="sticker"></div>
+<div class="org" id="org"></div>
+<h1 id="h"></h1>
+<div class="chips" id="chips"></div>
+<div class="foot" id="foot"></div>
+<script>
+const D = __DATA__;
+document.documentElement.style.setProperty('--acc', D.accent);
+document.documentElement.style.setProperty('--acc2', D.accent + '55');
+document.getElementById('icon').innerHTML = D.icon_svg;
+document.getElementById('sticker').textContent = D.sticker;
+document.getElementById('org').textContent = D.org;
+const h = document.getElementById('h'); h.textContent = D.headline;
+for (let fs = 78; fs > 56 && h.scrollHeight > 3 * fs * 1.1; fs -= 4) { h.style.fontSize = fs + 'px'; }
+const c = document.getElementById('chips');
+D.chips.forEach(([k, v, hot]) => { const d = document.createElement('div'); d.className = 'chip' + (hot ? ' hot' : ''); d.innerHTML = '<small></small><b></b>'; d.querySelector('small').textContent = k; d.querySelector('b').textContent = v; c.appendChild(d); });
+document.getElementById('foot').innerHTML = '';
+const f = document.getElementById('foot'); f.textContent = D.foot;
+</script>
+</body></html>
