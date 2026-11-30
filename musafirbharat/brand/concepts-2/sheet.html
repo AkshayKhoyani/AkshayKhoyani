@@ -1,0 +1,60 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,500;0,600;0,700;1,600&family=Montserrat:wght@700;800&family=Baloo+2:wght@700;800&family=Playfair+Display:ital,wght@0,700;1,700&family=Rozha+One&family=Yatra+One&display=block" rel="stylesheet">
+<style>
+:root{--I:#1B2F5B;--S:#E8772E;--G:#138A5E;--C:#FBF6EE;--Y:#F2B632}
+body{margin:0;background:#ECE7DE;font-family:Poppins,sans-serif;color:var(--I);padding:36px;width:1188px}
+h1{font-size:26px;margin:0 0 4px}.sub{margin:0 0 24px;color:#5b6475;font-size:14px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{background:var(--C);border-radius:18px;padding:26px 22px 20px;display:flex;flex-direction:column;align-items:center;text-align:center}
+.icon{width:104px;height:104px}.wm{margin-top:12px;line-height:1.05}.tl{font-size:9.5px;letter-spacing:.3em;color:#6b7385;margin-top:7px;font-weight:500;text-transform:uppercase}
+.b{color:var(--S)}.meta{margin-top:auto;padding-top:16px;border-top:1px solid #e6dfd2;width:100%;margin-top:18px}
+.num{font-size:11px;font-weight:600;letter-spacing:.14em;color:var(--S)}.nm{font-weight:600;font-size:16px;margin:2px 0 3px}.ds{font-size:12px;color:#4a5263;line-height:1.45}
+.row{display:flex;gap:10px;align-items:center;justify-content:center;margin-top:12px}.chip{background:var(--I);border-radius:10px;padding:6px 8px;display:flex}
+</style></head><body>
+<h1>MusafirBharat: 12 more logo directions</h1>
+<p class="sub">Each shows the main lockup, plus the icon on the dark brand colour and at small sizes (favicon/avatar).</p>
+<div class="grid" id="g"></div>
+<script>
+const I='#1B2F5B',S='#E8772E',G='#138A5E',C='#FBF6EE',Y='#F2B632',D='#12223F';
+const L=[
+{n:'Compass Rose',d:'Eight-point compass in saffron, white-indigo and green. Classic explorer feel, very clean.',
+ svg:`<circle cx="50" cy="50" r="44" fill="none" stroke="${I}" stroke-width="4"/><g transform="rotate(45 50 50)" fill="${I}" opacity=".45"><polygon points="50,22 54,50 46,50"/><polygon points="50,78 54,50 46,50"/><polygon points="22,50 50,46 50,54"/><polygon points="78,50 50,46 50,54"/></g><polygon points="50,8 57,50 43,50" fill="${S}"/><polygon points="50,92 57,50 43,50" fill="${G}"/><polygon points="92,50 50,43 50,57" fill="${I}"/><polygon points="8,50 50,43 50,57" fill="${I}"/><circle cx="50" cy="50" r="5" fill="${C}" stroke="${I}" stroke-width="2.5"/>`,
+ wm:`<div style="font:800 25px Montserrat;letter-spacing:.12em">MUSAFIR <span class=b>BHARAT</span></div><div class=tl>Explore every direction</div>`},
+{n:'Backpacker',d:'A friendly backpack with a mountain-view pocket. Youthful, made for budget and solo travel content.',
+ svg:`<path d="M40 27 V19 a10 10 0 0 1 20 0 V27" fill="none" stroke="${I}" stroke-width="5"/><rect x="22" y="25" width="56" height="66" rx="15" fill="${I}"/><path d="M22 45 Q50 55 78 45" fill="none" stroke="${S}" stroke-width="4"/><rect x="45" y="44" width="10" height="9" rx="2" fill="${S}"/><rect x="31" y="58" width="38" height="25" rx="7" fill="${C}"/><circle cx="43" cy="65" r="3.5" fill="${S}"/><path d="M33 81 L44 68 L50 74 L58 64 L67 81 Z" fill="${G}"/>`,
+ wm:`<div style="font:800 34px 'Baloo 2'">musafir<span class=b>bharat</span></div><div class=tl>Pack light · Go far</div>`},
+{n:'Rangoli Mandala',d:'Eight rangoli petals around a location pin. Festive and cultural; beautiful for festival content.',
+ svg:`${[0,45,90,135,180,225,270,315].map((r,i)=>`<ellipse cx="50" cy="24" rx="8.5" ry="17" fill="${i%2?G:S}" transform="rotate(${r} 50 50)"/>`).join('')}${[22.5,67.5,112.5,157.5,202.5,247.5,292.5,337.5].map(r=>`<circle cx="50" cy="5" r="3" fill="${Y}" transform="rotate(${r} 50 50)"/>`).join('')}<circle cx="50" cy="50" r="16" fill="${C}"/><path d="M50 38 c-6 0 -10 4.5 -10 10 c0 7.5 10 16 10 16 s10 -8.5 10 -16 c0 -5.5 -4 -10 -10 -10z" fill="${I}"/><circle cx="50" cy="48" r="3.5" fill="${C}"/>`,
+ wm:`<div style="font:700 31px 'Playfair Display'">Musafir Bharat</div><div style="font:22px 'Yatra One';color:${S};margin-top:4px">मुसाफ़िर भारत</div>`},
+{n:'Paper Plane',d:'A saffron-and-indigo paper plane leaving a looping trail. Light, modern, digital-first.',
+ svg:`<path d="M38 62 C20 66 8 80 22 88 C36 95 38 76 22 78 C14 79 8 84 5 90" fill="none" stroke="${I}" stroke-width="3" stroke-linecap="round" stroke-dasharray="1 7"/><polygon points="92,12 12,44 40,54" fill="${S}"/><polygon points="92,12 40,54 50,82" fill="${I}"/><polygon points="40,54 50,82 54,62" fill="${D}"/>`,
+ wm:`<div style="font:italic 600 32px Poppins">Musafir<span class=b>Bharat</span></div><div class=tl>Fly · Roam · Discover</div>`},
+{n:'Lotus Sunrise',d:'A lotus opening beneath a rising sun. Calm and spiritual; suits heritage, yoga and pilgrimage travel.',
+ svg:`<path d="M28 62 A22 22 0 0 1 72 62 Z" fill="${S}"/><path d="M50 86 C30 88 14 80 8 70 C24 70 40 76 50 86Z" fill="${I}" opacity=".55"/><path d="M50 86 C70 88 86 80 92 70 C76 70 60 76 50 86Z" fill="${I}" opacity=".55"/><path d="M50 86 C34 82 24 70 22 56 C36 60 46 70 50 86Z" fill="${G}"/><path d="M50 86 C66 82 76 70 78 56 C64 60 54 70 50 86Z" fill="${G}"/><path d="M50 86 C40 72 40 58 50 44 C60 58 60 72 50 86Z" fill="${I}"/><rect x="24" y="91" width="52" height="3" rx="1.5" fill="${S}"/>`,
+ wm:`<div style="font:700 31px 'Playfair Display'">Musafir <span class=b>Bharat</span></div><div class=tl>The soul of Indian travel</div>`},
+{n:'Auto-Rickshaw',d:'The iconic green-and-yellow auto. Fun, street-level and unmistakably Indian; great for stickers and reels.',
+ svg:`<path d="M18 48 Q18 24 44 22 H58 Q82 24 82 48 Z" fill="${Y}"/><path d="M30 48 Q32 32 46 30 H54 Q68 32 70 48 Z" fill="${C}"/><rect x="14" y="46" width="72" height="24" rx="7" fill="${G}"/><rect x="14" y="55" width="72" height="4" fill="${S}"/><circle cx="84" cy="51" r="3.5" fill="${Y}"/><circle cx="30" cy="72" r="10" fill="${D}"/><circle cx="30" cy="72" r="3.5" fill="${C}"/><circle cx="72" cy="72" r="10" fill="${D}"/><circle cx="72" cy="72" r="3.5" fill="${C}"/><path d="M6 86 H94" stroke="${I}" stroke-width="3" stroke-linecap="round" stroke-dasharray="10 6"/>`,
+ wm:`<div style="font:800 34px 'Baloo 2'">musafir<span class=b>bharat</span></div><div class=tl>Chalo, ghoomne chalein!</div>`},
+{n:'MB Peaks',d:'An "M" drawn as twin Himalayan peaks with the sun between them. Minimal and premium; strong as an app icon.',
+ svg:`<rect x="4" y="4" width="92" height="92" rx="24" fill="${I}"/><circle cx="50" cy="34" r="8" fill="${S}"/><path d="M18 76 L36 34 L50 60 L64 34 L82 76" fill="none" stroke="${C}" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/><rect x="18" y="82" width="64" height="4" rx="2" fill="${G}"/>`,
+ wm:`<div style="font:800 30px/1 Montserrat;letter-spacing:.16em">MUSAFIR</div><div style="font:800 30px/1 Montserrat;letter-spacing:.2em;color:${S};margin-top:4px">BHARAT</div>`},
+{n:'Gopuram Badge',d:'A stepped temple-tower silhouette in a round badge. Rooted in heritage; suits temple trails and culture guides.',
+ svg:`<circle cx="50" cy="50" r="46" fill="${I}"/><g fill="${S}" stroke="${I}" stroke-width="1.6"><polygon points="28,82 72,82 67,70 33,70"/><polygon points="34,70 66,70 62,59 38,59"/><polygon points="39,59 61,59 58,49 42,49"/><polygon points="43,49 57,49 55,40 45,40"/></g><path d="M44 40 Q50 28 56 40 Z" fill="${S}"/><circle cx="50" cy="25" r="2.8" fill="${Y}"/><path d="M45.5 82 V75 Q50 70 54.5 75 V82 Z" fill="${I}"/><rect x="20" y="82" width="60" height="3" rx="1.5" fill="${C}"/>`,
+ wm:`<div style="font:34px 'Rozha One'">Musafir <span class=b>Bharat</span></div><div class=tl>Heritage trails of India</div>`},
+{n:'Peacock Pin',d:"The national bird's feather shaped as a map pin. Elegant, colourful and distinctive; memorable on social media.",
+ svg:`${[-60,-40,-20,20,40,60].map(r=>`<path d="M50 86 L50 50" stroke="${G}" stroke-width="2" opacity=".5" transform="rotate(${r} 50 72)"/>`).join('')}<path d="M50 6 C74 18 78 48 60 70 L50 94 L40 70 C22 48 26 18 50 6Z" fill="${G}"/><ellipse cx="50" cy="38" rx="15" ry="18" fill="${I}"/><ellipse cx="50" cy="39" rx="9.5" ry="11.5" fill="#1E7FA8"/><circle cx="50" cy="40" r="5" fill="${S}"/><circle cx="50" cy="40" r="2" fill="${C}"/>`,
+ wm:`<div style="font:italic 700 32px 'Playfair Display'">Musafir <span class=b>Bharat</span></div><div class=tl>Travel in full colour</div>`},
+{n:'Rail Ticket',d:'A vintage ticket stamp with a steam engine. Nostalgic, storytelling vibe, a nod to Indian Railways journeys.',
+ svg:`<rect x="5" y="20" width="90" height="60" rx="7" fill="none" stroke="${S}" stroke-width="3"/><rect x="11" y="26" width="78" height="48" rx="3" fill="none" stroke="${I}" stroke-width="1.5" stroke-dasharray="3 3"/><rect x="30" y="33" width="6" height="7" fill="${I}"/><rect x="24" y="40" width="40" height="18" rx="4" fill="${I}"/><path d="M64 40 H71 Q80 40 80 50 V58 H64Z" fill="${I}"/><g fill="${C}"><rect x="29" y="44" width="7" height="6" rx="1"/><rect x="40" y="44" width="7" height="6" rx="1"/><rect x="51" y="44" width="7" height="6" rx="1"/></g><g fill="${S}"><circle cx="32" cy="61" r="4"/><circle cx="46" cy="61" r="4"/><circle cx="60" cy="61" r="4"/><circle cx="74" cy="61" r="4"/></g><path d="M18 66 H84" stroke="${I}" stroke-width="2"/>`,
+ wm:`<div style="font:800 25px Montserrat;letter-spacing:.14em">MUSAFIR <span class=b>BHARAT</span></div><div class=tl>Est. 2026 · Travel journal</div>`},
+{n:'Desert Sun',d:'A big sun over Rajasthan dunes in a rounded tile. Warm and cinematic, with strong colour for thumbnails.',
+ svg:`<rect x="4" y="4" width="92" height="92" rx="22" fill="${I}"/><circle cx="62" cy="42" r="15" fill="${Y}"/><path d="M22 28 l4 3 4-3 M32 22 l3 2 3-2" stroke="${C}" stroke-width="1.8" fill="none" stroke-linecap="round"/><path d="M4 70 Q30 52 56 66 T96 60 V74 Q96 96 74 96 H26 Q4 96 4 74Z" fill="${S}"/><path d="M4 82 Q40 68 96 84 V74 Q96 96 74 96 H26 Q4 96 4 74Z" fill="#C2561A"/>`,
+ wm:`<div style="font:700 32px Poppins">musafir<span class=b>bharat</span></div><div class=tl>Sunsets, stories, India</div>`},
+{n:'Desi Milestone',d:'The yellow-topped highway milestone, reading "मुसाफ़िर ∞ km". Witty and nostalgic: the journey never ends.',
+ svg:`<rect x="16" y="89" width="68" height="5" rx="2.5" fill="${G}"/><path d="M26 90 V44 A24 24 0 0 1 74 44 V90 Z" fill="${C}" stroke="${I}" stroke-width="3"/><path d="M26 50 V44 A24 24 0 0 1 74 44 V50 Z" fill="${Y}" stroke="${I}" stroke-width="3"/><text x="50" y="68" text-anchor="middle" font-family="Yatra One" font-size="12.5" fill="${I}">मुसाफ़िर</text><text x="50" y="83" text-anchor="middle" font-family="Poppins" font-weight="700" font-size="11" fill="${S}">∞ km</text>`,
+ wm:`<div style="font:30px 'Yatra One'">मुसाफ़िर <span class=b>भारत</span></div><div class=tl style="letter-spacing:.18em">musafirbharat.com</div>`},
+];
+document.getElementById('g').innerHTML=L.map((l,i)=>{const s=`<svg viewBox="0 0 100 100">${l.svg}</svg>`;return `<div class=card><div class=icon>${s}</div><div class=wm>${l.wm}</div>
+<div class=row><div class=chip><svg width="36" height="36" viewBox="0 0 100 100">${i==6||i==10||i==7?'':`<rect width="100" height="100" rx="20" fill="${C}"/>`}${l.svg}</svg></div><svg width="32" height="32" viewBox="0 0 100 100">${l.svg}</svg><svg width="16" height="16" viewBox="0 0 100 100">${l.svg}</svg></div>
+<div class=meta><div class=num>${String(i+1).padStart(2,'0')}</div><div class=nm>${l.n}</div><div class=ds>${l.d}</div></div></div>`}).join('');
+</script></body></html>
