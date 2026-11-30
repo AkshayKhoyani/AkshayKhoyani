@@ -1,0 +1,56 @@
+import os, subprocess
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+THEME = os.path.join(os.path.dirname(HERE), "theme")
+
+
+def php(code):
+    src = (f"require '{HERE}/php/stubs.php'; require '{THEME}/inc/helpers.php'; "
+           f"require '{THEME}/inc/lifecycle.php'; " + code)
+    r = subprocess.run(["php", "-r", src], capture_output=True, text=True)
+    assert r.returncode == 0, r.stderr + r.stdout
+    return r.stdout.strip()
+
+
+def now(utc):  # epoch seconds for a UTC ISO time
+    return php(f"echo (new DateTime('{utc}', new DateTimeZone('UTC')))->getTimestamp();")
+
+
+def status(deadline, time="", award="", at="2026-12-01T06:00:00"):
+    return php(f"echo td_lifecycle_status_at('{deadline}', '{time}', '{award}', {now(at)});")
+
+
+def test_status_open():
+    assert status("2026-12-20") == "Open"
+
+
+def test_status_closing_soon_ist():
+    # 20:00 UTC on 1 Dec = 01:30 IST on 2 Dec; a 2 Dec 23:59 deadline is still running -> Closing Soon
+    assert status("2026-12-02", "23:59", at="2026-12-01T20:00:00") == "Closing Soon"
+
+
+def test_status_closed_after_deadline_time():
+    # 1 Dec 15:00 IST deadline; now 1 Dec 10:00 UTC = 15:30 IST -> Closed
+    assert status("2026-12-01", "15:00", at="2026-12-01T10:00:00") == "Closed"
+
+
+def test_status_closed():
+    assert status("2026-11-20") == "Closed"
+
+
+def test_status_awarded():
+    assert status("2026-11-20", award="Awarded to XYZ Ltd") == "Awarded"
+
+
+def test_org_types_has_ten():
+    out = php("echo count(td_org_types());")
+    assert out == "10"
+
+
+def test_faq_pairs_from_content():
+    src = (f"require '{HERE}/php/stubs.php'; function wp_strip_all_tags($s){{return strip_tags($s);}} "
+           f"require '{THEME}/inc/seo.php'; "
+           "$h='<h2>Intro</h2><h3>No</h3><p>x</p><h2>❓ Frequently Asked Questions</h2><h3>Q1?</h3><p>A1</p><h3>Q2?</h3><p>A2</p><h2>Final</h2><h3>Z</h3><p>z</p>';"
+           "echo json_encode(td_faq_pairs($h));")
+    r = subprocess.run(["php", "-r", src], capture_output=True, text=True)
+    assert r.stdout.strip() == '[["Q1?","A1"],["Q2?","A2"]]', r.stderr

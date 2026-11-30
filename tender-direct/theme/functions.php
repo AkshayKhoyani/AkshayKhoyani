@@ -7,7 +7,7 @@
 
 if ( ! defined( 'ABSPATH' ) ) { exit; }
 
-define( 'TD_VERSION', '3.0.0' );
+define( 'TD_VERSION', '4.0.0' );
 define( 'TD_DIR', get_template_directory() );
 define( 'TD_URI', get_template_directory_uri() );
 
@@ -82,8 +82,10 @@ add_action( 'widgets_init', 'td_widgets' );
 
 /* Load modules. */
 require_once TD_DIR . '/inc/helpers.php';
+require_once TD_DIR . '/inc/lifecycle.php';
 require_once TD_DIR . '/inc/cpt.php';
 require_once TD_DIR . '/inc/meta.php';
+require_once TD_DIR . '/inc/rest.php';
 require_once TD_DIR . '/inc/query.php';
 require_once TD_DIR . '/inc/ai.php';
 require_once TD_DIR . '/inc/importer.php';

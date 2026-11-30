@@ -10,7 +10,13 @@ if ( ! defined( 'ABSPATH' ) ) { exit; }
 /** All meta fields: key => [label, type, help]. */
 function td_fields() {
 	return array(
-		'reference_no'      => array( 'Reference No.', 'text', 'e.g. GOVT/NHAI/EXPR/2026/04' ),
+		'tender_id'         => array( 'Portal Tender ID', 'text', 'e.g. 2026_NHAI_123456_1 or GEM/2026/B/1234567' ),
+		'reference_no'      => array( 'Reference / NIT No.', 'text', 'e.g. GOVT/NHAI/EXPR/2026/04' ),
+		'tender_type'       => array( 'Tender Type', 'text', 'Works / Goods / Services / Consultancy / EOI / Auction' ),
+		'portal_name'       => array( 'Portal', 'text', 'e.g. CPPP, GeM, IREPS, Gujarat nProcure, company website' ),
+		'portal_url'        => array( 'Official Portal / Tender Page URL', 'text', '' ),
+		'tender_doc_url'    => array( 'Official Tender Document (PDF) URL', 'text', 'Only a directly downloadable official PDF' ),
+		'official_source_url' => array( 'Official Source Read', 'text', 'The official page/PDF the details were taken from' ),
 		'org_name'          => array( 'Organisation Name', 'text', 'Full name of the issuing body' ),
 		'is_verified'       => array( 'Verified organisation', 'checkbox', 'Show the green verified tick' ),
 		'is_featured'       => array( 'Featured tender', 'checkbox', 'Highlight in listings' ),
@@ -19,14 +25,20 @@ function td_fields() {
 		'document_fee'      => array( 'Document Fee (₹)', 'number', '0 = free details' ),
 		'location_state'    => array( 'State', 'state', '' ),
 		'location_city'     => array( 'City', 'text', '' ),
+		'district'          => array( 'District', 'text', '' ),
+		'area'              => array( 'Area', 'text', 'Urban or Rural' ),
 		'publish_date'      => array( 'Publish Date', 'date', '' ),
 		'prebid_date'       => array( 'Pre-Bid Meeting Date', 'date', 'Optional' ),
 		'submission_deadline' => array( 'Submission Deadline', 'date', 'Drives the countdown & sorting' ),
-		'status'            => array( 'Status', 'status', '' ),
+		'deadline_time'     => array( 'Deadline Time (HH:MM, IST)', 'text', 'e.g. 15:00' ),
+		'bid_opening_date'  => array( 'Bid Opening Date', 'date', '' ),
 		'eligibility'       => array( 'Eligibility Criteria', 'textarea', 'One criterion per line' ),
 		'documents_required'=> array( 'Documents Required', 'textarea', 'One document per line' ),
 		'contact_email'     => array( 'Contact Email', 'text', '' ),
 		'contact_phone'     => array( 'Contact Phone', 'text', '' ),
+		'updated_note'      => array( 'Update Note', 'text', 'e.g. Updated on 2 Dec 2026: last date extended' ),
+		'corrigendum'       => array( 'Corrigendum / Changes', 'textarea', 'One change per line' ),
+		'award_info'        => array( 'Award Info', 'textarea', 'Filled when the tender is awarded' ),
 		'downloads_count'   => array( 'Downloads count', 'number', 'Optional stat' ),
 		'views_count'       => array( 'Views count', 'number', 'Optional stat' ),
 		'bids_count'        => array( 'Bids count', 'number', 'Optional stat' ),
@@ -152,7 +164,7 @@ function td_admin_column_content( $col, $post_id ) {
 			echo wp_kses_post( td_format_inr( td_meta( 'estimated_value', $post_id ) ) );
 			break;
 		case 'td_status':
-			echo esc_html( td_meta( 'status', $post_id ) );
+			echo esc_html( td_lifecycle_status( $post_id ) );
 			break;
 		case 'td_dead':
 			echo esc_html( td_meta( 'submission_deadline', $post_id ) );

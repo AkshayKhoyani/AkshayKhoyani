@@ -15,7 +15,7 @@ while ( have_posts() ) :
 	$cat      = td_get_category( $id );
 	$verified = td_meta( 'is_verified', $id );
 	$featured = td_meta( 'is_featured', $id );
-	$status   = td_meta( 'status', $id );
+	$status   = td_lifecycle_status( $id );
 	$deadline = td_meta( 'submission_deadline', $id );
 	$cd       = td_countdown( $deadline );
 	$elig     = td_lines_to_array( td_meta( 'eligibility', $id ) );

@@ -32,7 +32,7 @@ function td_register_cpt() {
 		'has_archive'   => true,
 		'menu_icon'     => 'dashicons-portfolio',
 		'menu_position' => 5,
-		'supports'      => array( 'title', 'editor', 'excerpt', 'thumbnail' ),
+		'supports'      => array( 'title', 'editor', 'excerpt', 'thumbnail', 'custom-fields' ),
 		'rewrite'       => array( 'slug' => 'tender', 'with_front' => false ),
 		'show_in_rest'  => true,
 	) );
@@ -66,7 +66,7 @@ function td_register_tax() {
 		'public'            => true,
 		'show_admin_column' => true,
 		'show_in_rest'      => true,
-		'rewrite'           => array( 'slug' => 'category', 'with_front' => false ),
+		'rewrite'           => array( 'slug' => 'tender-category', 'with_front' => false ),
 	) );
 }
 add_action( 'init', 'td_register_tax' );
@@ -103,3 +103,51 @@ add_action( 'init', function () {
 		td_seed_terms();
 	}
 }, 99 );
+
+
+/**
+ * v4 seeding: rename/insert the 10 org types (keeping existing slugs), add new categories.
+ */
+function td_seed_terms_v4() {
+	if ( get_option( 'td_seeded_v4' ) ) {
+		return;
+	}
+	foreach ( td_org_types() as $name => $cfg ) {
+		$t = get_term_by( 'slug', $cfg['slug'], 'org_type' );
+		if ( $t ) {
+			if ( $t->name !== $name ) {
+				wp_update_term( $t->term_id, 'org_type', array( 'name' => $name ) );
+			}
+		} elseif ( ! term_exists( $name, 'org_type' ) ) {
+			wp_insert_term( $name, 'org_type', array( 'slug' => $cfg['slug'] ) );
+		}
+	}
+	$old = get_term_by( 'name', 'Defense & Aerospace', 'tender_category' );
+	if ( $old ) {
+		wp_update_term( $old->term_id, 'tender_category', array( 'name' => 'Defence & Security' ) );
+	}
+	foreach ( td_categories() as $cat ) {
+		if ( ! term_exists( $cat, 'tender_category' ) ) {
+			wp_insert_term( $cat, 'tender_category' );
+		}
+	}
+	flush_rewrite_rules();
+	update_option( 'td_seeded_v4', 1 );
+}
+add_action( 'init', 'td_seed_terms_v4', 100 );
+
+/** 301 old /category/<tender-category-slug>/ URLs to the new base. */
+function td_redirect_old_category() {
+	if ( ! is_404() ) {
+		return;
+	}
+	$path = trim( (string) wp_parse_url( $_SERVER['REQUEST_URI'], PHP_URL_PATH ), '/' );
+	if ( preg_match( '#^category/([^/]+)/?$#', $path, $m ) ) {
+		$term = get_term_by( 'slug', $m[1], 'tender_category' );
+		if ( $term ) {
+			wp_safe_redirect( get_term_link( $term ), 301 );
+			exit;
+		}
+	}
+}
+add_action( 'template_redirect', 'td_redirect_old_category' );

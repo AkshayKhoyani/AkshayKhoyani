@@ -8,44 +8,46 @@
 if ( ! defined( 'ABSPATH' ) ) { exit; }
 
 /**
- * The five organisation types with labels, subtext and accent keys.
- * Order matters — used to seed the org_type taxonomy on activation.
+ * Organisation types (name => label, sub, icon). Names are the org_type term names.
+ * Mirrored in engine/taxonomy.json; keep both in sync.
  */
 function td_org_types() {
 	return array(
-		'Government' => array( 'label' => 'Government Bodies', 'sub' => 'Central & State Depts, Municipalities', 'icon' => 'landmark' ),
-		'PSU'        => array( 'label' => 'PSUs',              'sub' => 'Public Sector Undertakings (NTPC, ONGC)', 'icon' => 'factory' ),
-		'MNC'        => array( 'label' => 'MNCs',              'sub' => 'Multinational Corporations & Tech',    'icon' => 'building' ),
-		'Pvt Ltd'    => array( 'label' => 'Pvt Ltd Companies', 'sub' => 'Private Enterprises, Infra & Startups', 'icon' => 'briefcase' ),
-		'Society'    => array( 'label' => 'Societies & Co-ops','sub' => 'Cooperative Societies, Trusts & NGOs',  'icon' => 'users' ),
+		'Central Government'     => array( 'label' => 'Central Government',  'sub' => 'Ministries, Depts, Railways, Defence',    'icon' => 'landmark', 'slug' => 'government' ),
+		'State Government'       => array( 'label' => 'State Government',    'sub' => 'State Depts, Boards & Corporations',      'icon' => 'landmark', 'slug' => 'state-government' ),
+		'PSU'                    => array( 'label' => 'PSUs',                'sub' => 'Public Sector Undertakings (NTPC, ONGC)', 'icon' => 'factory', 'slug' => 'psu' ),
+		'Bank'                   => array( 'label' => 'Banks & Financial',   'sub' => 'Public & Private Banks, NBFCs, Insurers', 'icon' => 'bank', 'slug' => 'bank' ),
+		'Municipal'              => array( 'label' => 'Municipal Bodies',    'sub' => 'Corporations, Nagar Palikas, Dev. Authorities', 'icon' => 'city', 'slug' => 'municipal' ),
+		'Panchayat / Rural'      => array( 'label' => 'Panchayat & Rural',   'sub' => 'Gram / Zila Panchayat, Block, DRDA',      'icon' => 'tree', 'slug' => 'panchayat-rural' ),
+		'Pvt Ltd'                => array( 'label' => 'Pvt Ltd Companies',   'sub' => 'Private Enterprises, Infra & Startups',   'icon' => 'briefcase', 'slug' => 'pvt-ltd' ),
+		'MNC'                    => array( 'label' => 'MNCs',                'sub' => 'Multinational Corporations',              'icon' => 'building', 'slug' => 'mnc' ),
+		'Society'                => array( 'label' => 'Societies & NGOs',    'sub' => 'Co-operatives, Trusts & NGOs',            'icon' => 'users', 'slug' => 'society' ),
+		'Education / Research'   => array( 'label' => 'Education & Research','sub' => 'Universities, IITs, Research Institutes',  'icon' => 'cap', 'slug' => 'education-research' ),
 	);
 }
 
-/** The eight tender categories (seed the tender_category taxonomy). */
+/** Tender categories (seed the tender_category taxonomy). */
 function td_categories() {
 	return array(
-		'IT & Software',
-		'Construction & Infra',
-		'Healthcare & Medical',
-		'Defense & Aerospace',
-		'Energy & Renewable',
-		'Supply Chain & Freight',
-		'Education & Skill',
-		'Consulting & Services',
+		'IT & Software', 'Construction & Infra', 'Roads & Bridges', 'Water & Sanitation', 'Electrical',
+		'Energy & Renewable', 'Healthcare & Medical', 'Railways', 'Defence & Security', 'Supply Chain & Freight',
+		'Vehicles & Transport', 'Facility Management', 'Printing & Stationery', 'Education & Skill', 'Consulting & Services',
 	);
 }
 
 /** Tender status options. */
 function td_statuses() {
-	return array( 'Open', 'Closing Soon', 'Under Evaluation', 'Awarded', 'Draft' );
+	return array( 'Open', 'Closing Soon', 'Closed', 'Awarded' );
 }
 
 /** Indian states (common) for the location dropdown. */
 function td_states() {
 	return array(
-		'Andhra Pradesh','Assam','Bihar','Chhattisgarh','Delhi','Goa','Gujarat','Haryana','Himachal Pradesh',
-		'Jharkhand','Karnataka','Kerala','Madhya Pradesh','Maharashtra','Odisha','Punjab','Rajasthan','Tamil Nadu',
-		'Telangana','Uttar Pradesh','Uttarakhand','West Bengal',
+		'Andaman & Nicobar','Andhra Pradesh','Arunachal Pradesh','Assam','Bihar','Chandigarh','Chhattisgarh',
+		'Dadra & Nagar Haveli and Daman & Diu','Delhi','Goa','Gujarat','Haryana','Himachal Pradesh','Jammu & Kashmir',
+		'Jharkhand','Karnataka','Kerala','Ladakh','Lakshadweep','Madhya Pradesh','Maharashtra','Manipur','Meghalaya',
+		'Mizoram','Nagaland','Odisha','Puducherry','Punjab','Rajasthan','Sikkim','Tamil Nadu','Telangana','Tripura',
+		'Uttar Pradesh','Uttarakhand','West Bengal','All India',
 	);
 }
 
@@ -155,6 +157,10 @@ function td_icon( $name, $size = 18 ) {
 		'building'  => '<path d="M4 22V4a1 1 0 0 1 1-1h9a1 1 0 0 1 1 1v18M15 9h4a1 1 0 0 1 1 1v12M8 7h2m-2 4h2m-2 4h2"/>',
 		'briefcase' => '<rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/>',
 		'users'     => '<path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/>',
+		'bank'      => '<path d="M3 21h18M5 21V10m4 11V10m6 11V10m4 11V10M2 10l10-6 10 6z"/>',
+		'city'      => '<path d="M3 21h18M5 21V8l5-3v16M14 21V11h5v10M8 9h0m0 4h0m0 4h0"/>',
+		'tree'      => '<path d="M12 22v-6M7 16h10l-5-12z"/>',
+		'cap'       => '<path d="M22 10 12 5 2 10l10 5 10-5zM6 12v5c3 2 9 2 12 0v-5"/>',
 		'grid'      => '<rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/>',
 		'check'     => '<path d="M20 6 9 17l-5-5"/>',
 		'file'      => '<path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/>',

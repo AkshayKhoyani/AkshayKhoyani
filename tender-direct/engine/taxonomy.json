@@ -1,0 +1,100 @@
+{
+    "org_types": [
+        {
+            "name": "Central Government",
+            "slug": "government"
+        },
+        {
+            "name": "State Government",
+            "slug": "state-government"
+        },
+        {
+            "name": "PSU",
+            "slug": "psu"
+        },
+        {
+            "name": "Bank",
+            "slug": "bank"
+        },
+        {
+            "name": "Municipal",
+            "slug": "municipal"
+        },
+        {
+            "name": "Panchayat / Rural",
+            "slug": "panchayat-rural"
+        },
+        {
+            "name": "Pvt Ltd",
+            "slug": "pvt-ltd"
+        },
+        {
+            "name": "MNC",
+            "slug": "mnc"
+        },
+        {
+            "name": "Society",
+            "slug": "society"
+        },
+        {
+            "name": "Education / Research",
+            "slug": "education-research"
+        }
+    ],
+    "categories": [
+        "IT & Software",
+        "Construction & Infra",
+        "Roads & Bridges",
+        "Water & Sanitation",
+        "Electrical",
+        "Energy & Renewable",
+        "Healthcare & Medical",
+        "Railways",
+        "Defence & Security",
+        "Supply Chain & Freight",
+        "Vehicles & Transport",
+        "Facility Management",
+        "Printing & Stationery",
+        "Education & Skill",
+        "Consulting & Services"
+    ],
+    "states": [
+        "Andaman & Nicobar",
+        "Andhra Pradesh",
+        "Arunachal Pradesh",
+        "Assam",
+        "Bihar",
+        "Chandigarh",
+        "Chhattisgarh",
+        "Dadra & Nagar Haveli and Daman & Diu",
+        "Delhi",
+        "Goa",
+        "Gujarat",
+        "Haryana",
+        "Himachal Pradesh",
+        "Jammu & Kashmir",
+        "Jharkhand",
+        "Karnataka",
+        "Kerala",
+        "Ladakh",
+        "Lakshadweep",
+        "Madhya Pradesh",
+        "Maharashtra",
+        "Manipur",
+        "Meghalaya",
+        "Mizoram",
+        "Nagaland",
+        "Odisha",
+        "Puducherry",
+        "Punjab",
+        "Rajasthan",
+        "Sikkim",
+        "Tamil Nadu",
+        "Telangana",
+        "Tripura",
+        "Uttar Pradesh",
+        "Uttarakhand",
+        "West Bengal",
+        "All India"
+    ]
+}

@@ -42,8 +42,23 @@ function td_listing_query_args( $base = array() ) {
 	if ( ! empty( $_GET['state'] ) ) {
 		$meta[] = array( 'key' => '_td_location_state', 'value' => sanitize_text_field( wp_unslash( $_GET['state'] ) ), 'compare' => '=' );
 	}
-	if ( ! empty( $_GET['status'] ) ) {
-		$meta[] = array( 'key' => '_td_status', 'value' => sanitize_text_field( wp_unslash( $_GET['status'] ) ), 'compare' => '=' );
+	$status = ! empty( $_GET['status'] ) ? sanitize_text_field( wp_unslash( $_GET['status'] ) ) : '';
+	$today  = td_today_ist();
+	if ( 'Closed' === $status ) {
+		$meta[] = array( 'key' => '_td_submission_deadline', 'value' => $today, 'compare' => '<', 'type' => 'DATE' );
+	} elseif ( 'Closing Soon' === $status ) {
+		$meta[] = array( 'key' => '_td_submission_deadline', 'value' => array( $today, td_today_ist( 3 ) ), 'compare' => 'BETWEEN', 'type' => 'DATE' );
+	} elseif ( 'Awarded' === $status ) {
+		$meta[] = array( 'key' => '_td_award_info', 'value' => '', 'compare' => '!=' );
+	} elseif ( 'Open' === $status ) {
+		$meta[] = array( 'key' => '_td_submission_deadline', 'value' => td_today_ist( 3 ), 'compare' => '>', 'type' => 'DATE' );
+	} elseif ( empty( $base['td_include_closed'] ) ) {
+		// Default listings show only tenders that can still be bid on.
+		$meta[] = array( 'key' => '_td_submission_deadline', 'value' => $today, 'compare' => '>=', 'type' => 'DATE' );
+	}
+	unset( $args['td_include_closed'] );
+	if ( ! empty( $_GET['area'] ) ) {
+		$meta[] = array( 'key' => '_td_area', 'value' => sanitize_text_field( wp_unslash( $_GET['area'] ) ), 'compare' => '=' );
 	}
 	if ( ! empty( $_GET['minval'] ) ) {
 		$meta[] = array( 'key' => '_td_estimated_value', 'value' => (float) $_GET['minval'], 'type' => 'NUMERIC', 'compare' => '>=' );
