@@ -16,7 +16,12 @@ User ka order (27 Nov 2026). Repo `AkshayKhoyani/AkshayKhoyani`, branch `claude/
 
 ### 3D duniya (user 30 Nov 2026)
 Mon–Thu A combo reel ab **Trading Floor** duniya mein banegi: spec.json mein `"world": "floor"` (realistic layer apne aap lagta hai; `videos/styles/3d-worlds/README.md`). Baaki slots (W, I, D) abhi purane city look mein, jab tak user na bole.
-Realistic render lamba hai (~X min/45s, LOG dekho), isliye A trigger ab jaldi chalta hai.
+Realistic render lamba hai, isliye A trigger ab **6:01 PM** par chalta hai (user: reel 7:00–7:15 tak live). Time-table:
+- 6:01–6:30: research. Market close data + 6:30 tak ki khabrein (FII/DII provisional ~6 PM). 6:30 ke baad nayi khabar mat jodo.
+- ~6:30: script + voice + amp + music.
+- 6:30–6:58: render **sirf is command se**: `GL_SCALE=0.6 node engine/render3d.js <dir> --workers 4` (45s ≈ 12 min, 90s ≈ 24 min). Pehle 2-3 frame ka --preview zaroor dekho.
+- Phir compress (20 MB se kam, jsDelivr ke liye): `ffmpeg -i in.mp4 -c:v libx264 -crf 27 -preset medium -c:a copy -movflags +faststart out.mp4`.
+- 7:00–7:15: commit + push + ig_post.py --publish. Reel 80 sec se lambi mat banao (render time).
 
 ### A combo reel ka format (75–100 sec, lambi chalegi; videos/daily/FORMATS_TV.md dekho)
 ### I: Saturday IPO reel ka format (example: videos/daily/2026-11-29/ipo-is-hafte/, 542 views/35 min, 7 saves; avg watch sirf 8.5s)
