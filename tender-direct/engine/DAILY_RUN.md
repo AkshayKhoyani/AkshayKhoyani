@@ -4,7 +4,7 @@ Goal: every run adds fresh, accurate tender pages from issuer sources and keeps 
 
 ## Build-up mode (owner decision, 30 Nov 2026)
 
-Ten scheduled tasks run **every hour** (owner target: about 5 new tenders a minute), each on its own **slice**. The slice is named in the task prompt. Stay inside your slice so parallel runs do not publish the same tender.
+Ten scheduled tasks, each on its own **slice**. **Owner slowed posting down on 30 Nov 2026:** each slice now runs **every 3 hours** (staggered so a few slices run every hour), so about a third of the earlier pace. Keep quality first; do not try to make up the volume. The slice is named in the task prompt. Stay inside your slice so parallel runs do not publish the same tender.
 
 | Slice | What | Main sources |
 |---|---|---|

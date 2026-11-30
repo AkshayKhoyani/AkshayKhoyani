@@ -7,7 +7,7 @@
 
 if ( ! defined( 'ABSPATH' ) ) { exit; }
 
-define( 'TD_VERSION', '5.5.0' );
+define( 'TD_VERSION', '5.6.0' );
 define( 'TD_DIR', get_template_directory() );
 define( 'TD_URI', get_template_directory_uri() );
 

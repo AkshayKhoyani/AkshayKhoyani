@@ -110,3 +110,8 @@ Rotate states and org types using `COVERAGE.json`. Unfilled private slots go to 
   - Pages not found at the paths tried: GAIL, NHPC, Power Grid, CESC, Torrent, JSW, Hindustan Zinc, L&T, Tata Steel, Apollo.
   - Find the correct tender URLs with a WebSearch for `"<company>" tender notice pdf 2026`.
 - **Municipal sites that are blocked or have no tender page:** PMC Pune, BBMP, AMC Ahmedabad, Nagpur, PCMC, VMC, KDMC (reset); GHMC (403); SMC Surat and Chennai (404); NMMC (JS shell); Indore and Lucknow (no tender page). Use their newspaper ads or the district websites instead.
+
+## IRCTC (30 Nov 2026)
+- Best source: the Active Tender table at https://irctc.com/IRCTC/resources/jsps/UploadedTenderReport1.jsp (linked from irctc.com/e-tender.php). It is plain HTML with Tender Id, Tender No., Title, Zone, Last Date and the PDF name.
+- PDFs: `https://irctc.com/IRCTC/downloadUploadTenderFile?fileName=uploadTender-NNNN.pdf`. Bidding happens on tenderwizard.in/IRCTC.
+- irctc.co.in returns 403. On GeM, IRCTC appears under "Railways Public Sector Undertakings"; the org name is only in the bid PDF.
