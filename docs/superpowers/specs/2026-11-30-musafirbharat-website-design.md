@@ -40,7 +40,7 @@ MusafirBharat ("मुसाफ़िर भारत", *Stories from every kilo
 - **Affiliate and ad accounts** need the owner's identity, PAN and bank details, so the **owner signs up**. Claude adds the IDs and links once they're shared.
 - **Photo sources:** Wikimedia Commons and Openverse are currently rate-limiting this build machine. The pipeline must fetch slowly, cache what it gets and commit the images to the repository, and it must have a fallback (see section 6).
 - **Weather:** Open-Meteo is free, needs no key and works from this machine. The forecast loads live in the visitor's browser. The monthly climate table is built once from roughly 10 years of Open-Meteo historical data.
-- **Code lives on GitHub.** Hostinger auto-deploys from the repository on every push.
+- **Code lives on GitHub.** Hostinger auto-deploys from the repository on every push. If Hostinger's static Git deploy can't run the Astro build, the builder deploys the built output another way, for example from a build branch. *(Builder's call.)*
 
 ## 4. Approaches considered
 
