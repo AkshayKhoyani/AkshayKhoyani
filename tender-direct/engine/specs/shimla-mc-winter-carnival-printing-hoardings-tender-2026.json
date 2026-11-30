@@ -43,21 +43,55 @@
         "The notice asks for rates for four items, with quantity \"as per requirement\". Bidders quote their rates in Indian Rupees; items 1 and 2 are quoted per square foot, item 3 per piece and item 4 per copy."
       ],
       "table": [
-        ["1", "Printing, designing and installation of hoardings – rate per sq. ft."],
-        ["2", "Printing, designing and installation of banners – rate per sq. ft."],
-        ["3", "Designing and printing of Identity Cards (I-Cards) / Invitation Cards along with hanging lanyards – rate per piece"],
-        ["4", "Designing and printing of a Souvenir of about 30–35 pages for Shimla Winter Carnival 2026 – rate per copy"]
+        [
+          "1",
+          "Printing, designing and installation of hoardings – rate per sq. ft."
+        ],
+        [
+          "2",
+          "Printing, designing and installation of banners – rate per sq. ft."
+        ],
+        [
+          "3",
+          "Designing and printing of Identity Cards (I-Cards) / Invitation Cards along with hanging lanyards – rate per piece"
+        ],
+        [
+          "4",
+          "Designing and printing of a Souvenir of about 30–35 pages for Shimla Winter Carnival 2026 – rate per copy"
+        ]
+      ],
+      "th": [
+        "S. No.",
+        "Item (quantity as per requirement)"
       ]
     },
     {
       "h": "📌 Key Terms (from the notice)",
       "table": [
-        ["Type of tender", "Short term notice, sealed quotations (offline)"],
-        ["Event", "Winter Carnival Shimla 2026, 25–31 December 2026, the Ridge, Shimla"],
-        ["Rates", "Inclusive of all applicable taxes and GST"],
-        ["Submit to", "Commissioner, Municipal Corporation Shimla, in the office of the Additional Commissioner, Shimla"],
-        ["Opening", "Same day as the last date, at 3:30 PM, by the tender opening committee"],
-        ["Rights", "MC Shimla may reject any or all tenders without giving reasons; disputes within the jurisdiction of MC Shimla"]
+        [
+          "Type of tender",
+          "Short term notice, sealed quotations (offline)"
+        ],
+        [
+          "Event",
+          "Winter Carnival Shimla 2026, 25–31 December 2026, the Ridge, Shimla"
+        ],
+        [
+          "Rates",
+          "Inclusive of all applicable taxes and GST"
+        ],
+        [
+          "Submit to",
+          "Commissioner, Municipal Corporation Shimla, in the office of the Additional Commissioner, Shimla"
+        ],
+        [
+          "Opening",
+          "Same day as the last date, at 3:30 PM, by the tender opening committee"
+        ],
+        [
+          "Rights",
+          "MC Shimla may reject any or all tenders without giving reasons; disputes within the jurisdiction of MC Shimla"
+        ]
       ]
     },
     {
