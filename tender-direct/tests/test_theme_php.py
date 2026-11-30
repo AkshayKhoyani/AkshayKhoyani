@@ -99,3 +99,39 @@ def test_languages_have_native_labels():
     out = i18n("$l = td_languages(); echo count($l) . '|' . $l['gu']['native'] . '|' . $l['en']['native'];")
     n, gu, en = out.split("|")
     assert int(n) >= 13 and gu == "ગુજરાતી" and en == "English"
+
+
+def seo(code):
+    src = (f"require '{HERE}/php/stubs.php'; function wp_strip_all_tags($s){{return strip_tags($s);}} "
+           f"function home_url($p='/'){{return 'https://tenderdirect.in'.$p;}} function get_bloginfo($k){{return 'Tender Direct';}} "
+           f"function get_option($k,$d=false){{return $d;}} function wp_get_attachment_image_url($i,$s='full'){{return '';}} "
+           f"function get_site_icon_url($s=512){{return '';}} "
+           f"require '{THEME}/inc/seo.php'; " + code)
+    r = subprocess.run(["php", "-r", src], capture_output=True, text=True)
+    assert r.returncode == 0, r.stderr + r.stdout
+    return r.stdout.strip()
+
+
+def test_site_graph_has_org_website_searchaction():
+    import json
+    g = json.loads(seo("echo json_encode(td_site_graph());"))
+    types = [n["@type"] for n in g]
+    assert "Organization" in types and "WebSite" in types
+    ws = next(n for n in g if n["@type"] == "WebSite")
+    assert ws["potentialAction"]["@type"] == "SearchAction"
+    assert "{search_term_string}" in ws["potentialAction"]["target"]["urlTemplate"]
+    assert ws["publisher"]["@id"] == "https://tenderdirect.in/#organization"
+
+
+def test_collection_graph_lists_items():
+    import json
+    g = json.loads(seo("echo json_encode(td_collection_graph('PSU Tenders', 'https://tenderdirect.in/org/psu/', array(array('A','https://tenderdirect.in/tender/a/'), array('B','https://tenderdirect.in/tender/b/'))));"))
+    page = next(n for n in g if n["@type"] == "CollectionPage")
+    lst = next(n for n in g if n["@type"] == "ItemList")
+    assert page["url"] == "https://tenderdirect.in/org/psu/" and lst["numberOfItems"] == 2
+    assert lst["itemListElement"][1]["position"] == 2 and lst["itemListElement"][1]["url"].endswith("/b/")
+
+
+def test_archive_titles():
+    assert seo("echo td_tax_title('PSU', 'org_type');") == "PSU Tenders 2026 – Latest Open PSU Tenders in India"
+    assert seo("echo td_tax_title('Railways', 'tender_category');") == "Railways Tenders 2026 – Latest Open Tenders in India"

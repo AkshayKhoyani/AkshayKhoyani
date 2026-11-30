@@ -37,6 +37,14 @@ $g_area   = isset( $_GET['area'] ) ? sanitize_text_field( wp_unslash( $_GET['are
 </section>
 <?php endif; ?>
 
+<?php if ( is_tax() ) :
+	$td_term = get_queried_object(); ?>
+<section class="td-hero td-wrap">
+	<h1><?php echo esc_html( td_tax_title( $td_term->name, $td_term->taxonomy ) ); ?></h1>
+	<p><?php echo esc_html( td_tax_desc( $td_term->name, $td_term->taxonomy ) ); ?></p>
+</section>
+<?php endif; ?>
+
 <div class="td-wrap">
 
 	<h2 class="td-section-title" id="browse"><?php echo td_icon( 'shield', 18 ); // phpcs:ignore ?> <?php esc_html_e( 'Browse & filter all open tenders', 'tenderdirect' ); ?></h2>

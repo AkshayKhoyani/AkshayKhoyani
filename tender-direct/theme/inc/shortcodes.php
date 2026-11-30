@@ -8,7 +8,7 @@
 
 if ( ! defined( 'ABSPATH' ) ) { exit; }
 
-function td_hub_shortcode( $atts ) {
+function td_hub_query( $atts ) {
 	$a = shortcode_atts( array( 'state' => '', 'org' => '', 'category' => '', 'status' => '', 'min_value' => '', 'new_days' => '', 'limit' => 24 ), $atts );
 	$today = td_today_ist();
 	$meta  = array( array( 'key' => '_td_submission_deadline', 'value' => $today, 'compare' => '>=', 'type' => 'DATE' ) );
@@ -42,7 +42,11 @@ function td_hub_shortcode( $atts ) {
 	if ( $tax ) {
 		$args['tax_query'] = $tax;
 	}
-	$q = td_tender_query( $args );
+	return td_tender_query( $args );
+}
+
+function td_hub_shortcode( $atts ) {
+	$q = td_hub_query( (array) $atts );
 	ob_start();
 	if ( $q->have_posts() ) {
 		echo '<div class="td-grid td-hub-grid">';
