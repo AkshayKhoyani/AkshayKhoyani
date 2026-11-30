@@ -25,6 +25,10 @@ THEME = {"Banking & Finance": "gold", "IT & Tech": "sky", "E-commerce & Startups
 TIERS = (500, 300, 200, 150, 100, 75, 50, 40, 30, 25, 20, 15, 10, 5, 1)
 
 
+def _short(t, n=24):
+    return t if len(t) <= n else t[:n].rsplit(" ", 1)[0]
+
+
 def tier(n):
     return next((t for t in TIERS if n >= t), 0)
 
@@ -38,7 +42,7 @@ def render(c, n, cities, out):
         company_logo = "file://" + p
     t = tier(n)
     data = {
-        "tag": "PRIVATE JOB · " + (c.get("sub") or ind).upper()[:26],
+        "tag": "PRIVATE JOB · " + _short((c.get("sub") or ind).split("(")[0].split("/")[0].strip()).upper(),
         "org": c["name"],
         "company_logo": company_logo, "dark": dark,
         "headline": f"{c['name']} <em>Careers {__import__('datetime').date.today().year}</em>",
