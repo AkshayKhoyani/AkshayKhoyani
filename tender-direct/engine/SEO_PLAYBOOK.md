@@ -7,7 +7,7 @@ Every tender page the engine publishes must follow this playbook. `spec.py` enfo
 1. **Official sources only.** Every fact on a page must come from the issuing organisation's own notice, tender document (NIT/RFP/EOI/bid PDF) or official portal page. You must have read that source in this run.
 2. **Never guess.** If a figure (value, EMD, fee, date, turnover, experience) is not stated, write `see official tender document`. In the spec, money fields not stated are `null`. Use `0` only when the document says *Nil / Not required / Exempted*.
 3. **No aggregators.** TenderTiger, Tender247, TendersInfo, BidDetail, TendersOnTime, BidAssist, TenderDetail and similar sites are protected compilations. You may use them only to *discover* that a tender exists. Never copy from them, never link them and never cite them. `spec.py` rejects their links.
-4. **No captcha bypass, no logins.** Read only what is publicly reachable. Skip a tender if its details sit behind a captcha or login and no open official copy exists.
+4. **No captcha bypass, no logins.** Read only what is publicly reachable. Use the relay only for GeM and CPPP public pages. Skip a tender if its details sit behind a captcha or login and no open official copy exists.
 5. **Minimum to publish.** All of these must come from the official source; otherwise skip the tender, and add it to PENDING if it looks important:
    - organisation name
    - what the tender is for

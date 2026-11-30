@@ -4,6 +4,21 @@ Reachability was tested from the cloud run environment on 30 Nov 2026. "Blocked"
 
 Fetch with `curl -sL -A "Mozilla/5.0 Chrome/130"`. Use Playwright (`require('playwright')`) only for pages built by JavaScript. Use `pdftotext -layout file.pdf -` to read PDFs, and check that a PDF starts with `%PDF` before linking it as a document.
 
+## GeM and CPPP via the relay (owner-approved, 30 Nov 2026)
+
+GeM and CPPP block this cloud, so they are read through `relay.py`, which goes through an India-hosted, admin-only relay on tenderdirect.in. Only public pages are read; there is no captcha and no login.
+
+- **GeM ongoing bids:** `relay.gem_bids(page=N, search="road", sort="Bid-Start-Date-Latest")` returns 10 bids per page.
+  - Fields: `b_id`, `b_bid_number`, `bd_category_name`, `ba_official_details_minName` (ministry/state), `ba_official_details_deptName`, `final_end_date_sort`, `b_total_quantity`.
+  - `GEM/…/R/…` numbers are reverse auctions. Skip them and use `GEM/…/B/…` bids.
+  - Use searches like `construction`, `repair`, `supply` and a state or city name to find a good mix.
+- **GeM bid document:** `relay.fetch("https://bidplus.gem.gov.in/showbidDocument/<b_id>")` returns the official PDF, which starts with `%PDF`. Read it with pdftotext.
+  - Link exactly that URL as `Official Tender Document (GeM Bid PDF)`, plus `https://gem.gov.in/` as the portal.
+  - The bid PDF has: bid end date/time, opening date, ministry/department/organisation, item category, quantity, turnover, experience, EMD (often "No"), ePBG, MSE relaxation, consignee location (state/city), and buyer ATC.
+  - GeM bid PDFs rarely state an estimated value, so leave it null unless it is stated.
+- **CPPP:** `relay.fetch("https://eprocure.gov.in/cppp/...")`. The listing paths still need to be worked out. Tender detail pages are captcha-protected, so skip those.
+- **Limits:** the relay allows 300 requests per hour. Be economical: about 10 listing calls plus about 20 PDFs per run.
+
 ## Reachable – use these
 
 | Source | org_type | URL | How to read |
@@ -37,8 +52,7 @@ Record what works.
 
 ## Blocked from the run environment (skip)
 
-- GeM bidplus
-- CPPP (eprocure.gov.in)
+- GeM bidplus and CPPP: use the relay above instead
 - Most state NIC e-procurement portals: Maharashtra, UP, Rajasthan, Gujarat nProcure, Tamil Nadu, West Bengal, Punjab, Haryana, Kerala, Odisha, Bihar, Delhi, Karnataka, AP
 - defproc
 - ONGC, BPCL, BSNL, DMRC, DRDO, LIC, NABARD, Union Bank
