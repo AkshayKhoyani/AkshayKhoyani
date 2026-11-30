@@ -69,14 +69,14 @@ export function realism(fj, o = {}) {
   scene.children.forEach(l => { if (l.isDirectionalLight) sun = l; if (l.isHemisphereLight && o.hemiI != null) l.intensity = o.hemiI; });
   if (sun) {
     if (o.sunColor) sun.color.set(o.sunColor); if (o.sunI != null) sun.intensity = o.sunI;
-    sun.castShadow = true; sun.shadow.mapSize.set(2048, 2048); sun.shadow.bias = -0.0004; sun.shadow.normalBias = 0.6;
+    sun.castShadow = true; sun.shadow.mapSize.set(1024, 1024); sun.shadow.bias = -0.0004; sun.shadow.normalBias = 0.6;
     const sc = sun.shadow.camera; sc.left = -110; sc.right = 110; sc.top = 110; sc.bottom = -110; sc.near = 1; sc.far = 900;
     scene.add(sun.target);
     const fwd = new THREE.Vector3();
     fj.updaters.push(() => { camera.getWorldDirection(fwd); const tgt = camera.position.clone().addScaledVector(fwd, 90); tgt.y = 0; sun.target.position.copy(tgt); sun.position.copy(tgt).addScaledVector(sunDir, 400); });
   }
   const comp = new EffectComposer(R); comp.setSize(FJ.W, FJ.H); comp.addPass(new RenderPass(scene, camera));
-  const b = o.bloom || (o.sky ? [0.1, 0.35, 0.98] : [0.28, 0.5, 0.88]); if (b[0] > 0) comp.addPass(new UnrealBloomPass(new THREE.Vector2(FJ.W / 2, FJ.H / 2), ...b));
+  const b = o.bloom || (o.sky ? [0.1, 0.35, 0.98] : [0.28, 0.5, 0.88]); if (b[0] > 0) comp.addPass(new UnrealBloomPass(new THREE.Vector2(FJ.W / 4, FJ.H / 4), ...b));
   comp.addPass(new OutputPass()); fj.composer = comp;
 }
 // call once the world is built: everything casts/receives shadows, text & glow stay un-tonemapped
