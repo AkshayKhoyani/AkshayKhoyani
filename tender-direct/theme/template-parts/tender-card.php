@@ -36,7 +36,7 @@ $state    = td_meta( 'location_state' );
 		<div><span class="k"><?php esc_html_e( 'EMD', 'tenderdirect' ); ?></span><span class="v"><?php $v = td_meta( 'emd_value' ); echo '' === $v ? $na : ( '0' === $v ? esc_html__( 'Nil', 'tenderdirect' ) : wp_kses_post( td_format_inr( $v ) ) ); // phpcs:ignore ?></span></div>
 		<div><span class="k"><?php esc_html_e( 'Location', 'tenderdirect' ); ?></span><span class="v"><?php echo esc_html( trim( $city . ( $city && $state ? ', ' : '' ) . $state ) ?: '—' ); ?></span></div>
 		<div><span class="k"><?php esc_html_e( 'Deadline', 'tenderdirect' ); ?></span><span class="v"><?php echo esc_html( $deadline ? date_i18n( 'd M Y', strtotime( $deadline ) ) : '—' ); ?></span></div>
-		<div><span class="k"><?php esc_html_e( 'Tender ID', 'tenderdirect' ); ?></span><span class="v td-mono"><?php echo esc_html( td_meta( 'tender_id' ) ?: td_meta( 'reference_no' ) ?: '—' ); ?></span></div>
+		<div><span class="k"><?php esc_html_e( 'Tender ID', 'tenderdirect' ); ?></span><span class="v td-mono notranslate" translate="no"><?php echo esc_html( td_meta( 'tender_id' ) ?: td_meta( 'reference_no' ) ?: '—' ); ?></span></div>
 	</div>
 
 	<div class="td-card-foot">

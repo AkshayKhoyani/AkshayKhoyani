@@ -7,7 +7,7 @@
 
 if ( ! defined( 'ABSPATH' ) ) { exit; }
 
-define( 'TD_VERSION', '4.1.2' );
+define( 'TD_VERSION', '4.2.0' );
 define( 'TD_DIR', get_template_directory() );
 define( 'TD_URI', get_template_directory_uri() );
 
@@ -86,3 +86,4 @@ require_once TD_DIR . '/inc/query.php';
 require_once TD_DIR . '/inc/importer.php';
 require_once TD_DIR . '/inc/seo.php';
 require_once TD_DIR . '/inc/shortcodes.php';
+require_once TD_DIR . '/inc/i18n.php';

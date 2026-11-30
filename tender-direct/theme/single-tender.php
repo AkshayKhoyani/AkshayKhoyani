@@ -43,8 +43,19 @@ while ( have_posts() ) :
 			<h1><?php the_title(); ?></h1>
 			<div class="td-single-org">
 				<strong><?php echo esc_html( td_meta( 'org_name', $id ) ); ?></strong>
-				<?php if ( $tid ) : ?><span>&bull; <?php esc_html_e( 'Tender ID:', 'tenderdirect' ); ?> <span class="td-mono"><?php echo esc_html( $tid ); ?></span></span><?php endif; ?>
+				<?php if ( $tid ) : ?><span>&bull; <?php esc_html_e( 'Tender ID:', 'tenderdirect' ); ?> <span class="td-mono notranslate" translate="no"><?php echo esc_html( $tid ); ?></span></span><?php endif; ?>
 				<span>&bull; <?php echo esc_html( sprintf( __( 'Updated %s', 'tenderdirect' ), get_the_modified_date( 'j M Y' ) ) ); ?></span>
+			</div>
+			<div class="td-readin no-print">
+				<?php
+				$langs = td_languages();
+				$sl    = td_state_language( $state );
+				$opts  = array_unique( array_filter( array( $sl, 'hi', 'en' ) ) );
+				foreach ( $opts as $code ) :
+					if ( ! isset( $langs[ $code ] ) ) { continue; } ?>
+					<button type="button" class="td-readbtn<?php echo $code === $sl && 'hi' !== $code ? ' is-state' : ''; ?>" data-td-lang="<?php echo esc_attr( $code ); ?>"><?php echo esc_html( $langs[ $code ]['read'] ); ?></button>
+				<?php endforeach; ?>
+				<span class="td-readmore"><?php esc_html_e( 'More languages: use 🌐 at the top', 'tenderdirect' ); ?></span>
 			</div>
 		</div>
 

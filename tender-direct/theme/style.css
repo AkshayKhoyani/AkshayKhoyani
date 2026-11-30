@@ -351,7 +351,6 @@ html.dark .tdp-award{background:#06291f;color:#a7f3d0}
 .td-orgchip[data-org="Education / Research"] .ico,.td-tile[data-org="Education / Research"] .ico{background:rgba(147,51,234,.12);color:#9333ea}
 @media(max-width:820px){
   .td-hsearch{display:none}
-  #td-theme-toggle{margin-left:auto}
   .td-tiles{grid-template-columns:repeat(2,minmax(0,1fr))}
   .td-tile{padding:12px}
   .td-tile small{display:none}
@@ -369,3 +368,15 @@ html.dark .tdp-award{background:#06291f;color:#a7f3d0}
 .td-footer-inner{padding:40px 20px 24px}
 .td-footer-bar{padding-left:20px;padding-right:20px}
 @media(max-width:820px){.td-page h1{font-size:1.6rem}.td-page .entry-content{padding:16px}}
+
+/* language picker + Google Translate cleanup */
+.td-lang{display:flex;align-items:center;gap:4px;border:1px solid var(--td-border);border-radius:10px;padding:0 8px;height:40px;background:var(--td-surface);color:var(--td-text-2)}
+.td-lang select{border:0;background:transparent;font:inherit;font-weight:700;color:var(--td-text);max-width:110px;outline:none}
+.td-readin{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:12px}
+.td-readbtn{border:1px solid var(--td-border);background:var(--td-surface-2);color:var(--td-text);border-radius:999px;padding:6px 14px;font:inherit;font-weight:700;font-size:.88rem;cursor:pointer}
+.td-readbtn.is-state{background:var(--td-brand);border-color:var(--td-brand);color:#fff}
+.td-readmore{font-size:.8rem;color:var(--td-muted)}
+.goog-te-banner-frame,.skiptranslate iframe,#goog-gt-tt,.goog-te-balloon-frame{display:none!important}
+body{top:0!important}
+.goog-text-highlight{background:none!important;box-shadow:none!important}
+@media(max-width:820px){.td-lang{margin-left:auto;padding:0 6px}.td-lang select{max-width:84px}}

@@ -103,6 +103,17 @@ def upload_order(paths):
     return sorted(paths, key=rank)
 
 
+def purge_cache():
+    """Purge LiteSpeed page cache via the admin-only tdops route (auth injected by the network proxy)."""
+    r = urllib.request.Request("https://tenderdirect.in/wp-json/tdops/v1/purge", method="POST", data=b"",
+                               headers={"User-Agent": "TD-Engine/1.0"})
+    try:
+        urllib.request.urlopen(r, timeout=60)
+        print("cache purged")
+    except urllib.error.HTTPError as e:
+        print("cache purge failed:", e.code)
+
+
 def push(locals_):
     locals_ = upload_order(locals_)
     abs_ = [os.path.join(HERE, p) for p in locals_]
@@ -111,6 +122,8 @@ def push(locals_):
     for p, a in zip(locals_, abs_):
         upload(a, remote_for(p))
         print("uploaded", p, "->", remote_for(p))
+    if locals_:
+        purge_cache()
 
 
 def changed_theme_files():

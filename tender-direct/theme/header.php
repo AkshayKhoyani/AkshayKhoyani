@@ -34,6 +34,8 @@ $td_last    = td_last_update_ts();
 			<input type="search" name="q" placeholder="<?php esc_attr_e( 'Search tenders: org, work, Tender ID…', 'tenderdirect' ); ?>" aria-label="<?php esc_attr_e( 'Search tenders', 'tenderdirect' ); ?>">
 		</form>
 
+		<?php td_language_picker(); ?>
+
 		<button class="td-iconbtn" id="td-theme-toggle" aria-label="<?php esc_attr_e( 'Toggle dark mode', 'tenderdirect' ); ?>">
 			<span class="td-sun"><?php echo td_icon( 'sun' ); // phpcs:ignore ?></span>
 			<span class="td-moon" style="display:none"><?php echo td_icon( 'moon' ); // phpcs:ignore ?></span>

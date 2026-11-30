@@ -21,3 +21,12 @@ def test_upload_order_puts_functions_php_last():
     out = deploy.upload_order(files)
     assert out[-1] == "theme/functions.php"
     assert out.index("theme/inc/new.php") < out.index("theme/header.php")
+
+
+def test_push_purges_cache_after_upload(monkeypatch):
+    calls = []
+    monkeypatch.setattr(deploy, "lint", lambda p: True)
+    monkeypatch.setattr(deploy, "upload", lambda a, r: calls.append(("up", r)))
+    monkeypatch.setattr(deploy, "purge_cache", lambda: calls.append(("purge",)))
+    deploy.push(["theme/style.css"])
+    assert calls[-1] == ("purge",) and calls[0][0] == "up"

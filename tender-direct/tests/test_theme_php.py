@@ -76,3 +76,26 @@ def test_countdown_uses_deadline_time():
     assert out == "Closed"
     out = php(f"$c = td_countdown_at('2026-12-11', '', {now('2026-12-01T04:30:00')}); echo $c['text'];")
     assert out == "10d left"
+
+
+def i18n(code):
+    src = (f"require '{HERE}/php/stubs.php'; require '{THEME}/inc/i18n.php'; " + code)
+    r = subprocess.run(["php", "-r", src], capture_output=True, text=True)
+    assert r.returncode == 0, r.stderr + r.stdout
+    return r.stdout.strip()
+
+
+def test_state_language_mapping():
+    assert i18n("echo td_state_language('Gujarat');") == "gu"
+    assert i18n("echo td_state_language('Tamil Nadu');") == "ta"
+    assert i18n("echo td_state_language('Telangana');") == "te"
+    assert i18n("echo td_state_language('West Bengal');") == "bn"
+    assert i18n("echo td_state_language('Uttar Pradesh');") == "hi"
+    assert i18n("echo td_state_language('Assam');") == "as"
+    assert i18n("echo td_state_language('Nowhere');") == ""
+
+
+def test_languages_have_native_labels():
+    out = i18n("$l = td_languages(); echo count($l) . '|' . $l['gu']['native'] . '|' . $l['en']['native'];")
+    n, gu, en = out.split("|")
+    assert int(n) >= 13 and gu == "ગુજરાતી" and en == "English"

@@ -12,3 +12,17 @@ add_action( 'init', function () {
 		exit( 'XML-RPC is disabled.' );
 	}
 }, 0 );
+
+/** Admin-only cache purge used by deploy.py after theme/plugin uploads. */
+add_action( 'rest_api_init', function () {
+	register_rest_route( 'tdops/v1', '/purge', array(
+		'methods'             => 'POST',
+		'callback'            => function () {
+			do_action( 'litespeed_purge_all' );
+			return array( 'purged' => true );
+		},
+		'permission_callback' => function () {
+			return current_user_can( 'manage_options' );
+		},
+	) );
+} );
