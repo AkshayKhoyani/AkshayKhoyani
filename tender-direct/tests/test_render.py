@@ -72,3 +72,21 @@ def test_find_existing_by_tender_id(monkeypatch):
 def test_find_existing_none(monkeypatch):
     monkeypatch.setattr(td, "req", lambda *a, **k: [])
     assert td.find_existing("X") is None
+
+
+def test_term_ids_matches_html_escaped_names(monkeypatch):
+    calls = []
+
+    def fake_req(method, path, data=None, **k):
+        calls.append(path)
+        return [{"id": 3, "name": "IT &amp; Software"}, {"id": 4, "name": "Railways"}]
+    monkeypatch.setattr(td, "req", fake_req)
+    assert td.term_ids("tender_category", "IT & Software") == [3]
+    assert "search=" not in calls[0]
+
+
+def test_needs_image_only_for_new_or_forced():
+    assert td.needs_image(target=None, no_image=False, new_image=False) is True
+    assert td.needs_image(target=45, no_image=False, new_image=False) is False
+    assert td.needs_image(target=45, no_image=False, new_image=True) is True
+    assert td.needs_image(target=None, no_image=True, new_image=False) is False

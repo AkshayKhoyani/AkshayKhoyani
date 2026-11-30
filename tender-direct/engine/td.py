@@ -4,7 +4,7 @@ Auth: the network proxy injects the WordPress Application Password for tenderdir
 Authorization header and never print credentials.
 
 Usage:
-  python3 td.py specs/<slug>.json [--status draft|publish] [--update <id>] [--no-image]
+  python3 td.py specs/<slug>.json [--status draft|publish] [--update <id>] [--no-image] [--new-image]
 An existing tender with the same Tender ID is always updated in place (never duplicated).
 """
 import argparse
@@ -223,7 +223,7 @@ def find_existing(tender_id):
 
 
 def term_ids(tax, name):
-    found = req("GET", f"/wp/v2/{tax}?" + urllib.parse.urlencode({"search": name, "per_page": 50, "_fields": "id,name"}))
+    found = req("GET", f"/wp/v2/{tax}?" + urllib.parse.urlencode({"per_page": 100, "_fields": "id,name"}))
     for t in found:
         if html.unescape(t["name"]) == name:
             return [t["id"]]
@@ -243,12 +243,20 @@ def upload_image(path, title):
     sys.exit("image upload failed")
 
 
+def needs_image(target, no_image, new_image):
+    """New tenders get a featured image; updates keep the existing one unless --new-image."""
+    if no_image:
+        return False
+    return target is None or new_image
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("spec")
     ap.add_argument("--status", default="draft", choices=["draft", "publish"])
     ap.add_argument("--update", type=int)
     ap.add_argument("--no-image", action="store_true")
+    ap.add_argument("--new-image", action="store_true", help="re-render the featured image on update")
     a = ap.parse_args()
     s = specmod.load(a.spec)
     out_dir = os.path.join(HERE, "out")
@@ -257,7 +265,7 @@ def main():
     content = render(s)
     open(os.path.join(out_dir, s["slug"] + ".html"), "w").write(content)
     media_id = None
-    if not a.no_image:
+    if needs_image(target, a.no_image, a.new_image):
         import featured
         img = os.path.join(out_dir, s["slug"] + ".jpg")
         featured.featured_image(s, img)
