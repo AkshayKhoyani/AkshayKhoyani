@@ -36,6 +36,8 @@ $td_last    = td_last_update_ts();
 
 		<?php td_language_picker(); ?>
 
+		<a class="td-iconbtn td-bell" href="<?php echo esc_url( home_url( '/tender-alerts/' ) ); ?>" aria-label="<?php esc_attr_e( 'Free tender alerts', 'tenderdirect' ); ?>" title="<?php esc_attr_e( 'Free tender alerts', 'tenderdirect' ); ?>"><?php echo td_icon( 'bell' ); // phpcs:ignore ?></a>
+
 		<button class="td-iconbtn" id="td-theme-toggle" aria-label="<?php esc_attr_e( 'Toggle dark mode', 'tenderdirect' ); ?>">
 			<span class="td-sun"><?php echo td_icon( 'sun' ); // phpcs:ignore ?></span>
 			<span class="td-moon" style="display:none"><?php echo td_icon( 'moon' ); // phpcs:ignore ?></span>

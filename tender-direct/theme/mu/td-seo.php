@@ -39,5 +39,6 @@ add_filter( 'option_rank-math-options-sitemap', function ( $o ) {
 	$o['tax_org_type_sitemap']        = 'on';
 	$o['tax_tender_category_sitemap'] = 'on';
 	$o['pt_tender_sitemap']           = 'on';
+	$o['pt_tender_result_sitemap']    = 'on';
 	return $o;
 } );

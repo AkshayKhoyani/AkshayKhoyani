@@ -26,6 +26,12 @@ Ten scheduled tasks run **every hour** (owner target: about 5 new tenders a minu
   - **B1–B5:** state and local tenders for G1–G5 respectively
   - **C** and **D:** all states
   - A tender outside your states belongs to another slice, so skip it.
+- **Sector quotas (owner request, 30 Nov 2026): Defence, Railways and Food were missing.** In every run, at least **a third of your new pages** must be in these three categories (`Defence & Security`, `Railways`, `Food & Agriculture`), split between them, as long as your slice has open ones:
+  - **A slices:** search GeM with `ba_official_details_minName` = Ministry of Defence, Ministry of Railways, Department of Food and Public Distribution, Ministry of Agriculture and Farmers Welfare, Ministry of Food Processing Industries, and with search terms such as `ration`, `rice`, `atta`, `pulses`, `milk`, `track`, `coach`, `RDSO`, `military`.
+  - **B slices:** state police, state civil supplies and warehousing corporations, mandi boards, agriculture / horticulture / dairy departments, ICDS and mid-day-meal food supply, and state metro rail.
+  - **C slice:** defence PSUs (BEL, HAL, BEML, BDL, Mazagon Dock, GRSE, GSL, AWEIL, MIDHANI), DRDO labs, MES, CAPFs (BSF, CRPF, ITBP, CISF, SSB, Assam Rifles), Indian Railways zones and divisions (IREPS public listings), RVNL, IRCON, RITES, CONCOR, DFCCIL and the metro rail corporations.
+  - **D slice:** FCI, NAFED, NCCF, the state milk federations (Amul/GCMMF, Mahananda, Aavin, Nandini/KMF, Verka, Sudha and others), sugar mills and food companies.
+  - Use the category `Food & Agriculture` for food grains, rations, provisions, dairy, seeds, fertiliser supply, agri equipment and food processing.
 - **GeM bids belong to slice A.** Slices B–D skip any tender whose ID is a GeM bid number (`GEM/…`), even when the issuer's own site lists it. The A slices (A1–A3) cover them from the bid PDF.
 - **Rotate states:** in slices A, B and C, rotate through all 36 states and UTs so each one gets tenders within the first few days. Track this in `runs/<slice>-coverage.json` (state → last run date).
 - **Target:** once the site has **1500 published tenders** (`X-WP-Total` header of `GET /wp/v2/tender?per_page=1`), switch to maintenance: about 10 changes per run, focused on updates, corrigenda, awards and new tenders in thin states. Say "TARGET REACHED" in the report.

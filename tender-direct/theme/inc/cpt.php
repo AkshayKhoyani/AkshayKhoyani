@@ -109,7 +109,7 @@ add_action( 'init', function () {
  * v4 seeding: rename/insert the 10 org types (keeping existing slugs), add new categories.
  */
 function td_seed_terms_v4() {
-	if ( get_option( 'td_seeded_v4' ) ) {
+	if ( get_option( 'td_seeded_v5' ) ) {
 		return;
 	}
 	foreach ( td_org_types() as $name => $cfg ) {
@@ -132,7 +132,7 @@ function td_seed_terms_v4() {
 		}
 	}
 	flush_rewrite_rules();
-	update_option( 'td_seeded_v4', 1 );
+	update_option( 'td_seeded_v5', 1 );
 }
 add_action( 'init', 'td_seed_terms_v4', 100 );
 

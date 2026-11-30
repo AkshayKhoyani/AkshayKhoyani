@@ -178,6 +178,21 @@ function td_hhead( $kicker, $title, $sub, $url = '', $label = '' ) {
 		<?php echo td_tool_cards( array( 'manpower-rate-calculator', 'emd-calculator', 'road-work-cost-calculator', 'space-licence-fee-calculator', 'l1-margin-check', 'tender-eligibility-checker' ) ); // phpcs:ignore ?>
 	</section>
 
+	<section class="hx-sec hx-duo">
+		<a class="hx-duo-card hx-duo-alert" href="<?php echo esc_url( home_url( '/tender-alerts/' ) ); ?>">
+			<span class="hx-duo-ico"><?php echo td_icon( 'bell', 26 ); // phpcs:ignore ?></span>
+			<b><?php esc_html_e( 'Free tender alerts', 'tenderdirect' ); ?></b>
+			<p><?php esc_html_e( 'Pick keywords, states and categories. Get new matching tenders by email (daily or hourly) or as a browser notification — with closing-soon reminders.', 'tenderdirect' ); ?></p>
+			<span class="hx-duo-go"><?php esc_html_e( 'Set up alerts', 'tenderdirect' ); ?> &rarr;</span>
+		</a>
+		<a class="hx-duo-card hx-duo-res" href="<?php echo esc_url( get_post_type_archive_link( 'tender_result' ) ); ?>">
+			<span class="hx-duo-ico"><?php echo td_icon( 'award', 26 ); // phpcs:ignore ?></span>
+			<b><?php esc_html_e( 'Tender results database', 'tenderdirect' ); ?></b>
+			<p><?php $rs = function_exists( 'td_res_stats' ) ? td_res_stats() : array( 'count' => 0 ); echo esc_html( sprintf( __( 'Who won and at what price: %s GeM results with the L1 seller, every bidder and their technical status. Search by seller or item.', 'tenderdirect' ), number_format_i18n( $rs['count'] ) ) ); ?></p>
+			<span class="hx-duo-go"><?php esc_html_e( 'Search results', 'tenderdirect' ); ?> &rarr;</span>
+		</a>
+	</section>
+
 	<section class="hx-sec hx-how">
 		<?php td_hhead( __( 'Simple & free', 'tenderdirect' ), __( 'How Tender Direct works', 'tenderdirect' ), '' ); ?>
 		<div class="hx-steps">

@@ -172,6 +172,11 @@ function td_seo_head() {
 	$graph = td_site_graph();
 	if ( is_singular( 'tender' ) ) {
 		$graph = array_merge( $graph, td_tender_graph( get_the_ID() ) );
+	} elseif ( is_singular( 'tender_result' ) && function_exists( 'td_res_graph' ) ) {
+		$graph = array_merge( $graph, td_res_graph( get_the_ID() ) );
+	} elseif ( is_post_type_archive( 'tender_result' ) ) {
+		global $wp_query;
+		$graph = array_merge( $graph, td_collection_graph( 'Tender Results', get_post_type_archive_link( 'tender_result' ), td_query_items( $wp_query ) ) );
 	} elseif ( is_front_page() ) {
 		$q     = td_tender_query( array( 'posts_per_page' => 20, 'orderby' => 'date', 'order' => 'DESC' ) );
 		$graph = array_merge( $graph, td_collection_graph( 'Latest tenders in India', home_url( '/' ), td_query_items( $q ) ) );

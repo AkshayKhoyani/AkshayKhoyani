@@ -96,6 +96,20 @@ while ( have_posts() ) :
 
 		<div class="td-wrap tp-layout">
 			<div class="tp-main">
+				<?php
+				$award  = td_meta( 'award_info', $id );
+				$res_id = (int) td_meta( 'result_id', $id );
+				if ( ! $res_id && function_exists( 'td_res_for_bid_number' ) ) {
+					$res_id = td_res_for_bid_number( td_meta( 'tender_id', $id ) );
+				}
+				if ( $award || $res_id ) : ?>
+				<div class="tp-award">
+					<span class="tp-award-ico"><?php echo td_icon( 'award', 22 ); // phpcs:ignore ?></span>
+					<div><b><?php esc_html_e( 'Tender result', 'tenderdirect' ); ?></b>
+						<p><?php echo esc_html( $award ?: __( 'The result of this tender is available.', 'tenderdirect' ) ); ?></p></div>
+					<?php if ( $res_id ) : ?><a class="tp-btn tp-btn-main" href="<?php echo esc_url( get_permalink( $res_id ) ); ?>"><?php esc_html_e( 'See all bidders & prices', 'tenderdirect' ); ?></a><?php endif; ?>
+				</div>
+				<?php endif; ?>
 				<div class="tp-content td-content">
 					<?php the_content(); ?>
 				</div>

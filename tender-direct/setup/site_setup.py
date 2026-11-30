@@ -27,6 +27,7 @@ PAGES = [
     ("privacy-policy", "Privacy Policy", "publish"),
     ("disclaimer", "Disclaimer", "publish"),
     ("terms-and-conditions", "Terms and Conditions", "publish"),
+    ("tender-alerts", "Free Tender Alerts", "publish"),
 ]
 
 
@@ -127,7 +128,8 @@ def main():
                ("PSU", home + "/org/psu/"), ("Bank", home + "/org/bank/"), ("Municipal", home + "/org/municipal/"),
                ("Panchayat / Rural", home + "/org/panchayat-rural/"), ("Pvt Ltd", home + "/org/pvt-ltd/"),
                ("MNC", home + "/org/mnc/"), ("Closing Soon", home + "/closing-soon-tenders/"),
-               ("New Today", home + "/new-tenders-today/"), ("Free Tools", home + "/tools/")]
+               ("New Today", home + "/new-tenders-today/"), ("Results", home + "/tender-results/"),
+               ("Free Alerts", home + "/tender-alerts/"), ("Free Tools", home + "/tools/")]
     footer = [("About", home + "/about/"), ("Privacy Policy", home + "/privacy-policy/"),
               ("Disclaimer", home + "/disclaimer/"), ("Terms", home + "/terms-and-conditions/")]
     n1, pid = setup_menu("Primary", "primary", primary)

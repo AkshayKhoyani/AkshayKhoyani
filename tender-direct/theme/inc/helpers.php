@@ -31,7 +31,7 @@ function td_categories() {
 	return array(
 		'IT & Software', 'Construction & Infra', 'Roads & Bridges', 'Water & Sanitation', 'Electrical',
 		'Energy & Renewable', 'Healthcare & Medical', 'Railways', 'Defence & Security', 'Supply Chain & Freight',
-		'Vehicles & Transport', 'Facility Management', 'Printing & Stationery', 'Education & Skill', 'Consulting & Services',
+		'Vehicles & Transport', 'Facility Management', 'Printing & Stationery', 'Education & Skill', 'Consulting & Services', 'Food & Agriculture',
 	);
 }
 
@@ -157,6 +157,9 @@ function td_icon( $name, $size = 18 ) {
 		'menu'      => '<path d="M3 12h18M3 6h18M3 18h18"/>',
 		'print'     => '<path d="M6 9V2h12v7M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2M6 14h12v8H6z"/>',
 		'download'  => '<path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/>',
+		'award'     => '<circle cx="12" cy="8" r="6"/><path d="M15.5 13.5 17 22l-5-3-5 3 1.5-8.5"/>',
+		'calculator'=> '<rect x="4" y="2" width="16" height="20" rx="2"/><path d="M8 6h8M8 11h.01M12 11h.01M16 11h.01M8 15h.01M12 15h.01M16 15h.01M8 19h8"/>',
+		'bell'      => '<path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9M10.3 21a1.94 1.94 0 0 0 3.4 0"/>',
 		'inbox'     => '<path d="M22 12h-6l-2 3h-4l-2-3H2"/><path d="M5.4 5.5 2 12v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-6l-3.4-6.5A2 2 0 0 0 16.8 4H7.2a2 2 0 0 0-1.8 1.5z"/>',
 	);
 	$path = isset( $p[ $name ] ) ? $p[ $name ] : '';

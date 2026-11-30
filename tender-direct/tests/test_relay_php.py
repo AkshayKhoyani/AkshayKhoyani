@@ -67,3 +67,11 @@ def test_gem_bids_listing_has_size_cap():
     src = open(MU).read()
     i = src.index("function td_relay_gem_bids")
     assert "CURLOPT_PROGRESSFUNCTION" in src[i:i + 2500]
+
+
+def test_gem_payload_awarded_status():
+    import json
+    d = json.loads(php("echo td_relay_gem_payload(2, '', 'Bid-End-Date-Latest', 'awarded');"))
+    assert d["filter"]["bidStatusType"] == "bidrastatus" and d["filter"]["byStatus"] == "bid_awarded"
+    d = json.loads(php("echo td_relay_gem_payload(2, '', 'x', 'weird');"))
+    assert d["filter"]["bidStatusType"] == "ongoing_bids" and "byStatus" not in d["filter"]
