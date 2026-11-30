@@ -88,3 +88,4 @@ require_once TD_DIR . '/inc/seo.php';
 require_once TD_DIR . '/inc/shortcodes.php';
 require_once TD_DIR . '/inc/i18n.php';
 require_once TD_DIR . '/inc/home.php';
+require_once TD_DIR . '/inc/tools.php';

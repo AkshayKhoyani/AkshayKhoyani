@@ -1,0 +1,41 @@
+/* Tender Direct tools UI */
+.tt-wrap{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:22px;align-items:start}
+.tt-form fieldset{border:1px solid var(--td-border);border-radius:16px;padding:16px 18px 6px;margin:0 0 14px;background:var(--td-surface)}
+.tt-form legend{font-weight:900;font-size:.8rem;text-transform:uppercase;letter-spacing:.07em;color:#ff7a00;padding:0 6px}
+.tt-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 14px}
+.tt-f{display:flex;flex-direction:column;gap:5px;font-weight:700;font-size:.88rem;color:var(--td-text);margin-bottom:10px;min-width:0}
+.tt-in{display:flex;align-items:center;border:1px solid var(--td-border);border-radius:10px;background:var(--td-surface);overflow:hidden}
+.tt-in:focus-within,.tt-f select:focus{border-color:#ff7a00;box-shadow:0 0 0 3px rgba(255,122,0,.15)}
+.tt-in input{flex:1;min-width:0;border:0;padding:10px 12px;font:inherit;font-weight:600;color:var(--td-text);background:transparent;outline:none}
+.tt-unit{padding:0 10px;color:var(--td-muted);font-size:.82rem;font-weight:700;background:var(--td-surface-2);align-self:stretch;display:flex;align-items:center}
+.tt-f select{border:1px solid var(--td-border);border-radius:10px;padding:10px 12px;font:inherit;font-weight:600;background:var(--td-surface);color:var(--td-text);outline:none}
+.tt-help{font-weight:500;color:var(--td-muted);font-size:.76rem;line-height:1.35}
+.tt-check{flex-direction:row;align-items:center;flex-wrap:wrap}
+.tt-presets{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:14px;font-size:.85rem;color:var(--td-muted);font-weight:700}
+.tt-presets button,.tt-actions button,.tt-btn{border:1px solid var(--td-border);background:var(--td-surface);color:var(--td-text);border-radius:999px;padding:7px 13px;font:inherit;font-weight:700;font-size:.84rem;cursor:pointer}
+.tt-presets button:hover,.tt-actions button:hover{border-color:#ff7a00;color:#ff7a00}
+.tt-result{position:sticky;top:120px;background:var(--td-surface);border:1px solid var(--td-border);border-radius:20px;padding:18px;box-shadow:0 20px 40px -28px rgba(15,23,42,.4)}
+.tt-total{background:linear-gradient(160deg,#0b2259,#13306e);color:#fff;border-radius:16px;padding:16px 18px;margin-bottom:12px}
+.tt-total small{display:block;color:#9fb3e0;font-weight:700;font-size:.78rem;text-transform:uppercase;letter-spacing:.05em}
+.tt-total b{display:block;font-size:2rem;font-weight:900;letter-spacing:-.02em;color:#ffd166}
+.tt-total span{color:#c9d6f5;font-size:.86rem}
+.tt-warn{background:#fef2f2;border:1px solid #fecaca;color:#991b1b;border-radius:12px;padding:10px 12px;margin-bottom:8px;font-weight:700;font-size:.88rem}
+.tt-ok{background:#ecfdf5;border:1px solid #a7f3d0;color:#065f46;border-radius:12px;padding:10px 12px;margin-bottom:8px;font-weight:700;font-size:.88rem}
+html.dark .tt-warn{background:#3b0d0d;border-color:#7f1d1d;color:#fecaca}html.dark .tt-ok{background:#062b1f;border-color:#065f46;color:#a7f3d0}
+.tt-table{width:100%;border-collapse:collapse;font-size:.9rem}
+.tt-table td{padding:8px 4px;border-bottom:1px dashed var(--td-border)}
+.tt-table td:last-child{text-align:right;font-weight:800;font-variant-numeric:tabular-nums}
+.tt-table tr.strong td{font-weight:900;color:var(--td-text);border-bottom:1px solid var(--td-border-strong)}
+.tt-table tr.sub td{color:var(--td-muted);font-size:.84rem}
+.tt-note{font-size:.8rem;color:var(--td-muted);margin:8px 0 0}
+.tt-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.tt-disclaimer{font-size:.74rem;color:var(--td-muted);margin:12px 0 0}
+.tt-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:14px}
+.tt-card{display:flex;flex-direction:column;gap:8px;background:var(--td-surface);border:1px solid var(--td-border);border-radius:18px;padding:18px;color:var(--td-text);transition:.2s}
+.tt-card:hover{text-decoration:none;transform:translateY(-3px);border-color:#ff7a00;box-shadow:0 16px 32px -22px rgba(15,23,42,.4)}
+.tt-ico{width:44px;height:44px;border-radius:13px;display:grid;place-items:center;background:linear-gradient(135deg,#ff8a1f,#ff5e3a);color:#fff}
+.tt-card small{color:var(--td-muted);line-height:1.45}
+.tt-go{margin-top:auto;font-weight:800;color:#ff7a00}
+@media(max-width:900px){.tt-wrap{grid-template-columns:minmax(0,1fr)}.tt-result{position:static}}
+@media(max-width:560px){.tt-fields{grid-template-columns:minmax(0,1fr)}}
+@media print{.tt-form,.tt-actions,.td-header,.fx,.tp-mbar{display:none!important}.tt-wrap{grid-template-columns:1fr}}

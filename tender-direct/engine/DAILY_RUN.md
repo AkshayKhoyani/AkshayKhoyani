@@ -4,7 +4,7 @@ Goal: every run adds fresh, accurate tender pages from issuer sources and keeps 
 
 ## Build-up mode (owner decision, 30 Nov 2026)
 
-Four scheduled tasks run **every hour**, each on its own **slice**. The slice is named in the task prompt. Stay inside your slice so parallel runs do not publish the same tender.
+Ten scheduled tasks run **every hour** (owner target: about 5 new tenders a minute), each on its own **slice**. The slice is named in the task prompt. Stay inside your slice so parallel runs do not publish the same tender.
 
 | Slice | What | Main sources |
 |---|---|---|
@@ -13,13 +13,26 @@ Four scheduled tasks run **every hour**, each on its own **slice**. The slice is
 | **C – PSU, bank & institutions** | PSUs, banks / financial, education / research, hospitals (govt), tourism corporations, ports, airports, metro | Their own tender pages (Coal India, AAI, ISRO, IITs, AIIMS, SBI, PNB, RBI…), newspaper ads |
 | **D – Private & food** | Pvt Ltd, MNC, private hospitals and hotels, food / agri / dairy companies and co-ops, FCI and state civil supplies | Company tender / EOI / vendor pages (Tata Power via Playwright…), newspaper ads, the issuer's own social posts |
 
-- **GeM bids belong to slice A.** Slices B–D skip any tender whose ID is a GeM bid number (`GEM/…`), even when the issuer's own site lists it. Slice A covers it from the bid PDF.
+- **State groups** (use them wherever a slice names a group):
+  - **G1:** Gujarat, Rajasthan, Madhya Pradesh, Chhattisgarh, Goa, Dadra & Nagar Haveli and Daman & Diu
+  - **G2:** Maharashtra, Karnataka, Kerala, Tamil Nadu, Puducherry, Lakshadweep, Andaman & Nicobar
+  - **G3:** Andhra Pradesh, Telangana, Odisha, West Bengal, Jharkhand, Bihar
+  - **G4:** Uttar Pradesh, Uttarakhand, Delhi, Haryana, Punjab, Chandigarh, Himachal Pradesh, Jammu & Kashmir, Ladakh
+  - **G5:** Assam, Arunachal Pradesh, Manipur, Meghalaya, Mizoram, Nagaland, Sikkim, Tripura
+- **Slices and their states:**
+  - **A1:** GeM bids for G1 + G2
+  - **A2:** GeM bids for G3 + G4
+  - **A3:** GeM bids for G5, plus central ministries with no single state
+  - **B1–B5:** state and local tenders for G1–G5 respectively
+  - **C** and **D:** all states
+  - A tender outside your states belongs to another slice, so skip it.
+- **GeM bids belong to slice A.** Slices B–D skip any tender whose ID is a GeM bid number (`GEM/…`), even when the issuer's own site lists it. The A slices (A1–A3) cover them from the bid PDF.
 - **Rotate states:** in slices A, B and C, rotate through all 36 states and UTs so each one gets tenders within the first few days. Track this in `runs/<slice>-coverage.json` (state → last run date).
 - **Target:** once the site has **1500 published tenders** (`X-WP-Total` header of `GET /wp/v2/tender?per_page=1`), switch to maintenance: about 10 changes per run, focused on updates, corrigenda, awards and new tenders in thin states. Say "TARGET REACHED" in the report.
 - **Parallel safety:**
   - Before publishing each spec, `td.py` looks up the Tender ID. Never edit another slice's spec files.
   - Each slice writes follow-ups and coverage only to `runs/<slice>-pending.md` and `runs/<slice>-coverage.json`.
-  - Only slice A runs `hubs.py`, on its first run of each IST day and whenever a state got its first tender. Slices B–D just list such states in their report.
+  - Only slice A1 runs `hubs.py`, on its first run of each IST day and whenever a state got its first tender. Slices B–D just list such states in their report.
   - **Git:** commit only your slice's files and your new specs. Then run `git pull --no-rebase && git push`. If the merge conflicts in a file that is not yours, keep the remote version (`git checkout --theirs <file>`), commit and push.
 
 1. **Get the latest engine.**

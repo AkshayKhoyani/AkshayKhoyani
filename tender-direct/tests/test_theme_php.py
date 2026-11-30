@@ -172,3 +172,25 @@ def test_crore_total_format():
     assert php("echo td_crore_label(254300000);") == "₹25.4 Cr"
     assert php("echo td_crore_label(0);") == "₹0"
     assert php("echo td_crore_number(254300000);") == "25.4"
+
+
+def tools(code):
+    src = (f"require '{HERE}/php/stubs.php'; function add_shortcode(){{}} function home_url($p='/'){{return 'https://tenderdirect.in'.$p;}} "
+           f"require '{THEME}/inc/tools.php'; " + code)
+    r = subprocess.run(["php", "-r", src], capture_output=True, text=True)
+    assert r.returncode == 0, r.stderr + r.stdout
+    return r.stdout.strip()
+
+
+def test_tools_for_security_tender():
+    out = tools("echo implode(',', td_tools_for('Provision of Security Guards at District Hospital', 'Facility Management'));")
+    assert out.split(",")[0] == "manpower-rate-calculator" and len(out.split(",")) == 3
+
+
+def test_tools_for_airport_kiosk_and_road():
+    assert tools("echo td_tools_for('AAI Tender – Licence for F&B Kiosk at Surat Airport', 'Consulting & Services')[0];") == "space-licence-fee-calculator"
+    assert tools("echo td_tools_for('CC Road construction in Sakrail block', 'Roads & Bridges')[0];") == "road-work-cost-calculator"
+
+
+def test_tools_for_unrelated_falls_back_to_universal():
+    assert tools("echo implode(',', td_tools_for('EOI for GIS system', 'X'));") == "emd-calculator,bid-document-checklist,l1-margin-check"
