@@ -80,8 +80,8 @@ function td_collection_graph( $name, $url, $items ) {
 }
 
 /** Title for org-type / category archives. */
-function td_tax_title( $name, $tax ) {
-	$y = '2026';
+function td_tax_title( $name, $tax, $y = null ) {
+	$y = $y ? $y : wp_date( 'Y' );
 	if ( 'org_type' === $tax ) {
 		return "{$name} Tenders {$y} – Latest Open {$name} Tenders in India";
 	}
@@ -101,7 +101,7 @@ function td_rm_title( $title ) {
 		return 'Tender Direct – Free Tenders from All Over India | Govt, PSU, Bank & Private';
 	}
 	if ( is_post_type_archive( 'tender' ) ) {
-		return 'All Tenders in India 2026 – Latest Open Govt & Private Tenders | Tender Direct';
+		return 'All Tenders in India ' . wp_date( 'Y' ) . ' – Latest Open Govt & Private Tenders | Tender Direct';
 	}
 	if ( is_tax( array( 'org_type', 'tender_category' ) ) ) {
 		$t = get_queried_object();

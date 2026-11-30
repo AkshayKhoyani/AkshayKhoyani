@@ -28,6 +28,10 @@ PH = "see official tender document"
 e = html.escape
 
 
+class Conflict(Exception):
+    """The server refused a create because the Tender ID already exists (another run won the race)."""
+
+
 def req(method, path, data=None, headers=None, raw=None):
     url = path if path.startswith("http") else API + path
     body = raw if raw is not None else (json.dumps(data).encode() if data is not None else None)
@@ -38,7 +42,10 @@ def req(method, path, data=None, headers=None, raw=None):
         with urllib.request.urlopen(r, timeout=120) as resp:
             return json.loads(resp.read() or b"null")
     except urllib.error.HTTPError as err:
-        sys.exit(f"{method} {url} -> {err.code}: {err.read()[:400]!r}")
+        body = err.read()[:400]
+        if err.code == 409 and b"td_duplicate_tender" in body:
+            raise Conflict(body.decode("utf-8", "replace"))
+        sys.exit(f"{method} {url} -> {err.code}: {body!r}")
 
 
 # ---------- formatting ----------
@@ -216,10 +223,27 @@ def post_payload(s, content, status, media_id=None):
     return p
 
 
-def find_existing(tender_id):
-    q = urllib.parse.urlencode({"td_tender_id": tender_id, "status": "publish,draft,pending,future", "context": "edit", "_fields": "id"})
+def find_existing(tender_id, org_name=""):
+    """Existing tender with this Tender ID (or this reference no. from the same organisation)."""
+    q = urllib.parse.urlencode({"td_tender_id": tender_id, "td_org": org_name, "status": "publish,draft,pending,future",
+                                "context": "edit", "_fields": "id"})
     found = req("GET", "/wp/v2/tender?" + q)
+    if len(found) > 1:
+        sys.exit(f"ambiguous: {len(found)} tenders match {tender_id!r} ({org_name}) – ids {[f['id'] for f in found]}; fix by hand")
     return found[0]["id"] if found else None
+
+
+def save_tender(payload, target, tender_id, org_name):
+    """Create or update; if a parallel run created the same Tender ID first, update that post instead."""
+    if target:
+        return req("POST", f"/wp/v2/tender/{target}", payload)
+    try:
+        return req("POST", "/wp/v2/tender", payload)
+    except Conflict:
+        existing = find_existing(tender_id, org_name)
+        if not existing:
+            raise
+        return req("POST", f"/wp/v2/tender/{existing}", payload)
 
 
 def term_ids(tax, name):
@@ -269,7 +293,7 @@ def main():
     s = specmod.load(a.spec)
     out_dir = os.path.join(HERE, "out")
     os.makedirs(out_dir, exist_ok=True)
-    target = a.update or find_existing(s["tender_id"])
+    target = a.update or find_existing(s["tender_id"], s["org_name"])
     content = render(s)
     open(os.path.join(out_dir, s["slug"] + ".html"), "w").write(content)
     media_id = None
@@ -281,7 +305,7 @@ def main():
     p = post_payload(s, content, a.status, media_id)
     p["org_type"] = term_ids("org_type", s["org_type"])
     p["tender_category"] = term_ids("tender_category", s["category"])
-    post = req("POST", f"/wp/v2/tender/{target}" if target else "/wp/v2/tender", p)
+    post = save_tender(p, target, s["tender_id"], s["org_name"])
     req("POST", "/rankmath/v1/updateMeta", {"objectType": "post", "objectID": post["id"], "meta": {
         "rank_math_title": s["seo"]["title"] + " | Tender Direct", "rank_math_description": s["seo"]["description"],
         "rank_math_focus_keyword": s["seo"]["keyword"]}})

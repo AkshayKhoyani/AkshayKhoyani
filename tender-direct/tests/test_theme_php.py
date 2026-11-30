@@ -135,3 +135,20 @@ def test_collection_graph_lists_items():
 def test_archive_titles():
     assert seo("echo td_tax_title('PSU', 'org_type');") == "PSU Tenders 2026 – Latest Open PSU Tenders in India"
     assert seo("echo td_tax_title('Railways', 'tender_category');") == "Railways Tenders 2026 – Latest Open Tenders in India"
+
+
+def test_next_purge_after_ist_midnight():
+    # now = 1 Dec 2026 10:00 IST (04:30 UTC) -> next purge 2 Dec 00:05 IST = 1 Dec 18:35 UTC
+    out = php(f"echo gmdate('Y-m-d H:i', td_next_purge_ts({now('2026-12-01T04:30:00')}));")
+    assert out == "2026-12-01 18:35"
+
+
+def test_tax_title_uses_given_year():
+    assert seo("echo td_tax_title('PSU', 'org_type', '2031');").startswith("PSU Tenders 2031")
+
+
+def test_free_filter_only_zero_fee():
+    src = open(os.path.join(THEME, "inc", "query.php")).read()
+    i = src.index("if ( ! empty( $_GET['free'] ) )")
+    block = src[i:i + 400]
+    assert "NOT EXISTS" not in block and "'value' => ''" not in block

@@ -7,3 +7,4 @@ function add_action() {} function add_filter() {} function register_post_meta() 
 function get_post_meta( $id, $key, $single = false ) { return isset( $GLOBALS['td_test_meta'][ $id ][ $key ] ) ? $GLOBALS['td_test_meta'][ $id ][ $key ] : ''; }
 function get_the_ID() { return 1; }
 function wp_timezone() { return new DateTimeZone( 'Asia/Kolkata' ); }
+function wp_date($f){return gmdate($f);}

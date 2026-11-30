@@ -58,10 +58,15 @@ def image_data(s):
     }
 
 
+def template_json(data):
+    """JSON for the inline <script> of featured.html; '</' escaped so text can never close the tag."""
+    return json.dumps(data, ensure_ascii=False).replace("</", "<\\/")
+
+
 def featured_image(s, path):
     tpl = open(os.path.join(HERE, "featured.html"), encoding="utf-8").read()
     tmp = os.path.abspath(path) + ".html"
-    open(tmp, "w", encoding="utf-8").write(tpl.replace("__DATA__", json.dumps(image_data(s), ensure_ascii=False)))
+    open(tmp, "w", encoding="utf-8").write(tpl.replace("__DATA__", template_json(image_data(s))))
     js = f"""
 const {{ chromium }} = require('playwright');
 (async () => {{ const b = await chromium.launch(); const p = await b.newPage({{ viewport: {{ width: 1536, height: 1024 }} }});

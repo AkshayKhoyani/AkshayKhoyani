@@ -13,6 +13,7 @@ Four scheduled tasks run **every hour**, each on its own **slice**. The slice is
 | **C – PSU, bank & institutions** | PSUs, banks / financial, education / research, hospitals (govt), tourism corporations, ports, airports, metro | Their own tender pages (Coal India, AAI, ISRO, IITs, AIIMS, SBI, PNB, RBI…), newspaper ads |
 | **D – Private & food** | Pvt Ltd, MNC, private hospitals and hotels, food / agri / dairy companies and co-ops, FCI and state civil supplies | Company tender / EOI / vendor pages (Tata Power via Playwright…), newspaper ads, the issuer's own social posts |
 
+- **GeM bids belong to slice A.** Slices B–D skip any tender whose ID is a GeM bid number (`GEM/…`), even when the issuer's own site lists it. Slice A covers it from the bid PDF.
 - **Rotate states:** in slices A, B and C, rotate through all 36 states and UTs so each one gets tenders within the first few days. Track this in `runs/<slice>-coverage.json` (state → last run date).
 - **Target:** once the site has **1500 published tenders** (`X-WP-Total` header of `GET /wp/v2/tender?per_page=1`), switch to maintenance: about 10 changes per run, focused on updates, corrigenda, awards and new tenders in thin states. Say "TARGET REACHED" in the report.
 - **Parallel safety:**

@@ -64,12 +64,8 @@ function td_listing_query_args( $base = array() ) {
 		$meta[] = array( 'key' => '_td_estimated_value', 'value' => (float) $_GET['minval'], 'type' => 'NUMERIC', 'compare' => '>=' );
 	}
 	if ( ! empty( $_GET['free'] ) ) {
-		$meta[] = array(
-			'relation' => 'OR',
-			array( 'key' => '_td_document_fee', 'value' => 0, 'type' => 'NUMERIC', 'compare' => '=' ),
-			array( 'key' => '_td_document_fee', 'value' => '', 'compare' => '=' ),
-			array( 'key' => '_td_document_fee', 'compare' => 'NOT EXISTS' ),
-		);
+		// Only tenders whose document fee is stated as nil; an unknown fee is not "free".
+		$meta[] = array( 'key' => '_td_document_fee', 'value' => '0', 'compare' => '=' );
 	}
 	if ( count( $meta ) > 1 ) { $args['meta_query'] = $meta; }
 

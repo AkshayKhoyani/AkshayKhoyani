@@ -15,7 +15,12 @@ import urllib.parse
 from td import req
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-YEAR = "2026"
+def current_year():
+    from datetime import datetime, timedelta, timezone
+    return str(datetime.now(timezone(timedelta(hours=5, minutes=30))).year)
+
+
+YEAR = current_year()
 
 
 def state_slug(state):
@@ -29,6 +34,7 @@ def _page(slug, title, intro, shortcode, seo_title, seo_desc, kw):
 
 
 def desired_pages(state_counts):
+    YEAR = globals()["YEAR"]
     pages = [
         _page("closing-soon-tenders", f"Tenders Closing Soon {YEAR} – Last Date in Next 3 Days",
               "Tenders whose last date for bid submission falls in the next three days, from Central and State Governments, PSUs, banks, municipal bodies, panchayats and private companies across India.",

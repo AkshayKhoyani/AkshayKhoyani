@@ -25,3 +25,14 @@ def test_page_needs_update():
     assert hubs.needs_update(None, want) == "create"
     assert hubs.needs_update({"title": {"raw": "A"}, "content": {"raw": "<p>x</p>"}}, want) is None
     assert hubs.needs_update({"title": {"raw": "A"}, "content": {"raw": "<p>y</p>"}}, want) == "update"
+
+
+def test_hub_titles_use_current_year(monkeypatch):
+    monkeypatch.setattr(hubs, "YEAR", "2031")
+    p = next(p for p in hubs.desired_pages({"Goa": 1}) if p["slug"] == "tenders-in-goa")
+    assert "2031" in p["title"] and "2026" not in p["title"]
+
+
+def test_year_is_current_ist_year():
+    from datetime import datetime, timedelta, timezone
+    assert hubs.current_year() == str(datetime.now(timezone(timedelta(hours=5, minutes=30))).year)

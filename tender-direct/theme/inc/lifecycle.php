@@ -99,3 +99,31 @@ function td_countdown_at( $deadline, $time, $now ) {
 	$cls = $days <= 3 ? 'urgent' : ( $days <= 7 ? 'soon' : '' );
 	return array( 'text' => $days . 'd left', 'class' => $cls );
 }
+
+/** Next 00:05 IST strictly after $now (UTC timestamp). */
+function td_next_purge_ts( $now ) {
+	$tz = new DateTimeZone( 'Asia/Kolkata' );
+	$d  = ( new DateTime( '@' . $now ) )->setTimezone( $tz );
+	$t  = new DateTime( $d->format( 'Y-m-d' ) . ' 00:05:00', $tz );
+	if ( $t->getTimestamp() <= $now ) {
+		$t->modify( '+1 day' );
+	}
+	return $t->getTimestamp();
+}
+
+/**
+ * Cached pages carry a rendered status ("Open", "2d left") and listings hide closed tenders by date,
+ * so the page cache is purged once a day just after midnight IST.
+ */
+function td_schedule_daily_purge() {
+	if ( ! wp_next_scheduled( 'td_daily_purge' ) ) {
+		wp_schedule_event( td_next_purge_ts( time() ), 'daily', 'td_daily_purge' );
+	}
+}
+add_action( 'init', 'td_schedule_daily_purge' );
+add_action( 'td_daily_purge', function () {
+	do_action( 'litespeed_purge_all' );
+	if ( function_exists( 'td_flush_counters' ) ) {
+		td_flush_counters();
+	}
+} );

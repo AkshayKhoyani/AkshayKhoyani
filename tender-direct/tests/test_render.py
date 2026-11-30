@@ -97,3 +97,27 @@ def test_submit_indexnow_calls_rank_math(monkeypatch):
     monkeypatch.setattr(td, "req", lambda m, p, d=None, **k: seen.append((m, p, d)) or {})
     td.submit_indexnow("https://tenderdirect.in/tender/x/")
     assert seen == [("POST", "/rankmath/v1/in/submitUrls", {"urls": "https://tenderdirect.in/tender/x/"})]
+
+
+def test_find_existing_sends_org_and_rejects_ambiguous(monkeypatch):
+    seen = []
+    monkeypatch.setattr(td, "req", lambda m, p, *a, **k: seen.append(p) or [{"id": 1}, {"id": 2}])
+    import pytest
+    with pytest.raises(SystemExit, match="ambiguous"):
+        td.find_existing("NIT-03/2026-27", "Some Municipal Council")
+    assert "td_org=Some+Municipal+Council" in seen[0]
+
+
+def test_create_conflict_falls_back_to_update(monkeypatch):
+    calls = []
+
+    def fake_req(method, path, data=None, **k):
+        calls.append((method, path))
+        if method == "POST" and path == "/wp/v2/tender":
+            raise td.Conflict("exists")
+        if method == "GET":
+            return [{"id": 77}]
+        return {"id": 77, "status": "publish", "link": "x"}
+    monkeypatch.setattr(td, "req", fake_req)
+    post = td.save_tender({"title": "t"}, target=None, tender_id="T1", org_name="O")
+    assert post["id"] == 77 and ("POST", "/wp/v2/tender/77") in calls
