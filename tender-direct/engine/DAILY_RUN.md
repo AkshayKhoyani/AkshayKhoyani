@@ -39,6 +39,11 @@ Ten scheduled tasks run **every hour** (owner target: about 5 new tenders a minu
   - **Transport & trucks:** truck / lorry / tipper / tanker hiring, goods transport, bus and taxi hiring, vehicle purchase, fleet maintenance, logistics and C&F agents (FCI, Railways, PSUs, state transport corporations). Use `Vehicles & Transport` or `Supply Chain & Freight`.
   - **Textiles & garments:** cloth, uniforms, readymade garments, blankets, bedsheets, khadi, school uniforms. Use `Textiles & Garments`.
   - **Food products:** spices / masala, rice, wheat, atta, pulses, edible oil, cooked food, mess / canteen / catering ("roti sabzi"), tiffin. Use `Food & Agriculture`.
+  - GeM search terms that work (30 Nov run, 73 pages):
+    - Textiles: `trouser`, `quilt`, `blanket`, `uniform`, `khadi`, `tracksuit`, `linen`, `woollen`, `kurta`, `saree`, `shirting`. `fabric` and `readymade garment` give mostly noise.
+    - Spices: `masala`, `turmeric`, `chilli powder` (Army units in many states).
+    - Grains: `arhar`, `aata`, `chana`, `besan`, `refined oil`, `mustard oil`, `basmati`.
+    - Cooked food: `canteen`, `catering service`, `kitchen`, `diet` (hospital patient diet), `meal` (railway subsidised meals).
   - Plus every other kind: medical, IT, electrical, solar, water, printing, housekeeping / security manpower, consultancy, scrap and e-auctions, hiring of halls, events and advertising.
 - **GeM bids belong to slice A.** Slices B–D skip any tender whose ID is a GeM bid number (`GEM/…`), even when the issuer's own site lists it. The A slices (A1–A3) cover them from the bid PDF.
 - **Rotate states:** in slices A, B and C, rotate through all 36 states and UTs so each one gets tenders within the first few days. Track this in `runs/<slice>-coverage.json` (state → last run date).
