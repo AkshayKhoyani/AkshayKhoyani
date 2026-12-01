@@ -1,0 +1,73 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MusafirBharat Logo Animation</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Montserrat:wght@800&family=Yatra+One&display=block" rel="stylesheet">
+<style>
+:root{--I:#1B2F5B;--S:#E8772E;--G:#138A5E;--C:#FBF6EE;--Y:#F2B632}
+html,body{margin:0;height:100%}
+body{background:var(--C);display:flex;align-items:center;justify-content:center;font-family:Poppins,sans-serif;overflow:hidden}
+.logo{display:flex;align-items:center;gap:2.2vmin}
+.sq .logo{flex-direction:column;gap:1vmin;text-align:center}
+.mark{width:42vmin;overflow:visible}.sq .mark{width:62vmin}
+.hi{font:13vmin/1 'Yatra One';color:var(--I)}.sq .hi{font-size:12vmin}
+.hi span{display:inline-block;opacity:0;transform:translateY(3vmin);animation:up .6s cubic-bezier(.2,.9,.3,1.3) forwards}
+.hi .w1{animation-delay:2.35s}.hi .w2{animation-delay:2.6s;color:var(--S)}
+.en{font:600 4.2vmin Poppins;letter-spacing:.42em;color:var(--I);margin-top:2vmin}.sq .en{font-size:4vmin}
+.en span{display:inline-block;opacity:0;animation:fade .35s ease forwards}
+.tl{font:500 2.5vmin Poppins;letter-spacing:.34em;color:#6b7385;margin-top:1.6vmin;opacity:0;animation:fade .8s ease 3.6s forwards}
+/* mark */
+.ground{transform-box:fill-box;transform-origin:50% 50%;transform:scaleX(0);animation:grow .6s cubic-bezier(.3,.8,.3,1) .1s forwards}
+.tuft{opacity:0;animation:fade .3s ease 1.1s forwards}
+.stone{transform:translateY(70px);animation:rise .8s cubic-bezier(.25,1.4,.4,1) .35s forwards}
+.cap-t,.hn{opacity:0;animation:fade .4s ease forwards}.cap-t{animation-delay:1.05s}.hn{animation-delay:1.25s}
+.km{opacity:0;transform-box:fill-box;transform-origin:50% 50%;transform:scale(.2);animation:pop .5s cubic-bezier(.3,1.6,.5,1) 1.45s forwards}
+.walker{transform:translateX(-140px);opacity:0;animation:walk 1.6s linear .5s forwards}
+.bob{animation:bob .2s ease-in-out .5s 8 alternate}
+.legA{transform-box:fill-box;transform-origin:50% 0;transform:rotate(15deg);animation:legA .4s ease-in-out .5s 4 alternate}
+.legB{transform-box:fill-box;transform-origin:50% 0;transform:rotate(-18deg);animation:legB .4s ease-in-out .5s 4 alternate}
+.arm{transform-box:fill-box;transform-origin:0 0;animation:arm .4s ease-in-out .5s 4 alternate}
+.tap{transform-box:fill-box;transform-origin:0 0;animation:tap .5s ease-in-out 2.15s 1}
+@keyframes grow{to{transform:scaleX(1)}}
+@keyframes rise{to{transform:translateY(0)}}
+@keyframes fade{to{opacity:1}}
+@keyframes up{to{opacity:1;transform:none}}
+@keyframes pop{to{opacity:1;transform:scale(1)}}
+@keyframes walk{0%{transform:translateX(-140px);opacity:0}12%{opacity:1}100%{transform:translateX(0);opacity:1}}
+@keyframes bob{from{transform:translateY(0)}to{transform:translateY(-1.6px)}}
+@keyframes legA{from{transform:rotate(15deg)}to{transform:rotate(-15deg)}}
+@keyframes legB{from{transform:rotate(-18deg)}to{transform:rotate(15deg)}}
+@keyframes arm{from{transform:rotate(-6deg)}to{transform:rotate(6deg)}}
+@keyframes tap{0%,100%{transform:rotate(0)}40%{transform:rotate(-9deg)}}
+@media (prefers-reduced-motion:reduce){*{animation-duration:1ms!important;animation-delay:0s!important;animation-iteration-count:1!important}}
+</style></head><body>
+<div class="logo">
+ <svg class="mark" viewBox="4 18 100 80" role="img" aria-label="MusafirBharat logo: a traveller walking past a milestone">
+  <g class="ground"><ellipse cx="53" cy="92" rx="47" ry="4" fill="#138A5E"/></g>
+  <path class="tuft" d="M10 91 l3-6 2 6 M88 91 l2-7 3 7 M84 91 l2-4 1 4" stroke="#138A5E" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <defs><clipPath id="cl"><rect x="-60" y="0" width="200" height="91.2"/></clipPath></defs><g transform="translate(26 0)" clip-path="url(#cl)"><g class="stone">
+   <path d="M28 90 V46 A22 22 0 0 1 72 46 V90 Z" fill="#FBF6EE" stroke="#1B2F5B" stroke-width="3"/>
+   <path d="M28 50 V46 A22 22 0 0 1 72 46 V50 Z" fill="#F2B632" stroke="#1B2F5B" stroke-width="3"/>
+   <text class="cap-t" x="50" y="44" text-anchor="middle" font-family="Montserrat" font-weight="800" font-size="10" fill="#1B2F5B" letter-spacing="1">MB</text>
+   <text class="hn" x="50" y="68" text-anchor="middle" font-family="Yatra One" font-size="10.5" fill="#1B2F5B">मुसाफ़िर</text>
+   <g class="km"><text x="50" y="83" text-anchor="middle" font-family="Poppins" font-weight="700" font-size="11" fill="#E8772E">∞ km</text></g>
+  </g></g>
+  <g class="walker"><g class="bob">
+   <path class="legA" d="M23 63 L23 90" stroke="#1B2F5B" stroke-width="5.5" stroke-linecap="round"/>
+   <rect x="11" y="42" width="11" height="17" rx="3" transform="rotate(10 16 50)" fill="#E8772E"/>
+   <path d="M26 42 L23 64" stroke="#1B2F5B" stroke-width="7" stroke-linecap="round"/>
+   <circle cx="26" cy="34" r="6" fill="#1B2F5B"/>
+   <path class="legB" d="M23 63 L23 90" stroke="#1B2F5B" stroke-width="5.5" stroke-linecap="round"/>
+   <g class="arm"><g class="tap"><path d="M25 48 L36 58" stroke="#1B2F5B" stroke-width="4.5" stroke-linecap="round"/><path d="M38 50 L34 91" stroke="#E8772E" stroke-width="3" stroke-linecap="round"/></g></g>
+  </g></g>
+ </svg>
+ <div class="words">
+  <div class="hi"><span class="w1">मुसाफ़िर</span> <span class="w2">भारत</span></div>
+  <div class="en" id="en"></div>
+  <div class="tl">STORIES FROM EVERY KILOMETRE</div>
+ </div>
+</div>
+<script>
+if(location.hash==='#square')document.body.classList.add('sq');
+const en=document.getElementById('en');[...'MUSAFIR BHARAT'].forEach((c,i)=>{const s=document.createElement('span');s.textContent=c===' '?' ':c;s.style.animationDelay=(2.9+i*.045)+'s';en.appendChild(s)});
+// click anywhere to replay
+document.body.addEventListener('click',()=>{document.getAnimations().forEach(a=>{a.cancel();a.play()})});
+</script></body></html>

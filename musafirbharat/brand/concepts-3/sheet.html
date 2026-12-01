@@ -1,0 +1,49 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Montserrat:wght@700;800&family=Baloo+2:wght@700;800&family=Yatra+One&family=Rozha+One&display=block" rel="stylesheet">
+<style>
+:root{--I:#1B2F5B;--S:#E8772E;--G:#138A5E;--C:#FBF6EE;--Y:#F2B632}
+body{margin:0;background:#ECE7DE;font-family:Poppins,sans-serif;color:var(--I);padding:36px;width:1188px}
+h1{font-size:26px;margin:0 0 4px}.sub{margin:0 0 24px;color:#5b6475;font-size:14px}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.card{background:var(--C);border-radius:18px;padding:24px 16px 18px;display:flex;flex-direction:column;align-items:center;text-align:center}
+.icon{width:112px;height:112px}.wm{margin-top:12px;line-height:1.05}.tl{font-size:9px;letter-spacing:.28em;color:#6b7385;margin-top:7px;font-weight:500;text-transform:uppercase}
+.b{color:var(--S)}.meta{padding-top:14px;border-top:1px solid #e6dfd2;width:100%;margin-top:auto}
+.num{font-size:11px;font-weight:600;letter-spacing:.14em;color:var(--S)}.nm{font-weight:600;font-size:15px;margin:2px 0 3px}.ds{font-size:11.5px;color:#4a5263;line-height:1.45}
+.row{display:flex;gap:10px;align-items:center;justify-content:center;margin:14px 0 16px}.chip{background:var(--I);border-radius:10px;padding:6px;display:flex}
+</style></head><body>
+<h1>MusafirBharat: Desi Milestone variations</h1>
+<p class="sub">Eight takes on the yellow-capped highway milestone. Each shows the main logo, the icon on the dark brand colour, and at 32px and 16px.</p>
+<div class="grid" id="g"></div>
+<script>
+const I='#1B2F5B',S='#E8772E',G='#138A5E',C='#FBF6EE',Y='#F2B632',D='#12223F';
+const stone=(cap=Y,body=C,sw=3)=>`<path d="M28 90 V46 A22 22 0 0 1 72 46 V90 Z" fill="${body}" stroke="${I}" stroke-width="${sw}"/><path d="M28 50 V46 A22 22 0 0 1 72 46 V50 Z" fill="${cap}" stroke="${I}" stroke-width="${sw}"/>`;
+const L=[
+{n:'NH Classic',d:'The real milestone, refined: "MB" on the yellow cap, मुसाफ़िर and ∞ km on the stone, with a grassy base.',
+ svg:`<ellipse cx="50" cy="92" rx="34" ry="4" fill="${G}" opacity=".9"/><path d="M20 91 l3-6 2 6 M78 91 l2-7 3 7 M74 91 l2-4 1 4" stroke="${G}" stroke-width="2" fill="none" stroke-linecap="round"/>${stone()}<text x="50" y="44" text-anchor="middle" font-family="Montserrat" font-weight="800" font-size="10" fill="${I}" letter-spacing="1">MB</text><text x="50" y="68" text-anchor="middle" font-family="Yatra One" font-size="10.5" fill="${I}">मुसाफ़िर</text><text x="50" y="83" text-anchor="middle" font-family="Poppins" font-weight="700" font-size="11" fill="${S}">∞ km</text>`,
+ wm:`<div style="font:30px 'Yatra One'">मुसाफ़िर <span class=b>भारत</span></div><div class=tl>musafirbharat.com</div>`},
+{n:'Road to Horizon',d:'A road running to a sunrise with the milestone by the roadside. A whole journey in one tile; great app icon.',
+ svg:`<defs><clipPath id="rh"><rect x="4" y="4" width="92" height="92" rx="22"/></clipPath></defs><g clip-path="url(#rh)"><rect x="4" y="4" width="92" height="92" fill="${I}"/><circle cx="46" cy="50" r="13" fill="${S}"/><path d="M4 56 Q26 44 46 54 T96 50 V96 H4Z" fill="${G}"/><path d="M30 96 L45 56 L49 56 L58 96Z" fill="${D}"/><path d="M46.8 60 L47.6 66 M48.6 72 L49.8 80 M51 86 L52.4 95" stroke="${Y}" stroke-width="1.6"/><g transform="translate(60 52) scale(.36)">${stone(Y,C,5)}<text x="50" y="80" text-anchor="middle" font-family="Poppins" font-weight="800" font-size="26" fill="${S}">∞</text></g></g>`,
+ wm:`<div style="font:800 30px 'Baloo 2'">musafir<span class=b>bharat</span></div><div class=tl>Every road has a story</div>`},
+{n:'Milestone Pin',d:'The milestone tucked inside a saffron map pin. "Travel" and "desi" read together, even at favicon size.',
+ svg:`<path d="M50 4 C27 4 12 21 12 42 C12 70 50 98 50 98 C50 98 88 70 88 42 C88 21 73 4 50 4Z" fill="${S}"/><g transform="translate(23 12) scale(.54)">${stone(Y,C,4.5)}<text x="50" y="80" text-anchor="middle" font-family="Poppins" font-weight="800" font-size="24" fill="${I}">∞</text></g>`,
+ wm:`<div style="font:700 28px Poppins">musafir<span class=b>bharat</span></div><div style="font:17px 'Yatra One';color:${S};margin-top:3px">मुसाफ़िर भारत</div>`},
+{n:'Highway Stamp',d:'A round passport-stamp badge with "MUSAFIR BHARAT • ∞ KM" around it. Bold for merch, stickers and watermarks.',
+ svg:`<defs><path id="tp" d="M50 50 m-36 0 a36 36 0 1 1 72 0 a36 36 0 1 1 -72 0"/></defs><circle cx="50" cy="50" r="47" fill="${C}" stroke="${I}" stroke-width="3"/><circle cx="50" cy="50" r="28" fill="none" stroke="${S}" stroke-width="1.5"/><text font-family="Montserrat" font-weight="800" font-size="9.5" fill="${I}" letter-spacing="3.4"><textPath href="#tp" textLength="222" lengthAdjust="spacing">MUSAFIR BHARAT • ∞ KM • </textPath></text><g transform="translate(31 25) scale(.38)">${stone(Y,C,6)}<text x="50" y="80" text-anchor="middle" font-family="Poppins" font-weight="800" font-size="26" fill="${S}">∞</text></g>`,
+ wm:`<div style="font:800 23px Montserrat;letter-spacing:.12em">MUSAFIR <span class=b>BHARAT</span></div><div class=tl>Stamped across India</div>`},
+{n:'Tiranga Stone',d:'Saffron cap, white stone and a green base, quietly echoing the national flag. Proud and patriotic.',
+ svg:`${`<path d="M28 90 V46 A22 22 0 0 1 72 46 V90 Z" fill="${C}"/><path d="M28 50 V46 A22 22 0 0 1 72 46 V50 Z" fill="${S}"/><rect x="28" y="78" width="44" height="12" fill="${G}"/><path d="M28 90 V46 A22 22 0 0 1 72 46 V90 Z" fill="none" stroke="${I}" stroke-width="3"/><path d="M28 50 H72 M28 78 H72" stroke="${I}" stroke-width="3"/>`}<text x="50" y="68" text-anchor="middle" font-family="Yatra One" font-size="14" fill="${I}">भारत</text><text x="50" y="44" text-anchor="middle" font-family="Poppins" font-weight="800" font-size="11" fill="${C}">∞</text><rect x="18" y="90" width="64" height="4" rx="2" fill="${I}"/>`,
+ wm:`<div style="font:30px 'Rozha One'">Musafir <span class=b>Bharat</span></div><div class=tl>Har raah, Hindustan ki</div>`},
+{n:'Monoline ∞',d:'The simplest form: an outline stone, yellow cap and a bold ∞. Cleanest for favicon, app and watermark.',
+ svg:`<path d="M26 92 V46 A24 24 0 0 1 74 46 V92" fill="none" stroke="${I}" stroke-width="6" stroke-linecap="round"/><path d="M26 50 V46 A24 24 0 0 1 74 46 V50 Z" fill="${Y}" stroke="${I}" stroke-width="6" stroke-linejoin="round"/><text x="50" y="80" text-anchor="middle" font-family="Poppins" font-weight="800" font-size="34" fill="${S}">∞</text><path d="M14 92 H86" stroke="${G}" stroke-width="6" stroke-linecap="round"/>`,
+ wm:`<div style="font:600 30px Poppins;letter-spacing:-.01em">musafir<span class=b style="font-weight:800">bharat</span></div><div class=tl>The journey never ends</div>`},
+{n:'Musafir & Milestone',d:'A backpacker with a walking stick striding past the milestone. Tells the brand story literally: the traveller.',
+ svg:`<rect x="10" y="91" width="80" height="4" rx="2" fill="${G}"/><g transform="translate(42 30) scale(.62)">${stone(Y,C,4.5)}<text x="50" y="80" text-anchor="middle" font-family="Poppins" font-weight="800" font-size="24" fill="${S}">∞</text></g><g fill="${I}" stroke="${I}" stroke-linecap="round"><circle cx="26" cy="34" r="6" stroke="none"/><path d="M26 42 L23 64" stroke-width="7"/><rect x="11" y="42" width="11" height="17" rx="3" transform="rotate(10 16 50)" fill="${S}" stroke="none"/><path d="M23 63 L16 90 M23 63 L32 89" stroke-width="5.5" fill="none"/><path d="M25 48 L36 58" stroke-width="4.5" fill="none"/><path d="M38 50 L34 91" stroke="${S}" stroke-width="3" fill="none"/></g>`,
+ wm:`<div style="font:30px 'Yatra One'">मुसाफ़िर <span class=b>भारत</span></div><div style="font:600 13px Poppins;margin-top:4px;letter-spacing:.06em">MUSAFIR BHARAT</div>`},
+{n:'Sunset Milestone',d:'A big milestone silhouetted against a saffron sunset sky. Cinematic and warm; ideal for YouTube and Instagram.',
+ svg:`<defs><linearGradient id="sk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${I}"/><stop offset=".75" stop-color="#C2561A"/></linearGradient><clipPath id="tl"><rect x="4" y="4" width="92" height="92" rx="22"/></clipPath></defs><g clip-path="url(#tl)"><rect x="4" y="4" width="92" height="92" fill="url(#sk)"/><circle cx="68" cy="58" r="18" fill="${Y}" opacity=".95"/><path d="M4 80 Q40 70 96 78 V96 H4Z" fill="${D}"/><g transform="translate(14 26) scale(.66)">${stone(Y,C,4.5)}<text x="50" y="69" text-anchor="middle" font-family="Yatra One" font-size="10.5" fill="${I}">मुसाफ़िर</text><text x="50" y="84" text-anchor="middle" font-family="Poppins" font-weight="800" font-size="13" fill="${S}">∞ km</text></g></g>`,
+ wm:`<div style="font:700 28px Poppins">Musafir<span class=b>Bharat</span></div><div class=tl>Stories from every kilometre</div>`},
+];
+document.getElementById('g').innerHTML=L.map((l,i)=>{const s=`<svg viewBox="0 0 100 100">${l.svg.replace(/id="(\w+)"/g,'id="$1X"').replace(/#(tp|sk|tl|rh)\b/g,'#$1X')}</svg>`;const t=(w)=>`<svg width="${w}" height="${w}" viewBox="0 0 100 100">${l.svg}</svg>`;return `<div class=card><div class=icon>${s}</div><div class=wm>${l.wm}</div>
+<div class=row><div class=chip><svg width="34" height="34" viewBox="0 0 100 100">${[1,7].includes(i)?'':`<rect width="100" height="100" rx="20" fill="${C}"/>`}${l.svg.replace(/id="(\w+)"/g,'id="$1Y"').replace(/#(tp|sk|tl|rh)\b/g,'#$1Y')}</svg></div>${t(32).replace(/id="(\w+)"/g,'id="$1Z"').replace(/#(tp|sk|tl|rh)\b/g,'#$1Z')}${t(16).replace(/id="(\w+)"/g,'id="$1W"').replace(/#(tp|sk|tl|rh)\b/g,'#$1W')}</div>
+<div class=meta><div class=num>12.${i+1}</div><div class=nm>${l.n}</div><div class=ds>${l.d}</div></div></div>`}).join('');
+</script></body></html>

@@ -1,0 +1,41 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Montserrat:wght@800&family=Yatra+One&display=block" rel="stylesheet">
+<style>
+:root{--I:#1B2F5B;--S:#E8772E;--G:#138A5E;--C:#FBF6EE;--Y:#F2B632}
+body{margin:0;background:#ECE7DE;font-family:Poppins,sans-serif;color:var(--I);padding:36px;width:1188px}
+h1{font-size:26px;margin:0 0 4px}.sub{margin:0 0 24px;color:#5b6475;font-size:14px}
+.panel{border-radius:18px;padding:30px;margin-bottom:18px}.lt{background:var(--C)}.dk{background:var(--I);color:#fff}
+.lab{font-size:11px;font-weight:600;letter-spacing:.16em;color:var(--S);text-transform:uppercase;margin-bottom:16px}
+.two{display:grid;grid-template-columns:1.5fr 1fr;gap:18px}
+.h{display:flex;align-items:center;gap:20px}.hi{font:52px/1 'Yatra One'}.en{font:600 17px Poppins;letter-spacing:.32em;margin-top:8px}.tl{font-size:10.5px;letter-spacing:.3em;color:#6b7385;margin-top:6px;font-weight:500}
+.b{color:var(--S)}.st{text-align:center}.row{display:flex;gap:22px;align-items:flex-end;flex-wrap:wrap}
+.cap{font-size:11px;color:#6b7385;text-align:center;margin-top:6px}
+</style></head><body>
+<h1>MusafirBharat: combined logo (12.1 + 12.7)</h1>
+<p class="sub">The traveller walks past the NH milestone in the main logo. The milestone alone is the compact icon.</p>
+<div id="out"></div>
+<script>
+const I='#1B2F5B',S='#E8772E',G='#138A5E',C='#FBF6EE',Y='#F2B632';
+const stone=(x=0)=>`<g transform="translate(${x} 0)"><path d="M28 90 V46 A22 22 0 0 1 72 46 V90 Z" fill="${C}" stroke="${I}" stroke-width="3"/><path d="M28 50 V46 A22 22 0 0 1 72 46 V50 Z" fill="${Y}" stroke="${I}" stroke-width="3"/><text x="50" y="44" text-anchor="middle" font-family="Montserrat" font-weight="800" font-size="10" fill="${I}" letter-spacing="1">MB</text><text x="50" y="68" text-anchor="middle" font-family="Yatra One" font-size="10.5" fill="${I}">मुसाफ़िर</text><text x="50" y="83" text-anchor="middle" font-family="Poppins" font-weight="700" font-size="11" fill="${S}">∞ km</text></g>`;
+const grass=(a,b)=>`<ellipse cx="${(a+b)/2}" cy="92" rx="${(b-a)/2}" ry="4" fill="${G}"/><path d="M${a+4} 91 l3-6 2 6 M${b-12} 91 l2-7 3 7 M${b-16} 91 l2-4 1 4" stroke="${G}" stroke-width="2" fill="none" stroke-linecap="round"/>`;
+const walker=(c)=>`<g fill="${c}" stroke="${c}" stroke-linecap="round"><circle cx="26" cy="34" r="6" stroke="none"/><path d="M26 42 L23 64" stroke-width="7"/><path d="M23 63 L16 90 M23 63 L32 89" stroke-width="5.5" fill="none"/><path d="M25 48 L36 58" stroke-width="4.5" fill="none"/></g><rect x="11" y="42" width="11" height="17" rx="3" transform="rotate(10 16 50)" fill="${S}"/><path d="M38 50 L34 91" stroke="${S}" stroke-width="3" stroke-linecap="round"/>`;
+const combo=(c=I)=>`<svg viewBox="4 18 100 80">${grass(6,100)}${walker(c)}${stone(26)}</svg>`;
+const icon=()=>`<svg viewBox="12 18 76 80">${grass(16,84)}${stone(0)}</svg>`;
+const tile=(bg,r)=>`<svg viewBox="0 0 100 100"><rect width="100" height="100" rx="${r}" fill="${bg}"/><g transform="translate(9 4) scale(.82)">${grass(16,84)}${stone(0)}</g></svg>`;
+const wm=(dk)=>`<div><div class=hi style="color:${dk?'#fff':I}">मुसाफ़िर <span class=b>भारत</span></div><div class=en style="color:${dk?'#fff':I}">MUSAFIR BHARAT</div><div class=tl style="${dk?'color:#b9c3d8':''}">STORIES FROM EVERY KILOMETRE</div></div>`;
+document.getElementById('out').innerHTML=`
+<div class="panel lt"><div class=lab>Primary logo · horizontal</div><div class=h><div style="width:190px">${combo()}</div>${wm()}</div></div>
+<div class=two>
+ <div class="panel dk"><div class=lab>On dark background</div><div class=h><div style="width:150px">${combo('#FFFFFF')}</div>${wm(1).replace('52px','40px')}</div></div>
+ <div class="panel lt st"><div class=lab>Stacked</div><div style="width:150px;margin:0 auto">${combo()}</div><div class=hi style="font-size:36px;margin-top:6px">मुसाफ़िर <span class=b>भारत</span></div><div class=en style="font-size:12px">MUSAFIR BHARAT</div></div>
+</div>
+<div class="panel lt"><div class=lab>Icon (from 12.1) · favicon, social profile, app</div><div class=row>
+ <div><div style="width:120px">${icon()}</div><div class=cap>Icon</div></div>
+ <div><div style="width:110px">${tile(I,24)}</div><div class=cap>App / YouTube</div></div>
+ <div><div style="width:110px">${tile(C,55)}</div><div class=cap>Instagram (round)</div></div>
+ <div><div style="width:48px">${tile(I,10)}</div><div class=cap>48px</div></div>
+ <div><div style="width:32px">${tile(I,7)}</div><div class=cap>32px</div></div>
+ <div><div style="width:16px">${tile(I,3)}</div><div class=cap>16px</div></div>
+ <div style="margin-left:auto;background:#fff;border-radius:12px;padding:10px 14px;display:flex;align-items:center;gap:8px;box-shadow:0 1px 4px #0002;align-self:center"><div style="width:16px">${tile(I,3)}</div><span style="font-size:13px">MusafirBharat – Travel stories…</span></div>
+</div></div>`;
+</script></body></html>
