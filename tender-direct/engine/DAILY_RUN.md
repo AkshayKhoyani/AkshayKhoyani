@@ -2,6 +2,20 @@
 
 Goal: every run adds fresh, accurate tender pages from issuer sources and keeps existing pages current. Target: **20–30 new or updated tender pages per run**, quality first.
 
+## Combined mode — CURRENT (owner decision, 1 Dec 2026): ONE run, 2 times a day
+
+The owner said the hourly runs used too many credits. **Only one scheduled task now runs, twice a day (about 10:50 and 17:50 IST). Never more than 3 runs a day.** The ten slice tasks below are disabled; keep their rules only as reference.
+
+- **Slice name `ALL`.** One run covers every source (GeM through the relay, state and district sites, PSU / bank / institution pages, IRCTC, private and food companies, newspaper ads), all states and all sectors. GeM bids are allowed.
+- **Fetch in bulk first, then write.** Start with a few broad listing calls: GeM `gem_bids` pages with the sector search terms below, the IRCTC active-tender table, and 5–8 district / department tender pages from the states with the fewest tenders. Pick the batch, then read the documents and write the specs. Do not explore source by source.
+- **Target: 40–60 new pages per run** (quality first), plus updates and corrigenda you see on the way. Stop when the batch is done; do not start a second round.
+- **Balance:**
+  - Start with the 3 categories and the 5 states with the fewest open tenders (`GET /wp/v2/tender_category?per_page=100&_fields=name,count`).
+  - About a third of the pages must be Defence, Railways or Food. Also cover IRCTC, transport and trucks, textiles and the sector rotation below.
+- **Files:** follow-ups go in `runs/ALL-pending.md`. Coverage goes in `runs/ALL-coverage.json` (`"states"` and `"sectors"` → last run date).
+- **hubs.py:** run it on the first run of each IST day.
+- **Commit:** commit your specs and run files, then `git pull --no-rebase && git push`.
+
 ## Build-up mode (owner decision, 30 Nov 2026)
 
 Ten scheduled tasks, each on its own **slice**. **Owner slowed posting down on 30 Nov 2026:** each slice now runs **every 3 hours** (staggered so a few slices run every hour), so about a third of the earlier pace. Keep quality first; do not try to make up the volume. The slice is named in the task prompt. Stay inside your slice so parallel runs do not publish the same tender.
