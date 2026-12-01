@@ -1,6 +1,6 @@
 # MusafirBharat.com — Website Design
 
-**Date:** 2026-11-30 · **Status:** Draft for owner approval
+**Date:** 2026-11-30 · **Status:** Approved by owner (2026-12-01)
 
 ## 1. Intent
 
@@ -73,7 +73,8 @@ MusafirBharat ("मुसाफ़िर भारत", *Stories from every kilo
 6. **How to reach:** by air, rail and road.
 7. **Where to stay:** an affiliate box with hotel search links for this place.
 8. **Things to book:** an affiliate box with tours and activities, where relevant.
-9. **Photo gallery,** with a credit and licence on each photo.
+9. **Photo gallery.** Each photo carries a small credit line in its bottom corner (owner's request), plus the licence on `/credits/`.
+9a. **Map:** a free Google Maps embed of the exact location, with a "See photos & reviews on Google Maps" button. It uses the Maps Embed API, which is free and unlimited and needs the owner's free Google Cloud key. Without a key, a plain "Open in Google Maps" link shows instead.
 10. **Nearby places:** cards linking to other place pages.
 11. **Practical information:** entry fees and timings with "last checked" dates and a "check before you go" note.
 12. Email signup ("Get a free itinerary for <state>").
@@ -108,6 +109,10 @@ The front matter is checked against a schema at build time. A *published* page m
 - Every image keeps its author and licence, shown under the photo and listed on a `/credits/` page.
 - **No photo, no publish (builder's call):** a place needs at least a hero photo of the actual place to go live. The gallery is optional, needing 0–5 more photos. A place without a properly licensed real photo stays as an unpublished draft, and the build skips it instead of failing. Photo sourcing never holds up the whole launch. Pexels and Unsplash are used only when the photo really shows that place, and the credits page lists each photo's real licence, whether CC or the Pexels or Unsplash licence.
 - Images load lazily at the right size for each screen.
+- **Not used:** photos copied from Google Maps reviews, from government tourism websites, or from hotel and resort websites without written permission. These are copyrighted, and a credit line doesn't make reuse legal. Claude won't fetch them. The owner can upload a photo themselves if they choose.
+- **Permission route:** Claude drafts photo-permission emails to state tourism boards, hotels and resorts, asking for their media kits. The owner sends them. Permitted photos are added with credit, and the permission is recorded in the image's front matter (`license: permission`, plus the date and who granted it).
+- **Hotel photos** come through the affiliate partners' widgets and APIs (Booking.com, Agoda), which allow it.
+- **Later:** traveller photo submissions, with consent and credit.
 
 ## 7. Weather and "when to travel"
 - **Live:** a small script on each place page calls the Open-Meteo forecast API with the page's coordinates. If the call fails, the box quietly hides.
