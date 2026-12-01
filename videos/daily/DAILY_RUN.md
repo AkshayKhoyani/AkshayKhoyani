@@ -70,6 +70,11 @@ pichle 2 hafte ke posts ka IST time vs likes/comments dekho. Koi slot lagatar ka
 
 Har run sirf apne slot ki EK reel banata hai. Mon–Thu: 7 PM combo. Friday: 7:30 PM weekly W. Sat/Sun: market reel nahi.
 
+## Instagram handle (user 1 Dec 2026)
+- Caption, pehla comment aur screen text mein account hamesha **@financejunction.in** likho. "@FinanceJunction" ya sirf "Finance Junction" (bina .in) KABHI nahi, wo kisi aur ka hai. Voice mein "Finance Junction follow karo" chal sakta hai.
+- Post hone ke baad caption API se nahi badalta (Graph API: Unknown method), isliye post se pehle caption.txt mein handle check karo.
+- Comment pin aur "@mentions kaun kar sakta hai" setting API se nahi hote; user app se karta hai.
+
 ## Har reel ke steps
 1. `git pull`; `cd videos/engine && npm install` (pehli baar).
 2. Research: internet ab khula hai. Official pages (RBI, MoSPI, PIB, BSE) aur badi news sites seedha padho; jo site block kare use chhod do, doosra source lo. Index closes: Yahoo Finance chart API (query1.finance.yahoo.com) + 1 news site se match. Har number SOURCE RULES ke hisaab se. Closing data market band hone ke **baad** lo.
