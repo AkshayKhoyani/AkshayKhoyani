@@ -51,6 +51,13 @@ def exam_for(text):
 
 
 def block(text, compact=False):
+    if not compact:  # best-matching test (exact exam -> state GK for state bodies -> category); see rematch_mocks.py
+        try:
+            import rematch_mocks as _rm
+            m, chips, _why = _rm.pick(text)
+            return f"<style>{CSS}</style>" + _rm.block(m, chips)
+        except Exception as _e:  # fall back to the old rules if the index is unavailable
+            print("highlight: fallback", _e)
     key = exam_for(text)
     full, secs = EXAMS[key]
     chips = "".join(f'<a href="{LINKS[s]}">{html.escape(TITLES[s].replace(" Mock Test", ""))}</a>' for s in secs)
