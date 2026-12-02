@@ -76,6 +76,9 @@ add_filter( 'the_content', function ( $content ) {
 /* ---------- 2. /llms.txt ---------- */
 add_action( 'parse_request', function () {
 	$path = strtok( $_SERVER['REQUEST_URI'] ?? '', '?' );
+	if ( '/llms-full.txt' === $path ) {
+		ej_llms_full();
+	}
 	if ( '/llms.txt' !== $path ) {
 		return;
 	}
@@ -129,10 +132,33 @@ add_action( 'parse_request', function () {
 		$o .= "\n## Daily current affairs\n";
 		foreach ( $ca as $p ) { $o .= $line( $p ); }
 	}
-	$o .= "\n## Sitemaps\n- [XML sitemap index](" . $h . "sitemap_index.xml)\n- [Google News sitemap](" . $h . "news-sitemap.xml)\n";
+	$o .= "\n## Sitemaps\n- [Every page with a one-line summary (llms-full.txt)](" . $h . "llms-full.txt)\n- [XML sitemap index](" . $h . "sitemap_index.xml)\n- [Google News sitemap](" . $h . "news-sitemap.xml)\n";
 	status_header( 200 );
 	header( 'Content-Type: text/plain; charset=UTF-8' );
 	header( 'Cache-Control: public, max-age=3600' );
 	echo $o;
 	exit;
 }, 0 );
+
+/** /llms-full.txt – EVERY published page of the site, grouped by section, with its one-line summary. */
+function ej_llms_full() {
+	$secs = array( 'ej_job' => 'Government jobs', 'post' => 'Posts (older jobs and daily current affairs)', 'ej_result' => 'Results', 'ej_admit_card' => 'Admit cards',
+		'ej_answer_key' => 'Answer keys', 'ej_syllabus' => 'Syllabus & exam pattern', 'ej_schedule' => 'Exam dates', 'ej_exam' => 'Exam preparation hubs & free notes',
+		'ej_test' => 'Free mock tests & previous year papers', 'page' => 'Pages' );
+	$o  = "# Employment Junction (employmentjunction.in) – full index\n\n> Every page of employmentjunction.in with a one-line summary. Short version: " . home_url( '/llms.txt' ) . "\n";
+	foreach ( $secs as $pt => $t ) {
+		if ( ! post_type_exists( $pt ) ) { continue; }
+		$ids = get_posts( array( 'post_type' => $pt, 'numberposts' => -1, 'post_status' => 'publish', 'orderby' => 'date', 'order' => 'DESC', 'fields' => 'ids' ) );
+		if ( ! $ids ) { continue; }
+		$o .= "\n## $t (" . count( $ids ) . ")\n";
+		foreach ( $ids as $id ) {
+			$d  = ej_ai_desc( $id );
+			$o .= '- [' . html_entity_decode( wp_strip_all_tags( get_the_title( $id ) ), ENT_QUOTES, 'UTF-8' ) . '](' . get_permalink( $id ) . ')' . ( $d ? ': ' . html_entity_decode( $d, ENT_QUOTES, 'UTF-8' ) : '' ) . "\n";
+		}
+	}
+	status_header( 200 );
+	header( 'Content-Type: text/plain; charset=UTF-8' );
+	header( 'Cache-Control: public, max-age=3600' );
+	echo $o;
+	exit;
+}
