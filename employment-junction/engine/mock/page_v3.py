@@ -127,7 +127,7 @@ def page(it, quiz, nxt, site_posts, extra):
     g = G.EXAMS.get(it.get("exam_key") or "", {})
     short = g.get("short") or (topic_key(title) if kind in ("topic", "state") else it["label"])
     total_marks = round(sum(len(q) for _, q in it["sections"]) * pos, 2)
-    tag = {"full": "FULL-LENGTH MOCK TEST", "pyq": "PREVIOUS YEAR PAPER", "topic": "TOPIC-WISE TEST", "state": "STATE GK TEST"}[kind]
+    tag = {"full": "FULL-LENGTH MOCK TEST", "pyq": "PREVIOUS YEAR PAPER", "topic": "TOPIC-WISE TEST", "state": "STATE GK TEST", "job": "JOB-WISE MOCK TEST"}[kind]
     stats = [("Questions", n), ("Time", f"{mins} min"), ("Marks", num(total_marks)), ("Negative", f"−{num(neg)}" if neg else "None"),
              ("Sections", len(secs)), ("Price", "FREE")]
     hero = (f'<div class="ejx-hero"><span class="ejx-tag">🎯 {tag} · {YEAR}</span><h2>{E(title)}</h2>'
@@ -140,7 +140,7 @@ def page(it, quiz, nxt, site_posts, extra):
     body, faqs = "", []
     sp = extra.get("site_search") or short
 
-    if kind == "full":
+    if kind in ("full", "job"):
         bp, cover = extra["bp"], extra["cover"]
         if g:
             rows = [("Exam", g["full"]), ("Conducting body", g["body"]), ("Posts / purpose", g["posts"]), ("Qualification", g["qual"]),
@@ -159,7 +159,8 @@ def page(it, quiz, nxt, site_posts, extra):
                  f"<tr><td><b>Total</b></td><td><b>{sum(s['questions'] for s in bp['sections'])}</b></td><td><b>{n}</b></td><td><b>{num(total_marks)}</b></td></tr></tbody></table>"
                  f"<p>⏱️ Time: <b>{bp.get('duration_min') or mins} minutes</b> (official)" + (f" · this mock: {mins} minutes" if bp.get('duration_min') and bp.get('duration_min') != mins else "") +
                  (f'. Pattern source: <a href="{E(bp["source"])}" target="_blank" rel="noopener nofollow">official scheme</a>' if bp.get("source") else "") + ".</p>"
-                 + neg_box(pos, neg) + (f"<p><small>Note: {E(bp['notes'][:400])}</small></p>" if bp.get("notes") else ""))
+                 + (('<div class="ejx-note">ℹ️ <b>Negative marking:</b> not stated in the notification summary – check the official notification. '
+                     'This practice mock is scored without negative marking.</div>') if bp.get("neg_unknown") else neg_box(pos, neg)) + (f"<p><small>Note: {E(bp['notes'][:400])}</small></p>" if bp.get("notes") else ""))
         crow = ""
         for s, cv in zip(bp["sections"], cover):
             tops = ", ".join(f"{E(t)} ({gq})" for t, (_, gq) in cv.items() if gq)
@@ -183,7 +184,8 @@ def page(it, quiz, nxt, site_posts, extra):
                 (f"How many questions are there in the {short} exam?",
                  f"As per the official pattern, {E(it['label'])} has <b>{sum(s['questions'] for s in bp['sections'])} questions</b> in "
                  f"{len(bp['sections'])} sections and the time is {bp.get('duration_min') or mins} minutes."),
-                (f"Is there negative marking in {short}?", f"Yes, −{num(neg)} marks for every wrong answer (+{num(pos)} for a correct one)." if neg else "No, there is no negative marking."),
+                (f"Is there negative marking in {short}?", f"Yes, −{num(neg)} marks for every wrong answer (+{num(pos)} for a correct one)." if neg else
+                 "Check the official notification – this practice mock is scored without negative marking." if bp.get("neg_unknown") or bp.get("neg_odd") else "No, there is no negative marking."),
                 (f"Is this {short} mock test based on the latest syllabus?", "Yes. The sections, number of questions, time and marking follow the official scheme, "
                  "and the topics are spread by the official syllabus and recent papers."),
                 (f"How many {short} mock tests should I attempt?", "Attempt at least one full mock every 2–3 days in the last two months, analyse every mistake, "
@@ -260,9 +262,13 @@ def page(it, quiz, nxt, site_posts, extra):
     html_out = (f"<style>{CSS}</style><div class=\"ejx\">{hero}{toc}{body}{start}</div>" + quiz + f"<div class=\"ejx\">{after}{fq}{related(nxt, site_posts)}</div>"
                 + ld + f'<script type="application/ld+json">{json.dumps(quiz_ld, ensure_ascii=False)}</script>')
     # SEO
-    base = re.sub(r"\s*[–-]\s*(Full Length.*|Topic-wise.*|State Exams.*)$", "", title)
+    base = re.sub(r"\s*[–-]\s*(Full Length.*|Topic-wise.*|State Exams.*|As per Official.*)$", "", title)
     kw_base = (g.get("short") or short)
-    if kind == "full":
+    if kind == "job":
+        lb = it["label"].replace(" exam", "")
+        seo_t = f"{base} – Free Online Test as per Exam Pattern"
+        kws = [f"{lb} mock test", f"{lb} mock test {YEAR}", f"{lb} online test", f"{lb} exam pattern"]
+    elif kind == "full":
         seo_t = f"{base} {YEAR} – Free Online Test with Solutions"
         kws = [f"{it['label']} mock test", f"{kw_base} mock test", f"{kw_base} mock test {YEAR}", f"{kw_base} free mock test", f"{kw_base} online test"]
     elif kind == "pyq":
@@ -272,7 +278,7 @@ def page(it, quiz, nxt, site_posts, extra):
         seo_t = f"{base} {YEAR} – Free Online Test with Answers"
         kws = [f"{short} mock test", f"{short} questions", f"{short} quiz", f"{short} online test"]
     seo_d = (f"Free {base}: {n} questions, {mins} min timer, instant score & solutions. " +
-             (f"Exam pattern, syllabus, selection process and preparation tips for {kw_base}." if kind == "full" else
+             (f"Exam pattern, syllabus, selection process and preparation tips for {kw_base}." if kind in ("full", "job") else
               "Key notes, practice questions with answers and FAQs."))[:158]
     return html_out, {"title": seo_t[:70], "description": seo_d, "keywords": ",".join(dict.fromkeys(k.lower() for k in kws))}
 

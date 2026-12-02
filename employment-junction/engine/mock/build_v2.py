@@ -371,7 +371,7 @@ def publish(items):
                  f"analysis and full solutions. Best practice for <strong>{html.escape(it['label'])}</strong>.</p>")
         quiz = quiz_html(it["title"], it["label"], it["sections"], it["minutes"], it["pos"], it["neg"], nxt, links[it["slug"]])
         g = guides_data.EXAMS.get(it.get("exam_key") or "", {})
-        term = (g.get("search") or [None])[0] or (it["title"].split(" GK")[0] if it["kind"] == "state" else it.get("pyq", {}).get("exam", "").split(" ")[0] if it["kind"] == "pyq" else None)
+        term = (g.get("search") or [None])[0] or it.get("search") or (it["title"].split(" GK")[0] if it["kind"] == "state" else it.get("pyq", {}).get("exam", "").split(" ")[0] if it["kind"] == "pyq" else None)
         if term and term not in SITE_POSTS:
             SITE_POSTS[term] = page_v3.site_posts_for(term, lambda u: json.loads(curl(u) or "[]"))
         content, seo = page_v3.page(it, quiz, nxt, SITE_POSTS.get(term, []) if term else [], extras_for(it, BPS))
@@ -381,7 +381,7 @@ def publish(items):
         if "--no-images" not in ARGS and (not ex.get("featured_media") or "--force-images" in ARGS):
             head = it["title"].split(" – ")
             spec = {"slug": it["slug"], "type": "ej_test", "title": it["title"], "image": {
-                "tag": {"full": "FULL MOCK TEST", "pyq": "PREVIOUS YEAR PAPER", "topic": "TOPIC-WISE TEST", "state": "STATE GK TEST"}[it["kind"]],
+                "tag": {"full": "FULL MOCK TEST", "pyq": "PREVIOUS YEAR PAPER", "topic": "TOPIC-WISE TEST", "state": "STATE GK TEST", "job": "JOB-WISE MOCK TEST"}[it["kind"]],
                 "org": it["label"][:60], "character": it["char"], "theme": it["theme"],
                 "headline": html.escape(head[0]) + (f"<br><em>{html.escape(head[1])}</em>" if len(head) > 1 else ""),
                 "chips": [["Questions", str(n)], ["Time", f"{it['minutes']} min"], ["Price", "FREE", True]]}}
@@ -401,7 +401,8 @@ def publish(items):
     path = os.path.join(HERE, "MOCK_INDEX_V2.json")
     if os.path.exists(path):  # merge: keep items of kinds not rebuilt in this run
         kinds = {it["kind"] for it in items}
-        idx["items"] = [x for x in json.load(open(path))["items"] if x["kind"] not in kinds] + idx["items"]
+        new = {it["slug"] for it in items}
+        idx["items"] = [x for x in json.load(open(path))["items"] if (x["kind"] not in kinds or x["kind"] == "job") and x["slug"] not in new] + idx["items"]
     json.dump(idx, open(path, "w"), indent=1, ensure_ascii=False)
 
 

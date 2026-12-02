@@ -51,11 +51,11 @@ def exam_for(text):
 
 
 def block(text, compact=False):
-    if not compact:  # best-matching test (exact exam -> state GK for state bodies -> category); see rematch_mocks.py
+    if True:  # best-matching test (job-wise mock -> exact exam -> state GK for state bodies -> category); see rematch_mocks.py
         try:
             import rematch_mocks as _rm
-            m, chips, _why = _rm.pick(text)
-            return f"<style>{CSS}</style>" + _rm.block(m, chips)
+            m, chips, _why = _rm.choose(text, text, "")
+            return _rm.block_compact(m, chips) if compact else f"<style>{CSS}</style>" + _rm.block(m, chips)
         except Exception as _e:  # fall back to the old rules if the index is unavailable
             print("highlight: fallback", _e)
     key = exam_for(text)

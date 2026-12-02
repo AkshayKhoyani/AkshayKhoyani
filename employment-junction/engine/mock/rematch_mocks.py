@@ -103,9 +103,24 @@ def pick(text, state_meta=None):
     return main, chips[:3], why
 
 
+def job_mock(title, slug):
+    """Job-wise mock built from this post's own exam pattern (job_mocks.py), by slug or by the same job/exam name."""
+    p = os.path.join(HERE, "JOB_MOCKS.json")
+    if not os.path.exists(p):
+        return None
+    done = json.load(open(p))
+    if slug in done:
+        return done[slug]
+    t = html.unescape(re.sub(r"<[^>]+>", "", title))
+    base = re.split(r"\s+(?:Recruitment|Notification|Vacancy|Bharti|Online Form|Apply Online|Syllabus|Exam Pattern|Admit Card|Hall Ticket|Exam Date|"
+                    r"Exam Schedule|Call Letter|City Intimation|Result|Answer Key)\b", t, flags=re.I)[0].strip(" –-:&")
+    b = re.sub(r"[^a-z0-9]+", "-", base.lower()).strip("-")
+    return next((v for v in done.values() if v.get("base") == b), None)
+
+
 def short(x):
     t = x["title"]
-    t = re.sub(r"\s*[–-]\s*(Full Length.*|Topic-wise.*|State Exams.*)$", "", t)
+    t = re.sub(r"\s*[–-]\s*(Full Length.*|Topic-wise.*|State Exams.*|As per Official.*)$", "", t)
     return t
 
 
@@ -119,10 +134,37 @@ def block(main, chips):
             f'<a class="ejm-fab" href="{main["link"]}">🎯 Mock Test <i>FREE</i></a>')
 
 
-BLOCK_RX = re.compile(r'<div class="ejm"><div class="ejm-in">.*?</div></div>\s*(?:<a class="ejm-fab"[^>]*>.*?</a>)?', re.S)
+def block_compact(main, chips):
+    ch = "".join(f'<a href="{c["link"]}">{html.escape(short(c))}</a>' for c in chips)
+    return (f'<div class="ejm"><div class="ejm-in"><span class="ejm-tag">FREE</span>'
+            f'<h3>Ready for the exam? Take the <b>{html.escape(short(main))}</b></h3>'
+            f'<a class="ejm-go" href="{main["link"]}">🎯 Start Free Mock Test →</a>'
+            f'<div class="ejm-chips">{ch}<a href="{HUB}">All Mock Tests</a></div></div></div>')
+
+
+def choose(text, title, slug):
+    mainx, chips, why = pick(text)
+    jm = job_mock(title, slug)
+    if jm:
+        mainx, chips, why = {"title": jm["title"], "link": jm["link"]}, ([mainx] + chips)[:3], "job pattern"
+    return mainx, chips, why
+
+
+def region(content, name, new):
+    """Replace the whole <!-- ej-name --> … <!-- /ej-name --> region (hubs.py markers); None if the post has no such region."""
+    rx = re.compile(re.escape(f"<!-- ej-{name} -->") + r".*?" + re.escape(f"<!-- /ej-{name} -->"), re.S)
+    if not rx.search(content):
+        return None
+    return rx.sub(lambda _m: f"<!-- ej-{name} -->" + new + f"<!-- /ej-{name} -->", content, count=1)
+
+
+BLOCK_RX = re.compile(r'<div class="ejm"><div class="ejm-in"><span class="ejm-tag">🔥.*?</div></div></div>(?:\s*<a class="ejm-fab"[^>]*>.*?</a>)?'
+                      r'(?:\s*</div>\s*<a class="ejm-fab"[^>]*>.*?</a>)*', re.S)
 
 
 def main():
+    global H
+    import highlight as H
     from collections import Counter
     stats, changed = Counter(), 0
     for pt in ("ej_job", "ej_result", "ej_admit_card", "ej_answer_key", "ej_syllabus", "ej_schedule", "posts"):
@@ -135,20 +177,23 @@ def main():
                 if ONLY and p["slug"] not in ONLY:
                     continue
                 raw = p["content"]["raw"]
-                m = BLOCK_RX.search(raw)
-                if not m:
-                    continue
                 meta = p.get("meta") or {}
                 text = " ".join([p["title"]["raw"], str(meta.get("ej_org_name") or ""), str(meta.get("ej_post_name") or ""), str(meta.get("ej_focus_kw") or "")])
-                mainx, chips, why = pick(text)
-                stats[why.split(" (")[0]] += 1
+                mainx, chips, why = choose(text, p["title"]["raw"], p["slug"])
                 new = block(mainx, chips)
+                content = region(raw, "mock", "<style>" + H.CSS + "</style>" + new)
+                if content is None:
+                    m = BLOCK_RX.search(raw)
+                    if not m:
+                        continue
+                    content = raw[:m.start()] + new + raw[m.end():]
+                content = region(content, "mock2", block_compact(mainx, chips)) or content
+                stats[why.split(" (")[0]] += 1
                 if DRY:
                     print(f"{pt[3:] if pt.startswith('ej_') else pt:11} {p['slug'][:55]:55} -> {short(mainx)[:38]:38} [{why}] + {', '.join(short(c)[:22] for c in chips)}")
                     continue
-                if m.group(0) == new:
+                if content == raw:
                     continue
-                content = raw[:m.start()] + new + raw[m.end():]
                 wp.req("POST", f"/wp/v2/{pt}/{p['id']}", {"content": content})
                 changed += 1
                 print("updated", pt, p["slug"], "->", short(mainx), flush=True)
