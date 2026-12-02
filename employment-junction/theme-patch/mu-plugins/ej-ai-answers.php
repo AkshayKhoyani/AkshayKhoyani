@@ -24,6 +24,9 @@ add_filter( 'the_content', function ( $content ) {
 	}
 	$types = array( 'ej_job' => 'Job', 'ej_result' => 'Result', 'ej_admit_card' => 'Admit Card', 'ej_answer_key' => 'Answer Key', 'ej_syllabus' => 'Syllabus', 'ej_schedule' => 'Exam Date' );
 	$pt    = get_post_type();
+	if ( 'post' === $pt && ! has_category( 'daily-current-affairs' ) ) {
+		$types['post'] = 'Job';   // older job posts that were created as normal posts
+	}
 	if ( ! isset( $types[ $pt ] ) ) {
 		return $content;
 	}
@@ -31,7 +34,7 @@ add_filter( 'the_content', function ( $content ) {
 	$m     = function ( $k ) use ( $id ) { return trim( (string) get_post_meta( $id, $k, true ) ); };
 	$facts = array();
 	if ( $m( 'ej_org_name' ) ) { $facts[] = array( 'Organisation', esc_html( $m( 'ej_org_name' ) ) ); }
-	if ( 'ej_job' === $pt ) {
+	if ( 'ej_job' === $pt || 'post' === $pt ) {
 		if ( $m( 'ej_vacancies' ) && (int) $m( 'ej_vacancies' ) > 0 ) { $facts[] = array( 'Total posts', esc_html( number_format_i18n( (int) $m( 'ej_vacancies' ) ) ) ); }
 		if ( $m( 'ej_start_date' ) ) { $facts[] = array( 'Apply from', esc_html( ej_ai_date( $m( 'ej_start_date' ) ) ) ); }
 		$last = $m( 'ej_last_date' ) ? $m( 'ej_last_date' ) : $m( 'ej_valid_through' );
