@@ -36,6 +36,13 @@
 		.ejhd-top .r .hide-m{display:none}.ejhd-nav a{font-size:14px;padding:11px 12px}
 	}
 	@media(max-width:380px){.ejhd-cta span{display:none}}
+	.ejlang{background:#eef4ff;border-bottom:1px solid #dbe4f3}.ejlang .ejhd-w{display:flex;align-items:center;gap:8px;overflow-x:auto;scrollbar-width:none;padding-top:7px;padding-bottom:7px;white-space:nowrap}
+	.ejlang .ejhd-w::-webkit-scrollbar{display:none}.ejlang .l{flex:0 0 auto;font-size:13px;font-weight:800;color:#0b2a66}
+	.ejlang button{flex:0 0 auto;border:1px solid #c7d6f2;background:#fff;color:#0b2a66;font:700 13.5px/1 inherit;font-family:inherit;padding:6px 11px;border-radius:999px;cursor:pointer}
+	.ejlang button:hover{border-color:#2563eb;color:#1d4ed8}.ejlang button.on{background:#0b3d91;border-color:#0b3d91;color:#fff}
+	.ejlang button.hi{background:#fff7ed;border-color:#fdba74;color:#9a3412}.ejlang button.hi.on{background:#ea580c;border-color:#ea580c;color:#fff}
+	.goog-te-banner-frame,.goog-te-gadget,#goog-gt-tt,.goog-te-balloon-frame,.VIpgJd-ZVi9od-ORHb-OEVmcd,.VIpgJd-ZVi9od-aZ2wEe-wOHMyf{display:none!important}
+	body{top:0!important}.goog-text-highlight{background:none!important;box-shadow:none!important}
 	/* the old header pieces are not rendered any more */
 	.site-header,.site-topbar{display:none!important}
 	</style>
@@ -106,6 +113,36 @@ $ejhd_nav   = array(
 			<?php endforeach; ?>
 		</ul>
 	</nav>
+	<div class="ejlang notranslate" translate="no" aria-label="Read in your language">
+		<div class="ejhd-w">
+			<span class="l">🌐 अपनी भाषा में पढ़ें:</span>
+			<?php
+			$ejl = array( 'hi' => 'हिंदी', 'gu' => 'ગુજરાતી', 'mr' => 'मराठी', 'bn' => 'বাংলা', 'ta' => 'தமிழ்', 'te' => 'తెలుగు', 'kn' => 'ಕನ್ನಡ',
+				'ml' => 'മലയാളം', 'pa' => 'ਪੰਜਾਬੀ', 'or' => 'ଓଡ଼ିଆ', 'as' => 'অসমীয়া', 'ur' => 'اردو', 'en' => 'English' );
+			foreach ( $ejl as $ejl_c => $ejl_n ) {
+				echo '<button type="button" class="' . ( 'hi' === $ejl_c ? 'hi' : '' ) . '" data-l="' . esc_attr( $ejl_c ) . '" lang="' . esc_attr( $ejl_c ) . '">' . esc_html( $ejl_n ) . '</button>';
+			}
+			?>
+		</div>
+	</div>
+	<div id="ej_gt" style="display:none"></div>
+	<script>
+	(function(){
+		var cur=(document.cookie.match(/googtrans=\/en\/([a-zA-Z-]+)/)||[])[1]||'en';
+		document.querySelectorAll('.ejlang button').forEach(function(b){
+			if(b.getAttribute('data-l')===cur){b.className+=' on';}
+			b.addEventListener('click',function(){
+				var l=b.getAttribute('data-l'),h=location.hostname,v=(l==='en')?'':'/en/'+l,x=(l==='en')?';expires=Thu, 01 Jan 1970 00:00:00 GMT':'';
+				document.cookie='googtrans='+v+';path=/'+x;document.cookie='googtrans='+v+';path=/;domain=.'+h.replace(/^www\./,'')+x;
+				location.reload();
+			});
+		});
+		if(cur!=='en'){
+			window.ejGT=function(){new google.translate.TranslateElement({pageLanguage:'en',autoDisplay:false},'ej_gt');};
+			var s=document.createElement('script');s.src='https://translate.google.com/translate_a/element.js?cb=ejGT';s.async=true;document.head.appendChild(s);
+		}
+	})();
+	</script>
 </div>
 
 <main id="content">
