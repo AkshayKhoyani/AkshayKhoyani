@@ -19,6 +19,69 @@ function ej_ai_date( $ymd ) {
 /* (The visible "Quick Answer" box was removed on the owner's request: job posts already show a Quick Summary box,
  * so the same facts appeared twice. Machine-readable versions stay: /llms.txt, /llms-full.txt and the JSON-LD schema.) */
 
+/* ---------- Live application status inside the post's own "Quick Summary" box (jobs) ----------
+ * Adds "✅ Open – N days left" / "⏰ Last day today" / "❌ Closed" next to the Last Date, worked out from the job's
+ * ej_last_date field at page-view time, so the status is always correct without editing the post. */
+add_filter( 'the_content', function ( $content ) {
+	if ( is_admin() || ! is_singular( 'ej_job' ) || ! in_the_loop() || ! is_main_query() ) {
+		return $content;
+	}
+	$id   = get_the_ID();
+	$last = trim( (string) get_post_meta( $id, 'ej_last_date', true ) );
+	if ( ! $last ) { $last = trim( (string) get_post_meta( $id, 'ej_valid_through', true ) ); }
+	$ts = $last ? strtotime( $last ) : false;
+	if ( ! $ts && preg_match( '#<small>\s*Last Date\s*</small>\s*<b>(.*?)</b>#is', $content, $lm ) ) {
+		// fallback: read the date written in the Quick Summary itself, e.g. "22 December 2026" or "22.12.2026"
+		$txt = wp_strip_all_tags( $lm[1] );
+		if ( preg_match( '#\b(\d{1,2})(?:st|nd|rd|th)?\s+(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\.?,?\s+(20\d\d)\b#i', $txt, $dm ) ) {
+			$ts = strtotime( $dm[1] . ' ' . $dm[2] . ' ' . $dm[3] );
+		} elseif ( preg_match( '#\b(\d{1,2})[./-](\d{1,2})[./-](20\d\d)\b#', $txt, $dm ) ) {
+			$ts = strtotime( $dm[3] . '-' . $dm[2] . '-' . $dm[1] );
+		}
+	}
+	$add_cell = '';
+	if ( ! $ts && false !== strpos( $content, 'ejp-sum' ) ) {
+		// summary has no Last Date cell: take the date from the post's own text ("Last Date to Apply 22 December 2026")
+		$plain = preg_replace( '#\s+#', ' ', html_entity_decode( wp_strip_all_tags( $content ), ENT_QUOTES, 'UTF-8' ) );
+		if ( preg_match( '#(?:Last|Closing) [Dd]ate(?: to [Aa]pply| for [Oo]nline [Aa]pplication| of [Aa]pplication)?[^0-9]{0,25}?(\d{1,2})(?:st|nd|rd|th)?\s+(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\.?,?\s+(20\d\d)#', $plain, $dm ) ) {
+			$ts = strtotime( $dm[1] . ' ' . $dm[2] . ' ' . $dm[3] );
+		} elseif ( preg_match( '#(?:Last|Closing) [Dd]ate(?: to [Aa]pply)?[^0-9]{0,25}?(\d{1,2})[./-](\d{1,2})[./-](20\d\d)#', $plain, $dm ) ) {
+			$ts = strtotime( $dm[3] . '-' . $dm[2] . '-' . $dm[1] );
+		}
+		if ( $ts ) {
+			$add_cell = wp_date( 'j F Y', $ts );
+		}
+	}
+	if ( ! $ts || false === strpos( $content, 'ejp-sum' ) ) {
+		return $content;
+	}
+	if ( ! $add_cell && ! preg_match( '#<small>\s*Last Date\s*</small>#i', $content ) ) {
+		$add_cell = wp_date( 'j F Y', $ts );   // date known from the post's field, but the summary has no Last Date cell
+	}
+	$today = strtotime( wp_date( 'Y-m-d' ) );
+	$days  = (int) round( ( strtotime( wp_date( 'Y-m-d', $ts ) ) - $today ) / DAY_IN_SECONDS );
+	if ( $days > 1 ) {
+		$st = array( 'open', '✅ Applications open · ' . $days . ' days left' );
+	} elseif ( 1 === $days ) {
+		$st = array( 'soon', '⏰ Open · last date tomorrow' );
+	} elseif ( 0 === $days ) {
+		$st = array( 'soon', '⏰ Open · today is the last date' );
+	} else {
+		$st = array( 'closed', '❌ Applications closed' );
+	}
+	$badge = '<span class="ej-st ej-st-' . $st[0] . '">' . esc_html( $st[1] ) . '</span>';
+	$css   = '<style>.ej-st{display:inline-block;margin-top:6px;padding:3px 10px;border-radius:999px;font-size:12.5px;font-weight:800}'
+		. '.ej-st-open{background:#dcfce7;color:#166534}.ej-st-soon{background:#fef3c7;color:#92400e}.ej-st-closed{background:#fee2e2;color:#991b1b}</style>';
+	$n = 0;
+	if ( $add_cell ) {
+		$cell    = '<div class="hot"><small>Last Date</small><b>' . esc_html( $add_cell ) . '</b>' . $badge . '</div>';
+		$content = preg_replace( '#(<div class="ejp-g">(?:\s*<div[^>]*>(?:(?!</div>).)*</div>)*)#is', '$1' . $cell, $content, 1, $n );
+	} else {
+		$content = preg_replace( '#(<small>\s*Last Date\s*</small>\s*<b>.*?</b>)#is', '$1' . $badge, $content, 1, $n );
+	}
+	return $n ? $css . $content : $content;
+}, 20 );
+
 /* ---------- 2. /llms.txt ---------- */
 add_action( 'parse_request', function () {
 	$path = strtok( $_SERVER['REQUEST_URI'] ?? '', '?' );
