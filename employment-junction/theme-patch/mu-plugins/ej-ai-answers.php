@@ -1,8 +1,7 @@
 <?php
-/* Plugin Name: EJ AI answers (Quick Answer box + llms.txt)
- * Description: 1) A "Quick Answer" box at the top of every job / result / admit card / answer key / syllabus / exam date post,
- * built from the post's own structured fields (organisation, posts, last date, pay, official link) – the one-line answer AI search
- * tools (ChatGPT, Perplexity, Google) quote. 2) A complete, always-fresh /llms.txt (replaces the short Rank Math one). */
+/* Plugin Name: EJ AI files (llms.txt + llms-full.txt)
+ * Description: Machine-readable files for AI search tools (ChatGPT, Claude, Perplexity …): an always-fresh /llms.txt
+ * (main sections + latest posts) and /llms-full.txt (every page with its one-line summary). Nothing is shown on the pages. */
 
 function ej_ai_desc( $id ) {
 	$d = get_post_meta( $id, 'rank_math_description', true );
@@ -17,61 +16,8 @@ function ej_ai_date( $ymd ) {
 	return $t ? date_i18n( 'j M Y', $t ) : '';
 }
 
-/* ---------- 1. Quick Answer box ---------- */
-add_filter( 'the_content', function ( $content ) {
-	if ( is_admin() || ! is_singular() || ! in_the_loop() || ! is_main_query() ) {
-		return $content;
-	}
-	$types = array( 'ej_job' => 'Job', 'ej_result' => 'Result', 'ej_admit_card' => 'Admit Card', 'ej_answer_key' => 'Answer Key', 'ej_syllabus' => 'Syllabus', 'ej_schedule' => 'Exam Date' );
-	$pt    = get_post_type();
-	if ( 'post' === $pt && ! has_category( 'daily-current-affairs' ) ) {
-		$types['post'] = 'Job';   // older job posts that were created as normal posts
-	}
-	if ( ! isset( $types[ $pt ] ) ) {
-		return $content;
-	}
-	$id    = get_the_ID();
-	$m     = function ( $k ) use ( $id ) { return trim( (string) get_post_meta( $id, $k, true ) ); };
-	$facts = array();
-	if ( $m( 'ej_org_name' ) ) { $facts[] = array( 'Organisation', esc_html( $m( 'ej_org_name' ) ) ); }
-	if ( 'ej_job' === $pt || 'post' === $pt ) {
-		if ( $m( 'ej_vacancies' ) && (int) $m( 'ej_vacancies' ) > 0 ) { $facts[] = array( 'Total posts', esc_html( number_format_i18n( (int) $m( 'ej_vacancies' ) ) ) ); }
-		if ( $m( 'ej_start_date' ) ) { $facts[] = array( 'Apply from', esc_html( ej_ai_date( $m( 'ej_start_date' ) ) ) ); }
-		$last = $m( 'ej_last_date' ) ? $m( 'ej_last_date' ) : $m( 'ej_valid_through' );
-		if ( $last && strtotime( $last ) ) {
-			$past    = strtotime( $last . ' 23:59:59' ) < current_time( 'timestamp' );
-			$facts[] = array( 'Last date', esc_html( ej_ai_date( $last ) ) . ( $past ? ' <b style="color:#b91c1c">(closed)</b>' : ' <b style="color:#15803d">(open)</b>' ) );
-		}
-		if ( $m( 'ej_salary_min' ) && $m( 'ej_salary_max' ) ) {
-			$facts[] = array( 'Pay', '₹' . esc_html( number_format_i18n( (int) $m( 'ej_salary_min' ) ) ) . ' – ₹' . esc_html( number_format_i18n( (int) $m( 'ej_salary_max' ) ) ) . ' per month' );
-		}
-		if ( $m( 'ej_state_name' ) ) { $facts[] = array( 'Location', esc_html( $m( 'ej_state_name' ) ) ); }
-	}
-	$official = $m( 'ej_apply_url' ) ? $m( 'ej_apply_url' ) : $m( 'ej_notification_url' );
-	if ( $official ) {
-		$host    = wp_parse_url( $official, PHP_URL_HOST );
-		$facts[] = array( 'Official link', '<a href="' . esc_url( $official ) . '" target="_blank" rel="noopener nofollow">' . esc_html( $host ? $host : 'official website' ) . ' ↗</a>' );
-	}
-	$desc = ej_ai_desc( $id );
-	if ( ! $desc && ! $facts ) {
-		return $content;
-	}
-	$rows = '';
-	foreach ( $facts as $f ) {
-		$rows .= '<div><small>' . esc_html( $f[0] ) . '</small><span>' . $f[1] . '</span></div>';
-	}
-	$box = '<style>.ej-qa{border:2px solid #16a34a;background:linear-gradient(180deg,#f0fdf4,#fff);border-radius:16px;padding:14px 16px;margin:0 0 20px}'
-		. '.ej-qa .h{font-weight:900;color:#15803d;font-size:14px;letter-spacing:.6px;text-transform:uppercase;margin-bottom:6px}'
-		. '.ej-qa p{margin:0 0 10px!important;font-size:16.5px;line-height:1.6;color:#0f172a;font-weight:600}'
-		. '.ej-qa .g{display:grid;gap:8px;grid-template-columns:repeat(2,minmax(0,1fr))}@media(min-width:700px){.ej-qa .g{grid-template-columns:repeat(3,minmax(0,1fr))}}'
-		. '.ej-qa .g div{background:#fff;border:1px solid #dcfce7;border-radius:10px;padding:7px 10px}'
-		. '.ej-qa small{display:block;color:#64748b;font-size:11.5px;font-weight:800;text-transform:uppercase;letter-spacing:.5px}'
-		. '.ej-qa span{font-weight:800;color:#0f172a;font-size:14.5px;overflow-wrap:anywhere}.ej-qa .u{margin-top:8px;font-size:12.5px;color:#64748b}</style>'
-		. '<div class="ej-qa" id="quick-answer"><div class="h">⚡ Quick Answer – ' . esc_html( $types[ $pt ] ) . '</div>'
-		. ( $desc ? '<p>' . esc_html( $desc ) . '</p>' : '' ) . ( $rows ? '<div class="g">' . $rows . '</div>' : '' )
-		. '<div class="u">Updated: ' . esc_html( get_the_modified_date( 'j M Y' ) ) . ' · Verify every detail on the official website before applying.</div></div>';
-	return $box . $content;
-}, 5 );
+/* (The visible "Quick Answer" box was removed on the owner's request: job posts already show a Quick Summary box,
+ * so the same facts appeared twice. Machine-readable versions stay: /llms.txt, /llms-full.txt and the JSON-LD schema.) */
 
 /* ---------- 2. /llms.txt ---------- */
 add_action( 'parse_request', function () {
