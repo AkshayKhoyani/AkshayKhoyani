@@ -22,5 +22,8 @@
  "rotate-image": 718,
  "watermark-pdf": 723,
  "add-page-numbers": 725,
- "jpg-to-pdf": 727
+ "jpg-to-pdf": 727,
+ "split-pdf": 732,
+ "merge-pdf": 734,
+ "rotate-pdf": 736
 }
