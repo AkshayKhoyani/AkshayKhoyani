@@ -1,0 +1,178 @@
+<style>
+#sp-root{container-type:inline-size;position:relative}
+#sp-root.sp-dz::after{content:'Drop PDF to open it';position:absolute;inset:0;border:3px dashed var(--a);border-radius:16px;background:rgba(var(--a2),.12);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:1.2em;z-index:5;pointer-events:none}
+.sp-lay{display:grid;gap:16px}
+.sp-side{display:grid;gap:14px;align-content:start}
+@container (min-width:760px){.sp-lay{grid-template-columns:minmax(0,1fr) 300px}.sp-side{position:sticky;top:12px;order:2}.sp-main{order:1}.sp-sbar{display:none!important}}
+.sp-seg{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.sp-seg button{border:1px solid var(--ln);background:transparent;color:inherit;border-radius:10px;padding:9px 6px;font:inherit;font-size:13.5px;font-weight:600;cursor:pointer;line-height:1.25}
+.sp-seg button[aria-pressed=true]{border-color:var(--a);background:rgba(var(--a2),.14);box-shadow:inset 0 0 0 1px var(--a)}
+.sp-bar{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.sp-sb{border:1px solid var(--ln);background:transparent;color:inherit;border-radius:8px;padding:6px 10px;font:inherit;font-size:13px;font-weight:600;cursor:pointer;min-height:34px;display:inline-flex;align-items:center;gap:5px}
+.sp-sb:hover{border-color:var(--a)}.sp-sb:disabled{opacity:.45;cursor:not-allowed}
+.tk button:focus-visible,.sp-tile:focus-visible{outline:3px solid rgba(var(--a2),.55);outline-offset:2px}
+#sp-grid{--c:118px;display:grid;grid-template-columns:repeat(auto-fill,minmax(var(--c),1fr));gap:10px;user-select:none;-webkit-user-select:none}
+.sp-tile{-webkit-tap-highlight-color:transparent;position:relative;border:2px solid var(--ln);border-radius:12px;padding:6px;background:rgba(128,128,128,.06);cursor:pointer;display:flex;flex-direction:column;gap:5px;transition:border-color .15s,opacity .15s,background-color .15s}
+.sp-th{aspect-ratio:1/1;display:flex;align-items:center;justify-content:center;overflow:hidden;border-radius:8px;background:rgba(128,128,128,.08)}
+.sp-th canvas{max-width:100%;max-height:100%;display:block;background:#fff;box-shadow:0 1px 5px rgba(0,0,0,.25);animation:spf .25s ease}
+@keyframes spf{from{opacity:0}to{opacity:1}}
+.sp-ph{font-size:22px;font-weight:700;opacity:.25}
+.sp-ft{display:flex;justify-content:space-between;align-items:center;font-size:12.5px;font-weight:600;gap:4px;min-height:22px}
+.sp-tag{font-size:11px;padding:2px 7px;border-radius:999px;color:#fff;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:72%}
+.sp-tag:empty{display:none}
+.sp-ck{position:absolute;top:11px;left:11px;width:24px;height:24px;border-radius:50%;border:2px solid #fff;background:rgba(15,23,42,.35);display:none;align-items:center;justify-content:center;box-shadow:0 1px 4px rgba(0,0,0,.35);color:#fff}
+.sp-m-sel .sp-ck{display:flex}
+.sp-tile.sp-on .sp-ck{background:var(--a)}
+.sp-m-sel .sp-tile.sp-on{border-color:var(--a);background:rgba(var(--a2),.12)}
+.sp-tile.sp-off{opacity:.4}
+.sp-zm{position:absolute;top:10px;right:10px;width:30px;height:30px;border-radius:8px;border:1px solid rgba(255,255,255,.7);background:rgba(15,23,42,.55);color:#fff;display:flex;align-items:center;justify-content:center;cursor:pointer;opacity:0;transition:opacity .15s;padding:0}
+.sp-tile:hover .sp-zm,.sp-tile:focus-within .sp-zm,.sp-zm:focus-visible{opacity:1}
+@media(hover:none){.sp-zm{opacity:.85}}
+#sp-plan{font-size:13.5px;max-height:240px}
+#sp-plan div{display:flex;gap:8px;align-items:baseline;padding:2px 0}
+#sp-plan i{flex:0 0 10px;height:10px;border-radius:3px;display:inline-block}
+#sp-plan span{overflow-wrap:anywhere}
+.sp-sbar{position:sticky;bottom:8px;z-index:3;display:flex;gap:8px;align-items:center;justify-content:space-between;padding:8px 8px 8px 14px;border:1px solid var(--ln);border-radius:12px;background:var(--sp-bg,rgba(255,255,255,.94));backdrop-filter:blur(6px);margin-top:12px;font-size:13.5px;font-weight:600}
+.dark .sp-sbar{--sp-bg:rgba(15,23,42,.94)}
+.sp-lb{position:fixed;inset:0;z-index:99999;background:rgba(2,6,23,.9);display:flex;flex-direction:column;color:#fff}
+.sp-lb .sp-sb{color:#fff;border-color:rgba(255,255,255,.35)}
+.sp-lbb{display:flex;flex-wrap:wrap;gap:6px;align-items:center;justify-content:center;padding:10px}
+.sp-lbv{flex:1;overflow:auto;padding:10px;text-align:center;touch-action:pan-x pan-y pinch-zoom}
+.sp-lbv canvas{background:#fff;box-shadow:0 4px 30px rgba(0,0,0,.5);display:inline-block}
+#sp-done table{margin-top:8px}
+#sp-done a{color:var(--a);font-weight:600;cursor:pointer}
+</style>
+<div id="sp-root">
+<div class="tk-card tk-grid">
+<div class="tk-drop" id="sp-drop" tabindex="0" role="button" aria-label="Choose a PDF file to split"><input type="file" accept="application/pdf,.pdf"><b id="sp-dropt">Drop a PDF here or click to choose</b><div class="tk-muted">See every page, pick what you need and split · runs entirely in your browser, nothing is uploaded</div></div>
+<div id="sp-app" class="tk-hide">
+<div class="sp-lay">
+<aside class="sp-side">
+<div><span class="tk-l" id="sp-ml">How do you want to split?</span><div class="sp-seg" role="group" aria-labelledby="sp-ml"><button data-m="sel" aria-pressed="true">Select pages</button><button data-m="rng" aria-pressed="false">By ranges</button><button data-m="every" aria-pressed="false">Every N pages</button><button data-m="single" aria-pressed="false">Single pages</button></div></div>
+<div id="sp-o-sel" class="tk-grid" style="gap:10px">
+<div><label for="sp-pick">Pages (type or click thumbnails)</label><input type="text" id="sp-pick" placeholder="e.g. 1-3, 5, 8-" autocomplete="off" inputmode="text"></div>
+<div><label for="sp-out">Output</label><select id="sp-out"><option value="one">One PDF with the selected pages</option><option value="each">Each selected page as its own PDF</option></select></div>
+</div>
+<div id="sp-o-rng" class="tk-hide"><label for="sp-rng">Ranges – each becomes one PDF</label><input type="text" id="sp-rng" placeholder="1-3, 4-6, 7-" autocomplete="off"><div class="tk-muted" style="margin-top:6px">Separate ranges with commas. "7-" means page 7 to the end.</div></div>
+<div id="sp-o-every" class="tk-hide"><label for="sp-n">Pages per file</label><input type="number" id="sp-n" min="1" value="2"></div>
+<div id="sp-o-single" class="tk-hide tk-muted">Every page becomes its own PDF file.</div>
+<div><label for="sp-name">File name</label><input type="text" id="sp-name" autocomplete="off"></div>
+<div class="tk-out" id="sp-plan" aria-live="polite"></div>
+<button class="tk-btn tk-full" id="sp-go">Split PDF</button>
+<div id="sp-prog" class="tk-hide"><div class="tk-bar"><i id="sp-pbar" style="width:0"></i></div></div>
+<div id="sp-st" class="tk-muted" role="status"></div>
+</aside>
+<div class="sp-main">
+<div class="sp-bar" style="justify-content:space-between;margin-bottom:10px">
+<div class="sp-bar" id="sp-selbar"><button class="sp-sb" data-s="all">All</button><button class="sp-sb" data-s="none">None</button><button class="sp-sb" data-s="odd">Odd</button><button class="sp-sb" data-s="even">Even</button><button class="sp-sb" data-s="inv">Invert</button></div>
+<div class="sp-bar"><button class="sp-sb" id="sp-undo" aria-label="Undo (Ctrl+Z)" title="Undo (Ctrl+Z)" disabled><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 14 4 9l5-5"/><path d="M4 9h11a5 5 0 0 1 0 10h-3"/></svg></button><button class="sp-sb" id="sp-redo" aria-label="Redo (Ctrl+Shift+Z)" title="Redo (Ctrl+Shift+Z)" disabled><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="m15 14 5-5-5-5"/><path d="M20 9H9a5 5 0 0 0 0 10h3"/></svg></button><button class="sp-sb" id="sp-zo" aria-label="Smaller thumbnails" title="Smaller thumbnails">−</button><button class="sp-sb" id="sp-zi" aria-label="Larger thumbnails" title="Larger thumbnails">+</button><button class="sp-sb" id="sp-new">Start over</button></div>
+</div>
+<div class="tk-muted" id="sp-hint" style="margin-bottom:10px;font-size:13px"></div>
+<div id="sp-grid" class="sp-m-sel" role="group" aria-label="Pages"></div>
+<div class="sp-sbar"><span id="sp-sbt"></span><button class="tk-btn" id="sp-go2" style="padding:8px 14px">Split</button></div>
+</div>
+</div>
+</div>
+<div id="sp-done" class="tk-out tk-hide" role="region" aria-label="Result"></div>
+</div>
+<div id="sp-lb" class="sp-lb tk-hide" role="dialog" aria-modal="true" aria-label="Page preview"><div class="sp-lbb"><button class="sp-sb" id="sp-lp" aria-label="Previous page">‹</button><b id="sp-ll" style="min-width:90px;text-align:center"></b><button class="sp-sb" id="sp-ln" aria-label="Next page">›</button><button class="sp-sb" id="sp-lzo" aria-label="Zoom out">−</button><span id="sp-lz" style="min-width:48px;text-align:center"></span><button class="sp-sb" id="sp-lzi" aria-label="Zoom in">+</button><button class="sp-sb" id="sp-lfit">Fit</button><button class="sp-sb" id="sp-l100">100%</button><button class="sp-sb" id="sp-lx" aria-label="Close preview">Close</button></div><div class="sp-lbv" id="sp-lbv"><canvas id="sp-lc"></canvas></div></div>
+</div>
+<script>
+(function(){
+var $=function(i){return document.getElementById(i)};
+var CDN='https://cdn.jsdelivr.net/npm/',PJ=CDN+'pdfjs-dist@3.11.174/build/pdf.min.js',PW=CDN+'pdfjs-dist@3.11.174/build/pdf.worker.min.js',PL=CDN+'pdf-lib@1.17.1/dist/pdf-lib.min.js',JZ=CDN+'jszip@3.10.1/dist/jszip.min.js';
+var COL=['#2563eb','#db2777','#16a34a','#ea580c','#7c3aed','#0891b2','#ca8a04','#dc2626','#4f46e5','#0d9488'];
+var KEY='tk-split-pdf',pref={m:'sel',out:'one',n:2,c:window.innerWidth<520?92:118};try{var sv=JSON.parse(localStorage.getItem(KEY)||'{}');for(var k in sv)pref[k]=sv[k]}catch(e){}
+function savePref(){try{localStorage.setItem(KEY,JSON.stringify(pref))}catch(e){}}
+var pd=null,lib=null,libP=null,N=0,tiles=[],base='document',S={m:pref.m,sel:[],rng:'',n:pref.n,out:pref.out},hist=[],fut=[],last=-1,io=null,q=[],busy=false,gen=0,results=[],zipBlob=null,t0=0,firstT=0;
+function st(t,c){$('sp-st').className=c||'tk-muted';$('sp-st').textContent=t||''}
+function prog(p){$('sp-prog').classList.toggle('tk-hide',p==null);if(p!=null)$('sp-pbar').style.width=Math.round(p*100)+'%'}
+function libs(){return TK.load(PJ).then(function(){pdfjsLib.GlobalWorkerOptions.workerSrc=PW})}
+function pre(){libs();TK.load(PL)}
+['pointerenter','focusin','touchstart'].forEach(function(e){$('sp-drop').addEventListener(e,pre,{once:true,passive:true})});
+$('sp-drop').addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();$('sp-drop').querySelector('input').click()}});
+function errText(e,f){var m=(e&&(e.message||e.name))||String(e);if(e&&e.name==='PasswordException')return f+' is protected with a password. Open it in a PDF reader, remove the password (or use an Unlock PDF tool), then try again.';if(/encrypt/i.test(m))return f+' is encrypted with a permissions password, so its pages cannot be copied. Remove the protection first, then try again.';if(e&&(e.name==='InvalidPDFException'||/Invalid PDF|No PDF header|Failed to parse/i.test(m)))return f+' looks damaged or is not a real PDF. Try re-saving it from a PDF reader.';if(e instanceof RangeError||/memory|allocation/i.test(m))return f+' is too large for your browser to process. Close other tabs or try a desktop browser.';return 'Could not process '+f+': '+m}
+// ---------- open ----------
+function open(f){if(!f)return;if(!/pdf$/i.test(f.type)&&!/\.pdf$/i.test(f.name)){st('"'+f.name+'" is not a PDF. Please choose a .pdf file.','tk-err');$('sp-app').classList.contains('tk-hide')&&showDropErr('"'+f.name+'" is not a PDF. Please choose a .pdf file.');return}
+if(f.size>1.5e9){showDropErr(f.name+' is larger than 1.5 GB – too large to open in a browser.');return}
+t0=performance.now();firstT=0;delete root.dataset.first;delete root.dataset.all;showDropErr('');$('sp-dropt').textContent='Opening '+f.name+'…';
+var bytes;Promise.all([f.arrayBuffer(),libs()]).then(function(r){bytes=new Uint8Array(r[0]);return pdfjsLib.getDocument({data:bytes.slice()}).promise}).then(function(d){
+if(pd)pd.destroy();pd=d;N=d.numPages;gen++;base=(f.name.replace(/\.pdf$/i,'')||'document').replace(/[\\/:*?"<>|]+/g,'_');$('sp-name').value=base;
+libP=TK.load(PL).then(function(){return PDFLib.PDFDocument.load(bytes,{updateMetadata:false})}).then(function(x){lib=x;return x});var myP=libP;libP.catch(function(e){if(libP!==myP)return;reset();showDropErr(errText(e,f.name))});
+S={m:S.m,sel:[],rng:'1-'+Math.ceil(N/2)+(N>1?', '+(Math.ceil(N/2)+1)+'-':''),n:S.n,out:S.out};if(N===1)S.rng='1';hist=[];fut=[];last=-1;
+$('sp-drop').classList.add('tk-hide');$('sp-app').classList.remove('tk-hide');$('sp-done').classList.add('tk-hide');build();sync();st(f.name+' · '+N+' page'+(N>1?'s':'')+' · '+TK.size(f.size))}).catch(function(e){$('sp-dropt').textContent='Drop a PDF here or click to choose';showDropErr(errText(e,f.name))})}
+function showDropErr(t){var el=$('sp-derr');if(!el){el=document.createElement('div');el.id='sp-derr';el.className='tk-err';el.setAttribute('role','alert');$('sp-drop').after(el)}el.textContent=t;el.classList.toggle('tk-hide',!t)}
+TK.drop($('sp-drop'),function(fs){var f=fs[0];$('sp-drop').querySelector('input').value='';open(f)});
+// drag a file anywhere on the tool
+var root=$('sp-root'),dz=0;root.addEventListener('dragenter',function(e){if(e.dataTransfer&&[].indexOf.call(e.dataTransfer.types,'Files')>=0){dz++;root.classList.add('sp-dz')}});root.addEventListener('dragleave',function(){if(--dz<=0){dz=0;root.classList.remove('sp-dz')}});root.addEventListener('dragover',function(e){if(e.dataTransfer&&[].indexOf.call(e.dataTransfer.types,'Files')>=0)e.preventDefault()});root.addEventListener('drop',function(e){dz=0;root.classList.remove('sp-dz');if(e.defaultPrevented||!e.dataTransfer.files.length)return;e.preventDefault();open(e.dataTransfer.files[0])});
+// ---------- thumbnails (lazy, visible first) ----------
+var CK='<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>',ZM='<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2M11 8v6M8 11h6"/></svg>';
+function build(){var g=$('sp-grid');g.innerHTML='';if(io)io.disconnect();q=[];busy=false;tiles=[];var fr=document.createDocumentFragment();
+io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){var t=tiles[+e.target.dataset.i];if(t&&!t.done&&!t.hot){t.hot=1;q.unshift(t);pump()}}})},{rootMargin:'400px 0px'});
+for(var i=0;i<N;i++){var el=document.createElement('div');el.className='sp-tile';el.dataset.i=i;el.tabIndex=i===0?0:-1;el.setAttribute('role','button');el.innerHTML='<div class="sp-th"><span class="sp-ph">'+(i+1)+'</span></div><span class="sp-ck">'+CK+'</span><button class="sp-zm" tabindex="-1" aria-label="Preview page '+(i+1)+'" title="Preview">'+ZM+'</button><div class="sp-ft"><span>'+(i+1)+'</span><span class="sp-tag"></span></div>';tiles.push({i:i,el:el});fr.appendChild(el)}g.appendChild(fr);tiles.forEach(function(t){io.observe(t.el)});setTimeout(fill,60)}
+function fill(){var g=gen;if(g!==gen)return;tiles.forEach(function(t){if(!t.done&&!t.hot)q.push(t)});pump()}
+function pump(){if(busy||!pd)return;var t;while((t=q.shift())&&t.done);if(!t)return;busy=true;var g=gen,d=pd;
+d.getPage(t.i+1).then(function(pg){var v=pg.getViewport({scale:1}),dpr=Math.min(2,window.devicePixelRatio||1),s=Math.min(.5,170*dpr/Math.max(v.width,v.height)),vp=pg.getViewport({scale:s}),c=document.createElement('canvas');c.width=Math.ceil(vp.width);c.height=Math.ceil(vp.height);c.setAttribute('aria-hidden','true');return pg.render({canvasContext:c.getContext('2d',{alpha:false}),viewport:vp}).promise.then(function(){pg.cleanup();if(g!==gen)return;t.done=1;var th=t.el.querySelector('.sp-th');th.innerHTML='';th.appendChild(c);if(!firstT){firstT=performance.now()-t0;root.dataset.first=Math.round(firstT)}})}).catch(function(){}).then(function(){busy=false;if(g===gen){if(tiles.every(function(x){return x.done}))root.dataset.all=Math.round(performance.now()-t0);setTimeout(pump,0)}})}
+// ---------- ranges ----------
+function parse(s,n){var out=[],toks=String(s).split(/[,;]+/);for(var j=0;j<toks.length;j++){var tok=toks[j].replace(/\s+/g,'');if(!tok)continue;var m=tok.match(/^(\d*)(?:[-–—](\d*))?$/);if(!m||(m[1]===''&&(m[2]===undefined||m[2]==='')))return {err:'"'+tok+'" is not a valid page or range. Use numbers like 3 or 1-5.'};var a=m[1]===''?1:+m[1],b=m[2]===undefined?a:(m[2]===''?n:+m[2]);if(a<1||b<1)return {err:'Page numbers start at 1 ("'+tok+'").'};if(a>n||b>n)return {err:'Page '+Math.max(a,b)+' does not exist – this PDF has '+n+' page'+(n>1?'s':'')+' ("'+tok+'").'};if(a>b)return {err:'"'+tok+'" goes backwards. Write it as '+b+'-'+a+'.'};out.push([a,b])}return {r:out}}
+function compact(a){var o=[],i=0;while(i<a.length){var j=i;while(j+1<a.length&&a[j+1]===a[j]+1)j++;o.push(j>i?(a[i]+1)+'-'+(a[j]+1):String(a[i]+1));i=j+1}return o}
+function pad(x){var w=String(N).length;return ('000000'+x).slice(-Math.max(w,1))}
+function plan(){var nm=($('sp-name').value.trim()||base).replace(/[\\/:*?"<>|]+/g,'_'),F=[],m=S.m;function grp(p){var lab=p.length===1?String(p[0]+1):(p[0]+1)+'-'+(p[p.length-1]+1);F.push({pages:p,name:nm+'-split-'+lab+'.pdf'})}
+if(m==='sel'){var s=S.sel.slice().sort(function(a,b){return a-b});if(!s.length)return {F:[],err:'Click pages to select them, or type page numbers above.'};if(S.out==='one'){var c=compact(s).join('_');F.push({pages:s,name:nm+(c.length<=40?'-split-'+c:'-'+s.length+'-pages')+'.pdf'})}else s.forEach(function(p){F.push({pages:[p],name:nm+'-page-'+pad(p+1)+'.pdf'})})}
+else if(m==='rng'){var r=parse(S.rng,N);if(r.err)return {F:[],err:r.err};if(!r.r.length)return {F:[],err:'Type at least one range, for example 1-3, 4-6.'};r.r.forEach(function(x){var p=[];for(var i=x[0]-1;i<x[1];i++)p.push(i);grp(p)})}
+else if(m==='every'){var n=Math.max(1,Math.floor(+S.n||1));for(var i=0;i<N;i+=n){var p=[];for(var k=i;k<Math.min(N,i+n);k++)p.push(k);grp(p)}}
+else for(var i2=0;i2<N;i2++)F.push({pages:[i2],name:nm+'-page-'+pad(i2+1)+'.pdf'});
+var seen={};F.forEach(function(f){var b=f.name,k=2;while(seen[f.name])f.name=b.replace(/\.pdf$/,' ('+(k++)+').pdf');seen[f.name]=1});return {F:F}}
+// ---------- render state ----------
+function sync(){var m=S.m;[].forEach.call(document.querySelectorAll('#sp-root .sp-seg button'),function(b){b.setAttribute('aria-pressed',b.dataset.m===m)});['sel','rng','every','single'].forEach(function(k){$('sp-o-'+k).classList.toggle('tk-hide',k!==m)});$('sp-selbar').classList.toggle('tk-hide',m!=='sel');$('sp-grid').classList.toggle('sp-m-sel',m==='sel');
+if(document.activeElement!==$('sp-rng'))$('sp-rng').value=S.rng;if(document.activeElement!==$('sp-n'))$('sp-n').value=S.n;$('sp-out').value=S.out;var ss=S.sel.slice().sort(function(a,b){return a-b});if(document.activeElement!==$('sp-pick'))$('sp-pick').value=compact(ss).join(', ');
+$('sp-hint').textContent=m==='sel'?'Click pages to select them. Shift-click selects a range. Keyboard: arrows to move, Space to select, Shift+arrows to extend, Ctrl+A for all.':'Coloured labels show which file each page goes to. Click a page to preview it.';
+var P=plan(),own={};P.F.forEach(function(f,k){f.pages.forEach(function(p){(own[p]=own[p]||[]).push(k)})});var on={};ss.forEach(function(p){on[p]=1});
+tiles.forEach(function(t){var el=t.el,o=own[t.i],tag=el.querySelector('.sp-tag');if(m==='sel'){el.classList.toggle('sp-on',!!on[t.i]);el.classList.remove('sp-off');el.style.borderColor='';el.style.backgroundColor='';el.setAttribute('aria-pressed',!!on[t.i]);tag.textContent='';el.setAttribute('aria-label','Page '+(t.i+1)+(on[t.i]?', selected':''))}else{el.classList.remove('sp-on');el.removeAttribute('aria-pressed');el.classList.toggle('sp-off',!o);var col=o?COL[o[0]%COL.length]:'';el.style.borderColor=col;el.style.backgroundColor=o?col+'1c':'';tag.style.background=col||'rgba(128,128,128,.6)';tag.textContent=o?(o.length>1?'Files '+o.map(function(x){return x+1}).join(', '):'File '+(o[0]+1)):'Not used';el.setAttribute('aria-label','Page '+(t.i+1)+', '+tag.textContent)}});
+var pl=$('sp-plan');if(P.err){pl.innerHTML='<span class="tk-err" style="font-weight:600">'+TK.esc(P.err)+'</span>'}else{var h='<b>'+P.F.length+' PDF'+(P.F.length>1?'s':'')+' will be created'+(P.F.length>1?' (as one ZIP)':'')+'</b>';P.F.slice(0,60).forEach(function(f,k){h+='<div><i style="background:'+(m==='sel'&&S.out==='one'?'var(--a)':COL[k%COL.length])+'"></i><span>'+TK.esc(f.name)+' <span class="tk-muted">· '+f.pages.length+' page'+(f.pages.length>1?'s':'')+'</span></span></div>'});if(P.F.length>60)h+='<div class="tk-muted">…and '+(P.F.length-60)+' more</div>';pl.innerHTML=h}
+var lbl=P.F.length>1?'Download ZIP ('+P.F.length+' PDFs)':'Download PDF';$('sp-go').textContent=P.err?'Split PDF':lbl;$('sp-go').disabled=!!P.err;$('sp-go2').disabled=!!P.err;$('sp-sbt').textContent=P.err?(m==='sel'?'No pages selected':'Fix the ranges'):P.F.length+' PDF'+(P.F.length>1?'s':'')+(m==='sel'?' · '+S.sel.length+' selected':'');
+$('sp-undo').disabled=!hist.length;$('sp-redo').disabled=!fut.length;$('sp-grid').style.setProperty('--c',pref.c+'px');pref.m=S.m;pref.out=S.out;pref.n=S.n;savePref()}
+function snap(){return JSON.stringify(S)}
+function commit(){hist.push(snap());if(hist.length>200)hist.shift();fut=[]}
+function undo(){if(!hist.length)return;fut.push(snap());S=JSON.parse(hist.pop());sync();st('Undone.')}
+function redo(){if(!fut.length)return;hist.push(snap());S=JSON.parse(fut.pop());sync();st('Redone.')}
+$('sp-undo').onclick=undo;$('sp-redo').onclick=redo;
+[].forEach.call(document.querySelectorAll('#sp-root .sp-seg button'),function(b){b.onclick=function(){if(S.m===b.dataset.m)return;commit();S.m=b.dataset.m;sync()}});
+$('sp-out').onchange=function(){commit();S.out=this.value;sync()};
+function txt(id,key,fn){var before=null;$(id).addEventListener('focus',function(){before=snap()});$(id).addEventListener('input',function(){if(before&&!hist.length||before&&hist[hist.length-1]!==before){hist.push(before);fut=[]}before=null;fn(this.value);sync()})}
+txt('sp-rng','rng',function(v){S.rng=v});txt('sp-n','n',function(v){S.n=Math.max(1,Math.min(N||1,Math.floor(+v)||1))});
+txt('sp-pick','sel',function(v){var r=parse(v,N),o={};if(r.err){st(r.err,'tk-err');return}st('');r.r.forEach(function(x){for(var i=x[0]-1;i<x[1];i++)o[i]=1});S.sel=Object.keys(o).map(Number)});
+$('sp-name').addEventListener('input',sync);
+$('sp-selbar').addEventListener('click',function(e){var b=e.target.closest('button[data-s]');if(!b)return;commit();var a=b.dataset.s,o=[],on={};S.sel.forEach(function(p){on[p]=1});for(var i=0;i<N;i++)if(a==='all'||(a==='odd'&&!(i%2))||(a==='even'&&i%2)||(a==='inv'&&!on[i]))o.push(i);S.sel=o;sync()});
+function toggle(i,shift){commit();var on={};S.sel.forEach(function(p){on[p]=1});if(shift&&last>=0){var a=Math.min(last,i),b=Math.max(last,i);for(var k=a;k<=b;k++)on[k]=1}else if(on[i])delete on[i];else on[i]=1;S.sel=Object.keys(on).map(Number);last=i;sync()}
+$('sp-grid').addEventListener('click',function(e){var tl=e.target.closest('.sp-tile');if(!tl)return;var i=+tl.dataset.i;focusTile(i,true);if(e.target.closest('.sp-zm')||S.m!=='sel'){lbOpen(i);return}toggle(i,e.shiftKey)});
+$('sp-grid').addEventListener('mousedown',function(e){if(e.shiftKey)e.preventDefault()});
+function focusTile(i,noScroll){tiles.forEach(function(t){t.el.tabIndex=t.i===i?0:-1});if(tiles[i])tiles[i].el.focus({preventScroll:!!noScroll})}
+function cols(){var y=tiles[0].el.offsetTop,c=0;for(var i=0;i<tiles.length&&tiles[i].el.offsetTop===y;i++)c++;return c||1}
+$('sp-grid').addEventListener('keydown',function(e){var tl=e.target.closest('.sp-tile');if(!tl)return;var i=+tl.dataset.i,d={ArrowLeft:-1,ArrowRight:1,ArrowUp:-cols(),ArrowDown:cols(),Home:-i,End:N-1-i}[e.key];
+if(d!=null){e.preventDefault();var j=Math.max(0,Math.min(N-1,i+d));if(e.shiftKey&&S.m==='sel'){commit();var on={};S.sel.forEach(function(p){on[p]=1});on[i]=1;on[j]=1;S.sel=Object.keys(on).map(Number);last=j;sync()}focusTile(j);return}
+if(e.key===' '||e.key==='Enter'){e.preventDefault();if(S.m==='sel'&&e.key===' ')toggle(i,e.shiftKey);else if(S.m==='sel')toggle(i,false);else lbOpen(i)}else if((e.key==='a'||e.key==='A')&&(e.ctrlKey||e.metaKey)&&S.m==='sel'){e.preventDefault();commit();S.sel=tiles.map(function(t){return t.i});sync()}else if(e.key==='Escape'&&S.m==='sel'&&S.sel.length){commit();S.sel=[];sync()}else if(e.key==='p'||e.key==='P')lbOpen(i)});
+document.addEventListener('keydown',function(e){if(!pd||$('sp-app').classList.contains('tk-hide')||!$('sp-lb').classList.contains('tk-hide'))return;if(!(e.ctrlKey||e.metaKey)||/INPUT|TEXTAREA|SELECT/.test((e.target.tagName||'')))return;var k=e.key.toLowerCase();if(k==='z'&&!e.shiftKey){e.preventDefault();undo()}else if((k==='z'&&e.shiftKey)||k==='y'){e.preventDefault();redo()}});
+$('sp-zo').onclick=function(){pref.c=Math.max(80,pref.c-30);sync()};$('sp-zi').onclick=function(){pref.c=Math.min(260,pref.c+30);sync()};
+// ---------- preview lightbox ----------
+var lbI=0,lbZ=0,lbFit=true,lbTask=null,lbRet=null;
+function lbOpen(i){lbI=i;lbFit=true;lbRet=document.activeElement;$('sp-lb').classList.remove('tk-hide');document.documentElement.style.overflow='hidden';lbDraw();$('sp-lx').focus()}
+function lbClose(){$('sp-lb').classList.add('tk-hide');document.documentElement.style.overflow='';if(lbRet&&lbRet.focus)lbRet.focus()}
+function lbDraw(){pd.getPage(lbI+1).then(function(pg){var v=pg.getViewport({scale:1}),box=$('sp-lbv');if(lbFit)lbZ=Math.min((box.clientWidth-24)/v.width,(box.clientHeight-24)/v.height);lbZ=Math.max(.1,Math.min(5,lbZ));var dpr=Math.min(2,window.devicePixelRatio||1),r=lbZ*dpr;if(v.width*v.height*r*r>1.6e7)r=Math.sqrt(1.6e7/(v.width*v.height));var vp=pg.getViewport({scale:r}),c=$('sp-lc');if(lbTask)lbTask.cancel();c.width=Math.floor(vp.width);c.height=Math.floor(vp.height);c.style.width=Math.floor(v.width*lbZ)+'px';c.style.height=Math.floor(v.height*lbZ)+'px';$('sp-ll').textContent='Page '+(lbI+1)+' / '+N;$('sp-lz').textContent=Math.round(lbZ*100)+'%';$('sp-lp').disabled=lbI<=0;$('sp-ln').disabled=lbI>=N-1;lbTask=pg.render({canvasContext:c.getContext('2d'),viewport:vp});lbTask.promise.catch(function(){})})}
+$('sp-lx').onclick=lbClose;$('sp-lp').onclick=function(){if(lbI>0){lbI--;lbDraw()}};$('sp-ln').onclick=function(){if(lbI<N-1){lbI++;lbDraw()}};$('sp-lzi').onclick=function(){lbFit=false;lbZ*=1.25;lbDraw()};$('sp-lzo').onclick=function(){lbFit=false;lbZ/=1.25;lbDraw()};$('sp-lfit').onclick=function(){lbFit=true;lbDraw()};$('sp-l100').onclick=function(){lbFit=false;lbZ=1;lbDraw()};
+$('sp-lb').addEventListener('keydown',function(e){if(e.key==='Escape'){e.preventDefault();lbClose()}else if(e.key==='ArrowLeft')$('sp-lp').click();else if(e.key==='ArrowRight')$('sp-ln').click();else if(e.key==='+'||e.key==='=')$('sp-lzi').click();else if(e.key==='-')$('sp-lzo').click();else if(e.key==='Tab'){var f=[].slice.call($('sp-lb').querySelectorAll('button:not(:disabled)')),a=f.indexOf(document.activeElement);if(e.shiftKey&&a<=0){e.preventDefault();f[f.length-1].focus()}else if(!e.shiftKey&&a===f.length-1){e.preventDefault();f[0].focus()}}});
+$('sp-lbv').addEventListener('click',function(e){if(e.target===this)lbClose()});
+// ---------- output ----------
+function tick(){return new Promise(function(r){setTimeout(r,0)})}
+function go(){var P=plan();if(P.err){st(P.err,'tk-err');return}var btns=[$('sp-go'),$('sp-go2')];btns.forEach(function(b){b.disabled=true});var total=0,doneP=0;P.F.forEach(function(f){total+=f.pages.length});st('Preparing…');prog(0);var T=performance.now();results=[];zipBlob=null;
+(libP||Promise.reject(new Error('PDF not loaded'))).then(function(src){var ch=Promise.resolve();P.F.forEach(function(f,k){ch=ch.then(tick).then(function(){st('Creating file '+(k+1)+' of '+P.F.length+' · page '+Math.min(total,doneP+1)+' of '+total+'…');return PDFLib.PDFDocument.create({updateMetadata:false})}).then(function(out){return out.copyPages(src,f.pages).then(function(cp){cp.forEach(function(p){out.addPage(p)});return out.save()})}).then(function(b){results.push({name:f.name,pages:f.pages.length,bytes:b});doneP+=f.pages.length;prog(doneP/total*(P.F.length>1?.9:1))})});return ch})
+.then(function(){if(results.length===1)return null;st('Packing '+results.length+' PDFs into a ZIP…');return TK.load(JZ).then(function(){var z=new JSZip();results.forEach(function(r){z.file(r.name,r.bytes)});return z.generateAsync({type:'blob',compression:'STORE'},function(m){prog(.9+m.percent/1000)})})})
+.then(function(zb){zipBlob=zb;prog(null);var ms=Math.round(performance.now()-T);root.dataset.split=ms;dlMain();done(ms);st('')}).catch(function(e){prog(null);st(errText(e,'the PDF'),'tk-err')}).then(function(){btns.forEach(function(b){b.disabled=false});sync()})}
+function zipName(){return ($('sp-name').value.trim()||base).replace(/[\\/:*?"<>|]+/g,'_')+'-split.zip'}
+function dlMain(){if(zipBlob)TK.dl(zipBlob,zipName());else if(results[0])TK.dl(new Blob([results[0].bytes],{type:'application/pdf'}),results[0].name)}
+function done(ms){var tot=0;results.forEach(function(r){tot+=r.bytes.length});var h='<div class="tk-grid" style="gap:10px"><div class="tk-ok">Done – created '+results.length+' PDF'+(results.length>1?'s':'')+' ('+TK.size(tot)+') in '+(ms/1000).toFixed(1)+' s. Your download has started.</div>';h+='<div style="overflow-x:auto"><table class="tk-tbl"><thead><tr><th>File</th><th>Pages</th><th>Size</th></tr></thead><tbody>';results.slice(0,300).forEach(function(r,k){h+='<tr><td><a data-k="'+k+'" tabindex="0" role="button">'+TK.esc(r.name)+'</a></td><td>'+r.pages+'</td><td>'+TK.size(r.bytes.length)+'</td></tr>'});h+='</tbody></table></div>'+(results.length>300?'<div class="tk-muted">…and '+(results.length-300)+' more in the ZIP</div>':'')+'<div class="tk-acts"><button class="tk-btn" id="sp-again">'+(zipBlob?'Download ZIP again':'Download again')+'</button><button class="tk-btn tk-ghost" id="sp-back">Back to pages</button><button class="tk-btn tk-ghost" id="sp-new2">Start over</button></div></div>';var d=$('sp-done');d.innerHTML=h;d.classList.remove('tk-hide');$('sp-again').onclick=dlMain;$('sp-back').onclick=function(){d.classList.add('tk-hide')};$('sp-new2').onclick=reset;d.querySelectorAll('a[data-k]').forEach(function(a){var f=function(){var r=results[+a.dataset.k];TK.dl(new Blob([r.bytes],{type:'application/pdf'}),r.name)};a.onclick=f;a.onkeydown=function(e){if(e.key==='Enter'){e.preventDefault();f()}}});d.scrollIntoView({block:'nearest',behavior:'smooth'})}
+$('sp-go').onclick=go;$('sp-go2').onclick=go;
+function reset(){gen++;q=[];if(io)io.disconnect();if(pd)pd.destroy();pd=null;lib=null;libP=null;N=0;tiles=[];results=[];zipBlob=null;$('sp-grid').innerHTML='';$('sp-app').classList.add('tk-hide');$('sp-done').classList.add('tk-hide');$('sp-drop').classList.remove('tk-hide');$('sp-dropt').textContent='Drop a PDF here or click to choose';st('');$('sp-drop').focus()}
+$('sp-new').onclick=reset;
+})();
+</script>

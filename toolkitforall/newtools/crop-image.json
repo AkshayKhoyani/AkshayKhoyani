@@ -1,0 +1,35 @@
+{
+ "slug": "crop-image",
+ "title": "Crop Image",
+ "category": "image-tools",
+ "icon": "Crop",
+ "short_desc": "Crop images visually: drag to select the area like a screenshot, use exact pixels or ratio presets, trim borders, circle crop and batch crop.",
+ "intro": "Crop an image the easy way: drop or paste it and it appears on screen, then drag over the part you want to keep, exactly like selecting an area for a screenshot. Move and resize the box with its handles, follow the rule-of-thirds grid, lock a ratio such as 1:1, 16:9 or passport 35x45, or type exact pixel values. Auto-trim removes plain borders, circle crop gives a transparent PNG, and one crop can be applied to many images at once. The crop is made at full original resolution. Everything runs in your browser, so your images are never uploaded.",
+ "how": [
+  "Drop, choose or paste (Ctrl+V) one or more images – the first one opens on screen.",
+  "Drag on the image to select the area, then move or resize the box, pick an aspect ratio or type exact X, Y, W and H pixels.",
+  "Optionally use Auto-trim borders, Circle crop, a different format or Resize the result – for several images press Use this crop for all images.",
+  "Click Download (or Download all as ZIP), or Copy image to paste it elsewhere."
+ ],
+ "faq": [
+  [
+   "Does cropping reduce the image quality?",
+   "No. The crop is cut from the full-resolution original, pixel for pixel, so a 6000 x 4000 photo keeps every pixel inside the selection. Only the output format matters: PNG is lossless, while JPG and WebP use the quality slider you choose."
+  ],
+  [
+   "Can I crop many images the same way?",
+   "Yes. Add several images, set the crop on one and press Use this crop for all images. Images of the same size get exactly the same pixels; other sizes get the same relative area and keep your aspect ratio. Download them all in one ZIP."
+  ],
+  [
+   "How do I make a round profile picture?",
+   "Tick Circle / oval crop. The ratio switches to 1:1 so the selection is a perfect circle, and the result is saved as a PNG with transparent corners, ready for avatars and profile photos. Choose another ratio for an oval."
+  ],
+  [
+   "Are my images uploaded to a server?",
+   "No. The image is opened, cropped and saved entirely inside your browser, so it never leaves your device. That also makes it fast, even for large 24-megapixel photos, and it works offline once the page is loaded."
+  ]
+ ],
+ "seo_title": "Crop Image Online – Free, Exact Pixels, No Upload",
+ "meta_description": "Crop image online free: drag to select the area like a screenshot, use ratio presets or exact pixels, trim borders, batch crop. Files stay on your device.",
+ "focus_keyword": "crop image"
+}

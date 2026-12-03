@@ -1,0 +1,142 @@
+<style>
+#rp-root{container-type:inline-size;position:relative}
+#rp-root.rp-dz::after{content:'Drop PDF to open it';position:absolute;inset:0;border:3px dashed var(--a);border-radius:16px;background:rgba(var(--a2),.12);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:1.2em;z-index:5;pointer-events:none}
+.rp-lay{display:grid;gap:16px}
+.rp-side{display:grid;gap:14px;align-content:start}
+@container (min-width:760px){.rp-lay{grid-template-columns:minmax(0,1fr) 300px}.rp-side{position:sticky;top:12px;order:2}.rp-main{order:1}.rp-sbar{display:none!important}}
+.rp-bar{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.rp-sb{border:1px solid var(--ln);background:transparent;color:inherit;border-radius:8px;padding:6px 10px;font:inherit;font-size:13px;font-weight:600;cursor:pointer;min-height:34px;display:inline-flex;align-items:center;justify-content:center;gap:5px}
+.rp-sb:hover{border-color:var(--a)}.rp-sb:disabled{opacity:.45;cursor:not-allowed}
+.rp-two{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.tk button:focus-visible,.rp-tile:focus-visible{outline:3px solid rgba(var(--a2),.55);outline-offset:2px}
+#rp-grid{--c:132px;display:grid;grid-template-columns:repeat(auto-fill,minmax(var(--c),1fr));gap:10px;user-select:none;-webkit-user-select:none}
+.rp-tile{-webkit-tap-highlight-color:transparent;position:relative;border:2px solid var(--ln);border-radius:12px;padding:6px;background:rgba(128,128,128,.06);display:flex;flex-direction:column;gap:6px;transition:border-color .15s,background-color .15s}
+.rp-tile.rp-ch{border-color:var(--a);background:rgba(var(--a2),.09)}
+.rp-th{aspect-ratio:1/1;display:flex;align-items:center;justify-content:center;overflow:hidden;border-radius:8px;background:rgba(128,128,128,.08);cursor:pointer;position:relative}
+.rp-rot{width:100%;height:100%;display:flex;align-items:center;justify-content:center;transition:transform .32s cubic-bezier(.3,.7,.3,1)}
+.rp-th canvas{max-width:92%;max-height:92%;display:block;background:#fff;box-shadow:0 1px 5px rgba(0,0,0,.25);animation:rpf .25s ease}
+@keyframes rpf{from{opacity:0}to{opacity:1}}
+.rp-ph{font-size:22px;font-weight:700;opacity:.25}
+.rp-hd{display:flex;justify-content:space-between;align-items:center;font-size:12.5px;font-weight:600;gap:4px;min-height:22px}
+.rp-badge{font-size:11px;padding:2px 7px;border-radius:999px;color:#fff;background:var(--a)}
+.rp-badge:empty{display:none}
+.rp-btns{display:grid;grid-template-columns:repeat(3,1fr);gap:4px}
+.rp-btns button{border:1px solid var(--ln);background:transparent;color:inherit;border-radius:7px;padding:6px 0;cursor:pointer;display:flex;align-items:center;justify-content:center;min-height:32px}
+.rp-btns button:hover{border-color:var(--a)}
+#rp-sum{font-size:13.5px}
+.rp-sbar{position:sticky;bottom:8px;z-index:3;display:flex;gap:8px;align-items:center;justify-content:space-between;padding:8px 8px 8px 14px;border:1px solid var(--ln);border-radius:12px;background:var(--rp-bg,rgba(255,255,255,.94));backdrop-filter:blur(6px);margin-top:12px;font-size:13.5px;font-weight:600}
+.dark .rp-sbar{--rp-bg:rgba(15,23,42,.94)}
+.rp-lb{position:fixed;inset:0;z-index:99999;background:rgba(2,6,23,.9);display:flex;flex-direction:column;color:#fff}
+.rp-lb .rp-sb{color:#fff;border-color:rgba(255,255,255,.35)}
+.rp-lbb{display:flex;flex-wrap:wrap;gap:6px;align-items:center;justify-content:center;padding:10px}
+.rp-lbv{flex:1;overflow:auto;padding:10px;text-align:center}
+.rp-lbv canvas{background:#fff;box-shadow:0 4px 30px rgba(0,0,0,.5);display:inline-block}
+#rp-done a{color:var(--a);font-weight:600;cursor:pointer}
+</style>
+<div id="rp-root">
+<div class="tk-card tk-grid">
+<div class="tk-drop" id="rp-drop" tabindex="0" role="button" aria-label="Choose a PDF file to rotate"><input type="file" accept="application/pdf,.pdf"><b id="rp-dropt">Drop a PDF here or click to choose</b><div class="tk-muted">Click pages to turn them, or rotate all at once · lossless · runs entirely in your browser</div></div>
+<div id="rp-app" class="tk-hide">
+<div class="rp-lay">
+<aside class="rp-side">
+<div><label for="rp-which">Rotate several pages at once</label><select id="rp-which"><option value="all">All pages</option><option value="por">Portrait pages only</option><option value="lan">Landscape pages only</option><option value="odd">Odd pages (1, 3, 5…)</option><option value="even">Even pages (2, 4, 6…)</option></select></div>
+<div class="rp-two"><button class="rp-sb" id="rp-al" aria-label="Rotate these pages left">⟲ Left</button><button class="rp-sb" id="rp-ar" aria-label="Rotate these pages right">Right ⟳</button><button class="rp-sb" id="rp-a180">Turn 180°</button><button class="rp-sb" id="rp-reset">Reset all</button></div>
+<div class="tk-muted" style="font-size:13px">Portrait and landscape use how each page looks right now, so "Landscape pages only" + Right turns every sideways page upright.</div>
+<div><label for="rp-name">File name</label><input type="text" id="rp-name" autocomplete="off"></div>
+<div class="tk-out" id="rp-sum" aria-live="polite"></div>
+<button class="tk-btn tk-full" id="rp-go">Save rotated PDF</button>
+<div id="rp-prog" class="tk-hide"><div class="tk-bar"><i id="rp-pbar" style="width:0"></i></div></div>
+<div id="rp-st" class="tk-muted" role="status"></div>
+</aside>
+<div class="rp-main">
+<div class="rp-bar" style="justify-content:space-between;margin-bottom:10px">
+<span class="tk-muted" style="font-size:13px">Click a page to turn it 90° clockwise.</span>
+<div class="rp-bar"><button class="rp-sb" id="rp-undo" aria-label="Undo (Ctrl+Z)" title="Undo (Ctrl+Z)" disabled><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 14 4 9l5-5"/><path d="M4 9h11a5 5 0 0 1 0 10h-3"/></svg></button><button class="rp-sb" id="rp-redo" aria-label="Redo (Ctrl+Shift+Z)" title="Redo (Ctrl+Shift+Z)" disabled><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="m15 14 5-5-5-5"/><path d="M20 9H9a5 5 0 0 0 0 10h3"/></svg></button><button class="rp-sb" id="rp-zo" aria-label="Smaller thumbnails" title="Smaller thumbnails">−</button><button class="rp-sb" id="rp-zi" aria-label="Larger thumbnails" title="Larger thumbnails">+</button><button class="rp-sb" id="rp-new">Start over</button></div>
+</div>
+<div class="tk-muted" style="margin-bottom:10px;font-size:13px">Keyboard: arrows to move, Enter or R to turn right, L to turn left, 0 to reset a page, P to preview.</div>
+<div id="rp-grid" role="group" aria-label="Pages"></div>
+<div class="rp-sbar"><span id="rp-sbt"></span><button class="tk-btn" id="rp-go2" style="padding:8px 14px">Save</button></div>
+</div>
+</div>
+</div>
+<div id="rp-done" class="tk-out tk-hide" role="region" aria-label="Result"></div>
+</div>
+<div id="rp-lb" class="rp-lb tk-hide" role="dialog" aria-modal="true" aria-label="Page preview"><div class="rp-lbb"><button class="rp-sb" id="rp-lp" aria-label="Previous page">‹</button><b id="rp-ll" style="min-width:90px;text-align:center"></b><button class="rp-sb" id="rp-ln" aria-label="Next page">›</button><button class="rp-sb" id="rp-lrl" aria-label="Rotate this page left">⟲</button><button class="rp-sb" id="rp-lrr" aria-label="Rotate this page right">⟳</button><button class="rp-sb" id="rp-lzo" aria-label="Zoom out">−</button><span id="rp-lz" style="min-width:48px;text-align:center"></span><button class="rp-sb" id="rp-lzi" aria-label="Zoom in">+</button><button class="rp-sb" id="rp-lfit">Fit</button><button class="rp-sb" id="rp-l100">100%</button><button class="rp-sb" id="rp-lx" aria-label="Close preview">Close</button></div><div class="rp-lbv" id="rp-lbv"><canvas id="rp-lc"></canvas></div></div>
+</div>
+<script>
+(function(){
+var $=function(i){return document.getElementById(i)};
+var CDN='https://cdn.jsdelivr.net/npm/',PJ=CDN+'pdfjs-dist@3.11.174/build/pdf.min.js',PW=CDN+'pdfjs-dist@3.11.174/build/pdf.worker.min.js',PL=CDN+'pdf-lib@1.17.1/dist/pdf-lib.min.js';
+var KEY='tk-rotate-pdf',pref={which:'all',c:window.innerWidth<520?100:132};try{var sv=JSON.parse(localStorage.getItem(KEY)||'{}');for(var k in sv)pref[k]=sv[k]}catch(e){}
+function savePref(){try{localStorage.setItem(KEY,JSON.stringify(pref))}catch(e){}}
+var pd=null,libP=null,N=0,tiles=[],base='document',R=[],hist=[],fut=[],io=null,q=[],busy=false,gen=0,orig=null,out=null,t0=0,firstT=0,dims=[];
+var IC={l:'<path d="M3 7v5h5"/><path d="M3.5 12A8 8 0 1 0 6 6.3L3 9"/>',r:'<path d="M21 7v5h-5"/><path d="M20.5 12A8 8 0 1 1 18 6.3L21 9"/>',z:'<circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2M11 8v6M8 11h6"/>'};
+function svg(n){return '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+IC[n]+'</svg>'}
+function st(t,c){$('rp-st').className=c||'tk-muted';$('rp-st').textContent=t||''}
+function prog(p){$('rp-prog').classList.toggle('tk-hide',p==null);if(p!=null)$('rp-pbar').style.width=Math.round(p*100)+'%'}
+function libs(){return TK.load(PJ).then(function(){pdfjsLib.GlobalWorkerOptions.workerSrc=PW})}
+function pre(){libs();TK.load(PL)}
+['pointerenter','focusin','touchstart'].forEach(function(e){$('rp-drop').addEventListener(e,pre,{once:true,passive:true})});
+$('rp-drop').addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();$('rp-drop').querySelector('input').click()}});
+function errText(e,f){var m=(e&&(e.message||e.name))||String(e);if(e&&e.name==='PasswordException')return f+' is protected with a password. Open it in a PDF reader, remove the password (or use an Unlock PDF tool), then try again.';if(/encrypt/i.test(m))return f+' is encrypted with a permissions password, so it cannot be changed. Remove the protection first, then try again.';if(e&&(e.name==='InvalidPDFException'||/Invalid PDF|No PDF header|Failed to parse/i.test(m)))return f+' looks damaged or is not a real PDF. Try re-saving it from a PDF reader.';if(e instanceof RangeError||/memory|allocation/i.test(m))return f+' is too large for your browser to process. Close other tabs or try a desktop browser.';return 'Could not process '+f+': '+m}
+function showDropErr(t){var el=$('rp-derr');if(!el){el=document.createElement('div');el.id='rp-derr';el.className='tk-err';el.setAttribute('role','alert');$('rp-drop').after(el)}el.textContent=t;el.classList.toggle('tk-hide',!t)}
+function norm(a){return ((a%360)+360)%360}
+// ---------- open ----------
+function open(f){if(!f)return;if(!/pdf$/i.test(f.type)&&!/\.pdf$/i.test(f.name)){showDropErr('"'+f.name+'" is not a PDF. Please choose a .pdf file.');st('"'+f.name+'" is not a PDF.','tk-err');return}
+if(f.size>1.5e9){showDropErr(f.name+' is larger than 1.5 GB – too large to open in a browser.');return}
+t0=performance.now();firstT=0;delete root.dataset.first;delete root.dataset.all;showDropErr('');$('rp-dropt').textContent='Opening '+f.name+'…';
+var bytes;Promise.all([f.arrayBuffer(),libs()]).then(function(r){bytes=new Uint8Array(r[0]);return pdfjsLib.getDocument({data:bytes.slice()}).promise}).then(function(d){
+if(pd)pd.destroy();pd=d;N=d.numPages;gen++;base=(f.name.replace(/\.pdf$/i,'')||'document').replace(/[\\/:*?"<>|]+/g,'_');$('rp-name').value=base+'-rotated';
+orig=null;out=null;libP=TK.load(PL).then(function(){return PDFLib.PDFDocument.load(bytes,{updateMetadata:false})}).then(function(x){var P=PDFLib.PDFName.of('Rotate');orig=x.getPages().map(function(pg){return {own:pg.node.get(P),ang:norm(pg.getRotation().angle||0)}});return x});var myP=libP;libP.catch(function(e){if(libP!==myP)return;reset();showDropErr(errText(e,f.name))});
+R=[];dims=[];for(var i=0;i<N;i++)R.push(0);hist=[];fut=[];
+$('rp-drop').classList.add('tk-hide');$('rp-app').classList.remove('tk-hide');$('rp-done').classList.add('tk-hide');build();sync();st(f.name+' · '+N+' page'+(N>1?'s':'')+' · '+TK.size(f.size))}).catch(function(e){$('rp-dropt').textContent='Drop a PDF here or click to choose';showDropErr(errText(e,f.name))})}
+TK.drop($('rp-drop'),function(fs){var f=fs[0];$('rp-drop').querySelector('input').value='';open(f)});
+var root=$('rp-root'),dz=0;function isF(e){return e.dataTransfer&&[].indexOf.call(e.dataTransfer.types,'Files')>=0}
+root.addEventListener('dragenter',function(e){if(isF(e)){dz++;root.classList.add('rp-dz')}});root.addEventListener('dragleave',function(){if(--dz<=0){dz=0;root.classList.remove('rp-dz')}});root.addEventListener('dragover',function(e){if(isF(e))e.preventDefault()});root.addEventListener('drop',function(e){dz=0;root.classList.remove('rp-dz');if(e.defaultPrevented||!e.dataTransfer.files.length)return;e.preventDefault();open(e.dataTransfer.files[0])});
+// ---------- thumbnails ----------
+function build(){var g=$('rp-grid');g.innerHTML='';if(io)io.disconnect();q=[];busy=false;tiles=[];var fr=document.createDocumentFragment();
+io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){var t=tiles[+e.target.dataset.i];if(t&&!t.done&&!t.hot){t.hot=1;q.unshift(t);pump()}}})},{rootMargin:'400px 0px'});
+for(var i=0;i<N;i++){var el=document.createElement('div');el.className='rp-tile';el.dataset.i=i;el.tabIndex=i===0?0:-1;el.innerHTML='<div class="rp-hd"><span>'+(i+1)+'</span><span class="rp-badge"></span></div><div class="rp-th" title="Click to rotate clockwise"><div class="rp-rot"><span class="rp-ph">'+(i+1)+'</span></div></div><div class="rp-btns"><button data-a="l" tabindex="-1" aria-label="Rotate page '+(i+1)+' left" title="Rotate left">'+svg('l')+'</button><button data-a="r" tabindex="-1" aria-label="Rotate page '+(i+1)+' right" title="Rotate right">'+svg('r')+'</button><button data-a="z" tabindex="-1" aria-label="Preview page '+(i+1)+'" title="Preview">'+svg('z')+'</button></div>';tiles.push({i:i,el:el});fr.appendChild(el)}g.appendChild(fr);tiles.forEach(function(t){io.observe(t.el)});setTimeout(function(){tiles.forEach(function(t){if(!t.done&&!t.hot)q.push(t)});pump()},60)}
+function pump(){if(busy||!pd)return;var t;while((t=q.shift())&&t.done);if(!t)return;busy=true;var g=gen,d=pd;
+d.getPage(t.i+1).then(function(pg){var v=pg.getViewport({scale:1});dims[t.i]=[v.width,v.height];var dpr=Math.min(2,window.devicePixelRatio||1),s=Math.min(.5,170*dpr/Math.max(v.width,v.height)),vp=pg.getViewport({scale:s}),c=document.createElement('canvas');c.width=Math.ceil(vp.width);c.height=Math.ceil(vp.height);c.setAttribute('aria-hidden','true');return pg.render({canvasContext:c.getContext('2d',{alpha:false}),viewport:vp}).promise.then(function(){pg.cleanup();if(g!==gen)return;t.done=1;var th=t.el.querySelector('.rp-rot');th.innerHTML='';th.appendChild(c);if(!firstT){firstT=performance.now()-t0;root.dataset.first=Math.round(firstT)}})}).catch(function(){}).then(function(){busy=false;if(g===gen){if(tiles.every(function(x){return x.done}))root.dataset.all=Math.round(performance.now()-t0);setTimeout(pump,0)}})}
+function allDims(){var need=[];for(var i=0;i<N;i++)if(!dims[i])need.push(i);return Promise.all(need.map(function(i){return pd.getPage(i+1).then(function(pg){var v=pg.getViewport({scale:1});dims[i]=[v.width,v.height]})}))}
+// ---------- state ----------
+function compact(a){var o=[],i=0;while(i<a.length){var j=i;while(j+1<a.length&&a[j+1]===a[j]+1)j++;o.push(j>i?(a[i]+1)+'-'+(a[j]+1):String(a[i]+1));i=j+1}return o.join(', ')}
+function sync(){var ch=[];tiles.forEach(function(t){var r=R[t.i],e=norm(r);t.el.querySelector('.rp-rot').style.transform='rotate('+r+'deg)';t.el.classList.toggle('rp-ch',e!==0);t.el.querySelector('.rp-badge').textContent=e?(e===270?'−90°':'+'+e+'°'):'';t.el.setAttribute('aria-label','Page '+(t.i+1)+(e?', rotated '+e+' degrees clockwise':', not rotated'));if(e)ch.push(t.i)});
+$('rp-sum').innerHTML=ch.length?'<b>'+ch.length+' of '+N+' page'+(N>1?'s':'')+' will be rotated</b><div class="tk-muted" style="overflow-wrap:anywhere">Pages '+TK.esc(compact(ch))+'. Other pages stay exactly as they are.</div>':'<span class="tk-muted">No pages rotated yet. Click a page or use the buttons above.</span>';
+$('rp-sbt').textContent=ch.length?ch.length+' page'+(ch.length>1?'s':'')+' rotated':'No changes yet';$('rp-undo').disabled=!hist.length;$('rp-redo').disabled=!fut.length;$('rp-grid').style.setProperty('--c',pref.c+'px');$('rp-which').value=pref.which;savePref()}
+function commit(){hist.push(JSON.stringify(R));if(hist.length>300)hist.shift();fut=[]}
+function undo(){if(!hist.length)return;fut.push(JSON.stringify(R));R=JSON.parse(hist.pop());sync();st('Undone.')}
+function redo(){if(!fut.length)return;hist.push(JSON.stringify(R));R=JSON.parse(fut.pop());sync();st('Redone.')}
+$('rp-undo').onclick=undo;$('rp-redo').onclick=redo;
+function rot(i,d){commit();R[i]+=d;sync()}
+$('rp-grid').addEventListener('click',function(e){var tl=e.target.closest('.rp-tile');if(!tl)return;var i=+tl.dataset.i,b=e.target.closest('button[data-a]');focusTile(i,true);if(b){if(b.dataset.a==='z')lbOpen(i);else rot(i,b.dataset.a==='r'?90:-90)}else if(e.target.closest('.rp-th'))rot(i,90)});
+function focusTile(i,noScroll){tiles.forEach(function(t){t.el.tabIndex=t.i===i?0:-1});if(tiles[i])tiles[i].el.focus({preventScroll:!!noScroll})}
+function cols(){var y=tiles[0].el.offsetTop,c=0;for(var i=0;i<tiles.length&&tiles[i].el.offsetTop===y;i++)c++;return c||1}
+$('rp-grid').addEventListener('keydown',function(e){var tl=e.target.closest('.rp-tile');if(!tl||e.target!==tl||e.ctrlKey||e.metaKey)return;var i=+tl.dataset.i,d={ArrowLeft:-1,ArrowRight:1,ArrowUp:-cols(),ArrowDown:cols(),Home:-i,End:N-1-i}[e.key];if(d!=null){e.preventDefault();focusTile(Math.max(0,Math.min(N-1,i+d)));return}
+var k=e.key.toLowerCase();if(k==='enter'||k===' '||k==='r'||k===']'){e.preventDefault();rot(i,90)}else if(k==='l'||k==='['){e.preventDefault();rot(i,-90)}else if(k==='0'||k==='backspace'||k==='delete'){if(norm(R[i])){e.preventDefault();commit();R[i]=R[i]-norm(R[i])+(norm(R[i])>180?360:0);sync()}}else if(k==='p')lbOpen(i)});
+document.addEventListener('keydown',function(e){if(!pd||$('rp-app').classList.contains('tk-hide')||!$('rp-lb').classList.contains('tk-hide'))return;if(!(e.ctrlKey||e.metaKey)||/INPUT|TEXTAREA|SELECT/.test(e.target.tagName||''))return;var k=e.key.toLowerCase();if(k==='z'&&!e.shiftKey){e.preventDefault();undo()}else if((k==='z'&&e.shiftKey)||k==='y'){e.preventDefault();redo()}});
+$('rp-which').onchange=function(){pref.which=this.value;savePref()};
+function bulk(d){var w=pref.which;allDims().then(function(){commit();var n=0;for(var i=0;i<N;i++){var e=norm(R[i]),wd=dims[i][0],ht=dims[i][1];if(e%180){var x=wd;wd=ht;ht=x}var ok=w==='all'||(w==='odd'&&!(i%2))||(w==='even'&&i%2)||(w==='por'&&ht>wd)||(w==='lan'&&wd>ht);if(ok){R[i]+=d;n++}}if(!n){hist.pop();st('No '+{por:'portrait',lan:'landscape',odd:'odd',even:'even',all:''}[w]+' pages to rotate.','tk-err')}else st('Rotated '+n+' page'+(n>1?'s':'')+'.');sync()})}
+$('rp-al').onclick=function(){bulk(-90)};$('rp-ar').onclick=function(){bulk(90)};$('rp-a180').onclick=function(){bulk(180)};
+$('rp-reset').onclick=function(){if(R.every(function(r){return !norm(r)}))return;commit();R=R.map(function(r){var e=norm(r);return e?r-e+(e>180?360:0):r});sync();st('All pages are back to their original orientation.')};
+$('rp-zo').onclick=function(){pref.c=Math.max(84,pref.c-30);sync()};$('rp-zi').onclick=function(){pref.c=Math.min(280,pref.c+30);sync()};
+// ---------- preview ----------
+var lbI=0,lbZ=1,lbFit=true,lbTask=null,lbRet=null;
+function lbOpen(i){lbI=i;lbFit=true;lbRet=document.activeElement;$('rp-lb').classList.remove('tk-hide');document.documentElement.style.overflow='hidden';lbDraw();$('rp-lx').focus()}
+function lbClose(){$('rp-lb').classList.add('tk-hide');document.documentElement.style.overflow='';if(lbRet&&lbRet.focus)lbRet.focus()}
+function lbDraw(){pd.getPage(lbI+1).then(function(pg){var rr=norm(pg.rotate+R[lbI]),v=pg.getViewport({scale:1,rotation:rr}),box=$('rp-lbv');if(lbFit)lbZ=Math.min((box.clientWidth-24)/v.width,(box.clientHeight-24)/v.height);lbZ=Math.max(.1,Math.min(5,lbZ));var dpr=Math.min(2,window.devicePixelRatio||1),r=lbZ*dpr;if(v.width*v.height*r*r>1.6e7)r=Math.sqrt(1.6e7/(v.width*v.height));var vp=pg.getViewport({scale:r,rotation:rr}),c=$('rp-lc');if(lbTask)lbTask.cancel();c.width=Math.floor(vp.width);c.height=Math.floor(vp.height);c.style.width=Math.floor(v.width*lbZ)+'px';c.style.height=Math.floor(v.height*lbZ)+'px';$('rp-ll').textContent='Page '+(lbI+1)+' / '+N;$('rp-lz').textContent=Math.round(lbZ*100)+'%';$('rp-lp').disabled=lbI<=0;$('rp-ln').disabled=lbI>=N-1;lbTask=pg.render({canvasContext:c.getContext('2d'),viewport:vp});lbTask.promise.catch(function(){})})}
+$('rp-lx').onclick=lbClose;$('rp-lp').onclick=function(){if(lbI>0){lbI--;lbDraw()}};$('rp-ln').onclick=function(){if(lbI<N-1){lbI++;lbDraw()}};$('rp-lzi').onclick=function(){lbFit=false;lbZ*=1.25;lbDraw()};$('rp-lzo').onclick=function(){lbFit=false;lbZ/=1.25;lbDraw()};$('rp-lfit').onclick=function(){lbFit=true;lbDraw()};$('rp-l100').onclick=function(){lbFit=false;lbZ=1;lbDraw()};
+$('rp-lrl').onclick=function(){rot(lbI,-90);lbDraw()};$('rp-lrr').onclick=function(){rot(lbI,90);lbDraw()};
+$('rp-lb').addEventListener('keydown',function(e){if(e.key==='Escape'){e.preventDefault();lbClose()}else if(e.key==='ArrowLeft')$('rp-lp').click();else if(e.key==='ArrowRight')$('rp-ln').click();else if(e.key==='+'||e.key==='=')$('rp-lzi').click();else if(e.key==='-')$('rp-lzo').click();else if(e.key==='r'||e.key==='R')$('rp-lrr').click();else if(e.key==='l'||e.key==='L')$('rp-lrl').click();else if(e.key==='Tab'){var f=[].slice.call($('rp-lb').querySelectorAll('button:not(:disabled)')),a=f.indexOf(document.activeElement);if(e.shiftKey&&a<=0){e.preventDefault();f[f.length-1].focus()}else if(!e.shiftKey&&a===f.length-1){e.preventDefault();f[0].focus()}}});
+$('rp-lbv').addEventListener('click',function(e){if(e.target===this)lbClose()});
+// ---------- save (only changed pages are touched) ----------
+function fname(){var n=($('rp-name').value.trim()||base+'-rotated').replace(/[\\/:*?"<>|]+/g,'_');return /\.pdf$/i.test(n)?n:n+'.pdf'}
+function go(){var ch=[];for(var i=0;i<N;i++)if(norm(R[i]))ch.push(i);if(!ch.length){st('Nothing to save yet – rotate at least one page first.','tk-err');return}var bs=[$('rp-go'),$('rp-go2')];bs.forEach(function(b){b.disabled=true});st('Saving…');prog(0);var T=performance.now();
+libP.then(function(doc){var L=PDFLib,P=L.PDFName.of('Rotate'),pages=doc.getPages();pages.forEach(function(pg,i){var o=orig[i],e=norm(R[i]);if(e){pg.setRotation(L.degrees(norm(o.ang+e)))}else{if(o.own)pg.node.set(P,o.own);else pg.node.delete(P)}});prog(.3);st('Writing '+N+' pages…');return new Promise(function(r){setTimeout(r,0)}).then(function(){return doc.save()})}).then(function(b){prog(null);out={name:fname(),bytes:b,n:ch.length};var ms=Math.round(performance.now()-T);root.dataset.save=ms;TK.dl(new Blob([b],{type:'application/pdf'}),out.name);done(ms);st('')}).catch(function(e){prog(null);st(errText(e,'the PDF'),'tk-err')}).then(function(){bs.forEach(function(b){b.disabled=false})})}
+function done(ms){var d=$('rp-done');d.innerHTML='<div class="tk-grid" style="gap:10px"><div class="tk-ok">Done – rotated '+out.n+' of '+N+' page'+(N>1?'s':'')+' in '+(ms/1000).toFixed(1)+' s. Your download has started.</div><div style="overflow-x:auto"><table class="tk-tbl"><thead><tr><th>File</th><th>Pages</th><th>Size</th></tr></thead><tbody><tr><td><a id="rp-dla" tabindex="0" role="button">'+TK.esc(out.name)+'</a></td><td>'+N+'</td><td>'+TK.size(out.bytes.length)+'</td></tr></tbody></table></div><div class="tk-acts"><button class="tk-btn" id="rp-again">Download again</button><button class="tk-btn tk-ghost" id="rp-back">Keep editing</button><button class="tk-btn tk-ghost" id="rp-new2">Start over</button></div></div>';d.classList.remove('tk-hide');var f=function(){TK.dl(new Blob([out.bytes],{type:'application/pdf'}),out.name)};$('rp-again').onclick=f;$('rp-dla').onclick=f;$('rp-dla').onkeydown=function(e){if(e.key==='Enter')f()};$('rp-back').onclick=function(){d.classList.add('tk-hide')};$('rp-new2').onclick=reset;d.scrollIntoView({block:'nearest',behavior:'smooth'})}
+$('rp-go').onclick=go;$('rp-go2').onclick=go;
+function reset(){gen++;q=[];if(io)io.disconnect();if(pd)pd.destroy();pd=null;libP=null;N=0;tiles=[];R=[];out=null;$('rp-grid').innerHTML='';$('rp-app').classList.add('tk-hide');$('rp-done').classList.add('tk-hide');$('rp-drop').classList.remove('tk-hide');$('rp-dropt').textContent='Drop a PDF here or click to choose';st('');$('rp-drop').focus()}
+$('rp-new').onclick=reset;
+})();
+</script>

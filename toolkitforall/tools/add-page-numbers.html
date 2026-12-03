@@ -1,0 +1,130 @@
+<style>
+#pn-root .pn-lay{display:grid;gap:16px;grid-template-columns:minmax(0,1fr)}
+@media(min-width:900px){#pn-root .pn-lay{grid-template-columns:minmax(0,1fr) 310px;align-items:start}#pn-root .pn-side{position:sticky;top:12px}}
+#pn-root .pn-bar{display:flex;flex-wrap:wrap;gap:6px;align-items:center;justify-content:space-between}
+#pn-root .pn-sb{display:inline-flex;align-items:center;justify-content:center;min-width:36px;height:36px;padding:0 10px;border:1px solid var(--ln);border-radius:9px;background:transparent;color:inherit;font:600 14px/1 system-ui,sans-serif;cursor:pointer}
+#pn-root .pn-sb:hover{border-color:var(--a)}
+#pn-root .pn-sb:disabled{opacity:.4;cursor:not-allowed}
+#pn-root button:focus-visible,#pn-root [tabindex]:focus-visible,#pn-root input:focus-visible,#pn-root select:focus-visible{outline:2px solid var(--a);outline-offset:2px}
+#pn-root .pn-stagew{overflow:auto;max-height:76vh;border:1px solid var(--ln);border-radius:12px;background:rgba(128,128,128,.12);padding:10px;text-align:center}
+@media(max-width:899px){#pn-root .pn-stagew{max-height:62vh}}
+#pn-root .pn-stage{position:relative;display:inline-block;touch-action:none;user-select:none;-webkit-user-select:none;line-height:0;cursor:move;outline-offset:3px}
+#pn-root .pn-stage canvas{display:block;max-width:none}
+#pn-root #pn-cv{background:#fff;box-shadow:0 2px 12px rgba(0,0,0,.25)}
+#pn-root #pn-ov{position:absolute;left:0;top:0}
+#pn-root .pn-g6{display:grid;grid-template-columns:repeat(3,1fr);gap:5px;border:1px solid var(--ln);border-radius:10px;padding:6px;max-width:220px}
+#pn-root .pn-g6 button{height:30px;border:1px solid var(--ln);border-radius:7px;background:transparent;cursor:pointer;padding:0;display:flex;align-items:center;justify-content:center;color:inherit;font:600 12px/1 system-ui,sans-serif;transition:background .15s,border-color .15s}
+#pn-root .pn-g6 button.on{border-color:var(--a);background:var(--a);color:#fff}
+#pn-root .pn-g6 .pn-mid{grid-column:1/4;height:34px;border:1px dashed var(--ln);border-radius:6px;opacity:.5;font-size:12px;display:flex;align-items:center;justify-content:center}
+#pn-root .pn-ths{display:flex;gap:8px;overflow-x:auto;padding:4px 2px 8px;scroll-behavior:smooth}
+#pn-root .pn-th{flex:0 0 auto;width:62px;border:2px solid transparent;border-radius:8px;padding:2px;background:transparent;cursor:pointer;color:inherit;position:relative;font:600 11px/1.3 system-ui,sans-serif}
+#pn-root .pn-th.cur{border-color:var(--a)}
+#pn-root .pn-th .pn-ti{display:flex;align-items:center;justify-content:center;height:72px;background:rgba(128,128,128,.12);border-radius:5px;overflow:hidden}
+#pn-root .pn-th img{max-width:100%;max-height:100%;background:#fff;box-shadow:0 1px 4px rgba(0,0,0,.25)}
+#pn-root .pn-th .pn-no{position:absolute;bottom:20px;left:50%;transform:translateX(-50%);background:var(--a);color:#fff;border-radius:6px;padding:1px 5px;font-size:10px;white-space:nowrap;max-width:56px;overflow:hidden;text-overflow:ellipsis}
+#pn-root .pn-th.off .pn-no{display:none}
+#pn-root .pn-done{border:1px solid rgba(22,163,74,.45);background:rgba(22,163,74,.08);border-radius:12px;padding:14px}
+#pn-root .pn-full{position:absolute;inset:0;border:3px dashed var(--a);border-radius:16px;background:rgba(var(--a2),.08);display:none;align-items:center;justify-content:center;font-weight:700;pointer-events:none;z-index:5}
+#pn-root.pn-dragon .pn-full{display:flex}
+</style>
+<div class="tk-card tk-grid" id="pn-root" style="position:relative">
+<div class="pn-full">Drop to open</div>
+<div class="tk-drop" id="pn-drop" tabindex="0"><input type="file" accept="application/pdf,.pdf"><b>Drop a PDF here or click to choose</b><div class="tk-muted">See every page with its number before you save · drag the number anywhere · nothing is uploaded</div></div>
+<div id="pn-prog" class="tk-hide"><div class="tk-bar"><i id="pn-barf" style="width:0"></i></div></div>
+<div id="pn-app" class="pn-lay tk-hide">
+<div class="tk-grid" style="gap:10px">
+<div class="pn-bar">
+<div style="display:flex;gap:6px;align-items:center"><button class="pn-sb" id="pn-prev" aria-label="Previous page" title="Previous page (Page Up)">‹</button><span id="pn-pg" style="font-weight:600;min-width:84px;text-align:center"></span><button class="pn-sb" id="pn-next" aria-label="Next page" title="Next page (Page Down)">›</button></div>
+<div style="display:flex;gap:6px;align-items:center"><button class="pn-sb" id="pn-zo" aria-label="Zoom out" title="Zoom out">−</button><button class="pn-sb" id="pn-zl" title="Fit page / 100%" aria-label="Toggle fit or 100 percent" style="min-width:58px">Fit</button><button class="pn-sb" id="pn-zi" aria-label="Zoom in" title="Zoom in">+</button></div>
+<div style="display:flex;gap:6px"><button class="pn-sb" id="pn-undo" aria-label="Undo" title="Undo (Ctrl+Z)" disabled>↶</button><button class="pn-sb" id="pn-redo" aria-label="Redo" title="Redo (Ctrl+Shift+Z)" disabled>↷</button></div>
+</div>
+<div class="pn-stagew" id="pn-stagew"><div class="pn-stage" id="pn-stage" tabindex="0" role="application" aria-label="Page preview. Drag the page number, or use the arrow keys to move it."><canvas id="pn-cv"></canvas><canvas id="pn-ov"></canvas></div></div>
+<div class="tk-muted" style="font-size:13px">Drag the number on the page to place it anywhere. Arrow keys move it (Shift = bigger steps), Page Up / Page Down change page.</div>
+<div class="pn-ths" id="pn-ths" aria-label="Pages"></div>
+</div>
+<div class="pn-side tk-grid" style="gap:14px">
+<div><span class="tk-l">Position</span><div class="pn-g6" id="pn-g6" role="group" aria-label="Number position"></div></div>
+<label class="tk-chk" style="font-weight:500"><input type="checkbox" id="pn-mir">Mirror left / right on even pages (book style)</label>
+<div class="tk-row" style="grid-template-columns:1fr 1fr;gap:10px"><div><label for="pn-fmt">Format</label><select id="pn-fmt"><option value="{n}">1</option><option value="Page {n}">Page 1</option><option value="Page {n} of {total}" selected>Page 1 of N</option><option value="{n} / {total}">1 / N</option><option value="- {n} -">- 1 -</option><option value="custom">Custom…</option></select></div><div><label for="pn-start">Start at</label><input type="number" id="pn-start" value="1" min="0" step="1"></div></div>
+<div id="pn-cusw" class="tk-hide"><label for="pn-cus">Custom text</label><input type="text" id="pn-cus" value="Report – page {n} of {total}" maxlength="120"><div class="tk-muted" style="font-size:12.5px;margin-top:4px">{n} = page number, {total} = last number</div></div>
+<div class="tk-row" style="grid-template-columns:1fr 1fr;gap:10px"><div><label for="pn-apply">Number which pages</label><select id="pn-apply"><option value="all">All pages</option><option value="skip1">Skip first page</option><option value="range">Page range</option></select></div><div id="pn-rangew" class="tk-hide"><label for="pn-range">Range</label><input type="text" id="pn-range" placeholder="e.g. 3-20"></div></div>
+<div class="tk-row" style="grid-template-columns:1fr 1fr;gap:10px"><div><label for="pn-font">Font</label><select id="pn-font"><option value="Helvetica" selected>Helvetica</option><option value="HelveticaBold">Helvetica Bold</option><option value="TimesRoman">Times</option><option value="TimesRomanBold">Times Bold</option><option value="Courier">Courier</option><option value="CourierBold">Courier Bold</option></select></div><div><label for="pn-col">Colour</label><input type="color" id="pn-col" value="#111111"></div></div>
+<div class="tk-row" style="grid-template-columns:1fr 1fr;gap:10px"><div><label for="pn-size">Size: <span id="pn-sizev">11</span> pt</label><input type="range" id="pn-size" min="6" max="48" value="11"></div><div><label for="pn-mar">Margin: <span id="pn-marv">12</span> mm</label><input type="range" id="pn-mar" min="3" max="50" value="12"></div></div>
+<button class="tk-btn tk-full" id="pn-save">Download numbered PDF</button>
+<div id="pn-st" class="tk-muted" role="status" aria-live="polite"></div>
+<div id="pn-done" class="pn-done tk-hide"></div>
+<button class="tk-btn tk-ghost" id="pn-reset">Start over</button>
+</div>
+</div>
+</div>
+<script>
+(function(){var $=function(i){return document.getElementById(i)};var CDN='https://cdn.jsdelivr.net/npm/',PJ=CDN+'pdfjs-dist@3.11.174/build/pdf.min.js',PW=CDN+'pdfjs-dist@3.11.174/build/pdf.worker.min.js',PL=CDN+'pdf-lib@1.17.1/dist/pdf-lib.min.js',LS='tk-pn-opts';
+var pdf=null,bytes=null,name='document',cur=1,vp=null,scale=1,zoom=0,task=null,F={},pos='bc',fx=.5,fy=.95,drag=null,K=.35,hist=[],fut=[],last=null,outBlob=null,outName='',io=null,thq=[],thBusy=false,gen=0,MM=72/25.4;
+var CSSF={Helvetica:["Helvetica, Arial, 'Liberation Sans', sans-serif",'400'],HelveticaBold:["Helvetica, Arial, 'Liberation Sans', sans-serif",'700'],TimesRoman:["'Times New Roman', Times, 'Liberation Serif', serif",'400'],TimesRomanBold:["'Times New Roman', Times, 'Liberation Serif', serif",'700'],Courier:["'Courier New', Courier, 'Liberation Mono', monospace",'400'],CourierBold:["'Courier New', Courier, 'Liberation Mono', monospace",'700']};
+var CTRL=['fmt','start','cus','apply','range','font','col','size','mar'];
+function st(t,c){$('pn-st').className=c||'tk-muted';$('pn-st').textContent=t||''}
+function prog(p){$('pn-prog').classList.toggle('tk-hide',p==null);if(p!=null)$('pn-barf').style.width=Math.round(p*100)+'%'}
+function libs(){return Promise.all([TK.load(PJ).then(function(){pdfjsLib.GlobalWorkerOptions.workerSrc=PW}),TK.load(PL)])}
+['mouseenter','focus','touchstart'].forEach(function(ev){$('pn-drop').addEventListener(ev,function(){libs().catch(function(){})},{once:true,passive:true})});
+// ---------- state / undo / remember ----------
+function snap(){var s={pos:pos,fx:+fx.toFixed(4),fy:+fy.toFixed(4),mir:$('pn-mir').checked};CTRL.forEach(function(k){s[k]=$('pn-'+k).value});return s}
+function apply(s){pos=s.pos||'bc';fx=s.fx!=null?s.fx:.5;fy=s.fy!=null?s.fy:.95;$('pn-mir').checked=!!s.mir;CTRL.forEach(function(k){if(s[k]!=null)$('pn-'+k).value=s[k]});ui()}
+function commit(){var s=snap(),j=JSON.stringify(s);if(last&&JSON.stringify(last)===j)return;if(last)hist.push(last);if(hist.length>100)hist.shift();fut=[];last=s;btns();$('pn-done').classList.add('tk-hide');try{localStorage.setItem(LS,j)}catch(e){}}
+function btns(){$('pn-undo').disabled=!hist.length;$('pn-redo').disabled=!fut.length}
+function undo(){if(!hist.length)return;fut.push(last);last=hist.pop();apply(last);btns();try{localStorage.setItem(LS,JSON.stringify(last))}catch(e){}st('Undone.')}
+function redo(){if(!fut.length)return;hist.push(last);last=fut.pop();apply(last);btns();try{localStorage.setItem(LS,JSON.stringify(last))}catch(e){}st('Redone.')}
+$('pn-undo').onclick=undo;$('pn-redo').onclick=redo;
+var NM={t:'Top',b:'Bottom',l:'left',c:'centre',r:'right'};
+['tl','tc','tr','mid','bl','bc','br'].forEach(function(k){if(k==='mid'){var d=document.createElement('div');d.className='pn-mid';d.textContent='page';$('pn-g6').appendChild(d);return}var b=document.createElement('button');b.dataset.p=k;b.textContent={l:'Left',c:'Centre',r:'Right'}[k[1]];b.setAttribute('aria-label',NM[k[0]]+' '+NM[k[1]]);b.title=b.getAttribute('aria-label');b.onclick=function(){pos=k;ui();commit()};$('pn-g6').appendChild(b)});
+try{var sv=JSON.parse(localStorage.getItem(LS)||'null');if(sv)apply(sv)}catch(e){}
+function ui(){$('pn-sizev').textContent=$('pn-size').value;$('pn-marv').textContent=$('pn-mar').value;$('pn-cusw').classList.toggle('tk-hide',$('pn-fmt').value!=='custom');$('pn-rangew').classList.toggle('tk-hide',$('pn-apply').value!=='range');[].forEach.call($('pn-g6').querySelectorAll('button'),function(b){b.classList.toggle('on',b.dataset.p===pos);b.setAttribute('aria-pressed',b.dataset.p===pos)});draw();marks()}
+CTRL.concat(['mir']).forEach(function(k){var e=$('pn-'+k);e.addEventListener('input',ui);e.addEventListener('change',function(){ui();commit()})});
+function clean(t,f){var o='',bad=0;for(var ch of t){try{F[f].widthOfTextAtSize(ch,10);o+=ch}catch(e){o+='?';bad++}}return{t:o,bad:bad}}
+function opts(){var h=$('pn-col').value,fm=$('pn-fmt').value;return{tpl:fm==='custom'?$('pn-cus').value:fm,font:$('pn-font').value,size:+$('pn-size').value||11,col:[parseInt(h.substr(1,2),16)/255,parseInt(h.substr(3,2),16)/255,parseInt(h.substr(5,2),16)/255],hex:h,mar:(+$('pn-mar').value||12)*MM,start:Math.round(+$('pn-start').value)||0,mir:$('pn-mir').checked}}
+// ---------- which pages / labels ----------
+function pages(){var n=pdf.numPages,a=$('pn-apply').value,o=[],i;if(a==='range'){($('pn-range').value||'').split(/[,;]/).forEach(function(p){var m=p.trim().match(/^(\d+)\s*(?:[-–]\s*(\d*))?$/);if(!m)return;var x=+m[1],y=m[2]===undefined?x:(m[2]===''?n:+m[2]);if(x>y){var t=x;x=y;y=t}for(i=Math.max(1,x);i<=Math.min(n,y);i++)if(o.indexOf(i)<0)o.push(i)});return o.sort(function(a,b){return a-b})}for(i=a==='skip1'?2:1;i<=n;i++)o.push(i);return o}
+function label(pg,list,o){var ix=list.indexOf(pg);if(ix<0)return null;var total=o.start+list.length-1;return o.tpl.replace(/\{n\}/g,String(o.start+ix)).replace(/\{total\}/g,String(total))}
+// geometry: centre of label in visual page points (top-left origin)
+function geo(W,H,o,txt,pg){var c=clean(txt,o.font),w=F[o.font].widthOfTextAtSize(c.t,o.size),h=o.size*.72,flip=o.mir&&pg%2===0,cx,cy;if(pos==='custom'){cx=(flip?1-fx:fx)*W;cy=fy*H}else{var col=pos[1];if(flip)col=col==='l'?'r':col==='r'?'l':col;cx=col==='l'?o.mar+w/2:col==='r'?W-o.mar-w/2:W/2;cy=pos[0]==='t'?o.mar+h/2:H-o.mar-h/2}return{t:c.t,bad:c.bad,w:w,h:h,cx:cx,cy:cy}}
+function marks(){if(!pdf)return;var o=opts(),l=pages(),tot=o.start+l.length-1;[].forEach.call($('pn-ths').children,function(b,i){var t=label(i+1,l,o);b.classList.toggle('off',t==null);b.querySelector('.pn-no').textContent=t==null?'':String(o.start+l.indexOf(i+1))});$('pn-pg').textContent=cur+' / '+pdf.numPages}
+// ---------- render ----------
+function fitScale(v){var aw=Math.max(240,$('pn-stagew').clientWidth-24),ah=Math.max(300,window.innerHeight*(window.innerWidth<900?.58:.72));return Math.min(aw/v.width,ah/v.height)}
+function render(){var g=++gen;return pdf.getPage(cur).then(function(page){if(g!==gen)return;var v1=page.getViewport({scale:1});scale=zoom?zoom:fitScale(v1);vp=page.getViewport({scale:scale});var dpr=Math.min(2,window.devicePixelRatio||1);[$('pn-cv'),$('pn-ov')].forEach(function(c){c.width=Math.floor(vp.width*dpr);c.height=Math.floor(vp.height*dpr);c.style.width=vp.width+'px';c.style.height=vp.height+'px'});$('pn-zl').textContent=zoom?Math.round(scale*75)+'%':'Fit';if(task)task.cancel();task=page.render({canvasContext:$('pn-cv').getContext('2d'),viewport:page.getViewport({scale:scale*dpr})});$('pn-prev').disabled=cur<=1;$('pn-next').disabled=cur>=pdf.numPages;[].forEach.call($('pn-ths').children,function(b,i){b.classList.toggle('cur',i+1===cur)});var tb=$('pn-ths').children[cur-1];if(tb)tb.scrollIntoView({block:'nearest',inline:'nearest'});marks();draw();return task.promise.catch(function(){})})}
+function curGeo(){var o=opts(),l=pages(),t=label(cur,l,o),W=vp.width/scale,H=vp.height/scale;if(t==null){var any=l[0];t=any?label(any,l,o):String(o.start);return{g:geo(W,H,o,t,cur),on:false,o:o}}return{g:geo(W,H,o,t,cur),on:true,o:o}}
+function draw(){var c=$('pn-ov'),x=c.getContext('2d');x.setTransform(1,0,0,1,0,0);x.clearRect(0,0,c.width,c.height);if(!vp||!pdf||!F.Helvetica)return;var r=curGeo(),g=r.g,o=r.o,dpr=c.width/vp.width,k=dpr*scale,W=vp.width/scale;x.setTransform(k,0,0,k,0,0);
+if(g.bad)st(g.bad+' character'+(g.bad>1?'s':'')+' cannot be written with the standard PDF fonts and will show as "?".','tk-err');
+x.save();x.translate(g.cx,g.cy);var f=CSSF[o.font];x.font=f[1]+' '+o.size+'px '+f[0];x.fillStyle=o.hex;x.globalAlpha=r.on?1:.3;var mw=x.measureText(g.t).width||1;x.scale(g.w/mw,1);x.fillText(g.t,-mw/2,K*o.size);x.restore();
+x.globalAlpha=1;x.setLineDash([4/scale,3/scale]);x.lineWidth=1.2/scale;x.strokeStyle='#2563eb';x.strokeRect(g.cx-g.w/2-4,g.cy-g.h/2-4,g.w+8,g.h+8);
+if(!r.on){x.setLineDash([]);x.fillStyle='rgba(15,23,42,.8)';x.fillRect(0,0,W,22/scale);x.fillStyle='#fff';x.font='600 '+(12/scale)+'px system-ui,sans-serif';x.fillText('This page gets no number',8/scale,15/scale)}}
+// ---------- thumbnails (lazy, progressive) ----------
+function thumbs(){var box=$('pn-ths');box.innerHTML='';if(io)io.disconnect();thq=[];io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting&&!e.target.dataset.q){e.target.dataset.q=1;thq.push(+e.target.dataset.n);pump()}})},{root:box,rootMargin:'0px 300px'});var fr=document.createDocumentFragment();for(var i=1;i<=pdf.numPages;i++){var b=document.createElement('button');b.className='pn-th';b.dataset.n=i;b.setAttribute('aria-label','Go to page '+i);b.innerHTML='<div class="pn-ti"></div><span class="pn-no"></span>'+i;b.onclick=function(){go(+this.dataset.n)};fr.appendChild(b)}box.appendChild(fr);[].forEach.call(box.children,function(b){io.observe(b)})}
+function pump(){if(thBusy||!thq.length||!pdf)return;thBusy=true;var n=thq.shift(),d=pdf;d.getPage(n).then(function(pg){var v=pg.getViewport({scale:1}),s=Math.min(116/v.width,140/v.height),vv=pg.getViewport({scale:s}),c=document.createElement('canvas');c.width=Math.ceil(vv.width);c.height=Math.ceil(vv.height);return pg.render({canvasContext:c.getContext('2d'),viewport:vv}).promise.then(function(){if(d!==pdf)return;var im=new Image();im.alt='';im.src=c.toDataURL('image/jpeg',.7);var b=$('pn-ths').children[n-1];if(b)b.firstChild.appendChild(im)})}).catch(function(){}).then(function(){thBusy=false;setTimeout(pump,0)})}
+function go(n){if(!pdf)return;n=Math.max(1,Math.min(pdf.numPages,n));if(n===cur)return;cur=n;render()}
+$('pn-prev').onclick=function(){go(cur-1)};$('pn-next').onclick=function(){go(cur+1)};
+function setZoom(z){zoom=z;if(pdf)render()}
+$('pn-zl').onclick=function(){setZoom(zoom?0:4/3)};$('pn-zi').onclick=function(){setZoom(Math.min(4,(zoom||scale)*1.25))};$('pn-zo').onclick=function(){setZoom(Math.max(.2,(zoom||scale)/1.25))};
+var rt;window.addEventListener('resize',function(){clearTimeout(rt);rt=setTimeout(function(){if(pdf&&!zoom)render()},250)});
+// ---------- drag + keyboard ----------
+function pt(e){var r=$('pn-ov').getBoundingClientRect();return{x:(e.clientX-r.left)/scale,y:(e.clientY-r.top)/scale}}
+function setC(cx,cy){var W=vp.width/scale,H=vp.height/scale,flip=$('pn-mir').checked&&cur%2===0;pos='custom';fx=Math.max(0,Math.min(1,cx/W));if(flip)fx=1-fx;fy=Math.max(0,Math.min(1,cy/H));ui()}
+$('pn-stage').addEventListener('pointerdown',function(e){if(!vp||e.button>0||!F.Helvetica)return;e.preventDefault();$('pn-stage').focus({preventScroll:true});$('pn-stage').setPointerCapture(e.pointerId);var g=curGeo().g,p=pt(e),hit=Math.abs(p.x-g.cx)<=g.w/2+8&&Math.abs(p.y-g.cy)<=g.h/2+8,cx=hit?g.cx:p.x,cy=hit?g.cy:p.y;drag={dx:cx-p.x,dy:cy-p.y,s:snap()};setC(cx,cy)});
+$('pn-stage').addEventListener('pointermove',function(e){if(!drag)return;var p=pt(e);setC(p.x+drag.dx,p.y+drag.dy)});
+function up(){if(!drag)return;drag=null;commit()}$('pn-stage').addEventListener('pointerup',up);$('pn-stage').addEventListener('pointercancel',up);
+var kt;$('pn-stage').addEventListener('keydown',function(e){if(!vp)return;var m={ArrowLeft:[-1,0],ArrowRight:[1,0],ArrowUp:[0,-1],ArrowDown:[0,1]}[e.key];if(m){e.preventDefault();var g=curGeo().g,s=e.shiftKey?10:1;setC(g.cx+m[0]*s,g.cy+m[1]*s);clearTimeout(kt);kt=setTimeout(commit,400)}else if(e.key==='Escape'&&drag){apply(drag.s);drag=null}else if(e.key==='Enter'){e.preventDefault();$('pn-save').click()}});
+document.addEventListener('keydown',function(e){var ae=document.activeElement;if(!$('pn-root').offsetParent||!(ae===document.body||!ae||$('pn-root').contains(ae)))return;if(!pdf)return;var a=document.activeElement,typing=a&&/INPUT|TEXTAREA|SELECT/.test(a.tagName)&&a.type!=='range'&&a.type!=='color'&&a.type!=='checkbox';var mod=e.ctrlKey||e.metaKey,k=e.key.toLowerCase();if(mod&&k==='z'&&!typing){e.preventDefault();e.shiftKey?redo():undo()}else if(mod&&k==='y'&&!typing){e.preventDefault();redo()}else if(!typing&&(e.key==='PageDown'||e.key==='PageUp')){e.preventDefault();go(cur+(e.key==='PageDown'?1:-1))}});
+// ---------- open / drop anywhere / paste ----------
+function err(e){var n=e&&e.name||'',m=e&&e.message||String(e);if(/Password/i.test(n+m))return 'This PDF is password-protected. Remove the password first (for example with a PDF unlock tool), then open it again.';if(/Invalid|corrupt|structure|XRef/i.test(n+m))return 'This file looks damaged or is not a real PDF. Try re-saving it from the original program.';return 'Could not open this PDF: '+m}
+function fonts(){if(F.Helvetica)return Promise.resolve();return PDFLib.PDFDocument.create().then(function(d){return Promise.all(Object.keys(CSSF).map(function(k){return d.embedFont(PDFLib.StandardFonts[k]).then(function(f){F[k]=f})}))})}
+function open(f){if(!f)return;if(!/pdf$/i.test(f.type)&&!/\.pdf$/i.test(f.name)){st('Please choose a PDF file.','tk-err');return}if(f.size>800*1048576){st('This PDF is larger than 800 MB – too big to process safely in a browser tab. Split it first.','tk-err');return}var t0=performance.now();st('Opening '+f.name+'…');prog(.15);
+libs().then(function(){return f.arrayBuffer()}).then(function(b){bytes=b.slice(0);return pdfjsLib.getDocument({data:new Uint8Array(b)}).promise}).then(function(d){if(pdf)pdf.destroy();pdf=d;return fonts()}).then(function(){name=f.name.replace(/\.pdf$/i,'')||'document';cur=1;zoom=0;$('pn-app').classList.remove('tk-hide');$('pn-drop').querySelector('b').textContent=f.name+' – drop another PDF to replace';$('pn-done').classList.add('tk-hide');prog(null);thumbs();return render()}).then(function(){if(!last)commit();window.__pnOpenMs=performance.now()-t0;st(pdf.numPages+' page'+(pdf.numPages>1?'s':'')+' opened in '+Math.round(window.__pnOpenMs)+' ms. Check the preview, then download.')}).catch(function(e){prog(null);st(err(e),'tk-err')})}
+TK.drop($('pn-drop'),function(fs){open(fs[0])});
+var dc=0,root=$('pn-root');root.addEventListener('dragenter',function(e){if(e.dataTransfer&&[].indexOf.call(e.dataTransfer.types,'Files')>=0){dc++;root.classList.add('pn-dragon')}});root.addEventListener('dragleave',function(){if(--dc<=0){dc=0;root.classList.remove('pn-dragon')}});root.addEventListener('dragover',function(e){e.preventDefault()});root.addEventListener('drop',function(e){e.preventDefault();dc=0;root.classList.remove('pn-dragon');if(e.target.closest('#pn-drop'))return;var f=e.dataTransfer.files[0];if(f)open(f)});
+document.addEventListener('paste',function(e){if(!root.offsetParent)return;var f=e.clipboardData&&e.clipboardData.files&&e.clipboardData.files[0];if(f&&/pdf/.test(f.type)){e.preventDefault();open(f)}});
+// ---------- save ----------
+$('pn-save').onclick=function(){if(!pdf)return;var o=opts(),list=pages();if(!list.length){st('No pages to number. Check the page range (for example 3-20).','tk-err');return}if(!/\S/.test(o.tpl)){st('Enter the text for the page numbers.','tk-err');return}
+var btn=this,t0=performance.now(),L=PDFLib;btn.disabled=true;$('pn-done').classList.add('tk-hide');st('Adding page numbers…');prog(0);
+L.PDFDocument.load(bytes,{ignoreEncryption:true}).then(function(doc){if(doc.isEncrypted)throw new Error('this PDF is encrypted with editing restrictions. Remove the restrictions first (for example with a PDF unlock tool), then try again.');var pp=doc.getPages();return doc.embedFont(L.StandardFonts[o.font]).then(function(R){var i=0,FN=L.PDFName.of('TkPnF'),D0=L.degrees(0),col=L.rgb(o.col[0],o.col[1],o.col[2]);function step(){var end=Math.min(list.length,i+10),ch=Promise.resolve();for(;i<end;i++)(function(n){ch=ch.then(function(){return pdf.getPage(n)}).then(function(pg){var v=pg.getViewport({scale:1}),g=geo(v.width,v.height,o,label(n,list,o),n),a=pg.rotate,r=a*Math.PI/180,ca=Math.cos(r),sa=Math.sin(r),page=pp[n-1],u=v.convertToPdfPoint(g.cx,g.cy),ox=-g.w/2,oy=-K*o.size;page.node.normalizedEntries().Font.set(FN,R.ref);page.pushOperators.apply(page,L.drawText(R.encodeText(g.t),{color:col,font:FN,size:o.size,rotate:L.degrees(a),xSkew:D0,ySkew:D0,x:u[0]+ox*ca-oy*sa,y:u[1]+ox*sa+oy*ca}))})})(list[i]);return ch.then(function(){prog(i/list.length*.9);st('Numbering page '+i+' of '+list.length+'…');if(i<list.length)return new Promise(function(r){setTimeout(r,0)}).then(step)})}return step()}).then(function(){st('Saving PDF…');return doc.save()})}).then(function(out){prog(null);outBlob=new Blob([out],{type:'application/pdf'});outName=name+'-numbered.pdf';TK.dl(outBlob,outName);var ms=Math.round(performance.now()-t0);window.__pnSaveMs=ms;st('Done in '+(ms/1000).toFixed(1)+' s.','tk-ok');var d=$('pn-done');d.innerHTML='<b class="tk-ok">Your numbered PDF is ready</b><div style="margin:6px 0 10px;font-size:14px;overflow-wrap:anywhere">'+TK.esc(outName)+' · '+TK.size(out.length)+' · numbers '+TK.esc(label(list[0],list,o))+' to '+TK.esc(label(list[list.length-1],list,o))+' on '+list.length+' of '+pdf.numPages+' pages</div><button class="tk-btn" id="pn-again">Download again</button>';d.classList.remove('tk-hide');$('pn-again').onclick=function(){TK.dl(outBlob,outName)}}).catch(function(e){prog(null);st('Could not create the PDF: '+(e&&e.message||e),'tk-err')}).then(function(){btn.disabled=false})};
+$('pn-reset').onclick=function(){if(pdf)pdf.destroy();pdf=null;bytes=null;vp=null;if(io)io.disconnect();$('pn-ths').innerHTML='';$('pn-app').classList.add('tk-hide');$('pn-done').classList.add('tk-hide');$('pn-drop').querySelector('b').textContent='Drop a PDF here or click to choose';st('');$('pn-drop').scrollIntoView({block:'nearest'})};
+ui();
+})();
+</script>

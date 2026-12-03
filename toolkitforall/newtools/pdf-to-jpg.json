@@ -1,0 +1,35 @@
+{
+ "slug": "pdf-to-jpg",
+ "title": "PDF to JPG",
+ "category": "pdf-tools",
+ "icon": "FileImage",
+ "short_desc": "Convert PDF pages to JPG or PNG images at 72, 150 or 300 DPI. Pick a page range, download single pages or everything as a ZIP.",
+ "intro": "Turn the pages of a PDF into JPG or PNG images in a few clicks. Choose every page or a range such as 1-3, 5, pick a resolution of 72, 150 or 300 DPI, and set the JPG quality. Each converted page appears as a thumbnail with its own download button, and you can grab all images at once as a ZIP file. The conversion runs entirely in your browser using pdf.js, so your PDF is never uploaded to a server and works even for confidential documents.",
+ "how": [
+  "Drop your PDF into the box or click to choose it.",
+  "Pick JPG or PNG, a resolution (72, 150 or 300 DPI) and, optionally, the pages to convert.",
+  "Click Convert to images and wait for the thumbnails to appear.",
+  "Download single pages or click Download all as ZIP."
+ ],
+ "faq": [
+  [
+   "Is my PDF uploaded anywhere?",
+   "No. The PDF is opened and rendered by pdf.js directly in your browser tab. Pages are drawn to a canvas on your device and saved as images there, so nothing is sent to a server and the tool keeps working for private or confidential files."
+  ],
+  [
+   "Which resolution should I choose?",
+   "72 DPI is fine for quick previews and web thumbnails. 150 DPI gives sharp images for screens, slides and email. 300 DPI is print quality, so an A4 page becomes about 2480 x 3508 pixels, but the files are larger and conversion takes longer."
+  ],
+  [
+   "Should I pick JPG or PNG?",
+   "JPG makes much smaller files and suits pages with photos; you can adjust its quality slider. PNG is lossless, so text and line drawings stay perfectly crisp with no compression artefacts, but files are bigger. Both formats are rendered on a white background."
+  ],
+  [
+   "Can I convert only some pages?",
+   "Yes. Type pages and ranges in the Pages box, for example 1-3, 5, 8- to convert pages one to three, page five and page eight to the end. Leave it empty to convert every page. Password-protected PDFs must be unlocked first."
+  ]
+ ],
+ "seo_title": "PDF to JPG Converter - Free, Online, No Upload",
+ "meta_description": "Convert PDF to JPG or PNG online for free. Choose 72, 150 or 300 DPI, pick pages and download images or a ZIP. Runs in your browser, nothing is uploaded.",
+ "focus_keyword": "pdf to jpg"
+}

@@ -1,0 +1,35 @@
+{
+ "slug": "photo-editor",
+ "title": "Photo Editor",
+ "category": "image-tools",
+ "icon": "SlidersHorizontal",
+ "short_desc": "Edit photos online: brightness, contrast, warmth, blur, sharpen, vignette, 8 filters, rotate, flip, crop and text. Export full-size JPG, PNG or WebP.",
+ "intro": "Edit photos without installing anything. This free photo editor gives you sliders for brightness, contrast, saturation, exposure, warmth, hue, blur, sharpen, vignette, grayscale and sepia, plus eight one-click filter presets such as Vivid, Vintage and Dramatic. Rotate and flip, crop freely or to 1:1, 4:5 or 16:9, and add a text caption. Compare with the original at any time and reset in one click. When you export, every edit is applied again to the full-resolution photo, not the small preview. It all runs in your browser, so your photos are never uploaded.",
+ "how": [
+  "Drop a JPG, PNG or WebP photo onto the upload area.",
+  "Click a filter preset or fine-tune the adjustment sliders, using Show original to compare.",
+  "Rotate, flip or crop with an aspect ratio, and optionally add a text caption.",
+  "Choose JPG, PNG or WebP and click Export full-resolution image to download it."
+ ],
+ "faq": [
+  [
+   "Is the exported photo full resolution?",
+   "Yes. The preview uses a smaller copy for speed, but on export the same rotation, crop, colour adjustments, blur, sharpening, vignette and text are applied again to the original pixels. A 4000 by 3000 photo exports at 4000 by 3000, or at the cropped size."
+  ],
+  [
+   "What do the eight filter presets do?",
+   "Vivid, Warm, Cool, Mono, Sepia, Vintage, Dramatic and Faded each set a combination of the sliders, such as saturation, warmth, contrast and vignette. After choosing one you can keep adjusting the sliders, and Original clears all colour adjustments again."
+  ],
+  [
+   "How do I crop to an exact ratio?",
+   "Pick Free, 1:1, 4:5 or 16:9 in the crop aspect ratio menu. A crop box appears on the photo; drag inside it to move it, drag a corner to resize it while the ratio stays locked, then press Apply crop. Remove crop restores the full frame."
+  ],
+  [
+   "Are my photos private?",
+   "Yes. All editing happens in your browser using the canvas, and the exported file is created on your device. Nothing is uploaded. Note that exported files do not keep the original EXIF metadata such as camera details or GPS location."
+  ]
+ ],
+ "seo_title": "Photo Editor Online – Free Filters, Crop and Adjust",
+ "meta_description": "Free online photo editor: adjust brightness, contrast and warmth, apply 8 filters, crop, rotate, add text and export full-size JPG, PNG or WebP. No upload.",
+ "focus_keyword": "photo editor"
+}

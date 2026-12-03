@@ -1,0 +1,35 @@
+{
+ "slug": "compare-pdf",
+ "title": "Compare PDF",
+ "category": "pdf-tools",
+ "icon": "GitCompare",
+ "short_desc": "Compare two PDF files and see every added and removed word, page by page, inline or side by side, plus a visual pixel-difference view.",
+ "intro": "Find out exactly what changed between two versions of a PDF. Upload the original and the revised file and the tool extracts the text of every page, then highlights added words in green and removed words in red. Read the changes inline or side by side, jump straight to the next changed page, and see totals for added and removed words. A visual mode renders the same page of both files and marks pixel differences, which also catches layout and image edits. Everything runs in your browser and nothing is uploaded.",
+ "how": [
+  "Drop the original PDF into box A and the changed PDF into box B.",
+  "Read the summary of added words, removed words and changed pages.",
+  "Switch between inline, side by side and visual views and use Next change to jump between differences.",
+  "Download the comparison as an HTML report or a plain text file."
+ ],
+ "faq": [
+  [
+   "How are the two PDFs compared?",
+   "The text of each page is extracted with pdf.js and page 1 of file A is compared with page 1 of file B, and so on. A word-level diff then marks inserted and deleted words, so small edits stand out even in long paragraphs."
+  ],
+  [
+   "What does the visual mode show?",
+   "It renders the same page of both files at the same size and compares them pixel by pixel. Content found only in A is painted red, content only in B green, and you get the percentage of pixels that differ. It is useful for scans, images and layout changes."
+  ],
+  [
+   "Can I compare scanned PDFs?",
+   "Scanned pages have no text layer, so the word comparison will be empty. Use the visual mode instead, which compares the rendered images. For a text comparison of scans, run them through an OCR tool first and then compare the results."
+  ],
+  [
+   "Are my files kept private?",
+   "Yes. Both PDFs are read and compared inside your browser tab and are never uploaded to a server. The HTML and text reports are created on your device as well, so confidential contracts and drafts stay with you."
+  ]
+ ],
+ "seo_title": "Compare PDF Files Online - Find Differences Free",
+ "meta_description": "Compare PDF files online for free. See added and removed words page by page, inline or side by side, plus a visual pixel diff. Runs in your browser.",
+ "focus_keyword": "compare pdf"
+}
