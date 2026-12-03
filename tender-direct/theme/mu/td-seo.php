@@ -42,3 +42,8 @@ add_filter( 'option_rank-math-options-sitemap', function ( $o ) {
 	$o['pt_tender_result_sitemap']    = 'on';
 	return $o;
 } );
+
+// Google AdSense site verification (owner's publisher account).
+add_action( 'wp_head', function () {
+	echo '<meta name="google-adsense-account" content="ca-pub-6629654098143412">' . "\n";
+}, 1 );
