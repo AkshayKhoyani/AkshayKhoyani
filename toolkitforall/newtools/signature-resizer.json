@@ -1,0 +1,48 @@
+{
+ "slug": "signature-resizer",
+ "title": "Signature Resizer for Exam Forms",
+ "category": "image-tools",
+ "icon": "Signature",
+ "short_desc": "Signature resizer for SSC, UPSC, IBPS, SBI, RRB, NEET and PAN forms: auto-crop, white background, exact pixels and KB range. Photo resizer too.",
+ "intro": "This signature resizer turns a phone photo or scan of your signature into the exact file an online exam form accepts. It crops to the ink, cleans the paper to pure white, darkens faint strokes and saves a JPG with the exact pixel size, DPI and KB range of the preset you choose, like signature resize 10 to 20 kb for IBPS and SBI, 6.0 x 2.0 cm for SSC, the UPSC triple signature or 200 DPI for PAN. A Photo tab resizes your passport-style photo to the same exam's size. Every preset shows its official source and can be edited. It runs in your browser; nothing is uploaded.",
+ "how": [
+  "Pick your exam or form preset (SSC, UPSC, IBPS, SBI, RRB, NEET, State PSC, PAN or Custom) and check the pixel size and KB range against your notification.",
+  "Drop, paste or photograph your signature on white paper - the tool auto-crops to the ink and cleans the background to pure white.",
+  "Fine-tune Ink detection, speck removal, ink colour (darken, pure black) and stroke weight; drag a box on your image to ignore table edges.",
+  "Download the JPG - it has exactly the required pixels and its byte size is inside the KB range. Switch to the Photo tab to resize your photo for the same form."
+ ],
+ "faq": [
+  [
+   "How do I resize my signature to 10 to 20 KB?",
+   "Choose the IBPS, SBI or SSC preset (or Custom and type 10 and 20), add your signature and download. The tool tries the best JPEG quality that stays under the maximum and, if a small clean signature is still under 10 KB, adds blank JPEG comment bytes so the file reaches the minimum without changing the picture."
+  ],
+  [
+   "Which signature size does SSC ask for?",
+   "The SSC CGL 2026 notice asks for a JPEG signature of 10 to 20 KB, about 6.0 cm wide and 2.0 cm high (para 9.6); its Annexure-IV says 4.0 x 2.0 cm. Our SSC preset makes 472 x 157 pixels at 200 DPI, which is 6.0 x 2.0 cm. The photo is captured live in the SSC form."
+  ],
+  [
+   "What is the signature resizer for RRB NTPC set to?",
+   "For RRB CEN 06/2025 and 07/2025, signature limits of 30 to 49 KB JPG and at least 140 x 60 pixels have been reported, but we could not open the RRB websites to confirm them. The preset uses 280 x 120 pixels. Check the CEN on your regional RRB website and edit the values if needed."
+  ],
+  [
+   "Can I use it as a signature resizer for PAN card?",
+   "Yes. The PAN preset follows Protean (NSDL) scanning rules: JPEG, 200 DPI, maximum 50 KB. The signature is 4.5 x 2.0 cm (354 x 157 px) and the Photo tab gives 2.5 x 3.5 cm (197 x 276 px). Sign in black ink on plain white paper for a clean result."
+  ],
+  [
+   "Is my signature uploaded to a server?",
+   "No. The image is read, cleaned, resized and saved as JPG entirely inside your browser, so your signature and photo never leave your device. That also makes it fast and lets it work offline once the page has loaded. The byte size shown is the real size of the downloaded file."
+  ]
+ ],
+ "seo_title": "Signature Resizer – Exact KB & Pixels for Exam Forms",
+ "meta_description": "Signature resizer for SSC, UPSC, IBPS, RRB, NEET and PAN forms: auto-crop, white background, exact pixels and 10 to 20 KB size. Free, no upload. Try it now.",
+ "focus_keyword": "signature resizer",
+ "secondary": [
+  "signature resize 10 to 20 kb",
+  "signature resizer for ssc",
+  "signature resizer for rrb",
+  "signature resizer in kb",
+  "photo and signature resizer",
+  "signature resizer for pan card"
+ ],
+ "alt": "Signature resizer making a clean white-background signature JPG at exact pixels and KB for exam forms"
+}

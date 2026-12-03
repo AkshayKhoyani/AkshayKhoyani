@@ -1,0 +1,133 @@
+<style>
+#cg-root{container-type:inline-size}
+#cg-root .cg-tabs{display:flex;gap:6px;flex-wrap:wrap;border-bottom:1px solid var(--ln);padding-bottom:10px}
+#cg-root .cg-tab{border:1px solid var(--ln);background:transparent;color:inherit;border-radius:999px;padding:8px 14px;font:600 14px/1.2 inherit;cursor:pointer}
+#cg-root .cg-tab[aria-selected=true]{background:var(--a);border-color:var(--a);color:#fff}
+#cg-root .cg-tab:focus-visible,#cg-root .tk-btn:focus-visible{outline:3px solid #60a5fa;outline-offset:2px}
+#cg-root .cg-lay{display:grid;gap:16px}
+@container (min-width:820px){#cg-root .cg-lay{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:start}}
+#cg-root .cg-big{font-size:2.4em;font-weight:800;line-height:1.1;letter-spacing:-.01em}
+#cg-root .cg-res{border:1px solid var(--ln);border-radius:14px;padding:16px;background:rgba(var(--a2),.06)}
+#cg-root .cg-src{font-size:.86em;border-left:4px solid var(--a);padding:8px 12px;border-radius:8px;background:rgba(128,128,128,.06);overflow-wrap:anywhere}
+#cg-root .cg-src a{color:inherit;text-decoration:underline}
+#cg-root .cg-warn{border-left:4px solid #f59e0b;padding:9px 13px;border-radius:8px;background:rgba(245,158,11,.09);font-size:.9em}
+#cg-root .cg-sm{padding:7px 12px;font-size:14px;box-shadow:none}
+#cg-root .cg-fx{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+#cg-root .cg-semr{display:grid;grid-template-columns:70px minmax(0,1fr) minmax(0,1fr) 36px;gap:8px;align-items:center;margin-bottom:8px}
+#cg-root .cg-semr button{width:36px;height:36px;border-radius:8px;border:1px solid var(--ln);background:transparent;color:inherit;cursor:pointer;font-size:18px;line-height:1}
+#cg-root .cg-tbl td,#cg-root .cg-tbl th{white-space:normal}
+#cg-root .cg-tbl tr.on td{background:rgba(var(--a2),.1)}
+#cg-root input[type=number]{font-size:16px}
+</style>
+<div class="tk-card tk-grid" id="cg-root">
+<div class="cg-tabs" role="tablist" aria-label="Calculator mode">
+<button class="cg-tab" role="tab" id="cg-t1" aria-selected="true" aria-controls="cg-p1">CGPA to percentage</button>
+<button class="cg-tab" role="tab" id="cg-t2" aria-selected="false" aria-controls="cg-p1">Percentage to CGPA</button>
+<button class="cg-tab" role="tab" id="cg-t3" aria-selected="false" aria-controls="cg-p3">SGPA to CGPA</button>
+</div>
+<div id="cg-p1" role="tabpanel" class="cg-lay">
+<div class="tk-grid" style="gap:14px">
+<div><label for="cg-uni">University / board (official formula)</label><select id="cg-uni"></select></div>
+<div><label for="cg-val" id="cg-vall">Your CGPA (out of 10)</label><input type="number" id="cg-val" inputmode="decimal" step="0.01" min="0" max="10" placeholder="e.g. 8.2"></div>
+<div><span class="tk-l">Formula used: percentage = A &times; CGPA + B (editable)</span><div class="cg-fx"><div><label for="cg-m" class="tk-muted" style="font-weight:500">A (multiplier)</label><input type="number" id="cg-m" step="0.01" value="9.5"></div><div><label for="cg-c" class="tk-muted" style="font-weight:500">B (added, can be negative)</label><input type="number" id="cg-c" step="0.01" value="0"></div></div></div>
+<div class="cg-src" id="cg-src"></div>
+</div>
+<div class="tk-grid" style="gap:12px">
+<div class="cg-res" aria-live="polite"><div class="tk-muted" id="cg-rl">Equivalent percentage</div><div class="cg-big" id="cg-out">–</div><div id="cg-how" class="tk-muted" style="margin-top:6px"></div><div id="cg-cls" style="margin-top:6px;font-weight:600"></div>
+<div class="tk-acts" style="margin-top:12px"><button class="tk-btn cg-sm" id="cg-copy">Copy result</button><button class="tk-btn tk-ghost cg-sm" id="cg-reset">Start over</button></div></div>
+<div id="cg-warn" class="cg-warn tk-hide"></div>
+<div class="cg-warn"><b>Your university's rule prevails.</b> Use the formula printed on your own grade card, transcript or conversion certificate if it differs. Many forms ask you to attach the university's conversion certificate.</div>
+</div>
+<div style="grid-column:1/-1"><details id="cg-all"><summary style="cursor:pointer;font-weight:600">Compare: the same value under every verified formula</summary><div style="overflow-x:auto;margin-top:10px"><table class="tk-tbl cg-tbl" id="cg-tbl"></table></div></details></div>
+</div>
+<div id="cg-p3" role="tabpanel" class="tk-grid tk-hide" style="gap:12px">
+<p class="tk-muted" style="margin:0">Enter the SGPA of each semester. Add the semester credits (printed on the grade card) to get the credit-weighted CGPA that most universities use; leave credits empty for a simple average.</p>
+<div class="cg-semr tk-muted" style="font-size:.85em;font-weight:600;margin-bottom:0"><span>Semester</span><span>SGPA</span><span>Credits (optional)</span><span></span></div>
+<div id="cg-sems"></div>
+<div class="tk-acts"><button class="tk-btn tk-ghost cg-sm" id="cg-add">Add semester</button><button class="tk-btn tk-ghost cg-sm" id="cg-sclr">Clear</button></div>
+<div class="cg-res" aria-live="polite"><div class="tk-muted">CGPA</div><div class="cg-big" id="cg-sout">–</div><div id="cg-show" class="tk-muted" style="margin-top:6px"></div>
+<div class="tk-acts" style="margin-top:12px"><button class="tk-btn cg-sm" id="cg-sgo">Convert this CGPA to percentage</button><button class="tk-btn tk-ghost cg-sm" id="cg-scopy">Copy</button></div></div>
+</div>
+</div>
+<script>
+(function(){
+var $=function(i){return document.getElementById(i)},LS='tk-cg-v1',mode='c2p';
+/* m = multiplier, c = constant: percentage = m*CGPA + c. Every preset below was read in the university's own document. */
+var P=[
+{id:'cbse',g:'Boards',n:'CBSE Class 10 (CGPA, CCE scheme)',m:9.5,c:0,f:'Overall indicative percentage = 9.5 × CGPA',s:'CBSE FAQs (Central Board of Secondary Education)',u:'https://www.cbse.gov.in/helpline/FAQs.pdf',note:'CBSE gave CGPA under the CCE scheme (up to 2017). Subject-wise percentage = 9.5 × grade point of the subject.'},
+{id:'gtu',g:'Universities',n:'GTU – Gujarat Technological University',m:10,c:-5,f:'Percentage = (CPI/CGPA − 0.5) × 10',s:'GTU Notification 1 of 2012 (CPI/CGPA equivalent class)',u:'https://www.gtu.ac.in/ImpCircular/Notification_1_of_2012_Indicating_CPI_-CGPA_Equivalent_Class.pdf',cls:[[7.1,'First Class with Distinction'],[6.5,'First Class'],[5.5,'Second Class'],[0,'Pass Class']],clsOn:'cgpa'},
+{id:'vtu15',g:'Universities',n:'VTU – 2015, 2017 and 2018 schemes',m:10,c:-7.5,f:'Percentage = (CGPA − 0.75) × 10',s:'VTU: CGPA standard formula',u:'https://vtu.ac.in/en/cgpa-standard-formula/'},
+{id:'vtu21',g:'Universities',n:'VTU – 2021 scheme (B.E./B.Tech)',m:10,c:-7.5,f:'% of marks = [CGPA earned − 0.75] × 10 (clause 21OB12.2)',s:'VTU B.E./B.Tech Regulations, effective 2021-22',u:'https://vtu.ac.in/wp-content/uploads/2021/12/Final-Draft-copy-Regulation-BE-BTech.pdf'},
+{id:'vtu22',g:'Universities',n:'VTU – 2022 scheme (B.E./B.Tech)',m:10,c:0,f:'M = CGPA earned × 10 (clause 22OB 6.7)',s:'VTU B.E./B.Tech Regulations 2022 (05.04.2023)',u:'https://vtu.ac.in/wp-content/uploads/2023/04/BE-BTech-Regulations-2022-05.04.2023.pdf',cls:[[70,'First Class with Distinction'],[60,'First Class'],[50,'Second Class'],[40,'Pass Class']],clsOn:'pct'},
+{id:'anna',g:'Universities',n:'Anna University – R2015 to R2019 (University Departments)',m:10,c:0,f:'Percentage of marks = CGPA × 10',s:'Anna University, Office of the Additional Controller of Examinations (University Departments)',u:'https://acoe.annauniv.edu/download_forms/student_forms/CGPA_TO_PERCENTAGE_CONVERSION.pdf'},
+{id:'du22',g:'Universities',n:'Delhi University – graduating 2022-23 onwards',m:10,c:0,f:'Final percentage = Grand CGPA × 10',s:'University of Delhi notification CNC-II/093/1(22)/2022-23, 10 Feb 2023',u:'https://www.du.ac.in/uploads/new-web/21022023_Notification.pdf'},
+{id:'du95',g:'Universities',n:'Delhi University – graduated up to 2021-22',m:9.5,c:0,f:'Final percentage = CGPA × 9.5',s:'University of Delhi notification (E.C. 20-21.07.2019), 18 Oct 2019',u:'https://www.du.ac.in/uploads/Rules_Policies_Ordinances/Acts/23102019_28_Notification_E.C.20-21.07.2019%20dated%2018.10.2019%20-%20B%20(Ord.%20IX%20(8))%20(DUCC).pdf'},
+{id:'rgpv',g:'Universities',n:'RGPV – B.E. (credit based grading system)',m:10,c:0,f:'Percentage marks scored = CGPA obtained × 100 / 10 (clause 7.2)',s:'RGPV Ordinance No. 4 (A), Bachelor of Engineering',u:'https://www.rgpv.ac.in/UC/frm_download_file.aspx?Filepath=CDN%2FPubContent%2FOrdinance%2FOrdinance+04+%28A%29+BE270713115212.pdf',cls:[[7.5,'First Division with Honours'],[6.5,'First Division'],[5,'Second Division']],clsOn:'cgpa'},
+{id:'jntuh',g:'Universities',n:'JNTUH – R25 B.Tech regulations',m:10,c:-5,f:'Percentage of marks = (Final CGPA − 0.5) × 10 (clause 19.1)',s:'JNTU Hyderabad R25 B.Tech Academic Regulations',u:'https://jntuh.ac.in/uploads/bulletins/R25B.Tech.AcademicRegulationsV2.pdf'},
+{id:'calicut',g:'Universities',n:'University of Calicut – B.Tech 2019 regulations',m:10,c:0,f:'Percentage marks = CGPA × 10 (clause 12, as modified)',s:'University of Calicut U.O. No. 13085/2023/Admn, 19.08.2023',u:'https://docs.uoc.ac.in/website/syllabus/2024-08-05%2011:04:41_syl1986.pdf',note:'This order replaced the earlier clause-12 formula (CGPA − 0.5) × 10 for the B.Tech 2019 scheme.'},
+{id:'sppu',g:'Universities',n:'SPPU – Savitribai Phule Pune University',m:8.9,c:0,f:'Percentage of marks = CGPA × 8.9',s:'SPPU exam section: Conversion from CGPA to percentage (22.08.2022)',u:'https://exam.unipune.ac.in/Docs/marksheet/Conversion%20Formula_22082022.pdf',note:'The SPPU sheet does not name the programmes it covers. Engineering grade cards may print their own rule – check yours.'},
+{id:'makaut',g:'Universities',n:'MAKAUT (WBUT) – ten-point scale',m:10,c:-7.5,f:'Official table: 6.25 → 55, 6.75 → 60, 7.25 → 65, 7.75 → 70, 8.25 → 75 (equals (DGPA − 0.75) × 10)',s:'MAKAUT: How to calculate percentage from your grade point',u:'https://makautwb.ac.in/announcement/Process_to_Calculate_Percentage_From_Grade_Point.pdf',range:[6.25,8.25]},
+{id:'x10',g:'Other',n:'Simple CGPA × 10 (no university rule)',m:10,c:0,f:'Percentage = CGPA × 10',s:'Generic estimate – not an official formula',u:''},
+{id:'custom',g:'Other',n:'Custom formula (type A and B)',m:10,c:0,f:'Percentage = A × CGPA + B',s:'Your own values',u:''}];
+var NV=['Mumbai University','AKTU (B.Tech)','KTU (APJ Abdul Kalam Kerala)','Other universities'];
+var sel=$('cg-uni'),h='',g='';
+P.forEach(function(p){if(p.g!==g){if(g)h+='</optgroup>';h+='<optgroup label="'+p.g+'">';g=p.g}h+='<option value="'+p.id+'">'+TK.esc(p.n)+'</option>'});
+h+='</optgroup><optgroup label="Not verified – use Custom with the formula on your grade card">'+NV.map(function(n){return'<option disabled>'+TK.esc(n)+'</option>'}).join('')+'</optgroup>';sel.innerHTML=h;
+function cur(){for(var i=0;i<P.length;i++)if(P[i].id===sel.value)return P[i];return P[0]}
+function num(v){v=String(v).trim().replace(',','.');return v===''?NaN:+v}
+function fmt(x,d){return(Math.round(x*Math.pow(10,d))/Math.pow(10,d)).toFixed(d)}
+function save(){try{localStorage.setItem(LS,JSON.stringify({u:sel.value,m:$('cg-m').value,c:$('cg-c').value,mode:mode}))}catch(e){}}
+function fillPreset(){var p=cur();$('cg-m').value=p.m;$('cg-c').value=p.c;var ed=p.id==='custom';
+ $('cg-src').innerHTML='<b>'+TK.esc(p.f)+'</b><br>'+(p.u?'Source: <a href="'+p.u+'" target="_blank" rel="noopener nofollow">'+TK.esc(p.s)+'</a>':TK.esc(p.s))+(p.note?'<br>'+TK.esc(p.note):'')+(ed?'':'<br><span class="tk-muted">Change A or B if your grade card shows a different rule.</span>');calc()}
+function klass(p,cg,pc){if(!p.cls)return'';var v=p.clsOn==='pct'?pc:cg;for(var i=0;i<p.cls.length;i++)if(v>=p.cls[i][0])return p.cls[i][1];return p.clsOn==='pct'?'Below pass mark':'Below Second Division'}
+var last='';
+function calc(){var p=cur(),m=num($('cg-m').value),c=num($('cg-c').value),v=num($('cg-val').value),w=[],out='–',how='',cl='';
+ var edited=p.id!=='custom'&&(m!==p.m||c!==p.c);
+ if(!isNaN(v)&&!isNaN(m)&&m!==0&&!isNaN(c)){
+  if(mode==='c2p'){if(v<0||v>10)w.push('CGPA must be between 0 and 10 on a ten-point scale.');
+   var r=m*v+c;out=fmt(r,2)+'%';how=(c===0?fmt(m,2).replace(/\.00$/,'')+' × '+v:(m===10?'('+v+' − '+fmt(-c/10,2).replace(/0$/,'')+') × 10':fmt(m,2)+' × '+v+(c<0?' − ':' + ')+Math.abs(c)))+' = '+fmt(r,2)+'%';
+   if(r<0||r>100)w.push('The result is outside 0–100%, so this formula does not apply to that CGPA.');
+   cl=klass(p,v,r);if(p.range&&(v<p.range[0]||v>p.range[1]))w.push('The official table only lists '+p.range[0]+' to '+p.range[1]+'; values outside that range are extended with the same straight line.');
+   last=(p.n)+': CGPA '+v+' = '+fmt(r,2)+'% ('+p.f+')';
+  }else{if(v<0||v>100)w.push('Percentage must be between 0 and 100.');
+   var g2=(v-c)/m;out=fmt(g2,2);how='('+v+(c<0?' + '+Math.abs(c):c>0?' − '+c:'')+') ÷ '+fmt(m,2).replace(/\.00$/,'')+' = '+fmt(g2,2)+' CGPA';
+   if(g2>10)w.push('This percentage is above what a CGPA of 10 gives under this formula.');if(g2<0)w.push('This percentage is below what a CGPA of 0 gives under this formula.');
+   cl=klass(p,g2,v);last=p.n+': '+v+'% = CGPA '+fmt(g2,2)+' ('+p.f+')';}
+ }else if(String($('cg-val').value).trim()!=='')w.push('Enter a number, for example 8.25.');
+ if(edited)w.push('You changed the official values of A or B, so the result no longer follows '+p.n+'.');
+ $('cg-out').textContent=out;$('cg-how').textContent=how;$('cg-cls').textContent=cl?'Class: '+cl+' (as per the source)':'';
+ $('cg-warn').innerHTML=w.map(TK.esc).join('<br>');$('cg-warn').classList.toggle('tk-hide',!w.length);
+ table(v);save()}
+function table(v){var c2p=mode==='c2p',ok=!isNaN(v);
+ var h='<tr><th>University / board</th><th>Formula</th><th>'+(c2p?'Percentage':'CGPA')+(ok?' for '+v+(c2p?'':'%'):'')+'</th></tr>';
+ P.forEach(function(p){if(p.id==='custom')return;var r=ok?(c2p?fmt(p.m*v+p.c,2)+'%':fmt((v-p.c)/p.m,2)):'–';h+='<tr'+(p.id===sel.value?' class="on"':'')+'><td>'+TK.esc(p.n)+'</td><td>'+TK.esc(p.f)+'</td><td><b>'+r+'</b></td></tr>'});$('cg-tbl').innerHTML=h}
+function setMode(m2){mode=m2;var t=m2==='c2p'?1:m2==='p2c'?2:3;['cg-t1','cg-t2','cg-t3'].forEach(function(id,i){$(id).setAttribute('aria-selected',String(i+1===t));$(id).tabIndex=i+1===t?0:-1});
+ $('cg-p1').classList.toggle('tk-hide',t===3);$('cg-p3').classList.toggle('tk-hide',t!==3);
+ if(t!==3){$('cg-vall').textContent=t===1?'Your CGPA (out of 10)':'Your percentage';$('cg-val').max=t===1?10:100;$('cg-val').placeholder=t===1?'e.g. 8.2':'e.g. 75';$('cg-rl').textContent=t===1?'Equivalent percentage':'Equivalent CGPA';calc()}else scalc();save()}
+$('cg-t1').onclick=function(){setMode('c2p')};$('cg-t2').onclick=function(){setMode('p2c')};$('cg-t3').onclick=function(){setMode('s2c')};
+$('cg-root').querySelector('.cg-tabs').addEventListener('keydown',function(e){if(e.key!=='ArrowRight'&&e.key!=='ArrowLeft')return;var ids=['cg-t1','cg-t2','cg-t3'],i=ids.indexOf(document.activeElement.id);if(i<0)return;i=(i+(e.key==='ArrowRight'?1:2))%3;$(ids[i]).click();$(ids[i]).focus();e.preventDefault()});
+sel.onchange=fillPreset;['cg-val','cg-m','cg-c'].forEach(function(i){$(i).addEventListener('input',calc)});
+$('cg-val').addEventListener('keydown',function(e){if(e.key==='Enter')calc();if(e.key==='Escape'){this.value='';calc()}});
+$('cg-copy').onclick=function(){if(last)TK.copy(last+' – check your university grade card for the official rule.',this)};
+$('cg-reset').onclick=function(){$('cg-val').value='';fillPreset();$('cg-val').focus()};
+/* ---- SGPA to CGPA ---- */
+function row(s,c){var d=document.createElement('div');d.className='cg-semr';d.innerHTML='<span class="tk-muted">Sem <b></b></span><input type="number" step="0.01" min="0" max="10" inputmode="decimal" aria-label="SGPA" value="'+(s||'')+'"><input type="number" step="0.5" min="0" inputmode="decimal" aria-label="Credits" value="'+(c||'')+'"><button type="button" aria-label="Remove semester">&times;</button>';
+ d.querySelector('button').onclick=function(){d.remove();ren();scalc()};d.querySelectorAll('input').forEach(function(i){i.addEventListener('input',scalc)});$('cg-sems').appendChild(d);ren()}
+function ren(){[].forEach.call($('cg-sems').children,function(r,i){r.querySelector('b').textContent=i+1;r.querySelectorAll('input')[0].setAttribute('aria-label','SGPA semester '+(i+1));r.querySelectorAll('input')[1].setAttribute('aria-label','Credits semester '+(i+1))})}
+var sc=NaN;
+function scalc(){var rows=[].slice.call($('cg-sems').children),sum=0,n=0,ws=0,wc=0,all=true,bad=false;
+ rows.forEach(function(r){var i=r.querySelectorAll('input'),s=num(i[0].value),c=num(i[1].value);if(isNaN(s))return;if(s<0||s>10)bad=true;n++;sum+=s;if(isNaN(c)||c<=0)all=false;else{ws+=s*c;wc+=c}});
+ if(!n){sc=NaN;$('cg-sout').textContent='–';$('cg-show').textContent='';return}
+ var w=all&&wc>0;sc=w?ws/wc:sum/n;$('cg-sout').textContent=fmt(sc,2);
+ $('cg-show').textContent=(w?'Credit-weighted: Σ(SGPA × credits) ÷ Σ credits = '+fmt(ws,2)+' ÷ '+wc+' over '+n+' semester(s)':'Simple average of '+n+' semester(s) = '+fmt(sum,2)+' ÷ '+n+(wc>0?' (add credits to every semester for the weighted CGPA)':''))+(bad?' · An SGPA is outside 0–10.':'')}
+$('cg-add').onclick=function(){row();var r=$('cg-sems').lastChild.querySelector('input');r.focus()};
+$('cg-sclr').onclick=function(){$('cg-sems').innerHTML='';for(var i=0;i<4;i++)row();scalc()};
+$('cg-scopy').onclick=function(){if(!isNaN(sc))TK.copy('CGPA '+fmt(sc,2)+' ('+$('cg-show').textContent+')',this)};
+$('cg-sgo').onclick=function(){if(isNaN(sc))return;$('cg-val').value=fmt(sc,2);setMode('c2p');$('cg-val').focus()};
+for(var i=0;i<4;i++)row();
+var st={};try{st=JSON.parse(localStorage.getItem(LS)||'{}')||{}}catch(e){}
+if(st.u&&P.some(function(p){return p.id===st.u}))sel.value=st.u;fillPreset();
+if(st.u==='custom'){if(st.m)$('cg-m').value=st.m;if(st.c)$('cg-c').value=st.c}
+setMode(st.mode==='p2c'||st.mode==='s2c'?st.mode:'c2p');
+})();
+</script>

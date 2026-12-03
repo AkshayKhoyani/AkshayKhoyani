@@ -1,0 +1,180 @@
+<style>
+#kd-root{container-type:inline-size;outline:3px dashed transparent;outline-offset:-3px;transition:outline-color .15s}
+#kd-root.kd-over{outline-color:#3b82f6}
+#kd-root .kd-dir{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+#kd-root .kd-pill{flex:1 1 140px;border:1px solid var(--ln);border-radius:12px;padding:9px 12px;font-weight:700;text-align:center;background:rgba(128,128,128,.06)}
+#kd-root .kd-pill small{display:block;font-weight:500;opacity:.7;font-size:.78em}
+#kd-root .kd-io{display:grid;gap:14px}
+@container (min-width:760px){#kd-root .kd-io{grid-template-columns:1fr 1fr}}
+#kd-root textarea{min-height:220px;font-size:16px;line-height:1.6}
+#kd-root textarea.kd-k{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:14.5px}
+#kd-root .kd-sm{padding:7px 12px;font-size:14px;box-shadow:none}
+#kd-root .tk-btn:focus-visible,#kd-root .kd-pill:focus-visible{outline:3px solid #60a5fa;outline-offset:2px}
+#kd-root .kd-note{border-left:4px solid #f59e0b;padding:10px 14px;border-radius:8px;background:rgba(245,158,11,.08)}
+#kd-root .kd-chk{font-size:.86em;margin-top:6px}
+#kd-root .kd-chk b.ok{color:#16a34a}
+#kd-root .kd-chk b.no{color:#ef4444}
+</style>
+<div class="tk-card tk-grid" id="kd-root">
+<div class="kd-dir" role="group" aria-label="Conversion direction">
+<div class="kd-pill" id="kd-from">Unicode<small>Mangal, Nirmala UI, Google Hindi</small></div>
+<button class="tk-btn kd-sm" id="kd-swap" aria-label="Swap direction" title="Swap direction (Ctrl+Shift+X)">&#8644; Swap</button>
+<div class="kd-pill" id="kd-to">Kruti Dev 010<small>legacy font typing</small></div>
+</div>
+<div class="kd-io">
+<div><label for="kd-in" id="kd-inl">Unicode Hindi text</label><textarea id="kd-in" spellcheck="false" placeholder="Type or paste Hindi here…"></textarea>
+<div class="tk-acts" style="margin-top:8px"><button class="tk-btn tk-ghost kd-sm" id="kd-sample">Sample text</button><button class="tk-btn tk-ghost kd-sm" id="kd-open">Open .txt file</button><button class="tk-btn tk-ghost kd-sm" id="kd-paste">Paste</button><button class="tk-btn tk-ghost kd-sm" id="kd-clear">Clear</button><input type="file" id="kd-file" accept=".txt,text/plain" class="tk-hide"></div></div>
+<div><label for="kd-out" id="kd-outl">Kruti Dev 010 text</label><textarea id="kd-out" class="kd-k" spellcheck="false" readonly placeholder="Converted text appears here as you type"></textarea>
+<div class="tk-acts" style="margin-top:8px"><button class="tk-btn kd-sm" id="kd-copy">Copy</button><button class="tk-btn tk-ghost kd-sm" id="kd-dl">Download .txt</button><button class="tk-btn tk-ghost kd-sm" id="kd-dla" title="Single-byte Windows-1252 text for old software such as PageMaker">Download ANSI .txt</button><button class="tk-btn tk-ghost kd-sm" id="kd-use" title="Edit the result further">Use as input</button></div>
+<div class="kd-chk tk-muted" id="kd-stat" aria-live="polite"></div></div>
+</div>
+<div class="tk-row" style="grid-template-columns:repeat(auto-fit,minmax(220px,1fr))">
+<label class="tk-chk"><input type="checkbox" id="kd-nuk" checked>Keep nukta (ज़ = t+, फ़ = Q+)</label>
+<div><label for="kd-pra">Type प्र as</label><select id="kd-pra"><option value="c">ç (one glyph, used by most converters)</option><option value="iz">iz (प + ra stroke)</option></select></div>
+</div>
+<div id="kd-warn" class="kd-note tk-hide"></div>
+<div class="kd-note" id="kd-font"><b>Why the Kruti Dev text looks like random letters here</b><br>Kruti Dev 010 is not Unicode: it stores Hindi as Latin keyboard letters (क = d, म = e) and only shows Devanagari when the Kruti Dev 010 font is applied. There is no freely licensed web font with the Kruti Dev layout, so this page cannot show a font preview. Copy the result, paste it into MS Word, Excel, PageMaker or CorelDRAW, select it and choose the <b>Kruti Dev 010</b> font. The round-trip check above converts the output back to Unicode so you can confirm nothing was lost.</div>
+</div>
+<script>
+(function(){
+/*KDCORE*/
+var KDC=(function(){
+var V='\u094D',N='\u093C',CN='[\u0915-\u0939]\u093C?',CL='(?:'+CN+V+')*'+CN,
+MK='[\u0900-\u0903\u093E-\u094C\u0945\u0949\u0955-\u0957\u0962\u0963]',
+PI='\uE000',PR='\uE001',PH='\uE002';
+/* ---------- Unicode -> Kruti Dev 010 ---------- */
+var CONS={'क':'d','ख':'[k','ग':'x','घ':'?k','ङ':'³','च':'p','छ':'N','ज':'t','झ':'>','ञ':'¥','ट':'V','ठ':'B','ड':'M','ढ':'<','ण':'.k','त':'r','थ':'Fk','द':'n','ध':'/k','न':'u','प':'i','फ':'Q','ब':'c','भ':'Hk','म':'e','य':';','र':'j','ल':'y','ळ':'G','व':'o','श':"'k",'ष':'"k','स':'l','ह':'g'};
+var HALF={'क':'D','ख':'[','ग':'X','घ':'?','च':'P','ज':'T','झ':'÷','ण':'.','त':'R','थ':'F','ध':'/','न':'U','प':'I','फ':'¶','ब':'C','भ':'H','म':'E','य':'¸','ल':'Y','व':'O','श':"'",'ष':'"','स':'L','ह':'º'};
+var ROUND={'ट':1,'ठ':1,'ड':1,'ढ':1,'छ':1};
+var U2K={};
+function add(k,v){U2K[k]=v}
+add(PI,'f');add(PR,'Z');add(PH,'~');
+var IV={'अ':'v','आ':'vk','इ':'b','ई':'bZ','उ':'m','ऊ':'Å','ऋ':'_','ए':',','ऐ':',s','ओ':'vks','औ':'vkS','ऑ':'v‚','ऍ':',W'};
+for(var k in IV)add(k,IV[k]);
+for(k in CONS){add(k,CONS[k]);add(k+V+'र',CONS[k]+(ROUND[k]?'ª':'z'));
+ /* consonant + nukta: "+" goes before the vertical bar "k" (ख़ = [+k) */
+ var c=CONS[k];add(k+N,/k$/.test(c)&&c.length>1?c.slice(0,-1)+'+k':c+'+');}
+for(k in HALF){add(k+V,HALF[k]);add(k+N+V,HALF[k]+'+')}
+var CJ={'क्ष':'{k','क्ष्':'{','त्र':'=','त्र्':'«','ज्ञ':'K','श्र':'J','द्ध':')','द्व':'}','द्य':'|','द्द':'í','ट्ट':'ê','ट्ठ':'ë','ड्ड':'ì','ड्ढ':'ï','त्त':'Ùk','त्त्':'Ù','क्त':'ä','क्क':'ô','ह्न':'à','ह्य':'á','ह्म':'ã','हृ':'â','ह्र':'ºz','क्र':'Ø','फ्र':'Ý','द्र':'æ','प्र':'ç','ग्र':'xz','ढ्र':'<ª','छ्य':'Nî','ट्य':'Vî','ठ्य':'Bî','ड्य':'Mî','ढ्य':'<î','रु':'#','रू':':','दृ':'–','कृ':'—','्र':'z'};
+for(k in CJ)add(k,CJ[k]);
+var MT={'ा':'k','ी':'h','ु':'q','ू':'w','ृ':'`','ॄ':'``','े':'s','ै':'S','ो':'ks','ौ':'kS','ॉ':'‚','ॅ':'W','ं':'a','ँ':'¡','ः':'%','्':'~','़':'+','ऽ':'·','०':'å','१':'ƒ','२':'„','३':'…','४':'†','५':'‡','६':'ˆ','७':'‰','८':'Š','९':'‹','।':'A','॥':'AA','॰':'Œ'};
+for(k in MT)add(k,MT[k]);
+var PU={'.':'-',',':']','-':'&','–':'&','—':'&','?':'\\','(':'¼',')':'½','{':'¿','}':'À','=':'¾','/':'@',';':'(',':':'%','‘':'^','’':'*','“':'Þ','”':'ß',"'":'*','"':'ß'};
+for(k in PU)add(k,PU[k]);
+var MAXK=0;for(k in U2K)MAXK=Math.max(MAXK,k.length);
+/* characters a Kruti Dev 010 font cannot show as themselves */
+var UNSAFE=/[A-Za-z!@#$%^&*+\[\]<>_`~|\\]/;
+function prep(s){
+ s=String(s).replace(/\r\n?/g,'\n').normalize('NFC');
+ /* nukta letters -> base + nukta (NFC already decomposes U+0958..095F) */
+ s=s.replace(/\u0929/g,'न\u093C').replace(/\u0931/g,'र\u093C').replace(/\u0934/g,'ळ\u093C');
+ return s.replace(/[\u200B-\u200D\uFEFF]/g,'');
+}
+var RS=new RegExp('(र'+V+'(?='+CN+'))?('+CL+')('+MK+'*)','g');
+function toKD(s,o){
+ o=o||{};s=prep(s);
+ if(o.dropNukta)s=s.replace(/([\u0915-\u0939])\u093C/g,function(m,c){return c==='ड'||c==='ढ'?m:c});
+ /* move short i before the cluster and reph after the syllable (classic Kruti Dev typing order) */
+ s=s.replace(RS,function(m,r,cl,mk){var i=mk.indexOf('ि')>=0;if(i)mk=mk.replace('ि','');return(i?PI:'')+cl+mk+(r?PR:'')});
+ /* a halant that ends a word is typed as full letter + "~" (अर्थात् = vFkkZr~) */
+ s=s.replace(new RegExp('('+CN+')'+V+'(?![\u0915-\u0939])','g'),'$1'+PH);
+ var out='',bad={},j=0,L=s.length;
+ while(j<L){var hit=0;
+  for(var n=Math.min(MAXK,L-j);n>0;n--){var p=s.substr(j,n);if(U2K.hasOwnProperty(p)){out+=U2K[p];j+=n;hit=1;break}}
+  if(!hit){var ch=s[j];if(UNSAFE.test(ch)||/[\u0900-\u097F]/.test(ch))bad[ch]=1;out+=ch;j++}}
+ if(o.praIz)out=out.replace(/ç/g,'iz');
+ return o.report?{text:out,unknown:Object.keys(bad)}:out;
+}
+/* ---------- Kruti Dev 010 -> Unicode ---------- */
+var K2U=[['ñ','॰'],['Q+Z','QZ+'],['sas','sa'],['aa','a'],[')Z','र्द्ध'],['ZZ','Z'],
+['‘','"'],['’','"'],['“',"'"],['”',"'"],
+['å','०'],['ƒ','१'],['„','२'],['…','३'],['†','४'],['‡','५'],['ˆ','६'],['‰','७'],['Š','८'],['‹','९'],
+['¶+','फ़्'],['d+','क़'],['[+k','ख़'],['[+','ख़्'],['x+','ग़'],['T+','ज़्'],['t+','ज़'],['M+','ड़'],['<+','ढ़'],['Q+','फ़'],[';+','य़'],['j+','ऱ'],['u+','ऩ'],
+['Ùk','त्त'],['Ù','त्त्'],['ä','क्त'],['–','दृ'],['—','कृ'],['é','न्न'],['™','न्न्'],['=kk','=k'],['f=k','f='],
+['à','ह्न'],['á','ह्य'],['â','हृ'],['ã','ह्म'],['ºz','ह्र'],['º','ह्'],['í','द्द'],['{k','क्ष'],['{','क्ष्'],['=','त्र'],['«','त्र्'],
+['Nî','छ्य'],['Vî','ट्य'],['Bî','ठ्य'],['Mî','ड्य'],['<î','ढ्य'],['|','द्य'],['K','ज्ञ'],['}','द्व'],
+['J','श्र'],['Vª','ट्र'],['Mª','ड्र'],['<ªª','ढ्र'],['Nª','छ्र'],['Ø','क्र'],['Ý','फ्र'],['nzZ','र्द्र'],['æ','द्र'],['ç','प्र'],['Á','प्र'],['xz','ग्र'],['#','रु'],[':','रू'],
+['v‚','ऑ'],['vks','ओ'],['vkS','औ'],['vk','आ'],['v','अ'],['b±','ईं'],['Ã','ई'],['bZ','ई'],['b','इ'],['m','उ'],['Å','ऊ'],[',s','ऐ'],[',','ए'],['_','ऋ'],
+['ô','क्क'],['d','क'],['Dk','क'],['D','क्'],['[k','ख'],['[','ख्'],['x','ग'],['Xk','ग'],['X','ग्'],['Ä','घ'],['?k','घ'],['?','घ्'],['³','ङ'],
+['p','च'],['Pk','च'],['P','च्'],['N','छ'],['t','ज'],['Tk','ज'],['T','ज्'],['>','झ'],['÷','झ्'],['¥','ञ'],
+['ê','ट्ट'],['ë','ट्ठ'],['V','ट'],['B','ठ'],['ì','ड्ड'],['ï','ड्ढ'],['M','ड'],['<','ढ'],['.k','ण'],['.','ण्'],
+['r','त'],['Rk','त'],['R','त्'],['Fk','थ'],['F','थ्'],[')','द्ध'],['n','द'],['/k','ध'],['èk','ध'],['/','ध्'],['Ë','ध्'],['è','ध्'],['u','न'],['Uk','न'],['U','न्'],
+['i','प'],['Ik','प'],['I','प्'],['Q','फ'],['¶','फ्'],['c','ब'],['Ck','ब'],['C','ब्'],['Hk','भ'],['H','भ्'],['e','म'],['Ek','म'],['E','म्'],
+[';','य'],['¸','य्'],['j','र'],['y','ल'],['Yk','ल'],['Y','ल्'],['G','ळ'],['o','व'],['Ok','व'],['O','व्'],
+["'k",'श'],["'",'श्'],['"k','ष'],['"','ष्'],['l','स'],['Lk','स'],['L','स्'],['g','ह'],
+['È','ीं'],['z','्र'],['Ì','द्द'],['Í','ट्ट'],['Î','ट्ठ'],['Ï','ड्ड'],['Ñ','कृ'],['Ò','भ'],['Ó','्य'],['Ô','ड्ढ'],['Ö','झ्'],['Ük','श'],['Ü','श्'],['ª','्र'],
+['‚','ॉ'],['ks','ो'],['kS','ौ'],['k','ा'],['h','ी'],['q','ु'],['w','ू'],['`','ृ'],['s','े'],['S','ै'],['®','ैं'],
+['a','ं'],['¡','ँ'],['%','ः'],['W','ॅ'],['•','ऽ'],['·','ऽ'],['∙','ऽ'],['~j','्र'],['~','्'],['+','़'],
+['\\','?'],['^','‘'],['*','’'],['Þ','“'],['ß','”'],['(',';'],['¼','('],['½',')'],['¿','{'],['À','}'],['¾','='],['A','।'],['-','.'],['&','-'],['Œ','॰'],[']',','],['@','/']];
+var CLU='(?:[\u0915-\u0939\u0958-\u095F]\u093C?'+V+')*[\u0915-\u0939\u0958-\u095F]\u093C?';
+var RI=new RegExp('f(\u0902?)('+CLU+')','g'),RR=new RegExp('('+CLU+MK+'*)Z','g');
+function rep(t,a,b){return t.split(a).join(b)}
+function toUni(s){
+ var t=String(s).replace(/\r\n?/g,'\n');
+ for(var i=0;i<K2U.length;i++)if(t.indexOf(K2U[i][0])>=0)t=rep(t,K2U[i][0],K2U[i][1]);
+ t=rep(t,'±','Zं');t=rep(t,'Æ','र्f');t=rep(t,'É','र्fं');t=rep(t,'Ç','fं');t=rep(t,'¯','fं');
+ t=t.replace(RI,function(m,a,c){return c+'ि'+a});t=rep(t,'f','ि');
+ t=rep(t,'Ê','ीZ');t=rep(t,V+'Z','Z');t=t.replace(RR,'र्$1');t=rep(t,'Z','र्');
+ t=rep(t,V+'ा','');t=rep(t,'ंं','ं');
+ t=t.replace(/([\u0915-\u0939])्ऱ/g,'$1़्र');
+ t=t.replace(/ः/g,function(m,o,w){return o>0&&/[\u0900-\u094F\u0955-\u0963]/.test(w[o-1])?m:':'});
+ return t.normalize('NFC');
+}
+return {toKD:toKD,toUni:toUni,prep:prep};
+})();
+/*KDCORE-END*/
+var $=function(i){return document.getElementById(i)},root=$('kd-root'),inp=$('kd-in'),out=$('kd-out'),dir='u2k',LS='tk-kd-v1',timer=0;
+window.TKKD=KDC;
+var SAMPLE={u2k:'भारत के प्रधानमंत्री ने कहा कि हमें अपने कर्तव्यों का पालन करना चाहिए। अर्थात् हर नागरिक की ज़िम्मेदारी है – ऑफ़िस हो या घर। श्री राम, लक्ष्मी और कृष्ण की कथाएँ २०२४ में भी प्रेरणा देती हैं।',k2u:"Hkkjr ds ç/kkuea=h us dgk fd gesa vius drZO;ksa dk ikyu djuk pkfg,A vFkkZr~ gj ukxfjd dh ft+Eesnkjh gS & v‚fQ+l gks ;k ?kjA"};
+function opts(){return{dropNukta:!$('kd-nuk').checked,praIz:$('kd-pra').value==='iz'}}
+function save(){try{localStorage.setItem(LS,JSON.stringify({d:dir,n:$('kd-nuk').checked,p:$('kd-pra').value,t:inp.value.length<20000?inp.value:''}))}catch(e){}}
+function words(s){var m=s.trim().match(/\S+/g);return m?m.length:0}
+function run(){
+ var s=inp.value,st=$('kd-stat'),w=$('kd-warn');
+ if(!s){out.value='';st.textContent='';w.classList.add('tk-hide');save();return}
+ var t0=performance.now(),r,back,ok,unk=[];
+ if(dir==='u2k'){r=KDC.toKD(s,Object.assign(opts(),{report:true}));out.value=r.text;unk=r.unknown;back=KDC.toUni(r.text);
+  var src=KDC.prep(s),o=opts();if(o.dropNukta)src=src.replace(/([क-ह])़/g,function(m,c){return c==='ड'||c==='ढ'?m:c});
+  ok=back===src||back.replace(/[:ः]/g,'')===src.replace(/[:ः]/g,'');
+ }else{var u=KDC.toUni(s);out.value=u;back=KDC.toKD(u,opts());ok=back.replace(/iz/g,'ç')===s.replace(/\r\n?/g,'\n').replace(/iz/g,'ç');
+  var lat=u.match(/[A-Za-z]/g);if(lat)unk=['Latin letters'];}
+ var ms=performance.now()-t0;
+ st.innerHTML=s.length.toLocaleString()+' characters · '+words(s).toLocaleString()+' words · converted in '+(ms<1?'<1':Math.round(ms))+' ms · '+(dir==='u2k'?'Round-trip check: ':'Reverse check: ')+(ok?'<b class="ok">matches</b>':'<b class="no">differs</b> <span title="The text contains spellings that Kruti Dev can type in more than one way">(alternative glyphs used; the meaning is unchanged in most cases)</span>');
+ if(unk.length){w.innerHTML=dir==='u2k'?'<b>Check these characters:</b> '+unk.map(function(c){return'<code>'+TK.esc(c)+'</code>'}).join(' ')+' have no Kruti Dev 010 equivalent and were left as they are. English letters and symbols such as @ # % + will show as Hindi glyphs once the Kruti Dev font is applied, so type them in an English font.':'<b>Note:</b> the result still contains Latin letters. If your Kruti Dev text had English words in it, they were converted as Hindi letters; retype those words in Unicode.';w.classList.remove('tk-hide')}else w.classList.add('tk-hide');
+ save();
+}
+function sched(){clearTimeout(timer);timer=setTimeout(run,inp.value.length>30000?120:0)}
+function setDir(d,keep){dir=d;var u=d==='u2k';
+ $('kd-from').innerHTML=u?'Unicode<small>Mangal, Nirmala UI, Google Hindi</small>':'Kruti Dev 010<small>legacy font typing</small>';
+ $('kd-to').innerHTML=u?'Kruti Dev 010<small>legacy font typing</small>':'Unicode<small>Mangal, Nirmala UI, Google Hindi</small>';
+ $('kd-inl').textContent=u?'Unicode Hindi text':'Kruti Dev 010 text (as typed with the Kruti Dev font)';
+ $('kd-outl').textContent=u?'Kruti Dev 010 text':'Unicode Hindi text';
+ inp.className=u?'':'kd-k';out.className=u?'kd-k':'';
+ inp.placeholder=u?'Type or paste Hindi here…':'Paste Kruti Dev text here, e.g. Hkkjr ljdkj';
+ $('kd-dla').classList.toggle('tk-hide',!u);
+ run()}
+$('kd-swap').onclick=function(){var o=out.value;setDir(dir==='u2k'?'k2u':'u2k');if(o){inp.value=o;run()}inp.focus()};
+$('kd-use').onclick=function(){$('kd-swap').click()};
+$('kd-sample').onclick=function(){inp.value=SAMPLE[dir];run();inp.focus()};
+$('kd-clear').onclick=function(){inp.value='';run();inp.focus()};
+$('kd-paste').onclick=function(){if(navigator.clipboard&&navigator.clipboard.readText)navigator.clipboard.readText().then(function(t){inp.value=t;run()}).catch(function(){inp.focus()});else inp.focus()};
+$('kd-copy').onclick=function(){if(out.value)TK.copy(out.value,this)};
+function base(){return dir==='u2k'?'kruti-dev-010':'unicode-hindi'}
+$('kd-dl').onclick=function(){if(out.value)TK.dl(new Blob(['﻿'+out.value.replace(/\n/g,'\r\n')],{type:'text/plain;charset=utf-8'}),base()+'.txt')};
+var W={8364:128,8218:130,402:131,8222:132,8230:133,8224:134,8225:135,710:136,8240:137,352:138,8249:139,338:140,381:142,8216:145,8217:146,8220:147,8221:148,8226:149,8211:150,8212:151,732:152,8482:153,353:154,8250:155,339:156,382:158,376:159};
+function ansi(s){var b=new Uint8Array(s.length),n=0,bad=0;for(var i=0;i<s.length;i++){var c=s.charCodeAt(i);if(c<128||(c>159&&c<256))b[n++]=c;else if(W[c])b[n++]=W[c];else{b[n++]=63;bad++}}return{b:b.slice(0,n),bad:bad}}
+$('kd-dla').onclick=function(){if(!out.value)return;var r=ansi(out.value.replace(/\n/g,'\r\n'));TK.dl(new Blob([r.b],{type:'text/plain'}),base()+'-ansi.txt');if(r.bad){$('kd-warn').innerHTML='<b>ANSI file:</b> '+r.bad+' character(s) could not be stored in Windows-1252 and were saved as ?. Use the normal .txt download to keep them.';$('kd-warn').classList.remove('tk-hide')}};
+function readFile(f){if(!f)return;var fr=new FileReader();fr.onload=function(){var buf=new Uint8Array(fr.result),t;try{t=new TextDecoder('utf-8',{fatal:true}).decode(buf)}catch(e){t=new TextDecoder('windows-1252').decode(buf)}t=t.replace(/^﻿/,'');
+ if(dir==='u2k'&&!/[ऀ-ॿ]/.test(t)&&/[a-z]/.test(t))setDir('k2u');else if(dir==='k2u'&&/[ऀ-ॿ]/.test(t))setDir('u2k');inp.value=t;run()};fr.readAsArrayBuffer(f)}
+$('kd-open').onclick=function(){$('kd-file').click()};$('kd-file').onchange=function(){readFile(this.files[0]);this.value=''};
+root.addEventListener('dragover',function(e){if(e.dataTransfer&&[].indexOf.call(e.dataTransfer.types,'Files')>=0){e.preventDefault();root.classList.add('kd-over')}});
+root.addEventListener('dragleave',function(e){if(!root.contains(e.relatedTarget))root.classList.remove('kd-over')});
+root.addEventListener('drop',function(e){if(e.dataTransfer&&e.dataTransfer.files.length){e.preventDefault();root.classList.remove('kd-over');readFile(e.dataTransfer.files[0])}});
+inp.addEventListener('input',sched);
+$('kd-nuk').onchange=run;$('kd-pra').onchange=run;
+root.addEventListener('keydown',function(e){if((e.ctrlKey||e.metaKey)&&e.shiftKey&&(e.key==='X'||e.key==='x')){e.preventDefault();$('kd-swap').click()}});
+var st={};try{st=JSON.parse(localStorage.getItem(LS)||'{}')||{}}catch(e){}
+if(st.n===false)$('kd-nuk').checked=false;if(st.p==='iz')$('kd-pra').value='iz';if(st.t)inp.value=st.t;
+setDir(st.d==='k2u'?'k2u':'u2k');
+})();
+</script>

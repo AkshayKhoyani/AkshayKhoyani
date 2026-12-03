@@ -3,7 +3,7 @@ from PIL import Image,ImageDraw,ImageFont
 from lib import *
 from build import page
 API='https://toolkitforall.com/wp-json/tk/v1/meta/'
-CAT={'pdf-tools':(102,'PDF Tools',(220,38,38)),'image-tools':(100,'Image Tools',(147,51,234))}
+CAT={'pdf-tools':(102,'PDF Tools',(220,38,38)),'image-tools':(100,'Image Tools',(147,51,234)),'text-tools':(113,'Text & Writing Tools',(37,99,235)),'calculators':(7,'Calculators',(234,88,12)),'utilities':(97,'Utilities',(100,116,139)),'business-tools':(114,'Business Tools',(202,138,4)),'seo-tools':(95,'SEO & Marketing Tools',(22,163,74)),'developer-tools':(98,'Developer Tools',(8,145,178)),'converters':(8,'Unit Converters',(13,148,136))}
 F='/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf';R='/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf'
 def og(slug,title,cat,col):
   im=Image.new('RGB',(1200,630),(2,6,23));d=ImageDraw.Draw(im)
@@ -27,7 +27,7 @@ for slug in sys.argv[1:]:
   else: p=call('POST',WP+'/tool',body)
   if 'id' not in p: print('ERR',slug,p); continue
   ogu=og(slug,d['title'],cname,col) if slug not in pub else None
-  m={'_ot_meta_title':d['seo_title'],'_ot_meta_desc':d['meta_description'],'_ot_focus_keyword':d['focus_keyword'],'_ot_how_to_use':d['how'],'_ot_faqs':[{'question':q,'answer':a} for q,a in d['faq']],'_ot_short_desc':d['short_desc'],'_ot_icon':d['icon'],'_ot_category':d['category'],'_ot_speed':'Instant','_ot_is_new':'1'}
+  m={'_ot_meta_title':d['seo_title'],'_ot_meta_desc':d['meta_description'],'_ot_focus_keyword':d['focus_keyword'],'_ot_how_to_use':d['how'],'_ot_faqs':[{'question':q,'answer':a} for q,a in d['faq']],'_ot_short_desc':d['short_desc'],'_ot_icon':d['icon'],'_ot_category':d['category'],'_ot_speed':'Instant','_ot_is_new':'1','_ot_keywords':d.get('secondary',[]),'_ot_image_alt':d.get('alt','')}
   if ogu: m['_ot_og_image']=ogu
   r=call('POST',API+str(p['id']),m)
   pub[slug]=p['id']; json.dump(pub,open('newtools/published.json','w'),indent=1)

@@ -25,5 +25,13 @@
  "jpg-to-pdf": 727,
  "split-pdf": 732,
  "merge-pdf": 734,
- "rotate-pdf": 736
+ "rotate-pdf": 736,
+ "compress-image-to-kb": 885,
+ "image-dpi-changer": 887,
+ "compress-pdf-to-kb": 889,
+ "signature-resizer": 891,
+ "passport-photo-maker": 893,
+ "unicode-to-krutidev": 895,
+ "cgpa-to-percentage": 897,
+ "qr-code-scanner": 899
 }
