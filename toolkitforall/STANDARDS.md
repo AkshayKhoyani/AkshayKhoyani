@@ -46,6 +46,7 @@ These rules apply to **every new tool and every update** on toolkitforall.com. T
 - Code Snippets: **"ToolkitForAll SEO enhancements" must stay active** (OG/Twitter tags, meta for home/categories/pages/guides, sitemap cleanup, XML-RPC off, mobile header fix, label fixes). "TK site API" stays **inactive** except while publishing.
 - Do not install another SEO plugin (Rank Math/Yoast): the OmniTools theme disables its own SEO when one is active.
 - Guides live at `/guides/` (post type `ot_blog`).
+- Hosting (Hostinger, WP install id 29841035): server cache ON, Memcached object cache ON, LiteSpeed Cache plugin ON, CDN ON. After big content changes clear caches (Hostinger `hosting_cache_clear` + LiteSpeed purge). Known issue (3 Dec 2026): Hostinger CDN returns `X-Hcdn-Cache-Status: BYPASS` even for static files – check CDN settings in hPanel.
 
 See `BRIEF-tools.md` and `BRIEF-pro.md` for the full build brief given to builders.
 
