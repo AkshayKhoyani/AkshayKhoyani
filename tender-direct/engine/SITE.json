@@ -1,0 +1,14 @@
+{
+  "pages": {
+    "about": 22,
+    "contact": 23,
+    "privacy-policy": 3,
+    "disclaimer": 25,
+    "terms-and-conditions": 26,
+    "tender-alerts": 573
+  },
+  "menus": {
+    "primary": 28,
+    "footer": 29
+  }
+}

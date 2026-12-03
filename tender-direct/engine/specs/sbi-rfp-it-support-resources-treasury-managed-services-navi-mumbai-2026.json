@@ -1,0 +1,137 @@
+{
+  "title": "SBI Tender 2026 – IT Support Resources for Treasury Applications (Managed Services), Navi Mumbai",
+  "slug": "sbi-rfp-it-support-resources-treasury-managed-services-navi-mumbai-2026",
+  "image_headline": "SBI RFP 2026 – IT Support Resources for Treasury Applications",
+  "org_name": "State Bank of India, Global IT Centre (IT-Treasury Support & Services Department)",
+  "org_type": "Bank",
+  "category": "IT & Software",
+  "state": "Maharashtra",
+  "city": "Navi Mumbai",
+  "district": "",
+  "area": "Urban",
+  "tender_type": "Services",
+  "tender_id": "SBI/GITC/IT-Treasury Support & Services/2026/2027/1577",
+  "reference_no": "SBI/GITC/IT-Treasury Support & Services/2026/2027/1577 dated 27/11/2026",
+  "portal_name": "SBI e-Tendering (etender.sbi)",
+  "publish_date": "27-11-2026",
+  "prebid_date": "02-12-2026 17:30",
+  "deadline": "17-12-2026 17:00",
+  "bid_opening_date": "17-12-2026 17:30",
+  "money": {
+    "estimated_value": null,
+    "emd_value": 2178000,
+    "document_fee": 10000
+  },
+  "links": [
+    [
+      "Official Tender Document (PDF)",
+      "https://sbi.co.in/documents/39129/57554832/Final+Draft+RFP+for+Procurement+of+14+Resources+for+Managed+Services+20112026+%281%29.pdf/b670be04-b41f-feff-206a-101af912f12a?t=1795778756647"
+    ],
+    [
+      "SBI Procurement News (Tenders Page)",
+      "https://sbi.co.in/web/sbi-in-the-news/procurement-news"
+    ],
+    [
+      "SBI e-Tendering Portal",
+      "https://etender.sbi/SBI/"
+    ]
+  ],
+  "official_source_url": "https://sbi.co.in/documents/39129/57554832/Final+Draft+RFP+for+Procurement+of+14+Resources+for+Managed+Services+20112026+%281%29.pdf/b670be04-b41f-feff-206a-101af912f12a?t=1795778756647",
+  "intro": [
+    "State Bank of India (SBI), through its Global IT Centre at Navi Mumbai, has issued a Request for Proposal (RFP) to hire IT support resources for managed services of the applications run by its IT-Treasury Support & Services (IT-TSS) Department. The work covers Oracle database and WebLogic administration, IBM MQ, Linux server, backup, desktop and Kubernetes support.",
+    "The RFP reference is SBI/GITC/IT-Treasury Support & Services/2026/2027/1577 dated 27 November 2026. Bids must be submitted online on SBI's e-tendering portal by 17 December 2026, 5:00 PM. The EMD is ₹21,78,000 and the non-refundable tender fee is ₹10,000."
+  ],
+  "sections": [
+    {
+      "h": "🛠️ Scope of Work",
+      "p": [
+        "The selected bidder will supply skilled IT resources on a Time and Material basis for 2 years. The work will be done at SBI GITC, Navi Mumbai, or other SBI offices in Mumbai, inside the Bank's premises.",
+        "The RFP lists 14 indicative resources: 3 Oracle DBAs, 2 WebLogic administrators, 2 server (Linux/RHEL) administrators, 1 backup administrator, 2 desktop administrators, 2 IBM MQ support staff, 1 Kubernetes administrator and 1 Kubernetes support resource. The Bank may increase or decrease this count by up to 30%."
+      ]
+    },
+    {
+      "h": "📌 Key Bid Terms (from the RFP)",
+      "table": [
+        ["Contract model", "Time and Material, monthly invoices paid in arrears"],
+        ["Contract period", "2 years"],
+        ["Indicative resources", "14 (8 categories)"],
+        ["EMD", "₹21,78,000 – bank transfer to the account in the RFP, or bank guarantee; valid 180 days"],
+        ["Tender fee", "₹10,000 (non-refundable)"],
+        ["Performance bank guarantee", "5% of contract / TCO value, valid 2 years and 3 months"],
+        ["Bid system", "Online technical bid + indicative price bid, followed by reverse auction"],
+        ["Consortium", "Not permitted"],
+        ["Digital signature", "Class-III DSC in the name of the authorised signatory is mandatory"]
+      ]
+    },
+    {
+      "h": "ℹ️ Resource Qualifications",
+      "p": [
+        "As per the RFP, resources such as the Oracle DBA and WebLogic administrator need at least 3 years of relevant experience, a relevant Oracle certification, and a B.Tech/B.E. in Computer Science or IT (minimum 60%), MCA or equivalent. Each resource is interviewed by the Bank before onboarding."
+      ]
+    }
+  ],
+  "eligibility": [
+    "Indian Company / LLP / Partnership firm registered in India",
+    "Average turnover of at least ₹10 crore in FY 2023-24, 2024-25 and 2025-26",
+    "Profit before tax in at least 2 of the last 3 financial years",
+    "At least 3 years of experience in providing the services",
+    "At least 100 IT resources with relevant experience on the bidder's payroll in India",
+    "Class-I or Class-II local supplier under the Make in India order",
+    "Compliance with the Public Procurement orders of 23/24 July 2020 (land-border countries)",
+    "Not debarred or blacklisted by any bank, PSU or government body on the bid date",
+    "Startups (DPIIT-recognised) get relaxation on turnover, profit and experience criteria"
+  ],
+  "documents_required": [
+    "Bid covering letter (Appendix-A) on the bidder's letterhead",
+    "Proof of EMD and tender fee payment (or scanned EMD bank guarantee)",
+    "Documents for each eligibility criterion (Appendix-B), with index",
+    "Bidder details (Appendix-D)",
+    "Audited financial statements and profit & loss statements",
+    "Board resolution / power of attorney for the signatory",
+    "Pre-Contract Integrity Pact, if applicable",
+    "Certificate of local content (Appendix-G)"
+  ],
+  "how_to_bid": [
+    "Download the RFP from SBI's Procurement News page.",
+    "Send any queries in the RFP format (Appendix-L) by email before 2 December 2026, 5:00 PM, and join the online pre-bid meeting the same day at 5:30 PM.",
+    "Pay the ₹10,000 tender fee and the ₹21,78,000 EMD separately as described in the RFP (or arrange an EMD bank guarantee).",
+    "Register on the SBI e-tendering portal (etender.sbi) with a Class-III digital signature certificate.",
+    "Upload the technical bid and the indicative price bid separately before 17 December 2026, 5:00 PM. Send original BG / Integrity Pact (if any) to the GITC address by the same deadline.",
+    "Technically qualified bidders will be invited to a reverse auction later."
+  ],
+  "contact_address": "Deputy General Manager (IT-TSS), State Bank of India, Global IT Centre, IT-TSS Dept., 2nd Floor, A-Wing, Tower 1, L&T Seawoods Grand Central, Sector 40, Seawoods, Navi Mumbai – 400706",
+  "contact_email": "dgmit.tss@sbi.co.in",
+  "contact_phone": "+91 8544327485",
+  "faq": [
+    [
+      "What is the last date for the SBI IT-Treasury support resources RFP?",
+      "Online bids must be submitted by 17 December 2026, 5:00 PM. Technical bids open the same day at 5:30 PM."
+    ],
+    [
+      "How much is the EMD and tender fee?",
+      "The EMD is ₹21,78,000 and the non-refundable tender fee is ₹10,000. EMD can be paid by bank transfer to the account given in the RFP or as a bank guarantee valid for 180 days."
+    ],
+    [
+      "Who can bid?",
+      "Indian companies, LLPs or partnership firms with average turnover of at least ₹10 crore over the last 3 financial years, profit in 2 of those 3 years, 3 years of experience and at least 100 IT resources on payroll in India. Consortium bids are not allowed."
+    ],
+    [
+      "Is there a pre-bid meeting?",
+      "Yes. An online pre-bid meeting is scheduled on 2 December 2026 from 5:30 PM to 6:00 PM. Written queries must reach SBI by 5:00 PM that day; replies are due on 5 December 2026."
+    ],
+    [
+      "Where do I submit the bid?",
+      "Only online on SBI's e-tendering portal (etender.sbi). Tender Direct does not accept bids."
+    ],
+    [
+      "How many resources does SBI need and for how long?",
+      "14 indicative resources across 8 categories (Oracle DBA, WebLogic, server, backup, desktop, IBM MQ and Kubernetes) for a 2-year contract on a Time and Material basis. The count can change by up to 30%."
+    ]
+  ],
+  "hindi_summary": "भारतीय स्टेट बैंक (SBI), ग्लोबल IT सेंटर, नवी मुंबई ने IT-ट्रेज़री सपोर्ट एवं सर्विसेज़ विभाग के एप्लिकेशन के मैनेज्ड सर्विसेज़ के लिए IT सपोर्ट रिसोर्स (Oracle DBA, WebLogic, IBM MQ, सर्वर, बैकअप, डेस्कटॉप और Kubernetes) हेतु RFP जारी किया है। RFP संदर्भ संख्या SBI/GITC/IT-Treasury Support & Services/2026/2027/1577 है। ऑनलाइन बोली जमा करने की आखिरी तारीख 17 दिसंबर 2026, शाम 5 बजे है। EMD ₹21,78,000 और टेंडर शुल्क ₹10,000 है। बोलीदाता का पिछले 3 वर्षों का औसत टर्नओवर कम से कम ₹10 करोड़ और 3 वर्ष का अनुभव होना चाहिए। बोली केवल SBI ई-टेंडरिंग पोर्टल पर जमा होगी।",
+  "seo": {
+    "title": "SBI RFP 2026 – IT Support Resources for Treasury Apps",
+    "description": "SBI GITC RFP 1577 for IT support resources (Oracle DBA, MQ, Kubernetes) for treasury apps. Last date 17 Dec 2026, EMD ₹21.78 lakh. Eligibility, how to bid.",
+    "keyword": "SBI tender 2026"
+  }
+}

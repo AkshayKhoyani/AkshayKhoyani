@@ -1,0 +1,86 @@
+{
+  "_example": true,
+  "_note": "STRUCTURE ONLY – fictional values. spec.load() refuses this file, so it can never be published.",
+  "title": "NTPC Tender 2026 – Supply of Transformer Spares, Korba",
+  "slug": "ntpc-transformer-spares-korba-tender-2026",
+  "org_name": "NTPC Limited",
+  "org_type": "PSU",
+  "category": "Electrical",
+  "state": "Chhattisgarh",
+  "city": "Korba",
+  "area": "Urban",
+  "tender_type": "Goods",
+  "tender_id": "GEM/2026/B/1234567",
+  "portal_name": "GeM",
+  "deadline": "15-12-2026 15:00",
+  "money": {
+    "estimated_value": 24000000,
+    "emd_value": 480000,
+    "document_fee": null
+  },
+  "links": [
+    [
+      "Official Tender Document (PDF)",
+      "https://bidplus.gem.gov.in/showbidDocument/1234567"
+    ]
+  ],
+  "official_source_url": "https://bidplus.gem.gov.in/showbidDocument/1234567",
+  "intro": [
+    "NTPC has invited bids for transformer spares."
+  ],
+  "sections": [
+    {
+      "h": "Scope of Work",
+      "p": [
+        "Supply of spares."
+      ]
+    }
+  ],
+  "faq": [
+    [
+      "Q1?",
+      "A1"
+    ],
+    [
+      "Q2?",
+      "A2"
+    ],
+    [
+      "Q3?",
+      "A3"
+    ],
+    [
+      "Q4?",
+      "A4"
+    ]
+  ],
+  "hindi_summary": "NTPC ne transformer spares ke liye tender nikala hai.",
+  "seo": {
+    "title": "NTPC Transformer Spares Tender 2026, Korba",
+    "description": "NTPC tender for transformer spares.",
+    "keyword": "NTPC tender 2026"
+  },
+  "prebid_date": "05-12-2026 11:00",
+  "bid_opening_date": "16-12-2026 15:30",
+  "publish_date": "28-11-2026",
+  "reference_no": "NIT/EXAMPLE/2026/01",
+  "district": "Korba",
+  "eligibility": [
+    "Valid GST registration",
+    "Similar supply in last 3 years"
+  ],
+  "documents_required": [
+    "PAN",
+    "GST certificate"
+  ],
+  "how_to_bid": [
+    "Register on the portal",
+    "Upload documents",
+    "Submit before the last date"
+  ],
+  "contact_email": "",
+  "contact_phone": "",
+  "updated_note": "",
+  "corrigendum": [],
+  "award_info": ""
+}

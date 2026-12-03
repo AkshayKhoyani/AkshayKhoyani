@@ -1,0 +1,160 @@
+{
+  "title": "Coal India EOI 2026 – Enterprise GIS Land & Mine Management System (LARRMS Hub), Kolkata",
+  "slug": "coal-india-eoi-gis-land-mine-management-system-larrms-hub-2026",
+  "image_headline": "Coal India EOI 2026 – GIS Land & Mine Management System",
+  "org_name": "Coal India Limited",
+  "org_type": "PSU",
+  "category": "IT & Software",
+  "state": "West Bengal",
+  "city": "Kolkata",
+  "district": "",
+  "area": "Urban",
+  "tender_type": "EOI",
+  "tender_id": "GEM/2026/B/8319943",
+  "portal_name": "GeM (Government e-Marketplace)",
+  "publish_date": "26-11-2026",
+  "prebid_date": "14-12-2026 11:00",
+  "deadline": "26-12-2026 17:00",
+  "bid_opening_date": "27-12-2026 17:00",
+  "money": {
+    "estimated_value": null,
+    "emd_value": 0,
+    "document_fee": null
+  },
+  "links": [
+    [
+      "Official Tender Document (GeM Bid PDF)",
+      "https://www.coalindia.in/documents/14609/GeM-Bidding-10219075.pdf"
+    ],
+    [
+      "Coal India Tenders Page",
+      "https://www.coalindia.in/tenders/"
+    ],
+    [
+      "EOI Notice (PDF)",
+      "https://www.coalindia.in/documents/14610/EoI_Notice_LR.pdf"
+    ],
+    [
+      "GeM Portal",
+      "https://gem.gov.in/"
+    ]
+  ],
+  "official_source_url": "https://www.coalindia.in/documents/14609/GeM-Bidding-10219075.pdf",
+  "intro": [
+    "Coal India Limited (CIL), a Maharatna company under the Ministry of Coal, has invited an Expression of Interest (EOI) on GeM for the design, development, implementation, integration and support of a Centralised Enterprise GIS Land & Mine Management System called the LARRMS Hub, with AI/ML-based spatial predictive analytics.",
+    "The system is meant for CIL Corporate Headquarters, its operating subsidiaries and identified mining areas. Bids are accepted only on GeM under Bid Number GEM/2026/B/8319943; the last date is 26 December 2026, 5:00 PM."
+  ],
+  "sections": [
+    {
+      "h": "🛠️ Scope of Work",
+      "p": [
+        "As per the EOI notice, CIL wants experienced and technically capable organisations for the design, development, supply, implementation, integration, commissioning and post-implementation support of the LARRMS Hub – a centralised enterprise GIS platform for land and mine management that includes AI/ML-based spatial modelling and predictive analytics.",
+        "The GeM bid lists the item category as Hiring of Consultants – Milestone/Deliverable Based – Technology Consultants (GIS Expert, Enterprise Architecture), onsite, with a contract period of 4 years."
+      ]
+    },
+    {
+      "h": "📌 Key Bid Terms (from the GeM bid document)",
+      "table": [
+        [
+          "Type of Bid",
+          "Two Packet Bid"
+        ],
+        [
+          "Contract Period",
+          "4 Years"
+        ],
+        [
+          "Bid Offer Validity",
+          "120 days from the bid end date"
+        ],
+        [
+          "EMD",
+          "Not required"
+        ],
+        [
+          "ePBG",
+          "Not required"
+        ],
+        [
+          "Evaluation Method",
+          "Total value wise evaluation"
+        ],
+        [
+          "MII Compliance",
+          "Yes"
+        ],
+        [
+          "Bid to Reverse Auction",
+          "No"
+        ],
+        [
+          "Option Clause",
+          "Buyer can increase or decrease quantity / duration by up to 25%"
+        ],
+        [
+          "Payment",
+          "Within 21 days of the service delivery acceptance certificate and online bill submission"
+        ]
+      ]
+    },
+    {
+      "h": "ℹ️ Important Note on this EOI",
+      "p": [
+        "The EOI notice states that this EOI is issued for market and technology assessment, solution discovery, scope refinement and budgetary estimation. Taking part does not guarantee pre-qualification, shortlisting or award of contract; any later procurement will be done through a separate RFP / NIT as per CIL norms."
+      ]
+    }
+  ],
+  "eligibility": [
+    "Minimum average annual turnover of ₹100 Lakh for the last 3 financial years",
+    "At least 5 years of past experience in the same or similar service",
+    "Documentary evidence of providing similar services to a Central / State Government organisation or PSU",
+    "No relaxation of experience or turnover for MSEs or startups in this bid"
+  ],
+  "documents_required": [
+    "Experience criteria documents (copies of relevant contracts / orders)",
+    "Bidder turnover documents",
+    "Supporting documents for any exemption claimed from experience / turnover criteria"
+  ],
+  "how_to_bid": [
+    "Register (or log in) as a seller on the GeM portal (gem.gov.in) with your PAN, GST and bank details.",
+    "Search for Bid Number GEM/2026/B/8319943 in the GeM bids section and download the bid document and EOI files.",
+    "Attend the EOI Conference on 14 December 2026 at 11:00 AM at CIL HQ (hybrid mode); the VC link will be shared on GeM as a corrigendum.",
+    "Upload the technical documents (experience, turnover) and submit the bid on GeM before 26 December 2026, 5:00 PM.",
+    "Keep checking the GeM bid page for corrigenda and clarifications."
+  ],
+  "contact_address": "Coal Bhawan, Premise No-04, MAR Plot No-AF-III, Newtown, Kolkata, West Bengal 700156",
+  "contact_email": "govind.rai@coalindia.in",
+  "contact_phone": "+91-9415396767",
+  "faq": [
+    [
+      "What is the last date for the Coal India LARRMS Hub EOI?",
+      "The GeM bid end date is 26 December 2026 at 5:00 PM, and bids open on 27 December 2026 at 5:00 PM."
+    ],
+    [
+      "Is any EMD required for this Coal India EOI?",
+      "No. The GeM bid document says EMD and ePBG are not required."
+    ],
+    [
+      "What turnover and experience are needed?",
+      "A minimum average annual turnover of ₹100 Lakh over the last 3 financial years and at least 5 years of experience in the same or similar service. There is no MSE or startup relaxation."
+    ],
+    [
+      "Where do I submit the bid?",
+      "Only on the GeM portal under Bid Number GEM/2026/B/8319943. Tender Direct does not accept bids."
+    ],
+    [
+      "Is there a pre-bid meeting?",
+      "Yes. An EOI Conference is scheduled for 14 December 2026 at 11:00 AM at CIL HQ in hybrid mode; the VC link will be published on GeM as a corrigendum."
+    ],
+    [
+      "Will this EOI lead directly to a contract?",
+      "No. As per the notice, the EOI is for market and technology assessment; any procurement will follow through a separate RFP / NIT."
+    ]
+  ],
+  "hindi_summary": "कोल इंडिया लिमिटेड (CIL) ने GeM पोर्टल पर सेंट्रलाइज़्ड एंटरप्राइज़ GIS लैंड एवं माइन मैनेजमेंट सिस्टम (LARRMS Hub) के लिए EOI जारी किया है, जिसमें AI/ML आधारित स्पेशियल प्रेडिक्टिव एनालिटिक्स शामिल है। बिड नंबर GEM/2026/B/8319943 है। आखिरी तारीख 26 दिसंबर 2026, शाम 5 बजे है। EMD की ज़रूरत नहीं है। पिछले 3 वर्षों का औसत वार्षिक टर्नओवर कम से कम ₹100 लाख और 5 वर्ष का अनुभव चाहिए। EOI कॉन्फ्रेंस 14 दिसंबर 2026 को सुबह 11 बजे CIL मुख्यालय, कोलकाता में होगी।",
+  "seo": {
+    "title": "Coal India EOI 2026 – GIS Land & Mine Management (LARRMS)",
+    "description": "Coal India EOI on GeM (GEM/2026/B/8319943) for GIS Land & Mine Management System. No EMD, last date 26 Dec 2026. Eligibility, dates, how to bid.",
+    "keyword": "Coal India EOI 2026"
+  }
+}
