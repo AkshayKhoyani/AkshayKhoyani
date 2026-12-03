@@ -1,0 +1,45 @@
+<div class="tk-card tk-grid">
+<div class="tk-drop" id="pj-drop"><input type="file" accept="application/pdf,.pdf"><b>Drop a PDF here or click to choose</b><div class="tk-muted">Every page becomes a JPG or PNG image · nothing is uploaded – the PDF is converted in your browser</div></div>
+<div id="pj-info" class="tk-muted tk-hide"></div>
+<div id="pj-opts" class="tk-grid tk-hide">
+<div class="tk-row">
+<div><label for="pj-fmt">Image format</label><select id="pj-fmt"><option value="jpg">JPG (smaller files)</option><option value="png">PNG (lossless, sharper text)</option></select></div>
+<div><label for="pj-dpi">Resolution</label><select id="pj-dpi"><option value="72">72 DPI – screen / preview</option><option value="150" selected>150 DPI – good quality</option><option value="300">300 DPI – print quality</option></select></div>
+<div id="pj-qw"><label for="pj-q">JPG quality: <span id="pj-qv">90</span>%</label><input type="range" id="pj-q" min="40" max="100" value="90"></div>
+<div><label for="pj-pages">Pages</label><input type="text" id="pj-pages" placeholder="All pages, or e.g. 1-3, 5, 8-"></div>
+</div>
+<button class="tk-btn tk-full" id="pj-go">Convert to images</button>
+</div>
+<div id="pj-prog" class="tk-hide"><div class="tk-bar"><i id="pj-bar" style="width:0"></i></div><div class="tk-muted" id="pj-st" style="margin-top:6px"></div></div>
+<div id="pj-res" class="tk-grid tk-hide">
+<div class="tk-acts"><button class="tk-btn" id="pj-zip">Download all as ZIP</button><span class="tk-muted" id="pj-sum" style="align-self:center"></span></div>
+<div id="pj-grid" style="display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(140px,1fr))"></div>
+</div>
+</div>
+<script>
+(function(){var $=function(i){return document.getElementById(i)};
+var PJ='https://cdn.jsdelivr.net/npm/pdfjs-dist@3.11.174/build/pdf.min.js',PW='https://cdn.jsdelivr.net/npm/pdfjs-dist@3.11.174/build/pdf.worker.min.js',ZJ='https://cdn.jsdelivr.net/npm/jszip@3.10.1/dist/jszip.min.js';
+var pdf=null,base='document',outs=[],busy=false;
+function st(t,p,err){$('pj-prog').classList.remove('tk-hide');$('pj-st').textContent=t;$('pj-st').className=err?'tk-err':'tk-muted';if(p!=null)$('pj-bar').style.width=Math.round(p*100)+'%'}
+function parseRange(s,n){s=s.trim();if(!s)return Array.from({length:n},function(_,i){return i+1});var out=[],seen={};var parts=s.split(/[,;\s]+/).filter(Boolean);for(var k=0;k<parts.length;k++){var m=parts[k].match(/^(\d*)\s*-\s*(\d*)$/),a,b;if(m){a=m[1]?+m[1]:1;b=m[2]?+m[2]:n}else if(/^\d+$/.test(parts[k])){a=b=+parts[k]}else throw new Error('"'+parts[k]+'" is not a valid page or range');if(a<1||b>n||a>b)throw new Error('Range "'+parts[k]+'" is outside 1–'+n);for(var i=a;i<=b;i++)if(!seen[i]){seen[i]=1;out.push(i)}}return out}
+function lib(){return TK.load(PJ).then(function(){pdfjsLib.GlobalWorkerOptions.workerSrc=PW})}
+function open(fs){var f=fs[0];if(!f)return;if(!/pdf$/i.test(f.type)&&!/\.pdf$/i.test(f.name)){st('Please choose a PDF file.',0,1);return}
+base=f.name.replace(/\.pdf$/i,'').replace(/[^\w\-. ]+/g,'_')||'document';$('pj-res').classList.add('tk-hide');$('pj-opts').classList.add('tk-hide');st('Opening PDF…',.05);
+lib().then(function(){return f.arrayBuffer()}).then(function(b){return pdfjsLib.getDocument({data:b}).promise}).then(function(d){pdf=d;$('pj-info').textContent=f.name+' · '+d.numPages+' page'+(d.numPages>1?'s':'')+' · '+TK.size(f.size);$('pj-info').classList.remove('tk-hide');$('pj-opts').classList.remove('tk-hide');$('pj-prog').classList.add('tk-hide')}).catch(function(e){pdf=null;st(e&&e.name==='PasswordException'?'This PDF is password-protected. Remove the password first, then try again.':'Could not open this PDF: '+(e&&e.message||e),0,1)})}
+TK.drop($('pj-drop'),open);
+$('pj-fmt').onchange=function(){$('pj-qw').classList.toggle('tk-hide',this.value==='png')};
+$('pj-q').oninput=function(){$('pj-qv').textContent=this.value};
+function clear(){outs.forEach(function(o){URL.revokeObjectURL(o.url)});outs=[];$('pj-grid').innerHTML=''}
+$('pj-go').onclick=function(){if(!pdf||busy)return;var pages;try{pages=parseRange($('pj-pages').value,pdf.numPages)}catch(e){st(e.message,0,1);return}
+busy=true;this.disabled=true;clear();$('pj-res').classList.remove('tk-hide');
+var png=$('pj-fmt').value==='png',ext=png?'png':'jpg',mime=png?'image/png':'image/jpeg',q=$('pj-q').value/100,scale=$('pj-dpi').value/72,total=0,ch=Promise.resolve();
+pages.forEach(function(n,idx){ch=ch.then(function(){st('Rendering page '+n+' ('+(idx+1)+' of '+pages.length+')…',idx/pages.length);return pdf.getPage(n)}).then(function(pg){var vp=pg.getViewport({scale:scale}),px=vp.width*vp.height,s=scale;if(px>36e6||vp.width>14000||vp.height>14000){s=scale*Math.min(Math.sqrt(36e6/px),14000/Math.max(vp.width,vp.height));vp=pg.getViewport({scale:s})}
+var c=document.createElement('canvas');c.width=Math.floor(vp.width);c.height=Math.floor(vp.height);var x=c.getContext('2d');x.fillStyle='#fff';x.fillRect(0,0,c.width,c.height);
+return pg.render({canvasContext:x,viewport:vp}).promise.then(function(){return new Promise(function(r){c.toBlob(r,mime,q)})}).then(function(b){var o={n:n,blob:b,url:URL.createObjectURL(b),name:base+'-page-'+n+'.'+ext,w:c.width,h:c.height};c.width=c.height=0;pg.cleanup();outs.push(o);total+=b.size;card(o)})})});
+ch.then(function(){st('Done – '+outs.length+' image'+(outs.length>1?'s':'')+' ready.',1);$('pj-sum').textContent=outs.length+' images · '+TK.size(total)}).catch(function(e){st('Conversion failed: '+(e&&e.message||e),0,1)}).then(function(){busy=false;$('pj-go').disabled=false})};
+function card(o){var d=document.createElement('div');d.style.cssText='border:1px solid var(--ln);border-radius:12px;padding:8px;display:flex;flex-direction:column;gap:6px';
+d.innerHTML='<img alt="Page '+o.n+'" src="'+o.url+'" style="width:100%;height:150px;object-fit:contain;background:#fff;border-radius:6px"><div class="tk-muted" style="font-size:.8em">Page '+o.n+' · '+o.w+'×'+o.h+' · '+TK.size(o.blob.size)+'</div>';
+var b=document.createElement('button');b.className='tk-btn tk-ghost';b.style.cssText='padding:7px 10px;font-size:13px';b.textContent='Download';b.setAttribute('data-page',o.n);b.onclick=function(){TK.dl(o.blob,o.name)};d.appendChild(b);$('pj-grid').appendChild(d)}
+$('pj-zip').onclick=function(){if(!outs.length)return;var btn=this;btn.disabled=true;st('Building ZIP…',null);TK.load(ZJ).then(function(){var z=new JSZip();outs.forEach(function(o){z.file(o.name,o.blob)});return z.generateAsync({type:'blob',compression:'STORE'})}).then(function(b){TK.dl(b,base+'-images.zip');st('ZIP downloaded ('+TK.size(b.size)+').',1)}).catch(function(e){st('Could not build ZIP: '+(e&&e.message||e),0,1)}).then(function(){btn.disabled=false})};
+})();
+</script>

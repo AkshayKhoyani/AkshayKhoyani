@@ -1,0 +1,76 @@
+<style>
+#cp-out ins,#cp-out del{border-radius:3px;padding:0 2px;color:inherit}
+#cp-out ins{background:rgba(22,163,74,.25);text-decoration:none}
+#cp-out del{background:rgba(239,68,68,.25);text-decoration:line-through}
+#cp-out .cp-txt{white-space:pre-wrap;overflow-wrap:anywhere;font-size:14px;line-height:1.7}
+#cp-out .cp-sbs{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
+#cp-out .cp-col{border:1px solid var(--ln);border-radius:10px;padding:10px 12px;min-width:0}
+#cp-out h4{margin:14px 0 8px;font-size:15px}
+#cp-out h4:first-child{margin-top:0}
+#cp-out .cp-badge{font-size:12px;font-weight:600;border-radius:6px;padding:1px 7px;margin-left:6px;background:rgba(128,128,128,.15)}
+#cp-out .cp-vis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+#cp-out canvas{max-width:100%;height:auto;display:block;border:1px solid var(--ln);background:#fff}
+</style>
+<div class="tk-card tk-grid">
+<div class="tk-row">
+<div class="tk-drop" id="cp-da"><input type="file" accept="application/pdf,.pdf"><b>Original PDF (A)</b><div class="tk-muted" id="cp-na">Drop or click to choose</div></div>
+<div class="tk-drop" id="cp-db"><input type="file" accept="application/pdf,.pdf"><b>Changed PDF (B)</b><div class="tk-muted" id="cp-nb">Drop or click to choose</div></div>
+</div>
+<div class="tk-muted">Both files are read and compared inside your browser. Nothing is uploaded.</div>
+<div id="cp-msg" class="tk-muted" role="status"></div>
+<div id="cp-prog" class="tk-hide"><div class="tk-bar"><i id="cp-bar" style="width:0"></i></div></div>
+<div id="cp-app" class="tk-grid tk-hide">
+<div class="tk-stat"><div><b id="cp-sa" style="color:#16a34a">0</b><span>words added</span></div><div><b id="cp-sr" style="color:#ef4444">0</b><span>words removed</span></div><div><b id="cp-sc">0</b><span>pages changed</span></div><div><b id="cp-sp">0 / 0</b><span>pages in A / B</span></div></div>
+<div class="tk-row">
+<div><label for="cp-view">View</label><select id="cp-view"><option value="inline">Inline changes</option><option value="sbs">Side by side</option><option value="vis">Visual (pixel difference)</option></select></div>
+<div><label for="cp-page">Page</label><select id="cp-page"></select></div>
+<div style="display:flex;flex-direction:column;justify-content:flex-end;gap:6px"><label class="tk-chk"><input type="checkbox" id="cp-only" checked>Only pages with changes</label><label class="tk-chk"><input type="checkbox" id="cp-case">Ignore upper/lower case</label></div>
+</div>
+<div class="tk-acts"><button class="tk-btn tk-ghost" id="cp-prev">Previous page</button><button class="tk-btn tk-ghost" id="cp-next">Next page</button><button class="tk-btn tk-ghost" id="cp-nextc">Next change</button></div>
+<div class="tk-out" id="cp-out" style="max-height:640px"></div>
+<div class="tk-acts"><button class="tk-btn" id="cp-html">Download HTML report</button><button class="tk-btn tk-ghost" id="cp-txt">Download .txt</button></div>
+</div>
+</div>
+<script>
+(function(){
+var $=function(i){return document.getElementById(i)};
+var CDN='https://cdn.jsdelivr.net/npm/',PJ=CDN+'pdfjs-dist@3.11.174/build/pdf.min.js',PW=CDN+'pdfjs-dist@3.11.174/build/pdf.worker.min.js',DJ=CDN+'diff@5.2.0/dist/diff.min.js';
+var F={a:null,b:null},res=null,visTok=0;
+function msg(t,c){$('cp-msg').className=c||'tk-muted';$('cp-msg').textContent=t}
+function prog(p){$('cp-prog').classList.toggle('tk-hide',p==null);if(p!=null)$('cp-bar').style.width=Math.round(p*100)+'%'}
+function libs(){return Promise.all([TK.load(PJ),TK.load(DJ)]).then(function(){pdfjsLib.GlobalWorkerOptions.workerSrc=PW})}
+function words(s){return s.split(/\s+/).filter(Boolean).length}
+function pageText(pg){return pg.getTextContent().then(function(tc){var s='';tc.items.forEach(function(it){if(typeof it.str!=='string')return;s+=it.str;if(it.hasEOL)s+='\n'});return s.replace(/[ \t ]+/g,' ').replace(/ *\n */g,'\n').replace(/\n{3,}/g,'\n\n').trim()})}
+function load(which,f){if(!f)return;if(!/pdf$/i.test(f.type)&&!/\.pdf$/i.test(f.name))return msg('Please choose a PDF file.','tk-err');$('cp-n'+which).textContent='Reading '+f.name+'…';
+libs().then(function(){return f.arrayBuffer()}).then(function(b){return pdfjsLib.getDocument({data:new Uint8Array(b)}).promise}).then(function(d){var texts=[],ch=Promise.resolve();for(var i=1;i<=d.numPages;i++)(function(i){ch=ch.then(function(){return d.getPage(i)}).then(pageText).then(function(t){texts.push(t)})})(i);return ch.then(function(){if(F[which])F[which].doc.destroy();F[which]={name:f.name,doc:d,texts:texts};var w=texts.reduce(function(a,t){return a+words(t)},0);$('cp-n'+which).textContent=f.name+' · '+d.numPages+' page'+(d.numPages>1?'s':'')+' · '+w+' words';if(!w)msg('No selectable text found in '+f.name+'. The text comparison needs a text PDF; the visual mode still works for scans.','tk-err');else msg('');if(F.a&&F.b)compare()})}).catch(function(e){$('cp-n'+which).textContent='Drop or click to choose';msg(e&&e.name==='PasswordException'?'This PDF is password protected. Remove the password first, then try again.':'Could not read '+f.name+': '+(e&&e.message||e),'tk-err')})}
+TK.drop($('cp-da'),function(fs){load('a',fs[0])});TK.drop($('cp-db'),function(fs){load('b',fs[0])});
+function compare(){var n=Math.max(F.a.texts.length,F.b.texts.length),ic=$('cp-case').checked,pages=[],add=0,rem=0,chg=0;
+for(var i=0;i<n;i++){var a=F.a.texts[i],b=F.b.texts[i];var parts=Diff.diffWords(a==null?'':a,b==null?'':b,{ignoreCase:ic});var pa=0,pr=0;parts.forEach(function(p){if(p.added)pa+=words(p.value);else if(p.removed)pr+=words(p.value)});var changed=pa+pr>0||(a==null)!==(b==null);if(changed)chg++;add+=pa;rem+=pr;pages.push({n:i+1,parts:parts,add:pa,rem:pr,changed:changed,inA:a!=null,inB:b!=null})}
+res={pages:pages,add:add,rem:rem,chg:chg};$('cp-sa').textContent=add;$('cp-sr').textContent=rem;$('cp-sc').textContent=chg;$('cp-sp').textContent=F.a.texts.length+' / '+F.b.texts.length;
+var sel=$('cp-page'),old=sel.value;sel.innerHTML='<option value="all">All pages</option>'+pages.map(function(p){return'<option value="'+p.n+'">Page '+p.n+(p.changed?' (changed)':'')+'</option>'}).join('');sel.value=old&&sel.querySelector('option[value="'+old+'"]')?old:'all';
+$('cp-app').classList.remove('tk-hide');msg(chg?'Found '+add+' added and '+rem+' removed words on '+chg+' page'+(chg>1?'s':'')+'.':'No text differences found. Try the visual mode to spot layout or image changes.',chg?'tk-ok':'tk-muted');show()}
+function e(s){return TK.esc(s)}
+function inl(parts){return parts.map(function(p){return p.added?'<ins>'+e(p.value)+'</ins>':p.removed?'<del>'+e(p.value)+'</del>':e(p.value)}).join('')}
+function side(parts,keep){return parts.map(function(p){if(keep==='a'&&p.added||keep==='b'&&p.removed)return'';return p.added?'<ins>'+e(p.value)+'</ins>':p.removed?'<del>'+e(p.value)+'</del>':e(p.value)}).join('')}
+function head(p){return'<h4>Page '+p.n+(p.changed?'<span class="cp-badge" style="color:#16a34a">+'+p.add+'</span><span class="cp-badge" style="color:#ef4444">-'+p.rem+'</span>':'<span class="cp-badge">no text changes</span>')+(!p.inA?'<span class="cp-badge">only in B</span>':!p.inB?'<span class="cp-badge">only in A</span>':'')+'</h4>'}
+function pageHtml(p,v){if(v==='sbs')return head(p)+'<div class="cp-sbs"><div class="cp-col"><div class="tk-muted" style="margin-bottom:6px">A · '+e(F.a.name)+'</div><div class="cp-txt">'+(side(p.parts,'a')||'<i class="tk-muted">(no text)</i>')+'</div></div><div class="cp-col"><div class="tk-muted" style="margin-bottom:6px">B · '+e(F.b.name)+'</div><div class="cp-txt">'+(side(p.parts,'b')||'<i class="tk-muted">(no text)</i>')+'</div></div></div>';return head(p)+'<div class="cp-txt">'+(inl(p.parts)||'<i class="tk-muted">(no text)</i>')+'</div>'}
+function show(){if(!res)return;var v=$('cp-view').value,pv=$('cp-page').value,out=$('cp-out');$('cp-only').parentNode.style.opacity=pv==='all'&&v!=='vis'?1:.5;
+if(v==='vis'){if(pv==='all'){var fc=res.pages.filter(function(p){return p.changed})[0];$('cp-page').value=String(fc?fc.n:1);pv=$('cp-page').value}return visual(+pv)}
+var list=pv==='all'?res.pages.filter(function(p){return!$('cp-only').checked||p.changed}):res.pages.filter(function(p){return p.n===+pv});out.innerHTML=list.length?list.map(function(p){return pageHtml(p,v)}).join(''):'<p class="tk-muted" style="margin:0">No text differences. Untick "Only pages with changes" to see every page.</p>'}
+function rend(doc,n,W){if(!doc||n>doc.numPages)return Promise.resolve(null);return doc.getPage(n).then(function(pg){var v=pg.getViewport({scale:1}),vp=pg.getViewport({scale:W/v.width}),c=document.createElement('canvas');c.width=W;c.height=Math.round(vp.height);var x=c.getContext('2d');x.fillStyle='#fff';x.fillRect(0,0,c.width,c.height);return pg.render({canvasContext:x,viewport:vp}).promise.then(function(){return c})})}
+function visual(n){var tok=++visTok,out=$('cp-out'),W=900;out.innerHTML='<p class="tk-muted" style="margin:0">Rendering page '+n+' of both files…</p>';
+Promise.all([rend(F.a.doc,n,W),rend(F.b.doc,n,W)]).then(function(r){if(tok!==visTok)return;var A=r[0],B=r[1];if(!A||!B){out.innerHTML=head(res.pages[n-1])+'<p class="tk-muted">This page exists in only one of the files.</p>';return}
+var H=Math.max(A.height,B.height),d=document.createElement('canvas');d.width=W;d.height=H;var ga=gd(A,W,H),gb=gd(B,W,H),dx=d.getContext('2d'),o=dx.createImageData(W,H),od=o.data,diff=0;
+for(var i=0;i<od.length;i+=4){var la=(ga[i]*.3+ga[i+1]*.59+ga[i+2]*.11),lb=(gb[i]*.3+gb[i+1]*.59+gb[i+2]*.11),dd=Math.abs(ga[i]-gb[i])+Math.abs(ga[i+1]-gb[i+1])+Math.abs(ga[i+2]-gb[i+2]);if(dd>60){diff++;if(lb<la){od[i]=22;od[i+1]=163;od[i+2]=74}else{od[i]=230;od[i+1]=40;od[i+2]=40}od[i+3]=255}else{var g=235+lb*.08;od[i]=od[i+1]=od[i+2]=Math.min(255,g*.6+lb*.4);od[i+3]=255}}
+dx.putImageData(o,0,0);var pct=diff/(W*H)*100;out.innerHTML=head(res.pages[n-1])+'<p style="margin:0 0 10px"><b id="cp-pct">'+(pct<.01&&diff?'<0.01':pct.toFixed(2))+'%</b> of pixels differ ('+diff.toLocaleString()+' px). <span style="color:#ef4444;font-weight:600">Red</span> = content only in A, <span style="color:#16a34a;font-weight:600">green</span> = content only in B.</p>';var w=document.createElement('div');w.appendChild(d);out.appendChild(w);var g=document.createElement('div');g.className='cp-vis';g.style.marginTop='10px';[[A,'A · '+F.a.name],[B,'B · '+F.b.name]].forEach(function(x){var c=document.createElement('div');c.innerHTML='<div class="tk-muted" style="margin-bottom:4px;overflow-wrap:anywhere">'+e(x[1])+'</div>';c.appendChild(x[0]);g.appendChild(c)});out.appendChild(g)}).catch(function(er){out.innerHTML='<p class="tk-err">Could not render: '+e(er&&er.message||er)+'</p>'})}
+function gd(c,W,H){var t=document.createElement('canvas');t.width=W;t.height=H;var x=t.getContext('2d');x.fillStyle='#fff';x.fillRect(0,0,W,H);x.drawImage(c,0,0);return x.getImageData(0,0,W,H).data}
+['cp-view','cp-page','cp-only'].forEach(function(i){$(i).addEventListener('change',show)});$('cp-case').addEventListener('change',function(){if(F.a&&F.b)compare()});
+function step(d){var s=$('cp-page'),n=res.pages.length,v=s.value==='all'?(d>0?0:n+1):+s.value;v=Math.max(1,Math.min(n,v+d));s.value=String(v);show()}
+$('cp-prev').onclick=function(){step(-1)};$('cp-next').onclick=function(){step(1)};
+$('cp-nextc').onclick=function(){var s=$('cp-page'),c=s.value==='all'?0:+s.value,ch=res.pages.filter(function(p){return p.changed});if(!ch.length)return msg('There are no text changes.','tk-muted');var nx=ch.filter(function(p){return p.n>c})[0]||ch[0];s.value=String(nx.n);show()};
+function base(){return(F.a.name.replace(/\.pdf$/i,'')+'-vs-'+F.b.name.replace(/\.pdf$/i,'')).replace(/[^\w.-]+/g,'_').slice(0,80)}
+$('cp-html').onclick=function(){if(!res)return;var css='body{font-family:Arial,Helvetica,sans-serif;max-width:980px;margin:24px auto;padding:0 16px;color:#111;line-height:1.6}ins{background:#c9f2d4;text-decoration:none}del{background:#ffd3d3;text-decoration:line-through}.cp-txt{white-space:pre-wrap;overflow-wrap:anywhere;border:1px solid #ddd;border-radius:8px;padding:10px 12px}.cp-badge{font-size:12px;background:#eee;border-radius:6px;padding:1px 7px;margin-left:6px}h4{margin:22px 0 8px}';
+var h='<!doctype html><html><head><meta charset="utf-8"><title>PDF comparison</title><style>'+css+'</style></head><body><h1>PDF comparison</h1><p><b>A:</b> '+e(F.a.name)+' ('+F.a.texts.length+' pages)<br><b>B:</b> '+e(F.b.name)+' ('+F.b.texts.length+' pages)<br>Words added: <b>'+res.add+'</b> · Words removed: <b>'+res.rem+'</b> · Pages changed: <b>'+res.chg+'</b></p>'+res.pages.map(function(p){return pageHtml(p,'inline')}).join('')+'</body></html>';TK.dl(h,base()+'-diff.html','text/html')};
+$('cp-txt').onclick=function(){if(!res)return;var t='PDF comparison\nA: '+F.a.name+'\nB: '+F.b.name+'\nWords added: '+res.add+'  Words removed: '+res.rem+'  Pages changed: '+res.chg+'\nMarkup: [-removed-] {+added+}\n';res.pages.forEach(function(p){t+='\n=== Page '+p.n+(p.changed?' (+'+p.add+' / -'+p.rem+')':' (no text changes)')+' ===\n'+p.parts.map(function(x){return x.added?'{+'+x.value+'+}':x.removed?'[-'+x.value+'-]':x.value}).join('')+'\n'});TK.dl(t,base()+'-diff.txt','text/plain')};
+})();
+</script>

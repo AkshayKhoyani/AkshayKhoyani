@@ -1,0 +1,49 @@
+<div class="tk-card tk-grid">
+<div class="tk-drop" id="xp-drop"><input type="file" accept=".xlsx,.xlsm,.xls,.csv,.ods,application/vnd.openxmlformats-officedocument.spreadsheetml.sheet,application/vnd.ms-excel,text/csv,application/vnd.oasis.opendocument.spreadsheet"><b>Drop a spreadsheet here or click to choose</b><div class="tk-muted">XLSX, XLS, CSV or ODS · read in your browser – the file is never uploaded</div></div>
+<div id="xp-info" class="tk-muted tk-hide"></div>
+<div id="xp-opts" class="tk-grid tk-hide">
+<div><div class="tk-l">Sheets to include</div><div id="xp-sheets" style="display:flex;flex-wrap:wrap;gap:6px 18px"></div></div>
+<div class="tk-row">
+<div><label for="xp-size">Page size</label><select id="xp-size"><option value="a4">A4</option><option value="letter">US Letter</option><option value="legal">US Legal</option><option value="a3">A3</option></select></div>
+<div><label for="xp-or">Orientation</label><select id="xp-or"><option value="auto">Auto (landscape for wide sheets)</option><option value="p">Portrait</option><option value="l">Landscape</option></select></div>
+<div><label for="xp-fit">Wide tables</label><select id="xp-fit"><option value="fit">Fit all columns to page width</option><option value="split">Split columns across pages</option></select></div>
+<div><label for="xp-fs">Font size</label><select id="xp-fs"><option>6</option><option>7</option><option selected>8</option><option>9</option><option>10</option><option>11</option><option>12</option></select></div>
+</div>
+<div style="display:flex;flex-wrap:wrap;gap:8px 20px"><label class="tk-chk"><input type="checkbox" id="xp-head" checked>First row is a header (repeat on every page)</label><label class="tk-chk"><input type="checkbox" id="xp-title" checked>Print sheet name as title</label><label class="tk-chk"><input type="checkbox" id="xp-num" checked>Page numbers</label></div>
+<button class="tk-btn tk-full" id="xp-go">Convert to PDF</button>
+<div id="xp-msg" class="tk-muted"></div>
+<div><div class="tk-row" style="align-items:end"><div><label for="xp-pv">Preview sheet</label><select id="xp-pv"></select></div><div class="tk-muted" id="xp-pvi"></div></div>
+<div class="tk-out" style="max-height:380px;margin-top:10px;padding:0"><table class="tk-tbl" id="xp-tbl" style="font-size:13px;white-space:nowrap"></table></div></div>
+</div>
+<div class="tk-muted">Only cell values are converted (as they are displayed in the spreadsheet). Cell colours, borders, merged cells, images and charts are not kept. Standard PDF fonts cover Latin text; other scripts are replaced with "?".</div>
+</div>
+<script>
+(function(){var $=function(i){return document.getElementById(i)};
+var XL='https://cdn.jsdelivr.net/npm/xlsx@0.18.5/dist/xlsx.full.min.js',JP='https://cdn.jsdelivr.net/npm/jspdf@2.5.1/dist/jspdf.umd.min.js',AT='https://cdn.jsdelivr.net/npm/jspdf-autotable@3.8.2/dist/jspdf.plugin.autotable.min.js';
+var sheets=[],base='spreadsheet',busy=false;
+function msg(t,c){$('xp-msg').textContent=t;$('xp-msg').className=c||'tk-muted'}
+function rows(ws){var a=XLSX.utils.sheet_to_json(ws,{header:1,raw:false,defval:''});a=a.map(function(r){return r.map(function(v){return v==null?'':String(v)})});while(a.length&&a[a.length-1].every(function(v){return!v.trim()}))a.pop();var w=0;a.forEach(function(r){for(var i=r.length;i>0;i--)if(r[i-1].trim()){w=Math.max(w,i);break}});return a.map(function(r){r=r.slice(0,w);while(r.length<w)r.push('');return r})}
+function open(fs){var f=fs[0];if(!f)return;base=f.name.replace(/\.[^.]+$/,'').replace(/[^\w\-. ]+/g,'_')||'spreadsheet';$('xp-opts').classList.add('tk-hide');$('xp-info').classList.remove('tk-hide');$('xp-info').className='tk-muted';$('xp-info').textContent='Reading '+f.name+'…';
+var csv=/\.(csv|txt)$/i.test(f.name)||/csv/.test(f.type);TK.load(XL).then(function(){return csv?f.text():f.arrayBuffer()}).then(function(b){var wb=csv?XLSX.read(b.replace(/^\uFEFF/,''),{type:'string'}):XLSX.read(b,{type:'array'});sheets=wb.SheetNames.map(function(n){return{name:csv?base:n,rows:rows(wb.Sheets[n])}});
+if(!sheets.some(function(s){return s.rows.length}))throw new Error('No data found in any sheet');
+$('xp-info').textContent=f.name+' · '+sheets.length+' sheet'+(sheets.length>1?'s':'')+' · '+TK.size(f.size);
+$('xp-sheets').innerHTML='';$('xp-pv').innerHTML='';sheets.forEach(function(s,i){var e=!s.rows.length;var l=document.createElement('label');l.className='tk-chk';l.innerHTML='<input type="checkbox" data-i="'+i+'"'+(e?' disabled':' checked')+'>'+TK.esc(s.name)+' <span class="tk-muted" style="margin-left:4px">('+(e?'empty':s.rows.length+' × '+s.rows[0].length)+')</span>';$('xp-sheets').appendChild(l);if(!e){var o=document.createElement('option');o.value=i;o.textContent=s.name;$('xp-pv').appendChild(o)}});
+preview();msg('');$('xp-opts').classList.remove('tk-hide')}).catch(function(e){$('xp-info').className='tk-err';$('xp-info').textContent='Could not read this file: '+(e&&e.message||e)+'. Use an XLSX, XLS, CSV or ODS spreadsheet (password-protected files are not supported).'})}
+TK.drop($('xp-drop'),open);
+function preview(){var s=sheets[+$('xp-pv').value];if(!s)return;var lim=Math.min(s.rows.length,100),h=$('xp-head').checked,t='';for(var r=0;r<lim;r++){var tag=h&&r===0?'th':'td';t+='<tr>'+s.rows[r].map(function(v){return'<'+tag+'>'+TK.esc(v)+'</'+tag+'>'}).join('')+'</tr>'}$('xp-tbl').innerHTML=t;$('xp-pvi').textContent=s.rows.length>lim?'Showing the first '+lim+' of '+s.rows.length+' rows':s.rows.length+' rows'}
+$('xp-pv').onchange=preview;$('xp-head').onchange=preview;
+var MAP={'₹':'Rs.','‘':"'",'’':"'",'‚':"'",'“':'"','”':'"','„':'"','–':'-','—':'-','…':'...','•':'*','€':'EUR','™':'TM',' ':' '},bad=0;
+function clean(s){return s.replace(/[^\x00-\xFF]/g,function(c){if(MAP[c])return MAP[c];bad++;return'?'})}
+$('xp-go').onclick=function(){if(busy)return;var sel=[].slice.call($('xp-sheets').querySelectorAll('input:checked')).map(function(c){return sheets[+c.getAttribute('data-i')]});if(!sel.length){msg('Select at least one sheet.','tk-err');return}
+busy=true;var btn=this;btn.disabled=true;msg('Building PDF…');bad=0;
+Promise.resolve().then(function(){return TK.load(JP)}).then(function(){return TK.load(AT)}).then(function(){var J=window.jspdf.jsPDF,size=$('xp-size').value,ov=$('xp-or').value,fs=+$('xp-fs').value,head=$('xp-head').checked,split=$('xp-fit').value==='split',title=$('xp-title').checked,pdf=null,M=10;
+sel.forEach(function(s){var cols=s.rows[0].length,or=ov==='auto'?(cols>7?'l':'p'):ov;if(!pdf)pdf=new J({unit:'mm',format:size,orientation:or,compress:true});else pdf.addPage(size,or);
+var y=M;if(title){pdf.setFont('helvetica','bold');pdf.setFontSize(13);pdf.text(clean(s.name),M,M+5);y=M+9}
+var data=s.rows.map(function(r){return r.map(clean)}),opt={startY:y,margin:{top:M,right:M,bottom:M+5,left:M},theme:'grid',styles:{fontSize:fs,cellPadding:fs/6,overflow:'linebreak',valign:'top',lineColor:[190,190,190],lineWidth:0.15,textColor:[20,20,20]},headStyles:{fillColor:[37,99,235],textColor:255,fontStyle:'bold'},alternateRowStyles:{fillColor:[245,247,250]},showHead:'everyPage',tableWidth:split?'wrap':'auto'};
+if(head){opt.head=[data[0]];opt.body=data.slice(1)}else opt.body=data;
+if(split){opt.horizontalPageBreak=true;opt.horizontalPageBreakRepeat=0;opt.styles.cellWidth='wrap';opt.styles.minCellWidth=12}
+pdf.autoTable(opt)});
+var n=pdf.getNumberOfPages();if($('xp-num').checked){for(var i=1;i<=n;i++){pdf.setPage(i);var w=pdf.internal.pageSize.getWidth(),h=pdf.internal.pageSize.getHeight();pdf.setFont('helvetica','normal');pdf.setFontSize(8);pdf.setTextColor(120);pdf.text('Page '+i+' of '+n,w/2,h-5,{align:'center'})}}
+var b=pdf.output('blob');TK.dl(b,base+'.pdf');msg('Done – '+sel.length+' sheet'+(sel.length>1?'s':'')+', '+n+' page'+(n>1?'s':'')+', '+TK.size(b.size)+'. Your download has started.'+(bad?' '+bad+' character'+(bad>1?'s':'')+' outside the Latin alphabet were replaced with "?".':''),'tk-ok')}).catch(function(e){msg('Could not create the PDF: '+(e&&e.message||e),'tk-err')}).then(function(){busy=false;btn.disabled=false})};
+})();
+</script>

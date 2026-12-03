@@ -1,0 +1,42 @@
+<div class="tk-card tk-grid">
+<div class="tk-drop" id="pp-drop"><input type="file" accept="application/pdf,.pdf"><b>Drop a PDF here or click to choose</b><div class="tk-muted">Each page becomes one PowerPoint slide · converted in your browser, nothing is uploaded</div></div>
+<div class="tk-muted" style="border-left:3px solid var(--a);padding:6px 10px">Slides contain a picture of each PDF page, so they look exactly like the original but the text is <b>not editable</b>. You can add new text boxes, notes and animations on top in PowerPoint, Google Slides or Keynote.</div>
+<div id="pp-info" class="tk-muted tk-hide"></div>
+<div id="pp-opts" class="tk-grid tk-hide">
+<div class="tk-row">
+<div><label for="pp-q">Image quality</label><select id="pp-q"><option value="110|0.8">Standard – smaller file</option><option value="160|0.88" selected>High – recommended</option><option value="220|0.92">Very high – large file</option></select></div>
+<div><label for="pp-size">Slide size</label><select id="pp-size"><option value="auto">Match the PDF pages</option><option value="169">Widescreen 16:9</option><option value="43">Standard 4:3</option></select></div>
+<div><label for="pp-pages">Pages</label><input type="text" id="pp-pages" placeholder="All pages, or e.g. 1-3, 5"></div>
+</div>
+<label class="tk-chk"><input type="checkbox" id="pp-notes" checked>Copy each page's text into the speaker notes</label>
+<button class="tk-btn tk-full" id="pp-go">Convert to PowerPoint</button>
+</div>
+<div id="pp-prog" class="tk-hide"><div class="tk-bar"><i id="pp-bar" style="width:0"></i></div><div class="tk-muted" id="pp-st" style="margin-top:6px"></div></div>
+<div id="pp-res" class="tk-grid tk-hide"><div class="tk-acts"><button class="tk-btn" id="pp-dl">Download .pptx</button><span class="tk-muted" id="pp-sum" style="align-self:center"></span></div><div id="pp-thumbs" style="display:grid;gap:8px;grid-template-columns:repeat(auto-fill,minmax(96px,1fr))"></div></div>
+</div>
+<script>
+(function(){var $=function(i){return document.getElementById(i)};
+var PJ='https://cdn.jsdelivr.net/npm/pdfjs-dist@3.11.174/build/pdf.min.js',PW='https://cdn.jsdelivr.net/npm/pdfjs-dist@3.11.174/build/pdf.worker.min.js',PX='https://cdn.jsdelivr.net/npm/pptxgenjs@3.12.0/dist/pptxgen.bundle.js';
+var pdf=null,base='presentation',lay=null,out=null,busy=false;
+function st(t,p,err){$('pp-prog').classList.remove('tk-hide');$('pp-st').textContent=t;$('pp-st').className=err?'tk-err':'tk-muted';if(p!=null)$('pp-bar').style.width=Math.round(p*100)+'%'}
+function parseRange(s,n){s=s.trim();if(!s)return Array.from({length:n},function(_,i){return i+1});var out=[],seen={};var parts=s.split(/[,;\s]+/).filter(Boolean);for(var k=0;k<parts.length;k++){var m=parts[k].match(/^(\d*)\s*-\s*(\d*)$/),a,b;if(m){a=m[1]?+m[1]:1;b=m[2]?+m[2]:n}else if(/^\d+$/.test(parts[k])){a=b=+parts[k]}else throw new Error('"'+parts[k]+'" is not a valid page or range');if(a<1||b>n||a>b)throw new Error('Range "'+parts[k]+'" is outside 1–'+n);for(var i=a;i<=b;i++)if(!seen[i]){seen[i]=1;out.push(i)}}return out}
+function autoLayout(r){if(Math.abs(r-16/9)<0.03)return{w:10,h:5.625,label:'Widescreen 16:9'};if(Math.abs(r-4/3)<0.03)return{w:10,h:7.5,label:'Standard 4:3'};var w,h;if(r>=1){w=10;h=10/r}else{h=7.5;w=7.5*r}return{w:+w.toFixed(3),h:+h.toFixed(3),label:'Custom '+w.toFixed(2)+' × '+h.toFixed(2)+' in'}}
+function layout(){var v=$('pp-size').value;if(v==='169')return{w:10,h:5.625,label:'Widescreen 16:9'};if(v==='43')return{w:10,h:7.5,label:'Standard 4:3'};return lay}
+function open(fs){var f=fs[0];if(!f)return;if(!/pdf$/i.test(f.type)&&!/\.pdf$/i.test(f.name)){st('Please choose a PDF file.',0,1);return}
+base=f.name.replace(/\.pdf$/i,'').replace(/[^\w\-. ]+/g,'_')||'presentation';$('pp-res').classList.add('tk-hide');$('pp-opts').classList.add('tk-hide');st('Opening PDF…',.05);
+TK.load(PJ).then(function(){pdfjsLib.GlobalWorkerOptions.workerSrc=PW;return f.arrayBuffer()}).then(function(b){return pdfjsLib.getDocument({data:b}).promise}).then(function(d){pdf=d;return d.getPage(1)}).then(function(pg){var vp=pg.getViewport({scale:1});lay=autoLayout(vp.width/vp.height);
+$('pp-info').textContent=f.name+' · '+pdf.numPages+' page'+(pdf.numPages>1?'s':'')+' · first page '+(vp.width>=vp.height?'landscape':'portrait')+' → slide size: '+lay.label;$('pp-info').classList.remove('tk-hide');$('pp-opts').classList.remove('tk-hide');$('pp-prog').classList.add('tk-hide')}).catch(function(e){pdf=null;st(e&&e.name==='PasswordException'?'This PDF is password-protected. Remove the password first, then try again.':'Could not open this PDF: '+(e&&e.message||e),0,1)})}
+TK.drop($('pp-drop'),open);
+$('pp-go').onclick=function(){if(!pdf||busy)return;var pages;try{pages=parseRange($('pp-pages').value,pdf.numPages)}catch(e){st(e.message,0,1);return}
+busy=true;var btn=this;btn.disabled=true;out=null;$('pp-res').classList.add('tk-hide');$('pp-thumbs').innerHTML='';
+var q=$('pp-q').value.split('|'),dpi=+q[0],jq=+q[1],L=layout(),notes=$('pp-notes').checked,pptx;
+st('Loading PowerPoint engine…',.02);TK.load(PX).then(function(){pptx=new PptxGenJS();pptx.defineLayout({name:'PDFPAGES',width:L.w,height:L.h});pptx.layout='PDFPAGES';pptx.title=base;
+var ch=Promise.resolve();pages.forEach(function(n,idx){ch=ch.then(function(){st('Rendering page '+n+' ('+(idx+1)+' of '+pages.length+')…',.05+idx/pages.length*.85);return pdf.getPage(n)}).then(function(pg){var vp=pg.getViewport({scale:dpi/72});var c=document.createElement('canvas');c.width=Math.floor(vp.width);c.height=Math.floor(vp.height);var x=c.getContext('2d');x.fillStyle='#fff';x.fillRect(0,0,c.width,c.height);
+return pg.render({canvasContext:x,viewport:vp}).promise.then(function(){return notes?pg.getTextContent():null}).then(function(tc){var data=c.toDataURL('image/jpeg',jq),r=c.width/c.height,w=L.w,h=w/r;if(h>L.h){h=L.h;w=h*r}
+var s=pptx.addSlide();s.background={color:'FFFFFF'};s.addImage({data:data,x:(L.w-w)/2,y:(L.h-h)/2,w:w,h:h});
+if(tc){var t='',last=null;tc.items.forEach(function(it){if(last!==null&&it.transform&&Math.abs(it.transform[5]-last)>2)t+='\n';else if(t&&!/\s$/.test(t))t+=' ';t+=it.str;if(it.transform)last=it.transform[5]});t=t.replace(/[ \t]+\n/g,'\n').replace(/\n{3,}/g,'\n\n').trim();if(t)s.addNotes(t)}
+var im=document.createElement('img');im.src=data;im.alt='Slide '+(idx+1);im.style.cssText='width:100%;aspect-ratio:'+L.w+'/'+L.h+';object-fit:contain;background:#fff;border:1px solid var(--ln);border-radius:6px';$('pp-thumbs').appendChild(im);c.width=c.height=0;pg.cleanup()})})});
+return ch}).then(function(){st('Building .pptx file…',.93);return pptx.write({outputType:'blob',compression:true})}).then(function(b){out=b;$('pp-sum').textContent=pages.length+' slide'+(pages.length>1?'s':'')+' · '+L.label+' · '+TK.size(b.size);$('pp-res').classList.remove('tk-hide');st('Done – your presentation is ready.',1)}).catch(function(e){st('Conversion failed: '+(e&&e.message||e),0,1)}).then(function(){busy=false;btn.disabled=false})};
+$('pp-dl').onclick=function(){if(out)TK.dl(out,base+'.pptx')};
+})();
+</script>

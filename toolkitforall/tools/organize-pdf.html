@@ -1,0 +1,66 @@
+<style>
+#og-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(128px,1fr));gap:12px;position:relative;user-select:none;-webkit-user-select:none}
+.og-tile{border:1px solid var(--ln);border-radius:12px;padding:8px;background:rgba(128,128,128,.06);display:flex;flex-direction:column;gap:6px;cursor:grab;transition:opacity .15s}
+.og-tile.og-drag{opacity:.3}
+.og-th{position:relative;aspect-ratio:1/1;display:flex;align-items:center;justify-content:center;overflow:hidden;border-radius:8px;background:rgba(128,128,128,.08)}
+.og-th img,.og-th .og-blank{max-width:100%;max-height:100%;box-shadow:0 1px 6px rgba(0,0,0,.25);background:#fff;transition:transform .2s;display:block}
+.og-hd{display:flex;align-items:center;justify-content:space-between;gap:4px;font-size:13px;font-weight:600}
+.og-grip{touch-action:none;cursor:grab;padding:2px 6px;border-radius:6px;border:1px solid var(--ln);line-height:1;display:inline-flex}
+.og-btns{display:grid;grid-template-columns:repeat(4,1fr);gap:4px}
+.og-btns button{border:1px solid var(--ln);background:transparent;color:inherit;border-radius:7px;padding:5px 0;cursor:pointer;display:flex;align-items:center;justify-content:center}
+.og-btns button:hover{border-color:var(--a)}
+#og-mark{position:absolute;width:4px;border-radius:2px;background:var(--a);pointer-events:none;display:none}
+#og-ghost{position:fixed;z-index:9999;pointer-events:none;width:110px;opacity:.85;transform:rotate(3deg);display:none}
+</style>
+<div class="tk-card tk-grid">
+<div class="tk-drop" id="og-drop"><input type="file" accept="application/pdf,.pdf"><b>Drop a PDF here or click to choose</b><div class="tk-muted">Reorder, rotate, delete, duplicate and insert pages · runs entirely in your browser</div></div>
+<div id="og-msg" class="tk-muted" role="status"></div>
+<div id="og-prog" class="tk-hide"><div class="tk-bar"><i id="og-bar" style="width:0"></i></div></div>
+<div id="og-app" class="tk-grid tk-hide">
+<div class="tk-acts"><button class="tk-btn tk-ghost" id="og-addb">Add pages from another PDF</button><input type="file" id="og-add" accept="application/pdf,.pdf" class="tk-hide"><button class="tk-btn tk-ghost" id="og-blank">Insert blank page</button><button class="tk-btn tk-ghost" id="og-rall">Rotate all</button><button class="tk-btn tk-ghost" id="og-rev">Reverse order</button></div>
+<div class="tk-muted">Drag pages to reorder them (on touch screens, drag the grip handle at the top of each page). Blank pages are added after the last page you rotated, duplicated or clicked, or at the end.</div>
+<div id="og-grid"><div id="og-mark"></div></div>
+<div id="og-count" class="tk-muted" style="text-align:center"></div>
+<button class="tk-btn tk-full" id="og-save">Save organized PDF</button>
+</div>
+</div>
+<div id="og-ghost"></div>
+<script>
+(function(){
+var $=function(i){return document.getElementById(i)};
+var CDN='https://cdn.jsdelivr.net/npm/',PJ=CDN+'pdfjs-dist@3.11.174/build/pdf.min.js',PW=CDN+'pdfjs-dist@3.11.174/build/pdf.worker.min.js',PL=CDN+'pdf-lib@1.17.1/dist/pdf-lib.min.js';
+var docs=[],tiles=[],uid=0,fname='document',last=null,drag=null;
+var IC={l:'<path d="M3 7v5h5"/><path d="M3.5 12A8 8 0 1 0 6 6.3L3 9"/>',r:'<path d="M21 7v5h-5"/><path d="M20.5 12A8 8 0 1 1 18 6.3L21 9"/>',d:'<rect x="8" y="8" width="12" height="12" rx="2"/><path d="M4 16V6a2 2 0 0 1 2-2h10"/>',x:'<path d="M4 7h16M9 7V4h6v3M6 7l1 13h10l1-13"/>',g:'<circle cx="9" cy="6" r="1.3"/><circle cx="15" cy="6" r="1.3"/><circle cx="9" cy="12" r="1.3"/><circle cx="15" cy="12" r="1.3"/><circle cx="9" cy="18" r="1.3"/><circle cx="15" cy="18" r="1.3"/>'};
+function svg(n){return '<svg width="16" height="16" viewBox="0 0 24 24" fill="'+(n==='g'?'currentColor':'none')+'" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+IC[n]+'</svg>'}
+function msg(t,c){$('og-msg').className=c||'tk-muted';$('og-msg').textContent=t}
+function prog(p){$('og-prog').classList.toggle('tk-hide',p==null);if(p!=null)$('og-bar').style.width=Math.round(p*100)+'%'}
+function libs(){return TK.load(PJ).then(function(){pdfjsLib.GlobalWorkerOptions.workerSrc=PW})}
+function mkTile(t){var el=document.createElement('div');el.className='og-tile';el.dataset.id=t.id;el.innerHTML='<div class="og-hd"><span class="og-n"></span><span class="og-grip" title="Drag to move" aria-label="Drag to move">'+svg('g')+'</span></div><div class="og-th"></div><div class="og-btns"><button data-a="l" title="Rotate left" aria-label="Rotate left">'+svg('l')+'</button><button data-a="r" title="Rotate right" aria-label="Rotate right">'+svg('r')+'</button><button data-a="d" title="Duplicate" aria-label="Duplicate page">'+svg('d')+'</button><button data-a="x" title="Delete" aria-label="Delete page">'+svg('x')+'</button></div>';t.el=el;setThumb(t);return el}
+function setThumb(t){var th=t.el.querySelector('.og-th');th.innerHTML='';var node;if(t.blank){node=document.createElement('div');node.className='og-blank';var r=t.blank.w/t.blank.h;node.style.width=(r>=1?100:100*r)+'%';node.style.aspectRatio=t.blank.w+'/'+t.blank.h}else if(t.thumb){node=document.createElement('img');node.src=t.thumb;node.alt='Page preview';node.draggable=false}else{node=document.createElement('span');node.className='tk-muted';node.textContent='Loading…'}th.appendChild(node);rotEl(t)}
+function rotEl(t){var n=t.el.querySelector('.og-th>*');if(!n)return;var r=t.rot%360;n.style.transform='rotate('+r+'deg)'}
+function layout(){var g=$('og-grid'),m=$('og-mark');tiles.forEach(function(t,i){g.appendChild(t.el);t.el.querySelector('.og-n').textContent=String(i+1)});g.appendChild(m);$('og-count').textContent=tiles.length+' page'+(tiles.length===1?'':'s')+(tiles.length?'':' – add a PDF or a blank page');$('og-save').disabled=!tiles.length}
+function addDoc(f,initial){if(!/pdf$/i.test(f.type)&&!/\.pdf$/i.test(f.name))return msg('Please choose a PDF file.','tk-err');msg('Reading '+f.name+'…');prog(0);var bytes;
+return Promise.all([f.arrayBuffer(),libs()]).then(function(r){bytes=new Uint8Array(r[0]);return pdfjsLib.getDocument({data:bytes.slice()}).promise}).then(function(pd){if(initial){docs.forEach(function(d){d.pd.destroy()});docs=[];tiles=[];$('og-grid').innerHTML='<div id="og-mark"></div>';fname=f.name.replace(/\.pdf$/i,'')||'document'}var di=docs.length;docs.push({name:f.name,bytes:bytes,pd:pd,lib:null});var nt=[];for(var i=0;i<pd.numPages;i++){var t={id:++uid,d:di,i:i,rot:0};nt.push(t);mkTile(t)}tiles=tiles.concat(nt);$('og-app').classList.remove('tk-hide');layout();TK.load(PL);
+var ch=Promise.resolve();nt.forEach(function(t,j){ch=ch.then(function(){return pd.getPage(t.i+1)}).then(function(pg){var v=pg.getViewport({scale:1}),s=Math.min(260/v.width,260/v.height),vp=pg.getViewport({scale:s}),c=document.createElement('canvas');c.width=Math.round(vp.width);c.height=Math.round(vp.height);t.ar=v.width/v.height;t.size=[v.width,v.height];return pg.render({canvasContext:c.getContext('2d'),viewport:vp}).promise.then(function(){t.thumb=c.toDataURL('image/jpeg',.8);tiles.forEach(function(o){if(o.d===t.d&&o.i===t.i&&o!==t&&!o.thumb){o.thumb=t.thumb;o.ar=t.ar;o.size=t.size;setThumb(o)}});setThumb(t);prog((j+1)/nt.length)})})});
+return ch.then(function(){prog(null);msg((initial?'':'Added ')+f.name+' · '+pd.numPages+' page'+(pd.numPages>1?'s':'')+'. Total: '+tiles.length+' pages.','tk-muted')})}).catch(function(e){prog(null);msg(e&&e.name==='PasswordException'?'This PDF is password protected. Remove the password first, then try again.':'Could not open '+f.name+': '+(e&&e.message||e),'tk-err')})}
+TK.drop($('og-drop'),function(fs){addDoc(fs[0],true)});
+$('og-addb').onclick=function(){$('og-add').click()};
+$('og-add').addEventListener('change',function(){if(this.files[0])addDoc(this.files[0],false);this.value=''});
+function find(el){var id=+el.closest('.og-tile').dataset.id;for(var i=0;i<tiles.length;i++)if(tiles[i].id===id)return i;return -1}
+$('og-grid').addEventListener('click',function(e){var b=e.target.closest('button[data-a]');var tl=e.target.closest('.og-tile');if(tl){var ix=find(tl);if(ix>=0)last=tiles[ix].id}if(!b)return;var i=find(b),t=tiles[i],a=b.dataset.a;if(a==='l'||a==='r'){t.rot=(t.rot+(a==='r'?90:270))%360;rotEl(t)}else if(a==='d'){var c={id:++uid,d:t.d,i:t.i,rot:t.rot,blank:t.blank,thumb:t.thumb,ar:t.ar,size:t.size};mkTile(c);tiles.splice(i+1,0,c);last=c.id;layout()}else if(a==='x'){t.el.remove();tiles.splice(i,1);last=null;layout()}});
+$('og-blank').onclick=function(){var ix=-1;for(var i=0;i<tiles.length;i++)if(tiles[i].id===last)ix=i;var ref=ix>=0?tiles[ix]:tiles[tiles.length-1],sz=ref&&(ref.blank?[ref.blank.w,ref.blank.h]:ref.size)||[595.28,841.89];if(ref&&!ref.blank&&ref.rot%180){sz=[sz[1],sz[0]]}var t={id:++uid,blank:{w:sz[0],h:sz[1]},rot:0,ar:sz[0]/sz[1]};mkTile(t);tiles.splice(ix>=0?ix+1:tiles.length,0,t);last=t.id;layout();msg('Blank page inserted as page '+(tiles.indexOf(t)+1)+'.','tk-ok')};
+$('og-rall').onclick=function(){tiles.forEach(function(t){t.rot=(t.rot+90)%360;rotEl(t)})};
+$('og-rev').onclick=function(){tiles.reverse();layout()};
+// ---- drag reorder ----
+$('og-grid').addEventListener('pointerdown',function(e){var tl=e.target.closest('.og-tile');if(!tl||e.target.closest('button')||e.button>0)return;var grip=!!e.target.closest('.og-grip');if(e.pointerType==='touch'&&!grip)return;if(grip)e.preventDefault();drag={el:tl,id:+tl.dataset.id,sx:e.clientX,sy:e.clientY,on:false,pid:e.pointerId,to:null}});
+function target(x,y){var best=null;tiles.forEach(function(t,i){var r=t.el.getBoundingClientRect();if(y>=r.top-6&&y<=r.bottom+6&&x>=r.left-6&&x<=r.right+6)best={i:i,r:r,after:x>r.left+r.width/2}});return best}
+window.addEventListener('pointermove',function(e){if(!drag||e.pointerId!==drag.pid)return;if(!drag.on){if(Math.hypot(e.clientX-drag.sx,e.clientY-drag.sy)<6)return;drag.on=true;drag.el.classList.add('og-drag');var g=$('og-ghost'),img=drag.el.querySelector('.og-th').cloneNode(true);g.innerHTML='';g.appendChild(img);g.style.display='block'}e.preventDefault();var g=$('og-ghost');g.style.left=(e.clientX-55)+'px';g.style.top=(e.clientY-55)+'px';var t=target(e.clientX,e.clientY),m=$('og-mark');if(t){var gr=$('og-grid').getBoundingClientRect();m.style.display='block';m.style.height=t.r.height+'px';m.style.top=(t.r.top-gr.top)+'px';m.style.left=((t.after?t.r.right+4:t.r.left-8)-gr.left)+'px';drag.to=t.i+(t.after?1:0)}else{m.style.display='none'}if(e.clientY<70)window.scrollBy(0,-14);else if(e.clientY>window.innerHeight-70)window.scrollBy(0,14)},{passive:false});
+function endDrag(e){if(!drag||e.pointerId!==drag.pid)return;var d=drag;drag=null;$('og-ghost').style.display='none';$('og-mark').style.display='none';d.el.classList.remove('og-drag');if(!d.on||d.to==null||e.type==='pointercancel')return;var from=-1;tiles.forEach(function(t,i){if(t.id===d.id)from=i});var to=d.to;if(from<0)return;var t=tiles.splice(from,1)[0];if(to>from)to--;tiles.splice(to,0,t);layout();msg('Moved page to position '+(to+1)+'.','tk-ok')}
+window.addEventListener('pointerup',endDrag);window.addEventListener('pointercancel',endDrag);
+document.addEventListener('touchmove',function(e){if(drag&&drag.on)e.preventDefault()},{passive:false});
+// ---- save ----
+$('og-save').onclick=function(){if(!tiles.length)return msg('There are no pages to save.','tk-err');var btn=this;btn.disabled=true;msg('Building your PDF…');prog(0);
+TK.load(PL).then(function(){var L=PDFLib,ch=Promise.resolve();docs.forEach(function(d){if(!d.lib&&tiles.some(function(t){return t.d===docs.indexOf(d)&&!t.blank}))ch=ch.then(function(){return L.PDFDocument.load(d.bytes,{ignoreEncryption:true}).then(function(x){d.lib=x})})});
+return ch.then(function(){return L.PDFDocument.create()}).then(function(out){var c2=Promise.resolve();tiles.forEach(function(t,j){c2=c2.then(function(){if(t.blank){var p=out.addPage([t.blank.w,t.blank.h]);if(t.rot)p.setRotation(L.degrees(t.rot));return}var src=docs[t.d].lib;return out.copyPages(src,[t.i]).then(function(cp){var p=out.addPage(cp[0]);var base=src.getPage(t.i).getRotation().angle||0;p.setRotation(L.degrees((((base+t.rot)%360)+360)%360))})}).then(function(){prog((j+1)/tiles.length)})});return c2.then(function(){return out.save()})})}).then(function(b){prog(null);TK.dl(new Blob([b],{type:'application/pdf'}),fname+'-organized.pdf');msg('Done. Saved '+tiles.length+' pages ('+TK.size(b.length)+').','tk-ok')}).catch(function(e){prog(null);msg('Could not save: '+(e&&e.message||e),'tk-err')}).then(function(){btn.disabled=false})};
+})();
+</script>

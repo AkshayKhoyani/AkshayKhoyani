@@ -1,0 +1,77 @@
+<div class="tk-card tk-grid">
+<div class="tk-drop" id="jc-drop"><input type="file" accept="image/*,.svg,.bmp,.avif,.heic,.heif" multiple><b>Drop images here or click to choose</b><div class="tk-muted">PNG, WebP, GIF, BMP, SVG, AVIF or JPG · convert many at once · files stay on your device</div></div>
+<div class="tk-row">
+<div><label for="jc-to">Convert to</label><select id="jc-to"><option value="image/jpeg">JPG</option><option value="image/png">PNG</option><option value="image/webp">WebP</option></select></div>
+<div id="jc-qw"><label for="jc-q">Quality: <span id="jc-qv">90</span>%</label><input type="range" id="jc-q" min="40" max="100" value="90"></div>
+<div id="jc-bgw"><label for="jc-bg">Background for transparent areas</label><input type="color" id="jc-bg" value="#ffffff"></div>
+<div><label for="jc-sw">SVG width in px (optional)</label><input type="number" id="jc-sw" min="16" max="8000" placeholder="Original size"></div>
+</div>
+<div id="jc-hint" class="tk-muted"></div>
+<div id="jc-st" class="tk-muted" role="status"></div>
+<div class="tk-acts"><button class="tk-btn" id="jc-go" disabled>Convert images</button><button class="tk-btn tk-ghost tk-hide" id="jc-zip">Download all as ZIP</button><button class="tk-btn tk-ghost tk-hide" id="jc-clear">Clear list</button></div>
+<div id="jc-list" class="tk-grid"></div>
+</div>
+<script>
+(function(){
+var $=function(i){return document.getElementById(i)};
+var JZ='https://cdn.jsdelivr.net/npm/jszip@3.10.1/dist/jszip.min.js';
+var items=[];
+var EXT={'image/jpeg':'jpg','image/png':'png','image/webp':'webp'};
+function st(t,c){var e=$('jc-st');e.className=c||'tk-muted';e.textContent=t}
+function kind(f){var n=f.name.toLowerCase(),t=f.type;if(t==='image/svg+xml'||/\.svg$/.test(n))return'SVG';if(/heic|heif/.test(t)||/\.(heic|heif)$/.test(n))return'HEIC';if(t==='image/gif'||/\.gif$/.test(n))return'GIF';if(t==='image/jpeg'||/\.jpe?g$/.test(n))return'JPG';var m=(t.split('/')[1]||n.split('.').pop()||'').toUpperCase();return m.replace('X-MS-BMP','BMP')}
+function sync(){var t=$('jc-to').value;$('jc-qw').classList.toggle('tk-hide',t==='image/png');$('jc-bgw').classList.toggle('tk-hide',t!=='image/jpeg');$('jc-qv').textContent=$('jc-q').value;
+  $('jc-hint').textContent=t==='image/jpeg'?'JPG has no transparency, so transparent parts are filled with the background colour. GIFs are converted from their first frame.':t==='image/png'?'PNG is lossless: best for screenshots, logos and editing. Files are usually larger than JPG.':'WebP is usually 25–35% smaller than JPG at the same quality and keeps transparency.'}
+['jc-to','jc-q'].forEach(function(i){$(i).addEventListener('input',sync);$(i).addEventListener('change',sync)});
+function row(it){
+  var d=document.createElement('div');d.className='tk-out';d.style.cssText='display:flex;gap:14px;align-items:center;flex-wrap:wrap';
+  d.innerHTML='<div style="width:72px;height:72px;border-radius:8px;background:rgba(128,128,128,.12);display:flex;align-items:center;justify-content:center;overflow:hidden;flex:none"><img alt="" style="max-width:100%;max-height:100%"></div><div style="flex:1;min-width:150px"><b style="overflow-wrap:anywhere">'+TK.esc(it.f.name)+'</b><div class="tk-muted" data-r="info">'+kind(it.f)+' · '+TK.size(it.f.size)+'</div></div><div data-r="act"></div>';
+  it.el=d;$('jc-list').appendChild(d);
+}
+function add(fs){
+  [].slice.call(fs).forEach(function(f){var it={f:f,out:null,name:''};items.push(it);row(it)});
+  $('jc-go').disabled=!items.length;$('jc-clear').classList.toggle('tk-hide',!items.length);
+  st(items.length+' file'+(items.length>1?'s':'')+' ready. Choose the output format and press Convert.');
+}
+TK.drop($('jc-drop'),add);
+function decode(f){
+  return new Promise(function(res,rej){
+    var isSvg=kind(f)==='SVG',u=URL.createObjectURL(f),im=new Image();
+    im.onload=function(){var w=im.naturalWidth,h=im.naturalHeight;
+      if(isSvg){if(!w||!h){w=1024;h=1024}var sw=+$('jc-sw').value;if(sw>0){h=Math.round(h*sw/w);w=sw}}
+      res({im:im,w:w,h:h,u:u})};
+    im.onerror=function(){URL.revokeObjectURL(u);rej(new Error(kind(f)==='HEIC'?'HEIC photos cannot be opened by this browser. On iPhone, choose "Most Compatible" in Settings > Camera > Formats, or share the photo as JPG first.':'This browser cannot read this file ('+kind(f)+').'))};
+    im.src=u;
+  });
+}
+function convert(it){
+  var t=$('jc-to').value,q=+$('jc-q').value/100;
+  return decode(it.f).then(function(r){
+    var c=document.createElement('canvas');c.width=r.w;c.height=r.h;var x=c.getContext('2d');
+    if(t==='image/jpeg'){x.fillStyle=$('jc-bg').value;x.fillRect(0,0,r.w,r.h)}
+    x.drawImage(r.im,0,0,r.w,r.h);URL.revokeObjectURL(r.u);
+    return new Promise(function(res,rej){c.toBlob(function(b){if(!b)return rej(new Error('Could not encode this image.'));
+      if(t==='image/webp'&&b.type!=='image/webp')return rej(new Error('This browser cannot save WebP. Choose JPG or PNG.'));
+      res({b:b,w:r.w,h:r.h})},t,t==='image/png'?undefined:q)});
+  }).then(function(o){
+    it.out=o.b;it.name=(it.f.name.replace(/\.[^.]+$/,'')||'image')+'.'+EXT[t];
+    var u=URL.createObjectURL(o.b);it.el.querySelector('img').src=u;
+    var diff=Math.round((o.b.size/it.f.size-1)*100);
+    it.el.querySelector('[data-r=info]').innerHTML=kind(it.f)+' '+TK.size(it.f.size)+' → '+EXT[t].toUpperCase()+' <b>'+TK.size(o.b.size)+'</b> ('+(diff>0?'+':'')+diff+'%) · '+o.w+'×'+o.h+' px';
+    var a=it.el.querySelector('[data-r=act]');a.innerHTML='';var btn=document.createElement('button');btn.className='tk-btn';btn.textContent='Download';btn.onclick=function(){TK.dl(it.out,it.name)};a.appendChild(btn);
+  }).catch(function(e){it.out=null;it.el.querySelector('[data-r=act]').innerHTML='';var info=it.el.querySelector('[data-r=info]');info.className='tk-err';info.textContent=e.message});
+}
+$('jc-go').onclick=function(){
+  var b=this;b.disabled=true;var i=0,n=items.length;$('jc-zip').classList.add('tk-hide');
+  (function next(){
+    if(i>=n){var ok=items.filter(function(x){return x.out}).length;b.disabled=false;st(ok+' of '+n+' converted.'+(ok<n?' Some files could not be converted, see the messages below.':''),ok===n?'tk-ok':ok?'tk-muted':'tk-err');$('jc-zip').classList.toggle('tk-hide',ok<2);return}
+    st('Converting '+(i+1)+' of '+n+'…');convert(items[i++]).then(function(){setTimeout(next,0)});
+  })();
+};
+$('jc-zip').onclick=function(){var b=this;b.disabled=true;b.textContent='Zipping…';
+  TK.load(JZ).then(function(){var z=new JSZip(),used={};items.forEach(function(it){if(!it.out)return;var n=it.name,k=1;while(used[n]){n=it.name.replace(/(\.[^.]+)$/,'-'+(++k)+'$1')}used[n]=1;z.file(n,it.out)});return z.generateAsync({type:'blob'})})
+  .then(function(bl){TK.dl(bl,'converted-images.zip')}).catch(function(){st('Could not create the ZIP file. Download the images one by one instead.','tk-err')})
+  .then(function(){b.disabled=false;b.textContent='Download all as ZIP'})};
+$('jc-clear').onclick=function(){items=[];$('jc-list').innerHTML='';$('jc-go').disabled=true;this.classList.add('tk-hide');$('jc-zip').classList.add('tk-hide');st('')};
+sync();
+})();
+</script>

@@ -1,0 +1,60 @@
+<div class="tk-card tk-grid">
+<div class="tk-drop" id="wm-drop"><input type="file" accept="image/*" multiple><b>Drop images here or click to choose</b><div class="tk-muted">JPG, PNG, WebP · add as many as you like · nothing is uploaded – watermarking happens in your browser</div></div>
+<p class="tk-muted" id="wm-info" style="margin:0"></p>
+<div id="wm-opts" class="tk-grid tk-hide">
+<div class="tk-row"><div><label for="wm-type">Watermark type</label><select id="wm-type"><option value="text">Text</option><option value="logo">Logo image</option></select></div>
+<div><label for="wm-op">Opacity: <span id="wm-opv">50</span>%</label><input type="range" id="wm-op" min="5" max="100" value="50"></div>
+<div><label for="wm-rot">Rotation: <span id="wm-rotv">0</span>°</label><input type="range" id="wm-rot" min="-180" max="180" value="0"></div></div>
+<div id="wm-textw" class="tk-grid">
+<div><label for="wm-text">Watermark text</label><input type="text" id="wm-text" value="© Your Name 2026" maxlength="120"></div>
+<div class="tk-row"><div><label for="wm-font">Font</label><select id="wm-font"><option value="Arial, Helvetica, sans-serif">Arial / Helvetica</option><option value="Georgia, 'Times New Roman', serif">Georgia (serif)</option><option value="'Courier New', Courier, monospace">Courier (mono)</option><option value="Verdana, Geneva, sans-serif">Verdana</option><option value="'Trebuchet MS', sans-serif">Trebuchet</option><option value="Anton, Impact, sans-serif">Anton (bold condensed)</option></select></div>
+<div><label for="wm-size">Size: <span id="wm-sizev">6</span>% of width</label><input type="range" id="wm-size" min="1" max="30" step="0.5" value="6"></div>
+<div><label for="wm-col">Colour</label><input type="color" id="wm-col" value="#ffffff"></div>
+<label class="tk-chk"><input type="checkbox" id="wm-bold" checked>Bold</label>
+<label class="tk-chk"><input type="checkbox" id="wm-shadow" checked>Soft shadow</label></div></div>
+<div id="wm-logow" class="tk-grid tk-hide">
+<div class="tk-drop" id="wm-ldrop" style="padding:18px 12px"><input type="file" accept="image/*"><b>Choose a logo</b><div class="tk-muted" id="wm-lname">PNG with a transparent background works best</div></div>
+<div><label for="wm-lsc">Logo width: <span id="wm-lscv">20</span>% of image width</label><input type="range" id="wm-lsc" min="2" max="80" value="20"></div></div>
+<div class="tk-row">
+<div><span class="tk-l">Position</span><div id="wm-pos" style="display:grid;grid-template-columns:repeat(3,38px);gap:5px"></div></div>
+<div class="tk-grid" style="gap:10px"><label class="tk-chk"><input type="checkbox" id="wm-tile">Tile / repeat across image</label>
+<div><label for="wm-mar"><span id="wm-marl">Margin</span>: <span id="wm-marv">3</span>%</label><input type="range" id="wm-mar" min="0" max="25" step="0.5" value="3"></div></div></div>
+<div class="tk-row"><div><label for="wm-fmt">Output format</label><select id="wm-fmt"><option value="same">Keep original format</option><option value="image/jpeg">JPG</option><option value="image/png">PNG</option><option value="image/webp">WebP</option></select></div>
+<div><label for="wm-q">Quality (JPG/WebP): <span id="wm-qv">92</span>%</label><input type="range" id="wm-q" min="40" max="100" value="92"></div></div>
+<div><span class="tk-l">Live preview (first image)</span><div style="border:1px solid var(--ln);border-radius:12px;padding:8px;background:repeating-conic-gradient(rgba(128,128,128,.18) 0 25%,transparent 0 50%) 0 0/18px 18px;text-align:center"><canvas id="wm-cv" style="max-width:100%;height:auto;display:inline-block;vertical-align:middle"></canvas></div></div>
+<button class="tk-btn tk-full" id="wm-go">Watermark all images</button>
+<div class="tk-bar tk-hide" id="wm-bar"><i style="width:0"></i></div></div>
+<div id="wm-list" class="tk-grid"></div>
+</div>
+<script>
+(function(){var $=function(i){return document.getElementById(i)},files=[],first=null,logo=null,pos='br',results=[],fontReady=false;
+var POS=['tl','tc','tr','ml','mc','mr','bl','bc','br'],NAMES={tl:'Top left',tc:'Top centre',tr:'Top right',ml:'Middle left',mc:'Centre',mr:'Middle right',bl:'Bottom left',bc:'Bottom centre',br:'Bottom right'};
+POS.forEach(function(p){var b=document.createElement('button');b.type='button';b.className='tk-btn tk-ghost';b.dataset.p=p;b.title=NAMES[p];b.setAttribute('aria-label',NAMES[p]);b.style.cssText='width:38px;height:38px;padding:0;box-shadow:none';b.innerHTML='<i style="display:block;width:10px;height:10px;border-radius:50%;background:currentColor;opacity:.5"></i>';b.onclick=function(){pos=p;mark();draw()};$('wm-pos').appendChild(b)});
+function mark(){[].forEach.call($('wm-pos').children,function(b){var on=b.dataset.p===pos&&!$('wm-tile').checked;b.style.background=on?'var(--a)':'transparent';b.style.color=on?'#fff':'inherit';b.style.opacity=$('wm-tile').checked?'.45':'1'})}
+function loadImg(f){return new Promise(function(res,rej){var u=URL.createObjectURL(f),im=new Image();im.onload=function(){res(im)};im.onerror=function(){rej(new Error('Could not read '+f.name))};im.src=u})}
+TK.drop($('wm-drop'),function(fs){files=[].slice.call(fs).filter(function(f){return/^image\//.test(f.type)});if(!files.length){$('wm-info').innerHTML='<span class="tk-err">Please choose image files (JPG, PNG or WebP).</span>';return}
+loadImg(files[0]).then(function(im){first=im;$('wm-info').textContent=files.length+' image(s) selected · preview shows '+files[0].name+' ('+im.naturalWidth+'×'+im.naturalHeight+'px)';$('wm-opts').classList.remove('tk-hide');$('wm-list').innerHTML='';results=[];draw()}).catch(function(e){$('wm-info').innerHTML='<span class="tk-err">'+TK.esc(e.message)+'</span>'})});
+TK.drop($('wm-ldrop'),function(fs){var f=fs[0];if(!/^image\//.test(f.type))return;loadImg(f).then(function(im){logo=im;$('wm-lname').textContent=f.name+' · '+im.naturalWidth+'×'+im.naturalHeight+'px';draw()})});
+function ensureFont(){if(fontReady||!/Anton/.test($('wm-font').value)||!window.FontFace)return Promise.resolve();var ff=new FontFace('Anton','url(https://cdn.jsdelivr.net/npm/@fontsource/anton@5.0.18/files/anton-latin-400-normal.woff2) format("woff2")');return ff.load().then(function(f){document.fonts.add(f);fontReady=true}).catch(function(){fontReady=true})}
+/* Draw watermark onto ctx for an image of size W x H. All sizes are relative to W so the preview matches the full-size output. */
+function apply(x,W,H){var t=$('wm-type').value,rot=+$('wm-rot').value*Math.PI/180,mar=+$('wm-mar').value/100*W,tile=$('wm-tile').checked,w,h,paint;
+x.save();x.globalAlpha=+$('wm-op').value/100;
+if(t==='text'){var s=$('wm-text').value;if(!s){x.restore();return}var fs=Math.max(4,+$('wm-size').value/100*W);x.font=($('wm-bold').checked?'bold ':'')+fs+'px '+$('wm-font').value;x.textAlign='center';x.textBaseline='middle';w=x.measureText(s).width;h=fs*1.2;var col=$('wm-col').value,sh=$('wm-shadow').checked;
+paint=function(){if(sh){x.shadowColor='rgba(0,0,0,.45)';x.shadowBlur=fs*.15;x.shadowOffsetX=x.shadowOffsetY=fs*.04}x.fillStyle=col;x.fillText(s,0,0);x.shadowColor='transparent'}}
+else{if(!logo){x.restore();return}w=Math.max(2,+$('wm-lsc').value/100*W);h=w*logo.naturalHeight/logo.naturalWidth;paint=function(){x.drawImage(logo,-w/2,-h/2,w,h)}}
+var c=Math.abs(Math.cos(rot)),sn=Math.abs(Math.sin(rot)),bw=w*c+h*sn,bh=w*sn+h*c;
+if(tile){var gx=w+Math.max(mar*2,w*.4),gy=h+Math.max(mar*2,h*1.5),R=Math.sqrt(W*W+H*H);x.translate(W/2,H/2);x.rotate(rot);var row=0;for(var yy=-R;yy<=R;yy+=gy,row++){for(var xx=-R+(row%2?gx/2:0);xx<=R;xx+=gx){x.save();x.translate(xx,yy);paint();x.restore()}}}
+else{var px=pos[1]==='l'?mar+bw/2:pos[1]==='r'?W-mar-bw/2:W/2,py=pos[0]==='t'?mar+bh/2:pos[0]==='b'?H-mar-bh/2:H/2;x.translate(px,py);x.rotate(rot);paint()}
+x.restore()}
+var raf=0;function draw(){if(raf)return;raf=requestAnimationFrame(function(){raf=0;ensureFont().then(function(){if(!first)return;var cv=$('wm-cv'),sc=Math.min(1,900/Math.max(first.naturalWidth,first.naturalHeight));cv.width=Math.round(first.naturalWidth*sc);cv.height=Math.round(first.naturalHeight*sc);var x=cv.getContext('2d');x.drawImage(first,0,0,cv.width,cv.height);apply(x,cv.width,cv.height)})})}
+function ui(){var lg=$('wm-type').value==='logo';$('wm-textw').classList.toggle('tk-hide',lg);$('wm-logow').classList.toggle('tk-hide',!lg);$('wm-marl').textContent=$('wm-tile').checked?'Spacing':'Margin';$('wm-opv').textContent=$('wm-op').value;$('wm-rotv').textContent=$('wm-rot').value;$('wm-sizev').textContent=$('wm-size').value;$('wm-lscv').textContent=$('wm-lsc').value;$('wm-marv').textContent=$('wm-mar').value;$('wm-qv').textContent=$('wm-q').value;mark();draw()}
+['wm-type','wm-op','wm-rot','wm-text','wm-font','wm-size','wm-col','wm-bold','wm-shadow','wm-lsc','wm-tile','wm-mar','wm-q','wm-fmt'].forEach(function(i){$(i).addEventListener('input',ui);$(i).addEventListener('change',ui)});
+function outType(f){var v=$('wm-fmt').value;if(v!=='same')return v;return/^image\/(png|jpeg|webp)$/.test(f.type)?f.type:'image/png'}
+function one(f){return loadImg(f).then(function(im){var W=im.naturalWidth,H=im.naturalHeight,c=document.createElement('canvas');c.width=W;c.height=H;var x=c.getContext('2d'),t=outType(f);if(t==='image/jpeg'){x.fillStyle='#fff';x.fillRect(0,0,W,H)}x.drawImage(im,0,0);apply(x,W,H);
+return new Promise(function(res,rej){c.toBlob(function(b){if(!b)return rej(new Error('Could not encode '+f.name));URL.revokeObjectURL(im.src);res({b:b,W:W,H:H,name:f.name.replace(/\.[^.]+$/,'')+'-watermarked.'+t.split('/')[1].replace('jpeg','jpg'),orig:f.size})},t,+$('wm-q').value/100)})})}
+$('wm-go').onclick=function(){if(!files.length)return;if($('wm-type').value==='logo'&&!logo){$('wm-list').innerHTML='<p class="tk-err" style="margin:0">Choose a logo image first.</p>';return}var btn=this,bar=$('wm-bar'),done=0;btn.disabled=true;btn.textContent='Watermarking…';bar.classList.remove('tk-hide');bar.firstChild.style.width='0';results=[];$('wm-list').innerHTML='';
+ensureFont().then(function(){var p=Promise.resolve();files.forEach(function(f){p=p.then(function(){return one(f)}).then(function(r){results.push(r);done++;bar.firstChild.style.width=(done/files.length*100)+'%';show(r)},function(e){done++;var d=document.createElement('p');d.className='tk-err';d.style.margin='0';d.textContent=e.message;$('wm-list').appendChild(d)})});return p}).then(function(){if(results.length>1){var z=document.createElement('button');z.className='tk-btn';z.id='wm-zip';z.textContent='Download all as ZIP ('+results.length+')';z.onclick=zip;$('wm-list').insertBefore(z,$('wm-list').firstChild)}btn.disabled=false;btn.textContent='Watermark all images';setTimeout(function(){bar.classList.add('tk-hide')},600)})};
+function show(r){var u=URL.createObjectURL(r.b),d=document.createElement('div');d.className='tk-out';d.style.cssText='display:flex;gap:14px;align-items:center;flex-wrap:wrap';d.innerHTML='<img src="'+u+'" style="width:90px;height:90px;object-fit:contain;border-radius:8px;background:rgba(128,128,128,.12)" alt="Watermarked preview"><div style="flex:1;min-width:150px;overflow-wrap:anywhere"><b>'+TK.esc(r.name)+'</b><div class="tk-muted">'+r.W+'×'+r.H+'px · '+TK.size(r.orig)+' → '+TK.size(r.b.size)+'</div></div>';var a=document.createElement('button');a.className='tk-btn tk-ghost';a.textContent='Download';a.onclick=function(){TK.dl(r.b,r.name)};d.appendChild(a);$('wm-list').appendChild(d)}
+function zip(){var z=this;z.disabled=true;z.textContent='Building ZIP…';TK.load('https://cdn.jsdelivr.net/npm/jszip@3.10.1/dist/jszip.min.js').then(function(){var zz=new JSZip(),used={};results.forEach(function(r){var n=r.name,k=1;while(used[n]){n=r.name.replace(/(\.[^.]+)$/,'-'+(++k)+'$1')}used[n]=1;zz.file(n,r.b)});return zz.generateAsync({type:'blob'})}).then(function(b){TK.dl(b,'watermarked-images.zip');z.disabled=false;z.textContent='Download all as ZIP ('+results.length+')'}).catch(function(){z.disabled=false;z.textContent='ZIP failed – try again'})}
+ui()})();
+</script>
