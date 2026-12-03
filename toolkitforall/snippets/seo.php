@@ -75,7 +75,7 @@ add_filter('omnitools_core_schema_graph', function ($g) {
       $g[$i]['browserRequirements'] = 'Requires JavaScript. Works in Chrome, Edge, Firefox and Safari.';
       $g[$i]['inLanguage'] = 'en';
       $og = (string) get_post_meta($id, '_ot_og_image', true); if ($og) { $g[$i]['image'] = $og; $g[$i]['screenshot'] = $og; }
-      $kw = (string) get_post_meta($id, '_ot_focus_keyword', true); if ($kw) $g[$i]['keywords'] = $kw;
+      $kw = (string) get_post_meta($id, '_ot_focus_keyword', true); $kws = get_post_meta($id, '_ot_keywords', true); $all = array_filter(array_merge(array($kw), is_array($kws) ? $kws : array())); if ($all) $g[$i]['keywords'] = implode(', ', array_unique($all));
       $feat = get_post_meta($id, '_ot_features', true); if (is_array($feat) && $feat) $g[$i]['featureList'] = array_values(array_filter(array_map('wp_strip_all_tags', $feat)));
       $d = (string) get_post_meta($id, '_ot_meta_desc', true); if ($d) $g[$i]['description'] = $d;
       $g[$i]['dateModified'] = get_the_modified_date('c');

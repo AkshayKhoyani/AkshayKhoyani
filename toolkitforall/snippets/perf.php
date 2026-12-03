@@ -22,6 +22,7 @@ add_action('template_redirect', function () {
     $html = preg_replace_callback('#<script\b[^>]*src=["\'][^"\']*adsbygoogle\.js[^"\']*["\'][^>]*>\s*</script>#i', function ($m) use (&$seen) { if ($seen) return '<!-- tk: duplicate AdSense loader removed -->'; $seen = true; return $m[0]; }, $html);
     $html = preg_replace('#<script\b([^>]*?)\ssrc=(["\'])(https://www\.googletagmanager\.com/gtag/js[^"\']*)\2([^>]*)>#i', '<script$1 type="tk/delay" data-tk-src=$2$3$2$4>', $html);
     $html = preg_replace_callback('#<script\b([^>]*)\ssrc=(["\'])((?:data:text/javascript|https://cdn\.jsdelivr\.net/npm/)[^"\']*)\2([^>]*)>#i', function ($m) { if (preg_match('/\b(defer|async|type=)/i', $m[1] . $m[4])) return $m[0]; return '<script' . $m[1] . ' defer src=' . $m[2] . $m[3] . $m[2] . $m[4] . '>'; }, $html);
+    $html = preg_replace('#<option value="ai">[^<]*</option>#', '', $html);
     $loader = '<script>(function(){var d=0;function go(){if(d)return;d=1;document.querySelectorAll(\'script[type="tk/delay"]\').forEach(function(o){var s=document.createElement("script");s.src=o.getAttribute("data-tk-src");s.async=true;o.parentNode.replaceChild(s,o)})}["pointerdown","keydown","touchstart","scroll","mousemove"].forEach(function(e){addEventListener(e,go,{once:true,passive:true})});addEventListener("load",function(){setTimeout(go,6000)})})();</script>';
     return str_replace('</body>', $loader . '</body>', $html);
   });
