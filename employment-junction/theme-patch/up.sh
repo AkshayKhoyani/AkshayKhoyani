@@ -1,6 +1,6 @@
 #!/bin/bash
 # usage: up.sh <local> <remote path under public_html>
-B="https://srv2205-files.hstgr.io/rest/916e75fc90d91b3b/api/tus/public_html"
+B="https://srv2205-files.hstgr.io/rest/c8f8d38696e79d00/api/tus/public_html"
 A="X-Auth: $AK"; R="X-Auth-Rest: $RK"
 S=$(stat -c%s "$1")
 curl -s -o /dev/null -w "%{http_code} " -X POST "$B/$2?override=true" -H "$A" -H "$R" -H "Tus-Resumable: 1.0.0" -H "Upload-Length: $S" -H "Upload-Offset: 0"

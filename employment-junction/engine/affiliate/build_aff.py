@@ -34,7 +34,7 @@ HUB_RX = [  # first match wins (more specific first)
     ("ssc-chsl", r"\bchsl\b|higher secondary level"), ("ssc-cgl", r"ssc\W*cgl|combined graduate level"), ("ssc-mts", r"ssc\W*mts|multi[- ]tasking"),
     ("ssc-gd", r"ssc\W*gd|\bgd constable"), ("ssc-cpo", r"\bcpo\b|ssc\W*si\b|assistant commandant"),
     ("rrb-alp", r"\balp\b|assistant loco"), ("rrb-group-d", r"group\W*d\b|\blevel[- ]?1\b.*(rrb|rrc|railway)"),
-    ("rrb-ntpc", r"\bntpc\b(?!.*(limited|ltd))|station master|goods guard|commercial.*clerk|rrb\b.*(clerk|graduate|undergraduate)"),
+    ("rrb-ntpc", r"rrb\W*ntpc|ntpc\W*(graduate|under|cbt|exam|mock)|station master|goods guard|commercial.*clerk|rrb\b.*(clerk|graduate|undergraduate)"),
     ("ibps-po", r"ibps\W*(rrb\W*)?po\b|ibps.*(probationary|officer scale)"), ("ibps-clerk", r"ibps\W*(rrb\W*)?clerk|ibps.*office assistant"),
     ("sbi-po", r"sbi\W*po\b|sbi.*probationary"), ("sbi-clerk", r"sbi\W*(clerk|junior associate)"),
     ("ctet", r"\b(c|up|h|m|p|k|ap|ts|tn|b|o|g|cg|wb|ma|rajasthan )?tet\b|\breet\b|teacher eligibility"),

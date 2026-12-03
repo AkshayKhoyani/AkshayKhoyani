@@ -40,8 +40,12 @@ def wanted():
 def main():
     cat = json.load(open(OUT)) if os.path.exists(OUT) else {}
     want = wanted()
+    rej = {key(t, a) for t, a in json.load(open(os.path.join(HERE, "books_reject.json")))} if os.path.exists(os.path.join(HERE, "books_reject.json")) else set()
     for k, (t, a) in want.items():
         if k in cat and "--refresh" not in sys.argv:
+            continue
+        if k in rej:  # manually reviewed: Flipkart's match was a different book
+            cat[k] = {"title": t, "author": a, "skip": "manual review: Flipkart match was a different book"}
             continue
         # things that are not one buyable book: skip (NCERT sets, newspapers, govt documents, "latest" reports)
         if re.search(r"(?i)ncert .*\(classes|newspaper|the hindu|indian express|yojana|kurukshetra|economic survey|budget|india year ?book|"
