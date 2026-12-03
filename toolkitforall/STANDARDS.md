@@ -48,3 +48,35 @@ These rules apply to **every new tool and every update** on toolkitforall.com. T
 - Guides live at `/guides/` (post type `ot_blog`).
 
 See `BRIEF-tools.md` and `BRIEF-pro.md` for the full build brief given to builders.
+
+## 8. PRO SEO rules (owner request – apply to every tool, guide and update)
+Follow Google Search Essentials, the helpful-content system and E-E-A-T. No keyword stuffing, no doorway/thin pages, no fake reviews/ratings, no hidden text, no paid/spam links.
+
+### 8.1 Keyword targeting
+- Research real queries from Google Autocomplete (`suggestqueries.google.com`, `gl=in`) for: `<keyword>`, `+ online`, `+ free`, `how to …`, `… for`, `… in`, `… kaise` (Hinglish). Ignore competitor brand queries (ilovepdf, smallpdf, adobe…).
+- One **primary keyword** per page (unique across the site – no two pages target the same primary keyword = no cannibalisation) + 3–6 **secondary/long-tail** keywords (sizes like "100kb", "online free", use-cases like "for passport", Indian intents like GST/UPI/Aadhaar where relevant).
+- Primary keyword in: SEO title (start), H1 (tool name), first 100 words of the intro, meta description, URL slug, image alt/OG image, at least one FAQ question. Secondary keywords naturally in intro, how-to steps and FAQs. Density stays natural (~0.5–2.5%).
+
+### 8.2 On-page
+- Title ≤ 60 chars (keyword first, benefit, brand if it fits); meta description 140–158 chars with a call to action; one H1; logical H2/H3; short paragraphs.
+- Content that answers the search intent fully: what it does, how to use (4+ steps), 4–6 FAQs from real long-tail questions, limits stated honestly. Tool first, text below (users come to use the tool).
+- Internal links: related tools (theme block), contextual links in intros/guides with descriptive anchors, category hub ↔ tools, guide ↔ main tool. No orphan pages.
+- Clean slugs (`/tools/<keyword>/`), canonical on every page, 301 for every renamed/removed URL, no broken links, `noindex` on search/404, XML sitemap without thin types (users, tags, media).
+- Images: descriptive alt text, 1200×630 OG image per page, WebP/compressed where possible.
+
+### 8.3 Schema markup (JSON-LD, must validate)
+- Site: `WebSite` (+ SearchAction), `Organization` (logo, contactPoint).
+- Tool pages: `SoftwareApplication` + `WebApplication` (free offer, isAccessibleForFree, browserRequirements, image, featureList, applicationSubCategory, dateModified), `BreadcrumbList`, `FAQPage` (only real visible FAQs).
+- Category pages: `CollectionPage` with `ItemList` of tools + `BreadcrumbList`. Guides: `Article` + `BreadcrumbList`. About/Contact: `AboutPage`/`ContactPage`. Home: `WebPage` + categories `ItemList`.
+- Never add `aggregateRating`/`Review` without real user ratings.
+
+### 8.4 Fast loading (Core Web Vitals targets, mobile)
+- Targets: LCP < 2.5 s, INP < 200 ms, CLS < 0.1, Lighthouse Performance ≥ 85 where third-party ads allow; measure with Lighthouse (mobile) before/after every major change and record the numbers.
+- Theme CSS inlined, non-critical JS deferred, tool libraries lazy-loaded on first use, Google Analytics delayed until interaction (max 6 s), only one AdSense loader, no emoji script, preconnect to cdn.jsdelivr.net, LiteSpeed page cache on, favicon present.
+- Do not modify AdSense ad code timing without the owner's OK (policy risk + revenue).
+
+### 8.5 Off-page SEO (owner actions + prepared assets)
+- Google Search Console + Bing Webmaster Tools: verify, submit `/wp-sitemap.xml`, request indexing for new pages; IndexNow ping for new/updated URLs.
+- Brand profiles with consistent name/URL/description (NAP): GitHub, LinkedIn page, X, Facebook, Pinterest, YouTube (short how-to videos).
+- Directory/listing sites for tools (e.g. AlternativeTo, SaaSHub, Product Hunt launch), genuine answers on Quora/Reddit where a tool truly helps, guest posts/HARO-style expert quotes, outreach to "best free PDF tools" list articles.
+- Never buy links or use link farms/PBNs, never spam comments/forums.
