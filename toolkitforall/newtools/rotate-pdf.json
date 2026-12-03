@@ -1,0 +1,35 @@
+{
+ "slug": "rotate-pdf",
+ "title": "Rotate PDF",
+ "category": "pdf-tools",
+ "icon": "RotateCw",
+ "short_desc": "Rotate PDF pages visually: click a page to turn it, rotate all, only landscape or only portrait pages, and save a lossless PDF.",
+ "intro": "Rotate PDF pages and see the result instantly. All pages appear as thumbnails; click a page to turn it 90 degrees clockwise, or use its left and right buttons, and the thumbnail turns with a smooth animation. Fix a whole document at once with Rotate all, or rotate only the landscape or only the portrait pages – perfect for scans where a few pages are sideways. Undo any step with Ctrl+Z. Only the rotation setting of the pages you changed is updated, so content stays exactly as it was. Everything runs in your browser and your file is never uploaded.",
+ "how": [
+  "Drop your PDF – every page is shown as a thumbnail.",
+  "Click a page to turn it clockwise, or use its rotate left and right buttons.",
+  "Optional: rotate all, odd, even, portrait-only or landscape-only pages at once.",
+  "Press Save rotated PDF to download the corrected file."
+ ],
+ "faq": [
+  [
+   "Does rotating change the quality of my PDF?",
+   "No. The tool only changes each page's rotation setting, the same flag PDF readers use. Text, images and fonts are not touched or recompressed, and pages you did not rotate stay exactly as they were in the original file."
+  ],
+  [
+   "How do I fix only the sideways pages?",
+   "Choose Landscape pages only and press Right (or Left). Orientation is judged by how each page looks right now, so sideways pages become upright and pressing again does nothing more. Portrait pages only works the same way the other way round."
+  ],
+  [
+   "Can I undo a rotation?",
+   "Yes. Press Ctrl+Z to undo and Ctrl+Shift+Z to redo, or use the undo buttons. Reset all puts every page back to its original orientation. With the keyboard, use arrows to move, R or Enter to turn right, L to turn left and 0 to reset a page."
+  ],
+  [
+   "Is my PDF uploaded to a server?",
+   "No. The PDF is opened, previewed and saved entirely in your browser, so it never leaves your device. Password-protected or encrypted PDFs need to be unlocked first; the tool shows a clear message when that is the case."
+  ]
+ ],
+ "seo_title": "Rotate PDF Online – Turn Pages Visually, Free",
+ "meta_description": "Rotate PDF pages online free: click pages to turn them, rotate all, portrait or landscape pages, undo any step and save a lossless PDF in your browser.",
+ "focus_keyword": "rotate pdf"
+}

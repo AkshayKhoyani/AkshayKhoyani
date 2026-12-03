@@ -1,0 +1,35 @@
+{
+ "slug": "merge-pdf",
+ "title": "Merge PDF",
+ "category": "pdf-tools",
+ "icon": "Combine",
+ "short_desc": "Combine PDFs and JPG or PNG images into one PDF. Drag to reorder, rotate files and choose exactly which pages of each file to include.",
+ "intro": "Merge PDF files and images into a single PDF in a few seconds. Add as many files as you like at once, drop more at any time or paste an image with Ctrl+V. Each file appears as a card with a preview, page count and size. Drag the cards into order, rotate a whole file, or open Choose pages to click individual pages on and off or type ranges like 1-3, 5. JPG and PNG photos become pages, turned the right way up. Pages are copied without any loss. Everything runs in your browser, so your files are never uploaded.",
+ "how": [
+  "Drop your PDFs and images, or click to choose several at once.",
+  "Drag the cards into the order you want; rotate or remove files as needed.",
+  "Optional: open Choose pages on a PDF to include only some of its pages.",
+  "Name the file and press Merge PDF – the download starts right away."
+ ],
+ "faq": [
+  [
+   "Can I merge only some pages of a PDF?",
+   "Yes. Press Choose pages on a file to open a strip of its pages. Click pages to switch them on or off, shift-click for a range, or type ranges such as 1-3, 5. Pages you switch off are simply left out of the merged PDF."
+  ],
+  [
+   "What happens to images like JPG and PNG?",
+   "Each image becomes one page. Choose A4, US Letter or the image's own size and a margin. JPG photos are embedded unchanged, without recompression, and phone photos are turned upright using their orientation information. WebP, GIF and BMP are converted losslessly to PNG."
+  ],
+  [
+   "Will the merged PDF lose quality?",
+   "No. PDF pages are copied exactly, including fonts, vector text and each page's rotation, so text remains sharp and searchable. Nothing is rasterised. The output is usually about the size of the input files added together."
+  ],
+  [
+   "Is my PDF uploaded to a server?",
+   "No. Files are read and merged entirely in your browser and never leave your device. Password-protected PDFs cannot be merged until the password is removed; the tool names the file and explains what to do instead of failing silently."
+  ]
+ ],
+ "seo_title": "Merge PDF Online – Combine PDFs & Images, Free",
+ "meta_description": "Merge PDF online free: combine PDFs and JPG or PNG images, drag to reorder, rotate and pick pages, then download one PDF. Files never leave your browser.",
+ "focus_keyword": "merge pdf"
+}

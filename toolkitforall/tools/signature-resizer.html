@@ -1,0 +1,200 @@
+<style>
+#sr-root{container-type:inline-size;outline:3px dashed transparent;outline-offset:-3px;transition:outline-color .15s}
+#sr-root.sr-over{outline-color:#3b82f6}
+#sr-root .sr-lay{display:grid;gap:16px}
+@container (min-width:840px){#sr-root .sr-lay{grid-template-columns:minmax(0,1fr) 320px;align-items:start}#sr-root .sr-side{position:sticky;top:12px}}
+#sr-root .tk-btn:focus-visible,#sr-root .sr-tab:focus-visible,#sr-src-wrap:focus-visible,#sr-root .tk-drop:focus-visible{outline:3px solid #60a5fa;outline-offset:2px}
+#sr-root .sr-sm{padding:7px 11px;font-size:14px;box-shadow:none}
+#sr-root .sr-tabs{display:flex;gap:6px;flex-wrap:wrap}
+#sr-root .sr-tab{flex:1 1 140px;padding:10px 12px;border-radius:10px;border:1px solid var(--ln);background:transparent;color:inherit;font:inherit;font-weight:600;cursor:pointer}
+#sr-root .sr-tab[aria-selected=true]{background:#2563eb;border-color:#2563eb;color:#fff}
+#sr-root .sr-sec{border-top:1px solid var(--ln);padding-top:12px}
+#sr-root .sr-note{font-size:13px;line-height:1.45;padding:10px 12px;border-radius:10px;border:1px solid var(--ln);background:rgba(37,99,235,.06)}
+#sr-root .sr-note a{color:inherit;text-decoration:underline}
+#sr-root .sr-chk{background:repeating-conic-gradient(rgba(128,128,128,.22) 0 25%,transparent 0 50%) 0 0/14px 14px}
+#sr-root .sr-pv{display:flex;flex-wrap:wrap;gap:14px;align-items:flex-end}
+#sr-root .sr-pv figure{margin:0}
+#sr-root .sr-pv figcaption{font-size:12px;opacity:.7;margin-top:4px}
+#sr-out1,#sr-out2{display:block;border:1px solid var(--ln);background:#fff;max-width:100%}
+#sr-out2{image-rendering:auto}
+#sr-src-wrap{position:relative;display:inline-block;max-width:100%;line-height:0;touch-action:none;user-select:none;-webkit-user-select:none;cursor:crosshair}
+#sr-srccv{display:block;max-width:100%;height:auto;border-radius:8px}
+#sr-area,#sr-bbox{position:absolute;pointer-events:none;box-sizing:border-box}
+#sr-area{border:2px dashed #f59e0b;box-shadow:0 0 0 9999px rgba(2,6,23,.35)}
+#sr-bbox{border:2px solid #16a34a}
+#sr-root .sr-kb{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+#sr-root .sr-big{font-size:1.15em;font-weight:700}
+</style>
+<div class="tk-card tk-grid" id="sr-root">
+<div class="sr-tabs" role="tablist" aria-label="What are you resizing?"><button class="sr-tab" role="tab" id="sr-t-sig" aria-selected="true">Signature</button><button class="sr-tab" role="tab" id="sr-t-pho" aria-selected="false">Photo</button></div>
+<div class="tk-row" style="grid-template-columns:repeat(auto-fit,minmax(200px,1fr))"><div><label for="sr-pre">Exam / form preset</label><select id="sr-pre"></select></div><div><span class="tk-l">Required output</span><div id="sr-req" class="sr-big" aria-live="polite"></div></div></div>
+<div class="sr-note" id="sr-srcnote"></div>
+<div class="tk-drop" id="sr-drop" tabindex="0" role="button" aria-label="Choose a signature or photo image"><input type="file" accept="image/*"><b id="sr-droptxt">Drop a photo or scan of your signature here, click to choose, or press Ctrl+V</b><div class="tk-muted">JPG, PNG, WebP, HEIC (if your browser opens it) · a phone photo of a signature on paper is fine · everything happens in your browser, nothing is uploaded</div></div>
+<div class="tk-acts" id="sr-camw"><label class="tk-btn tk-ghost sr-sm" style="margin:0;font-weight:600"><input type="file" accept="image/*" capture="environment" id="sr-cam" style="display:none">Take a photo with camera</label></div>
+<div id="sr-app" class="tk-hide sr-lay">
+<div class="tk-grid" style="gap:12px">
+<div><span class="tk-l" id="sr-srclab">Your image – drag a box to limit the area (optional)</span>
+<div id="sr-src-wrap" tabindex="0" aria-label="Source image. Drag to select the area that contains the signature."><canvas id="sr-srccv"></canvas><div id="sr-area" class="tk-hide"></div><div id="sr-bbox" class="tk-hide"></div></div>
+<div class="tk-muted" id="sr-srchint" style="margin-top:6px">Green box = detected ink (auto-crop). Drag on the image to ignore table edges or other marks; double-click to reset.</div></div>
+<div><span class="tk-l">Result – exactly <span id="sr-dimtxt"></span></span>
+<div class="sr-pv"><figure><img id="sr-out2" alt="Enlarged preview of the resized result"><figcaption>Enlarged preview</figcaption></figure><figure><img id="sr-out1" alt="Resized result at actual pixel size"><figcaption>Actual pixels</figcaption></figure></div></div>
+<div id="sr-info" class="tk-out" style="padding:12px 14px;font-size:14px" role="status" aria-live="polite"></div>
+</div>
+<div class="sr-side tk-grid" style="gap:12px">
+<div class="tk-row" style="grid-template-columns:1fr 1fr;gap:8px"><div><label for="sr-w">Width (px)</label><input type="number" id="sr-w" min="20" max="4000" step="1"></div><div><label for="sr-h">Height (px)</label><input type="number" id="sr-h" min="20" max="4000" step="1"></div></div>
+<div class="sr-kb"><div><label for="sr-min">Min size (KB)</label><input type="number" id="sr-min" min="0" max="5000" step="1"></div><div><label for="sr-max">Max size (KB)</label><input type="number" id="sr-max" min="1" max="5000" step="1"></div></div>
+<div class="tk-row" style="grid-template-columns:1fr 1fr;gap:8px"><div><label for="sr-dpi">DPI (saved in file)</label><input type="number" id="sr-dpi" min="72" max="1200" step="1"></div><div><span class="tk-l">Print size</span><div id="sr-cm" class="tk-muted" style="padding-top:8px"></div></div></div>
+<div id="sr-sigopt" class="tk-grid sr-sec" style="gap:10px">
+<label class="tk-chk"><input type="checkbox" id="sr-clean" checked>Clean background to pure white</label>
+<div><label for="sr-sens">Ink detection: <span id="sr-sensv"></span></label><input type="range" id="sr-sens" min="4" max="45" value="18" aria-describedby="sr-senshelp"><div class="tk-muted" id="sr-senshelp" style="font-size:12px">Lower = keeps only strong ink, higher = keeps light strokes (and more shadows).</div></div>
+<div><label for="sr-speck">Remove specks and dots: <span id="sr-speckv"></span></label><input type="range" id="sr-speck" min="0" max="10" value="3"></div>
+<div class="tk-row" style="grid-template-columns:1fr 1fr;gap:8px"><div><label for="sr-ink">Ink colour</label><select id="sr-ink"><option value="orig">Keep original</option><option value="dark" selected>Darken ink</option><option value="black">Pure black</option><option value="blue">Dark blue</option></select></div><div><label for="sr-thick">Stroke weight</label><select id="sr-thick"><option value="0">Normal</option><option value="1">Bolder</option><option value="2">Much bolder</option></select></div></div>
+<label class="tk-chk"><input type="checkbox" id="sr-edge" checked>Ignore paper edges and marks touching the border</label>
+<label class="tk-chk"><input type="checkbox" id="sr-auto" checked>Auto-crop to the signature</label>
+</div>
+<div id="sr-phoopt" class="tk-grid sr-sec tk-hide" style="gap:10px">
+<div class="tk-muted" style="font-size:13px">Drag the result preview to move the photo, use the zoom slider or mouse wheel to frame your face.</div>
+<div><label for="sr-zoom">Zoom: <span id="sr-zoomv"></span></label><input type="range" id="sr-zoom" min="100" max="400" value="100"></div>
+<div class="tk-row" style="grid-template-columns:1fr 1fr;gap:8px"><div><label for="sr-bri">Brightness <span id="sr-briv"></span></label><input type="range" id="sr-bri" min="70" max="140" value="100"></div><div><label for="sr-con">Contrast <span id="sr-conv"></span></label><input type="range" id="sr-con" min="70" max="140" value="100"></div></div>
+</div>
+<div><label for="sr-mar">Space around: <span id="sr-marv"></span></label><input type="range" id="sr-mar" min="0" max="25" value="6"></div>
+<div class="tk-acts" style="gap:8px"><button class="tk-btn tk-ghost sr-sm" id="sr-rot" title="Rotate 90 degrees (R)">Rotate 90°</button><button class="tk-btn tk-ghost sr-sm" id="sr-undo" title="Undo (Ctrl+Z)">Undo</button><button class="tk-btn tk-ghost sr-sm" id="sr-redo" title="Redo (Ctrl+Shift+Z)">Redo</button></div>
+<button class="tk-btn tk-full" id="sr-dl" title="Download (Enter)">Download JPG</button>
+<div class="tk-acts" style="gap:8px"><button class="tk-btn tk-ghost sr-sm" id="sr-new">Use another image</button><button class="tk-btn tk-ghost sr-sm" id="sr-reset">Start over</button></div>
+<div id="sr-done" class="tk-out tk-hide" style="padding:10px 12px;font-size:14px"></div>
+</div>
+</div>
+<div class="tk-muted" style="margin:0;font-size:13px">Presets are taken from the official notices linked above, but every recruitment notice can change them. Always check the photo and signature section of <b>your</b> notification and edit the values if they differ. KB limits: the file is kept between min x 1024 and max x 1000 bytes, so it passes whichever KB definition the portal uses.</div>
+</div>
+<script>
+(function(){
+var $=function(i){return document.getElementById(i)};
+var KEY='tk-signature-resizer';
+var S={
+ssc:{n:'SSC (CGL 2026 notice)',u:'https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf',l:'SSC CGL 2026 notice (F. No. HQ-C11018/1/2026-C-1), para 9.6 and Annexure-IV'},
+upsc:{n:'UPSC (Common application form)',u:'https://upsconline.nic.in/',l:'UPSC Instructions for uploading the photo and signature (upsconline.nic.in)'},
+ibps:{n:'IBPS PO / Clerk / RRB (CRP XVI)',u:'https://www.ibps.in/',l:'IBPS CRP CSA-XVI notification (2026), Guidelines for scanning and upload of documents'},
+sbi:{n:'SBI PO / Clerk',u:'https://sbi.co.in/documents/77530/43947057/26122024_Detailed_Adv.2024_27.12.2024.pdf',l:'SBI advertisement CRPD/PO/2024-25/22, guidelines for scanning'},
+rrb:{n:'RRB NTPC / Railway (CEN 2025)',u:'',l:'as reported for RRB CEN 06/2025 and 07/2025 - we could not open the RRB websites to confirm, so check the CEN on your regional RRB website'},
+neet:{n:'NEET UG / NTA (2026 bulletin)',u:'https://neet.nta.nic.in/',l:'NTA Information Bulletin NEET (UG) 2026, Upload Scanned Images'},
+psc:{n:'State PSC (common values)',u:'',l:'no single official source - many state commissions use these IBPS-style values, but UPPSC, BPSC, MPSC, RPSC, TNPSC and others differ. Use your commission notification'},
+pan:{n:'PAN card (Protean / NSDL)',u:'https://www.proteantech.in/articles/pan-card-documents-scanning-uploading-method',l:'Protean (NSDL) PAN scanning specification: JPEG, 200 DPI, max 50 KB'},
+custom:{n:'Custom size',u:'',l:'enter the values from your form'}};
+var P={sig:{
+ssc:{w:472,h:157,min:10,max:20,dpi:200,t:'JPEG 10-20 KB, about 6.0 x 2.0 cm (472 x 157 px at 200 DPI). Annexure-IV of the same notice says 4.0 x 2.0 cm - set width 315 px if your form asks for that.'},
+upsc:{w:400,h:500,min:20,max:100,dpi:200,t:'Triple signature: sign 3 times one below the other on white paper in black ink and scan as ONE image. JPG 20-100 KB, 350-500 pixels.'},
+ibps:{w:140,h:60,min:10,max:20,dpi:200,t:'140 x 60 px (preferred), 10-20 KB, black ink on white paper, not in capital letters.'},
+sbi:{w:140,h:60,min:10,max:20,dpi:200,t:'140 x 60 px (preferred), 10-20 KB, black ink on white paper.'},
+rrb:{w:280,h:120,min:30,max:49,dpi:200,t:'Reported: JPG 30-49 KB, at least 140 x 60 px. 280 x 120 keeps it sharp - check your CEN.'},
+neet:{w:420,h:180,min:10,max:100,dpi:200,t:'JPG/JPEG 10-100 KB. The bulletin gives no pixel size, so 420 x 180 is our sensible default.'},
+psc:{w:140,h:60,min:10,max:20,dpi:200,t:'Typical 140 x 60 px, 10-20 KB. Check your PSC notification.'},
+pan:{w:354,h:157,min:0,max:50,dpi:200,t:'JPEG, 200 DPI, max 50 KB, 4.5 x 2.0 cm (354 x 157 px at 200 DPI).'},
+custom:{w:300,h:120,min:10,max:20,dpi:200,t:'Type the width, height and KB range from your form.'}},
+pho:{
+ssc:{w:413,h:531,min:20,max:50,dpi:300,t:'SSC CGL 2026 captures a LIVE photo in the form, no file upload. For SSC forms that still ask for a file, older notices used 3.5 x 4.5 cm, 20-50 KB.'},
+upsc:{w:389,h:500,min:20,max:200,dpi:200,t:'Colour JPG 20-200 KB, plain white background, face covering 3/4 of the photo, both ears visible. A live photo is also captured in the form. No pixel size given; 389 x 500 keeps the 35 x 45 ratio.'},
+ibps:{w:200,h:230,min:20,max:50,dpi:200,t:'Recent colour photo, light (preferably white) background, 200 x 230 px (preferred), 20-50 KB. A live photo is also captured.'},
+sbi:{w:200,h:230,min:20,max:50,dpi:200,t:'200 x 230 px (preferred), 20-50 KB, light background.'},
+rrb:{w:413,h:531,min:20,max:50,dpi:300,t:'Recent RRB forms capture a LIVE photo. Older CENs used 35 x 45 mm, 20-50 KB JPG - check your CEN.'},
+neet:{w:413,h:531,min:10,max:200,dpi:300,t:'Passport size, colour or B/W, white background, 80% face incl. ears, no mask, JPG 10-200 KB. Keep the same photo for the exam centre.'},
+psc:{w:200,h:230,min:20,max:50,dpi:200,t:'Typical 200 x 230 px, 20-50 KB. Check your PSC notification.'},
+pan:{w:197,h:276,min:0,max:50,dpi:200,t:'JPEG, 200 DPI, max 50 KB, 2.5 x 3.5 cm (197 x 276 px at 200 DPI).'},
+custom:{w:200,h:230,min:20,max:50,dpi:200,t:'Type the width, height and KB range from your form.'}}};
+var mode='sig',src=null,srcW=0,srcH=0,rot=0,work=null,wd=null,area=null,fr={z:1,cx:.5,cy:.45},outBlob=null,outInfo=null,busy=0,pend=0,timer=0,hist=[],hi=-1,restoring=false,lastName='';
+var root=$('sr-root');
+function save(){try{localStorage.setItem(KEY,JSON.stringify({m:mode,p:$('sr-pre').value,s:$('sr-sens').value,k:$('sr-speck').value,i:$('sr-ink').value,t:$('sr-thick').value}))}catch(e){}}
+function fillPre(){var sel=$('sr-pre'),v=sel.value;sel.innerHTML='';for(var k in S){var o=document.createElement('option');o.value=k;o.textContent=S[k].n;sel.appendChild(o)}sel.value=v&&S[v]?v:'ibps'}
+function applyPre(){var k=$('sr-pre').value,p=P[mode][k];$('sr-w').value=p.w;$('sr-h').value=p.h;$('sr-min').value=p.min;$('sr-max').value=p.max;$('sr-dpi').value=p.dpi;$('sr-mar').value=mode==='sig'?6:0;note();}
+function note(){var k=$('sr-pre').value,s=S[k],p=P[mode][k];$('sr-srcnote').innerHTML='<b>'+TK.esc(s.n)+' – '+(mode==='sig'?'signature':'photo')+':</b> '+TK.esc(p.t)+'<br><span style="opacity:.8">Source: '+(s.u?'<a href="'+s.u+'" target="_blank" rel="noopener nofollow">'+TK.esc(s.l)+'</a>':TK.esc(s.l))+'. Checked December 2026 – values are editable.</span>';req()}
+function num(id,d){var v=parseFloat($(id).value);return isFinite(v)?v:d}
+function req(){var w=num('sr-w',0),h=num('sr-h',0),a=num('sr-min',0),b=num('sr-max',0),dpi=num('sr-dpi',200);$('sr-req').textContent=w+' x '+h+' px · '+(a>0?a+'–':'max ')+b+' KB · JPG';$('sr-dimtxt').textContent=w+' x '+h+' px';$('sr-cm').textContent=(w/dpi*2.54).toFixed(2)+' x '+(h/dpi*2.54).toFixed(2)+' cm'}
+function setMode(m){mode=m;$('sr-t-sig').setAttribute('aria-selected',m==='sig');$('sr-t-pho').setAttribute('aria-selected',m==='pho');$('sr-sigopt').classList.toggle('tk-hide',m!=='sig');$('sr-phoopt').classList.toggle('tk-hide',m!=='pho');$('sr-droptxt').textContent=m==='sig'?'Drop a photo or scan of your signature here, click to choose, or press Ctrl+V':'Drop your passport-style photo here, click to choose, or press Ctrl+V';$('sr-srclab').textContent=m==='sig'?'Your image – drag a box to limit the area (optional)':'Your photo';$('sr-srchint').classList.toggle('tk-hide',m!=='sig');$('sr-dl').textContent='Download '+(m==='sig'?'signature':'photo')+' JPG';applyPre();save();if(src){fr={z:1,cx:.5,cy:.45};$('sr-zoom').value=100;area=null;rebuild()}}
+/* ---------- image loading ---------- */
+function loadFile(f){if(!f)return;if(f.type&&!/^image\//.test(f.type)){info('<span class="tk-err">That file is not an image. Please choose a JPG, PNG or WebP picture.</span>');return}
+var u=URL.createObjectURL(f),im=new Image();im.onload=function(){if(im.naturalWidth<20||im.naturalHeight<20){info('<span class="tk-err">The image is too small. Use a photo or scan of at least 200 px.</span>');return}src=im;srcW=im.naturalWidth;srcH=im.naturalHeight;rot=0;area=null;fr={z:1,cx:.5,cy:.45};$('sr-zoom').value=100;lastName=(f.name||'image').replace(/\.[^.]+$/,'');$('sr-app').classList.remove('tk-hide');$('sr-done').classList.add('tk-hide');hist=[];hi=-1;rebuild();push()};im.onerror=function(){info('<span class="tk-err">This image could not be opened. If it is HEIC from an iPhone, export it as JPG first (or take a screenshot) and try again.</span>');$('sr-app').classList.remove('tk-hide')};im.src=u}
+function info(h){$('sr-info').innerHTML=h}
+/* work canvas: rotated, long side <= 1800 */
+function rebuild(){var lim=mode==='sig'?1800:2400,s=Math.min(1,lim/Math.max(srcW,srcH)),w=Math.round(srcW*s),h=Math.round(srcH*s),sw=rot%180?h:w,sh=rot%180?w:h;work=document.createElement('canvas');work.width=sw;work.height=sh;var x=work.getContext('2d',{willReadFrequently:true});x.fillStyle='#fff';x.fillRect(0,0,sw,sh);x.save();x.translate(sw/2,sh/2);x.rotate(rot*Math.PI/180);x.imageSmoothingQuality='high';x.drawImage(src,-w/2,-h/2,w,h);x.restore();wd=x.getImageData(0,0,sw,sh);var c=$('sr-srccv'),k=Math.min(1,900/sw);c.width=Math.round(sw*k);c.height=Math.round(sh*k);c.getContext('2d').drawImage(work,0,0,c.width,c.height);c.style.width=mode==='pho'?'min(100%,'+Math.max(160,Math.round(320*sw/sh))+'px)':'';run()}
+/* ---------- signature processing ---------- */
+var proc=null;
+function procSig(){var w=wd.width,h=wd.height,d=wd.data,n=w*h,L=new Float32Array(n),i,x,y;for(i=0;i<n;i++)L[i]=.299*d[i*4]+.587*d[i*4+1]+.114*d[i*4+2];
+var ax0=0,ay0=0,ax1=w,ay1=h;if(area){ax0=Math.round(area.x*w);ay0=Math.round(area.y*h);ax1=Math.round((area.x+area.w)*w);ay1=Math.round((area.y+area.h)*h)}
+var clean=$('sr-clean').checked,k=num('sr-sens',18)/100,A=new Float32Array(n);
+if(clean){var W1=w+1,I=new Float64Array(W1*(h+1));for(y=0;y<h;y++){var rs=0;for(x=0;x<w;x++){rs+=L[y*w+x];I[(y+1)*W1+x+1]=I[y*W1+x+1]+rs}}
+var r=Math.max(8,Math.round(Math.min(w,h)/12));
+/* paper level: 90th percentile of luminance, guards against marking light paper texture */
+var hs=new Uint32Array(256);for(i=0;i<n;i+=3)hs[L[i]|0]++;var tot=0,cnt=Math.ceil(n/3),p90=255;for(i=0;i<256;i++){tot+=hs[i];if(tot>=cnt*.9){p90=i;break}}
+for(y=ay0;y<ay1;y++){var y0=Math.max(0,y-r),y1=Math.min(h,y+r+1);for(x=ax0;x<ax1;x++){var x0=Math.max(0,x-r),x1=Math.min(w,x+r+1),m=(I[y1*W1+x1]-I[y0*W1+x1]-I[y1*W1+x0]+I[y0*W1+x0])/((x1-x0)*(y1-y0));var t=Math.min(m*(1-k),p90*(1-k*.6)),rp=Math.max(6,t*.12),v=(t-L[y*w+x])/rp;A[y*w+x]=v<=0?0:v>=1?1:v}}
+var sp=num('sr-speck',3),eg=$('sr-edge').checked;if(sp>0||eg)despeck(A,w,h,sp>0?Math.round(sp*sp*n/400000)+2:0,eg?[ax0,ay0,ax1,ay1]:null);
+var th=+$('sr-thick').value;if(th)for(var q=0;q<th;q++)A=dilate(A,w,h)}
+else{for(y=ay0;y<ay1;y++)for(x=ax0;x<ax1;x++)A[y*w+x]=L[y*w+x]<160?1:0}
+/* bbox */
+var bx0=w,by0=h,bx1=-1,by1=-1;for(y=ay0;y<ay1;y++)for(x=ax0;x<ax1;x++)if(A[y*w+x]>.5){if(x<bx0)bx0=x;if(x>bx1)bx1=x;if(y<by0)by0=y;if(y>by1)by1=y}
+var found=bx1>=0;if(!found||!$('sr-auto').checked){bx0=ax0;by0=ay0;bx1=ax1-1;by1=ay1-1}
+/* compose cleaned image */
+var out=document.createElement('canvas');out.width=w;out.height=h;var ox=out.getContext('2d'),od=ox.createImageData(w,h),o=od.data,ink=$('sr-ink').value,ir=0,ig=0,ib=0,ic=0;if(clean){for(i=0;i<n;i+=2)if(A[i]>.9){ir+=d[i*4];ig+=d[i*4+1];ib+=d[i*4+2];ic++}if(ic){ir/=ic;ig/=ic;ib/=ic}var il=Math.max(1,.299*ir+.587*ig+.114*ib),tl=ink==='dark'?35:Math.min(il,95),fk=tl/il;ir*=fk;ig*=fk;ib*=fk;if(ink==='dark'){/* boost saturation a little so blue stays blue */var av=(ir+ig+ib)/3;ir=Math.max(0,av+(ir-av)*1.4);ig=Math.max(0,av+(ig-av)*1.4);ib=Math.max(0,av+(ib-av)*1.4)}}
+for(i=0;i<n;i++){var j=i*4,px=i%w,py=(i/w)|0,inA=px>=ax0&&px<ax1&&py>=ay0&&py<ay1;if(!clean){if(inA){o[j]=d[j];o[j+1]=d[j+1];o[j+2]=d[j+2]}else{o[j]=o[j+1]=o[j+2]=255}o[j+3]=255;continue}
+var a=inA?A[i]:0,R,G,B;if(ink==='black'){R=G=B=0}else if(ink==='blue'){R=10;G=24;B=120}else{R=ir;G=ig;B=ib}
+o[j]=255+(R-255)*a;o[j+1]=255+(G-255)*a;o[j+2]=255+(B-255)*a;o[j+3]=255}
+ox.putImageData(od,0,0);proc={c:out,bx:[bx0,by0,bx1,by1],found:found,w:w,h:h};showBoxes()}
+function dilate(A,w,h){var B=new Float32Array(A.length);for(var y=0;y<h;y++)for(var x=0;x<w;x++){var m=A[y*w+x];if(x>0&&A[y*w+x-1]>m)m=A[y*w+x-1];if(x<w-1&&A[y*w+x+1]>m)m=A[y*w+x+1];if(y>0&&A[(y-1)*w+x]>m)m=A[(y-1)*w+x];if(y<h-1&&A[(y+1)*w+x]>m)m=A[(y+1)*w+x];B[y*w+x]=m}return B}
+function despeck(A,w,h,minA,eb){var n=w*h,lab=new Int32Array(n),st=new Int32Array(n),keep=new Uint8Array(n),id=0;for(var i=0;i<n;i++){if(A[i]<=.5||lab[i])continue;id++;var sp=0,cnt=0,list=[],edge=false;st[sp++]=i;lab[i]=id;while(sp){var p=st[--sp];list.push(p);cnt++;var x=p%w,y=(p/w)|0;if(eb&&(x<=eb[0]+1||y<=eb[1]+1||x>=eb[2]-2||y>=eb[3]-2))edge=true;
+for(var dy=-1;dy<=1;dy++)for(var dx=-1;dx<=1;dx++){var nx=x+dx,ny=y+dy;if(nx<0||ny<0||nx>=w||ny>=h)continue;var q=ny*w+nx;if(!lab[q]&&A[q]>.5){lab[q]=id;st[sp++]=q}}}
+if(cnt>=minA&&!edge)for(var z=0;z<list.length;z++)keep[list[z]]=1}
+for(i=0;i<n;i++){if(A[i]<=0)continue;if(A[i]>.5){if(!keep[i])A[i]=0;continue}var x2=i%w,y2=(i/w)|0,ok=false;for(var yy=Math.max(0,y2-1);yy<=Math.min(h-1,y2+1)&&!ok;yy++)for(var xx=Math.max(0,x2-1);xx<=Math.min(w-1,x2+1);xx++)if(keep[yy*w+xx]){ok=true;break}if(!ok)A[i]=0}}
+function showBoxes(){var c=$('sr-srccv'),b=$('sr-bbox'),a=$('sr-area');if(mode!=='sig'||!proc){b.classList.add('tk-hide');a.classList.add('tk-hide');return}var cw=c.clientWidth||c.width,ch=c.clientHeight||c.height,sx=cw/proc.w,sy=ch/proc.h,x=proc.bx;if(proc.found&&$('sr-auto').checked){b.classList.remove('tk-hide');b.style.left=x[0]*sx+'px';b.style.top=x[1]*sy+'px';b.style.width=(x[2]-x[0]+1)*sx+'px';b.style.height=(x[3]-x[1]+1)*sy+'px'}else b.classList.add('tk-hide');if(area){a.classList.remove('tk-hide');a.style.left=area.x*cw+'px';a.style.top=area.y*ch+'px';a.style.width=area.w*cw+'px';a.style.height=area.h*ch+'px'}else a.classList.add('tk-hide')}
+/* high quality downscale */
+function drawHQ(srcC,sx,sy,sw,sh,dc,dx,dy,dw,dh,filter){var cur=srcC,cx=sx,cy=sy,cw=sw,ch=sh;while(cw>dw*2.2&&ch>dh*2.2){var t=document.createElement('canvas');t.width=Math.max(1,Math.round(cw/2));t.height=Math.max(1,Math.round(ch/2));var tx=t.getContext('2d');tx.imageSmoothingQuality='high';tx.drawImage(cur,cx,cy,cw,ch,0,0,t.width,t.height);cur=t;cx=0;cy=0;cw=t.width;ch=t.height}var x=dc.getContext('2d');x.imageSmoothingEnabled=true;x.imageSmoothingQuality='high';if(filter)x.filter=filter;x.drawImage(cur,cx,cy,cw,ch,dx,dy,dw,dh);x.filter='none'}
+function render(){var W=Math.round(num('sr-w',0)),H=Math.round(num('sr-h',0));if(!(W>=20&&H>=20&&W<=4000&&H<=4000))return null;var c=document.createElement('canvas');c.width=W;c.height=H;var x=c.getContext('2d');x.fillStyle='#fff';x.fillRect(0,0,W,H);var mp=num('sr-mar',0)/100,m=Math.round(Math.min(W,H)*mp);
+if(mode==='sig'){var b=proc.bx,bw=b[2]-b[0]+1,bh=b[3]-b[1]+1,aw=W-2*m,ah=H-2*m,s=Math.min(aw/bw,ah/bh),dw=bw*s,dh=bh*s;drawHQ(proc.c,b[0],b[1],bw,bh,c,(W-dw)/2,(H-dh)/2,dw,dh)}
+else{var ww=work.width,wh=work.height,ar=(W-2*m)/(H-2*m),bw2,bh2;if(ww/wh>ar){bh2=wh;bw2=wh*ar}else{bw2=ww;bh2=ww/ar}var cw=bw2/fr.z,ch=bh2/fr.z;var cx=Math.min(ww-cw/2,Math.max(cw/2,fr.cx*ww)),cy=Math.min(wh-ch/2,Math.max(ch/2,fr.cy*wh));fr.cx=cx/ww;fr.cy=cy/wh;fr.cw=cw;fr.ch=ch;var f='brightness('+num('sr-bri',100)+'%) contrast('+num('sr-con',100)+'%)';drawHQ(work,cx-cw/2,cy-ch/2,cw,ch,c,m,m,W-2*m,H-2*m,f)}
+return c}
+/* ---------- JPEG encoding within KB range ---------- */
+function toBlob(c,q){return new Promise(function(r){c.toBlob(function(b){r(b)},'image/jpeg',q)})}
+function setDpi(u8,dpi){if(u8[2]===0xFF&&u8[3]===0xE0&&u8[6]===0x4A&&u8[7]===0x46&&u8[8]===0x49&&u8[9]===0x46){u8[13]=1;u8[14]=dpi>>8;u8[15]=dpi&255;u8[16]=dpi>>8;u8[17]=dpi&255;return u8}var app=new Uint8Array([0xFF,0xE0,0,16,0x4A,0x46,0x49,0x46,0,1,1,1,dpi>>8,dpi&255,dpi>>8,dpi&255,0,0]),o=new Uint8Array(u8.length+18);o.set(u8.subarray(0,2),0);o.set(app,2);o.set(u8.subarray(2),20);return o}
+function pad(u8,extra){if(extra<=0)return u8;var pos=2;if(u8[2]===0xFF&&u8[3]===0xE0)pos=4+((u8[4]<<8)|u8[5]);var segs=[],left=Math.max(4,extra),tot=u8.length;while(left>0){var T=Math.min(65537,left);if(left-T>0&&left-T<4)T=left-4;if(T<4)T=4;var s=new Uint8Array(T),L=T-2;s[0]=0xFF;s[1]=0xFE;s[2]=L>>8;s[3]=L&255;for(var i=4;i<T;i++)s[i]=32;segs.push(s);left-=T;tot+=T}var o=new Uint8Array(tot);o.set(u8.subarray(0,pos),0);var p=pos;segs.forEach(function(s){o.set(s,p);p+=s.length});o.set(u8.subarray(pos),p);return o}
+function encode(c,minKB,maxKB,dpi){var lo=Math.ceil(minKB*1024),hiB=Math.floor(maxKB*1000);if(lo>hiB){lo=Math.ceil(minKB*1000);hiB=Math.floor(maxKB*1024)}
+var best=null,bq=0;return toBlob(c,1).then(function(b){if(b.size+18<=hiB){best=b;bq=1;return}var a=0.02,z=1,it=0;function step(){if(it++>13)return Promise.resolve();var m=(a+z)/2;return toBlob(c,m).then(function(bb){if(bb.size+18<=hiB){best=bb;bq=m;a=m}else z=m;return step()})}return toBlob(c,a).then(function(bb){if(bb.size+18>hiB)return;best=bb;bq=a;return step()})}).then(function(){if(!best)return{err:'Even at the lowest JPEG quality the file is larger than '+maxKB+' KB at this pixel size. Reduce the width/height or raise the maximum.'};return best.arrayBuffer().then(function(ab){var u=setDpi(new Uint8Array(ab),Math.round(dpi)),padded=0;if(u.length<lo){var target=Math.min(hiB,lo+Math.min(512,Math.floor((hiB-lo)/4)));padded=target-u.length;u=pad(u,padded)}return{u:u,q:bq,padded:padded,lo:lo,hi:hiB}})})}
+/* ---------- run pipeline ---------- */
+function run(){$('sr-done').classList.add('tk-hide');clearTimeout(timer);timer=setTimeout(go,60)}
+function go(){if(!src)return;if(busy){pend=1;return}busy=1;pend=0;req();var t0=performance.now();try{if(mode==='sig')procSig();else{proc=null;showBoxes()}}catch(e){console.error(e)}var c=render();if(!c){busy=0;info('<span class="tk-err">Enter a width and height between 20 and 4000 pixels.</span>');return}var mn=Math.max(0,num('sr-min',0)),mx=num('sr-max',0),dpi=Math.min(1200,Math.max(72,num('sr-dpi',200)));if(!(mx>0)||mn>mx){busy=0;info('<span class="tk-err">Check the KB range: the maximum must be larger than the minimum.</span>');return}
+encode(c,mn,mx,dpi).then(function(r){busy=0;if(r.err){outBlob=null;info('<span class="tk-err">'+r.err+'</span>');$('sr-dl').disabled=true}else{$('sr-dl').disabled=false;outBlob=new Blob([r.u],{type:'image/jpeg'});outInfo=r;var u=URL.createObjectURL(outBlob);var o1=$('sr-out1'),o2=$('sr-out2');[o1,o2].forEach(function(o){if(o._u)URL.revokeObjectURL(o._u)});o1._u=u;o1.src=u;o2.src=u;o1.style.width=c.width+'px';var maxw=Math.min(560,(o2.parentNode.parentNode.clientWidth||320)-10),sc=Math.max(1,Math.min(4,maxw/c.width,360/c.height));o2.style.width=Math.round(c.width*sc)+'px';o2.parentNode.style.display=sc>1.05?'':'none';var B=r.u.length;
+info('<div class="tk-stat" style="grid-template-columns:repeat(auto-fit,minmax(110px,1fr))"><div><b>'+c.width+' x '+c.height+'</b><span>pixels</span></div><div><b>'+(B/1024).toFixed(1)+' KB</b><span>'+B.toLocaleString('en-IN')+' bytes</span></div><div><b>'+(mn>0?mn+'–':'≤ ')+mx+' KB</b><span>required</span></div></div><div style="margin-top:8px" class="tk-ok">Within the limit: '+r.lo.toLocaleString('en-IN')+' – '+r.hi.toLocaleString('en-IN')+' bytes</div><div class="tk-muted" style="margin-top:4px">JPEG quality '+Math.round(r.q*100)+'% · '+Math.round(dpi)+' DPI · '+(c.width/dpi*2.54).toFixed(2)+' x '+(c.height/dpi*2.54).toFixed(2)+' cm'+(r.padded?' · '+r.padded+' bytes of blank JPEG comment added to reach the minimum (the picture is not changed)':'')+(mode==='sig'&&proc&&!proc.found&&$('sr-clean').checked?'<br><span class="tk-err">No ink found – raise Ink detection or choose a clearer photo.</span>':'')+' · '+Math.round(performance.now()-t0)+' ms</div>')}if(pend)go()}).catch(function(e){busy=0;console.error(e);info('<span class="tk-err">Something went wrong while saving the JPG: '+TK.esc(e.message||e)+'</span>')})}
+/* ---------- history ---------- */
+var FIELDS=['sr-w','sr-h','sr-min','sr-max','sr-dpi','sr-sens','sr-speck','sr-ink','sr-thick','sr-mar','sr-zoom','sr-bri','sr-con','sr-pre'],CHK=['sr-clean','sr-auto','sr-edge'];
+function snap(){var s={rot:rot,area:area&&Object.assign({},area),fr:Object.assign({},fr)};FIELDS.forEach(function(i){s[i]=$(i).value});CHK.forEach(function(i){s[i]=$(i).checked});return JSON.stringify(s)}
+function push(){if(restoring)return;var s=snap();if(hist[hi]===s)return;hist=hist.slice(0,hi+1);hist.push(s);if(hist.length>80)hist.shift();hi=hist.length-1;ub()}
+function ub(){$('sr-undo').disabled=hi<=0;$('sr-redo').disabled=hi>=hist.length-1}
+function restore(s){restoring=true;var o=JSON.parse(s);FIELDS.forEach(function(i){$(i).value=o[i]});CHK.forEach(function(i){$(i).checked=o[i]});area=o.area;fr=o.fr;var r0=rot;rot=o.rot;labels();note();if(r0!==rot)rebuild();else run();restoring=false;ub()}
+function undo(){if(hi>0){hi--;restore(hist[hi])}}function redo(){if(hi<hist.length-1){hi++;restore(hist[hi])}}
+function labels(){$('sr-sensv').textContent=$('sr-sens').value;$('sr-speckv').textContent=$('sr-speck').value==='0'?'off':$('sr-speck').value;$('sr-marv').textContent=$('sr-mar').value+'%';$('sr-zoomv').textContent=($('sr-zoom').value/100).toFixed(2)+'x';$('sr-briv').textContent=$('sr-bri').value+'%';$('sr-conv').textContent=$('sr-con').value+'%'}
+/* ---------- events ---------- */
+fillPre();try{var sv=JSON.parse(localStorage.getItem(KEY)||'null');if(sv){if(S[sv.p])$('sr-pre').value=sv.p;$('sr-sens').value=sv.s||18;$('sr-speck').value=sv.k!=null?sv.k:3;$('sr-ink').value=sv.i||'dark';$('sr-thick').value=sv.t||'0';if(sv.m==='pho')mode='pho'}}catch(e){}
+labels();setMode(mode);
+$('sr-t-sig').onclick=function(){if(mode!=='sig'){setMode('sig');push()}};$('sr-t-pho').onclick=function(){if(mode!=='pho'){setMode('pho');push()}};
+$('sr-pre').addEventListener('change',function(){applyPre();save();run();push()});
+FIELDS.concat(CHK).forEach(function(i){if(i==='sr-pre')return;var el=$(i);el.addEventListener('input',function(){labels();if(i==='sr-zoom')fr.z=$('sr-zoom').value/100;req();run()});el.addEventListener('change',function(){save();push()})});
+TK.drop($('sr-drop'),function(fs){loadFile(fs[0])});$('sr-cam').addEventListener('change',function(){if(this.files[0])loadFile(this.files[0]);this.value=''});
+$('sr-drop').addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();$('sr-drop').querySelector('input').click()}});
+document.addEventListener('paste',function(e){var it=[].filter.call((e.clipboardData&&e.clipboardData.items)||[],function(i){return i.type.indexOf('image')===0});if(it.length&&root.offsetParent!==null){e.preventDefault();loadFile(it[0].getAsFile())}});
+root.addEventListener('dragover',function(e){if(e.dataTransfer&&[].indexOf.call(e.dataTransfer.types||[],'Files')>=0){e.preventDefault();root.classList.add('sr-over')}});root.addEventListener('dragleave',function(e){if(!root.contains(e.relatedTarget))root.classList.remove('sr-over')});root.addEventListener('drop',function(e){root.classList.remove('sr-over');if(e.defaultPrevented)return;if(e.dataTransfer.files.length){e.preventDefault();loadFile(e.dataTransfer.files[0])}});
+/* area selection on the source canvas */
+var drag=null;$('sr-src-wrap').addEventListener('pointerdown',function(e){if(mode!=='sig'||!src)return;var r=$('sr-srccv').getBoundingClientRect();drag={x:(e.clientX-r.left)/r.width,y:(e.clientY-r.top)/r.height,r:r,moved:false};this.setPointerCapture(e.pointerId)});
+$('sr-src-wrap').addEventListener('pointermove',function(e){if(!drag)return;var r=drag.r,x=Math.min(1,Math.max(0,(e.clientX-r.left)/r.width)),y=Math.min(1,Math.max(0,(e.clientY-r.top)/r.height));if(Math.abs(x-drag.x)+Math.abs(y-drag.y)<.02&&!drag.moved)return;drag.moved=true;area={x:Math.min(x,drag.x),y:Math.min(y,drag.y),w:Math.abs(x-drag.x),h:Math.abs(y-drag.y)};showBoxes()});
+$('sr-src-wrap').addEventListener('pointerup',function(){if(!drag)return;var mv=drag.moved;drag=null;if(mv){if(area.w<.02||area.h<.02)area=null;run();push()}});
+$('sr-src-wrap').addEventListener('dblclick',function(){area=null;run();push()});
+/* photo framing: drag + wheel on the result preview */
+var pd=null;$('sr-out2').addEventListener('pointerdown',function(e){if(mode!=='pho')return;e.preventDefault();pd={x:e.clientX,y:e.clientY,cx:fr.cx,cy:fr.cy,w:this.clientWidth,h:this.clientHeight};this.setPointerCapture(e.pointerId)});
+$('sr-out2').addEventListener('pointermove',function(e){if(!pd||!work)return;fr.cx=pd.cx-(e.clientX-pd.x)/pd.w*fr.cw/work.width;fr.cy=pd.cy-(e.clientY-pd.y)/pd.h*fr.ch/work.height;run()});
+$('sr-out2').addEventListener('pointerup',function(){if(pd){pd=null;push()}});
+$('sr-out2').addEventListener('wheel',function(e){if(mode!=='pho')return;e.preventDefault();var z=Math.min(400,Math.max(100,+$('sr-zoom').value-Math.sign(e.deltaY)*8));$('sr-zoom').value=z;fr.z=z/100;labels();run();clearTimeout(this._t);this._t=setTimeout(push,400)},{passive:false});
+$('sr-out2').style.touchAction='none';
+$('sr-rot').onclick=function(){if(!src)return;rot=(rot+90)%360;area=null;rebuild();push()};
+$('sr-undo').onclick=undo;$('sr-redo').onclick=redo;
+function dl(){if(!outBlob)return;var k=$('sr-pre').value,nm=(k==='custom'?lastName:k)+'-'+(mode==='sig'?'signature':'photo')+'-'+$('sr-w').value+'x'+$('sr-h').value+'-'+Math.round(outBlob.size/1024)+'kb.jpg';TK.dl(outBlob,nm);var d=$('sr-done');d.classList.remove('tk-hide');d.innerHTML='<span class="tk-ok">Saved '+TK.esc(nm)+'</span><div class="tk-muted">'+outBlob.size.toLocaleString('en-IN')+' bytes ('+(outBlob.size/1024).toFixed(1)+' KB) · '+$('sr-w').value+' x '+$('sr-h').value+' px. Need the '+(mode==='sig'?'photo':'signature')+' too? Switch the tab above – the same preset is kept.</div><div class="tk-acts" style="margin-top:8px"><button class="tk-btn tk-ghost sr-sm" id="sr-again">Download again</button></div>';$('sr-again').onclick=dl}
+$('sr-dl').onclick=dl;$('sr-new').onclick=function(){$('sr-drop').querySelector('input').click()};
+$('sr-reset').onclick=function(){src=null;proc=null;outBlob=null;area=null;rot=0;$('sr-app').classList.add('tk-hide');$('sr-done').classList.add('tk-hide');applyPre();$('sr-drop').focus()};
+document.addEventListener('keydown',function(e){if(!src||$('sr-app').classList.contains('tk-hide'))return;var t=e.target,typing=t&&(/INPUT|TEXTAREA|SELECT/.test(t.tagName));if((e.ctrlKey||e.metaKey)&&!typing&&(e.key==='z'||e.key==='Z')){e.preventDefault();if(e.shiftKey)redo();else undo();return}if((e.ctrlKey||e.metaKey)&&(e.key==='y')){e.preventDefault();redo();return}if(typing)return;if(e.key==='Enter'&&root.contains(t)&&t.tagName!=='BUTTON'){e.preventDefault();dl()}else if((e.key==='r'||e.key==='R')&&!e.ctrlKey&&!e.metaKey&&root.contains(t)){$('sr-rot').click()}else if(e.key==='Escape'&&area){area=null;run();push()}});
+window.addEventListener('resize',function(){showBoxes()});
+})();
+</script>

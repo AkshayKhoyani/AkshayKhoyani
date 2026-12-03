@@ -1,0 +1,35 @@
+{
+ "slug": "scan-to-pdf",
+ "title": "Scan to PDF",
+ "category": "pdf-tools",
+ "icon": "ScanLine",
+ "short_desc": "Scan documents with your phone camera and save them as a PDF. Reorder, rotate and crop pages, clean them up in document mode and download.",
+ "intro": "Use your phone or tablet as a document scanner. Take photos of each page with the camera, or add existing pictures, then reorder, rotate, crop or remove pages. Document mode turns photos grayscale, whitens the paper and darkens the text so scans look clean and readable. When you are ready, build a PDF with pages fitted to A4 or Letter, or sized to the original photos, and download it. Everything happens in your browser with pdf-lib, so your documents and photos are never uploaded anywhere.",
+ "how": [
+  "Tap Take photo to use the camera, or drop or choose existing images.",
+  "Reorder pages with Up and Down, and rotate, crop or remove any page.",
+  "Keep Document mode on for a clean black-and-white look, and pick page size, margin and quality.",
+  "Tap Create PDF and the scanned document downloads to your device."
+ ],
+ "faq": [
+  [
+   "Does this work on my phone?",
+   "Yes. On Android and iPhone the Take photo button opens the rear camera directly, and you can add as many pages as you need one photo at a time. On a computer it opens a normal file picker, and you can also drop several images at once."
+  ],
+  [
+   "What does Document mode do?",
+   "It converts each page to grayscale and stretches the contrast so the paper becomes white and the text dark, which removes shadows and colour casts from phone photos. Turn it off to keep the original colours, for example for photos, stamps or coloured forms."
+  ],
+  [
+   "Can I crop out the table or background around the page?",
+   "Yes. Tap Crop under a page and move the Top, Right, Bottom and Left sliders to trim up to 40 percent from each edge. The thumbnail updates live. Automatic edge detection and perspective correction are not included, so hold the camera straight above the page."
+  ],
+  [
+   "Are my scans uploaded anywhere?",
+   "No. Photos are processed on a canvas in your browser and the PDF is assembled with pdf-lib on your device. Nothing is sent to a server, so it is safe for IDs, contracts, receipts and other private documents. Close the tab to clear everything."
+  ]
+ ],
+ "seo_title": "Scan to PDF - Free Online Document Scanner",
+ "meta_description": "Scan to PDF with your phone camera. Reorder, rotate and crop pages, clean them up with document mode and download a PDF. Free, private, nothing is uploaded.",
+ "focus_keyword": "scan to pdf"
+}

@@ -1,0 +1,35 @@
+{
+ "slug": "organize-pdf",
+ "title": "Organize PDF",
+ "category": "pdf-tools",
+ "icon": "LayoutGrid",
+ "short_desc": "Reorder, rotate, delete and duplicate PDF pages with drag and drop, insert blank pages, add pages from another PDF and save a new file.",
+ "intro": "Rearrange the pages of a PDF visually. Every page appears as a thumbnail you can drag into a new position with a mouse or, on phones and tablets, by its grip handle. Rotate single pages or all of them, delete pages you do not need, duplicate pages, insert blank pages and append pages from a second PDF. When you are happy, the new document is built with pdf-lib, keeping the original page content intact. Everything happens in your browser and your files are not uploaded anywhere.",
+ "how": [
+  "Drop your PDF into the box or click to choose it.",
+  "Drag thumbnails to reorder them, or use the buttons under each page to rotate, duplicate or delete it.",
+  "Optionally insert blank pages or add pages from another PDF.",
+  "Click Save organized PDF to download the new file."
+ ],
+ "faq": [
+  [
+   "Does reorganizing reduce the quality of my pages?",
+   "No. Pages are copied into the new PDF as they are, with their original text, images and fonts. Only the order and rotation change, so text stays selectable and searchable and nothing is re-compressed or turned into images."
+  ],
+  [
+   "How do I move pages on a phone?",
+   "Press and drag the small grip handle at the top right of a page thumbnail, then drop it where you want it. A blue marker shows where the page will land. Touching elsewhere on the thumbnail scrolls the page as normal."
+  ],
+  [
+   "Can I combine pages from two PDFs?",
+   "Yes. Click Add pages from another PDF to append all of its pages to the grid. You can then drag them anywhere, delete the ones you do not need and save everything as a single new PDF."
+  ],
+  [
+   "Are my PDFs uploaded?",
+   "No. Thumbnails are rendered with pdf.js and the new file is assembled with pdf-lib inside your browser. Your documents never leave your device, so the tool is suitable for confidential files. Password-protected PDFs must be unlocked first."
+  ]
+ ],
+ "seo_title": "Organize PDF Pages Online - Reorder, Rotate, Delete",
+ "meta_description": "Organize PDF pages online for free. Drag to reorder, rotate, delete, duplicate or insert blank pages and add another PDF. Runs in your browser, no upload.",
+ "focus_keyword": "organize pdf"
+}

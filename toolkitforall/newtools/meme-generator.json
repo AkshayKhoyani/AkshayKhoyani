@@ -1,0 +1,35 @@
+{
+ "slug": "meme-generator",
+ "title": "Meme Generator",
+ "category": "image-tools",
+ "icon": "Laugh",
+ "short_desc": "Make a meme from your own image or a plain background. Add top, bottom and draggable text in classic outlined style, then download or copy it.",
+ "intro": "Make a meme in seconds with the classic look: bold white letters with a thick black outline. Upload your own picture or start from a plain colour or gradient background, then type top and bottom text and add as many extra text boxes as you need. Drag any caption into place on the image, change its size, colour and alignment, switch uppercase on or off, and pick the outline colour and thickness. Download the finished meme as PNG or JPG, or copy it straight to the clipboard. It all runs in your browser, so your images are never uploaded.",
+ "how": [
+  "Upload an image, or click one of the plain colour or gradient backgrounds and choose its size.",
+  "Type your top and bottom text, and click Add text box for more captions.",
+  "Drag text on the image to move it, and adjust size, colour, alignment, outline and uppercase.",
+  "Download the meme as PNG or JPG, or click Copy image to paste it into a chat."
+ ],
+ "faq": [
+  [
+   "Which font does the meme generator use?",
+   "By default it uses Anton, a free bold condensed font loaded from a public font CDN, which gives the classic meme look. You can also switch to Impact if it is installed on your device, Arial Black, Arial or Comic Sans."
+  ],
+  [
+   "Does the tool include popular meme templates?",
+   "No. To avoid copyright problems it does not ship any existing meme pictures. Upload an image you have the right to use, or start from one of the built-in plain colour and gradient backgrounds in square, landscape or portrait size."
+  ],
+  [
+   "Are my images uploaded to a server?",
+   "No. Your picture is drawn on a canvas inside your browser and the meme is created on your device. Nothing is uploaded or stored, and the downloaded file is made at your image's full resolution, up to 4000 pixels on the longest side."
+  ],
+  [
+   "Why does Copy image not work in my browser?",
+   "Copying images needs the browser's async clipboard API with image support. Recent Chrome, Edge and Safari support it, but some browsers or private modes block it. If copying fails you will see a message, and you can use Download instead."
+  ]
+ ],
+ "seo_title": "Meme Generator – Free Online Meme Maker with Text",
+ "meta_description": "Free meme generator: add top, bottom and draggable outlined text to your image or a plain background, then download PNG or JPG or copy it. No upload needed.",
+ "focus_keyword": "meme generator"
+}

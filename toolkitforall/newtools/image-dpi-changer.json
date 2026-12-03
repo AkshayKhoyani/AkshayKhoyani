@@ -1,0 +1,48 @@
+{
+ "slug": "image-dpi-changer",
+ "title": "Image DPI Changer",
+ "category": "image-tools",
+ "icon": "Printer",
+ "short_desc": "Image DPI changer: read the current DPI, set 72, 96, 150, 200, 300, 600 or custom DPI in JPG and PNG without re-encoding, or resize to an exact print size.",
+ "intro": "This image DPI changer shows the DPI stored in your JPG or PNG – from JFIF, EXIF, Photoshop or PNG pHYs data – and sets a new value such as 200, 300 or 600 DPI. Only the resolution numbers inside the file are rewritten, so the image is not re-saved and every pixel stays byte-identical; the tool verifies this for each file. Need a photo to print at an exact size? Switch to Resize to print size, enter centimetres or inches and the DPI, and it calculates and resamples the pixels for you. Batch and ZIP download included, and it runs entirely in your browser with no upload.",
+ "how": [
+  "Drop, choose or paste (Ctrl+V) one or more JPG or PNG images – the current DPI and print size of each is shown.",
+  "Click a DPI preset (72, 96, 150, 200, 300, 600) or type a custom DPI – the new DPI is written instantly.",
+  "For a fixed paper size, switch to Resize to print size, choose a size such as 3.5 × 4.5 cm or A4 (or type width, height and unit) and how to handle a different shape.",
+  "Download each file or all as a ZIP. The file name shows the new DPI, for example photo-300dpi.jpg."
+ ],
+ "faq": [
+  [
+   "How do I change the DPI of an image to 300 without changing its size?",
+   "Keep the mode on Change DPI only and click 300. The tool rewrites just the DPI fields in the file header, so the width and height in pixels, the quality and the image data stay exactly the same. Only the printed size changes."
+  ],
+  [
+   "Does using an image DPI changer reduce image quality?",
+   "Not in Change DPI only mode. JPG compressed data and PNG IDAT data are copied byte for byte, and the tool checks they are identical before offering the download. Quality only changes in Resize to print size, where the pixels are resampled."
+  ],
+  [
+   "How can I check the current DPI of a photo?",
+   "Drop the image in. The tool reads the JFIF header, EXIF resolution, Photoshop resolution block or PNG pHYs chunk and shows each value it finds, plus the print size. If none is stored, it says not set – most apps then assume 72 or 96 DPI."
+  ],
+  [
+   "Photo ki DPI kaise change kare (200 ya 300 DPI)?",
+   "Photo ko yahan drop karein, 200 ya 300 DPI button dabayein aur Download karein. Pixels aur quality wahi rehte hain, sirf file ke andar ka DPI badalta hai. Agar form ko fixed size bhi chahiye, Resize to print size mode use karein."
+  ],
+  [
+   "How many pixels do I need for a 3.5 × 4.5 cm photo at 300 DPI?",
+   "Pixels equal inches times DPI, and one inch is 2.54 cm. So 3.5 cm is 413 px and 4.5 cm is 531 px at 300 DPI. Resize to print size does this calculation and crops to fill; always check the size your own form asks for."
+  ]
+ ],
+ "seo_title": "Image DPI Changer – Set 300 DPI Without Quality Loss",
+ "meta_description": "Image DPI changer online free: check current DPI and set 72, 200, 300 or 600 DPI in JPG and PNG without re-encoding, or resize to print size. No upload.",
+ "focus_keyword": "image dpi changer",
+ "secondary": [
+  "change dpi of image to 300",
+  "change dpi of image to 200",
+  "change dpi of image without changing size",
+  "image dpi checker",
+  "convert image to 300 dpi",
+  "photo ki dpi kaise change kare"
+ ],
+ "alt": "Image DPI changer showing a JPG changed from 72 DPI to 300 DPI with image data verified identical"
+}

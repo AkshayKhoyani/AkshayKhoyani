@@ -1,0 +1,35 @@
+{
+ "slug": "html-to-image",
+ "title": "HTML to Image",
+ "category": "image-tools",
+ "icon": "Code",
+ "short_desc": "Turn HTML and CSS into a PNG, JPG or WebP image. Live preview, custom width, 1x to 3x scale and transparent backgrounds, all in your browser.",
+ "intro": "Turn any HTML and CSS snippet into an image. Paste your markup and styles into the two editors and see a live preview that updates as you type. Set the width in pixels, leave the height on auto or fix it, choose 1x, 2x or 3x scale for sharp results on high-density screens, and export as PNG, JPG or WebP with a solid or transparent background. A ready-made social card sample helps you get started with open graph images, banners and badges. Rendering uses html2canvas inside your browser, so your code is never uploaded.",
+ "how": [
+  "Paste your HTML and CSS into the editors, or start from the sample social card.",
+  "Set the width, optional height and scale, and pick PNG, JPG or WebP.",
+  "Tick Transparent background or choose a background colour, and check the live preview.",
+  "Click Render image, review the result, then download it or copy it to the clipboard."
+ ],
+ "faq": [
+  [
+   "How accurate is the rendering?",
+   "The image is drawn with html2canvas, which recreates the page from your CSS rather than taking a real screenshot. Common layout, flexbox, gradients, borders, shadows and text render well, but some newer CSS features, filters and complex effects may look different or be skipped."
+  ],
+  [
+   "Can I make a transparent PNG?",
+   "Yes. Tick Transparent background and choose PNG or WebP. Anything your HTML does not paint stays transparent. JPG does not support transparency, so in that case the chosen background colour is used instead."
+  ],
+  [
+   "Why are some external images or fonts missing?",
+   "For security, the browser only lets the renderer read images from other sites that send CORS headers. Images without them are left out. Inline SVG, data URLs and fonts installed on your device work reliably. Scripts in your HTML do not run."
+  ],
+  [
+   "What size will the image be?",
+   "The output equals the width you set multiplied by the scale. The height is measured from your content unless you enter a fixed height. For example, the 1200 by 630 sample at 2x produces a 2400 by 1260 pixel image."
+  ]
+ ],
+ "seo_title": "HTML to Image Converter – HTML/CSS to PNG, JPG, WebP",
+ "meta_description": "Free HTML to image converter: render HTML and CSS to PNG, JPG or WebP at 1x to 3x with custom width and transparent background. Runs fully in your browser.",
+ "focus_keyword": "html to image"
+}

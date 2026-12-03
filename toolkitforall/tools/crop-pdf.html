@@ -1,0 +1,318 @@
+<style>
+#cr-root{position:relative}
+#cr-root :focus-visible{outline:2px solid var(--a);outline-offset:2px}
+#cr-root .cr-sm{padding:7px 12px;font-size:14px;border-radius:9px}
+#cr-root .cr-sm.cr-on{border-color:var(--a);background:rgba(var(--a2),.13)}
+#cr-root .cr-ic{width:16px;height:16px;flex:none}
+.cr-bar{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;justify-content:space-between}
+.cr-grp{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+#cr-root .cr-pgin{width:64px;padding:7px 8px;text-align:center}
+.cr-file{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;justify-content:space-between;border:1px solid var(--ln);border-radius:12px;padding:10px 12px}
+.cr-file b{overflow-wrap:anywhere}
+#cr-main{display:grid;gap:14px;grid-template-columns:minmax(0,1fr)}
+#cr-rail{display:flex;gap:8px;overflow-x:auto;overflow-y:hidden;padding:4px 2px 8px;overscroll-behavior:contain}
+.cr-th{flex:0 0 58px;background:none;border:2px solid transparent;border-radius:9px;padding:3px;cursor:pointer;color:inherit;font:inherit;text-align:center;transition:border-color .15s,background .15s}
+.cr-th:hover{background:rgba(128,128,128,.12)}
+.cr-th.cr-cur{border-color:var(--a);background:rgba(var(--a2),.1)}
+.cr-tc{position:relative;display:block;width:100%;aspect-ratio:1/1.414;background:#fff;box-shadow:0 1px 4px rgba(0,0,0,.28);border-radius:2px;overflow:hidden}
+.cr-tc canvas{position:absolute;left:0;top:0;width:100%;height:100%;animation:crf .25s ease}
+.cr-tbox{position:absolute;border:1.5px dashed #16a34a;background:rgba(22,163,74,.14);display:none}
+.cr-badge{position:absolute;right:2px;top:2px;background:#16a34a;color:#fff;font:700 9px/1 system-ui,sans-serif;padding:3px 4px;border-radius:4px;display:none;letter-spacing:.02em}
+.cr-has .cr-tbox,.cr-has .cr-badge{display:block}
+.cr-tn{display:block;font-size:11px;opacity:.75;margin-top:3px;line-height:1.2}
+#cr-stagew{position:relative;display:flex;overflow:auto;height:clamp(340px,70vh,1000px);border:1px solid var(--ln);border-radius:12px;background:rgba(128,128,128,.13);padding:12px;overscroll-behavior:contain}
+#cr-stage{position:relative;margin:auto;flex:none;touch-action:none;user-select:none;-webkit-user-select:none;cursor:crosshair;line-height:0;background:#fff;box-shadow:0 2px 14px rgba(0,0,0,.28)}
+#cr-stage:focus-visible{outline:3px solid var(--a);outline-offset:3px}
+#cr-cv{display:block;width:100%;height:100%;background:#fff}
+#cr-sel{position:absolute;border:2px solid #3b82f6;box-shadow:0 0 0 99999px rgba(2,6,23,.55);cursor:move;box-sizing:border-box}
+#cr-dim{position:absolute;left:0;top:-26px;background:#2563eb;color:#fff;font:600 12px/1 system-ui,sans-serif;padding:5px 7px;border-radius:6px;white-space:nowrap;pointer-events:none}
+.cr-h{position:absolute;width:14px;height:14px;margin:-7px 0 0 -7px;background:#fff;border:2px solid #2563eb;border-radius:3px;box-sizing:border-box}
+@media(pointer:coarse){.cr-h{width:24px;height:24px;margin:-12px 0 0 -12px}}
+#cr-saved{position:absolute;border:2px dashed #16a34a;background:rgba(22,163,74,.07);pointer-events:none;box-sizing:border-box}
+#cr-saved span{position:absolute;left:0;top:0;background:#16a34a;color:#fff;font:600 11px/1 system-ui,sans-serif;padding:4px 6px;border-radius:0 0 6px 0;white-space:nowrap}
+#cr-panel{display:grid;gap:12px;align-content:start}
+.cr-sec{border:1px solid var(--ln);border-radius:12px;padding:12px;display:grid;gap:10px}
+.cr-sec>.tk-l{margin:0}
+.cr-2{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.cr-2 input{padding:8px 10px!important}
+#cr-root .cr-acts{display:flex;flex-wrap:wrap;gap:8px}
+#cr-root .cr-acts .tk-btn{flex:1 1 auto}
+.cr-kbd{font-size:12.5px;opacity:.68;line-height:1.5}
+.cr-kbd kbd{font:600 11px ui-monospace,Menlo,Consolas,monospace;border:1px solid var(--ln);border-bottom-width:2px;border-radius:4px;padding:0 4px}
+#cr-root.cr-dz::after{content:'Drop the PDF to open it';position:absolute;inset:0;border:2px dashed var(--a);border-radius:16px;background:rgba(var(--a2),.14);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:18px;z-index:9;pointer-events:none}
+#cr-done{animation:crf .25s ease;border-color:rgba(22,163,74,.5)}
+@keyframes crf{from{opacity:0;transform:translateY(3px)}}
+@media(max-width:600px){#cr-root .cr-sm{padding:6px 9px;font-size:13px}#cr-root .cr-pgin{width:54px;padding:6px}.cr-bar{gap:8px}#cr-stagew{height:clamp(300px,62vh,700px);padding:8px}#cr-root .cr-hide-s{display:none}}
+@media(min-width:900px){
+#cr-main{grid-template-columns:100px minmax(0,1fr) 272px;align-items:start}
+#cr-rail{flex-direction:column;overflow-x:hidden;overflow-y:auto;height:clamp(340px,70vh,1000px);padding:2px 4px 2px 0;gap:6px}
+.cr-th{flex:none;width:100%;padding:4px 8px}
+}
+</style>
+<div class="tk-card tk-grid" id="cr-root">
+<div class="tk-drop" id="cr-drop" tabindex="0" role="button" aria-label="Choose a PDF file to crop"><input type="file" accept="application/pdf,.pdf"><b>Drop a PDF here or click to choose</b><div class="tk-muted">Your PDF opens right here on screen · drag to select the area you want, just like taking a screenshot · nothing is uploaded</div></div>
+<div id="cr-app" class="tk-grid tk-hide">
+<div class="cr-file"><div style="min-width:0"><b id="cr-fname"></b> <span class="tk-muted" id="cr-finfo"></span></div><div class="cr-grp"><button class="tk-btn tk-ghost cr-sm" id="cr-another">Open another PDF</button><button class="tk-btn tk-ghost cr-sm" id="cr-reset">Start over</button></div></div>
+<div class="cr-bar">
+<div class="cr-grp"><button class="tk-btn tk-ghost cr-sm" id="cr-prev" aria-label="Previous page">‹<span class="cr-hide-s"> Prev</span></button><label for="cr-pgn" style="display:inline;margin:0;font-weight:600">Page</label><input type="number" id="cr-pgn" class="cr-pgin" min="1" value="1" aria-label="Page number"><span id="cr-pgt" style="font-weight:600"></span><button class="tk-btn tk-ghost cr-sm" id="cr-next" aria-label="Next page"><span class="cr-hide-s">Next </span>›</button></div>
+<div class="cr-grp" role="group" aria-label="Zoom"><button class="tk-btn tk-ghost cr-sm" id="cr-zfp" title="Fit the whole page">Fit<span class="cr-hide-s"> page</span></button><button class="tk-btn tk-ghost cr-sm" id="cr-zfw" title="Fit the page width">Fit width</button><button class="tk-btn tk-ghost cr-sm" id="cr-zout" aria-label="Zoom out" title="Zoom out (-)">−</button><button class="tk-btn tk-ghost cr-sm" id="cr-zpct" title="Actual size (100%)" aria-label="Zoom level, click for actual size" style="min-width:54px">100%</button><button class="tk-btn tk-ghost cr-sm" id="cr-zin" aria-label="Zoom in" title="Zoom in (+)">+</button></div>
+<div class="cr-grp"><button class="tk-btn tk-ghost cr-sm" id="cr-undo" aria-label="Undo" title="Undo (Ctrl+Z)" disabled><svg class="cr-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 14 4 9l5-5"/><path d="M4 9h10.5a5.5 5.5 0 0 1 0 11H11"/></svg>Undo</button><button class="tk-btn tk-ghost cr-sm" id="cr-redo" aria-label="Redo" title="Redo (Ctrl+Shift+Z)" disabled><svg class="cr-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 14 5-5-5-5"/><path d="M20 9H9.5a5.5 5.5 0 0 0 0 11H13"/></svg>Redo</button></div>
+</div>
+<div id="cr-main">
+<div id="cr-rail" role="list" aria-label="Pages"></div>
+<div style="min-width:0;display:grid;gap:8px">
+<div id="cr-stagew"><div id="cr-stage" tabindex="0" aria-label="Page view. Drag to select the area to keep. Arrow keys move the selection, Enter sets the crop, Escape clears it."><canvas id="cr-cv"></canvas><div id="cr-saved" class="tk-hide"><span>Saved crop</span></div><div id="cr-sel" class="tk-hide"><div id="cr-dim"></div></div></div></div>
+<div class="tk-muted" id="cr-hint" style="font-size:13.5px">Drag on the page to select an area. Drag inside the box to move it, or drag its corners and edges to resize. Ctrl + mouse wheel zooms.</div>
+</div>
+<div id="cr-panel">
+<div><label for="cr-mode">What do you want?</label><select id="cr-mode"><option value="pdf">Crop the PDF pages</option><option value="img">Save selection as image (screenshot)</option></select></div>
+<div class="cr-sec"><span class="tk-l">Selection</span>
+<div><label for="cr-ratio" style="font-weight:500">Shape</label><select id="cr-ratio"><option value="0">Free</option><option value="1">Square 1:1</option><option value="1.4142">A4 portrait</option><option value="0.7071">A4 landscape</option><option value="0.5625">16:9</option><option value="1.3333">3:4</option></select></div>
+<div class="cr-2"><div><label for="cr-x" style="font-weight:500">Left (mm)</label><input type="number" id="cr-x" step="0.5" min="0"></div><div><label for="cr-y" style="font-weight:500">Top (mm)</label><input type="number" id="cr-y" step="0.5" min="0"></div><div><label for="cr-w" style="font-weight:500">Width (mm)</label><input type="number" id="cr-w" step="0.5" min="1"></div><div><label for="cr-h" style="font-weight:500">Height (mm)</label><input type="number" id="cr-h" step="0.5" min="1"></div></div>
+<div class="cr-acts"><button class="tk-btn tk-ghost cr-sm" id="cr-auto" title="Select the area that has content (removes white margins)">Auto-trim margins</button><button class="tk-btn tk-ghost cr-sm" id="cr-allsel">Whole page</button><button class="tk-btn tk-ghost cr-sm" id="cr-clear">Clear</button></div>
+</div>
+<div id="cr-pdfacts" class="tk-grid" style="gap:12px">
+<div class="cr-sec"><span class="tk-l">Crop pages</span>
+<div><label for="cr-apply" style="font-weight:500">Apply crop to</label><select id="cr-apply"><option value="page">This page only</option><option value="all">All pages (same area)</option><option value="odd">Odd pages</option><option value="even">Even pages</option></select></div>
+<button class="tk-btn" id="cr-set"><span>Set crop for <span id="cr-setl">this page</span></span></button>
+<div class="cr-acts"><button class="tk-btn tk-ghost cr-sm" id="cr-copyall" title="Use this page's crop on every page">Copy this crop to all pages</button><button class="tk-btn tk-ghost cr-sm" id="cr-unset">Remove crop from this page</button></div>
+<button class="tk-btn tk-ghost cr-sm" id="cr-trimall" title="Find the content area of every page separately and crop each page to it">Auto-trim all pages</button>
+<div id="cr-tpw" class="tk-hide" style="display:grid;gap:6px"><div class="tk-bar"><i id="cr-tpb" style="width:0"></i></div><div class="tk-muted" id="cr-tpt" style="font-size:13px"></div></div>
+<div class="tk-out" id="cr-list" style="font-size:14px;padding:10px 12px;max-height:130px"></div>
+</div>
+<button class="tk-btn tk-full" id="cr-save">Download cropped PDF</button>
+<div id="cr-spw" class="tk-hide" style="display:grid;gap:6px"><div class="tk-bar"><i id="cr-spb" style="width:0"></i></div><div class="tk-muted" id="cr-spt" style="font-size:13px"></div></div>
+</div>
+<div id="cr-imgacts" class="tk-grid tk-hide" style="gap:12px">
+<div class="cr-2"><div><label for="cr-dpi">Quality</label><select id="cr-dpi"><option value="150">150 DPI</option><option value="300" selected>300 DPI</option><option value="600">600 DPI</option></select></div><div><label for="cr-fmt">Format</label><select id="cr-fmt"><option value="png">PNG</option><option value="jpg">JPG</option></select></div></div>
+<div class="cr-acts"><button class="tk-btn" id="cr-dl">Download image</button><button class="tk-btn tk-ghost" id="cr-copy">Copy image</button></div>
+<div id="cr-prevw" class="tk-hide"><span class="tk-l">Preview</span><img id="cr-previmg" alt="Selected area preview" style="max-width:100%;max-height:260px;border:1px solid var(--ln);border-radius:10px;background:#fff;display:block"></div>
+</div>
+<div id="cr-st" class="tk-muted" role="status" aria-live="polite"></div>
+<div class="cr-kbd"><kbd>Ctrl</kbd>+<kbd>Z</kbd> undo · <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>Z</kbd> redo · arrows move the box (<kbd>Shift</kbd> = 10 pt) · <kbd>Enter</kbd> set crop · <kbd>Esc</kbd> clear · <kbd>PgUp</kbd>/<kbd>PgDn</kbd> pages · <kbd>+</kbd>/<kbd>−</kbd> zoom</div>
+</div>
+</div>
+<div id="cr-done" class="tk-out tk-hide" role="status" style="display:grid;gap:12px">
+<b class="tk-ok" id="cr-dnt" style="font-size:1.05em"></b>
+<div class="tk-stat"><div><b id="cr-dn1"></b><span id="cr-dn1l"></span></div><div><b id="cr-dn2"></b><span>file size</span></div><div><b id="cr-dn3"></b><span>time taken</span></div></div>
+<div class="tk-mono" id="cr-dnn" style="overflow-wrap:anywhere"></div>
+<div class="tk-acts"><button class="tk-btn" id="cr-again">Download again</button><button class="tk-btn tk-ghost" id="cr-keep">Keep editing</button><button class="tk-btn tk-ghost" id="cr-reset2">Start over</button></div>
+</div>
+</div>
+<div id="cr-st0" role="alert" class="tk-hide"></div>
+</div>
+<script>
+(function(){
+var $=function(i){return document.getElementById(i)};
+var CDN='https://cdn.jsdelivr.net/npm/',PJ=CDN+'pdfjs-dist@3.11.174/build/pdf.min.js',PW=CDN+'pdfjs-dist@3.11.174/build/pdf.worker.min.js',PL=CDN+'pdf-lib@1.17.1/dist/pdf-lib.min.js';
+var MM=25.4/72,LS='tk-crop-pdf',ZMIN=0.15,ZMAX=6;
+var root=$('cr-root'),stagew=$('cr-stagew'),stage=$('cr-stage'),rail=$('cr-rail'),fin=$('cr-drop').querySelector('input');
+var pdf=null,bytes=null,name='document',fsize=0,N=0,cur=1,base=null,vp=null,scale=1,zoom='page',sel=null,crops={},task=null,rTok=0,undoS=[],redoS=[],lastOut=null,warm=null,thumbs=[],io=null,tq=[],tBusy=false,trimStop=false,trimming=false,saving=false,openTok=0;
+
+function st(t,c){var a=!$('cr-app').classList.contains('tk-hide'),e=$(a?'cr-st':'cr-st0');$(a?'cr-st0':'cr-st').classList.add('tk-hide');e.className=c||'tk-muted';e.textContent=t||'';e.classList.toggle('tk-hide',!t)}
+function secs(ms){return ms<1000?Math.round(ms)+' ms':(ms/1000).toFixed(1)+' s'}
+function tick(){return new Promise(function(r){setTimeout(r,0)})}
+function prog(k,f,t){$('cr-'+k+'w').classList.toggle('tk-hide',f==null);if(f!=null){$('cr-'+k+'b').style.width=Math.round(f*100)+'%';$('cr-'+k+'t').textContent=t||''}}
+
+/* ---------- remembered options ---------- */
+function prefs(){try{return JSON.parse(localStorage.getItem(LS)||'{}')||{}}catch(e){return{}}}
+function savePrefs(){try{localStorage.setItem(LS,JSON.stringify({mode:$('cr-mode').value,dpi:$('cr-dpi').value,fmt:$('cr-fmt').value,ratio:$('cr-ratio').value,apply:$('cr-apply').value}))}catch(e){}}
+(function(){var p=prefs();['mode','dpi','fmt','ratio','apply'].forEach(function(k){var s=$('cr-'+k);if(p[k]!=null&&[].some.call(s.options,function(o){return o.value===p[k]}))s.value=p[k]})})();
+
+/* ---------- library prefetch ---------- */
+var pjP=null,plP=null;
+function loadPJ(){if(!pjP)pjP=TK.load(PJ).then(function(){pdfjsLib.GlobalWorkerOptions.workerSrc=PW;if(!warm){try{warm=new pdfjsLib.PDFWorker()}catch(e){warm=null}}}).catch(function(e){pjP=null;throw e});return pjP}
+function loadPL(){if(!plP)plP=TK.load(PL).catch(function(e){plP=null;throw e});return plP}
+function prefetch(){loadPJ().then(function(){return loadPL()}).catch(function(){})}
+['mouseenter','focus','touchstart','dragenter'].forEach(function(ev){$('cr-drop').addEventListener(ev,prefetch,{passive:true})});
+root.addEventListener('dragenter',prefetch);
+
+/* ---------- open a file ---------- */
+function fail(e){var m=(e&&(e.name+' '+e.message))||String(e);
+ if(/Password/i.test(m))st('This PDF is password-protected. Unlock it first (for example with a PDF unlock tool), then open it here again.','tk-err');
+ else if(/Invalid|Missing PDF|corrupt|bad XRef|FormatError/i.test(m))st('This PDF seems to be damaged and could not be read. Try re-saving or re-exporting it, then open it again.','tk-err');
+ else if(/memory|allocation|Array buffer/i.test(m))st('This PDF is too large for your browser to open. Try a desktop browser with more memory, or split the PDF first.','tk-err');
+ else if(/load|script|network/i.test(m)&&!pdf)st('Could not load the PDF engine. Check your internet connection and try again.','tk-err');
+ else st('Could not open this PDF: '+(e&&e.message||e),'tk-err')}
+function openFile(f){
+ if(!f)return;
+ if(!/\.pdf$/i.test(f.name)&&f.type!=='application/pdf'){st('"'+f.name+'" is not a PDF. Please choose a file that ends in .pdf.','tk-err');return}
+ if(f.size>1.5e9){st('This file is '+TK.size(f.size)+' – too large to open in a browser tab. Split it into smaller PDFs first.','tk-err');return}
+ if(trimming)trimStop=true;
+ var tok=++openTok,t0=performance.now();st('Opening '+f.name+'…');
+ Promise.all([loadPJ(),f.arrayBuffer()]).then(function(r){if(tok!==openTok)return;var b=r[1],h=new Uint8Array(b,0,Math.min(1024,b.byteLength)),s='';for(var i=0;i<h.length;i++)s+=String.fromCharCode(h[i]);if(s.indexOf('%PDF')<0)throw{name:'InvalidPDFException',message:'not a PDF'};
+  var copy=b.slice(0),old=pdf;pdf=null;if(old)old.destroy();bytes=b;var o={data:new Uint8Array(copy)};if(warm)o.worker=warm;return pdfjsLib.getDocument(o).promise})
+ .then(function(d){if(!d||tok!==openTok)return;pdf=d;N=d.numPages;fsize=f.size;name=f.name.replace(/\.pdf$/i,'')||'document';cur=1;crops={};sel=null;undoS=[];redoS=[];lastOut=null;zoom='page';
+  $('cr-drop').classList.add('tk-hide');$('cr-done').classList.add('tk-hide');$('cr-app').classList.remove('tk-hide');
+  $('cr-fname').textContent=f.name;$('cr-finfo').textContent='· '+N+' page'+(N>1?'s':'')+' · '+TK.size(f.size);$('cr-pgn').max=N;$('cr-pgt').textContent='of '+N;
+  return pdf.getPage(1).then(function(pg){buildRail(pg.getViewport({scale:1}));mode();list();hist();return render()}).then(function(){var ms=performance.now()-t0;stage.dataset.ttfp=Math.round(ms);st(N+' page'+(N>1?'s':'')+' ready in '+secs(ms)+'. Drag on the page to select the area to keep.');queueVisible()})})
+ .catch(function(e){if(tok===openTok)fail(e)})}
+TK.drop($('cr-drop'),function(fs){openFile(fs[0])});
+$('cr-drop').addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();fin.click()}});
+$('cr-another').onclick=function(){fin.value='';fin.click()};
+var dzc=0;
+root.addEventListener('dragenter',function(e){if(e.dataTransfer&&[].indexOf.call(e.dataTransfer.types||[],'Files')>=0){dzc++;if(!$('cr-app').classList.contains('tk-hide'))root.classList.add('cr-dz')}});
+root.addEventListener('dragover',function(e){if(e.dataTransfer&&[].indexOf.call(e.dataTransfer.types||[],'Files')>=0)e.preventDefault()});
+root.addEventListener('dragleave',function(){if(--dzc<=0){dzc=0;root.classList.remove('cr-dz')}});
+root.addEventListener('drop',function(e){dzc=0;root.classList.remove('cr-dz');if($('cr-drop').contains(e.target))return;e.preventDefault();var fs=e.dataTransfer&&e.dataTransfer.files;if(fs&&fs.length)openFile(fs[0])});
+
+function startOver(){openTok++;trimStop=true;if(task)task.cancel();if(pdf)pdf.destroy();pdf=null;bytes=null;crops={};sel=null;undoS=[];redoS=[];lastOut=null;thumbs=[];tq=[];if(io)io.disconnect();rail.innerHTML='';fin.value='';
+ $('cr-app').classList.add('tk-hide');$('cr-done').classList.add('tk-hide');$('cr-drop').classList.remove('tk-hide');prog('tp',null);prog('sp',null);st('');$('cr-drop').focus()}
+$('cr-reset').onclick=startOver;$('cr-reset2').onclick=startOver;
+
+/* ---------- thumbnails ---------- */
+function buildRail(v){rail.innerHTML='';thumbs=[];tq=[];if(io)io.disconnect();var fr=document.createDocumentFragment(),ar=v.width+'/'+v.height;
+ for(var i=1;i<=N;i++){var b=document.createElement('button');b.type='button';b.className='cr-th';b.dataset.p=i;b.setAttribute('role','listitem');b.setAttribute('aria-label','Page '+i);b.innerHTML='<span class="cr-tc" style="aspect-ratio:'+ar+'"><i class="cr-tbox"></i><b class="cr-badge">CROP</b></span><span class="cr-tn">'+i+'</span>';thumbs[i]=b;fr.appendChild(b)}
+ rail.appendChild(fr);
+ io=new IntersectionObserver(function(es){es.forEach(function(e){var p=+e.target.dataset.p;if(e.isIntersecting){if(tq.indexOf(p)<0&&!thumbs[p].dataset.done)tq.push(p)}else{var k=tq.indexOf(p);if(k>=0)tq.splice(k,1)}});pump()},{root:rail,rootMargin:'250px'});
+ for(i=1;i<=N;i++)io.observe(thumbs[i]);hiCur()}
+var ready=false;function queueVisible(){ready=true;pump()}
+function pump(){if(!ready||tBusy||!tq.length||!pdf)return;var p=tq.shift(),doc=pdf;tBusy=true;
+ doc.getPage(p).then(function(pg){if(doc!==pdf)return;var v1=pg.getViewport({scale:1}),s=Math.min(1,160/v1.width),v=pg.getViewport({scale:s}),c=document.createElement('canvas');c.width=Math.ceil(v.width);c.height=Math.ceil(v.height);
+  return pg.render({canvasContext:c.getContext('2d'),viewport:v}).promise.then(function(){if(doc!==pdf)return;var t=thumbs[p],tc=t.firstChild;tc.style.aspectRatio=v1.width+'/'+v1.height;tc.insertBefore(c,tc.firstChild);t.dataset.done=1;io.unobserve(t);pg.cleanup()})})
+ .catch(function(){}).then(function(){tBusy=false;setTimeout(pump,0)})}
+function badge(p){var t=thumbs[p];if(!t)return;var f=crops[p];t.classList.toggle('cr-has',!!f);t.setAttribute('aria-label','Page '+p+(f?' (crop set)':''));if(f){var s=t.querySelector('.cr-tbox').style;s.left=f.x*100+'%';s.top=f.y*100+'%';s.width=f.w*100+'%';s.height=f.h*100+'%'}}
+function badges(){for(var i=1;i<=N;i++)badge(i)}
+function hiCur(){thumbs.forEach(function(t,i){if(!t)return;var on=i===cur;t.classList.toggle('cr-cur',on);if(on)t.setAttribute('aria-current','page');else t.removeAttribute('aria-current')});var t=thumbs[cur];if(!t)return;
+ if(rail.scrollHeight>rail.clientHeight+4&&getComputedStyle(rail).flexDirection==='column'){var y=t.offsetTop-rail.offsetTop;if(y<rail.scrollTop||y+t.offsetHeight>rail.scrollTop+rail.clientHeight)rail.scrollTop=y-rail.clientHeight/2+t.offsetHeight/2}
+ else{var x=t.offsetLeft-rail.offsetLeft;if(x<rail.scrollLeft||x+t.offsetWidth>rail.scrollLeft+rail.clientWidth)rail.scrollLeft=x-rail.clientWidth/2+t.offsetWidth/2}}
+rail.addEventListener('click',function(e){var t=e.target.closest('.cr-th');if(t)go(+t.dataset.p)});
+
+/* ---------- page view + zoom ---------- */
+function fitScale(m){var aw=Math.max(120,stagew.clientWidth-26),ah=Math.max(160,stagew.clientHeight-26);var s=m==='width'?aw/base.width:Math.min(aw/base.width,ah/base.height);return Math.max(ZMIN,Math.min(ZMAX,s))}
+function render(anchor){if(!pdf)return Promise.resolve();var my=++rTok,doc=pdf;
+ return doc.getPage(cur).then(function(page){if(my!==rTok||doc!==pdf)return;base=page.getViewport({scale:1});scale=typeof zoom==='number'?zoom:fitScale(zoom);vp=page.getViewport({scale:scale});
+  stage.style.width=vp.width+'px';stage.style.height=vp.height+'px';
+  if(anchor){var r=stage.getBoundingClientRect(),w=stagew.getBoundingClientRect();stagew.scrollLeft+=r.left+anchor.fx*r.width-anchor.cx;stagew.scrollTop+=r.top+anchor.fy*r.height-anchor.cy}
+  ui();draw();
+  var dpr=Math.min(2,window.devicePixelRatio||1);if(vp.width*vp.height*dpr*dpr>16e6)dpr=Math.sqrt(16e6/(vp.width*vp.height));
+  var nc=document.createElement('canvas');nc.width=Math.max(1,Math.floor(vp.width*dpr));nc.height=Math.max(1,Math.floor(vp.height*dpr));
+  if(task)task.cancel();var t=task=page.render({canvasContext:nc.getContext('2d'),viewport:page.getViewport({scale:scale*dpr})});
+  return t.promise.then(function(){if(my!==rTok)return;var cv=$('cr-cv');nc.id='cr-cv';cv.parentNode.replaceChild(nc,cv);stage.dataset.rendered=cur+':'+scale.toFixed(4)},function(){})})}
+function ui(){$('cr-pgn').value=cur;$('cr-prev').disabled=cur<=1;$('cr-next').disabled=cur>=N;$('cr-zpct').textContent=Math.round(scale*75)+'%';$('cr-zfp').classList.toggle('cr-on',zoom==='page');$('cr-zfw').classList.toggle('cr-on',zoom==='width');$('cr-unset').disabled=!crops[cur];hiCur()}
+function center(){var w=stagew.getBoundingClientRect(),r=stage.getBoundingClientRect(),cx=w.left+w.width/2,cy=w.top+w.height/2;return{cx:cx,cy:cy,fx:Math.max(0,Math.min(1,(cx-r.left)/r.width)),fy:Math.max(0,Math.min(1,(cy-r.top)/r.height))}}
+function setZoom(z,a){if(!pdf)return;zoom=typeof z==='number'?Math.max(ZMIN,Math.min(ZMAX,z)):z;render(typeof z==='number'?(a||center()):null)}
+$('cr-zfp').onclick=function(){setZoom('page')};$('cr-zfw').onclick=function(){setZoom('width')};
+$('cr-zin').onclick=function(){setZoom(scale*1.25)};$('cr-zout').onclick=function(){setZoom(scale/1.25)};$('cr-zpct').onclick=function(){setZoom(4/3)};
+stagew.addEventListener('wheel',function(e){if(!(e.ctrlKey||e.metaKey)||!pdf)return;e.preventDefault();var r=stage.getBoundingClientRect();setZoom(scale*Math.pow(1.0018,-e.deltaY),{cx:e.clientX,cy:e.clientY,fx:(e.clientX-r.left)/r.width,fy:(e.clientY-r.top)/r.height})},{passive:false});
+var lastW=0;new ResizeObserver(function(){var w=stagew.clientWidth;if(pdf&&typeof zoom!=='number'&&Math.abs(w-lastW)>2){lastW=w;clearTimeout(rsT);rsT=setTimeout(function(){render()},120)}lastW=w}).observe(stagew);var rsT;
+function go(p){if(!pdf)return;p=Math.max(1,Math.min(N,p|0));if(p===cur)return;cur=p;if(crops[p])sel=Object.assign({},crops[p]);render();stagew.scrollTop=0}
+$('cr-prev').onclick=function(){go(cur-1)};$('cr-next').onclick=function(){go(cur+1)};
+$('cr-pgn').addEventListener('change',function(){go(+this.value||1);this.value=cur});
+$('cr-pgn').addEventListener('keydown',function(e){if(e.key==='Enter'){go(+this.value||1);this.value=cur}});
+
+/* ---------- selection (stored as fractions of the visible page, so it stays aligned at every zoom) ---------- */
+function same(a,b){return a&&b&&Math.abs(a.x-b.x)<1e-4&&Math.abs(a.y-b.y)<1e-4&&Math.abs(a.w-b.w)<1e-4&&Math.abs(a.h-b.h)<1e-4}
+function toPx(f){return{x:f.x*vp.width,y:f.y*vp.height,w:f.w*vp.width,h:f.h*vp.height}}
+function fromPx(p){return{x:p.x/vp.width,y:p.y/vp.height,w:p.w/vp.width,h:p.h/vp.height}}
+function clampF(f){var mw=4/vp.width,mh=4/vp.height;f.w=Math.max(mw,Math.min(1,f.w));f.h=Math.max(mh,Math.min(1,f.h));f.x=Math.max(0,Math.min(1-f.w,f.x));f.y=Math.max(0,Math.min(1-f.h,f.y));return f}
+function draw(){if(!vp)return;var s=$('cr-sel'),o=$('cr-saved'),f=crops[cur];
+ if(f&&!same(sel,f)){var q=toPx(f);o.style.left=q.x+'px';o.style.top=q.y+'px';o.style.width=q.w+'px';o.style.height=q.h+'px';var lb=o.firstChild.style;if(q.y>22){lb.top='auto';lb.bottom='100%';lb.borderRadius='6px 6px 0 0';lb.left='-2px'}else{lb.top='0';lb.bottom='auto';lb.borderRadius='0 0 6px 0';lb.left='0'}o.classList.remove('tk-hide')}else o.classList.add('tk-hide');
+ if(!sel){s.classList.add('tk-hide');['x','y','w','h'].forEach(function(k){$('cr-'+k).value=''});preview();return}
+ var p=toPx(sel);s.classList.remove('tk-hide');s.style.left=p.x+'px';s.style.top=p.y+'px';s.style.width=p.w+'px';s.style.height=p.h+'px';
+ var bw=base.width*MM,bh=base.height*MM;$('cr-dim').textContent=Math.round(sel.w*bw)+' × '+Math.round(sel.h*bh)+' mm';var top=p.y<28;$('cr-dim').style.top=top?'4px':'-26px';$('cr-dim').style.left=top?'4px':'0';
+ $('cr-x').value=(sel.x*bw).toFixed(1);$('cr-y').value=(sel.y*bh).toFixed(1);$('cr-w').value=(sel.w*bw).toFixed(1);$('cr-h').value=(sel.h*bh).toFixed(1);preview()}
+['nw','n','ne','e','se','s','sw','w'].forEach(function(h){var d=document.createElement('div');d.className='cr-h';d.dataset.h=h;d.style.left=/w/.test(h)?'0':/e/.test(h)?'100%':'50%';d.style.top=/n/.test(h)?'0':/s/.test(h)?'100%':'50%';d.style.cursor=h+'-resize';$('cr-sel').appendChild(d)});
+
+/* ---------- undo / redo ---------- */
+function snap(){return JSON.stringify({s:sel,c:crops})}
+var coKey=null,coT=0;
+function rec(prev,key){if(prev===snap())return;var now=Date.now();if(key&&key===coKey&&now-coT<900){coT=now;return}undoS.push(prev);if(undoS.length>300)undoS.shift();redoS=[];coKey=key||null;coT=now;hist()}
+function act(fn,key){var b=snap();fn();rec(b,key)}
+function restore(j){var o=JSON.parse(j);sel=o.s;crops=o.c||{};draw();badges();list();ui()}
+function undo(){if(!undoS.length)return;redoS.push(snap());restore(undoS.pop());coKey=null;hist();st('Undone.')}
+function redo(){if(!redoS.length)return;undoS.push(snap());restore(redoS.pop());coKey=null;hist();st('Redone.')}
+function hist(){$('cr-undo').disabled=!undoS.length;$('cr-redo').disabled=!redoS.length}
+$('cr-undo').onclick=undo;$('cr-redo').onclick=redo;
+
+/* ---------- pointer interaction ---------- */
+var drag=null;function pt(e){var r=stage.getBoundingClientRect();return{x:Math.max(0,Math.min(vp.width,e.clientX-r.left)),y:Math.max(0,Math.min(vp.height,e.clientY-r.top))}}
+stage.addEventListener('pointerdown',function(e){if(!vp||e.button>0)return;e.preventDefault();var ae=document.activeElement;if(ae&&ae!==stage&&root.contains(ae))ae.blur();stage.setPointerCapture(e.pointerId);var p=pt(e),h=e.target.dataset&&e.target.dataset.h,b=snap();
+ if(h&&sel)drag={t:'r',h:h,s:toPx(sel),p:p,b:b};else if(sel&&(e.target.id==='cr-sel'||e.target.id==='cr-dim'))drag={t:'m',s:toPx(sel),p:p,b:b};else drag={t:'n',p:p,b:b,old:sel}});
+stage.addEventListener('pointermove',function(e){if(!drag)return;var p=pt(e),dx=p.x-drag.p.x,dy=p.y-drag.p.y,R=+$('cr-ratio').value,W=vp.width,H=vp.height,n;
+ if(drag.t==='n'){if(Math.abs(dx)<3&&Math.abs(dy)<3&&!drag.go)return;drag.go=1;var w=Math.abs(dx),h=Math.abs(dy);if(R)h=w*R;n={x:dx<0?drag.p.x-w:drag.p.x,y:dy<0?drag.p.y-h:drag.p.y,w:w,h:h};n.x=Math.max(0,n.x);n.y=Math.max(0,n.y);n.w=Math.min(n.w,W-n.x);n.h=Math.min(n.h,H-n.y)}
+ else if(drag.t==='m'){n={x:drag.s.x+dx,y:drag.s.y+dy,w:drag.s.w,h:drag.s.h};n.x=Math.max(0,Math.min(W-n.w,n.x));n.y=Math.max(0,Math.min(H-n.h,n.y))}
+ else{var s=drag.s,x1=s.x,y1=s.y,x2=s.x+s.w,y2=s.y+s.h,hh=drag.h;if(hh.indexOf('w')>=0)x1=Math.min(x2-4,s.x+dx);if(hh.indexOf('e')>=0)x2=Math.max(x1+4,s.x+s.w+dx);if(hh.indexOf('n')>=0)y1=Math.min(y2-4,s.y+dy);if(hh.indexOf('s')>=0)y2=Math.max(y1+4,s.y+s.h+dy);
+  if(R){var nw=x2-x1,nh=nw*R;if(hh==='n'||hh==='s'){nh=y2-y1;nw=nh/R;x2=x1+nw}if(hh.indexOf('n')>=0)y1=y2-nh;else y2=y1+nh}x1=Math.max(0,x1);y1=Math.max(0,y1);x2=Math.min(W,x2);y2=Math.min(H,y2);n={x:x1,y:y1,w:x2-x1,h:y2-y1}}
+ sel=fromPx(n);draw()});
+function up(){if(!drag)return;var d=drag;drag=null;if(d.t==='n'){if(!d.go){sel=d.old;draw();return}var p=toPx(sel);if(p.w<6||p.h<6)sel=d.old}if(sel)clampF(sel);draw();rec(d.b)}
+stage.addEventListener('pointerup',up);stage.addEventListener('pointercancel',up);
+['x','y','w','h'].forEach(function(k){$('cr-'+k).addEventListener('change',function(){if(!vp)return;var bw=base.width*MM,bh=base.height*MM,v={x:+$('cr-x').value/bw,y:+$('cr-y').value/bh,w:+$('cr-w').value/bw,h:+$('cr-h').value/bh};if(!(v.w>0&&v.h>0)){draw();return}act(function(){sel=clampF(v);draw()})})});
+$('cr-ratio').onchange=function(){savePrefs();var R=+this.value;if(sel&&R)act(function(){var p=toPx(sel);p.h=p.w*R;if(p.y+p.h>vp.height){p.h=vp.height-p.y;p.w=p.h/R}sel=clampF(fromPx(p));draw()})};
+$('cr-allsel').onclick=function(){if(vp)act(function(){sel={x:0,y:0,w:1,h:1};draw()})};
+$('cr-clear').onclick=function(){act(function(){sel=null;draw()})};
+
+/* ---------- content detection (auto-trim) ---------- */
+function detect(p,maxSide){return pdf.getPage(p).then(function(pg){var v1=pg.getViewport({scale:1}),s=maxSide/Math.max(v1.width,v1.height),v=pg.getViewport({scale:s}),c=document.createElement('canvas'),W=c.width=Math.max(1,Math.ceil(v.width)),H=c.height=Math.max(1,Math.ceil(v.height)),x=c.getContext('2d',{willReadFrequently:true});
+ return pg.render({canvasContext:x,viewport:v}).promise.then(function(){var d=new Uint32Array(x.getImageData(0,0,W,H).data.buffer),x1=W,y1=H,x2=-1,y2=-1;
+  for(var y=0;y<H;y++){var row=y*W;for(var i=0;i<W;i++){var q=d[row+i];if((q&255)<235||((q>>8)&255)<235||((q>>16)&255)<235){if(i<x1)x1=i;if(i>x2)x2=i;if(y<y1)y1=y;y2=y}}}
+  c.width=c.height=0;if(p!==cur)pg.cleanup();if(x2<0)return null;var px=5/v1.width,py=5/v1.height;
+  var f={x:x1/W-px,y:y1/H-py,w:(x2+1-x1)/W+2*px,h:(y2+1-y1)/H+2*py};f.x=Math.max(0,f.x);f.y=Math.max(0,f.y);f.w=Math.min(1-f.x,f.w);f.h=Math.min(1-f.y,f.h);return f})})}
+$('cr-auto').onclick=function(){if(!vp)return;var b=this;b.disabled=true;detect(cur,1400).then(function(f){if(!f){st('This page looks blank – nothing to trim.','tk-err');return}act(function(){sel=f;draw()});st('Selected the area with content. Adjust it if needed'+($('cr-mode').value==='pdf'?', then press "Set crop".':'.'))}).catch(fail).then(function(){b.disabled=false})};
+$('cr-trimall').onclick=function(){if(!pdf)return;if(trimming){trimStop=true;return}
+ var b=this,doc=pdf,found={},blank=0,i=0,t0=performance.now();trimming=true;trimStop=false;b.textContent='Stop auto-trim';prog('tp',0,'Analysing page 1 of '+N+'…');
+ function step(){if(trimStop||doc!==pdf||i>=N)return Promise.resolve();var p=++i;return detect(p,520).then(function(f){if(f)found[p]=f;else blank++;if(p%4===0||p===N)prog('tp',p/N,'Analysing page '+p+' of '+N+'…');return p%6===0?tick():null}).then(step)}
+ step().then(function(){if(doc!==pdf)return;var k=Object.keys(found).length;if(k){act(function(){for(var p in found)crops[p]=found[p];sel=crops[cur]?Object.assign({},crops[cur]):sel;draw();badges();list();ui()})}
+  var ms=performance.now()-t0;prog('tp',null);$('cr-trimall').dataset.ms=Math.round(ms);
+  st((trimStop?'Stopped. ':'')+'Auto-trimmed '+k+' page'+(k===1?'':'s')+' in '+secs(ms)+(blank?' – '+blank+' blank page'+(blank>1?'s were':' was')+' left unchanged':'')+'. Each page got its own crop; check them in the page list, then download.',k?'tk-ok':'tk-err')})
+ .catch(fail).then(function(){trimming=false;b.textContent='Auto-trim all pages'})};
+
+/* ---------- set / remove / copy crops ---------- */
+function rangeOf(a){var o=[];for(var i=1;i<=N;i++)if(a==='all'||(a==='odd'&&i%2)||(a==='even'&&!(i%2))||(a==='page'&&i===cur))o.push(i);return o}
+var AL={page:'this page',all:'all pages',odd:'odd pages',even:'even pages'};
+$('cr-apply').onchange=function(){$('cr-setl').textContent=AL[this.value];savePrefs()};$('cr-setl').textContent=AL[$('cr-apply').value];
+function setCrop(){if(!sel){st('First drag on the page to select the area to keep.','tk-err');return false}var r=rangeOf($('cr-apply').value);act(function(){r.forEach(function(i){crops[i]=Object.assign({},sel)});draw();badges();list();ui()});st('Crop set for '+(r.length===1?'page '+r[0]:r.length+' pages')+'. Check other pages, then download.','tk-ok');return true}
+$('cr-set').onclick=setCrop;
+$('cr-unset').onclick=function(){if(!crops[cur])return;act(function(){delete crops[cur];draw();badges();list();ui()});st('Crop removed from page '+cur+'.')};
+$('cr-copyall').onclick=function(){var f=sel||crops[cur];if(!f){st('Select an area (or set a crop) on this page first.','tk-err');return}f=Object.assign({},f);act(function(){for(var i=1;i<=N;i++)crops[i]=Object.assign({},f);draw();badges();list();ui()});st('Copied this crop to all '+N+' pages.','tk-ok')};
+function ranges(a){var o=[],i=0;while(i<a.length){var j=i;while(j+1<a.length&&a[j+1]===a[j]+1)j++;o.push('<span style="white-space:nowrap">'+(j>i?a[i]+'–'+a[j]:''+a[i])+'</span>');i=j+1}return o.join(', ')}
+function list(){var k=Object.keys(crops).map(Number).sort(function(a,b){return a-b});$('cr-list').innerHTML=k.length?'<b>'+k.length+' of '+N+' page'+(N>1?'s':'')+' will be cropped:</b> '+ranges(k)+(k.length<N?'<br><span class="tk-muted">Other pages stay as they are.</span>':''):'<span class="tk-muted">No crop set yet. Select an area, then press "Set crop" – or use "Auto-trim all pages".</span>'}
+
+/* ---------- save cropped PDF ---------- */
+function done(title,n1,n1l,size,ms,fname){$('cr-dnt').textContent=title;$('cr-dn1').textContent=n1;$('cr-dn1l').textContent=n1l;$('cr-dn2').textContent=TK.size(size);$('cr-dn3').textContent=secs(ms);$('cr-dnn').textContent=fname;var d=$('cr-done');d.classList.remove('tk-hide');d.style.animation='none';d.offsetWidth;d.style.animation='';d.scrollIntoView({block:'nearest',behavior:'smooth'})}
+$('cr-again').onclick=function(){if(lastOut)TK.dl(lastOut.blob,lastOut.name)};
+$('cr-keep').onclick=function(){$('cr-done').classList.add('tk-hide');stage.focus({preventScroll:true})};
+$('cr-save').onclick=function(){if(saving||!pdf)return;var k=Object.keys(crops).map(Number).sort(function(a,b){return a-b});
+ if(!k.length){if(sel&&setCrop())k=Object.keys(crops).map(Number);else{st('Select an area and press "Set crop" first.','tk-err');return}}
+ var b=this,t0=performance.now(),doc=pdf,ks=k.slice();saving=true;b.disabled=true;st('Creating cropped PDF…');prog('sp',0.02,'Loading PDF writer…');
+ loadPL().then(function(){prog('sp',0.06,'Reading PDF…');return PDFLib.PDFDocument.load(bytes,{ignoreEncryption:true,updateMetadata:false})}).then(function(out){var pages=out.getPages(),i=0;
+  function step(){if(i>=ks.length)return Promise.resolve();var batch=ks.slice(i,i+20);i+=batch.length;
+   return Promise.all(batch.map(function(n){return doc.getPage(n).then(function(pg){var v=pg.getViewport({scale:1}),f=crops[n],a=v.convertToPdfPoint(f.x*v.width,f.y*v.height),c=v.convertToPdfPoint((f.x+f.w)*v.width,(f.y+f.h)*v.height),x=Math.min(a[0],c[0]),y=Math.min(a[1],c[1]),w=Math.abs(c[0]-a[0]),h=Math.abs(c[1]-a[1]),p=pages[n-1];p.setMediaBox(x,y,w,h);p.setCropBox(x,y,w,h);p.setTrimBox(x,y,w,h);p.setBleedBox(x,y,w,h)})}))
+   .then(function(){prog('sp',0.08+0.62*i/ks.length,'Cropping page '+i+' of '+ks.length+'…');return tick()}).then(step)}
+  return step().then(function(){prog('sp',0.75,'Writing the new PDF…');return out.save({objectsPerTick:100})})})
+ .then(function(res){var blob=new Blob([res],{type:'application/pdf'}),fn=name+'-cropped.pdf',ms=performance.now()-t0;lastOut={blob:blob,name:fn};prog('sp',1,'Done');TK.dl(blob,fn);b.dataset.ms=Math.round(ms);
+  st('Done – '+ks.length+' page'+(ks.length>1?'s':'')+' cropped. Text stays sharp and selectable.','tk-ok');done('Your cropped PDF is ready',ks.length+' / '+N,'pages cropped',blob.size,ms,fn)})
+ .catch(function(e){st('Could not save the PDF: '+(e&&e.message||e)+'. If it is encrypted, unlock it first and try again.','tk-err')}).then(function(){saving=false;b.disabled=false;setTimeout(function(){prog('sp',null)},600)})};
+
+/* ---------- image mode ---------- */
+function mode(){var m=$('cr-mode').value;$('cr-pdfacts').classList.toggle('tk-hide',m!=='pdf');$('cr-imgacts').classList.toggle('tk-hide',m!=='img');savePrefs();preview()}
+$('cr-mode').onchange=mode;$('cr-dpi').onchange=savePrefs;$('cr-fmt').onchange=savePrefs;
+var pvT,pvTok=0;function preview(){clearTimeout(pvT);if($('cr-mode').value!=='img'||!sel||!pdf){$('cr-prevw').classList.add('tk-hide');return}var my=++pvTok;pvT=setTimeout(function(){shot(1.5,sel).then(function(c){if(my!==pvTok)return;$('cr-previmg').src=c.toDataURL('image/png');$('cr-prevw').classList.remove('tk-hide')})},220)}
+function shot(s,f){return pdf.getPage(cur).then(function(pg){var v=pg.getViewport({scale:s}),c=document.createElement('canvas');c.width=Math.max(1,Math.round(f.w*v.width));c.height=Math.max(1,Math.round(f.h*v.height));var x=c.getContext('2d');x.fillStyle='#fff';x.fillRect(0,0,c.width,c.height);x.translate(-Math.round(f.x*v.width),-Math.round(f.y*v.height));return pg.render({canvasContext:x,viewport:v}).promise.then(function(){return c})})}
+function big(){var s=+$('cr-dpi').value/72,f=Object.assign({},sel);return pdf.getPage(cur).then(function(pg){var v=pg.getViewport({scale:s}),px=f.w*v.width*f.h*v.height;if(px>40e6)s*=Math.sqrt(40e6/px);return shot(s,f)})}
+function saveImg(){if(!sel){st('Drag on the page to select an area first.','tk-err');return}var t=$('cr-fmt').value,t0=performance.now(),b=$('cr-dl');b.disabled=true;st('Creating image…');
+ big().then(function(c){return new Promise(function(r){c.toBlob(function(bl){r([c,bl])},t==='jpg'?'image/jpeg':'image/png',.92)})}).then(function(a){var c=a[0],bl=a[1],fn=name+'-page'+cur+'-selection.'+t;lastOut={blob:bl,name:fn};TK.dl(bl,fn);st('Saved '+c.width+' × '+c.height+' px image.','tk-ok');done('Your image is ready',c.width+' × '+c.height,'pixels ('+$('cr-dpi').value+' DPI)',bl.size,performance.now()-t0,fn)})
+ .catch(function(e){st('Could not create the image: '+(e&&e.message||e),'tk-err')}).then(function(){b.disabled=false})}
+$('cr-dl').onclick=saveImg;
+$('cr-copy').onclick=function(){if(!sel){st('Drag on the page to select an area first.','tk-err');return}var b=this;if(!navigator.clipboard||!window.ClipboardItem){st('Copying images is not supported in this browser – please use Download.','tk-err');return}
+ big().then(function(c){return new Promise(function(r){c.toBlob(r,'image/png')})}).then(function(bl){return navigator.clipboard.write([new ClipboardItem({'image/png':bl})])}).then(function(){b.textContent='Copied!';setTimeout(function(){b.textContent='Copy image'},1400)},function(){st('Copy was blocked by the browser – please use Download.','tk-err')})};
+
+/* ---------- keyboard ---------- */
+document.addEventListener('keydown',function(e){if(!pdf||$('cr-app').classList.contains('tk-hide'))return;var a=document.activeElement,tag=a&&a.tagName||'';if(!(a===document.body||root.contains(a)))return;if(/INPUT|TEXTAREA|SELECT/.test(tag))return;
+ var mod=e.ctrlKey||e.metaKey,k=e.key;
+ if(mod&&(k==='z'||k==='Z')){e.preventDefault();if(e.shiftKey)redo();else undo();return}
+ if(mod&&(k==='y'||k==='Y')){e.preventDefault();redo();return}
+ if(mod||e.altKey)return;
+ var arrow={ArrowLeft:[-1,0],ArrowRight:[1,0],ArrowUp:[0,-1],ArrowDown:[0,1]}[k];
+ if(arrow&&a.classList&&a.classList.contains('cr-th')){e.preventDefault();go(cur+(arrow[0]||arrow[1]));if(thumbs[cur])thumbs[cur].focus();return}
+ if(tag==='BUTTON'&&(k==='Enter'||k===' '))return;
+ if(arrow){e.preventDefault();if(!sel){go(cur+(arrow[0]||arrow[1]));return}var s=e.shiftKey?10:1;act(function(){sel.x+=arrow[0]*s/base.width;sel.y+=arrow[1]*s/base.height;clampF(sel);draw()},'nudge');return}
+ if(k==='PageDown'){e.preventDefault();go(cur+1)}else if(k==='PageUp'){e.preventDefault();go(cur-1)}
+ else if(k==='Home'&&a===stage){e.preventDefault();go(1)}else if(k==='End'&&a===stage){e.preventDefault();go(N)}
+ else if(k==='Enter'){e.preventDefault();if($('cr-mode').value==='pdf')setCrop();else saveImg()}
+ else if(k==='Escape'){if(sel){e.preventDefault();act(function(){sel=null;draw()});st('Selection cleared.')}}
+ else if(k==='Delete'||k==='Backspace'){if(crops[cur]){e.preventDefault();$('cr-unset').click()}}
+ else if(k==='+'||k==='='){e.preventDefault();setZoom(scale*1.25)}else if(k==='-'||k==='_'){e.preventDefault();setZoom(scale/1.25)}else if(k==='0'){setZoom('page')}});
+mode();
+})();
+</script>

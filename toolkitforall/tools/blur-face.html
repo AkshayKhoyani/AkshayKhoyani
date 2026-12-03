@@ -1,0 +1,144 @@
+<div class="tk-card tk-grid">
+<div class="tk-drop" id="bf-drop"><input type="file" accept="image/*"><b>Drop a photo here or click to choose</b><div class="tk-muted">JPG, PNG, WebP · faces are found by an AI model that runs in your browser · the photo is never uploaded</div></div>
+<div id="bf-ui" class="tk-grid tk-hide">
+<div id="bf-st" class="tk-muted" role="status"></div>
+<div class="tk-row">
+<div><label for="bf-fx">Effect</label><select id="bf-fx"><option value="blur">Blur</option><option value="pixel">Pixelate</option><option value="box">Solid box</option></select></div>
+<div id="bf-strw"><label for="bf-str">Strength: <span id="bf-strv">60</span></label><input type="range" id="bf-str" min="5" max="100" value="60"></div>
+<div id="bf-colw" class="tk-hide"><label for="bf-col">Box colour</label><input type="color" id="bf-col" value="#000000"></div>
+<div><label for="bf-shape">Shape</label><select id="bf-shape"><option value="ellipse">Oval</option><option value="rect">Rectangle</option></select></div>
+<div><label for="bf-pad">Extra margin: <span id="bf-padv">20</span>%</label><input type="range" id="bf-pad" min="0" max="60" value="20"></div>
+</div>
+<div class="tk-row">
+<label class="tk-chk"><input type="checkbox" id="bf-small">Also search for small faces (slower)</label>
+<label class="tk-chk"><input type="checkbox" id="bf-show" checked>Show box outlines in preview</label>
+</div>
+<div class="tk-muted">Click a box to switch blurring on or off for that face. Drag on the photo to add your own box for faces, number plates or anything else the detector missed.</div>
+<div style="text-align:center"><canvas id="bf-cv" style="max-width:100%;height:auto;border-radius:10px;touch-action:none;cursor:crosshair;display:inline-block;vertical-align:top" aria-label="Photo preview with face boxes"></canvas></div>
+<div class="tk-acts"><button class="tk-btn tk-ghost" id="bf-redo">Detect faces again</button><button class="tk-btn tk-ghost" id="bf-all">Blur all boxes</button><button class="tk-btn tk-ghost" id="bf-none">Blur none</button><button class="tk-btn tk-ghost" id="bf-clr">Remove manual boxes</button></div>
+<div id="bf-list" style="overflow-x:auto"></div>
+<div class="tk-row">
+<div><label for="bf-fmt">Download as</label><select id="bf-fmt"><option value="image/png">PNG (lossless)</option><option value="image/jpeg">JPG (smaller)</option></select></div>
+<div id="bf-qw" class="tk-hide"><label for="bf-q">JPG quality: <span id="bf-qv">92</span>%</label><input type="range" id="bf-q" min="50" max="100" value="92"></div>
+</div>
+<button class="tk-btn tk-full" id="bf-dl">Download blurred photo</button>
+</div>
+</div>
+<script>
+(function(){
+var $=function(i){return document.getElementById(i)};
+var MP='https://cdn.jsdelivr.net/npm/@mediapipe/tasks-vision@0.10.14';
+var MODEL='https://storage.googleapis.com/mediapipe-models/face_detector/blaze_face_short_range/float16/1/blaze_face_short_range.tflite';
+var img=null,fname='photo',boxes=[],detector=null,detP=null,cv=$('bf-cv'),pscale=1,drag=null,busy=false;
+var hasFilter=(function(){try{var c=document.createElement('canvas').getContext('2d');c.filter='blur(2px)';return c.filter==='blur(2px)'}catch(e){return false}})();
+function st(t,cls){var e=$('bf-st');e.className=cls||'tk-muted';e.textContent=t}
+function getDetector(){
+  if(detector)return Promise.resolve(detector);
+  if(detP)return detP;
+  detP=import(MP+'/vision_bundle.mjs').then(function(m){
+    return m.FilesetResolver.forVisionTasks(MP+'/wasm').then(function(fs){
+      return m.FaceDetector.createFromOptions(fs,{baseOptions:{modelAssetPath:MODEL},runningMode:'IMAGE',minDetectionConfidence:0.5});
+    });
+  }).then(function(d){detector=d;return d}).catch(function(e){detP=null;throw e});
+  return detP;
+}
+function iou(a,b){var x1=Math.max(a.x,b.x),y1=Math.max(a.y,b.y),x2=Math.min(a.x+a.w,b.x+b.w),y2=Math.min(a.y+a.h,b.y+b.h);var i=Math.max(0,x2-x1)*Math.max(0,y2-y1);var m=Math.min(a.w*a.h,b.w*b.h);return m?i/m:0}
+function runOn(src,sx,sy,sw,sh,maxDim){
+  var s=Math.min(1,maxDim/Math.max(sw,sh)),c=document.createElement('canvas');c.width=Math.max(1,Math.round(sw*s));c.height=Math.max(1,Math.round(sh*s));
+  c.getContext('2d').drawImage(src,sx,sy,sw,sh,0,0,c.width,c.height);
+  var r=detector.detect(c),out=[];
+  (r.detections||[]).forEach(function(d){var b=d.boundingBox;if(!b)return;out.push({x:sx+b.originX/s,y:sy+b.originY/s,w:b.width/s,h:b.height/s,score:d.categories&&d.categories[0]?d.categories[0].score:0})});
+  return out;
+}
+function detect(){
+  if(!img||busy)return;busy=true;st('Loading face detection model (first time only, about 10 MB)…');
+  getDetector().then(function(){
+    st('Looking for faces…');
+    return new Promise(function(r){setTimeout(r,30)});
+  }).then(function(){
+    var W=img.naturalWidth,H=img.naturalHeight,found=runOn(img,0,0,W,H,1280);
+    if($('bf-small').checked){
+      var n=Math.max(W,H)>2400?3:2,tw=W/n,th=H/n;
+      for(var i=0;i<n;i++)for(var j=0;j<n;j++){
+        var x=Math.max(0,i*tw-tw*.25),y=Math.max(0,j*th-th*.25),w=Math.min(W-x,tw*1.5),h=Math.min(H-y,th*1.5);
+        found=found.concat(runOn(img,x,y,w,h,1024));
+      }
+    }
+    var keep=[];found.sort(function(a,b){return b.score-a.score});
+    found.forEach(function(f){if(!keep.some(function(k){return iou(k,f)>.4}))keep.push(f)});
+    boxes=boxes.filter(function(b){return b.manual});
+    keep.forEach(function(k){boxes.push({x:k.x,y:k.y,w:k.w,h:k.h,score:k.score,on:true,manual:false})});
+    st(keep.length?('Found '+keep.length+' face'+(keep.length>1?'s':'')+'. Click a box to turn it off, or drag to add more.'):'No faces were detected. Drag on the photo to draw boxes by hand, or tick "Also search for small faces" and try again.',keep.length?'tk-ok':'tk-muted');
+  }).catch(function(e){
+    st('Automatic face detection could not load in this browser ('+(e&&e.message?e.message:'unknown error')+'). You can still drag on the photo to blur areas by hand.','tk-err');
+  }).then(function(){busy=false;draw();list()});
+}
+function region(b){var p=+$('bf-pad').value/100,W=img.naturalWidth,H=img.naturalHeight;var mx=b.manual?0:b.w*p/2,myT=b.manual?0:b.h*p*0.9,myB=b.manual?0:b.h*p*0.35;
+  var x=Math.max(0,b.x-mx),y=Math.max(0,b.y-myT),x2=Math.min(W,b.x+b.w+mx),y2=Math.min(H,b.y+b.h+myB);return{x:x,y:y,w:Math.max(1,x2-x),h:Math.max(1,y2-y)}}
+function clipPath(ctx,r,s){ctx.beginPath();if($('bf-shape').value==='ellipse')ctx.ellipse((r.x+r.w/2)*s,(r.y+r.h/2)*s,r.w/2*s,r.h/2*s,0,0,Math.PI*2);else ctx.rect(r.x*s,r.y*s,r.w*s,r.h*s)}
+function applyFx(ctx,r,s){
+  var fx=$('bf-fx').value,k=+$('bf-str').value/100,size=Math.max(r.w,r.h);
+  ctx.save();clipPath(ctx,r,s);ctx.clip();
+  if(fx==='box'){ctx.fillStyle=$('bf-col').value;ctx.fillRect(r.x*s,r.y*s,r.w*s,r.h*s)}
+  else if(fx==='pixel'){
+    var bs=Math.max(2,size*(0.02+k*0.16)),cw=Math.max(1,Math.ceil(r.w/bs)),ch=Math.max(1,Math.ceil(r.h/bs));
+    var t=document.createElement('canvas');t.width=cw;t.height=ch;var tx=t.getContext('2d');tx.imageSmoothingEnabled=true;tx.drawImage(img,r.x,r.y,r.w,r.h,0,0,cw,ch);
+    ctx.imageSmoothingEnabled=false;ctx.drawImage(t,0,0,cw,ch,r.x*s,r.y*s,cw*bs*s,ch*bs*s);ctx.imageSmoothingEnabled=true;
+  }else{
+    var rad=Math.max(1,size*(0.02+k*0.13));
+    if(hasFilter){
+      var m=rad*2,sx=Math.max(0,r.x-m),sy=Math.max(0,r.y-m),ex=Math.min(img.naturalWidth,r.x+r.w+m),ey=Math.min(img.naturalHeight,r.y+r.h+m);
+      ctx.filter='blur('+(rad*s)+'px)';ctx.drawImage(img,sx,sy,ex-sx,ey-sy,sx*s,sy*s,(ex-sx)*s,(ey-sy)*s);
+      ctx.filter='blur('+(rad*s*0.5)+'px)';ctx.drawImage(img,sx,sy,ex-sx,ey-sy,sx*s,sy*s,(ex-sx)*s,(ey-sy)*s);ctx.filter='none';
+    }else{
+      var f=Math.max(2,rad/1.5),w2=Math.max(1,Math.round(r.w/f)),h2=Math.max(1,Math.round(r.h/f)),t2=document.createElement('canvas');t2.width=w2;t2.height=h2;
+      var x2=t2.getContext('2d');x2.imageSmoothingQuality='high';x2.drawImage(img,r.x,r.y,r.w,r.h,0,0,w2,h2);
+      ctx.imageSmoothingQuality='high';ctx.drawImage(t2,0,0,w2,h2,r.x*s,r.y*s,r.w*s,r.h*s);
+    }
+  }
+  ctx.restore();
+}
+function render(ctx,s){ctx.drawImage(img,0,0,img.naturalWidth*s,img.naturalHeight*s);boxes.forEach(function(b){if(b.on)applyFx(ctx,region(b),s)})}
+function draw(){
+  if(!img)return;var ctx=cv.getContext('2d');ctx.clearRect(0,0,cv.width,cv.height);render(ctx,pscale);
+  var dw=cv.getBoundingClientRect().width,k=dw?Math.max(1,cv.width/dw):1;
+  if($('bf-show').checked){boxes.forEach(function(b,i){var r=region(b),X=r.x*pscale,Y=r.y*pscale,lh=18*k,ty=Y-lh<0?Y:Y-lh;ctx.lineWidth=2*k;ctx.setLineDash(b.on?[]:[6*k,4*k]);ctx.strokeStyle=b.on?(b.manual?'#f59e0b':'#22c55e'):'#ef4444';ctx.strokeRect(X,Y,r.w*pscale,r.h*pscale);
+    ctx.setLineDash([]);ctx.fillStyle=ctx.strokeStyle;ctx.fillRect(X,ty,22*k,lh);ctx.fillStyle='#fff';ctx.font='bold '+Math.round(12*k)+'px sans-serif';ctx.fillText(String(i+1),X+5*k,ty+13*k)})}
+  if(drag&&drag.moved){ctx.setLineDash([5*k,4*k]);ctx.strokeStyle='#2563eb';ctx.lineWidth=2*k;var d=norm(drag);ctx.strokeRect(d.x*pscale,d.y*pscale,d.w*pscale,d.h*pscale);ctx.setLineDash([])}
+}
+function list(){
+  if(!boxes.length){$('bf-list').innerHTML='';return}
+  var h='<table class="tk-tbl"><tr><th>#</th><th>Box</th><th>Blur</th><th></th></tr>';
+  boxes.forEach(function(b,i){h+='<tr><td>'+(i+1)+'</td><td>'+(b.manual?'Drawn by you':'Face ('+Math.round(b.score*100)+'% sure)')+'<div class="tk-muted">'+Math.round(b.w)+'×'+Math.round(b.h)+' px</div></td><td><input type="checkbox" data-i="'+i+'" aria-label="Blur box '+(i+1)+'"'+(b.on?' checked':'')+'></td><td>'+(b.manual?'<button class="tk-btn tk-ghost" style="padding:5px 10px;font-size:13px" data-del="'+i+'">Remove</button>':'')+'</td></tr>'});
+  $('bf-list').innerHTML=h+'</table>';
+}
+$('bf-list').addEventListener('change',function(e){var i=e.target.getAttribute('data-i');if(i!=null){boxes[+i].on=e.target.checked;draw()}});
+$('bf-list').addEventListener('click',function(e){var i=e.target.getAttribute('data-del');if(i!=null){boxes.splice(+i,1);draw();list()}});
+function pt(e){var r=cv.getBoundingClientRect();return{x:(e.clientX-r.left)/r.width*img.naturalWidth,y:(e.clientY-r.top)/r.height*img.naturalHeight}}
+function norm(d){return{x:Math.min(d.x0,d.x1),y:Math.min(d.y0,d.y1),w:Math.abs(d.x1-d.x0),h:Math.abs(d.y1-d.y0)}}
+cv.addEventListener('pointerdown',function(e){if(!img)return;var p=pt(e);drag={x0:p.x,y0:p.y,x1:p.x,y1:p.y,moved:false};try{cv.setPointerCapture(e.pointerId)}catch(_){}});
+cv.addEventListener('pointermove',function(e){if(!drag)return;var p=pt(e);drag.x1=Math.max(0,Math.min(img.naturalWidth,p.x));drag.y1=Math.max(0,Math.min(img.naturalHeight,p.y));var r=cv.getBoundingClientRect(),px=img.naturalWidth/r.width;if(Math.abs(drag.x1-drag.x0)>6*px||Math.abs(drag.y1-drag.y0)>6*px)drag.moved=true;if(drag.moved)draw()});
+cv.addEventListener('pointerup',function(e){if(!drag)return;var d=drag;drag=null;
+  if(d.moved){var n=norm(d);if(n.w>4&&n.h>4){boxes.push({x:n.x,y:n.y,w:n.w,h:n.h,score:1,on:true,manual:true});st('Box added. Total boxes: '+boxes.length+'.','tk-ok')}}
+  else{for(var i=boxes.length-1;i>=0;i--){var r=region(boxes[i]);if(d.x0>=r.x&&d.x0<=r.x+r.w&&d.y0>=r.y&&d.y0<=r.y+r.h){boxes[i].on=!boxes[i].on;break}}}
+  draw();list()});
+cv.addEventListener('pointercancel',function(){drag=null;draw()});
+TK.drop($('bf-drop'),function(fs){var f=fs[0];if(!f||!/^image\//.test(f.type)){st('Please choose an image file.','tk-err');$('bf-ui').classList.remove('tk-hide');return}
+  fname=f.name.replace(/\.[^.]+$/,'')||'photo';var im=new Image();
+  im.onload=function(){img=im;boxes=[];var W=im.naturalWidth,H=im.naturalHeight;pscale=Math.min(1,1100/Math.max(W,H));cv.width=Math.round(W*pscale);cv.height=Math.round(H*pscale);$('bf-ui').classList.remove('tk-hide');draw();list();detect()};
+  im.onerror=function(){st('This image could not be opened. Try a JPG or PNG.','tk-err');$('bf-ui').classList.remove('tk-hide')};
+  im.src=URL.createObjectURL(f)});
+function sync(){var fx=$('bf-fx').value;$('bf-strw').classList.toggle('tk-hide',fx==='box');$('bf-colw').classList.toggle('tk-hide',fx!=='box');$('bf-strv').textContent=$('bf-str').value;$('bf-padv').textContent=$('bf-pad').value;$('bf-qv').textContent=$('bf-q').value;$('bf-qw').classList.toggle('tk-hide',$('bf-fmt').value!=='image/jpeg');draw()}
+['bf-fx','bf-str','bf-col','bf-shape','bf-pad','bf-show','bf-fmt','bf-q'].forEach(function(id){$(id).addEventListener('input',sync);$(id).addEventListener('change',sync)});
+$('bf-redo').onclick=detect;$('bf-small').onchange=function(){if(img)detect()};
+$('bf-all').onclick=function(){boxes.forEach(function(b){b.on=true});draw();list()};
+$('bf-none').onclick=function(){boxes.forEach(function(b){b.on=false});draw();list()};
+$('bf-clr').onclick=function(){boxes=boxes.filter(function(b){return!b.manual});draw();list()};
+$('bf-dl').onclick=function(){if(!img)return;var b=this;b.disabled=true;b.textContent='Preparing…';
+  setTimeout(function(){var c=document.createElement('canvas');c.width=img.naturalWidth;c.height=img.naturalHeight;var x=c.getContext('2d'),t=$('bf-fmt').value;
+    if(t==='image/jpeg'){x.fillStyle='#fff';x.fillRect(0,0,c.width,c.height)}render(x,1);
+    c.toBlob(function(bl){b.disabled=false;b.textContent='Download blurred photo';if(!bl){st('Could not create the file. The image may be too large for this device.','tk-err');return}
+      TK.dl(bl,fname+'-blurred.'+(t==='image/jpeg'?'jpg':'png'));st('Saved '+c.width+'×'+c.height+' px, '+TK.size(bl.size)+'.','tk-ok')},t,+$('bf-q').value/100)},20)};
+sync();
+})();
+</script>

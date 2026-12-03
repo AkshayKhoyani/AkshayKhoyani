@@ -1,0 +1,35 @@
+{
+ "slug": "image-collage",
+ "title": "Photo Collage Maker",
+ "category": "image-tools",
+ "icon": "LayoutGrid",
+ "short_desc": "Make a photo collage from 2 to 9 pictures. Pick a grid or feature layout, set spacing, rounded corners and size, then download as PNG or JPG.",
+ "intro": "Put 2 to 9 photos together into one clean collage for Instagram, stories, presentations or print. Choose a layout such as a 2 × 2 or 3 × 3 grid, one big photo with smaller ones beside or below it, or a simple strip, then pick a canvas size from square, portrait and story formats to landscape and A4. Adjust spacing, corner radius and background colour, drag each photo inside its cell to frame it, zoom in on the part you like and swap photos between cells. Everything runs in your browser and your photos are not uploaded.",
+ "how": [
+  "Drop 2 to 9 photos or click to choose them.",
+  "Pick a layout and canvas size, then set spacing, corners and background colour.",
+  "Drag photos inside their cells, zoom the selected cell or swap two photos.",
+  "Choose PNG or JPG and download the finished collage."
+ ],
+ "faq": [
+  [
+   "How many photos can I use?",
+   "Between 2 and 9. Auto grid fits all your photos; fixed layouts like 2 × 2 or 1 big + 3 small show a notice when cells are empty or photos are left over, and you can swap an unused photo into any cell."
+  ],
+  [
+   "How do I choose which part of a photo shows?",
+   "Each photo fills its cell without stretching, like a cover crop. Drag the photo inside its cell to move it, and use the zoom slider for the selected cell to enlarge it. Reset position puts it back to centred at 100%."
+  ],
+  [
+   "What sizes can I export?",
+   "Square 1080 × 1080, portrait 1080 × 1350, story 1080 × 1920, landscape 1920 × 1080 and A4 at 300 dpi in portrait or landscape. The download is rendered at that full size, while the on-screen preview is scaled down."
+  ],
+  [
+   "Are my photos uploaded to a server?",
+   "No. The collage is drawn with your browser's canvas on your own device, and the PNG or JPG file is created locally. Nothing is sent to us, so you can safely use personal or family photos."
+  ]
+ ],
+ "seo_title": "Photo Collage Maker – Free Online Grid & Layout Templates",
+ "meta_description": "Free photo collage maker: combine 2 to 9 photos in grid or feature layouts, set spacing, rounded corners and size, then download PNG or JPG. No upload needed.",
+ "focus_keyword": "photo collage maker"
+}

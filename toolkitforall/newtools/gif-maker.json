@@ -1,0 +1,35 @@
+{
+ "slug": "gif-maker",
+ "title": "GIF Maker",
+ "category": "image-tools",
+ "icon": "Film",
+ "short_desc": "Make animated GIFs from images or a video clip. Set frame order, delays, loop, width and colours, preview the result and download it instantly.",
+ "intro": "Create animated GIFs from a set of pictures or from a short video clip, right in your browser. For images, arrange the frames, choose one speed for all frames or set a delay for each, and decide how pictures of different sizes fit. For video, pick the start and end time and a frame rate of up to 15 frames per second. Set the output width, loop count and number of colours, check the frame count and size estimate, then preview the GIF and download it. Your files stay on your device and are never uploaded.",
+ "how": [
+  "Choose Images to GIF or Video to GIF and add your files.",
+  "Order the frames and set the speed, or pick the start, end and frame rate of the clip.",
+  "Set the width, loop and colours and check the estimate.",
+  "Click Make GIF, preview the animation and download it."
+ ],
+ "faq": [
+  [
+   "How long can a GIF from a video be?",
+   "Up to 300 frames, for example 30 seconds at 10 frames per second or 20 seconds at 15. Very large combinations of width and frame count are blocked to protect your device's memory. GIFs of 2 to 6 seconds at 480 px work best."
+  ],
+  [
+   "Which video formats work?",
+   "Any video your browser can play, usually MP4 (H.264) and WebM, and MOV on Safari. Frames are captured by seeking the video and drawing each frame onto a canvas, so nothing is uploaded or converted on a server."
+  ],
+  [
+   "How do I make the GIF file smaller?",
+   "Lower the output width, reduce the frames per second, shorten the clip or choose fewer colours, such as 64. Each of these cuts the file size a lot. Simple graphics compress much better than detailed photos or noisy video."
+  ],
+  [
+   "Can I control the speed of each frame?",
+   "Yes. In Images to GIF, choose Set per frame and type a delay in milliseconds for every frame, or keep Same for all frames and set frames per second. The loop setting lets the GIF repeat forever, once, or two or three times."
+  ]
+ ],
+ "seo_title": "GIF Maker – Create GIFs from Images or Video Online Free",
+ "meta_description": "Free GIF maker: turn images or a video clip into an animated GIF. Set frame order, delay, loop, width and colours, preview and download. Runs in your browser.",
+ "focus_keyword": "gif maker"
+}

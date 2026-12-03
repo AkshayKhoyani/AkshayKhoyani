@@ -1,0 +1,35 @@
+{
+ "slug": "edit-pdf",
+ "title": "Edit PDF",
+ "category": "pdf-tools",
+ "icon": "FilePen",
+ "short_desc": "Edit a PDF in your browser: add text, rectangles, lines, highlights, images and freehand drawings to any page, then download the result.",
+ "intro": "Add new content to any PDF page right in your browser. Place text boxes with your own font size and colour, draw rectangles, straight lines and see-through highlights, sketch freehand with a mouse or finger, and insert logos or photos. Select any item to move, resize or delete it, and use Undo when you change your mind. Existing text in the PDF cannot be rewritten; the editor adds content on top of the page. Your file is processed locally with pdf.js and pdf-lib and is never uploaded.",
+ "how": [
+  "Drop your PDF into the box or click to choose it.",
+  "Pick a tool: Text, Rectangle, Line, Highlight, Draw or Image, and set the colour, font size or line width.",
+  "Click or drag on the page to add content; switch to Select to move, resize or delete items, or press Undo.",
+  "Click Save edited PDF to download your file."
+ ],
+ "faq": [
+  [
+   "Can I change the text that is already in my PDF?",
+   "No. Existing text is part of the page content and cannot be rewritten here. You can add new text anywhere, and to hide old wording you can cover it with a filled white rectangle and type the replacement on top."
+  ],
+  [
+   "Is the added text real text?",
+   "Yes. Text boxes are written as vector text in the Helvetica font, so they stay sharp at any zoom and can be selected and searched in PDF readers. Characters that Helvetica cannot show, such as non-Latin scripts, are added as a sharp image instead."
+  ],
+  [
+   "Are my files uploaded to a server?",
+   "No. The PDF is displayed with pdf.js and saved with pdf-lib entirely inside your browser. Nothing leaves your device, so it is safe for private paperwork, and you can close the tab at any time without anything being stored."
+  ],
+  [
+   "What can I add besides text?",
+   "You can draw outlined or filled rectangles, straight lines, semi-transparent highlights and freehand pen strokes, and insert PNG, JPG or WebP images. Every item can be moved, resized where it makes sense, recoloured, deleted or undone before you save the file."
+  ]
+ ],
+ "seo_title": "Edit PDF Online Free - Add Text, Shapes and Images",
+ "meta_description": "Edit PDF online for free. Add text, shapes, highlights, images and drawings to any page, then download. Works in your browser, files are never uploaded.",
+ "focus_keyword": "edit pdf"
+}

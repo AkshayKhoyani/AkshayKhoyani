@@ -1,0 +1,47 @@
+{
+ "slug": "qr-code-scanner",
+ "title": "QR Code Scanner",
+ "category": "utilities",
+ "icon": "ScanLine",
+ "short_desc": "Scan QR codes and barcodes with your camera, from an image or a screenshot. Shows links with safety checks, UPI payee details, Wi-Fi passwords and contacts.",
+ "intro": "This QR code scanner reads codes with your phone or laptop camera, from an uploaded photo, from a pasted screenshot (Ctrl+V) or from a part of your screen. It explains what the code contains: links show the real website with warnings for http, look-alike and IP addresses, UPI codes show payee name, UPI ID and amount, Wi-Fi codes show the network and password to copy, plus contacts, email, SMS, phone and locations. Product barcodes (EAN, UPC, Code 128) work too, and a history stays in your browser. Images and camera frames are never uploaded.",
+ "how": [
+  "Click Scan with camera and point it at the code, or drop, choose or paste (Ctrl+V) an image or screenshot.",
+  "For codes on your computer screen, click Scan part of the screen and choose the window or tab.",
+  "Read the result: the real website and safety notes for links, payee and amount for UPI, network and password for Wi-Fi.",
+  "Open, pay, copy or save the contact; drag around one code to scan only that part, and find past scans in the history."
+ ],
+ "faq": [
+  [
+   "How do I scan a QR code from an image or screenshot?",
+   "Drop the image on the scanner, click to choose it, or copy the screenshot and press Ctrl+V on this page. Several images can be scanned at once. If one picture holds more than one code, the tool finds them all, or you can drag a box around the one you want."
+  ],
+  [
+   "Is it safe to open a link from a QR code?",
+   "Check the website shown in bold before opening it. The scanner warns about http links, addresses that only pretend to be a bank or brand (such as sbi-kyc.example.co), hidden text before an @, IP addresses, short links and international look-alike letters. When in doubt, type the official address yourself."
+  ],
+  [
+   "Can I see the UPI payee name before paying?",
+   "Yes. A UPI QR shows the payee name written in the code, the UPI ID (VPA), the amount if it is fixed and the note. Your UPI app then shows the bank-verified name – make sure both match. Remember that you never need your UPI PIN to receive money."
+  ],
+  [
+   "How do I find the Wi-Fi password from a QR code?",
+   "Scan the Wi-Fi QR code with the camera or as an image. The scanner shows the network name, the password and the security type, with buttons to copy them, so you can join from a laptop or share it. Special characters like ; and : in passwords are decoded correctly."
+  ],
+  [
+   "Does the QR code scanner work online on mobile and PC without an app?",
+   "Yes, it runs in Chrome, Edge, Safari and Firefox on Android, iPhone, Windows and Mac. On phones the back camera is chosen automatically, with a torch button where supported and a camera switch. Everything is processed on your device; nothing is uploaded."
+  ]
+ ],
+ "seo_title": "QR Code Scanner Online – Camera, Image & Screenshot",
+ "meta_description": "Free QR code scanner online: scan with camera or from an image or screenshot. See the real link with safety checks, UPI payee, Wi-Fi password. No upload.",
+ "focus_keyword": "qr code scanner",
+ "secondary": [
+  "qr code scanner online",
+  "scan qr code from image",
+  "qr code scanner from image",
+  "barcode scanner online",
+  "qr code reader"
+ ],
+ "alt": "QR code scanner showing a scanned UPI payment QR with payee name, UPI ID and amount"
+}

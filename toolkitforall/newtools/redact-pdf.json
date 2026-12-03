@@ -1,0 +1,35 @@
+{
+ "slug": "redact-pdf",
+ "title": "Redact PDF",
+ "category": "pdf-tools",
+ "icon": "EyeOff",
+ "short_desc": "Redact PDF files for real: black out text by hand or auto-find emails, phone numbers and words, then flatten marked pages so hidden text is gone.",
+ "intro": "Permanently black out sensitive information in a PDF. Draw boxes over anything you want hidden, or let the tool search the text layer and mark every email address, phone number or custom word for you. Unlike simply drawing a black shape, this is true redaction: each page with a box is rebuilt as a flattened image with the boxes burned in, so the covered text cannot be copied, searched or recovered. Pages without boxes are kept unchanged. All processing happens in your browser and nothing is uploaded.",
+ "how": [
+  "Drop your PDF into the box or click to choose it.",
+  "Tick emails or phone numbers, type any words to hide and click Find and mark.",
+  "Check each page, drag to add more boxes, and select a box to move or delete it.",
+  "Click Apply redactions and download to save the redacted PDF."
+ ],
+ "faq": [
+  [
+   "Is the hidden text really removed?",
+   "Yes. Every page that has at least one box is rendered to an image, the black boxes are painted into that image, and the original page is replaced by it. The text, links and form data from that page are not copied, so copying or searching cannot reveal what was covered."
+  ],
+  [
+   "What happens to pages without boxes?",
+   "They are copied into the new PDF unchanged, so their text stays selectable and sharp. Only pages you marked become images. Document metadata such as title and author is not carried over to the redacted file, which also helps protect privacy."
+  ],
+  [
+   "Why did the search not find anything?",
+   "Search needs a real text layer. Scanned PDFs and photos of documents contain only images, so there is no text to find; draw boxes over the sensitive areas by hand instead. Also check spelling, or untick Match case for custom words."
+  ],
+  [
+   "Is my document uploaded for redaction?",
+   "No. The PDF is opened with pdf.js, searched and flattened on your device, and the new file is assembled with pdf-lib in your browser. Nothing is sent to a server, which is important when the document contains personal or confidential data."
+  ]
+ ],
+ "seo_title": "Redact PDF Online Free - Permanently Black Out Text",
+ "meta_description": "Redact PDF online for free. Black out text by hand or auto-find emails and phone numbers; marked pages are flattened so text is truly gone. No upload.",
+ "focus_keyword": "redact pdf"
+}

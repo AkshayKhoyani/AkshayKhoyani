@@ -1,0 +1,183 @@
+<style>
+#dp-root{container-type:inline-size;outline:3px dashed transparent;outline-offset:-3px;transition:outline-color .15s}
+#dp-root.dp-over{outline-color:#3b82f6}
+#dp-root .dp-lay{display:grid;gap:16px}
+#dp-root .dp-side{order:-1}
+@container (min-width:840px){#dp-root .dp-lay{grid-template-columns:minmax(0,1fr) 320px;align-items:start}#dp-root .dp-side{order:0;position:sticky;top:12px}}
+#dp-root .tk-btn:focus-visible,#dp-root .dp-pre:focus-visible,#dp-root .dp-tab:focus-visible{outline:3px solid #60a5fa;outline-offset:2px}
+#dp-root .dp-sm{padding:7px 11px;font-size:14px;box-shadow:none}
+#dp-root .dp-pres{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+#dp-root .dp-pre,#dp-root .dp-tab{padding:8px 4px;border-radius:9px;border:1px solid var(--ln);background:transparent;color:inherit;font:600 14px/1.25 inherit;font-family:inherit;cursor:pointer;transition:background .12s,border-color .12s}
+#dp-root .dp-pre:hover,#dp-root .dp-tab:hover{border-color:var(--a)}
+#dp-root .dp-pre[aria-pressed=true],#dp-root .dp-tab[aria-selected=true]{background:var(--a);border-color:var(--a);color:#fff}
+#dp-root .dp-tabs{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+#dp-root .dp-sec{border-top:1px solid var(--ln);padding-top:14px}
+#dp-root .dp-it{display:grid;grid-template-columns:56px minmax(0,1fr);gap:10px 12px;align-items:start;padding:10px;border:1px solid var(--ln);border-radius:12px}
+#dp-root .dp-it img{width:56px;height:56px;object-fit:cover;border-radius:8px;background:rgba(128,128,128,.15);display:block}
+#dp-root .dp-it .dp-acts{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:6px}
+@container (min-width:560px){#dp-root .dp-it{grid-template-columns:56px minmax(0,1fr) auto;align-items:center}#dp-root .dp-it .dp-acts{grid-column:auto}}
+#dp-root .dp-nm{font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#dp-root .dp-d{font-size:13.5px;line-height:1.5}
+#dp-root .dp-d b{font-weight:600}
+</style>
+<div class="tk-card tk-grid" id="dp-root">
+<div class="dp-lay">
+<div class="tk-grid" style="gap:12px">
+<div class="tk-drop" id="dp-drop" tabindex="0" role="button" aria-label="Choose images"><input type="file" accept="image/jpeg,image/png,image/webp,image/gif,image/bmp,image/avif,.jpg,.jpeg,.png" multiple><b>Drop JPG or PNG images here, click to choose, or press Ctrl+V</b><div class="tk-muted">See the current DPI, then set 72, 96, 150, 200, 300, 600 or any DPI · JPG and PNG are changed without re-encoding, so every pixel stays identical · nothing is uploaded</div></div>
+<div id="dp-sum" class="tk-out tk-hide" style="padding:10px 12px;font-size:14px" role="status" aria-live="polite"></div>
+<div id="dp-list" class="tk-grid" style="gap:8px"></div>
+</div>
+<div class="dp-side tk-grid" style="gap:14px">
+<div class="dp-tabs" role="tablist" aria-label="Mode"><button class="dp-tab" role="tab" id="dp-m1" aria-selected="true" data-m="meta">Change DPI only</button><button class="dp-tab" role="tab" id="dp-m2" aria-selected="false" data-m="print">Resize to print size</button></div>
+<div class="tk-muted" id="dp-mhelp" style="font-size:13.5px"></div>
+<div><span class="tk-l" id="dp-dl">New DPI</span><div class="dp-pres" role="group" aria-labelledby="dp-dl" id="dp-pres"></div></div>
+<div><label for="dp-dpi">Custom DPI (1 – 65535)</label><input type="number" id="dp-dpi" min="1" max="65535" step="1" value="300" inputmode="numeric"></div>
+<div id="dp-pw" class="tk-grid tk-hide" style="gap:12px">
+<div><label for="dp-pp">Print size</label><select id="dp-pp"><option value="">Custom…</option><option value="3.5x4.5cm">3.5 × 4.5 cm (common photo size)</option><option value="2x2in">2 × 2 inch (51 × 51 mm)</option><option value="4x6in">4 × 6 inch photo</option><option value="5x7in">5 × 7 inch photo</option><option value="21x29.7cm">A4 21 × 29.7 cm</option><option value="14.8x21cm">A5 14.8 × 21 cm</option></select></div>
+<div class="tk-row" style="grid-template-columns:1fr 1fr 84px;gap:8px;align-items:end"><div><label for="dp-pw1">Width</label><input type="number" id="dp-pw1" min="0.01" step="any" value="3.5"></div><div><label for="dp-ph1">Height</label><input type="number" id="dp-ph1" min="0.01" step="any" value="4.5"></div><div><label for="dp-pu" class="tk-muted" style="font-weight:500">Unit</label><select id="dp-pu"><option value="cm">cm</option><option value="mm">mm</option><option value="in">inch</option></select></div></div>
+<div><label for="dp-fit">If the shape differs</label><select id="dp-fit"><option value="cover">Crop to fill (exact size)</option><option value="contain">Fit inside (keep whole image)</option><option value="stretch">Stretch</option></select></div>
+<div class="tk-row" style="grid-template-columns:1fr 1fr;gap:8px"><div><label for="dp-fmt">Format</label><select id="dp-fmt"><option value="same">Same (JPG / PNG)</option><option value="image/jpeg">JPG</option><option value="image/png">PNG</option></select></div><div id="dp-qw"><label for="dp-q">JPG quality <span id="dp-qv">92</span>%</label><input type="range" id="dp-q" min="60" max="100" value="92"></div></div>
+<div id="dp-px" class="tk-out" style="padding:10px 12px;font-size:14px"></div>
+</div>
+<div class="tk-acts"><button class="tk-btn" id="dp-go" disabled title="Apply (Enter)">Set DPI</button><button class="tk-btn tk-ghost tk-hide" id="dp-zip">Download all (ZIP)</button></div>
+<div class="tk-acts"><button class="tk-btn tk-ghost dp-sm" id="dp-add">Add images</button><button class="tk-btn tk-ghost dp-sm" id="dp-reset">Start over</button></div>
+<div id="dp-st" class="tk-muted" role="status" aria-live="polite"></div>
+</div>
+</div>
+</div>
+<script>
+(function(){
+var $=function(i){return document.getElementById(i)};
+var ZIP='https://cdn.jsdelivr.net/npm/jszip@3.10.1/dist/jszip.min.js',KEY='tk-dpi-changer',PRE=[72,96,150,200,300,600];
+var root=$('dp-root'),items=[],uid=0,mode='meta',gen=0;
+function st(t,c){$('dp-st').className=c||'tk-muted';$('dp-st').textContent=t||''}
+function r16(u,o,le){return le?u[o]|u[o+1]<<8:u[o]<<8|u[o+1]}
+function r32(u,o,le){return(le?u[o]|u[o+1]<<8|u[o+2]<<16|u[o+3]<<24:u[o]<<24|u[o+1]<<16|u[o+2]<<8|u[o+3])>>>0}
+function w16(u,o,v,le){if(le){u[o]=v&255;u[o+1]=v>>8&255}else{u[o]=v>>8&255;u[o+1]=v&255}}
+function w32(u,o,v,le){v=v>>>0;if(le){u[o]=v&255;u[o+1]=v>>>8&255;u[o+2]=v>>>16&255;u[o+3]=v>>>24}else{u[o]=v>>>24;u[o+1]=v>>>16&255;u[o+2]=v>>>8&255;u[o+3]=v&255}}
+function str(u,o,n){var s='';for(var i=0;i<n&&o+i<u.length;i++)s+=String.fromCharCode(u[o+i]);return s}
+function r2(x){return Math.round(x*100)/100}
+
+/* ---------- JPEG ---------- */
+function parseJpeg(u){if(u[0]!==0xFF||u[1]!==0xD8)return null;var p=2,j={};
+while(p+4<=u.length){if(u[p]!==0xFF)return null;var m=u[p+1];if(m===0xFF){p++;continue}if(m===0x01||m>=0xD0&&m<=0xD7){p+=2;continue}var len=r16(u,p+2);if(len<2)return null;
+if(m===0xDA){j.sos=p;break}
+if(m===0xE0&&!j.jfif&&str(u,p+4,5)==='JFIF\0'&&len>=16)j.jfif=p;
+else if(m===0xE1&&j.exif===undefined&&str(u,p+4,6)==='Exif\0\0')j.exif=exif(u,p,len);
+else if(m===0xED&&j.ps===undefined&&str(u,p+4,14)==='Photoshop 3.0\0')j.ps=psRes(u,p,len);
+else if(m>=0xC0&&m<=0xCF&&m!==0xC4&&m!==0xC8&&m!==0xCC&&!j.w){j.h=r16(u,p+5);j.w=r16(u,p+7)}
+p+=2+len}
+return j.sos?j:null}
+function exif(u,s,len){var t=s+10,end=s+2+len;if(t+8>end)return null;var le=u[t]===0x49;var ifd=t+r32(u,t+4,le);if(ifd+2>end)return null;var n=r16(u,ifd,le),r={le:le};
+for(var i=0;i<n;i++){var e=ifd+2+i*12;if(e+12>end)break;var tag=r16(u,e,le),typ=r16(u,e+2,le);
+if((tag===0x11A||tag===0x11B)&&typ===5){var vo=t+r32(u,e+8,le);if(vo+8<=end)r[tag===0x11A?'x':'y']=vo}
+if(tag===0x128&&typ===3)r.u=e+8}
+return r.x||r.u?r:null}
+function psRes(u,s,len){var o=s+18,end=s+2+len;while(o+12<=end&&str(u,o,4)==='8BIM'){var id=r16(u,o+4),nl=u[o+6],p=o+6+((nl+2)&~1);if(p+4>end)break;var sz=r32(u,p),d=p+4;if(id===0x3ED&&sz>=16&&d+16<=end)return d;o=d+sz+(sz&1)}return null}
+function jpegDpi(u,j){var r={};if(j.jfif){var un=u[j.jfif+11],x=r16(u,j.jfif+12),y=r16(u,j.jfif+14);r.jfif=un===1?[x,y]:un===2?[r2(x*2.54),r2(y*2.54)]:null;r.jfifRaw=un===0?'no unit (aspect ratio '+x+':'+y+')':null}
+var e=j.exif;if(e&&e.x){var ru=e.u?r16(u,e.u,e.le):2,f=ru===3?2.54:1,den=r32(u,e.x+4,e.le),dy=e.y?r32(u,e.y+4,e.le):0;if(den&&ru!==1)r.exif=[r2(r32(u,e.x,e.le)/den*f),e.y&&dy?r2(r32(u,e.y,e.le)/dy*f):null]}
+if(j.ps){var hu=r16(u,j.ps+4),vu=r16(u,j.ps+12),h=r32(u,j.ps)/65536,v=r32(u,j.ps+8)/65536;r.ps=[r2(hu===2?h*2.54:h),r2(vu===2?v*2.54:v)]}return r}
+function setJpeg(u,dpi){var j=parseJpeg(u),out,sh=0;
+if(j.jfif){out=u.slice()}else{out=new Uint8Array(u.length+18);out.set(u.subarray(0,2),0);out.set([0xFF,0xE0,0,16,0x4A,0x46,0x49,0x46,0,1,2,1,0,0,0,0,0,0],2);out.set(u.subarray(2),20);sh=18}
+var jf=j.jfif?j.jfif:2;out[jf+11]=1;w16(out,jf+12,dpi);w16(out,jf+14,dpi);
+var e=j.exif;if(e){if(e.x){w32(out,e.x+sh,dpi,e.le);w32(out,e.x+sh+4,1,e.le)}if(e.y){w32(out,e.y+sh,dpi,e.le);w32(out,e.y+sh+4,1,e.le)}if(e.u)w16(out,e.u+sh,2,e.le)}
+if(j.ps){var d=j.ps+sh;w32(out,d,dpi*65536);w16(out,d+4,1);w32(out,d+8,dpi*65536);w16(out,d+12,1)}
+return out}
+function sameScan(a,b){var ja=parseJpeg(a),jb=parseJpeg(b);if(!ja||!jb)return false;var n=a.length-ja.sos;if(b.length-jb.sos!==n)return false;for(var i=0;i<n;i++)if(a[ja.sos+i]!==b[jb.sos+i])return false;return n}
+
+/* ---------- PNG ---------- */
+var CRC=(function(){var t=new Uint32Array(256);for(var n=0;n<256;n++){var c=n;for(var k=0;k<8;k++)c=c&1?0xEDB88320^c>>>1:c>>>1;t[n]=c>>>0}return t})();
+function crc(u,o,n){var c=0xFFFFFFFF;for(var i=0;i<n;i++)c=CRC[(c^u[o+i])&255]^c>>>8;return(c^0xFFFFFFFF)>>>0}
+function parsePng(u){if(str(u,0,8)!=='\x89PNG\r\n\x1a\n')return null;var o=8,ch=[];while(o+12<=u.length){var len=r32(u,o),ty=str(u,o+4,4);if(o+12+len>u.length)return null;ch.push({o:o,len:len,t:ty});o+=12+len;if(ty==='IEND')break}return ch.length&&ch[0].t==='IHDR'?ch:null}
+function pngInfo(u,ch){var r={w:r32(u,16),h:r32(u,20)};ch.forEach(function(c){if(c.t==='pHYs'&&c.len===9){var x=r32(u,c.o+8),y=r32(u,c.o+12),un=u[c.o+16];r.phys=un===1?[r2(x*0.0254),r2(y*0.0254)]:null;r.ppm=x;r.physRaw=un===1?null:'no unit (aspect ratio '+x+':'+y+')'}});return r}
+function setPng(u,dpi){var ch=parsePng(u),ppm=Math.round(dpi/0.0254),ph=new Uint8Array(21);w32(ph,0,9);ph.set([0x70,0x48,0x59,0x73],4);w32(ph,8,ppm);w32(ph,12,ppm);ph[16]=1;w32(ph,17,crc(ph,4,13));
+var parts=[u.subarray(0,8)];ch.forEach(function(c){if(c.t==='pHYs')return;parts.push(u.subarray(c.o,c.o+12+c.len));if(c.t==='IHDR')parts.push(ph)});
+var n=0;parts.forEach(function(p){n+=p.length});var out=new Uint8Array(n),o=0;parts.forEach(function(p){out.set(p,o);o+=p.length});return out}
+function idat(u){var ch=parsePng(u)||[],a=[];ch.forEach(function(c){if(c.t==='IDAT'||c.t==='fdAT')a.push(u.subarray(c.o+8,c.o+8+c.len))});return a}
+function sameIdat(a,b){var x=idat(a),y=idat(b),n=0;if(x.length!==y.length)return false;for(var i=0;i<x.length;i++){if(x[i].length!==y[i].length)return false;for(var k=0;k<x[i].length;k++)if(x[i][k]!==y[i][k])return false;n+=x[i].length}return n}
+
+/* ---------- info ---------- */
+function analyse(t){var u=t.u;if(u[0]===0xFF&&u[1]===0xD8){var j=parseJpeg(u);if(!j)return{err:'This JPG looks damaged (no image data found).'};var d=jpegDpi(u,j);
+var eff=d.exif||d.jfif||d.ps,src=d.exif?'EXIF':d.jfif?'JFIF':d.ps?'Photoshop':'';return{kind:'jpg',w:j.w,h:j.h,d:d,eff:eff?eff[0]:0,src:src}}
+var ch=parsePng(u);if(ch){var p=pngInfo(u,ch);return{kind:'png',w:p.w,h:p.h,d:{phys:p.phys,physRaw:p.physRaw,ppm:p.ppm},eff:p.phys?p.phys[0]:0,src:p.phys?'pHYs':''}}
+return{kind:'other'}}
+function dpiTxt(a){if(a.kind==='other')return'';var d=a.d,s=[];
+if(a.kind==='jpg'){if(d.jfif)s.push('JFIF '+d.jfif[0]+(d.jfif[1]!==d.jfif[0]?' × '+d.jfif[1]:''));else if(d.jfifRaw)s.push('JFIF '+d.jfifRaw);if(d.exif)s.push('EXIF '+d.exif[0]+(d.exif[1]&&d.exif[1]!==d.exif[0]?' × '+d.exif[1]:''));if(d.ps)s.push('Photoshop '+d.ps[0])}
+else{if(d.phys)s.push('pHYs '+d.phys[0]+' ('+d.ppm+' px/m)');else if(d.physRaw)s.push('pHYs '+d.physRaw)}
+return a.eff?'<b>'+a.eff+' DPI</b> <span class="tk-muted">('+s.join(' · ')+')</span>':'<b>not set</b>'+(s.length?' <span class="tk-muted">('+s.join(' · ')+')</span>':'')+' <span class="tk-muted">– apps then assume 72 or 96</span>'}
+function inch(px,dpi){return px/dpi}
+function psize(w,h,dpi){return r2(w/dpi*2.54)+' × '+r2(h/dpi*2.54)+' cm ('+r2(w/dpi)+' × '+r2(h/dpi)+' in)'}
+
+/* ---------- options ---------- */
+function dpi(){var v=Math.round(+$('dp-dpi').value);return v>=1&&v<=65535?v:0}
+function toIn(v){var u=$('dp-pu').value;return u==='cm'?v/2.54:u==='mm'?v/25.4:v}
+function target(){var d=dpi(),w=+$('dp-pw1').value,h=+$('dp-ph1').value;if(!d||!(w>0)||!(h>0))return null;return[Math.max(1,Math.round(toIn(w)*d)),Math.max(1,Math.round(toIn(h)*d))]}
+function save(){try{localStorage.setItem(KEY,JSON.stringify({m:mode,d:$('dp-dpi').value,w:$('dp-pw1').value,h:$('dp-ph1').value,u:$('dp-pu').value,p:$('dp-pp').value,f:$('dp-fit').value,fmt:$('dp-fmt').value,q:$('dp-q').value}))}catch(e){}}
+function restore(){try{var o=JSON.parse(localStorage.getItem(KEY)||'null');if(!o)return;mode=o.m==='print'?'print':'meta';$('dp-dpi').value=o.d||300;$('dp-pw1').value=o.w||3.5;$('dp-ph1').value=o.h||4.5;$('dp-pu').value=o.u||'cm';$('dp-pp').value=o.p||'';$('dp-fit').value=o.f||'cover';$('dp-fmt').value=o.fmt||'same';$('dp-q').value=o.q||92}catch(e){}}
+restore();
+PRE.forEach(function(v){var b=document.createElement('button');b.type='button';b.className='dp-pre';b.textContent=v;b.dataset.v=v;b.setAttribute('aria-label',v+' DPI');b.onclick=function(){$('dp-dpi').value=v;changed(true)};$('dp-pres').appendChild(b)});
+$('dp-pres').insertAdjacentHTML('beforeend','<button type="button" class="dp-pre" id="dp-cus" aria-label="Custom DPI">Custom</button>');$('dp-cus').onclick=function(){$('dp-dpi').focus();$('dp-dpi').select()};
+function ui(){[].forEach.call($('dp-pres').children,function(b){b.setAttribute('aria-pressed',String(b.dataset.v?+b.dataset.v===dpi():PRE.indexOf(dpi())<0))});
+$('dp-m1').setAttribute('aria-selected',String(mode==='meta'));$('dp-m2').setAttribute('aria-selected',String(mode==='print'));$('dp-pw').classList.toggle('tk-hide',mode!=='print');
+$('dp-mhelp').textContent=mode==='meta'?'Only the DPI number stored in the file changes. Pixels, quality and size in pixels stay exactly the same – the printed size changes instead.':'Enter the paper size you need: the image is resampled to exactly the right number of pixels for that size at the chosen DPI, and the DPI is saved in the file.';
+$('dp-go').textContent=mode==='meta'?'Set DPI':'Resize and set DPI';$('dp-qw').classList.toggle('tk-hide',$('dp-fmt').value==='image/png');
+var t=target(),d=dpi();$('dp-px').innerHTML=t?'Output: <b>'+t[0]+' × '+t[1]+' px</b> at '+d+' DPI'+($('dp-fit').value==='contain'?' (maximum – the whole image is kept inside)':'')+'<br><span class="tk-muted">Pixels = size in inches × DPI (1 inch = 2.54 cm).</span>':'<span class="tk-err">Enter a width, height and DPI.</span>';
+if(!d)st('Enter a DPI between 1 and 65535.','tk-err')}
+var deb=0;function changed(now){ui();save();if(!items.length||!dpi())return;clearTimeout(deb);deb=setTimeout(runAll,now?0:mode==='print'?600:250)}
+[$('dp-m1'),$('dp-m2')].forEach(function(b){b.onclick=function(){mode=b.dataset.m;changed(true)}});
+$('dp-pp').onchange=function(){var v=this.value.match(/^([\d.]+)x([\d.]+)(cm|in)$/);if(v){$('dp-pw1').value=v[1];$('dp-ph1').value=v[2];$('dp-pu').value=v[3]}changed(true)};
+['dp-dpi','dp-pw1','dp-ph1'].forEach(function(i){$(i).addEventListener('input',function(){if(i!=='dp-dpi')$('dp-pp').value='';changed(false)});$(i).addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();changed(true)}})});
+$('dp-q').addEventListener('input',function(){$('dp-qv').textContent=this.value});
+['dp-pu','dp-fit','dp-fmt','dp-q'].forEach(function(i){$(i).addEventListener('change',function(){if(i==='dp-pu')$('dp-pp').value='';changed(true)})});
+$('dp-qv').textContent=$('dp-q').value;ui();
+
+/* ---------- files ---------- */
+function prefetch(){if(!window.JSZip)TK.load(ZIP).catch(function(){})}
+function addFiles(fs){var a=[].slice.call(fs).filter(function(f){return /^image\//.test(f.type)||/\.(jpe?g|png)$/i.test(f.name||'')});if(!a.length){st('Please choose JPG or PNG images.','tk-err');return}
+prefetch();Promise.all(a.map(function(f){return f.arrayBuffer().then(function(b){var t={id:++uid,f:f,u:new Uint8Array(b),name:((f.name||'').replace(/\.[^.]+$/,'')||'image').slice(0,80),url:URL.createObjectURL(f)};t.a=analyse(t);return t})})).then(function(ts){items=items.concat(ts);$('dp-go').disabled=false;list();runAll()},function(){st('A file could not be read.','tk-err')})}
+TK.drop($('dp-drop'),addFiles);
+$('dp-drop').addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();$('dp-drop').querySelector('input').click()}});
+$('dp-drop').addEventListener('mouseenter',prefetch);$('dp-drop').addEventListener('focus',prefetch);
+root.addEventListener('dragover',function(e){if(e.dataTransfer&&[].indexOf.call(e.dataTransfer.types||[],'Files')>=0){e.preventDefault();root.classList.add('dp-over')}});
+root.addEventListener('dragleave',function(e){if(!root.contains(e.relatedTarget))root.classList.remove('dp-over')});
+root.addEventListener('drop',function(e){root.classList.remove('dp-over');if(e.defaultPrevented)return;if(e.dataTransfer&&e.dataTransfer.files.length){e.preventDefault();addFiles(e.dataTransfer.files)}});
+document.addEventListener('paste',function(e){if(!root.isConnected||!e.clipboardData)return;var fs=[];[].forEach.call(e.clipboardData.items||[],function(x){if(x.kind==='file'&&/^image\//.test(x.type)){var f=x.getAsFile();if(f)fs.push(f)}});if(fs.length){e.preventDefault();addFiles(fs)}});
+$('dp-add').onclick=function(){$('dp-drop').querySelector('input').click()};
+$('dp-reset').onclick=function(){gen++;items.forEach(function(t){URL.revokeObjectURL(t.url)});items=[];list();$('dp-go').disabled=true;st('Cleared. Add new images to start again.')};
+function row(t){var a=t.a,r=t.r,h='<img src="'+t.url+'" alt=""><div class="dp-d" style="min-width:0"><div class="dp-nm" title="'+TK.esc(t.f.name||t.name)+'">'+TK.esc(t.f.name||t.name)+'</div>';
+if(a.err)h+='<span class="tk-err">'+TK.esc(a.err)+'</span>';
+else{if(a.kind!=='other')h+=a.kind.toUpperCase()+' · '+a.w+' × '+a.h+' px · '+TK.size(t.f.size)+'<br>Current: '+dpiTxt(a)+(a.eff?'<br><span class="tk-muted">Prints at '+psize(a.w,a.h,a.eff)+'</span>':'');else h+='<span class="tk-muted">'+TK.size(t.f.size)+' · '+(mode==='print'?'will be saved as PNG (or JPG) with the new DPI.':'this format has no editable DPI – use Resize to print size to save it as JPG or PNG with a DPI.')+'</span>';
+if(t.err)h+='<br><span class="tk-err">'+TK.esc(t.err)+'</span>';
+if(r)h+='<br>New: <b>'+r.dpi+' DPI</b>'+(r.w!==a.w||r.h!==a.h||r.re?' · <b>'+r.w+' × '+r.h+' px</b>':'')+' · '+TK.size(r.blob.size)+'<br><span class="tk-muted">Prints at '+psize(r.w,r.h,r.dpi)+'</span><br>'+(r.same?'<span class="tk-ok" style="font-weight:500">Image data verified byte-identical ('+r.same.toLocaleString('en-IN')+' bytes) – no quality loss</span>':'<span class="tk-muted">Resampled to the new pixel size'+(r.type==='image/jpeg'?' (JPG quality '+r.q+'%)':' (lossless PNG)')+'</span>')}
+h+='</div><div class="dp-acts">'+(r?'<button class="tk-btn dp-sm" data-a="dl" aria-label="Download '+TK.esc(t.name)+'">Download</button>':'')+'<button class="tk-btn tk-ghost dp-sm" data-a="rm" aria-label="Remove '+TK.esc(t.name)+'">Remove</button></div>';return h}
+function list(){var L=$('dp-list');L.innerHTML='';items.forEach(function(t){var d=document.createElement('div');d.className='dp-it';d.dataset.id=t.id;d.innerHTML=row(t);L.appendChild(d)});var done=items.filter(function(t){return t.r});$('dp-zip').classList.toggle('tk-hide',done.length<2);
+$('dp-sum').classList.toggle('tk-hide',!items.length);$('dp-drop').style.padding=items.length?'16px':'';if(items.length)$('dp-sum').innerHTML='<b>'+done.length+' of '+items.length+'</b> image(s) ready'+(done.length?' at <b>'+done[0].r.dpi+' DPI</b>':'')+(mode==='meta'?' · DPI written into the file, pixels untouched':' · resized for print')+'.'}
+$('dp-list').addEventListener('click',function(e){var b=e.target.closest('button[data-a]');if(!b)return;var id=+b.closest('.dp-it').dataset.id,t=items.filter(function(x){return x.id===id})[0];if(!t)return;
+if(b.dataset.a==='dl'&&t.r)TK.dl(t.r.blob,t.r.name);else if(b.dataset.a==='rm'){URL.revokeObjectURL(t.url);items=items.filter(function(x){return x!==t});list();if(!items.length)$('dp-go').disabled=true}});
+
+/* ---------- apply ---------- */
+function decode(f){return createImageBitmap(f,{imageOrientation:'from-image'}).catch(function(){return createImageBitmap(f)})}
+function toBlob(c,type,q){return new Promise(function(res,rej){c.toBlob(function(b){b?res(b):rej(new Error('encode'))},type,q)})}
+async function printOne(t,d){var tg=target();if(!tg)throw new Error('Enter a width, height and DPI.');var bmp=await decode(t.f).catch(function(){throw new Error('This image could not be opened by your browser.')});
+var W=bmp.width,H=bmp.height,tw=tg[0],th=tg[1],sx=0,sy=0,sw=W,sh=H,fit=$('dp-fit').value;
+if(fit==='cover'){var r=tw/th;if(W/H>r){sw=Math.round(H*r);sx=Math.round((W-sw)/2)}else{sh=Math.round(W/r);sy=Math.round((H-sh)/2)}}
+else if(fit==='contain'){var k=Math.min(tw/W,th/H);tw=Math.max(1,Math.round(W*k));th=Math.max(1,Math.round(H*k))}
+if(tw*th>268e6)throw new Error('That print size needs too many pixels for the browser – lower the DPI or size.');
+var f=$('dp-fmt').value,type=f==='same'?(t.a.kind==='jpg'?'image/jpeg':'image/png'):f,q=+$('dp-q').value;
+var c=document.createElement('canvas');c.width=tw;c.height=th;var x=c.getContext('2d');if(type==='image/jpeg'){x.fillStyle='#fff';x.fillRect(0,0,tw,th)}
+var s=null;try{s=await createImageBitmap(bmp,sx,sy,sw,sh,{resizeWidth:tw,resizeHeight:th,resizeQuality:'high'})}catch(e){}
+x.imageSmoothingQuality='high';if(s){x.drawImage(s,0,0);s.close()}else x.drawImage(bmp,sx,sy,sw,sh,0,0,tw,th);if(bmp.close)bmp.close();
+var b=await toBlob(c,type,q/100),u=new Uint8Array(await b.arrayBuffer()),out=type==='image/jpeg'?setJpeg(u,d):setPng(u,d);c.width=c.height=0;
+return{blob:new Blob([out],{type:type}),dpi:d,w:tw,h:th,type:type,q:q,re:1,name:t.name+'-'+d+'dpi-'+tw+'x'+th+(type==='image/jpeg'?'.jpg':'.png')}}
+function metaOne(t,d){var a=t.a,out,same;if(a.kind==='jpg'){out=setJpeg(t.u,d);same=sameScan(t.u,out)}else if(a.kind==='png'){out=setPng(t.u,d);same=sameIdat(t.u,out)}else throw new Error('Only JPG and PNG files store a DPI that can be changed without re-saving. Switch to Resize to print size to convert it.');
+if(!same)throw new Error('Verification failed – the file was not changed.');var ext=a.kind==='jpg'?(/\.jpeg$/i.test(t.f.name||'')?'.jpeg':'.jpg'):'.png';
+return{blob:new Blob([out],{type:a.kind==='jpg'?'image/jpeg':'image/png'}),dpi:d,w:a.w,h:a.h,same:same,name:t.name+'-'+d+'dpi'+ext}}
+async function runAll(){var d=dpi();if(!d||!items.length)return;var g=++gen,t0=performance.now(),ok=0;
+for(var i=0;i<items.length;i++){var t=items[i];t.err='';t.r=null;if(t.a.err)continue;try{var r=mode==='meta'?metaOne(t,d):await printOne(t,d);if(g!==gen)return;t.r=r;ok++}catch(e){if(g!==gen)return;t.err=e.message||'Failed.'}if(mode==='print'){list();await new Promise(function(r){setTimeout(r,0)})}}
+list();var ms=Math.round(performance.now()-t0);st(ok?ok+' of '+items.length+' image(s) set to '+d+' DPI in '+ms+' ms. Use Download'+(ok>1?' or Download all (ZIP).':'.'):'No image could be changed – see the messages above.',ok?'tk-ok':'tk-err')}
+$('dp-go').onclick=function(){runAll()};
+$('dp-zip').onclick=function(){var z=this,done=items.filter(function(t){return t.r});z.disabled=true;z.textContent='Preparing ZIP…';
+TK.load(ZIP).then(function(){var zz=new JSZip(),used={};done.forEach(function(t){var n=t.r.name,k=1;while(used[n])n=t.r.name.replace(/(\.[^.]+)$/,'-'+(++k)+'$1');used[n]=1;zz.file(n,t.r.blob)});return zz.generateAsync({type:'blob'})}).then(function(b){TK.dl(b,'images-'+done[0].r.dpi+'dpi.zip');z.disabled=false;z.textContent='Download all (ZIP)'}).catch(function(){z.disabled=false;z.textContent='ZIP failed – try again'})};
+document.addEventListener('keydown',function(e){if(!root.isConnected||e.key!=='Enter'||!items.length)return;var a=document.activeElement;if(!root.contains(a)||/INPUT|TEXTAREA|SELECT|BUTTON/.test(a.tagName))return;e.preventDefault();runAll()});
+})();
+</script>

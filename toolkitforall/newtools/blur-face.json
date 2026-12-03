@@ -1,0 +1,35 @@
+{
+ "slug": "blur-face",
+ "title": "Blur Face",
+ "category": "image-tools",
+ "icon": "ScanFace",
+ "short_desc": "Blur, pixelate or black out faces in any photo automatically. Faces are detected in your browser, then you fine-tune and download in full resolution.",
+ "intro": "Hide faces in photos before you share them online. This tool finds faces automatically with a small AI face detector that runs inside your browser, then blurs, pixelates or covers each one with a solid box. You decide which faces stay hidden: click any box to switch it off, or drag on the photo to add your own boxes for missed faces, number plates, name badges or screens. Adjust strength, shape and margin, then download the finished image as PNG or JPG at its original resolution. Your photo is never uploaded.",
+ "how": [
+  "Drop a photo or click to choose one; faces are detected automatically.",
+  "Pick blur, pixelate or solid box, and set the strength, shape and margin.",
+  "Click a box to turn it off, or drag on the photo to add a box by hand.",
+  "Choose PNG or JPG and download the blurred photo in full resolution."
+ ],
+ "faq": [
+  [
+   "Is my photo uploaded anywhere?",
+   "No. The face detector (Google MediaPipe BlazeFace) is downloaded once and runs entirely in your browser. The photo is processed on your own device and never sent to a server, so it is safe for private pictures."
+  ],
+  [
+   "What if a face is not detected?",
+   "Drag on the photo to draw a box around it and it is blurred straight away. You can also tick the option to search for small faces, which scans the image in overlapping tiles to catch people further from the camera."
+  ],
+  [
+   "Can I keep some faces visible?",
+   "Yes. Every detected face gets a numbered box. Click a box in the preview, or untick it in the list below, to leave that face unblurred. Use Blur all or Blur none to change every box at once."
+  ],
+  [
+   "Does it reduce image quality?",
+   "Only the boxed areas change. The download is rendered at the original pixel size of your photo. Choose PNG for a lossless file or JPG with adjustable quality for a smaller file that is easier to share."
+  ]
+ ],
+ "seo_title": "Blur Face in Photo Online – Free, Private & Automatic",
+ "meta_description": "Blur face in photo online for free. Faces are detected automatically in your browser, then blurred, pixelated or boxed. Download in full quality, no upload.",
+ "focus_keyword": "blur face in photo"
+}

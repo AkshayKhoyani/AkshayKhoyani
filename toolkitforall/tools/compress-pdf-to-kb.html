@@ -1,0 +1,385 @@
+<style>
+#ck-root{position:relative}
+#ck-root :focus-visible{outline:2px solid var(--a);outline-offset:2px}
+#ck-root .ck-sm{padding:7px 12px;font-size:14px;border-radius:9px}
+#ck-root .ck-on{border-color:var(--a);background:rgba(var(--a2),.14)}
+.ck-file{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;justify-content:space-between;border:1px solid var(--ln);border-radius:12px;padding:10px 12px}
+.ck-file b{overflow-wrap:anywhere}
+.ck-grp{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+#ck-main{display:grid;gap:14px;grid-template-columns:minmax(0,1fr)}
+.ck-sec{border:1px solid var(--ln);border-radius:12px;padding:12px;display:grid;gap:10px;min-width:0}
+.ck-sec>.tk-l{margin:0}
+.ck-chips{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+#ck-root .ck-chip{padding:8px 4px;font-size:14px;border-radius:9px;white-space:nowrap}
+.ck-2{display:grid;grid-template-columns:minmax(0,1fr) 90px;gap:8px}
+#ck-thumbs{display:grid;grid-template-columns:repeat(auto-fill,minmax(92px,1fr));gap:10px;max-height:clamp(260px,52vh,640px);overflow:auto;padding:4px 4px 8px;overscroll-behavior:contain}
+.ck-th{background:none;border:2px solid transparent;border-radius:9px;padding:4px;cursor:pointer;color:inherit;font:inherit;text-align:center;transition:border-color .15s,background .15s}
+.ck-th:hover{background:rgba(128,128,128,.12)}
+.ck-th.ck-cur{border-color:var(--a);background:rgba(var(--a2),.1)}
+.ck-tc{position:relative;display:block;width:100%;aspect-ratio:1/1.414;background:#fff;box-shadow:0 1px 4px rgba(0,0,0,.28);border-radius:2px;overflow:hidden}
+.ck-tc canvas{position:absolute;left:0;top:0;width:100%;height:100%;animation:ckf .25s ease}
+.ck-tn{display:block;font-size:11.5px;opacity:.75;margin-top:4px;line-height:1.2}
+.ck-cmp{display:grid;gap:10px;grid-template-columns:minmax(0,1fr)}
+@media(min-width:620px){.ck-cmp.ck-two{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+.ck-cw{border:1px solid var(--ln);border-radius:10px;background:rgba(128,128,128,.13);overflow:auto;max-height:clamp(280px,60vh,760px);padding:8px;overscroll-behavior:contain}
+.ck-cw canvas{display:block;margin:0 auto;background:#fff;box-shadow:0 1px 6px rgba(0,0,0,.3)}
+.ck-cl{font-size:13px;font-weight:600;opacity:.85;margin:0 0 6px}
+.ck-steps{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.ck-steps li{display:flex;gap:10px;align-items:flex-start;font-size:14px;opacity:.55}
+.ck-steps li.ck-run,.ck-steps li.ck-done,.ck-steps li.ck-skip,.ck-steps li.ck-fail{opacity:1}
+.ck-dot{flex:none;width:20px;height:20px;border-radius:50%;border:2px solid var(--ln);display:inline-flex;align-items:center;justify-content:center;font:700 11px/1 system-ui,sans-serif;margin-top:1px}
+.ck-run .ck-dot{border-color:var(--a);border-top-color:transparent;animation:ckspin .8s linear infinite}
+.ck-done .ck-dot{border-color:#16a34a;background:#16a34a;color:#fff}
+.ck-fail .ck-dot{border-color:#f59e0b;background:#f59e0b;color:#fff}
+.ck-steps small{display:block;opacity:.75;font-size:12.5px}
+.ck-warn{border:1px solid rgba(245,158,11,.55);background:rgba(245,158,11,.1);border-radius:10px;padding:10px 12px;font-size:14px}
+#ck-res{animation:ckf .25s ease}
+#ck-res.ck-good{border-color:rgba(22,163,74,.55)}
+.ck-big{font-size:1.15em}
+#ck-root.ck-dz::after{content:'Drop the PDF to open it';position:absolute;inset:0;border:2px dashed var(--a);border-radius:16px;background:rgba(var(--a2),.14);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:18px;z-index:9;pointer-events:none}
+.ck-kbd{font-size:12.5px;opacity:.68;line-height:1.5}
+.ck-kbd kbd{font:600 11px ui-monospace,Menlo,Consolas,monospace;border:1px solid var(--ln);border-bottom-width:2px;border-radius:4px;padding:0 4px}
+@keyframes ckf{from{opacity:0;transform:translateY(3px)}}
+@keyframes ckspin{to{transform:rotate(360deg)}}
+#ck-res .tk-stat{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(max-width:899px){#ck-panel{order:-1}#ck-thumbs{max-height:300px}}
+@media(max-width:600px){#ck-root .ck-sm{padding:6px 9px;font-size:13px}.ck-chips{grid-template-columns:repeat(4,minmax(0,1fr))}#ck-root .ck-chip{font-size:13px;padding:7px 2px}}
+@media(min-width:900px){#ck-main{grid-template-columns:minmax(0,1fr) 330px;align-items:start}#ck-panel{position:sticky;top:12px}}
+</style>
+<div class="tk-card tk-grid" id="ck-root">
+<div class="tk-drop" id="ck-drop" tabindex="0" role="button" aria-label="Choose a PDF file to compress"><input type="file" accept="application/pdf,.pdf"><b>Drop a PDF here or click to choose</b><div class="tk-muted">Compress to an exact size such as 100 KB, 200 KB or 1 MB · runs in your browser · nothing is uploaded</div></div>
+<div id="ck-app" class="tk-grid tk-hide">
+<div class="ck-file"><div style="min-width:0"><b id="ck-fname"></b> <span class="tk-muted" id="ck-finfo"></span><div class="tk-muted" id="ck-anal" style="font-size:13px"></div></div><div class="ck-grp"><button type="button" class="tk-btn tk-ghost ck-sm" id="ck-another">Open another PDF</button><button type="button" class="tk-btn tk-ghost ck-sm" id="ck-reset">Start over</button></div></div>
+<div id="ck-main">
+<div class="tk-grid" style="gap:12px;min-width:0">
+<div class="ck-sec">
+<div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between"><span class="tk-l" style="margin:0">Page previews</span><div class="ck-grp" role="group" aria-label="Which file to preview"><button type="button" class="tk-btn tk-ghost ck-sm ck-on" id="ck-vo" aria-pressed="true">Original</button><button type="button" class="tk-btn tk-ghost ck-sm" id="ck-vr" aria-pressed="false" disabled>Result</button></div></div>
+<div id="ck-thumbs" role="list" aria-label="Pages"></div>
+</div>
+<div class="ck-sec" id="ck-cmpsec">
+<div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between"><span class="tk-l" style="margin:0" id="ck-cmpt">Page 1</span><div class="ck-grp" role="group" aria-label="Zoom"><button type="button" class="tk-btn tk-ghost ck-sm" id="ck-prev" aria-label="Previous page">&lsaquo;</button><button type="button" class="tk-btn tk-ghost ck-sm" id="ck-next" aria-label="Next page">&rsaquo;</button><button type="button" class="tk-btn tk-ghost ck-sm" id="ck-zout" aria-label="Zoom out" title="Zoom out (-)">&minus;</button><button type="button" class="tk-btn tk-ghost ck-sm" id="ck-zfit" title="Fit width" style="min-width:58px">Fit</button><button type="button" class="tk-btn tk-ghost ck-sm" id="ck-zin" aria-label="Zoom in" title="Zoom in (+)">+</button></div></div>
+<div class="ck-cmp" id="ck-cmp"><div style="min-width:0"><p class="ck-cl" id="ck-col">Original</p><div class="ck-cw" id="ck-cwo"><canvas id="ck-co"></canvas></div></div><div style="min-width:0" id="ck-crcol" class="tk-hide"><p class="ck-cl" id="ck-crl">Result</p><div class="ck-cw" id="ck-cwr"><canvas id="ck-cr"></canvas></div></div></div>
+<div class="tk-muted" style="font-size:13px">Zoom in to compare sharpness of the original and the compressed result side by side.</div>
+</div>
+</div>
+<div id="ck-panel" class="tk-grid" style="gap:12px;align-content:start">
+<div class="ck-sec"><span class="tk-l">Target file size (maximum)</span>
+<div class="ck-chips" id="ck-chips" role="group" aria-label="Target size presets"></div>
+<div id="ck-custw" class="tk-hide"><label for="ck-cn" style="font-weight:500">Custom size</label><div class="ck-2"><input type="number" id="ck-cn" min="1" step="any" value="150" aria-label="Custom target size"><select id="ck-cu" aria-label="Unit"><option value="KB">KB</option><option value="MB">MB</option></select></div></div>
+<div><label for="ck-base" style="font-weight:500">How to count 1 KB</label><select id="ck-base"><option value="1000">1 KB = 1000 bytes (safest)</option><option value="1024">1 KB = 1024 bytes</option></select></div>
+<div class="tk-muted" id="ck-tinfo" style="font-size:13.5px"></div>
+</div>
+<div class="ck-sec"><span class="tk-l">Options</span>
+<label class="tk-chk"><input type="checkbox" id="ck-meta" checked>Remove metadata and thumbnails</label>
+<label class="tk-chk"><input type="checkbox" id="ck-auto">If needed, convert pages to images automatically (text no longer selectable)</label>
+<label class="tk-chk"><input type="checkbox" id="ck-gray">Grayscale when converting pages to images</label>
+</div>
+<button type="button" class="tk-btn tk-full" id="ck-go">Compress PDF</button>
+<div class="ck-kbd"><kbd>Enter</kbd> compress · <kbd>Esc</kbd> cancel · <kbd>&larr;</kbd> <kbd>&rarr;</kbd> pages · <kbd>+</kbd> <kbd>-</kbd> zoom</div>
+<div class="ck-sec tk-hide" id="ck-prog" aria-live="polite"><span class="tk-l">Progress</span>
+<ol class="ck-steps"><li id="ck-s1"><span class="ck-dot">1</span><span>Lossless clean-up<small></small></span></li><li id="ck-s2"><span class="ck-dot">2</span><span>Recompress images (text stays sharp)<small></small></span></li><li id="ck-s3"><span class="ck-dot">3</span><span>Maximum: pages to images<small></small></span></li></ol>
+<div class="tk-bar"><i id="ck-bar" style="width:0"></i></div>
+<div class="tk-muted" id="ck-ptxt" style="font-size:13.5px"></div>
+<button type="button" class="tk-btn tk-ghost ck-sm" id="ck-cancel">Cancel</button>
+</div>
+<div class="ck-sec tk-hide" id="ck-res" aria-live="polite">
+<span class="tk-l" id="ck-rtitle">Result</span>
+<div class="tk-stat"><div><b id="ck-ro"></b><span>Original</span></div><div><b id="ck-rr"></b><span>Result</span></div><div><b id="ck-rt"></b><span>Target</span></div><div><b id="ck-rs"></b><span>Smaller by</span></div></div>
+<div id="ck-rmsg" style="font-size:14px"></div>
+<div id="ck-maxw" class="ck-warn tk-hide"><b>Maximum compression</b> turns every page into a picture. The file gets much smaller, but text can no longer be selected, searched or copied, and links and form fields stop working.<div class="tk-acts" style="margin-top:10px"><button type="button" class="tk-btn ck-sm" id="ck-max">Use maximum compression</button></div></div>
+<div class="tk-acts"><button type="button" class="tk-btn" id="ck-dl">Download PDF</button><button type="button" class="tk-btn tk-ghost" id="ck-reset2">Start over</button></div>
+<div class="tk-muted" id="ck-rdet" style="font-size:12.5px"></div>
+</div>
+</div>
+</div>
+<div id="ck-st" class="tk-hide" role="status"></div>
+</div>
+<div id="ck-st0" role="alert" class="tk-hide"></div>
+</div>
+<script>
+(function(){
+var $=function(i){return document.getElementById(i)};
+var CDN='https://cdn.jsdelivr.net/npm/',PJ=CDN+'pdfjs-dist@3.11.174/build/pdf.min.js',PW=CDN+'pdfjs-dist@3.11.174/build/pdf.worker.min.js',PL=CDN+'pdf-lib@1.17.1/dist/pdf-lib.min.js',LS='tk-compress-pdf-kb';
+var PRE=[[50,'KB'],[100,'KB'],[200,'KB'],[300,'KB'],[500,'KB'],[1,'MB'],[2,'MB']];
+/* image recompression ladder: [max DPI relative to the page, JPEG quality] from best to smallest */
+var LV=[[300,.85],[250,.82],[200,.8],[170,.76],[150,.72],[150,.62],[130,.6],[115,.56],[100,.52],[90,.48],[80,.45],[72,.42],[64,.4],[56,.38],[48,.36],[40,.34],[34,.32],[28,.3],[24,.28]];
+/* page-to-image ladder */
+var RD=[200,150,120,100,85,72,60,50,40,32,25,20],RQ=[.85,.75,.65,.55,.45,.36,.28,.2];
+var root=$('ck-root'),fin=$('ck-drop').querySelector('input'),thumbsEl=$('ck-thumbs');
+var F=null,R=null,resPdf=null,view='o',job=null,busy=false,warm=null,openTok=0,cur=1,zoom=1,thumbs=[],io=null,tq=[],tBusy=false,sel='200KB',cmpTok=0;
+
+function st(t,c){var a=!$('ck-app').classList.contains('tk-hide'),e=$(a?'ck-st':'ck-st0');$(a?'ck-st0':'ck-st').classList.add('tk-hide');e.className=c||'tk-muted';e.textContent=t||'';e.classList.toggle('tk-hide',!t)}
+function secs(ms){return ms<1000?Math.round(ms)+' ms':(ms/1000).toFixed(1)+' s'}
+function tick(){return new Promise(function(r){setTimeout(r,0)})}
+function nf(n){return Number(n).toLocaleString('en-IN')}
+function kb(b){var B=base();return b<B*B?(b/B).toFixed(1)+' KB':(b/B/B).toFixed(2)+' MB'}
+function base(){return +$('ck-base').value||1000}
+function chk(){if(job&&job.c){var e=new Error('cancelled');e.cancel=1;throw e}}
+
+/* ---------- remembered options ---------- */
+function prefs(){try{return JSON.parse(localStorage.getItem(LS)||'{}')||{}}catch(e){return{}}}
+function savePrefs(){try{localStorage.setItem(LS,JSON.stringify({sel:sel,cn:$('ck-cn').value,cu:$('ck-cu').value,base:$('ck-base').value,meta:$('ck-meta').checked,auto:$('ck-auto').checked,gray:$('ck-gray').checked}))}catch(e){}}
+
+/* ---------- target size ---------- */
+(function(){var h='';PRE.forEach(function(p){var k=p[0]+p[1];h+='<button type="button" class="tk-btn tk-ghost ck-chip" data-k="'+k+'" aria-pressed="false">'+p[0]+' '+p[1]+'</button>'});h+='<button type="button" class="tk-btn tk-ghost ck-chip" data-k="c" aria-pressed="false">Custom</button>';$('ck-chips').innerHTML=h;
+ var p=prefs();if(p.sel)sel=p.sel;if(p.cn)$('ck-cn').value=p.cn;if(p.cu)$('ck-cu').value=p.cu;if(p.base)$('ck-base').value=p.base;['meta','auto','gray'].forEach(function(k){if(typeof p[k]==='boolean')$('ck-'+k).checked=p[k]});setSel(sel)})();
+function setSel(k){if(k!=='c'&&!PRE.some(function(p){return p[0]+p[1]===k}))k='200KB';sel=k;[].forEach.call($('ck-chips').children,function(b){var on=b.dataset.k===k;b.classList.toggle('ck-on',on);b.setAttribute('aria-pressed',on)});$('ck-custw').classList.toggle('tk-hide',k!=='c');tinfo()}
+function target(){var n,u;if(sel==='c'){n=parseFloat($('ck-cn').value);u=$('ck-cu').value}else{var m=/^([\d.]+)(KB|MB)$/.exec(sel);n=+m[1];u=m[2]}if(!(n>0))return null;var B=base(),b=Math.floor(n*(u==='MB'?B*B:B));return b<2000?null:{b:b,label:(n+' '+u),slug:(n+u).toLowerCase().replace('.','_')}}
+function tinfo(){var t=target(),e=$('ck-tinfo');if(!t){e.innerHTML='<span class="tk-err">Enter a target of at least 2 KB.</span>';return}var s='Output will be at most <b>'+nf(t.b)+' bytes</b> ('+t.label+').';if(F)s+=F.size<=t.b?' Your PDF ('+kb(F.size)+') is already under this size – a lossless clean-up will still be tried.':' Your PDF is '+kb(F.size)+' – it needs to shrink by about '+Math.max(1,Math.round((1-t.b/F.size)*100))+'%.';e.innerHTML=s}
+$('ck-chips').addEventListener('click',function(e){var b=e.target.closest('.ck-chip');if(!b)return;setSel(b.dataset.k);savePrefs();if(sel==='c')$('ck-cn').focus()});
+['ck-cn','ck-cu','ck-base'].forEach(function(i){$(i).addEventListener('input',function(){tinfo();savePrefs()})});
+['ck-meta','ck-auto','ck-gray'].forEach(function(i){$(i).addEventListener('change',savePrefs)});
+
+/* ---------- libraries ---------- */
+var pjP=null,plP=null;
+function loadPJ(){if(!pjP)pjP=TK.load(PJ).then(function(){pdfjsLib.GlobalWorkerOptions.workerSrc=PW;if(!warm){try{warm=new pdfjsLib.PDFWorker()}catch(e){warm=null}}}).catch(function(e){pjP=null;throw e});return pjP}
+function loadPL(){if(!plP)plP=TK.load(PL).catch(function(e){plP=null;throw e});return plP}
+function prefetch(){loadPJ().then(loadPL).catch(function(){})}
+['mouseenter','focus','touchstart','dragenter'].forEach(function(ev){$('ck-drop').addEventListener(ev,prefetch,{passive:true})});
+root.addEventListener('dragenter',prefetch);
+function pjOpen(bytes){var o={data:new Uint8Array(bytes.slice(0))};if(warm)o.worker=warm;return pdfjsLib.getDocument(o).promise}
+
+/* ---------- open a file ---------- */
+function fail(e){var m=(e&&(e.name+' '+e.message))||String(e);
+ if(/Password/i.test(m))st('This PDF is password-protected or encrypted, so it cannot be compressed here. Remove the protection first (you need the password or the owner’s permission), save it as a normal PDF, then open it again.','tk-err');
+ else if(/Invalid|Missing PDF|corrupt|bad XRef|FormatError|not a PDF/i.test(m))st('This file is damaged or is not a real PDF, so it could not be read. Try re-saving or re-exporting it as PDF, then open it again.','tk-err');
+ else if(/memory|allocation|Array buffer/i.test(m))st('This PDF is too large for your browser. Try a desktop browser with more memory, or split the PDF first.','tk-err');
+ else if(/load|script|network/i.test(m))st('Could not load the PDF engine. Check your internet connection and try again.','tk-err');
+ else st('Could not open this PDF: '+(e&&e.message||e),'tk-err')}
+function openFile(f){
+ if(!f||busy)return;
+ if(!/\.pdf$/i.test(f.name)&&f.type!=='application/pdf'){st('"'+f.name+'" is not a PDF. Please choose a file that ends in .pdf.','tk-err');return}
+ if(f.size>800e6){st('This file is '+TK.size(f.size)+' – too large to process in a browser tab. Split it into smaller PDFs first.','tk-err');return}
+ var tok=++openTok,t0=performance.now(),bytes;st('Opening '+f.name+'…');
+ Promise.all([loadPJ(),loadPL(),f.arrayBuffer()]).then(function(r){if(tok!==openTok)return;bytes=new Uint8Array(r[2]);var s='';for(var i=0;i<Math.min(1024,bytes.length);i++)s+=String.fromCharCode(bytes[i]);if(s.indexOf('%PDF')<0)throw{name:'InvalidPDFException',message:'not a PDF'};return pjOpen(bytes)})
+ .then(function(pdf){if(!pdf||tok!==openTok)return;
+  var info={pl:false,enc:false,imgs:0,ok:0};
+  return PDFLib.PDFDocument.load(bytes,{ignoreEncryption:true,updateMetadata:false}).then(function(d){info.enc=d.isEncrypted;info.pl=!d.isEncrypted;if(info.pl){var c=collect(d);info.imgs=c.all;info.ok=c.list.length}},function(){info.pl=false})
+  .then(function(){if(tok!==openTok)return;
+   if(info.enc){pdf.destroy();throw{name:'PasswordException',message:'encrypted'}}
+   if(F&&F.pdf!==pdf)F.pdf.destroy();reset(true);F={name:f.name,base:f.name.replace(/\.pdf$/i,'')||'document',size:bytes.length,bytes:bytes,pdf:pdf,n:pdf.numPages,info:info};cur=1;zoom=1;
+   $('ck-drop').classList.add('tk-hide');$('ck-app').classList.remove('tk-hide');
+   $('ck-fname').textContent=f.name;$('ck-finfo').textContent='· '+F.n+' page'+(F.n>1?'s':'')+' · '+kb(F.size)+' ('+nf(F.size)+' bytes)';
+   $('ck-anal').textContent=info.pl?(info.imgs?info.imgs+' image'+(info.imgs>1?'s':'')+' found, '+info.ok+' can be recompressed safely.':'No embedded images found – mostly text and vector graphics.'):'This PDF has an unusual structure: only maximum compression (pages to images) is available for it.';
+   tinfo();buildThumbs();cmp();st('Opened in '+secs(performance.now()-t0)+'. Choose a target size and press Compress PDF.')})})
+ .catch(function(e){if(tok===openTok)fail(e)})}
+TK.drop($('ck-drop'),function(fs){openFile(fs[0])});
+$('ck-drop').addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();fin.click()}});
+$('ck-another').onclick=function(){if(busy)return;fin.value='';fin.click()};
+var dzc=0;function hasF(e){return e.dataTransfer&&[].indexOf.call(e.dataTransfer.types||[],'Files')>=0}
+root.addEventListener('dragenter',function(e){if(hasF(e)){dzc++;if(!$('ck-app').classList.contains('tk-hide'))root.classList.add('ck-dz')}});
+root.addEventListener('dragover',function(e){if(hasF(e))e.preventDefault()});
+root.addEventListener('dragleave',function(){if(--dzc<=0){dzc=0;root.classList.remove('ck-dz')}});
+root.addEventListener('drop',function(e){dzc=0;root.classList.remove('ck-dz');if($('ck-drop').contains(e.target))return;e.preventDefault();var fs=e.dataTransfer&&e.dataTransfer.files;if(fs&&fs.length)openFile(fs[0])});
+document.addEventListener('paste',function(e){var fs=e.clipboardData&&e.clipboardData.files;if(!fs||!fs.length||!root.offsetParent)return;for(var i=0;i<fs.length;i++)if(/pdf/i.test(fs[i].type)||/\.pdf$/i.test(fs[i].name)){openFile(fs[i]);return}});
+
+function reset(keepUi){if(job)job.c=true;if(resPdf){resPdf.destroy();resPdf=null}R=null;view='o';$('ck-vr').disabled=true;setView('o',true);['ck-res','ck-prog'].forEach(function(i){$(i).classList.add('tk-hide')});$('ck-crcol').classList.add('tk-hide');$('ck-cmp').classList.remove('ck-two');
+ if(!keepUi&&F){F.pdf.destroy();F=null}}
+function startOver(){if(busy&&job)job.c=true;openTok++;reset();F=null;thumbs=[];tq=[];if(io)io.disconnect();thumbsEl.innerHTML='';fin.value='';$('ck-app').classList.add('tk-hide');$('ck-drop').classList.remove('tk-hide');st('');tinfo();$('ck-drop').focus()}
+$('ck-reset').onclick=startOver;$('ck-reset2').onclick=startOver;
+
+/* ---------- thumbnails (lazy, progressive) ---------- */
+function vdoc(){return view==='r'&&resPdf?resPdf:F&&F.pdf}
+function buildThumbs(){thumbsEl.innerHTML='';thumbs=[];tq=[];if(io)io.disconnect();var fr=document.createDocumentFragment();
+ for(var i=1;i<=F.n;i++){var b=document.createElement('button');b.type='button';b.className='ck-th';b.dataset.p=i;b.setAttribute('role','listitem');b.setAttribute('aria-label','Page '+i);b.innerHTML='<span class="ck-tc"></span><span class="ck-tn">'+i+'</span>';thumbs[i]=b;fr.appendChild(b)}
+ thumbsEl.appendChild(fr);
+ io=new IntersectionObserver(function(es){es.forEach(function(e){var p=+e.target.dataset.p;if(e.isIntersecting){if(tq.indexOf(p)<0&&e.target.dataset.v!==view)tq.push(p)}else{var k=tq.indexOf(p);if(k>=0)tq.splice(k,1)}});pump()},{root:thumbsEl,rootMargin:'200px'});
+ for(i=1;i<=F.n;i++)io.observe(thumbs[i]);hiCur()}
+function pump(){if(tBusy||!tq.length||!F)return;var p=tq.shift(),doc=vdoc(),v0=view;tBusy=true;
+ doc.getPage(p).then(function(pg){if(doc!==vdoc())return;var v1=pg.getViewport({scale:1}),s=Math.min(1,150/Math.max(v1.width,v1.height)*1.414),v=pg.getViewport({scale:s}),c=document.createElement('canvas');c.width=Math.ceil(v.width);c.height=Math.ceil(v.height);
+  return pg.render({canvasContext:c.getContext('2d'),viewport:v,annotationMode:pdfjsLib.AnnotationMode.ENABLE_STORAGE}).promise.then(function(){if(doc!==vdoc()||!thumbs[p])return;var t=thumbs[p],tc=t.firstChild;tc.style.aspectRatio=v1.width+'/'+v1.height;tc.innerHTML='';tc.appendChild(c);t.dataset.v=v0;pg.cleanup()})})
+ .catch(function(){}).then(function(){tBusy=false;setTimeout(pump,0)})}
+function setView(v,quiet){view=v;$('ck-vo').classList.toggle('ck-on',v==='o');$('ck-vr').classList.toggle('ck-on',v==='r');$('ck-vo').setAttribute('aria-pressed',v==='o');$('ck-vr').setAttribute('aria-pressed',v==='r');
+ if(quiet||!F)return;tq=[];thumbs.forEach(function(t){if(t){delete t.dataset.v;io.unobserve(t);io.observe(t)}})}
+$('ck-vo').onclick=function(){setView('o')};$('ck-vr').onclick=function(){if(resPdf)setView('r')};
+function hiCur(){thumbs.forEach(function(t,i){if(t){t.classList.toggle('ck-cur',i===cur);if(i===cur)t.setAttribute('aria-current','page');else t.removeAttribute('aria-current')}})}
+thumbsEl.addEventListener('click',function(e){var t=e.target.closest('.ck-th');if(t)go(+t.dataset.p,true)});
+function go(p,fromThumb){if(!F)return;p=Math.max(1,Math.min(F.n,p|0));cur=p;hiCur();cmp();if(!fromThumb&&thumbs[p])thumbs[p].scrollIntoView({block:'nearest'})}
+
+/* ---------- side-by-side compare ---------- */
+function rpage(doc,p,cv,w){return doc.getPage(p).then(function(pg){var v1=pg.getViewport({scale:1}),dpr=Math.min(2,window.devicePixelRatio||1),s=w/v1.width;if(v1.width*v1.height*s*s*dpr*dpr>14e6)dpr=Math.sqrt(14e6/(v1.width*v1.height*s*s));var v=pg.getViewport({scale:s*dpr}),c=document.createElement('canvas');c.width=Math.max(1,Math.floor(v.width));c.height=Math.max(1,Math.floor(v.height));
+ return pg.render({canvasContext:c.getContext('2d'),viewport:v,annotationMode:pdfjsLib.AnnotationMode.ENABLE_STORAGE}).promise.then(function(){c.style.width=Math.floor(w)+'px';c.id=cv.id;return c})})}
+function cmp(){if(!F)return;var my=++cmpTok,two=!!resPdf;$('ck-cmpt').textContent='Page '+cur+' of '+F.n;$('ck-prev').disabled=cur<=1;$('ck-next').disabled=cur>=F.n;$('ck-zfit').textContent=Math.round(zoom*100)+'%';
+ $('ck-crcol').classList.toggle('tk-hide',!two);$('ck-cmp').classList.toggle('ck-two',two);
+ var w=Math.max(120,$('ck-cwo').clientWidth-18)*zoom;
+ rpage(F.pdf,cur,$('ck-co'),w).then(function(c){if(my!==cmpTok)return;var o=$('ck-co');o.parentNode.replaceChild(c,o)}).catch(function(){});
+ if(two)rpage(resPdf,cur,$('ck-cr'),Math.max(120,$('ck-cwr').clientWidth-18)*zoom).then(function(c){if(my!==cmpTok)return;var o=$('ck-cr');o.parentNode.replaceChild(c,o)}).catch(function(){})}
+$('ck-prev').onclick=function(){go(cur-1)};$('ck-next').onclick=function(){go(cur+1)};
+$('ck-zin').onclick=function(){zoom=Math.min(4,zoom*1.25);cmp()};$('ck-zout').onclick=function(){zoom=Math.max(.5,zoom/1.25);cmp()};$('ck-zfit').onclick=function(){zoom=1;cmp()};
+['ck-cwo','ck-cwr'].forEach(function(a,i,arr){$(a).addEventListener('scroll',function(){var b=$(arr[1-i]);if(Math.abs(b.scrollTop-this.scrollTop)>1)b.scrollTop=this.scrollTop;if(Math.abs(b.scrollLeft-this.scrollLeft)>1)b.scrollLeft=this.scrollLeft})});
+var rsT,lastW=0;new ResizeObserver(function(){var w=$('ck-cwo').clientWidth;if(F&&Math.abs(w-lastW)>30){clearTimeout(rsT);rsT=setTimeout(cmp,150)}lastW=w}).observe($('ck-cwo'));
+
+/* ---------- keyboard ---------- */
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&busy&&root.offsetParent){e.preventDefault();cancel()}});
+root.addEventListener('keydown',function(e){if(!F)return;var tg=e.target.tagName,typing=/INPUT|SELECT|TEXTAREA/.test(tg);
+ if(e.key==='Enter'&&!busy&&(typing&&e.target.type!=='checkbox'||e.target===root)){e.preventDefault();start(false);return}
+ if(typing)return;
+ if(e.key==='ArrowRight'||e.key==='PageDown'){e.preventDefault();go(cur+1)}else if(e.key==='ArrowLeft'||e.key==='PageUp'){e.preventDefault();go(cur-1)}
+ else if(e.key==='+'||e.key==='='){zoom=Math.min(4,zoom*1.25);cmp()}else if(e.key==='-'){zoom=Math.max(.5,zoom/1.25);cmp()}});
+
+/* ============ PDF internals (pdf-lib) ============ */
+function nm(k){return PDFLib.PDFName.of(k)}
+function num(x){return x instanceof PDFLib.PDFNumber?x.asNumber():NaN}
+function kids(o,f){var L=PDFLib;if(o instanceof L.PDFStream)o=o.dict;if(o instanceof L.PDFDict)o.values().forEach(f);else if(o instanceof L.PDFArray)o.asArray().forEach(f)}
+/* remove every object that can no longer be reached from the document root */
+function prune(doc){var L=PDFLib,ctx=doc.context,seen=new Set(),stack=[],t=ctx.trailerInfo;if(t.Root)stack.push(t.Root);if(t.Info)stack.push(t.Info);
+ while(stack.length){var o=stack.pop();if(o instanceof L.PDFRef){if(seen.has(o.tag))continue;seen.add(o.tag);o=ctx.lookup(o);if(!o)continue}kids(o,function(v){stack.push(v)})}
+ var n=0;ctx.enumerateIndirectObjects().forEach(function(e){if(!seen.has(e[0].tag)){ctx.delete(e[0]);n++}});return n}
+function hex(buf){var a=new Uint8Array(buf),s='';for(var i=0;i<a.length;i++)s+=(a[i]<16?'0':'')+a[i].toString(16);return s}
+/* merge byte-identical streams (same image or font embedded many times) */
+async function dedupe(doc){var L=PDFLib,ctx=doc.context;if(!(window.crypto&&crypto.subtle))return 0;var seen=new Map(),map=new Map(),objs=ctx.enumerateIndirectObjects();
+ for(var i=0;i<objs.length;i++){var r=objs[i][0],o=objs[i][1];if(!(o instanceof L.PDFRawStream)||o.contents.length<1024)continue;
+  var ds=o.dict.entries().filter(function(e){return e[0]!==nm('Length')}).map(function(e){return e[0].toString()+' '+e[1].toString()}).sort().join('|');
+  var k=hex(await crypto.subtle.digest('SHA-256',o.contents))+'#'+ds;if(seen.has(k))map.set(r.tag,seen.get(k));else seen.set(k,r)}
+ if(!map.size)return 0;
+ function rep(o){if(o instanceof L.PDFStream)o=o.dict;if(o instanceof L.PDFDict){o.entries().forEach(function(e){var v=e[1];if(v instanceof L.PDFRef){if(map.has(v.tag))o.set(e[0],map.get(v.tag))}else rep(v)})}else if(o instanceof L.PDFArray){for(var j=0;j<o.size();j++){var v=o.get(j);if(v instanceof L.PDFRef){if(map.has(v.tag))o.set(j,map.get(v.tag))}else rep(v)}}}
+ ctx.enumerateIndirectObjects().forEach(function(e){rep(e[1])});return map.size}
+async function zstream(u8,fmt,inflate){var s=new Blob([u8]).stream().pipeThrough(inflate?new DecompressionStream(fmt):new CompressionStream(fmt));return new Uint8Array(await new Response(s).arrayBuffer())}
+async function inflate(u8){try{return await zstream(u8,'deflate',1)}catch(e){return await zstream(u8.subarray(2),'deflate-raw',1)}}
+/* step 1: lossless */
+async function lossless(doc,meta){var L=PDFLib,ctx=doc.context,cat=doc.catalog,out={pruned:0,dup:0,flated:0};
+ if(meta){cat.delete(nm('Metadata'));cat.delete(nm('PieceInfo'));ctx.trailerInfo.Info=undefined;
+  ctx.enumerateIndirectObjects().forEach(function(e){var o=e[1],d=o instanceof L.PDFStream?o.dict:o;if(d instanceof L.PDFDict){d.delete(nm('PieceInfo'));if(d.get(nm('Type'))!==nm('Catalog'))d.delete(nm('Metadata'))}})}
+ doc.getPages().forEach(function(p){p.node.delete(nm('Thumb'))});
+ out.pruned=prune(doc);out.dup=await dedupe(doc);if(out.dup)out.pruned+=prune(doc);
+ if(typeof CompressionStream!=='undefined'){var objs=ctx.enumerateIndirectObjects();
+  for(var i=0;i<objs.length;i++){var r=objs[i][0],o=objs[i][1];if(!(o instanceof L.PDFRawStream)||o.contents.length<200)continue;var d=o.dict;if(d.has(nm('Filter'))||d.has(nm('DecodeParms'))||d.get(nm('Type'))===nm('Metadata'))continue;
+   try{var z=await zstream(o.contents,'deflate');if(z.length<o.contents.length*0.95){var nd=d.clone(ctx);nd.set(nm('Filter'),nm('FlateDecode'));ctx.assign(r,L.PDFRawStream.of(nd,z));out.flated++}}catch(e){}}}
+ return out}
+function save(doc){return doc.save({useObjectStreams:true,addDefaultPage:false,updateFieldAppearances:false})}
+
+/* ---------- find images we can recompress safely ---------- */
+function jpgInfo(u){if(u[0]!==0xFF||u[1]!==0xD8)return null;var i=2;while(i+9<u.length){if(u[i]!==0xFF){i++;continue}var m=u[i+1];if(m===0xFF){i++;continue}if(m===0xD8||m===0x01||(m>=0xD0&&m<=0xD7)){i+=2;continue}var l=u[i+2]<<8|u[i+3];if(m>=0xC0&&m<=0xCF&&m!==0xC4&&m!==0xC8&&m!==0xCC)return{h:u[i+5]<<8|u[i+6],w:u[i+7]<<8|u[i+8],n:u[i+9]};if(m===0xDA)return null;i+=2+l}return null}
+/* drop EXIF (APP1) so the browser cannot auto-rotate: PDF viewers ignore EXIF orientation */
+function noExif(u){var parts=[u.subarray(0,2)],i=2;while(i+4<u.length&&u[i]===0xFF){var m=u[i+1];if(m===0xDA)break;var l=u[i+2]<<8|u[i+3];if(m!==0xE1)parts.push(u.subarray(i,i+2+l));i+=2+l}parts.push(u.subarray(i));return new Blob(parts,{type:'image/jpeg'})}
+function collect(doc){var L=PDFLib,ctx=doc.context,masks=new Set(),all=[];
+ ctx.enumerateIndirectObjects().forEach(function(e){var o=e[1];if(o instanceof L.PDFRawStream&&o.dict.get(nm('Subtype'))===nm('Image')){all.push(e);['SMask','Mask'].forEach(function(k){var v=o.dict.get(nm(k));if(v instanceof L.PDFRef)masks.add(v.tag)})}});
+ var list=[];all.forEach(function(e){if(masks.has(e[0].tag))return;var c=classify(ctx,e[0],e[1]);if(c)list.push(c)});
+ /* which page uses each image (for progress messages) */
+ var byTag={};list.forEach(function(c){byTag[c.ref.tag]=c});
+ try{doc.getPages().forEach(function(pg,pi){var vis=new Set();(function walk(res){if(!(res instanceof L.PDFDict))return;var xo=res.lookup(nm('XObject'));if(!(xo instanceof L.PDFDict))return;xo.values().forEach(function(v){if(!(v instanceof L.PDFRef)||vis.has(v.tag))return;vis.add(v.tag);if(byTag[v.tag]&&!byTag[v.tag].page)byTag[v.tag].page=pi+1;var s=ctx.lookup(v);if(s instanceof L.PDFStream&&s.dict.get(nm('Subtype'))===nm('Form'))walk(s.dict.lookup(nm('Resources')))})})(pg.node.Resources())})}catch(e){}
+ return {all:all.length,list:list}}
+function classify(ctx,ref,o){var L=PDFLib,d=o.dict,g=function(k){return d.lookup(nm(k))};
+ if(g('ImageMask')===L.PDFBool.True||d.has(nm('Decode'))||g('Mask') instanceof L.PDFArray||d.has(nm('Alternates')))return null;
+ if(num(g('BitsPerComponent'))!==8)return null;var w=num(g('Width')),h=num(g('Height'));if(!(w>0&&h>0))return null;
+ var f=g('Filter'),fl=f instanceof L.PDFName?[f]:f instanceof L.PDFArray?f.asArray().map(function(x){return ctx.lookup(x)}):[];
+ var cs=g('ColorSpace'),n=0;if(cs===nm('DeviceRGB'))n=3;else if(cs===nm('DeviceGray'))n=1;else if(cs instanceof L.PDFArray&&cs.size()===2&&cs.get(0)===nm('ICCBased')){var ic=ctx.lookup(cs.get(1));if(ic instanceof L.PDFStream){n=num(ic.dict.lookup(nm('N')));if(n!==1&&n!==3)n=0}}
+ if(!n)return null;var len=o.contents.length;if(len<4096)return null;
+ var c={ref:ref,obj:o,w:w,h:h,n:n,len:len,cache:{},keepCS:n===3};
+ if(fl.length===1&&fl[0]===nm('DCTDecode')){if(d.has(nm('DecodeParms')))return null;var ji=jpgInfo(o.contents);if(!ji||ji.n!==n||ji.w!==w||ji.h!==h)return null;c.kind='jpg';return c}
+ if(fl.length>1||(fl.length===1&&fl[0]!==nm('FlateDecode')))return null;
+ var dp=g('DecodeParms'),pred=1;if(dp instanceof L.PDFDict){pred=num(dp.lookup(nm('Predictor')))||1;if(pred===2||(pred>2&&pred<10))return null;if(pred>=10){var co=num(dp.lookup(nm('Colors')))||1,bp=num(dp.lookup(nm('BitsPerComponent')))||8,cl=num(dp.lookup(nm('Columns')))||1;if(co!==n||bp!==8||cl!==w)return null}}else if(dp)return null;
+ if(w*h>40e6)return null;c.kind='raw';c.flate=fl.length===1;c.pred=pred;return c}
+function unpng(d,w,c,h){var rb=w*c,out=new Uint8Array(rb*h),prev=new Uint8Array(rb),p=0;for(var y=0;y<h;y++){if(p+rb+1>d.length)return null;var ft=d[p++],row=out.subarray(y*rb,(y+1)*rb);
+ for(var x=0;x<rb;x++){var raw=d[p+x],a=x>=c?row[x-c]:0,b=prev[x],q=x>=c?prev[x-c]:0,v;
+  if(ft===0)v=raw;else if(ft===1)v=raw+a;else if(ft===2)v=raw+b;else if(ft===3)v=raw+((a+b)>>1);else if(ft===4){var pp=a+b-q,pa=Math.abs(pp-a),pb=Math.abs(pp-b),pc=Math.abs(pp-q);v=raw+(pa<=pb&&pa<=pc?a:pb<=pc?b:q)}else return null;row[x]=v&255}
+ p+=rb;prev=row}return out}
+async function source(c){if(c.src!==undefined)return c.src;try{
+  if(c.kind==='jpg'){c.src=noExif(c.obj.contents);var t=await createImageBitmap(c.src,{resizeWidth:Math.max(1,Math.min(c.w,64)),resizeHeight:Math.max(1,Math.min(c.h,64))});t.close();return c.src}
+  var raw=c.flate?await inflate(c.obj.contents):c.obj.contents;if(c.pred>=10)raw=unpng(raw,c.w,c.n,c.h);var N=c.w*c.h;if(!raw||raw.length<N*c.n){c.src=null;return null}
+  var id=new ImageData(c.w,c.h),px=id.data;if(c.n===3){for(var i=0,j=0,k=0;i<N;i++){px[j++]=raw[k++];px[j++]=raw[k++];px[j++]=raw[k++];px[j++]=255}}else{for(i=0,j=0;i<N;i++){var v=raw[i];px[j++]=v;px[j++]=v;px[j++]=v;px[j++]=255}}
+  c.src=await createImageBitmap(id);return c.src}catch(e){c.src=null;return null}}
+function mkCanvas(w,h){if(typeof OffscreenCanvas!=='undefined')return new OffscreenCanvas(w,h);var c=document.createElement('canvas');c.width=w;c.height=h;return c}
+async function toJpg(c,q){var b=c.convertToBlob?await c.convertToBlob({type:'image/jpeg',quality:q}):await new Promise(function(r){c.toBlob(r,'image/jpeg',q)});return new Uint8Array(await b.arrayBuffer())}
+async function encode(c,L,longIn){var s=Math.min(1,L[0]*longIn/Math.max(c.w,c.h)),tw=Math.max(1,Math.round(c.w*s)),th=Math.max(1,Math.round(c.h*s)),q=L[1],k=tw+'x'+th+'@'+q;
+ if(c.cache[k])return c.cache[k];var src=await source(c);if(!src)return c.cache[k]={len:c.len,skip:1};
+ var bm=src instanceof Blob?await createImageBitmap(src,s<1?{resizeWidth:tw,resizeHeight:th,resizeQuality:'high'}:{}):src;
+ var cv=mkCanvas(tw,th),x=cv.getContext('2d');x.fillStyle='#fff';x.fillRect(0,0,tw,th);x.imageSmoothingQuality='high';x.drawImage(bm,0,0,tw,th);if(bm!==src)bm.close();
+ var u=await toJpg(cv,q);return c.cache[k]={len:u.length,u:u,w:tw,h:th}}
+function apply(doc,list,picks){var L=PDFLib,ctx=doc.context;list.forEach(function(c,i){var e=picks[i];if(e&&e.u&&e.len<c.len){var d=c.obj.dict.clone(ctx);d.set(nm('Width'),L.PDFNumber.of(e.w));d.set(nm('Height'),L.PDFNumber.of(e.h));d.set(nm('BitsPerComponent'),L.PDFNumber.of(8));d.set(nm('Filter'),nm('DCTDecode'));d.delete(nm('DecodeParms'));if(!c.keepCS)d.set(nm('ColorSpace'),nm('DeviceRGB'));ctx.assign(c.ref,L.PDFRawStream.of(d,e.u))}else ctx.assign(c.ref,c.obj)})}
+
+/* step 2: recompress images – pick the best quality level that fits the target */
+async function images(doc,T,b1,cb){var col=collect(doc),list=col.list;if(!list.length)return {none:1,all:col.all};
+ var longIn=8;doc.getPages().forEach(function(p){var s=p.getSize();longIn=Math.max(longIn,Math.max(s.width,s.height)/72)});longIn=Math.min(longIn,17);
+ var orig=list.reduce(function(a,c){return a+c.len},0),fixed=b1-orig,budget=T-fixed-60*list.length,evals=0,est=list.length*6;
+ async function total(L){var s=0;for(var i=0;i<list.length;i++){chk();cb(Math.min(.97,evals/est),'Trying '+Math.round(L[0])+' DPI, quality '+Math.round(L[1]*100)+'% – image '+(i+1)+' of '+list.length+(list[i].page?' (page '+list[i].page+')':''));var e=await encode(list[i],L,longIn);evals++;s+=Math.min(e.len,list[i].len)}return s}
+ function picks(L){return list.map(function(c){var s=Math.min(1,L[0]*longIn/Math.max(c.w,c.h)),k=Math.max(1,Math.round(c.w*s))+'x'+Math.max(1,Math.round(c.h*s))+'@'+L[1];return c.cache[k]})}
+ var hi=LV.length-1,lo=0,found=-1,order=[];
+ if(budget>0&&await total(LV[hi])<=budget){found=hi;while(lo<found){var mid=(lo+found)>>1;if(await total(LV[mid])<=budget)found=mid;else lo=mid+1}
+  /* fine-tune between the chosen level and the next better one, to use the size budget fully */
+  if(found>0){var A=LV[found-1],B=LV[found],t0=0,t1=1,bestL=null;for(var it=0;it<3;it++){var t=(t0+t1)/2,Lm=[Math.round(A[0]+(B[0]-A[0])*t),Math.round((A[1]+(B[1]-A[1])*t)*100)/100];if(await total(Lm)<=budget){bestL=Lm;t1=t}else t0=t}if(bestL)order.push(bestL)}
+  for(var j=found;j<=hi;j++)order.push(LV[j])}
+ else order.push(LV[hi]);
+ var out,used;
+ for(j=0;j<order.length;j++){chk();used=order[j];await total(used);apply(doc,list,picks(used));cb(.98,'Saving and checking the real file size…');out=await save(doc);if(out.length<=T||found<0)break}
+ if(out.length<=T){prune(doc);var o2=await save(doc);if(o2.length<=out.length)out=o2}
+ list.forEach(function(c){if(c.src&&c.src.close)c.src.close();c.src=undefined;c.cache={}});
+ return {bytes:out,L:used,n:list.length,all:col.all,fixed:fixed}}
+
+/* step 3: rasterise pages into an image-only PDF */
+async function raster(T,gray,cb){var pdf=F.pdf,n=F.n,L=PDFLib,sizes=[];for(var p=1;p<=n;p++){var pg=await pdf.getPage(p),v=pg.getViewport({scale:1});sizes.push([v.width,v.height]);pg.cleanup()}
+ var over=2200+n*420,budget=T-over;
+ async function pass(dpi,lbl){var res=[];for(var p=1;p<=n;p++){chk();cb(lbl,p,n);var pg=await pdf.getPage(p),s=dpi/72,v0=pg.getViewport({scale:1});if(v0.width*v0.height*s*s>16e6)s=Math.sqrt(16e6/(v0.width*v0.height));var v=pg.getViewport({scale:s}),c=document.createElement('canvas');c.width=Math.max(1,Math.round(v.width));c.height=Math.max(1,Math.round(v.height));var x=c.getContext('2d');x.fillStyle='#fff';x.fillRect(0,0,c.width,c.height);
+  await pg.render({canvasContext:x,viewport:v,annotationMode:pdfjsLib.AnnotationMode.ENABLE_STORAGE}).promise;pg.cleanup();
+  if(gray){var g=document.createElement('canvas');g.width=c.width;g.height=c.height;var gx=g.getContext('2d');gx.filter='grayscale(1)';gx.drawImage(c,0,0);c=g}
+  var row=[];for(var qi=0;qi<RQ.length;qi++)row.push(await toJpg(c,RQ[qi]));c.width=c.height=1;res.push(row);await tick()}return res}
+ function sum(res,qi){return res.reduce(function(a,r){return a+r[qi].length},0)}
+ async function build(res,qi){var d=await L.PDFDocument.create({updateMetadata:false});for(var i=0;i<n;i++){chk();var im=await d.embedJpg(res[i][qi]),pg=d.addPage(sizes[i]);pg.drawImage(im,{x:0,y:0,width:sizes[i][0],height:sizes[i][1]})}return save(d)}
+ /* quick estimate from up to 3 sample pages at 72 DPI */
+ var smp=[],k=Math.min(3,n);for(var i=0;i<k;i++)smp.push(Math.round(i*(n-1)/Math.max(1,k-1))+1);
+ var e72=0;for(i=0;i<k;i++){chk();cb('Estimating',i+1,k);var pg=await pdf.getPage(smp[i]),v=pg.getViewport({scale:1}),c=document.createElement('canvas');c.width=Math.round(v.width);c.height=Math.round(v.height);var x=c.getContext('2d');x.fillStyle='#fff';x.fillRect(0,0,c.width,c.height);await pg.render({canvasContext:x,viewport:v,annotationMode:pdfjsLib.AnnotationMode.ENABLE_STORAGE}).promise;pg.cleanup();e72+=(await toJpg(c,.55)).length}
+ e72=e72/k*n;var di=RD.length-1;for(i=0;i<RD.length;i++){if(e72*Math.pow(RD[i]/72,1.7)<=budget*.9){di=i;break}}
+ var best=null,good=null,ups=0,tried={};
+ while(di>=0&&di<RD.length&&!tried[di]){tried[di]=1;var res=await pass(RD[di],'Rendering at '+RD[di]+' DPI'),fit=-1;
+  for(var qi=0;qi<RQ.length;qi++)if(sum(res,qi)<=budget+over-2200-n*120){fit=qi;break}
+  var q0=fit<0?RQ.length-1:fit,out=null;
+  for(;q0<RQ.length;q0++){chk();cb('Building PDF at '+RD[di]+' DPI, quality '+Math.round(RQ[q0]*100)+'%',n,n);out=await build(res,q0);if(!best||out.length<best.bytes.length)best={bytes:out,dpi:RD[di],q:RQ[q0]};if(out.length<=T)break;if(fit<0)break}
+  if(out&&out.length<=T){if(!good||RD[di]>good.dpi||(RD[di]===good.dpi&&RQ[q0]>good.q))good={bytes:out,dpi:RD[di],q:RQ[q0]};
+   if(fit===0&&di>0&&ups<1&&out.length<T*.5&&!tried[di-1]){ups++;di--;continue}break}
+  if(good)break;di++}
+ return good?{bytes:good.bytes,dpi:good.dpi,q:good.q,ok:1}:{bytes:best.bytes,dpi:best.dpi,q:best.q,ok:0}}
+
+/* ============ run ============ */
+function step(i,state,note){var li=$('ck-s'+i);li.className=state?'ck-'+state:'';li.querySelector('.ck-dot').textContent=state==='done'?'✓':state==='fail'?'!':state==='skip'?'–':i;if(note!=null)li.querySelector('small').textContent=note}
+function bar(f,t){$('ck-bar').style.width=Math.round(Math.max(0,Math.min(1,f))*100)+'%';if(t!=null)$('ck-ptxt').textContent=t}
+function cancel(){if(job){job.c=true;$('ck-ptxt').textContent='Cancelling…'}}
+$('ck-cancel').onclick=cancel;
+$('ck-go').onclick=function(){start(false)};$('ck-max').onclick=function(){start(true)};
+function lock(b){busy=b;['ck-go','ck-max','ck-dl','ck-another'].forEach(function(i){$(i).disabled=b});$('ck-go').textContent=b?'Compressing…':'Compress PDF';$('ck-cancel').classList.toggle('tk-hide',!b)}
+async function start(rasterOnly){if(busy||!F)return;var T=target();if(!T){st('Enter a target size of at least 2 KB.','tk-err');return}savePrefs();
+ var my=job={c:false},t0=performance.now(),cands=[],det=[],meta=$('ck-meta').checked,auto=$('ck-auto').checked,gray=$('ck-gray').checked,prevBest=rasterOnly&&R?R:null;
+ function add(bytes,method,text){cands.push({bytes:bytes,method:method,text:text})}
+ lock(true);$('ck-res').classList.add('tk-hide');$('ck-prog').classList.remove('tk-hide');for(var i=rasterOnly&&prevBest?3:1;i<=3;i++)step(i,'','');bar(0,'Starting…');st('');
+ if(prevBest){prevBest.cands.forEach(function(c){cands.push(c)});det=prevBest.det.slice()}else add(F.bytes,'Original file (unchanged)',true);
+ var done=false,skipped=false,skImgs=prevBest?prevBest.skippedImgs:0;
+ try{
+  if(!rasterOnly&&F.info.pl){
+   step(1,'run');bar(.02,'Lossless clean-up: removing unused objects and recompressing streams…');var t1=performance.now();
+   var doc=await PDFLib.PDFDocument.load(F.bytes,{updateMetadata:false});chk();var li=await lossless(doc,meta);chk();var b1=await save(doc);chk();
+   add(b1,'Lossless clean-up',true);step(1,b1.length<=T.b?'done':'fail',kb(b1.length)+' in '+secs(performance.now()-t1));det.push('Step 1: '+nf(b1.length)+' bytes ('+li.pruned+' unused objects removed, '+li.dup+' duplicates merged, '+li.flated+' streams compressed) in '+secs(performance.now()-t1));
+   if(Math.min(b1.length,F.size)<=T.b)done=true;
+   if(!done){step(2,'run');var t2=performance.now();bar(.05,'Looking for images…');
+    var r2=await images(doc,T.b,b1.length,function(f,t){bar(.05+f*.9,t)});chk();
+    if(r2.none){step(2,'skip',r2.all?'No images that can be safely recompressed':'No images in this PDF');det.push('Step 2: skipped ('+(r2.all?r2.all+' images, none safe to recompress':'no images')+')')}
+    else{skImgs=r2.all-r2.n;add(r2.bytes,'Images recompressed (up to '+r2.L[0]+' DPI, quality '+Math.round(r2.L[1]*100)+'%)',true);step(2,r2.bytes.length<=T.b?'done':'fail',kb(r2.bytes.length)+' · '+r2.n+' image'+(r2.n>1?'s':'')+' · '+secs(performance.now()-t2));det.push('Step 2: '+nf(r2.bytes.length)+' bytes, '+r2.n+' of '+r2.all+' images at '+r2.L[0]+' DPI / q'+Math.round(r2.L[1]*100)+'; text, fonts and vectors take about '+kb(Math.max(0,r2.fixed))+'; '+secs(performance.now()-t2));if(r2.bytes.length<=T.b)done=true}}
+  }else if(!rasterOnly){step(1,'skip','Not possible for this file');step(2,'skip','Not possible for this file')}
+  if(!done&&(rasterOnly||auto||!F.info.pl)){
+   step(3,'run');var t3=performance.now();
+   var r3=await raster(T.b,gray,function(l,p,n){bar(p/n,l+' – page '+p+' of '+n)});chk();
+   add(r3.bytes,'Pages converted to images ('+r3.dpi+' DPI, quality '+Math.round(r3.q*100)+'%'+(gray?', grayscale':'')+')',false);step(3,r3.ok?'done':'fail',kb(r3.bytes.length)+' · '+secs(performance.now()-t3));det.push('Step 3: '+nf(r3.bytes.length)+' bytes at '+r3.dpi+' DPI / q'+Math.round(r3.q*100)+' in '+secs(performance.now()-t3));if(r3.ok)done=true}
+  else if(!done)skipped=true;
+ }catch(e){lock(false);if(e&&e.cancel){$('ck-prog').classList.add('tk-hide');st('Cancelled. Your settings are kept – press Compress PDF to try again.');if(prevBest)showRes(prevBest);return}
+  $('ck-prog').classList.add('tk-hide');st('Something went wrong while compressing: '+(e&&e.message||e)+'. Try maximum compression, or re-save the PDF and try again.','tk-err');if(F.info.pl&&!rasterOnly){$('ck-maxw').classList.remove('tk-hide')}console.warn(e);return}
+ if(my!==job)return;
+ /* choose: the first candidate that fits wins if it came from the highest-quality step; otherwise the smallest */
+ var fits=cands.filter(function(c){return c.bytes.length<=T.b}),pick;
+ if(fits.length){var ft=fits.filter(function(c){return c.text});pick=(ft.length?ft:fits).reduce(function(a,c){return c.bytes.length<a.bytes.length?c:a})}
+ else pick=cands.reduce(function(a,c){return c.bytes.length<a.bytes.length?c:a});
+ R={bytes:pick.bytes,size:pick.bytes.length,method:pick.method,text:pick.text,ok:pick.bytes.length<=T.b,T:T,det:det,ms:performance.now()-t0,cands:cands,skipped:skipped,skippedImgs:skImgs,rasterTried:rasterOnly||(!done&&!skipped)};
+ lock(false);bar(1,'Finished in '+secs(R.ms)+'.');showRes(R);
+ if(resPdf){resPdf.destroy();resPdf=null}
+ try{resPdf=await pjOpen(R.bytes);$('ck-vr').disabled=false;setView('r');cmp()}catch(e){resPdf=null}}
+function showRes(r){var T=r.T;$('ck-res').classList.remove('tk-hide');$('ck-res').classList.toggle('ck-good',r.ok);
+ $('ck-ro').textContent=kb(F.size);$('ck-rr').textContent=kb(r.size);$('ck-rt').textContent=T.label;$('ck-rs').textContent=r.size<F.size?Math.round((1-r.size/F.size)*100)+'%':'0%';
+ $('ck-rtitle').innerHTML=r.ok?'<span class="tk-ok">Done – under your '+TK.esc(T.label)+' limit</span>':'<span class="tk-err">Could not reach '+TK.esc(T.label)+'</span>';
+ var m='<p style="margin:0 0 6px">Final file: <b>'+nf(r.size)+' bytes</b>'+(r.ok?' ≤ '+nf(T.b)+' bytes (verified).':' – still above '+nf(T.b)+' bytes.')+'</p><p style="margin:0 0 6px">Method: '+TK.esc(r.method)+'. '+(r.text?'Text stays selectable and searchable.':'<b>Text is no longer selectable</b> (pages are images).')+'</p>';
+ var offerMax=!r.ok&&!r.rasterTried;
+ if(!r.ok&&r.skippedImgs)m+='<p style="margin:0 0 6px">'+r.skippedImgs+' image'+(r.skippedImgs>1?'s were':' was')+' left unchanged because '+(r.skippedImgs>1?'their':'its')+' format (for example CMYK colour or transparency masks) cannot be recompressed safely.</p>';
+ if(!r.ok)m+=offerMax?'<p style="margin:0">This is the smallest size possible while keeping text as text. Use maximum compression below, or choose a larger target.</p>':'<p style="margin:0">This target is too small for this PDF even with maximum compression. The download is the smallest file we could make. Try a larger target, remove pages, or split the PDF.</p>';
+ $('ck-rmsg').innerHTML=m;$('ck-maxw').classList.toggle('tk-hide',!offerMax);
+ $('ck-dl').textContent=r.ok?'Download PDF ('+kb(r.size)+')':'Download smallest PDF ('+kb(r.size)+')';
+ $('ck-rdet').textContent=r.det.join(' · ')+(r.ms?' · total '+secs(r.ms):'');
+ $('ck-res').scrollIntoView({block:'nearest',behavior:'smooth'})}
+$('ck-dl').onclick=function(){if(!R)return;TK.dl(new Blob([R.bytes],{type:'application/pdf'}),F.base+'-'+(R.ok?R.T.slug:'compressed')+'.pdf')};
+})();
+</script>

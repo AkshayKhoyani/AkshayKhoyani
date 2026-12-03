@@ -1,0 +1,148 @@
+<style>
+#ro-root{container-type:inline-size;outline:3px dashed transparent;outline-offset:-3px;transition:outline-color .15s}
+#ro-root.ro-over{outline-color:#3b82f6}
+#ro-root .ro-lay{display:grid;gap:16px}
+@container (min-width:840px){#ro-root .ro-lay{grid-template-columns:minmax(0,1fr) 300px;align-items:start}#ro-root .ro-side{position:sticky;top:12px;grid-column:2;grid-row:1/span 2}#ro-root #ro-cards{grid-column:1;grid-row:2}}
+#ro-root .tk-btn:focus-visible,#ro-root .ro-card:focus-visible,#ro-wrap:focus-visible{outline:3px solid #60a5fa;outline-offset:2px}
+#ro-root .ro-sm{padding:7px 11px;font-size:14px;box-shadow:none}
+#ro-root .ro-ic{padding:6px;min-width:34px;height:34px;box-shadow:none}
+#ro-root .ro-ic svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+#ro-root .ro-bar{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+#ro-root .ro-g2{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+#ro-root .ro-cards{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(130px,1fr))}
+#ro-root .ro-card{border:2px solid var(--ln);border-radius:12px;padding:8px;cursor:pointer;display:grid;gap:6px;background:rgba(128,128,128,.04);transition:border-color .15s,box-shadow .15s}
+#ro-root .ro-card.on{border-color:#2563eb;box-shadow:0 0 0 2px rgba(37,99,235,.3)}
+#ro-root .ro-card .ro-pv{height:120px;display:flex;align-items:center;justify-content:center;border-radius:8px;background:rgba(128,128,128,.12);overflow:hidden}
+#ro-root .ro-card canvas{max-width:100%;max-height:120px}
+#ro-root .ro-card .ro-n{font-size:13px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#ro-root .ro-card .ro-d{font-size:12px;opacity:.7}
+#ro-root .ro-card .ro-bar{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px}#ro-root .ro-card .ro-ic{min-width:0;padding:6px 0}
+#ro-root .ro-chk{background:repeating-conic-gradient(rgba(128,128,128,.28) 0 25%,rgba(255,255,255,.9) 0 50%) 0 0/16px 16px}
+#ro-root .ro-sec{border-top:1px solid var(--ln);padding-top:14px}
+#ro-root .ro-dl{display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap;padding:8px 0;border-bottom:1px solid var(--ln)}
+#ro-grid{position:absolute;inset:0;pointer-events:none;background-image:linear-gradient(rgba(255,255,255,.45) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.45) 1px,transparent 1px);background-size:40px 40px;mix-blend-mode:difference}
+</style>
+<div class="tk-card tk-grid" id="ro-root">
+<div class="tk-drop" id="ro-drop" tabindex="0" role="button" aria-label="Choose images to rotate"><input type="file" accept="image/*" multiple><b>Drop images here, click to choose, or press Ctrl+V to paste</b><div class="tk-muted">JPG, PNG, WebP, GIF, BMP, AVIF · one or many at once · live preview of every image · nothing is uploaded</div></div>
+<div id="ro-app" class="tk-hide ro-lay">
+<div class="tk-grid" style="gap:10px">
+<div class="ro-bar" style="justify-content:space-between">
+<div class="ro-bar"><button class="tk-btn tk-ghost ro-sm" id="ro-zo" aria-label="Zoom out" title="Zoom out (-)">&minus;</button><button class="tk-btn tk-ghost ro-sm" id="ro-zf" title="Fit to view (0)">Fit</button><button class="tk-btn tk-ghost ro-sm" id="ro-z1" title="Actual pixels">100%</button><button class="tk-btn tk-ghost ro-sm" id="ro-zi" aria-label="Zoom in" title="Zoom in (+)">+</button><span id="ro-zl" class="tk-muted" style="min-width:46px;text-align:center"></span></div>
+<div class="ro-bar"><button class="tk-btn tk-ghost ro-sm" id="ro-undo" title="Undo (Ctrl+Z)">Undo</button><button class="tk-btn tk-ghost ro-sm" id="ro-redo" title="Redo (Ctrl+Shift+Z)">Redo</button></div>
+</div>
+<div id="ro-wrap" tabindex="0" aria-label="Preview of the selected image" style="overflow:auto;max-height:72vh;border:1px solid var(--ln);border-radius:12px;background:rgba(128,128,128,.12);padding:10px;text-align:center">
+<div style="position:relative;display:inline-block;line-height:0;vertical-align:top"><canvas id="ro-cv" style="display:block;max-width:none;box-shadow:0 2px 12px rgba(0,0,0,.25)"></canvas><div id="ro-grid" class="tk-hide"></div></div>
+</div>
+<div id="ro-cap" class="tk-muted" style="font-size:14px"></div>
+</div>
+<div class="ro-side tk-grid" style="gap:14px">
+<div id="ro-scw"><label for="ro-scope">Apply buttons to</label><select id="ro-scope"><option value="all">All images</option><option value="one">Selected image only</option></select></div>
+<div><span class="tk-l">Rotate</span><div class="ro-g2"><button class="tk-btn tk-ghost ro-sm" id="ro-l" title="Rotate left (L)"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg>90° left</button><button class="tk-btn tk-ghost ro-sm" id="ro-r" title="Rotate right (R)"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12a9 9 0 1 1-3-6.7L21 8"/><path d="M21 3v5h-5"/></svg>90° right</button><button class="tk-btn tk-ghost ro-sm" id="ro-180">180°</button><button class="tk-btn tk-ghost ro-sm" id="ro-zero" title="Remove all rotation and flips">Reset</button></div></div>
+<div><span class="tk-l">Flip</span><div class="ro-g2"><button class="tk-btn tk-ghost ro-sm" id="ro-fh" title="Flip horizontal (H)">Horizontal</button><button class="tk-btn tk-ghost ro-sm" id="ro-fv" title="Flip vertical (V)">Vertical</button></div></div>
+<div><label for="ro-a">Any angle: <span id="ro-av">0</span>°</label><input type="range" id="ro-a" min="-180" max="180" step="0.1" value="0" aria-describedby="ro-ah"><div style="display:flex;gap:8px;align-items:center;margin-top:6px"><input type="number" id="ro-an" min="-180" max="180" step="0.1" value="0" aria-label="Angle in degrees" style="max-width:110px"><button class="tk-btn tk-ghost ro-sm" id="ro-a0">0°</button></div><div id="ro-ah" class="tk-muted" style="margin-top:4px">Tip: [ and ] keys turn by 0.1° to straighten a horizon.</div></div>
+<div class="tk-row" style="grid-template-columns:repeat(auto-fit,minmax(130px,1fr))">
+<div><label for="ro-mode">For other angles</label><select id="ro-mode"><option value="expand">Expand</option><option value="crop">Crop to fit</option></select></div>
+<div id="ro-bgw"><label for="ro-bg">Background</label><input type="color" id="ro-bg" value="#ffffff"></div>
+</div>
+<label class="tk-chk" id="ro-trw"><input type="checkbox" id="ro-tr">Transparent background (PNG / WebP)</label>
+<div class="ro-sec tk-row" style="grid-template-columns:repeat(auto-fit,minmax(120px,1fr))">
+<div><label for="ro-fmt">Format</label><select id="ro-fmt"><option value="same">Same as original</option><option value="image/jpeg">JPG</option><option value="image/png">PNG</option><option value="image/webp">WebP</option></select></div>
+<div id="ro-qw"><label for="ro-q">Quality <span id="ro-qv">92</span>%</label><input type="range" id="ro-q" min="40" max="100" value="92"></div>
+</div>
+<div class="tk-acts"><button class="tk-btn" id="ro-dl" title="Download (Enter)">Download</button><button class="tk-btn tk-hide" id="ro-zip">Download all (ZIP)</button></div>
+<div id="ro-pw" class="tk-bar tk-hide"><i id="ro-pb" style="width:0"></i></div>
+<div class="tk-acts"><button class="tk-btn tk-ghost ro-sm" id="ro-add">Add images</button><button class="tk-btn tk-ghost ro-sm" id="ro-reset">Start over</button></div>
+<div class="tk-muted" style="font-size:13px">Keys: R / L rotate · H / V flip · arrows pick image · Delete removes · Ctrl+Z undo · Enter downloads</div>
+<div id="ro-st" class="tk-muted" role="status" aria-live="polite"></div>
+</div>
+<div id="ro-cards" class="ro-cards"></div>
+</div>
+<div id="ro-done" class="tk-out tk-hide" role="region" aria-label="Results"></div>
+</div>
+<script>
+(function(){
+var $=function(i){return document.getElementById(i)};
+var ZIP='https://cdn.jsdelivr.net/npm/jszip@3.10.1/dist/jszip.min.js',KEY='tk-rotate-image';
+var root=$('ro-root'),reg={},order=[],cur=0,uid=0,hist=[],fut=[],zoom=0,active=false,busy=false,full=null,fullId=0,fullP=null,slideB=null,raf=0;
+var IC={l:'<path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/>',r:'<path d="M21 12a9 9 0 1 1-3-6.7L21 8"/><path d="M21 3v5h-5"/>',d:'<path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/>',x:'<path d="M18 6 6 18"/><path d="m6 6 12 12"/>'};
+function svg(n){return'<svg viewBox="0 0 24 24" aria-hidden="true">'+IC[n]+'</svg>'}
+function st(t,c){$('ro-st').className=c||'tk-muted';$('ro-st').textContent=t||''}
+function save(){try{localStorage.setItem(KEY,JSON.stringify({m:$('ro-mode').value,bg:$('ro-bg').value,tr:$('ro-tr').checked,f:$('ro-fmt').value,q:$('ro-q').value,s:$('ro-scope').value}))}catch(e){}}
+try{var o=JSON.parse(localStorage.getItem(KEY)||'null');if(o){$('ro-mode').value=o.m||'expand';$('ro-bg').value=o.bg||'#ffffff';$('ro-tr').checked=!!o.tr;$('ro-fmt').value=o.f||'same';$('ro-q').value=o.q||92;$('ro-scope').value=o.s||'all'}}catch(e){}
+$('ro-qv').textContent=$('ro-q').value;
+function decode(f){var p=window.createImageBitmap?createImageBitmap(f,{imageOrientation:'from-image'}):Promise.reject();return p.catch(function(){return new Promise(function(res,rej){var u=URL.createObjectURL(f),im=new Image();im.onload=function(){res(im)};im.onerror=function(){rej(new Error('decode'))};im.src=u})})}
+function dims(b){return[b.naturalWidth||b.width,b.naturalHeight||b.height]}
+function down(b,W,H,mx){var s=Math.min(1,mx/Math.max(W,H)),c=document.createElement('canvas');c.width=Math.max(1,Math.round(W*s));c.height=Math.max(1,Math.round(H*s));var x=c.getContext('2d');x.imageSmoothingQuality='high';x.drawImage(b,0,0,c.width,c.height);c.s=s;return c}
+function cu(){return reg[order[cur]]}
+function geom(W,H,t,mode){var q=((t.q%4)+4)%4,a=t.a*Math.PI/180,th=q*Math.PI/2+a,bw=q%2?H:W,bh=q%2?W:H;if(!t.a)return{w:bw,h:bh,th:th};var c=Math.abs(Math.cos(a)),s=Math.abs(Math.sin(a));if((mode||$('ro-mode').value)==='expand')return{w:Math.round(bw*c+bh*s),h:Math.round(bw*s+bh*c),th:th};var f=Math.min(bw/(bw*c+bh*s),bh/(bw*s+bh*c));return{w:Math.max(1,Math.floor(bw*f)),h:Math.max(1,Math.floor(bh*f)),th:th}}
+function fmtOf(it){var f=$('ro-fmt').value;if(f==='same')f=/jpe?g/i.test(it.type)?'image/jpeg':/webp/i.test(it.type)?'image/webp':'image/png';return f}
+function ext(f){return{'image/jpeg':'jpg','image/png':'png','image/webp':'webp'}[f]}
+function transp(it){return $('ro-tr').checked&&fmtOf(it)!=='image/jpeg'}
+function paint(c,src,it,s){var t=it.t,g=geom(it.W,it.H,t),x=c.getContext('2d');x.setTransform(1,0,0,1,0,0);x.clearRect(0,0,c.width,c.height);if(!transp(it)){x.fillStyle=$('ro-bg').value;x.fillRect(0,0,c.width,c.height)}x.translate(c.width/2,c.height/2);x.scale(t.fh?-1:1,t.fv?-1:1);x.rotate(g.th);var exact=!t.a&&s===1;x.imageSmoothingEnabled=!exact;x.imageSmoothingQuality='high';x.drawImage(src,-it.W*s/2,-it.H*s/2,it.W*s,it.H*s);x.setTransform(1,0,0,1,0,0)}
+function out(it,src){var g=geom(it.W,it.H,it.t),c=document.createElement('canvas');c.width=g.w;c.height=g.h;if(c.width!==g.w||!c.getContext('2d'))throw new Error('big');paint(c,src,it,1);return c}
+function enc(c,f){return new Promise(function(res,rej){c.toBlob(function(b){c.width=0;b?res(b):rej(new Error('big'))},f,f==='image/png'?undefined:+$('ro-q').value/100)})}
+function snapAll(){var t={};order.forEach(function(id){t[id]=Object.assign({},reg[id].t)});return{o:order.slice(),t:t,c:order[cur]}}
+function push(){hist.push(snapAll());if(hist.length>200)hist.shift();fut=[];ub()}
+function restoreS(s){order=s.o.slice();Object.keys(s.t).forEach(function(id){reg[id].t=Object.assign({},s.t[id])});cur=Math.max(0,order.indexOf(s.c));if(cur<0)cur=0;if(!order.length){$('ro-app').classList.add('tk-hide');$('ro-drop').classList.remove('tk-hide')}else{$('ro-app').classList.remove('tk-hide');$('ro-drop').classList.add('tk-hide')}cards(true);refresh()}
+function undo(){if(!hist.length)return;fut.push(snapAll());restoreS(hist.pop());ub();st('Undone.')}
+function redo(){if(!fut.length)return;hist.push(snapAll());restoreS(fut.pop());ub();st('Redone.')}
+function ub(){$('ro-undo').disabled=!hist.length;$('ro-redo').disabled=!fut.length}
+function targets(){return $('ro-scope').value==='all'?order.map(function(id){return reg[id]}):[cu()].filter(Boolean)}
+function rot(list,d){list.forEach(function(it){var t=it.t;t.q=(((t.q+(t.fh!==t.fv?-d:d))%4)+4)%4})}
+function act(fn,msg){if(!order.length)return;push();fn(targets());refresh();if(msg)st(msg+(order.length>1?($('ro-scope').value==='all'?' – all '+order.length+' images.':' – selected image only.'):'.'))}
+$('ro-l').onclick=function(){act(function(l){rot(l,-1)},'Rotated 90° left')};$('ro-r').onclick=function(){act(function(l){rot(l,1)},'Rotated 90° right')};$('ro-180').onclick=function(){act(function(l){rot(l,2)},'Rotated 180°')};
+$('ro-fh').onclick=function(){act(function(l){l.forEach(function(it){it.t.fh=!it.t.fh})},'Flipped horizontally')};$('ro-fv').onclick=function(){act(function(l){l.forEach(function(it){it.t.fv=!it.t.fv})},'Flipped vertically')};
+$('ro-zero').onclick=function(){act(function(l){l.forEach(function(it){it.t={q:0,a:0,fh:false,fv:false}})},'Reset')};
+function setAngle(v,commitNow){v=Math.max(-180,Math.min(180,Math.round(v*10)/10));if(isNaN(v))return;if(!slideB){slideB=1;push()}targets().forEach(function(it){it.t.a=v});if(commitNow)slideB=null;refresh()}
+$('ro-a').addEventListener('input',function(){setAngle(+this.value)});$('ro-a').addEventListener('change',function(){slideB=null});
+$('ro-an').addEventListener('change',function(){setAngle(+this.value,true)});$('ro-a0').onclick=function(){setAngle(0,true)};
+['ro-mode','ro-bg','ro-tr','ro-fmt'].forEach(function(i){$(i).addEventListener(i==='ro-bg'?'input':'change',function(){save();refresh()})});
+$('ro-q').oninput=function(){$('ro-qv').textContent=this.value};$('ro-q').onchange=save;$('ro-scope').onchange=save;
+function layout(){var it=cu();if(!it)return;var g=geom(it.W,it.H,it.t),wrap=$('ro-wrap'),aw=Math.max(200,wrap.clientWidth-22),ah=Math.max(240,Math.min(window.innerHeight*0.66,900)),fit=Math.min(aw/g.w,ah/g.h,3),ds=zoom||fit,cw=Math.max(1,Math.round(g.w*ds)),ch=Math.max(1,Math.round(g.h*ds)),c=$('ro-cv');c.style.width=cw+'px';c.style.height=ch+'px';var dpr=Math.min(2,window.devicePixelRatio||1),bw=Math.min(Math.round(cw*dpr),g.w),m=Math.sqrt(16e6/(bw*bw*g.h/g.w));if(m<1)bw=Math.floor(bw*m);var s=bw/g.w;c.width=Math.max(1,bw);c.height=Math.max(1,Math.round(g.h*s));
+var src=it.pv;if(s>it.pv.s*1.05){if(fullId===it.id&&full)src=full;else loadFull(it)}paint(c,src,it,s);c.classList.toggle('ro-chk',transp(it));$('ro-zl').textContent=Math.round(ds*100)+'%';$('ro-grid').classList.toggle('tk-hide',!it.t.a)}
+function loadFull(it){if(fullP&&fullId===it.id)return;fullId=it.id;if(full&&full.close)full.close();full=null;fullP=decode(it.f).then(function(b){if(fullId!==it.id){if(b.close)b.close();return}full=b;fullP=null;layout()}).catch(function(){fullP=null})}
+function cap(){var it=cu();if(!it){$('ro-cap').textContent='';return}var g=geom(it.W,it.H,it.t),t=it.t,parts=[];if(t.q)parts.push((t.q*90)+'°');if(t.a)parts.push((t.a>0?'+':'')+t.a+'°');if(t.fh)parts.push('flipped horizontally');if(t.fv)parts.push('flipped vertically');$('ro-cap').innerHTML='<b>'+TK.esc(it.name)+'</b> · '+it.W+' × '+it.H+' px → <b>'+g.w+' × '+g.h+' px</b>'+(parts.length?' · '+parts.join(', '):' · unchanged');var sv=t.a;if(document.activeElement!==$('ro-a'))$('ro-a').value=sv;$('ro-av').textContent=sv;if(document.activeElement!==$('ro-an'))$('ro-an').value=sv;$('ro-qw').classList.toggle('tk-hide',fmtOf(it)==='image/png');var anyA=order.some(function(id){return reg[id].t.a});$('ro-bgw').style.opacity=transp(it)?.45:1}
+function card(it){var d=document.createElement('div');d.className='ro-card';d.tabIndex=0;d.setAttribute('role','button');d.dataset.id=it.id;d.innerHTML='<div class="ro-pv"><canvas></canvas></div><div class="ro-n" title="'+TK.esc(it.name)+'">'+TK.esc(it.name)+'</div><div class="ro-d"></div><div class="ro-bar" style="gap:4px"><button class="tk-btn tk-ghost ro-ic" data-a="l" aria-label="Rotate '+TK.esc(it.name)+' left" title="Rotate left">'+svg('l')+'</button><button class="tk-btn tk-ghost ro-ic" data-a="r" aria-label="Rotate '+TK.esc(it.name)+' right" title="Rotate right">'+svg('r')+'</button><button class="tk-btn tk-ghost ro-ic" data-a="d" aria-label="Download '+TK.esc(it.name)+'" title="Download">'+svg('d')+'</button><button class="tk-btn tk-ghost ro-ic" data-a="x" aria-label="Remove '+TK.esc(it.name)+'" title="Remove">'+svg('x')+'</button></div>';d.setAttribute('aria-label','Select '+it.name);
+d.addEventListener('click',function(e){var b=e.target.closest('button'),i=order.indexOf(it.id);if(b){e.stopPropagation();var a=b.dataset.a;if(a==='l'||a==='r'){push();rot([it],a==='l'?-1:1);refresh()}else if(a==='d')one(it);else if(a==='x')remove(i);return}if(i!==cur){cur=i;zoom=0;refresh()}});return d}
+function cards(force){var box=$('ro-cards');if(force||box.childNodes.length!==order.length||box.dataset.v!==order.join()){box.innerHTML='';box.dataset.v=order.join();order.forEach(function(id){box.appendChild(card(reg[id]))})}}
+function drawCards(){var box=$('ro-cards');[].forEach.call(box.childNodes,function(d,i){var it=reg[order[i]],g=geom(it.W,it.H,it.t),c=d.querySelector('canvas'),s=Math.min(1,240/Math.max(g.w,g.h));c.width=Math.max(1,Math.round(g.w*s));c.height=Math.max(1,Math.round(g.h*s));paint(c,it.th,it,s);c.classList.toggle('ro-chk',transp(it));d.querySelector('.ro-d').textContent=g.w+' × '+g.h+' px';d.classList.toggle('on',i===cur)})}
+function refresh(){if(raf)return;raf=requestAnimationFrame(function(){raf=0;cards();layout();drawCards();cap();var n=order.length;$('ro-zip').classList.toggle('tk-hide',n<2);$('ro-scw').classList.toggle('tk-hide',n<2);$('ro-dl').textContent=n>1?'Download selected':'Download';ub()})}
+function remove(i){var it=reg[order[i]];if(!it)return;push();order.splice(i,1);if(cur>=order.length)cur=Math.max(0,order.length-1);if(!order.length){$('ro-app').classList.add('tk-hide');$('ro-drop').classList.remove('tk-hide');st('Removed '+it.name+'. Press Ctrl+Z to bring it back.');return}refresh();st('Removed '+it.name+'. Press Ctrl+Z to bring it back.')}
+function addFiles(fs){var a=[].filter.call(fs,function(f){return/^image\//.test(f.type)||/\.(jpe?g|png|webp|gif|bmp|avif)$/i.test(f.name||'')});if(!a.length){st('That is not an image. Please choose a JPG, PNG, WebP, GIF, BMP or AVIF file.','tk-err');return}
+$('ro-done').classList.add('tk-hide');if(order.length+a.length>1)TK.load(ZIP).catch(function(){});var t0=performance.now(),n=0,bad=[],first=true,ch=Promise.resolve();
+a.forEach(function(f){ch=ch.then(function(){return decode(f).then(function(b){var d=dims(b),it={id:++uid,f:f,name:(f.name||'').replace(/\.[^.]+$/,'')||'pasted-image',type:f.type||'image/png',W:d[0],H:d[1],t:{q:0,a:0,fh:false,fv:false}};it.pv=down(b,it.W,it.H,1600);it.th=down(it.pv,it.pv.width,it.pv.height,320);it.th.s=it.pv.s*it.th.s;if(b.close)b.close();reg[it.id]=it;order.push(it.id);n++;if(first){first=false;cur=order.length-1;zoom=0;$('ro-drop').classList.add('tk-hide');$('ro-app').classList.remove('tk-hide');root.dataset.firstMs=Math.round(performance.now()-t0)}refresh();st('Loading '+n+' of '+a.length+'…');return new Promise(function(r){setTimeout(r,0)})}).catch(function(){bad.push(f.name||'image')})})});
+ch.then(function(){var ms=Math.round(performance.now()-t0);root.dataset.loadMs=ms;if(!order.length){st('Could not open '+bad.join(', ')+'. The file may be damaged or in a format this browser cannot read (for example HEIC) – convert it to JPG or PNG first.','tk-err');return}st((n?'Added '+n+' image'+(n>1?'s':'')+' ('+ms+' ms). ':'')+(bad.length?'Skipped '+bad.join(', ')+' – not a readable image.':'Rotation from the camera (EXIF) is already applied.'),bad.length?'tk-err':'tk-muted')})}
+function done(list,zipb){var h='<b class="tk-ok">Done – '+list.length+' image'+(list.length>1?'s':'')+' saved</b>';if(zipb)h+='<div class="ro-dl"><span><b>rotated-images.zip</b> <span class="tk-muted">'+TK.size(zipb.size)+'</span></span><button class="tk-btn tk-ghost ro-sm" data-z="1">Download again</button></div>';list.forEach(function(o,i){h+='<div class="ro-dl"><span><b>'+TK.esc(o.n)+'</b> <span class="tk-muted">'+o.w+' × '+o.h+' px · '+TK.size(o.b.size)+'</span></span><button class="tk-btn tk-ghost ro-sm" data-i="'+i+'">Download again</button></div>'});h+='<div class="tk-acts" style="margin-top:12px"><button class="tk-btn tk-ghost ro-sm" data-k="1">Keep editing</button><button class="tk-btn tk-ghost ro-sm" data-r="1">Start over</button></div>';var d=$('ro-done');d.innerHTML=h;d.classList.remove('tk-hide');d.onclick=function(e){var b=e.target.closest('button');if(!b)return;if(b.dataset.z)TK.dl(zipb,'rotated-images.zip');else if(b.dataset.i)TK.dl(list[+b.dataset.i].b,list[+b.dataset.i].n);else if(b.dataset.k)d.classList.add('tk-hide');else if(b.dataset.r)reset()}}
+function bigErr(){st('This image is too large for your browser to rotate at this angle. Try Crop to fit, a desktop browser, or a smaller image.','tk-err')}
+function make(it){var p=fullId===it.id&&full?Promise.resolve(full):decode(it.f);return p.then(function(b){var c=out(it,b),w=c.width,h=c.height,f=fmtOf(it);if(b!==full&&b.close)b.close();return enc(c,f).then(function(bl){return{n:it.name+'-rotated.'+ext(f),b:bl,w:w,h:h}})})}
+function one(it){if(busy||!it)return;busy=true;var t0=performance.now();st('Saving '+it.name+'…');make(it).then(function(r){TK.dl(r.b,r.n);var ms=Math.round(performance.now()-t0);root.dataset.saveMs=ms;st('Saved '+r.n+' – '+r.w+' × '+r.h+' px, '+TK.size(r.b.size)+' ('+ms+' ms).','tk-ok');done([r])}).catch(function(e){if(e&&e.message==='big')bigErr();else st('Could not save: '+(e&&e.message||e),'tk-err')}).then(function(){busy=false})}
+$('ro-dl').onclick=function(){one(cu())};
+$('ro-zip').onclick=function(){if(busy||!order.length)return;busy=true;var btn=this;btn.disabled=true;$('ro-pw').classList.remove('tk-hide');$('ro-pb').style.width='0';var t0=performance.now(),list=[],names={},zip,its=order.map(function(id){return reg[id]});
+TK.load(ZIP).then(function(){zip=new JSZip();var ch=Promise.resolve();its.forEach(function(it,i){ch=ch.then(function(){st('Saving image '+(i+1)+' of '+its.length+'…');return make(it).then(function(r){var base=r.n.replace(/\.[^.]+$/,''),e=r.n.split('.').pop(),nn=r.n,q=2;while(names[nn])nn=base+'-'+(q++)+'.'+e;names[nn]=1;r.n=nn;zip.file(nn,r.b);list.push(r);$('ro-pb').style.width=Math.round((i+1)/its.length*90)+'%'}).then(function(){return new Promise(function(r){setTimeout(r,0)})})})});return ch}).then(function(){st('Packing ZIP…');return zip.generateAsync({type:'blob',compression:'STORE'},function(m){$('ro-pb').style.width=(90+m.percent/10)+'%'})}).then(function(z){TK.dl(z,'rotated-images.zip');var ms=Math.round(performance.now()-t0);root.dataset.zipMs=ms;st('Saved rotated-images.zip with '+list.length+' images ('+TK.size(z.size)+', '+ms+' ms).','tk-ok');done(list,z)}).catch(function(e){if(e&&e.message==='big')bigErr();else st('Could not create the ZIP: '+(e&&e.message||e),'tk-err')}).then(function(){busy=false;btn.disabled=false;setTimeout(function(){$('ro-pw').classList.add('tk-hide')},800)})};
+function reset(){reg={};order=[];cur=0;hist=[];fut=[];if(full&&full.close)full.close();full=null;fullId=0;$('ro-app').classList.add('tk-hide');$('ro-done').classList.add('tk-hide');$('ro-drop').classList.remove('tk-hide');$('ro-cards').innerHTML='';$('ro-cards').dataset.v='';st('')}
+$('ro-reset').onclick=reset;$('ro-undo').onclick=undo;$('ro-redo').onclick=redo;
+function setZoom(z){zoom=z?Math.max(0.02,Math.min(8,z)):0;layout()}
+function curDs(){var it=cu();if(!it)return 1;return parseFloat($('ro-cv').style.width)/geom(it.W,it.H,it.t).w}
+$('ro-zo').onclick=function(){setZoom(curDs()/1.25)};$('ro-zi').onclick=function(){setZoom(curDs()*1.25)};$('ro-zf').onclick=function(){setZoom(0)};$('ro-z1').onclick=function(){setZoom(1)};
+$('ro-add').onclick=function(){$('ro-drop').querySelector('input').click()};
+TK.drop($('ro-drop'),function(fs){addFiles(fs);$('ro-drop').querySelector('input').value=''});
+$('ro-drop').addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();$('ro-drop').querySelector('input').click()}});
+$('ro-drop').addEventListener('pointerenter',function(){TK.load(ZIP).catch(function(){})},{once:true});
+root.addEventListener('dragover',function(e){if(e.dataTransfer&&[].indexOf.call(e.dataTransfer.types||[],'Files')>=0){e.preventDefault();root.classList.add('ro-over')}});
+root.addEventListener('dragleave',function(e){if(!root.contains(e.relatedTarget))root.classList.remove('ro-over')});
+root.addEventListener('drop',function(e){root.classList.remove('ro-over');if($('ro-drop').contains(e.target))return;e.preventDefault();if(e.dataTransfer.files.length)addFiles(e.dataTransfer.files)});
+document.addEventListener('paste',function(e){if(!root.isConnected||!e.clipboardData)return;var fs=[];[].forEach.call(e.clipboardData.items||[],function(x){if(x.kind==='file'&&/^image\//.test(x.type)){var f=x.getAsFile();if(f)fs.push(f)}});if(fs.length){e.preventDefault();addFiles(fs)}});
+document.addEventListener('pointerdown',function(e){active=root.contains(e.target)},true);root.addEventListener('focusin',function(){active=true});
+document.addEventListener('keydown',function(e){if(!active||!order.length||$('ro-app').classList.contains('tk-hide'))return;var tg=document.activeElement&&document.activeElement.tagName,form=/INPUT|TEXTAREA|SELECT/.test(tg)&&document.activeElement.type!=='range'&&document.activeElement.type!=='checkbox',mod=e.ctrlKey||e.metaKey,k=e.key;
+if(mod&&(k==='z'||k==='Z')&&!form){e.preventDefault();e.shiftKey?redo():undo();return}if(mod&&(k==='y'||k==='Y')&&!form){e.preventDefault();redo();return}if(form||mod||e.altKey)return;if(document.activeElement&&document.activeElement.type==='range'&&/Arrow/.test(k))return;
+if(tg==='BUTTON'&&(k==='Enter'||k===' '))return;
+if(k==='ArrowRight'||k==='ArrowDown'){if(cur<order.length-1){e.preventDefault();cur++;zoom=0;refresh();focusCard()}}else if(k==='ArrowLeft'||k==='ArrowUp'){if(cur>0){e.preventDefault();cur--;zoom=0;refresh();focusCard()}}
+else if(k==='r'){$('ro-r').click()}else if(k==='R'||k==='l'||k==='L'){$('ro-l').click()}else if(k==='h'||k==='H'){$('ro-fh').click()}else if(k==='v'||k==='V'){$('ro-fv').click()}
+else if(k==='['||k===']'){var it=cu();setAngle((it?it.t.a:0)+(k===']'?0.1:-0.1)*(e.shiftKey?10:1),true)}
+else if(k==='Delete'||k==='Backspace'){e.preventDefault();remove(cur)}else if(k==='Enter'){e.preventDefault();(order.length>1?$('ro-zip'):$('ro-dl')).click()}
+else if(k==='Escape'){$('ro-done').classList.add('tk-hide')}else if(k==='+'||k==='='){$('ro-zi').click()}else if(k==='-'){$('ro-zo').click()}else if(k==='0'){setZoom(0)}});
+function focusCard(){if(document.activeElement&&document.activeElement.classList&&document.activeElement.classList.contains('ro-card'))requestAnimationFrame(function(){var d=$('ro-cards').childNodes[cur];if(d)d.focus()})}
+var rt;window.addEventListener('resize',function(){clearTimeout(rt);rt=setTimeout(function(){if(order.length&&!zoom)layout()},200)});
+ub();
+})();
+</script>

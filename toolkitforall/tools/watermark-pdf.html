@@ -1,0 +1,156 @@
+<style>
+#wp-root .wp-lay{display:grid;gap:16px;grid-template-columns:minmax(0,1fr)}
+@media(min-width:900px){#wp-root .wp-lay{grid-template-columns:minmax(0,1fr) 310px;align-items:start}#wp-root .wp-side{position:sticky;top:12px}}
+#wp-root .wp-bar{display:flex;flex-wrap:wrap;gap:6px;align-items:center;justify-content:space-between}
+#wp-root .wp-sb{display:inline-flex;align-items:center;justify-content:center;min-width:36px;height:36px;padding:0 10px;border:1px solid var(--ln);border-radius:9px;background:transparent;color:inherit;font:600 14px/1 system-ui,sans-serif;cursor:pointer}
+#wp-root .wp-sb:hover{border-color:var(--a)}
+#wp-root .wp-sb:disabled{opacity:.4;cursor:not-allowed}
+#wp-root button:focus-visible,#wp-root [tabindex]:focus-visible,#wp-root input:focus-visible,#wp-root select:focus-visible{outline:2px solid var(--a);outline-offset:2px}
+#wp-root .wp-stagew{overflow:auto;max-height:76vh;border:1px solid var(--ln);border-radius:12px;background:rgba(128,128,128,.12);padding:10px;text-align:center}
+@media(max-width:899px){#wp-root .wp-stagew{max-height:62vh}}
+#wp-root .wp-stage{position:relative;display:inline-block;touch-action:none;user-select:none;-webkit-user-select:none;line-height:0;cursor:move;outline-offset:3px}
+#wp-root .wp-stage canvas{display:block;max-width:none}
+#wp-root #wp-cv{background:#fff;box-shadow:0 2px 12px rgba(0,0,0,.25)}
+#wp-root #wp-ov{position:absolute;left:0;top:0}
+#wp-root .wp-g9{display:grid;grid-template-columns:repeat(3,38px);gap:5px}
+#wp-root .wp-g9 button{width:38px;height:30px;border:1px solid var(--ln);border-radius:7px;background:transparent;cursor:pointer;padding:0;display:flex;align-items:center;justify-content:center;color:inherit;transition:background .15s,border-color .15s}
+#wp-root .wp-g9 button i{width:8px;height:8px;border-radius:50%;background:currentColor;opacity:.4}
+#wp-root .wp-g9 button.on{border-color:var(--a);background:rgba(var(--a2),.18)}
+#wp-root .wp-g9 button.on i{background:var(--a);opacity:1}
+#wp-root .wp-seg{display:grid;grid-template-columns:1fr 1fr;border:1px solid var(--ln);border-radius:10px;overflow:hidden}
+#wp-root .wp-seg button{border:0;background:transparent;color:inherit;padding:9px 6px;font:600 14px/1.2 system-ui,sans-serif;cursor:pointer;transition:background .15s}
+#wp-root .wp-seg button.on{background:var(--a);color:#fff}
+#wp-root .wp-ths{display:flex;gap:8px;overflow-x:auto;padding:4px 2px 8px;scroll-behavior:smooth}
+#wp-root .wp-th{flex:0 0 auto;width:62px;border:2px solid transparent;border-radius:8px;padding:2px;background:transparent;cursor:pointer;color:inherit;position:relative;font:600 11px/1.3 system-ui,sans-serif}
+#wp-root .wp-th.cur{border-color:var(--a)}
+#wp-root .wp-th .wp-ti{display:flex;align-items:center;justify-content:center;height:72px;background:rgba(128,128,128,.12);border-radius:5px;overflow:hidden}
+#wp-root .wp-th img{max-width:100%;max-height:100%;background:#fff;box-shadow:0 1px 4px rgba(0,0,0,.25)}
+#wp-root .wp-th .wp-dot{position:absolute;top:5px;right:5px;width:9px;height:9px;border-radius:50%;background:var(--a);box-shadow:0 0 0 2px #fff;transition:opacity .15s}
+#wp-root .wp-th.off .wp-dot{opacity:0}
+#wp-root .wp-done{border:1px solid rgba(22,163,74,.45);background:rgba(22,163,74,.08);border-radius:12px;padding:14px}
+#wp-root .wp-full{position:absolute;inset:0;border:3px dashed var(--a);border-radius:16px;background:rgba(var(--a2),.08);display:none;align-items:center;justify-content:center;font-weight:700;pointer-events:none;z-index:5}
+#wp-root.wp-dragon .wp-full{display:flex}
+</style>
+<div class="tk-card tk-grid" id="wp-root" style="position:relative">
+<div class="wp-full">Drop to open</div>
+<div class="tk-drop" id="wp-drop" tabindex="0"><input type="file" accept="application/pdf,.pdf"><b>Drop a PDF here or click to choose</b><div class="tk-muted">See your pages on screen and drag the watermark exactly where you want it · text or logo · nothing is uploaded</div></div>
+<div id="wp-prog" class="tk-hide"><div class="tk-bar"><i id="wp-barf" style="width:0"></i></div></div>
+<div id="wp-app" class="wp-lay tk-hide">
+<div class="wp-view tk-grid" style="gap:10px">
+<div class="wp-bar">
+<div style="display:flex;gap:6px;align-items:center"><button class="wp-sb" id="wp-prev" aria-label="Previous page" title="Previous page (Page Up)">‹</button><span id="wp-pg" style="font-weight:600;min-width:84px;text-align:center"></span><button class="wp-sb" id="wp-next" aria-label="Next page" title="Next page (Page Down)">›</button></div>
+<div style="display:flex;gap:6px;align-items:center"><button class="wp-sb" id="wp-zo" aria-label="Zoom out" title="Zoom out">−</button><button class="wp-sb" id="wp-zl" title="Fit page / 100%" aria-label="Toggle fit or 100 percent" style="min-width:58px">Fit</button><button class="wp-sb" id="wp-zi" aria-label="Zoom in" title="Zoom in">+</button></div>
+<div style="display:flex;gap:6px"><button class="wp-sb" id="wp-undo" aria-label="Undo" title="Undo (Ctrl+Z)" disabled>↶</button><button class="wp-sb" id="wp-redo" aria-label="Redo" title="Redo (Ctrl+Shift+Z)" disabled>↷</button></div>
+</div>
+<div class="wp-stagew" id="wp-stagew"><div class="wp-stage" id="wp-stage" tabindex="0" role="application" aria-label="Page preview. Drag the watermark, or use the arrow keys to move it."><canvas id="wp-cv"></canvas><canvas id="wp-ov"></canvas></div></div>
+<div class="tk-muted" id="wp-pst" style="font-size:13px">Drag the watermark on the page to place it. Arrow keys move it (Shift = bigger steps), Page Up / Page Down change page.</div>
+<div class="wp-ths" id="wp-ths" aria-label="Pages"></div>
+</div>
+<div class="wp-side tk-grid" style="gap:14px">
+<div class="wp-seg" role="group" aria-label="Watermark type"><button id="wp-tt" class="on" aria-pressed="true">Text</button><button id="wp-ti" aria-pressed="false">Image / logo</button></div>
+<div id="wp-textw" class="tk-grid" style="gap:12px">
+<div><label for="wp-text">Watermark text</label><input type="text" id="wp-text" value="CONFIDENTIAL" maxlength="200"></div>
+<div class="tk-row" style="grid-template-columns:1fr 1fr;gap:10px"><div><label for="wp-font">Font</label><select id="wp-font"><option value="Helvetica">Helvetica</option><option value="HelveticaBold" selected>Helvetica Bold</option><option value="TimesRoman">Times</option><option value="TimesRomanBold">Times Bold</option><option value="Courier">Courier</option><option value="CourierBold">Courier Bold</option></select></div><div><label for="wp-col">Colour</label><input type="color" id="wp-col" value="#e11d48"></div></div>
+<div><label for="wp-size">Font size: <span id="wp-sizev">60</span> pt</label><input type="range" id="wp-size" min="8" max="200" value="60"></div>
+</div>
+<div id="wp-imgw" class="tk-grid tk-hide" style="gap:12px">
+<div><button class="tk-btn tk-ghost tk-full" id="wp-imgb">Choose image (PNG, JPG, WebP…)</button><input type="file" id="wp-imgf" accept="image/*" class="tk-hide"><div class="tk-muted" id="wp-imgn" style="font-size:13px;margin-top:4px">Or paste an image with Ctrl+V. PNG transparency is kept.</div></div>
+<div><label for="wp-sc">Width: <span id="wp-scv">40</span>% of page width</label><input type="range" id="wp-sc" min="5" max="100" value="40"></div>
+</div>
+<div><label for="wp-op">Opacity: <span id="wp-opv">30</span>%</label><input type="range" id="wp-op" min="5" max="100" value="30"></div>
+<div><label for="wp-rot">Rotation: <span id="wp-rotv">45</span>°</label><input type="range" id="wp-rot" min="-180" max="180" value="45"><div style="display:flex;gap:6px;margin-top:6px"><button class="wp-sb" data-rot="0">0°</button><button class="wp-sb" data-rot="45">45°</button><button class="wp-sb" data-rot="-45">−45°</button><button class="wp-sb" data-rot="90">90°</button></div></div>
+<div style="display:flex;gap:16px;align-items:flex-start;flex-wrap:wrap">
+<div><span class="tk-l">Position</span><div class="wp-g9" id="wp-g9" role="group" aria-label="Position on page"></div></div>
+<div style="flex:1;min-width:130px"><label for="wp-lay">Layout</label><select id="wp-lay"><option value="single">Single watermark</option><option value="tile">Tiled (repeat)</option></select><div id="wp-gapw" class="tk-hide" style="margin-top:8px"><label for="wp-gap">Spacing: <span id="wp-gapv">60</span> pt</label><input type="range" id="wp-gap" min="0" max="300" value="60"></div></div>
+</div>
+<div class="tk-row" style="grid-template-columns:1fr 1fr;gap:10px"><div><label for="wp-apply">Pages</label><select id="wp-apply"><option value="all">All pages</option><option value="range">Page range</option><option value="odd">Odd pages</option><option value="even">Even pages</option></select></div><div id="wp-rangew" class="tk-hide"><label for="wp-range">Range</label><input type="text" id="wp-range" placeholder="e.g. 1-3, 7"></div></div>
+<button class="tk-btn tk-full" id="wp-save">Download watermarked PDF</button>
+<div id="wp-st" class="tk-muted" role="status" aria-live="polite"></div>
+<div id="wp-done" class="wp-done tk-hide"></div>
+<button class="tk-btn tk-ghost" id="wp-reset">Start over</button>
+</div>
+</div>
+</div>
+<script>
+(function(){var $=function(i){return document.getElementById(i)};var CDN='https://cdn.jsdelivr.net/npm/',PJ=CDN+'pdfjs-dist@3.11.174/build/pdf.min.js',PW=CDN+'pdfjs-dist@3.11.174/build/pdf.worker.min.js',PL=CDN+'pdf-lib@1.17.1/dist/pdf-lib.min.js',LS='tk-wp-opts';
+var pdf=null,bytes=null,name='document',cur=1,vp=null,scale=1,zoom=0,task=null,F={},img=null,imgBytes=null,imgKind=null,imgName='',pos='mc',fx=.5,fy=.5,drag=null,K=.35,M=28,type='text',hist=[],fut=[],last=null,outBlob=null,outName='',io=null,thq=[],thBusy=false,gen=0;
+var CSSF={Helvetica:["Helvetica, Arial, 'Liberation Sans', sans-serif",'400'],HelveticaBold:["Helvetica, Arial, 'Liberation Sans', sans-serif",'700'],TimesRoman:["'Times New Roman', Times, 'Liberation Serif', serif",'400'],TimesRomanBold:["'Times New Roman', Times, 'Liberation Serif', serif",'700'],Courier:["'Courier New', Courier, 'Liberation Mono', monospace",'400'],CourierBold:["'Courier New', Courier, 'Liberation Mono', monospace",'700']};
+var CTRL=['text','font','col','size','sc','op','rot','lay','gap','apply','range'];
+function st(t,c){$('wp-st').className=c||'tk-muted';$('wp-st').textContent=t||''}
+function prog(p){$('wp-prog').classList.toggle('tk-hide',p==null);if(p!=null)$('wp-barf').style.width=Math.round(p*100)+'%'}
+function libs(){return Promise.all([TK.load(PJ).then(function(){pdfjsLib.GlobalWorkerOptions.workerSrc=PW}),TK.load(PL)])}
+['mouseenter','focus','touchstart'].forEach(function(ev){$('wp-drop').addEventListener(ev,function(){libs().catch(function(){})},{once:true,passive:true})});
+// ---------- state / undo / remember ----------
+function snap(){var s={type:type,pos:pos,fx:+fx.toFixed(4),fy:+fy.toFixed(4)};CTRL.forEach(function(k){s[k]=$('wp-'+k).value});return s}
+function apply(s){type=s.type||'text';pos=s.pos||'mc';fx=s.fx!=null?s.fx:.5;fy=s.fy!=null?s.fy:.5;CTRL.forEach(function(k){if(s[k]!=null)$('wp-'+k).value=s[k]});ui()}
+function commit(){var s=snap(),j=JSON.stringify(s);if(last&&JSON.stringify(last)===j)return;if(last)hist.push(last);if(hist.length>100)hist.shift();fut=[];last=s;btns();$('wp-done').classList.add('tk-hide');try{localStorage.setItem(LS,j)}catch(e){}}
+function btns(){$('wp-undo').disabled=!hist.length;$('wp-redo').disabled=!fut.length}
+function undo(){if(!hist.length)return;fut.push(last);last=hist.pop();apply(last);btns();try{localStorage.setItem(LS,JSON.stringify(last))}catch(e){}st('Undone.')}
+function redo(){if(!fut.length)return;hist.push(last);last=fut.pop();apply(last);btns();try{localStorage.setItem(LS,JSON.stringify(last))}catch(e){}st('Redone.')}
+$('wp-undo').onclick=undo;$('wp-redo').onclick=redo;
+try{var sv=JSON.parse(localStorage.getItem(LS)||'null');if(sv){if(sv.type==='image')sv.type='text';apply(sv)}}catch(e){}
+// ---------- options ----------
+var G9=['tl','tc','tr','ml','mc','mr','bl','bc','br'],NM={t:'top',m:'middle',b:'bottom',l:'left',c:'centre',r:'right'};
+G9.forEach(function(k){var b=document.createElement('button');b.dataset.p=k;b.innerHTML='<i></i>';b.setAttribute('aria-label',NM[k[0]]+' '+NM[k[1]]);b.title=b.getAttribute('aria-label');b.onclick=function(){pos=k;ui();commit()};$('wp-g9').appendChild(b)});
+function ui(){$('wp-tt').classList.toggle('on',type==='text');$('wp-ti').classList.toggle('on',type==='image');$('wp-tt').setAttribute('aria-pressed',type==='text');$('wp-ti').setAttribute('aria-pressed',type==='image');$('wp-textw').classList.toggle('tk-hide',type!=='text');$('wp-imgw').classList.toggle('tk-hide',type!=='image');
+$('wp-sizev').textContent=$('wp-size').value;$('wp-scv').textContent=$('wp-sc').value;$('wp-opv').textContent=$('wp-op').value;$('wp-rotv').textContent=$('wp-rot').value;$('wp-gapv').textContent=$('wp-gap').value;$('wp-gapw').classList.toggle('tk-hide',$('wp-lay').value!=='tile');$('wp-rangew').classList.toggle('tk-hide',$('wp-apply').value!=='range');
+[].forEach.call($('wp-g9').children,function(b){b.classList.toggle('on',b.dataset.p===pos);b.setAttribute('aria-pressed',b.dataset.p===pos)});draw();marks()}
+$('wp-tt').onclick=function(){type='text';ui();commit()};$('wp-ti').onclick=function(){type='image';ui();commit();if(!img)$('wp-imgf').click()};
+CTRL.forEach(function(k){var e=$('wp-'+k);e.addEventListener('input',ui);e.addEventListener('change',function(){ui();commit()})});
+[].forEach.call(document.querySelectorAll('#wp-root [data-rot]'),function(b){b.onclick=function(){$('wp-rot').value=b.dataset.rot;ui();commit()}});
+function clean(t,f){var o='',bad=0;for(var ch of t){try{F[f].widthOfTextAtSize(ch,10);o+=ch}catch(e){o+='?';bad++}}return{t:o,bad:bad}}
+function opts(){var f=$('wp-font').value,c=clean($('wp-text').value||'',f),h=$('wp-col').value;return{text:c.t,bad:c.bad,font:f,size:+$('wp-size').value||48,col:[parseInt(h.substr(1,2),16)/255,parseInt(h.substr(3,2),16)/255,parseInt(h.substr(5,2),16)/255],hex:h,op:+$('wp-op').value/100,rot:+$('wp-rot').value,sc:+$('wp-sc').value/100,tile:$('wp-lay').value==='tile',gap:+$('wp-gap').value}}
+// geometry in visual page points (top-left origin, y down)
+function geo(W,H,o){var w,h;if(type==='text'){if(!o.text.trim()||!F[o.font])return null;w=F[o.font].widthOfTextAtSize(o.text,o.size);h=o.size*.72}else{if(!img)return null;w=o.sc*W;h=w*img.height/img.width}
+var t=o.rot*Math.PI/180,c=Math.abs(Math.cos(t)),s=Math.abs(Math.sin(t)),ex=w/2*c+h/2*s,ey=w/2*s+h/2*c,cx,cy;
+if(pos==='custom'){cx=fx*W;cy=fy*H}else{cx=pos[1]==='l'?M+ex:pos[1]==='r'?W-M-ex:W/2;cy=pos[0]==='t'?M+ey:pos[0]==='b'?H-M-ey:H/2}
+var pts=[];if(!o.tile)pts.push([cx,cy]);else{var sx=2*ex+o.gap,sy=2*ey+o.gap,ni=Math.ceil(W/sx)+2,nj=Math.ceil(H/sy)+2;for(var j=-nj;j<=nj;j++)for(var i=-ni;i<=ni;i++){var x=cx+i*sx+(j%2?sx/2:0),y=cy+j*sy;if(x+ex>0&&x-ex<W&&y+ey>0&&y-ey<H)pts.push([x,y])}}
+return{w:w,h:h,ex:ex,ey:ey,cx:cx,cy:cy,pts:pts}}
+// ---------- pages ----------
+function pages(){var n=pdf.numPages,a=$('wp-apply').value,o=[],i;if(a==='range'){($('wp-range').value||'').split(/[,;]/).forEach(function(p){var m=p.trim().match(/^(\d+)\s*(?:[-–]\s*(\d*))?$/);if(!m)return;var x=+m[1],y=m[2]===undefined?x:(m[2]===''?n:+m[2]);if(x>y){var t=x;x=y;y=t}for(i=Math.max(1,x);i<=Math.min(n,y);i++)if(o.indexOf(i)<0)o.push(i)});return o.sort(function(a,b){return a-b})}for(i=1;i<=n;i++)if(a==='all'||(a==='odd'&&i%2)||(a==='even'&&!(i%2)))o.push(i);return o}
+function marks(){if(!pdf)return;var s=pages();[].forEach.call($('wp-ths').children,function(b,i){b.classList.toggle('off',s.indexOf(i+1)<0)});var on=s.indexOf(cur)>=0;$('wp-pg').textContent=cur+' / '+pdf.numPages;$('wp-pg').title=on?'Watermark on this page':'No watermark on this page'}
+// ---------- render ----------
+function fitScale(v){var aw=Math.max(240,$('wp-stagew').clientWidth-24),ah=Math.max(300,window.innerHeight*(window.innerWidth<900?.58:.72));return Math.min(aw/v.width,ah/v.height)}
+function render(){var g=++gen;return pdf.getPage(cur).then(function(page){if(g!==gen)return;var v1=page.getViewport({scale:1});scale=zoom?zoom:fitScale(v1);vp=page.getViewport({scale:scale});var dpr=Math.min(2,window.devicePixelRatio||1);[$('wp-cv'),$('wp-ov')].forEach(function(c){c.width=Math.floor(vp.width*dpr);c.height=Math.floor(vp.height*dpr);c.style.width=vp.width+'px';c.style.height=vp.height+'px'});$('wp-zl').textContent=zoom?Math.round(scale*75)+'%':'Fit';if(task)task.cancel();task=page.render({canvasContext:$('wp-cv').getContext('2d'),viewport:page.getViewport({scale:scale*dpr})});$('wp-prev').disabled=cur<=1;$('wp-next').disabled=cur>=pdf.numPages;[].forEach.call($('wp-ths').children,function(b,i){b.classList.toggle('cur',i+1===cur)});var tb=$('wp-ths').children[cur-1];if(tb)tb.scrollIntoView({block:'nearest',inline:'nearest'});marks();draw();return task.promise.catch(function(){})})}
+function draw(){var c=$('wp-ov'),x=c.getContext('2d');x.setTransform(1,0,0,1,0,0);x.clearRect(0,0,c.width,c.height);if(!vp||!pdf)return;var o=opts(),W=vp.width/scale,H=vp.height/scale,g=geo(W,H,o),on=pages().indexOf(cur)>=0;
+if(o.bad&&type==='text')st(o.bad+' character'+(o.bad>1?'s':'')+' cannot be written with the standard PDF fonts and will show as "?". Use Latin letters, or use an image watermark.','tk-err');
+if(!g)return;var dpr=c.width/vp.width,k=dpr*scale,t=-o.rot*Math.PI/180;x.setTransform(k,0,0,k,0,0);
+g.pts.forEach(function(p,i){x.save();x.translate(p[0],p[1]);x.rotate(t);x.globalAlpha=on?o.op:o.op*.35;if(type==='text'){var f=CSSF[o.font];x.font=f[1]+' '+o.size+'px '+f[0];x.fillStyle=o.hex;var mw=x.measureText(o.text).width||1;x.scale(g.w/mw,1);x.fillText(o.text,-mw/2,K*o.size)}else x.drawImage(img,-g.w/2,-g.h/2,g.w,g.h);x.restore()});
+x.save();x.translate(g.cx,g.cy);x.rotate(t);x.globalAlpha=1;x.setLineDash([5/scale,4/scale]);x.lineWidth=1.5/scale;x.strokeStyle='#2563eb';x.strokeRect(-g.w/2-4,-g.h/2-4,g.w+8,g.h+8);x.restore();
+if(!on){x.setTransform(k,0,0,k,0,0);x.globalAlpha=1;x.fillStyle='rgba(15,23,42,.8)';x.fillRect(0,0,W,22/scale);x.fillStyle='#fff';x.font='600 '+(12/scale)+'px system-ui,sans-serif';x.fillText('This page is not included (see Pages)',8/scale,15/scale)}}
+// ---------- thumbnails (lazy, progressive) ----------
+function thumbs(){var box=$('wp-ths');box.innerHTML='';if(io)io.disconnect();thq=[];io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting&&!e.target.dataset.q){e.target.dataset.q=1;thq.push(+e.target.dataset.n);pump()}})},{root:box,rootMargin:'0px 300px'});var fr=document.createDocumentFragment();for(var i=1;i<=pdf.numPages;i++){var b=document.createElement('button');b.className='wp-th';b.dataset.n=i;b.setAttribute('aria-label','Go to page '+i);b.innerHTML='<div class="wp-ti"></div><span class="wp-dot"></span>'+i;b.onclick=function(){go(+this.dataset.n)};fr.appendChild(b)}box.appendChild(fr);[].forEach.call(box.children,function(b){io.observe(b)})}
+function pump(){if(thBusy||!thq.length||!pdf)return;thBusy=true;var n=thq.shift(),d=pdf;d.getPage(n).then(function(pg){var v=pg.getViewport({scale:1}),s=Math.min(116/v.width,140/v.height),vv=pg.getViewport({scale:s}),c=document.createElement('canvas');c.width=Math.ceil(vv.width);c.height=Math.ceil(vv.height);return pg.render({canvasContext:c.getContext('2d'),viewport:vv}).promise.then(function(){if(d!==pdf)return;var im=new Image();im.alt='';im.src=c.toDataURL('image/jpeg',.7);var b=$('wp-ths').children[n-1];if(b)b.firstChild.appendChild(im)})}).catch(function(){}).then(function(){thBusy=false;setTimeout(pump,0)})}
+function go(n){if(!pdf)return;n=Math.max(1,Math.min(pdf.numPages,n));if(n===cur)return;cur=n;render()}
+$('wp-prev').onclick=function(){go(cur-1)};$('wp-next').onclick=function(){go(cur+1)};
+function setZoom(z){zoom=z;if(pdf)render()}
+$('wp-zl').onclick=function(){setZoom(zoom?0:4/3)};$('wp-zi').onclick=function(){setZoom(Math.min(4,(zoom||scale)*1.25))};$('wp-zo').onclick=function(){setZoom(Math.max(.2,(zoom||scale)/1.25))};
+var rt;window.addEventListener('resize',function(){clearTimeout(rt);rt=setTimeout(function(){if(pdf&&!zoom)render()},250)});
+// ---------- drag + keyboard ----------
+function pt(e){var r=$('wp-ov').getBoundingClientRect();return{x:(e.clientX-r.left)/scale,y:(e.clientY-r.top)/scale}}
+function setC(cx,cy){var W=vp.width/scale,H=vp.height/scale;pos='custom';fx=Math.max(0,Math.min(1,cx/W));fy=Math.max(0,Math.min(1,cy/H));ui()}
+$('wp-stage').addEventListener('pointerdown',function(e){if(!vp||e.button>0)return;var o=opts(),g=geo(vp.width/scale,vp.height/scale,o);if(!g){st(type==='image'?'Choose an image first.':'Type some watermark text first.','tk-err');return}e.preventDefault();$('wp-stage').focus({preventScroll:true});$('wp-stage').setPointerCapture(e.pointerId);var p=pt(e),t=o.rot*Math.PI/180,hit=o.tile||g.pts.some(function(q){var dx=p.x-q[0],dy=p.y-q[1],lx=dx*Math.cos(t)-dy*Math.sin(t),ly=dx*Math.sin(t)+dy*Math.cos(t);return Math.abs(lx)<=g.w/2+8&&Math.abs(ly)<=g.h/2+8});var cx=hit?g.cx:p.x,cy=hit?g.cy:p.y;drag={dx:cx-p.x,dy:cy-p.y,s:snap()};setC(cx,cy)});
+$('wp-stage').addEventListener('pointermove',function(e){if(!drag)return;var p=pt(e);setC(p.x+drag.dx,p.y+drag.dy)});
+function up(){if(!drag)return;drag=null;commit()}$('wp-stage').addEventListener('pointerup',up);$('wp-stage').addEventListener('pointercancel',up);
+var kt;$('wp-stage').addEventListener('keydown',function(e){if(!vp)return;var m={ArrowLeft:[-1,0],ArrowRight:[1,0],ArrowUp:[0,-1],ArrowDown:[0,1]}[e.key];if(m){e.preventDefault();var g=geo(vp.width/scale,vp.height/scale,opts());if(!g)return;var s=e.shiftKey?10:1;setC(g.cx+m[0]*s,g.cy+m[1]*s);clearTimeout(kt);kt=setTimeout(commit,400)}else if(e.key==='Escape'&&drag){apply(drag.s);drag=null}else if(e.key==='Enter'){e.preventDefault();$('wp-save').click()}});
+document.addEventListener('keydown',function(e){var ae=document.activeElement;if(!$('wp-root').offsetParent||!(ae===document.body||!ae||$('wp-root').contains(ae)))return;if(!pdf)return;var tag=document.activeElement&&document.activeElement.tagName,typing=/INPUT|TEXTAREA|SELECT/.test(tag)&&document.activeElement.type!=='range'&&document.activeElement.type!=='color';var z=(e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='z';if(z&&!typing){e.preventDefault();e.shiftKey?redo():undo()}else if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='y'&&!typing){e.preventDefault();redo()}else if(!typing&&(e.key==='PageDown'||e.key==='PageUp')){e.preventDefault();go(cur+(e.key==='PageDown'?1:-1))}});
+// ---------- image watermark ----------
+function setImage(f){if(!f||!/^image\//.test(f.type)){st('Please choose an image file (PNG, JPG, WebP, GIF or SVG).','tk-err');return}var u=URL.createObjectURL(f),im=new Image();im.onload=function(){var kind=/png/.test(f.type)?'png':/jpe?g/.test(f.type)?'jpg':null;var p=kind?f.arrayBuffer():new Promise(function(res){var c=document.createElement('canvas'),w=im.naturalWidth||600,h=im.naturalHeight||600,k=Math.min(1,3000/Math.max(w,h));c.width=Math.round(w*k);c.height=Math.round(h*k);c.getContext('2d').drawImage(im,0,0,c.width,c.height);c.toBlob(function(b){b.arrayBuffer().then(res)},'image/png')});p.then(function(b){img=im;imgBytes=b;imgKind=kind||'png';imgName=f.name||'pasted image';$('wp-imgn').textContent=imgName+' ('+im.naturalWidth+' × '+im.naturalHeight+' px)'+(kind?' – embedded as is, no quality loss':'');type='image';ui();commit();st('Image watermark ready. Drag it on the page to place it.','tk-ok')})};im.onerror=function(){st('This image could not be read. Try a PNG or JPG.','tk-err')};im.src=u}
+$('wp-imgb').onclick=function(){$('wp-imgf').click()};$('wp-imgf').addEventListener('change',function(){if(this.files[0])setImage(this.files[0]);this.value=''});
+// ---------- open / drop anywhere / paste ----------
+function err(e){var n=e&&e.name||'',m=e&&e.message||String(e);if(/Password/i.test(n+m))return 'This PDF is password-protected. Remove the password first (for example with a PDF unlock tool), then open it again.';if(/Invalid|corrupt|structure|XRef/i.test(n+m))return 'This file looks damaged or is not a real PDF. Try re-saving it from the original program.';return 'Could not open this PDF: '+m}
+function open(f){if(!f)return;if(/^image\//.test(f.type)&&pdf){setImage(f);return}if(!/pdf$/i.test(f.type)&&!/\.pdf$/i.test(f.name)){st('Please choose a PDF file'+(pdf?' (or an image to use as watermark)':'')+'.','tk-err');return}if(f.size>800*1048576){st('This PDF is larger than 800 MB – too big to process safely in a browser tab. Split it first.','tk-err');return}var t0=performance.now();st('Opening '+f.name+'…');prog(.15);
+libs().then(function(){return f.arrayBuffer()}).then(function(b){bytes=b.slice(0);return pdfjsLib.getDocument({data:new Uint8Array(b)}).promise}).then(function(d){if(pdf)pdf.destroy();pdf=d;return fonts()}).then(function(){name=f.name.replace(/\.pdf$/i,'')||'document';cur=1;zoom=0;$('wp-app').classList.remove('tk-hide');$('wp-drop').querySelector('b').textContent=f.name+' – drop another PDF to replace';$('wp-done').classList.add('tk-hide');prog(null);thumbs();return render()}).then(function(){if(!last)commit();st(pdf.numPages+' page'+(pdf.numPages>1?'s':'')+' opened in '+Math.round(performance.now()-t0)+' ms. Drag the watermark to place it.');window.__wpOpenMs=performance.now()-t0}).catch(function(e){prog(null);st(err(e),'tk-err')})}
+function fonts(){if(F.Helvetica)return Promise.resolve();return PDFLib.PDFDocument.create().then(function(d){return Promise.all(Object.keys(CSSF).map(function(k){return d.embedFont(PDFLib.StandardFonts[k]).then(function(f){F[k]=f})}))})}
+TK.drop($('wp-drop'),function(fs){open(fs[0])});
+var dc=0,root=$('wp-root');root.addEventListener('dragenter',function(e){if(e.dataTransfer&&[].indexOf.call(e.dataTransfer.types,'Files')>=0){dc++;root.classList.add('wp-dragon')}});root.addEventListener('dragleave',function(){if(--dc<=0){dc=0;root.classList.remove('wp-dragon')}});root.addEventListener('dragover',function(e){e.preventDefault()});root.addEventListener('drop',function(e){e.preventDefault();dc=0;root.classList.remove('wp-dragon');if(e.target.closest('#wp-drop'))return;var f=e.dataTransfer.files[0];if(f)open(f)});
+document.addEventListener('paste',function(e){if(!root.offsetParent)return;var it=[].slice.call(e.clipboardData&&e.clipboardData.files||[]);if(!it.length)return;var f=it[0];if(/^image\//.test(f.type)&&pdf){e.preventDefault();setImage(f)}else if(/pdf/.test(f.type)){e.preventDefault();open(f)}});
+// ---------- save ----------
+function hexRgb(o){return PDFLib.rgb(o.col[0],o.col[1],o.col[2])}
+$('wp-save').onclick=function(){if(!pdf)return;var o=opts(),list=pages();if(!list.length){st('No pages selected. Check the page range (for example 1-3, 7).','tk-err');return}if(type==='text'&&!o.text.trim()){st('Type some watermark text first.','tk-err');return}if(type==='image'&&!img){st('Choose an image for the watermark first.','tk-err');return}
+var btn=this,t0=performance.now(),L=PDFLib;btn.disabled=true;$('wp-done').classList.add('tk-hide');st('Adding watermark…');prog(0);
+L.PDFDocument.load(bytes,{ignoreEncryption:true}).then(function(doc){if(doc.isEncrypted)throw new Error('this PDF is encrypted with editing restrictions. Remove the restrictions first (for example with a PDF unlock tool), then try again.');var pp=doc.getPages(),res=type==='text'?doc.embedFont(L.StandardFonts[o.font]):(imgKind==='jpg'?doc.embedJpg(imgBytes):doc.embedPng(imgBytes));return res.then(function(R){var i=0,RN=L.PDFName.of(type==='text'?'TkWmF':'TkWmImg'),GN=L.PDFName.of('TkWmGS'),gs=doc.context.register(doc.context.obj({Type:'ExtGState',ca:o.op,CA:o.op})),enc=type==='text'?R.encodeText(o.text):null,col=hexRgb(o);function step(){var end=Math.min(list.length,i+8),ch=Promise.resolve();for(;i<end;i++)(function(n){ch=ch.then(function(){return pdf.getPage(n)}).then(function(pg){var v=pg.getViewport({scale:1}),g=geo(v.width,v.height,o),a=o.rot+pg.rotate,r=a*Math.PI/180,ca=Math.cos(r),sa=Math.sin(r),page=pp[n-1];if(!g)return;var e=page.node.normalizedEntries(),ops=[],D0=L.degrees(0),rot=L.degrees(a);(type==='text'?e.Font:e.XObject).set(RN,R.ref);e.ExtGState.set(GN,gs);g.pts.forEach(function(q){var u=v.convertToPdfPoint(q[0],q[1]),ox=-g.w/2,oy=type==='text'?-K*o.size:-g.h/2,X=u[0]+ox*ca-oy*sa,Y=u[1]+ox*sa+oy*ca;ops.push.apply(ops,type==='text'?L.drawText(enc,{color:col,font:RN,size:o.size,rotate:rot,xSkew:D0,ySkew:D0,x:X,y:Y,graphicsState:GN}):L.drawImage(RN,{x:X,y:Y,width:g.w,height:g.h,rotate:rot,xSkew:D0,ySkew:D0,graphicsState:GN}))});page.pushOperators.apply(page,ops)})})(list[i]);return ch.then(function(){prog(i/list.length*.9);st('Watermarking page '+i+' of '+list.length+'…');if(i<list.length)return new Promise(function(r){setTimeout(r,0)}).then(step)})}return step()}).then(function(){st('Saving PDF…');return doc.save()})}).then(function(out){prog(null);outBlob=new Blob([out],{type:'application/pdf'});outName=name+'-watermarked.pdf';TK.dl(outBlob,outName);var ms=Math.round(performance.now()-t0);window.__wpSaveMs=ms;st('Done in '+(ms/1000).toFixed(1)+' s.','tk-ok');var d=$('wp-done');d.innerHTML='<b class="tk-ok">Your watermarked PDF is ready</b><div style="margin:6px 0 10px;font-size:14px;overflow-wrap:anywhere">'+TK.esc(outName)+' · '+TK.size(out.length)+' · '+list.length+' of '+pdf.numPages+' page'+(pdf.numPages>1?'s':'')+' watermarked'+(type==='text'?' · text stays sharp vector text':'')+'</div><button class="tk-btn" id="wp-again">Download again</button>';d.classList.remove('tk-hide');$('wp-again').onclick=function(){TK.dl(outBlob,outName)}}).catch(function(e){prog(null);st('Could not create the PDF: '+(e&&e.message||e),'tk-err')}).then(function(){btn.disabled=false})};
+$('wp-reset').onclick=function(){if(pdf)pdf.destroy();pdf=null;bytes=null;vp=null;if(io)io.disconnect();$('wp-ths').innerHTML='';$('wp-app').classList.add('tk-hide');$('wp-done').classList.add('tk-hide');$('wp-drop').querySelector('b').textContent='Drop a PDF here or click to choose';st('');$('wp-drop').scrollIntoView({block:'nearest'})};
+ui();
+})();
+</script>

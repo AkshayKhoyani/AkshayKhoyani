@@ -1,0 +1,47 @@
+{
+ "slug": "unicode-to-krutidev",
+ "title": "Unicode to Krutidev Converter",
+ "category": "text-tools",
+ "icon": "Languages",
+ "short_desc": "Convert Unicode Hindi (Mangal) to Kruti Dev 010 and Kruti Dev back to Unicode, live as you type, with a round-trip check and .txt download.",
+ "intro": "This Unicode to Krutidev converter turns Hindi typed in Unicode fonts such as Mangal or Nirmala UI into Kruti Dev 010 text, and converts Kruti Dev back to Unicode with one Swap click. It handles the tricky parts correctly: the ि matra before half letters, reph (र्), nukta letters like ज़ and फ़, conjuncts such as क्ष, त्र, श्र, द्ध and ह्म, Hindi numerals and punctuation. Every result is converted back automatically to prove nothing was lost. Copy it or download a .txt file. It works in your browser and your text is never uploaded.",
+ "how": [
+  "Type or paste Hindi Unicode text (Mangal font) into the left box, or open a .txt file.",
+  "The Kruti Dev 010 result appears instantly on the right; click Swap to convert Kruti Dev to Unicode instead.",
+  "Check the round-trip status, and choose options such as keeping the nukta or typing प्र as ç or iz.",
+  "Copy the result or download a .txt file, paste it into Word or PageMaker and apply the Kruti Dev 010 font."
+ ],
+ "faq": [
+  [
+   "How do I convert Unicode to Krutidev for MS Word?",
+   "Paste your Mangal or Unicode Hindi text into the left box, click Copy under the Kruti Dev result, paste it into Word, select it and choose the Kruti Dev 010 font. The letters that looked like English become proper Hindi as soon as the font is applied."
+  ],
+  [
+   "Can I convert Krutidev to Unicode (Mangal) too?",
+   "Yes. Click Swap, paste the Kruti Dev text (for example Hkkjr ljdkj) and you get Unicode Hindi (भारत सरकार) that works in any modern app, website, email or the Mangal and Nirmala UI fonts. Opening an old .txt file switches direction automatically."
+  ],
+  [
+   "Why does the Kruti Dev output look like random English letters?",
+   "Kruti Dev 010 is a legacy font that stores Hindi in Latin keyboard slots, so k means the ा matra and d means क. It only shows Devanagari when the Kruti Dev 010 font is selected. No freely licensed font with this layout exists for the web, so the page cannot preview it."
+  ],
+  [
+   "Is the conversion accurate for words like कि, क्र, अर्थात् and ऑफ़िस?",
+   "It was tested with 90 real Hindi words and sentences, including कि, धार्मिक, क्र, त्र, श्र, द्ध, ह्म, ड़, ज़, ऑफ़िस, अर्थात् and प्रधानमंत्री. All matched the expected Kruti Dev spelling and converted back to identical Unicode. Typing variants, colon versus visarga and English words inside Kruti Dev text may need a quick check."
+  ],
+  [
+   "Do English letters and symbols survive in Kruti Dev?",
+   "Hindi punctuation, the danda, brackets and Western digits are mapped to their Kruti Dev keys. English words and symbols such as @, #, % and + have no Kruti Dev equivalent: the tool lists them, and you should set them in an English font after pasting."
+  ]
+ ],
+ "seo_title": "Unicode to Krutidev Converter – Kruti Dev 010 & Mangal",
+ "meta_description": "Free Unicode to Krutidev converter: Mangal to Kruti Dev 010 and Kruti Dev to Unicode live as you type, with round-trip check and .txt download. No upload.",
+ "focus_keyword": "unicode to krutidev converter",
+ "secondary": [
+  "krutidev to unicode converter",
+  "mangal to krutidev",
+  "unicode to kruti dev 10",
+  "krutidev to mangal",
+  "unicode to krutidev online"
+ ],
+ "alt": "Unicode to Krutidev converter showing Mangal Hindi text converted to Kruti Dev 010 with a swap button"
+}

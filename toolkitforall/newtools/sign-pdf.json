@@ -1,0 +1,35 @@
+{
+ "slug": "sign-pdf",
+ "title": "Sign PDF",
+ "category": "pdf-tools",
+ "icon": "PenTool",
+ "short_desc": "Sign a PDF online: draw, type or upload your signature, add initials and the date, place them on any page and download the signed file.",
+ "intro": "Add your signature to any PDF without printing or scanning. Draw it with a mouse, finger or stylus, type your name in one of three handwriting fonts, or upload a photo of your signature with the white background removed automatically. Click or tap a page to place it, then drag to move and pull the corner to resize. You can also add initials and a date line. The signed PDF is built with pdf-lib right in your browser, so your document is never uploaded to a server.",
+ "how": [
+  "Drop your PDF into the box or click to choose it.",
+  "Create a signature by drawing, typing your name or uploading an image, and fill in initials or the date if needed.",
+  "Click Place signature, Place initials or Place date, then tap the page; drag to move and use the corner square to resize.",
+  "Click Save signed PDF to download the finished file."
+ ],
+ "faq": [
+  [
+   "Is my PDF uploaded anywhere?",
+   "No. The PDF is opened with pdf.js and the signature is added with pdf-lib inside your browser tab. Nothing is sent to a server, so the tool is safe for contracts, forms and other private documents, and it keeps working on a slow connection once loaded."
+  ],
+  [
+   "Is this a legally binding digital signature?",
+   "It adds a visual electronic signature, like signing a printed page. That is accepted for many everyday agreements, but it is not a certificate-based digital signature with cryptographic verification. For documents that require a qualified or certificate signature, use a dedicated signing service."
+  ],
+  [
+   "Can I sign several pages?",
+   "Yes. Use the Prev and Next buttons to move between pages and place your signature, initials or date on as many pages as you like. Every placed item is kept, and all of them are written into the PDF when you save."
+  ],
+  [
+   "Does it work on rotated or scanned pages?",
+   "Yes. Placement is converted to the real PDF coordinates, including pages stored with a 90, 180 or 270 degree rotation, so the signature appears exactly where you put it. Scanned pages work too, because the signature is added as an image on top."
+  ]
+ ],
+ "seo_title": "Sign PDF Online Free - Draw, Type or Upload Signature",
+ "meta_description": "Sign PDF online for free. Draw, type or upload your signature, add initials and date, place it on any page and download. Runs in your browser, no upload.",
+ "focus_keyword": "sign pdf"
+}

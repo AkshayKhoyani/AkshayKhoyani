@@ -1,0 +1,250 @@
+<style>
+#qs-root{container-type:inline-size;outline:3px dashed transparent;outline-offset:-3px;transition:outline-color .15s}
+#qs-root.qs-over{outline-color:#3b82f6}
+#qs-root .qs-lay{display:grid;gap:16px}
+@container (min-width:780px){#qs-root .qs-lay{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);align-items:start}#qs-root .qs-side{position:sticky;top:12px}}
+#qs-root .qs-src{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px}
+#qs-root .qs-sm{padding:7px 12px;font-size:14px;box-shadow:none}
+#qs-root .tk-btn:focus-visible,#qs-root .tk-drop:focus-visible,#qs-stage:focus-visible{outline:3px solid #60a5fa;outline-offset:2px}
+#qs-root .qs-vw{position:relative;border-radius:14px;overflow:hidden;background:#000;aspect-ratio:4/3;max-height:70vh}
+#qs-v{width:100%;height:100%;object-fit:cover;display:block}
+#qs-root .qs-aim{position:absolute;inset:14%;border:3px solid rgba(255,255,255,.85);border-radius:16px;box-shadow:0 0 0 9999px rgba(0,0,0,.28);pointer-events:none;transition:border-color .15s}
+#qs-root .qs-aim.hit{border-color:#22c55e}
+#qs-root .qs-cst{position:absolute;left:10px;right:10px;bottom:10px;color:#fff;font-size:13px;text-align:center;text-shadow:0 1px 2px #000}
+#qs-stage{position:relative;display:inline-block;line-height:0;touch-action:none;user-select:none;-webkit-user-select:none;cursor:crosshair;max-width:100%}
+#qs-cv{max-width:100%;height:auto;display:block;border-radius:8px}
+#qs-sel{position:absolute;border:2px solid #3b82f6;background:rgba(59,130,246,.12);box-shadow:0 0 0 9999px rgba(2,6,23,.45);pointer-events:none}
+#qs-root .qs-card{border:1px solid var(--ln);border-radius:14px;padding:14px;background:rgba(128,128,128,.05);display:grid;gap:10px}
+#qs-root .qs-type{display:inline-block;font:700 11px/1 system-ui,sans-serif;letter-spacing:.05em;text-transform:uppercase;padding:5px 8px;border-radius:999px;background:rgba(var(--a2),.15);color:inherit}
+#qs-root .qs-val{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:14px;overflow-wrap:anywhere;word-break:break-word;white-space:pre-wrap;background:rgba(128,128,128,.08);border-radius:8px;padding:9px 11px;max-height:260px;overflow:auto}
+#qs-root .qs-kv{display:grid;grid-template-columns:minmax(80px,auto) minmax(0,1fr);gap:6px 12px;font-size:14px}
+#qs-root .qs-kv dt{opacity:.7}
+#qs-root .qs-kv dd{margin:0;overflow-wrap:anywhere;font-weight:600}
+#qs-root .qs-warn{border-left:4px solid #f59e0b;padding:8px 12px;border-radius:8px;background:rgba(245,158,11,.1);font-size:.9em}
+#qs-root .qs-bad{border-left-color:#ef4444;background:rgba(239,68,68,.1)}
+#qs-root .qs-good{border-left:4px solid #16a34a;padding:8px 12px;border-radius:8px;background:rgba(22,163,74,.09);font-size:.9em}
+#qs-root .qs-dom{font-size:1.15em;font-weight:800;overflow-wrap:anywhere}
+#qs-root .qs-h{display:flex;gap:10px;align-items:center;padding:8px 0;border-bottom:1px solid var(--ln);font-size:14px}
+#qs-root .qs-h button.qs-ht{flex:1;min-width:0;text-align:left;background:none;border:none;color:inherit;cursor:pointer;padding:0;font:inherit}
+#qs-root .qs-h .qs-ht span{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#qs-root .qs-x{border:1px solid var(--ln);background:transparent;color:inherit;border-radius:8px;width:30px;height:30px;cursor:pointer;flex:0 0 auto}
+</style>
+<div class="tk-card tk-grid" id="qs-root">
+<div class="qs-lay">
+<div class="tk-grid" style="gap:12px">
+<div class="qs-src">
+<button class="tk-btn" id="qs-camb">Scan with camera</button>
+<button class="tk-btn tk-ghost" id="qs-fileb">Scan an image</button>
+<button class="tk-btn tk-ghost" id="qs-scrb">Scan part of the screen</button>
+</div>
+<div id="qs-cam" class="tk-grid tk-hide" style="gap:10px">
+<div class="qs-vw"><video id="qs-v" playsinline muted autoplay aria-label="Camera preview"></video><div class="qs-aim" id="qs-aim"></div><div class="qs-cst" id="qs-cst">Starting camera…</div></div>
+<div class="tk-acts"><button class="tk-btn tk-ghost qs-sm" id="qs-stop">Stop camera</button><button class="tk-btn tk-ghost qs-sm tk-hide" id="qs-torch" aria-pressed="false">Torch on</button><button class="tk-btn tk-ghost qs-sm tk-hide" id="qs-flip">Switch camera</button></div>
+<div class="tk-row" style="grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px"><label class="tk-chk"><input type="checkbox" id="qs-cont">Keep scanning (batch)</label><label class="tk-chk"><input type="checkbox" id="qs-1d" checked>Product barcodes too</label><label class="tk-chk"><input type="checkbox" id="qs-snd" checked>Beep</label></div>
+</div>
+<div class="tk-drop" id="qs-drop" tabindex="0" role="button" aria-label="Choose an image with a QR code"><input type="file" id="qs-file" accept="image/*" multiple><b>Drop an image or screenshot here, click to choose, or press Ctrl+V to paste</b><div class="tk-muted">PNG, JPG, WebP, GIF, BMP · QR codes and barcodes (EAN, UPC, Code 128) · several images at once · nothing is uploaded</div></div>
+<div id="qs-img" class="tk-grid tk-hide" style="gap:8px">
+<div style="overflow:auto;max-height:70vh;text-align:center;border:1px solid var(--ln);border-radius:12px;padding:8px;background:rgba(128,128,128,.08)"><div id="qs-stage" tabindex="0" aria-label="Image – drag around a code to scan only that area"><canvas id="qs-cv"></canvas><div id="qs-sel" class="tk-hide"></div></div></div>
+<div class="tk-muted" id="qs-imgst">Drag around a code to scan only that part (useful when an image holds several codes).</div>
+<div class="tk-acts"><button class="tk-btn tk-ghost qs-sm" id="qs-whole">Scan whole image again</button><button class="tk-btn tk-ghost qs-sm" id="qs-close">Close image</button></div>
+</div>
+<p class="tk-muted" id="qs-eng" style="margin:0;font-size:.85em"></p>
+</div>
+<div class="qs-side tk-grid" style="gap:12px">
+<div id="qs-res" class="tk-grid" style="gap:12px" aria-live="polite"><div class="qs-card"><b>No code scanned yet</b><span class="tk-muted">Point your camera at a QR code, drop an image, or paste a screenshot. The result appears here with a clear summary: link, UPI payment, Wi-Fi password, contact and more.</span></div></div>
+<details id="qs-hd"><summary style="cursor:pointer;font-weight:600">Scan history (<span id="qs-hn">0</span>) – saved only in this browser</summary><div id="qs-hl" style="margin-top:6px"></div><div class="tk-acts" style="margin-top:10px"><button class="tk-btn tk-ghost qs-sm" id="qs-hcsv">Export CSV</button><button class="tk-btn tk-ghost qs-sm" id="qs-hclr">Clear history</button></div></details>
+</div>
+</div>
+</div>
+<script>
+(function(){
+var $=function(i){return document.getElementById(i)},root=$('qs-root'),esc=TK.esc;
+var JSQR='https://cdn.jsdelivr.net/npm/jsqr@1.4.0/dist/jsQR.min.js',ZX='https://cdn.jsdelivr.net/npm/@zxing/library@0.21.3/umd/index.min.js';
+var WANT=['qr_code','ean_13','ean_8','upc_a','upc_e','code_128','code_39','code_93','codabar','itf','data_matrix','pdf417','aztec'];
+var BD=null,bdReady,zxReader=null,engine='';
+bdReady=(async function(){try{if('BarcodeDetector' in window){var f=await BarcodeDetector.getSupportedFormats();f=f.filter(function(x){return WANT.indexOf(x)>=0});if(f.indexOf('qr_code')>=0)BD=new BarcodeDetector({formats:f})}}catch(e){BD=null}
+ engine=BD?'Using your browser\'s built-in barcode detector.':'Using the open-source jsQR and ZXing decoders in your browser.';$('qs-eng').textContent=engine+' Images and camera frames never leave this device.'})();
+function ldQ(){return window.jsQR?Promise.resolve():TK.load(JSQR)}
+function ldZ(){return(window.ZXing?Promise.resolve():TK.load(ZX)).then(function(){if(!zxReader){var Z=window.ZXing,h=new Map();h.set(Z.DecodeHintType.TRY_HARDER,true);h.set(Z.DecodeHintType.POSSIBLE_FORMATS,[Z.BarcodeFormat.QR_CODE,Z.BarcodeFormat.EAN_13,Z.BarcodeFormat.EAN_8,Z.BarcodeFormat.UPC_A,Z.BarcodeFormat.UPC_E,Z.BarcodeFormat.CODE_128,Z.BarcodeFormat.CODE_39,Z.BarcodeFormat.CODE_93,Z.BarcodeFormat.ITF,Z.BarcodeFormat.CODABAR,Z.BarcodeFormat.DATA_MATRIX,Z.BarcodeFormat.PDF_417,Z.BarcodeFormat.AZTEC]);zxReader=new Z.MultiFormatReader();zxReader.setHints(h)}})}
+function pre(){ldQ().catch(function(){})}
+['qs-drop','qs-camb','qs-scrb','qs-fileb'].forEach(function(i){$(i).addEventListener('pointerenter',pre,{once:true});$(i).addEventListener('focus',pre,{once:true})});
+function zxDecode(cv){var Z=window.ZXing;try{var r=zxReader.decode(new Z.BinaryBitmap(new Z.HybridBinarizer(new Z.HTMLCanvasElementLuminanceSource(cv))));return{text:r.getText(),format:String(Z.BarcodeFormat[r.getBarcodeFormat()]||'').toLowerCase()}}catch(e){return null}finally{try{zxReader.reset()}catch(e){}}}
+/* decode one canvas: built-in detector, then jsQR, then ZXing. hard=true for still images. */
+async function decodeCanvas(cv,hard,want1d){await bdReady;var out=[];
+ if(BD){try{var r=await BD.detect(cv);r.forEach(function(x){out.push({text:x.rawValue,format:x.format})});if(out.length)return out}catch(e){}}
+ await ldQ();var ctx=cv.getContext('2d',{willReadFrequently:true}),W=cv.width,H=cv.height;
+ if(hard){/* find several QR codes: decode, blank the found code, repeat */
+  var tmp=document.createElement('canvas');tmp.width=W;tmp.height=H;var tx=tmp.getContext('2d',{willReadFrequently:true});tx.drawImage(cv,0,0);
+  for(var k=0;k<6;k++){var d=tx.getImageData(0,0,W,H),q=window.jsQR(d.data,W,H,{inversionAttempts:'attemptBoth'});if(!q)break;out.push({text:q.data,format:'qr_code'});
+   var L=q.location,pts=[L.topLeftCorner,L.topRightCorner,L.bottomRightCorner,L.bottomLeftCorner];tx.fillStyle='#fff';tx.beginPath();pts.forEach(function(p,i){var cx=(L.topLeftCorner.x+L.bottomRightCorner.x)/2,cy=(L.topLeftCorner.y+L.bottomRightCorner.y)/2,x=cx+(p.x-cx)*1.25,y=cy+(p.y-cy)*1.25;i?tx.lineTo(x,y):tx.moveTo(x,y)});tx.closePath();tx.fill()}
+  if(out.length)return out;
+  /* several codes confuse the finder: try overlapping tiles */
+  var seen={},G=[[2,1],[1,2],[2,2],[3,3]];
+  for(var gi=0;gi<G.length;gi++){var gx=G[gi][0],gy=G[gi][1],tw=Math.round(W/gx*1.3),th=Math.round(H/gy*1.3);if(tw<60||th<60)continue;
+   for(var iy=0;iy<gy;iy++)for(var ix=0;ix<gx;ix++){var x0=Math.max(0,Math.min(W-tw,Math.round(ix*W/gx-(tw-W/gx)/2))),y0=Math.max(0,Math.min(H-th,Math.round(iy*H/gy-(th-H/gy)/2))),w0=Math.min(tw,W),h0=Math.min(th,H);
+    var td=ctx.getImageData(x0,y0,w0,h0),tq=window.jsQR(td.data,w0,h0,{inversionAttempts:'attemptBoth'});if(tq&&!seen[tq.data]){seen[tq.data]=1;out.push({text:tq.data,format:'qr_code'})}}
+   if(out.length)return out}
+ }else{var d2=ctx.getImageData(0,0,W,H),q2=window.jsQR(d2.data,W,H,{inversionAttempts:'dontInvert'});if(q2)return[{text:q2.data,format:'qr_code'}]}
+ if(hard||want1d){try{await ldZ();var z=zxDecode(cv);if(z)return[z]}catch(e){}}
+ return out}
+/* ---------- content parsing ---------- */
+var TWO=/\.(co|gov|nic|ac|org|net|edu|res|gen|firm|ind|mil|bank)\.(in|uk|au|nz|za|jp)$/;
+var BR={paytm:['paytm.com','paytm.in','paytmbank.com'],phonepe:['phonepe.com'],googlepay:['google.com'],google:['google.com','google.co.in','goo.gl','youtube.com','g.co'],sbi:['sbi.co.in','onlinesbi.sbi','sbi.bank.in','sbi'],hdfc:['hdfcbank.com','hdfc.bank.in','hdfc.com','hdfclife.com'],icici:['icicibank.com','icici.bank.in','icicidirect.com'],axis:['axisbank.com','axis.bank.in'],kotak:['kotak.com','kotak.bank.in'],amazon:['amazon.in','amazon.com','amazonpay.in'],flipkart:['flipkart.com'],paypal:['paypal.com','paypal.me'],irctc:['irctc.co.in'],uidai:['uidai.gov.in'],aadhaar:['uidai.gov.in'],incometax:['incometax.gov.in'],epfo:['epfindia.gov.in','epfo.gov.in'],npci:['npci.org.in'],bhim:['bhimupi.org.in','npci.org.in'],whatsapp:['whatsapp.com','wa.me'],facebook:['facebook.com','fb.com'],instagram:['instagram.com'],microsoft:['microsoft.com','live.com','office.com'],apple:['apple.com','icloud.com'],netflix:['netflix.com'],youtube:['youtube.com','youtu.be'],airtel:['airtel.in'],jio:['jio.com'],indiapost:['indiapost.gov.in']};
+var SHORT=/^(bit\.ly|tinyurl\.com|t\.co|goo\.gl|ow\.ly|is\.gd|cutt\.ly|rb\.gy|shorturl\.at|tiny\.cc|rebrand\.ly|s\.id|t\.ly|bl\.ink|buff\.ly|qrco\.de|linktr\.ee)$/;
+function regDom(h){var p=h.split('.');if(p.length<=2)return h;return TWO.test(h)?p.slice(-3).join('.'):p.slice(-2).join('.')}
+function urlCheck(raw){var s=raw.trim(),u;if(/^www\./i.test(s))s='http://'+s;try{u=new URL(s)}catch(e){return null}if(!/^https?:$/.test(u.protocol))return null;
+ var h=u.hostname.toLowerCase().replace(/\.$/,''),rd=regDom(h),w=[],bad=0,m=s.match(/^https?:\/\/([^\/?#]*)/i),auth=m?m[1]:'';
+ if(u.protocol==='http:')w.push(['The link uses http, not https: the connection is not encrypted. Do not enter passwords, OTPs or card details on it.',0]);
+ if(/xn--/.test(h)||/[^\x00-\x7f]/.test(auth)){w.push(['The address contains international (non-English) letters. These can imitate a real site, for example a Cyrillic “а” instead of a Latin “a”.',1]);bad=1}
+ if(/^\d+\.\d+\.\d+\.\d+$/.test(h)||/^\[/.test(h)){w.push(['The link goes to a bare IP address instead of a website name – unusual for genuine businesses.',1]);bad=1}
+ if(auth.indexOf('@')>=0){w.push(['The address has text before an “@”. Browsers ignore that part – the real site is '+h+'.',1]);bad=1}
+ if(SHORT.test(h))w.push(['This is a short link: the final website is hidden until you open it.',0]);
+ var norm=h.replace(/0/g,'o').replace(/1/g,'l').replace(/3/g,'e').replace(/5/g,'s').replace(/rn/g,'m').replace(/vv/g,'w').replace(/-/g,'');
+ for(var b in BR){if(norm.indexOf(b)>=0&&BR[b].indexOf(rd)<0&&BR[b].indexOf(h)<0&&!BR[b].some(function(d){return h.slice(-d.length-1)==='.'+d})){w.push(['The address mentions “'+b+'” but the website is actually '+rd+', which is not an official '+b+' domain. This is a common phishing trick.',1]);bad=1;break}}
+ if(/(^|\.)gov\.|govt|gov-|nic\./.test(h)&&!/\.(gov|nic)\.in$/.test(h)&&!/\.gov$/.test(h)){w.push(['The address looks government-related but does not end in .gov.in or .nic.in.',1]);bad=1}
+ if(h.split('.').length>5||h.length>60)w.push(['The website name is unusually long, which is sometimes used to hide the real domain.',0]);
+ return{u:u,href:u.href,host:h,rd:rd,w:w,bad:bad}}
+function wifiParse(s){var o={},b=s.slice(5),k='',v='',inK=true,i=0;
+ function put(){if(k)o[k.toUpperCase()]=v;k='';v='';inK=true}
+ for(;i<b.length;i++){var c=b[i];if(c==='\\'&&i+1<b.length){(inK?(k+=b[++i]):(v+=b[++i]));continue}if(inK&&c===':'){inK=false;continue}if(c===';'){put();continue}inK?(k+=c):(v+=c)}put();return o}
+function vcardParse(s){var L=s.replace(/\r\n[ \t]/g,'').replace(/\n[ \t]/g,'').split(/\r?\n/),o={tel:[],email:[],url:[],adr:[]};
+ L.forEach(function(l){var i=l.indexOf(':');if(i<0)return;var key=l.slice(0,i).split(';')[0].toUpperCase().replace(/^ITEM\d+\./,''),val=l.slice(i+1).replace(/\\n/gi,'\n').replace(/\\([,;\\])/g,'$1');
+  if(key==='FN')o.fn=val;else if(key==='N'&&!o.n)o.n=val.split(';').filter(Boolean).reverse().join(' ');else if(key==='ORG')o.org=val.replace(/;/g,' ');else if(key==='TITLE')o.title=val;else if(key==='TEL')o.tel.push(val);else if(key==='EMAIL')o.email.push(val);else if(key==='URL')o.url.push(val);else if(key==='ADR')o.adr.push(val.split(';').filter(Boolean).join(', '));else if(key==='NOTE')o.note=val});return o}
+function mecard(s){var o={tel:[],email:[],url:[],adr:[]},w=wifiParse('XXXXX'+s.slice(7));if(w.N)o.fn=w.N.split(',').reverse().join(' ').trim();if(w.TEL)o.tel.push(w.TEL);if(w.EMAIL)o.email.push(w.EMAIL);if(w.URL)o.url.push(w.URL);if(w.ADR)o.adr.push(w.ADR);if(w.ORG)o.org=w.ORG;if(w.NOTE)o.note=w.NOTE;return o}
+function qp(q){var o={};(q||'').split('&').forEach(function(p){if(!p)return;var i=p.indexOf('='),k=decodeURIComponent((i<0?p:p.slice(0,i)).replace(/\+/g,' ')).toLowerCase(),v='';try{v=i<0?'':decodeURIComponent(p.slice(i+1).replace(/\+/g,' '))}catch(e){v=p.slice(i+1)}o[k]=v});return o}
+function eanOk(d){var s=0,n=d.length;for(var i=0;i<n-1;i++)s+=(+d[i])*(((n-1-i)%2)?3:1);return(10-s%10)%10===+d[n-1]}
+function classify(r){var t=r.text||'',T=t.trim(),f=r.format||'qr_code',m;
+ if(f!=='qr_code'&&f!=='data_matrix'&&f!=='aztec'&&f!=='pdf417'&&/^\d{8,14}$/.test(T))return{type:'product',label:'Product barcode'};
+ if(/^upi:\/\//i.test(T))return{type:'upi',label:'UPI payment'};
+ if(/^WIFI:/i.test(T))return{type:'wifi',label:'Wi-Fi network'};
+ if(/^BEGIN:VCARD/i.test(T))return{type:'vcard',label:'Contact (vCard)'};
+ if(/^MECARD:/i.test(T))return{type:'mecard',label:'Contact (MeCard)'};
+ if(/^BEGIN:VEVENT|^BEGIN:VCALENDAR/i.test(T))return{type:'event',label:'Calendar event'};
+ if(/^mailto:/i.test(T)||/^MATMSG:/i.test(T))return{type:'email',label:'Email'};
+ if(/^tel:/i.test(T))return{type:'tel',label:'Phone number'};
+ if(/^(smsto|sms|mms|mmsto):/i.test(T))return{type:'sms',label:'SMS'};
+ if(/^geo:/i.test(T))return{type:'geo',label:'Location'};
+ if((/^https?:\/\//i.test(T)||/^www\.[^\s]+\.[a-z]{2,}/i.test(T))&&!/\s/.test(T))return{type:'url',label:'Website link'};
+ if(/^[^\s@]+@[^\s@]+\.[a-z]{2,}$/i.test(T))return{type:'email',label:'Email'};
+ if(/^\+?[\d\s-]{8,15}$/.test(T))return{type:'tel',label:'Phone number'};
+ if(f!=='qr_code')return{type:'code',label:fmtName(f)};
+ return{type:'text',label:'Text'}}
+function fmtName(f){return({qr_code:'QR code',ean_13:'EAN-13',ean_8:'EAN-8',upc_a:'UPC-A',upc_e:'UPC-E',code_128:'Code 128',code_39:'Code 39',code_93:'Code 93',codabar:'Codabar',itf:'ITF',data_matrix:'Data Matrix',pdf_417:'PDF417',pdf417:'PDF417',aztec:'Aztec'})[f]||f||'Code'}
+/* ---------- rendering ---------- */
+function kv(rows){return'<dl class="qs-kv">'+rows.filter(function(r){return r[1]!==undefined&&r[1]!==''}).map(function(r){return'<dt>'+esc(r[0])+'</dt><dd>'+(r[2]?r[1]:esc(r[1]))+'</dd>'}).join('')+'</dl>'}
+function btn(lbl,cls,fn){var b=document.createElement('button');b.type='button';b.className='tk-btn qs-sm'+(cls?' '+cls:'');b.textContent=lbl;b.onclick=function(){fn(b)};return b}
+function link(lbl,href,cls){var a=document.createElement('a');a.className='tk-btn qs-sm'+(cls?' '+cls:'');a.textContent=lbl;a.href=href;a.target='_blank';a.rel='noopener noreferrer nofollow';return a}
+function render(r,box){var c=classify(r),t=r.text,T=t.trim(),d=document.createElement('div'),acts=document.createElement('div'),h='';d.className='qs-card';acts.className='tk-acts';
+ var head='<div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap"><span class="qs-type">'+esc(c.label)+'</span><span class="tk-muted" style="font-size:.85em">'+esc(fmtName(r.format))+(r.src?' · '+esc(r.src):'')+'</span></div>';
+ if(c.type==='url'){var u=urlCheck(T);if(u){h+='<div><div class="tk-muted" style="font-size:.85em">This link opens the website</div><div class="qs-dom">'+esc(u.rd)+'</div></div><div class="qs-val">'+esc(u.href)+'</div>';
+   h+=u.w.length?u.w.map(function(x){return'<div class="qs-warn'+(x[1]?' qs-bad':'')+'">'+esc(x[0])+'</div>'}).join(''):'<div class="qs-good">No obvious warning signs found. Still check that '+esc(u.rd)+' is the site you expect before you log in or pay.</div>';
+   acts.appendChild(link(u.bad?'Open anyway':'Open link',u.href,u.bad?'tk-ghost':''));acts.appendChild(btn('Copy link','tk-ghost',function(b){TK.copy(u.href,b)}))}else h+='<div class="qs-val">'+esc(t)+'</div>'}
+ else if(c.type==='upi'){var q=qp(T.split('?')[1]),amt=q.am?(+q.am).toLocaleString('en-IN',{style:'currency',currency:q.cu||'INR'}):'';
+  h+=kv([['Payee name',q.pn||'(not given)'],['UPI ID (VPA)',q.pa||'(missing)'],['Amount',amt||'Not fixed – you enter it'],['Note',q.tn],['Merchant code',q.mc],['Reference',q.tr]]);
+  h+='<div class="qs-warn">Before paying, check that the name your UPI app shows (fetched from the bank) matches who you want to pay. <b>You never need to enter your UPI PIN to receive money</b> – a QR that asks for your PIN to “receive” is a scam.</div>';
+  if(!q.pa||!/^[\w.\-]{2,256}@[a-z][a-z0-9.\-]{1,64}$/i.test(q.pa))h+='<div class="qs-warn qs-bad">The UPI ID looks invalid.</div>';
+  acts.appendChild(link('Pay with UPI app',T.replace(/\s/g,''),''));if(q.pa)acts.appendChild(btn('Copy UPI ID','tk-ghost',function(b){TK.copy(q.pa,b)}))}
+ else if(c.type==='wifi'){var w=wifiParse(T),sec=(w.T||'').toUpperCase();
+  h+=kv([['Network (SSID)',w.S||''],['Password',w.P?'<span class="tk-mono" style="font-weight:700">'+esc(w.P)+'</span>':(sec==='NOPASS'||!sec?'None (open network)':''),1],['Security',sec==='NOPASS'||!sec?'Open – no password':sec],['Hidden network',w.H==='true'?'Yes':'']]);
+  if(sec==='WEP')h+='<div class="qs-warn">WEP security is outdated and easy to break.</div>';if(sec==='NOPASS'||!sec)h+='<div class="qs-warn">Open networks are not encrypted – avoid banking on them.</div>';
+  if(w.P)acts.appendChild(btn('Copy password','',function(b){TK.copy(w.P,b)}));if(w.S)acts.appendChild(btn('Copy network name','tk-ghost',function(b){TK.copy(w.S,b)}))}
+ else if(c.type==='vcard'||c.type==='mecard'){var v=c.type==='vcard'?vcardParse(T):mecard(T);
+  h+=kv([['Name',v.fn||v.n],['Organisation',v.org],['Title',v.title],['Phone',v.tel.join(', ')],['Email',v.email.join(', ')],['Website',v.url.join(', ')],['Address',v.adr.join(' | ')],['Note',v.note]]);
+  var vc=c.type==='vcard'?T:'BEGIN:VCARD\nVERSION:3.0\nFN:'+(v.fn||'')+'\n'+v.tel.map(function(x){return'TEL:'+x+'\n'}).join('')+v.email.map(function(x){return'EMAIL:'+x+'\n'}).join('')+'END:VCARD';
+  acts.appendChild(btn('Save contact (.vcf)','',function(){TK.dl(new Blob([vc],{type:'text/vcard'}),(v.fn||v.n||'contact').replace(/[^\w\- ]+/g,'').trim().replace(/\s+/g,'-')+'.vcf')}));if(v.tel[0])acts.appendChild(link('Call','tel:'+v.tel[0].replace(/[^\d+]/g,''),'tk-ghost'))}
+ else if(c.type==='email'){var to='',sub='',body='';if(/^MATMSG:/i.test(T)){var mm=wifiParse('XXXXX'+T.slice(7));to=mm.TO||'';sub=mm.SUB||'';body=mm.BODY||''}else if(/^mailto:/i.test(T)){var p=T.slice(7).split('?'),qq=qp(p[1]);try{to=decodeURIComponent(p[0])}catch(e){to=p[0]}sub=qq.subject||'';body=qq.body||''}else to=T;
+  h+=kv([['To',to],['Subject',sub],['Message',body]]);acts.appendChild(link('Write email','mailto:'+encodeURIComponent(to).replace(/%40/g,'@')+'?subject='+encodeURIComponent(sub)+'&body='+encodeURIComponent(body),''));acts.appendChild(btn('Copy address','tk-ghost',function(b){TK.copy(to,b)}))}
+ else if(c.type==='tel'){var n=T.replace(/^tel:/i,'');h+=kv([['Phone',n]]);acts.appendChild(link('Call','tel:'+n.replace(/[^\d+*#]/g,''),''));acts.appendChild(btn('Copy number','tk-ghost',function(b){TK.copy(n,b)}))}
+ else if(c.type==='sms'){var num='',msg='',rest=T.replace(/^(smsto|sms|mms|mmsto):/i,'');if(/^sms:/i.test(T)&&rest.indexOf('?')>=0){num=rest.split('?')[0];msg=qp(rest.split('?')[1]).body||''}else{var ix=rest.indexOf(':');num=ix<0?rest:rest.slice(0,ix);msg=ix<0?'':rest.slice(ix+1)}
+  h+=kv([['To',num],['Message',msg]]);if(/^\s*\d{5,6}\s*$/.test(num)||/^\+?\d{3,6}$/.test(num.replace(/\s/g,'')))h+='<div class="qs-warn">Short-code SMS can subscribe you to paid services. Check before sending.</div>';
+  acts.appendChild(link('Send SMS','sms:'+num.replace(/[^\d+]/g,'')+'?body='+encodeURIComponent(msg),''));acts.appendChild(btn('Copy message','tk-ghost',function(b){TK.copy(msg||num,b)}))}
+ else if(c.type==='geo'){var g=T.slice(4).split(/[?;]/)[0].split(','),la=+g[0],lo=+g[1];h+=kv([['Latitude',String(la)],['Longitude',String(lo)]]);if(isFinite(la)&&isFinite(lo))acts.appendChild(link('Open map','https://www.openstreetmap.org/?mlat='+la+'&mlon='+lo+'#map=16/'+la+'/'+lo,''))}
+ else if(c.type==='product'){var ok=/^\d+$/.test(T)&&[8,12,13,14].indexOf(T.length)>=0?eanOk(T):null;
+  h+=kv([['Number',T],['Format',fmtName(r.format)],['Check digit',ok===null?'':ok?'Valid':'Invalid'],['Type',/^97[89]/.test(T)&&T.length===13?'Book (ISBN '+T+')':/^890/.test(T)&&T.length===13?'GS1 India prefix 890 (registered in India, not a proof of origin)':'']]);
+  acts.appendChild(btn('Copy number','',function(b){TK.copy(T,b)}))}
+ else if(c.type==='event'){var ev={};T.split(/\r?\n/).forEach(function(l){var i=l.indexOf(':');if(i>0)ev[l.slice(0,i).split(';')[0].toUpperCase()]=l.slice(i+1)});h+=kv([['Event',ev.SUMMARY],['Starts',ev.DTSTART],['Ends',ev.DTEND],['Place',ev.LOCATION]]);acts.appendChild(btn('Save event (.ics)','',function(){TK.dl(new Blob([/BEGIN:VCALENDAR/i.test(T)?T:'BEGIN:VCALENDAR\nVERSION:2.0\n'+T+'\nEND:VCALENDAR'],{type:'text/calendar'}),'event.ics')}))}
+ var inl=c.type==='text'||c.type==='code'||c.type==='event';h+=(inl?'':'<details><summary class="tk-muted" style="cursor:pointer">Raw content</summary>')+'<div class="qs-val">'+esc(t)+'</div>'+(inl?'':'</details>');
+ acts.appendChild(btn('Copy text','tk-ghost',function(b){TK.copy(t,b)}));
+ d.innerHTML=head+h;d.appendChild(acts);d.dataset.type=c.type;return{el:d,type:c.type,label:c.label}}
+function show(list,src){var R=$('qs-res');R.innerHTML='';if(!list.length){R.innerHTML='<div class="qs-card"><b>No QR code or barcode found</b><span class="tk-muted">Try a sharper or larger image, crop closer by dragging around the code, or improve lighting. Very small, blurred or heavily styled codes may not be readable.</span></div>';return}
+ if(list.length>1){var n=document.createElement('div');n.className='tk-ok';n.textContent='Found '+list.length+' codes';R.appendChild(n)}
+ list.forEach(function(r){r.src=r.src||src;var x=render(r);R.appendChild(x.el);addHist(r,x)})}
+/* ---------- history ---------- */
+var HK='tk-qs-hist',hist=[];try{hist=JSON.parse(localStorage.getItem(HK)||'[]')||[]}catch(e){hist=[]}
+function hsave(){try{localStorage.setItem(HK,JSON.stringify(hist.slice(0,100)))}catch(e){}}
+function addHist(r,x){if(hist[0]&&hist[0].t===r.text&&Date.now()-hist[0].ts<15000)return;hist.unshift({t:r.text,f:r.format,ty:x.label,ts:Date.now()});hist=hist.slice(0,100);hsave();hren()}
+function hren(){$('qs-hn').textContent=hist.length;var L=$('qs-hl');L.innerHTML=hist.length?'':'<p class="tk-muted" style="margin:0">Nothing scanned yet.</p>';
+ hist.forEach(function(h,i){var r=document.createElement('div');r.className='qs-h';var b=document.createElement('button');b.className='qs-ht';b.innerHTML='<span><b>'+esc(h.ty)+'</b> · <span class="tk-muted" style="display:inline">'+esc(new Date(h.ts).toLocaleString())+'</span></span><span class="tk-muted">'+esc(h.t.slice(0,140))+'</span>';b.onclick=function(){var R=$('qs-res');R.innerHTML='';R.appendChild(render({text:h.t,format:h.f,src:'from history'}).el)};
+  var x=document.createElement('button');x.className='qs-x';x.setAttribute('aria-label','Delete from history');x.textContent='×';x.onclick=function(){hist.splice(i,1);hsave();hren()};r.appendChild(b);r.appendChild(x);L.appendChild(r)})}
+$('qs-hclr').onclick=function(){if(!hist.length||!confirm('Delete all '+hist.length+' saved scans?'))return;hist=[];hsave();hren()};
+$('qs-hcsv').onclick=function(){if(!hist.length)return;var q=function(s){return'"'+String(s).replace(/"/g,'""')+'"'};TK.dl('﻿'+'Time,Type,Format,Content\r\n'+hist.map(function(h){return[new Date(h.ts).toISOString(),h.ty,fmtName(h.f),h.t].map(q).join(',')}).join('\r\n'),'qr-scan-history.csv','text/csv')};
+hren();
+/* ---------- images ---------- */
+var cv=$('qs-cv'),img=null,imgName='';
+function loadImg(f){return new Promise(function(res,rej){var u=URL.createObjectURL(f),im=new Image();im.onload=function(){res(im)};im.onerror=function(){URL.revokeObjectURL(u);rej(new Error('bad'))};im.src=u})}
+function drawTo(src,W,H,sx,sy,sw,sh,maxSide){var s=Math.min(1,(maxSide||1e9)/Math.max(sw,sh)),c=document.createElement('canvas');c.width=Math.max(1,Math.round(sw*s));c.height=Math.max(1,Math.round(sh*s));var x=c.getContext('2d',{willReadFrequently:true});x.fillStyle='#fff';x.fillRect(0,0,c.width,c.height);x.drawImage(src,sx,sy,sw,sh,0,0,c.width,c.height);return c}
+async function scanSource(src,W,H,label,rect){var sx=rect?rect.x:0,sy=rect?rect.y:0,sw=rect?rect.w:W,sh=rect?rect.h:H,r=[];
+ var sizes=[1600,1000,2600,700];for(var i=0;i<sizes.length&&!r.length;i++){var lim=sizes[i];if(i>0&&lim>Math.max(sw,sh)*1.6&&lim>1000)continue;
+  var c=drawTo(src,W,H,sx,sy,sw,sh,lim);if(Math.max(sw,sh)<400&&i===0){c=drawTo(src,W,H,sx,sy,sw,sh,1e9);var c2=document.createElement('canvas');c2.width=c.width*2;c2.height=c.height*2;var x2=c2.getContext('2d');x2.imageSmoothingEnabled=false;x2.fillStyle='#fff';x2.fillRect(0,0,c2.width,c2.height);x2.drawImage(c,0,0,c2.width,c2.height);c=c2}
+  r=await decodeCanvas(c,true,true)}
+ return r}
+async function openImage(f,src){$('qs-imgst').textContent='Scanning…';try{img=await loadImg(f)}catch(e){show([],src);$('qs-res').firstChild.querySelector('b').textContent='This file could not be opened as an image';return}
+ imgName=f.name||'pasted image';var W=img.naturalWidth,H=img.naturalHeight,s=Math.min(1,1400/Math.max(W,H));cv.width=Math.round(W*s);cv.height=Math.round(H*s);cv.getContext('2d').drawImage(img,0,0,cv.width,cv.height);cv.dataset.s=s;
+ $('qs-img').classList.remove('tk-hide');$('qs-sel').classList.add('tk-hide');stopCam();
+ var t0=performance.now(),r=await scanSource(img,W,H,src);$('qs-imgst').textContent=(r.length?'Found '+r.length+' code(s)':'No code found')+' in '+Math.round(performance.now()-t0)+' ms · '+W+'×'+H+' px. Drag around a code to scan only that part.';show(r,src||imgName);return r}
+async function files(fs){fs=[].slice.call(fs).filter(function(f){return/^image\//.test(f.type)||/\.(png|jpe?g|webp|gif|bmp|avif)$/i.test(f.name||'')});if(!fs.length){show([],'');$('qs-res').firstChild.querySelector('b').textContent='Please choose an image file (PNG, JPG, WebP…)';return}
+ if(fs.length===1)return openImage(fs[0],fs[0].name);
+ var all=[];for(var i=0;i<fs.length;i++){var im;try{im=await loadImg(fs[i])}catch(e){continue}var r=await scanSource(im,im.naturalWidth,im.naturalHeight);r.forEach(function(x){x.src=fs[i].name;all.push(x)});if(i===fs.length-1){img=im;imgName=fs[i].name;var s=Math.min(1,1400/Math.max(im.naturalWidth,im.naturalHeight));cv.width=Math.round(im.naturalWidth*s);cv.height=Math.round(im.naturalHeight*s);cv.getContext('2d').drawImage(im,0,0,cv.width,cv.height);cv.dataset.s=s;$('qs-img').classList.remove('tk-hide')}}
+ show(all,'');$('qs-imgst').textContent='Scanned '+fs.length+' images, found '+all.length+' code(s).'}
+TK.drop($('qs-drop'),files);$('qs-fileb').onclick=function(){$('qs-file').click()};
+$('qs-drop').addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();$('qs-file').click()}});
+root.addEventListener('dragover',function(e){if(e.dataTransfer&&[].indexOf.call(e.dataTransfer.types,'Files')>=0){e.preventDefault();root.classList.add('qs-over')}});
+root.addEventListener('dragleave',function(e){if(!root.contains(e.relatedTarget))root.classList.remove('qs-over')});
+root.addEventListener('drop',function(e){root.classList.remove('qs-over');if(e.target.closest&&e.target.closest('#qs-drop'))return;if(e.dataTransfer&&e.dataTransfer.files.length){e.preventDefault();files(e.dataTransfer.files)}});
+document.addEventListener('paste',function(e){var t=e.target;if(t&&(t.tagName==='INPUT'||t.tagName==='TEXTAREA'||t.isContentEditable)&&!root.contains(t))return;var it=(e.clipboardData||{}).items||[],fs=[];for(var i=0;i<it.length;i++)if(it[i].kind==='file'&&/^image\//.test(it[i].type))fs.push(it[i].getAsFile());if(fs.length){e.preventDefault();openImage(fs[0],'pasted image')}});
+/* drag a region on the image */
+var st=$('qs-stage'),sel=$('qs-sel'),drag=null;
+st.addEventListener('pointerdown',function(e){if(!img)return;var b=cv.getBoundingClientRect();drag={x:e.clientX-b.left,y:e.clientY-b.top,b:b};st.setPointerCapture(e.pointerId);sel.style.cssText='left:'+drag.x+'px;top:'+drag.y+'px;width:0;height:0';sel.classList.remove('tk-hide')});
+st.addEventListener('pointermove',function(e){if(!drag)return;var x=Math.max(0,Math.min(drag.b.width,e.clientX-drag.b.left)),y=Math.max(0,Math.min(drag.b.height,e.clientY-drag.b.top));drag.r={x:Math.min(x,drag.x),y:Math.min(y,drag.y),w:Math.abs(x-drag.x),h:Math.abs(y-drag.y)};sel.style.left=drag.r.x+'px';sel.style.top=drag.r.y+'px';sel.style.width=drag.r.w+'px';sel.style.height=drag.r.h+'px'});
+st.addEventListener('pointerup',async function(){if(!drag)return;var r=drag.r,b=drag.b;drag=null;if(!r||r.w<12||r.h<12){sel.classList.add('tk-hide');return}
+ var k=img.naturalWidth/b.width,rect={x:Math.round(r.x*k),y:Math.round(r.y*k),w:Math.round(r.w*k),h:Math.round(r.h*k)};$('qs-imgst').textContent='Scanning the selected area…';var t0=performance.now(),res=await scanSource(img,img.naturalWidth,img.naturalHeight,'',rect);
+ $('qs-imgst').textContent=(res.length?'Found '+res.length+' code(s) in the selected area':'No code in the selected area – try a slightly bigger box')+' ('+Math.round(performance.now()-t0)+' ms).';show(res,'selected area of '+imgName)});
+$('qs-whole').onclick=async function(){if(!img)return;sel.classList.add('tk-hide');var r=await scanSource(img,img.naturalWidth,img.naturalHeight);show(r,imgName);$('qs-imgst').textContent='Found '+r.length+' code(s) in the whole image.'};
+$('qs-close').onclick=function(){img=null;$('qs-img').classList.add('tk-hide')};
+/* ---------- screen region ---------- */
+if(!(navigator.mediaDevices&&navigator.mediaDevices.getDisplayMedia))$('qs-scrb').classList.add('tk-hide');
+$('qs-scrb').onclick=async function(){pre();var s;try{s=await navigator.mediaDevices.getDisplayMedia({video:true,audio:false})}catch(e){if(e&&e.name!=='NotAllowedError'&&e.name!=='AbortError')show([],'');return}
+ var v=document.createElement('video');v.muted=true;v.playsInline=true;v.srcObject=s;await v.play();await new Promise(function(r){setTimeout(r,350)});
+ var c=document.createElement('canvas');c.width=v.videoWidth;c.height=v.videoHeight;c.getContext('2d').drawImage(v,0,0);s.getTracks().forEach(function(t){t.stop()});
+ c.toBlob(function(b){var f=new File([b],'screen capture.png',{type:'image/png'});openImage(f,'screen capture').then(function(r){if(!r||!r.length)$('qs-imgst').textContent='No code found automatically. Drag around the QR code on the captured screen to scan that part.'})},'image/png')};
+/* ---------- camera ---------- */
+var stream=null,track=null,raf=0,busy=false,devs=[],devIx=-1,torch=false,lastHit='',lastHitT=0,frame=0,fcv=document.createElement('canvas'),LSK='tk-qs-opts';
+try{var o=JSON.parse(localStorage.getItem(LSK)||'{}');if(o.c)$('qs-cont').checked=true;if(o.d===false)$('qs-1d').checked=false;if(o.b===false)$('qs-snd').checked=false}catch(e){}
+['qs-cont','qs-1d','qs-snd'].forEach(function(i){$(i).onchange=function(){try{localStorage.setItem(LSK,JSON.stringify({c:$('qs-cont').checked,d:$('qs-1d').checked,b:$('qs-snd').checked}))}catch(e){}}});
+function camMsg(s){$('qs-cst').textContent=s}
+async function startCam(devId){pre();$('qs-cam').classList.remove('tk-hide');$('qs-camb').textContent='Camera on';camMsg('Starting camera…');
+ if(!navigator.mediaDevices||!navigator.mediaDevices.getUserMedia){camMsg(window.isSecureContext?'This browser cannot use the camera. Scan a photo instead.':'The camera only works on a secure (https) page.');return}
+ stopCam(true);try{stream=await navigator.mediaDevices.getUserMedia({audio:false,video:devId?{deviceId:{exact:devId},width:{ideal:1280},height:{ideal:720}}:{facingMode:{ideal:'environment'},width:{ideal:1280},height:{ideal:720}}})}
+ catch(e){var n=e&&e.name;camMsg(n==='NotAllowedError'?'Camera permission was blocked. Allow the camera in your browser\'s site settings, or scan a photo instead.':n==='NotFoundError'||n==='OverconstrainedError'?'No camera found on this device. Scan a photo or screenshot instead.':n==='NotReadableError'?'The camera is being used by another app. Close it and try again.':'The camera could not start ('+(n||'error')+').');$('qs-camb').textContent='Scan with camera';return}
+ var v=$('qs-v');v.srcObject=stream;try{await v.play()}catch(e){}track=stream.getVideoTracks()[0];torch=false;
+ var caps={};try{caps=track.getCapabilities?track.getCapabilities():{}}catch(e){}$('qs-torch').classList.toggle('tk-hide',!caps.torch);$('qs-torch').textContent='Torch on';$('qs-torch').setAttribute('aria-pressed','false');
+ try{devs=(await navigator.mediaDevices.enumerateDevices()).filter(function(d){return d.kind==='videoinput'});var cur=track.getSettings&&track.getSettings().deviceId;devIx=Math.max(0,devs.findIndex(function(d){return d.deviceId===cur}))}catch(e){devs=[]}
+ $('qs-flip').classList.toggle('tk-hide',devs.length<2);camMsg('Point the camera at a QR code or barcode');if($('qs-1d').checked)ldZ().catch(function(){});loop()}
+function stopCam(keepUi){cancelAnimationFrame(raf);raf=0;if(stream){stream.getTracks().forEach(function(t){t.stop()});stream=null;track=null}if(!keepUi){$('qs-cam').classList.add('tk-hide');$('qs-camb').textContent='Scan with camera'}}
+function beep(){if(!$('qs-snd').checked)return;try{var A=window.AudioContext||window.webkitAudioContext,a=beep.a||(beep.a=new A()),o=a.createOscillator(),g=a.createGain();o.frequency.value=1150;g.gain.value=.08;o.connect(g);g.connect(a.destination);o.start();o.stop(a.currentTime+.09)}catch(e){}if(navigator.vibrate)navigator.vibrate(60)}
+function loop(){raf=requestAnimationFrame(async function(){if(!stream)return;var v=$('qs-v');frame++;
+ if(!busy&&v.readyState>=2&&v.videoWidth&&frame%3===0){busy=true;try{var s=Math.min(1,960/Math.max(v.videoWidth,v.videoHeight));fcv.width=Math.round(v.videoWidth*s);fcv.height=Math.round(v.videoHeight*s);fcv.getContext('2d',{willReadFrequently:true}).drawImage(v,0,0,fcv.width,fcv.height);
+  var r=await decodeCanvas(fcv,false,$('qs-1d').checked&&frame%9===0);
+  if(r.length){var key=r.map(function(x){return x.text}).join('\n'),now=Date.now();if(key!==lastHit||now-lastHitT>4000){lastHit=key;lastHitT=now;beep();$('qs-aim').classList.add('hit');setTimeout(function(){$('qs-aim').classList.remove('hit')},500);
+   if($('qs-cont').checked){var R=$('qs-res');r.forEach(function(x){x.src='camera';var e=render(x);R.insertBefore(e.el,R.firstChild);addHist(x,e)});while(R.children.length>8)R.removeChild(R.lastChild);camMsg('Saved '+r.length+' – keep scanning');}
+   else{show(r,'camera');stopCam();busy=false;return}}}}catch(e){}busy=false}
+ loop()})}
+$('qs-camb').onclick=function(){if(stream)return;$('qs-img').classList.add('tk-hide');startCam()};
+$('qs-stop').onclick=function(){stopCam()};
+$('qs-flip').onclick=function(){if(devs.length<2)return;devIx=(devIx+1)%devs.length;startCam(devs[devIx].deviceId)};
+$('qs-torch').onclick=async function(){if(!track)return;try{torch=!torch;await track.applyConstraints({advanced:[{torch:torch}]});this.textContent=torch?'Torch off':'Torch on';this.setAttribute('aria-pressed',String(torch))}catch(e){torch=false;this.classList.add('tk-hide')}};
+document.addEventListener('visibilitychange',function(){if(document.hidden&&stream)stopCam()});
+root.addEventListener('keydown',function(e){if(e.key==='Escape'&&stream){stopCam()}});
+window.TKQS={classify:classify,urlCheck:urlCheck,wifiParse:wifiParse,vcardParse:vcardParse};
+})();
+</script>

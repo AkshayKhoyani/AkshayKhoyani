@@ -1,0 +1,48 @@
+{
+ "slug": "compress-image-to-kb",
+ "title": "Compress Image to KB",
+ "category": "image-tools",
+ "icon": "Minimize2",
+ "short_desc": "Compress image to KB exactly: one-click 10, 20, 50, 100, 200 KB or 1 MB targets, min-max ranges for forms, before/after compare and batch ZIP.",
+ "intro": "Compress image to KB for online forms, exam applications and email: pick a target such as 20 KB, 50 KB or 100 KB, or type your own, and every photo is squeezed just under it. The tool first lowers JPG quality step by step, and only if that is not enough does it reduce the dimensions, keeping the largest size that still fits. The real byte size is checked before you download, so the file never goes over the limit. Need a range like 20–50 KB? Set a minimum too. It handles many images at once and runs in your browser, so nothing is uploaded.",
+ "how": [
+  "Pick a target size – 10, 20, 30, 50, 100, 200, 500 KB or 1 MB – or type a custom size in KB or MB.",
+  "Drop, choose or paste (Ctrl+V) one or more JPG, PNG or WebP images; they are compressed straight away.",
+  "Optionally set a minimum size (for a range such as 20 KB to 50 KB), a maximum width or height, or WebP output under More options.",
+  "Check the before/after size, dimensions and quality, compare with the slider and zoom, then Download each image or all as a ZIP."
+ ],
+ "faq": [
+  [
+   "How do I compress image to KB limits like 20 KB and keep the best quality?",
+   "Choose 20 KB and drop the photo. The tool keeps the full dimensions and lowers JPG quality only as far as needed; if even 35% quality is too big, it shrinks the dimensions just enough to fit. That gives the sharpest file possible that is still under 20 KB."
+  ],
+  [
+   "Will the compressed file really be under the size limit?",
+   "Yes. After encoding, the tool reads the exact byte count of the result and only offers files at or below your target, for example 19,919 bytes for a 20 KB limit. The verified number is shown next to every image."
+  ],
+  [
+   "My form needs a photo between 20 KB and 50 KB. Can I set a range?",
+   "Yes. Tick Also require a minimum size and enter 20. The tool aims as close to 50 KB as it can, and if a small image is still under 20 KB it adds an empty JPG comment block, which raises the file size without changing a single pixel."
+  ],
+  [
+   "Is 1 KB 1000 or 1024 bytes for upload forms?",
+   "Websites differ. The default Safe mode treats the maximum as 1000 bytes per KB and the minimum as 1024 bytes per KB, so the file passes both kinds of checks. You can switch to strict 1024 or 1000 under More options."
+  ],
+  [
+   "Can I compress JPG to 100 KB or 200 KB for many photos at once?",
+   "Yes. Add as many images as you like, pick 100 KB or 200 KB, and each one is compressed separately to fit. Images already under the limit are kept unchanged. Download them one by one or together as a ZIP file."
+  ]
+ ],
+ "seo_title": "Compress Image to KB – 20KB, 50KB, 100KB Exact, Free",
+ "meta_description": "Compress image to KB online free: hit exact targets like 20KB, 50KB or 100KB, set min-max ranges for forms, compare before/after. No upload, batch ZIP.",
+ "focus_keyword": "compress image to kb",
+ "secondary": [
+  "compress image to 20kb",
+  "compress image to 50kb",
+  "compress image to 100kb",
+  "reduce image size in kb",
+  "compress jpg to 200kb",
+  "compress image to 20kb to 50kb"
+ ],
+ "alt": "Compress image to KB tool showing a 2.9 MB photo reduced to 19.5 KB with before and after slider"
+}

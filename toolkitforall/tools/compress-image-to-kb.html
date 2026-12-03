@@ -1,0 +1,209 @@
+<style>
+#ck-root{container-type:inline-size;outline:3px dashed transparent;outline-offset:-3px;transition:outline-color .15s}
+#ck-root.ck-over{outline-color:#3b82f6}
+#ck-root .ck-lay{display:grid;gap:16px}
+#ck-root .ck-side{order:-1}
+#ck-root details>summary{cursor:pointer;font-weight:600;font-size:.92em;padding:4px 0}
+@container (min-width:840px){#ck-root .ck-side{order:0}#ck-root .ck-lay{grid-template-columns:minmax(0,1fr) 310px;align-items:start}#ck-root .ck-side{position:sticky;top:12px}}
+#ck-root .tk-btn:focus-visible,#ck-root .ck-pre:focus-visible,#ck-cwrap:focus-visible{outline:3px solid #60a5fa;outline-offset:2px}
+#ck-root .ck-sm{padding:7px 11px;font-size:14px;box-shadow:none}
+#ck-root .ck-bar{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+#ck-root .ck-pres{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+#ck-root .ck-pre{padding:8px 4px;border-radius:9px;border:1px solid var(--ln);background:transparent;color:inherit;font:600 14px/1.2 inherit;font-family:inherit;cursor:pointer;transition:background .12s,border-color .12s}
+#ck-root .ck-pre:hover{border-color:var(--a)}
+#ck-root .ck-pre[aria-pressed=true]{background:var(--a);border-color:var(--a);color:#fff}
+#ck-root .ck-sec{border-top:1px solid var(--ln);padding-top:14px}
+#ck-root .ck-it{display:grid;grid-template-columns:56px minmax(0,1fr);gap:10px 12px;align-items:center;padding:10px;border:1px solid var(--ln);border-radius:12px;transition:border-color .15s}
+#ck-root .ck-it.on{border-color:var(--a);box-shadow:0 0 0 2px rgba(37,99,235,.25)}
+#ck-root .ck-it img{width:56px;height:56px;object-fit:cover;border-radius:8px;background:rgba(128,128,128,.15);display:block}
+#ck-root .ck-it .ck-acts{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:6px}
+@container (min-width:560px){#ck-root .ck-it{grid-template-columns:56px minmax(0,1fr) auto}#ck-root .ck-it .ck-acts{grid-column:auto}}
+#ck-root .ck-nm{font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#ck-root .ck-tag{display:inline-block;font-size:12px;font-weight:600;padding:2px 7px;border-radius:20px;background:rgba(22,163,74,.15);color:#16a34a;margin-left:4px}
+#ck-root .ck-tag.w{background:rgba(234,179,8,.18);color:#b45309}
+.dark #ck-root .ck-tag.w{color:#facc15}
+#ck-cwrap{overflow:auto;max-height:72vh;border:1px solid var(--ln);border-radius:12px;background:repeating-conic-gradient(rgba(128,128,128,.22) 0 25%,transparent 0 50%) 0 0/18px 18px}
+#ck-stage{position:relative;line-height:0;touch-action:pan-x pan-y;user-select:none;-webkit-user-select:none;cursor:ew-resize;margin:0 auto}
+#ck-stage img{display:block;width:100%;height:100%;image-rendering:auto}
+#ck-stage .ck-top{position:absolute;inset:0}
+#ck-line{position:absolute;top:0;bottom:0;width:2px;margin-left:-1px;background:#fff;box-shadow:0 0 0 1px rgba(0,0,0,.45);pointer-events:none}
+#ck-line b{position:absolute;top:50%;left:50%;width:30px;height:30px;margin:-15px 0 0 -15px;border-radius:50%;background:#2563eb;border:2px solid #fff;box-shadow:0 1px 6px rgba(0,0,0,.4)}
+#ck-stage .ck-lab{position:absolute;top:8px;font:600 12px/1 system-ui,sans-serif;color:#fff;background:rgba(2,6,23,.7);padding:5px 7px;border-radius:6px;pointer-events:none;white-space:nowrap}
+#ck-sbs{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+#ck-sbs>div{overflow:auto;max-height:66vh;border:1px solid var(--ln);border-radius:10px;line-height:0;background:repeating-conic-gradient(rgba(128,128,128,.22) 0 25%,transparent 0 50%) 0 0/18px 18px}
+#ck-sbs img{display:block}
+</style>
+<div class="tk-card tk-grid" id="ck-root">
+<div class="ck-lay">
+<div class="tk-grid" style="gap:12px">
+<div class="tk-drop" id="ck-drop" tabindex="0" role="button" aria-label="Choose images to compress"><input type="file" accept="image/jpeg,image/png,image/webp,image/gif,image/bmp,image/avif,.jpg,.jpeg,.png,.webp" multiple><b>Drop images here, click to choose, or press Ctrl+V to paste</b><div class="tk-muted">JPG, PNG, WebP, GIF, BMP, AVIF · many at once · every image is squeezed under your target size · nothing is uploaded</div></div>
+<div id="ck-sum" class="tk-stat tk-hide" style="grid-template-columns:repeat(auto-fit,minmax(110px,1fr))"></div>
+<div id="ck-pw" class="tk-bar tk-hide" role="progressbar" aria-label="Compression progress"><i id="ck-pb" style="width:0"></i></div>
+<div id="ck-list" class="tk-grid" style="gap:8px"></div>
+<div id="ck-cmp" class="tk-grid tk-hide" style="gap:8px" role="region" aria-label="Before and after comparison">
+<div class="ck-bar" style="justify-content:space-between">
+<div class="ck-bar"><b id="ck-cname" style="max-width:220px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap"></b><select id="ck-cmode" aria-label="Comparison mode" style="width:auto;padding:6px 10px"><option value="slider">Slider</option><option value="sbs">Side by side</option></select></div>
+<div class="ck-bar"><button class="tk-btn tk-ghost ck-sm" id="ck-zo" aria-label="Zoom out" title="Zoom out (-)">&minus;</button><button class="tk-btn tk-ghost ck-sm" id="ck-zf" title="Fit (0)">Fit</button><button class="tk-btn tk-ghost ck-sm" id="ck-z1" title="Original pixels 1:1">100%</button><button class="tk-btn tk-ghost ck-sm" id="ck-zi" aria-label="Zoom in" title="Zoom in (+)">+</button><span id="ck-zl" class="tk-muted" style="min-width:44px;text-align:center"></span><button class="tk-btn tk-ghost ck-sm" id="ck-cx" aria-label="Close comparison" title="Close (Esc)">Close</button></div>
+</div>
+<div id="ck-cwrap" tabindex="0" aria-label="Comparison – drag or use the arrow keys to move the divider"><div id="ck-stage"><img id="ck-ia" alt="Compressed result"><div class="ck-top" id="ck-topw"><img id="ck-ib" alt="Original image"></div><div id="ck-line"><b></b></div><span class="ck-lab" style="left:8px">Original</span><span class="ck-lab" id="ck-labr" style="right:8px">Compressed</span></div></div>
+<div id="ck-sbs" class="tk-hide"><div id="ck-sa"><img id="ck-sai" alt="Original image"></div><div id="ck-sb"><img id="ck-sbi" alt="Compressed result"></div></div>
+<div class="tk-muted" id="ck-cinfo"></div>
+</div>
+</div>
+<div class="ck-side tk-grid" style="gap:14px">
+<div><span class="tk-l" id="ck-tl">Target size (maximum)</span><div class="ck-pres" role="group" aria-labelledby="ck-tl" id="ck-pres"></div></div>
+<div class="tk-row" style="grid-template-columns:minmax(0,1fr) 92px;gap:8px;align-items:end"><div><label for="ck-tv">Custom target</label><input type="number" id="ck-tv" min="1" step="any" value="50" inputmode="decimal"></div><div><label for="ck-tu" class="tk-muted" style="font-weight:500">Unit</label><select id="ck-tu"><option value="kb">KB</option><option value="mb">MB</option></select></div></div>
+<label class="tk-chk"><input type="checkbox" id="ck-minon">Also require a minimum size</label>
+<div id="ck-minw" class="tk-hide"><label for="ck-minv">Minimum (KB)</label><input type="number" id="ck-minv" min="1" step="any" value="20" inputmode="decimal"><label class="tk-chk" style="margin-top:8px;font-size:.9em"><input type="checkbox" id="ck-pad" checked>If still too small, pad the JPG with an empty comment block (pixels unchanged)</label></div>
+<details id="ck-more" class="ck-sec"><summary>More options – KB counting, max width/height, format</summary><div class="tk-grid" style="gap:12px;margin-top:10px"><div><label for="ck-kb">How to count 1 KB</label><select id="ck-kb"><option value="safe">Safe – fits both (recommended)</option><option value="1024">1 KB = 1024 bytes</option><option value="1000">1 KB = 1000 bytes</option></select><div class="tk-muted" style="font-size:12.5px;margin-top:4px">Forms differ: some count 1 KB as 1000 bytes, others as 1024. Safe mode keeps the file under both limits (and above both for a minimum).</div></div>
+<div class="tk-row" style="grid-template-columns:1fr 1fr;gap:8px"><div><label for="ck-mw">Max width (px)</label><input type="number" id="ck-mw" min="16" placeholder="Any"></div><div><label for="ck-mh">Max height (px)</label><input type="number" id="ck-mh" min="16" placeholder="Any"></div></div>
+<div><label for="ck-fmt">Output format</label><select id="ck-fmt"><option value="image/jpeg">JPG (accepted everywhere)</option><option value="image/webp">WebP (smaller, websites)</option></select></div>
+<label class="tk-chk" style="font-size:.92em"><input type="checkbox" id="ck-keep" checked>Keep the original file if it is already within the limits</label></div></details>
+<div id="ck-tinfo" class="tk-out" style="padding:10px 12px;font-size:14px"></div>
+<div class="tk-acts"><button class="tk-btn" id="ck-go" title="Compress (Enter)" disabled>Compress images</button><button class="tk-btn tk-ghost tk-hide" id="ck-zip">Download all (ZIP)</button></div>
+<div class="tk-acts"><button class="tk-btn tk-ghost ck-sm" id="ck-add">Add images</button><button class="tk-btn tk-ghost ck-sm" id="ck-reset">Start over</button></div>
+<div id="ck-st" class="tk-muted" role="status" aria-live="polite"></div>
+</div>
+</div>
+</div>
+<script>
+(function(){
+var $=function(i){return document.getElementById(i)};
+var ZIP='https://cdn.jsdelivr.net/npm/jszip@3.10.1/dist/jszip.min.js',KEY='tk-compress-kb';
+var PRE=[[10,'kb'],[20,'kb'],[30,'kb'],[50,'kb'],[100,'kb'],[200,'kb'],[500,'kb'],[1,'mb']];
+var root=$('ck-root'),items=[],uid=0,gen=0,worker=null,useWorker=null,running=false,cmpId=0,zoom=0,split=50,pending={},runAll=null;
+function st(t,c){$('ck-st').className=c||'tk-muted';$('ck-st').textContent=t||''}
+function fmtB(b){return b.toLocaleString('en-IN')+' bytes'}
+function kbs(b){return b<1048576?(b/1024).toFixed(b<10240?2:1)+' KB':(b/1048576).toFixed(2)+' MB'}
+
+/* ---------- core: shared by worker and main-thread fallback ---------- */
+function core(){
+function mk(w,h){if(typeof OffscreenCanvas!=='undefined')return new OffscreenCanvas(w,h);var c=document.createElement('canvas');c.width=w;c.height=h;return c}
+function enc(c,type,q){if(c.convertToBlob)return c.convertToBlob({type:type,quality:q});return new Promise(function(res,rej){c.toBlob(function(b){b?res(b):rej(new Error('encode'))},type,q)})}
+async function scaled(src,w,h){if(w===src.width&&h===src.height)return src;try{return await createImageBitmap(src,{resizeWidth:w,resizeHeight:h,resizeQuality:'high'})}catch(e){}
+var cw=src.width,ch=src.height,cur=src;while(cw/2>=w&&ch/2>=h){cw=Math.max(w,Math.round(cw/2));ch=Math.max(h,Math.round(ch/2));var t=mk(cw,ch),x=t.getContext('2d');x.imageSmoothingQuality='high';x.drawImage(cur,0,0,cw,ch);cur=t}return cur}
+async function render(src,w,h,type){var c=mk(w,h),x=c.getContext('2d');if(type==='image/jpeg'){x.fillStyle='#fff';x.fillRect(0,0,w,h)}var s=await scaled(src,w,h);x.imageSmoothingQuality='high';x.drawImage(s,0,0,w,h);if(s!==src&&s.close)s.close();return c}
+async function padJpeg(blob,minB,maxB){var u=new Uint8Array(await blob.arrayBuffer());var need=minB-u.length;if(need<=0)return blob;if(need<4)need=4;if(u.length+need>maxB)return blob;var segs=[],left=need;while(left>0){var n=Math.min(left,65537);if(left-n>0&&left-n<4)n=left-4;var s=new Uint8Array(n);s[0]=0xFF;s[1]=0xFE;s[2]=(n-2)>>8;s[3]=(n-2)&255;for(var i=4;i<n;i++)s[i]=32;segs.push(s);left-=n}
+return new Blob([u.subarray(0,2)].concat(segs,[u.subarray(2)]),{type:'image/jpeg'})}
+return async function run(file,o){var t0=Date.now(),steps=0,bmp;
+try{bmp=await createImageBitmap(file,{imageOrientation:'from-image'})}catch(e){try{bmp=await createImageBitmap(file)}catch(e2){throw new Error('decode')}}
+var W=bmp.width,H=bmp.height,s0=Math.min(1,(o.maxW||1e9)/W,(o.maxH||1e9)/H),w0=Math.max(1,Math.round(W*s0)),h0=Math.max(1,Math.round(H*s0));
+if(o.keep&&file.size<=o.maxB&&(!o.minB||file.size>=o.minB)&&file.type===o.type&&s0===1){if(bmp.close)bmp.close();return{blob:file,W:W,H:H,w:W,h:H,q:-1,ms:Date.now()-t0,steps:0,kept:1}}
+var top=o.type==='image/webp'?99:100,fl=o.floor;
+async function E(c,q){steps++;var b=await enc(c,o.type,q/100);if(!b||b.type!==o.type)throw new Error('fmt');return b}
+async function best(c,lo,hi){var bh=await E(c,hi);if(bh.size<=o.maxB)return{blob:bh,q:hi};var bl=await E(c,lo);if(bl.size>o.maxB)return{fail:1,size:bl.size};var a=lo,b=hi,r={blob:bl,q:lo};
+while(b-a>1){var m=(a+b)>>1,bm=await E(c,m);if(bm.size<=o.maxB){a=m;r={blob:bm,q:m}}else b=m}return r}
+var w=w0,h=h0,c=await render(bmp,w0,h0,o.type),r=await best(c,fl,top);
+if(r.fail){var hiS=1,loS=0,s=1,sz=r.size,ok=null;
+for(var i=0;i<14;i++){s=Math.min(s*0.97,s*Math.sqrt(o.maxB/sz)*0.93);var ww=Math.max(1,Math.round(w0*s)),hh=Math.max(1,Math.round(h0*s)),cc=await render(bmp,ww,hh,o.type),b=await E(cc,fl);if(b.size<=o.maxB){loS=s;ok={c:cc,w:ww,h:hh};break}hiS=s;sz=b.size;if(ww<=8||hh<=8)break}
+if(!ok){if(bmp.close)bmp.close();throw new Error('small')}
+for(var j=0;j<9;j++){var lw=Math.round(w0*loS),hw=Math.round(w0*hiS);if(hw-lw<=Math.max(1,Math.round(lw*0.006)))break;var m=(loS+hiS)/2,mw=Math.max(1,Math.round(w0*m)),mh=Math.max(1,Math.round(h0*m)),mc=await render(bmp,mw,mh,o.type),mb=await E(mc,fl);if(mb.size<=o.maxB){loS=m;ok={c:mc,w:mw,h:mh}}else hiS=m}
+c=ok.c;w=ok.w;h=ok.h;r=await best(c,fl,top)}
+var blob=r.blob,padded=0;
+if(o.minB&&blob.size<o.minB&&o.pad&&o.type==='image/jpeg'){var pb=await padJpeg(blob,o.minB,o.maxB);padded=pb.size-blob.size;blob=pb}
+if(bmp.close)bmp.close();
+return{blob:blob,W:W,H:H,w:w,h:h,q:r.q,ms:Date.now()-t0,steps:steps,padded:padded}}
+}
+
+function canWorker(){if(useWorker!==null)return useWorker;try{var oc=new OffscreenCanvas(2,2);useWorker=!!(window.Worker&&oc.getContext('2d')&&oc.convertToBlob&&window.Blob&&URL.createObjectURL)}catch(e){useWorker=false}return useWorker}
+function getWorker(){if(worker)return worker;var src='var run=('+core.toString()+')();onmessage=function(e){var d=e.data;run(d.f,d.o).then(function(r){postMessage({id:d.id,r:r})},function(err){postMessage({id:d.id,err:String(err&&err.message||err)})})};';
+var u=URL.createObjectURL(new Blob([src],{type:'text/javascript'}));worker=new Worker(u);worker.onmessage=function(e){var p=pending[e.data.id];if(!p)return;delete pending[e.data.id];e.data.err?p.rej(new Error(e.data.err)):p.res(e.data.r)};worker.onerror=function(){Object.keys(pending).forEach(function(k){pending[k].rej(new Error('worker'));delete pending[k]});worker=null;useWorker=false};return worker}
+var mainRun=null;
+function compressOne(f,o){if(canWorker()){try{var w=getWorker(),id=++uid;return new Promise(function(res,rej){pending[id]={res:res,rej:rej};w.postMessage({id:id,f:f,o:o})})}catch(e){useWorker=false}}if(!mainRun)mainRun=core();return mainRun(f,o)}
+function killWorker(){if(worker){worker.terminate();worker=null}Object.keys(pending).forEach(function(k){delete pending[k]})}
+
+/* ---------- options ---------- */
+function mult(kind){var m=$('ck-kb').value;if(m==='1024')return 1024;if(m==='1000')return 1000;return kind==='min'?1024:1000}
+function opts(){var v=parseFloat($('ck-tv').value),u=$('ck-tu').value,mx=mult('max');if(!(v>0))return{err:'Enter a target size.'};var maxB=Math.floor(v*(u==='mb'?mx*mx:mx));
+var minB=0;if($('ck-minon').checked){var mv=parseFloat($('ck-minv').value);if(mv>0)minB=Math.ceil(mv*mult('min'))}
+if(maxB<1500)return{err:'That target is too small for a picture – use at least 2 KB.'};if(minB&&minB>=maxB-4)return{err:'The minimum must be smaller than the maximum.'};
+var mw=parseInt($('ck-mw').value,10),mh=parseInt($('ck-mh').value,10);
+return{maxB:maxB,minB:minB,pad:$('ck-pad').checked,type:$('ck-fmt').value,maxW:mw>=16?mw:0,maxH:mh>=16?mh:0,floor:35,keep:$('ck-keep').checked,label:(v+(u==='mb'?'mb':'kb')).replace('.','_'),txt:v+(u==='mb'?' MB':' KB')}}
+function tinfo(){var o=opts();if(o.err){$('ck-tinfo').innerHTML='<span class="tk-err">'+TK.esc(o.err)+'</span>';return o}
+$('ck-tinfo').innerHTML='Every file will be at most <b>'+fmtB(o.maxB)+'</b>'+(o.minB?' and at least <b>'+fmtB(o.minB)+'</b>':'')+'.<br><span class="tk-muted">The real byte size of each result is checked before you can download it.</span>';return o}
+function save(){try{localStorage.setItem(KEY,JSON.stringify({tv:$('ck-tv').value,tu:$('ck-tu').value,kb:$('ck-kb').value,mo:$('ck-minon').checked,mv:$('ck-minv').value,pad:$('ck-pad').checked,mw:$('ck-mw').value,mh:$('ck-mh').value,f:$('ck-fmt').value,k:$('ck-keep').checked}))}catch(e){}}
+function restore(){try{var o=JSON.parse(localStorage.getItem(KEY)||'null');if(!o)return;$('ck-tv').value=o.tv||50;$('ck-tu').value=o.tu||'kb';$('ck-kb').value=o.kb||'safe';$('ck-minon').checked=!!o.mo;$('ck-minv').value=o.mv||20;$('ck-pad').checked=o.pad!==false;$('ck-mw').value=o.mw||'';$('ck-mh').value=o.mh||'';$('ck-fmt').value=o.f||'image/jpeg';$('ck-keep').checked=o.k!==false;if(o.kb&&o.kb!=='safe'||o.mw||o.mh||o.f==='image/webp'||o.k===false)$('ck-more').open=true}catch(e){}}
+restore();
+PRE.forEach(function(p){var b=document.createElement('button');b.type='button';b.className='ck-pre';b.textContent=p[0]+(p[1]==='mb'?' MB':' KB');b.dataset.v=p[0];b.dataset.u=p[1];b.onclick=function(){$('ck-tv').value=p[0];$('ck-tu').value=p[1];changed(true)};$('ck-pres').appendChild(b)});
+function marks(){[].forEach.call($('ck-pres').children,function(b){b.setAttribute('aria-pressed',String(+b.dataset.v===parseFloat($('ck-tv').value)&&b.dataset.u===$('ck-tu').value))})}
+var deb=0;function changed(now){$('ck-minw').classList.toggle('tk-hide',!$('ck-minon').checked);marks();save();var o=tinfo();if(o.err||!items.length)return;clearTimeout(deb);deb=setTimeout(runAll,now?0:500)}
+['ck-tv','ck-minv','ck-mw','ck-mh'].forEach(function(i){$(i).addEventListener('input',function(){changed(false)});$(i).addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();changed(true)}})});
+['ck-tu','ck-kb','ck-minon','ck-pad','ck-fmt','ck-keep'].forEach(function(i){$(i).addEventListener('change',function(){changed(true)})});
+marks();$('ck-minw').classList.toggle('tk-hide',!$('ck-minon').checked);tinfo();
+
+/* ---------- files ---------- */
+function prefetch(){if(!window.JSZip)TK.load(ZIP).catch(function(){})}
+function addFiles(fs){var a=[].slice.call(fs),bad=0;a.forEach(function(f){if(!/^image\//.test(f.type)&&!/\.(jpe?g|png|webp|gif|bmp|avif)$/i.test(f.name||'')){bad++;return}
+if(/hei[cf]/i.test(f.type)||/\.hei[cf]$/i.test(f.name||'')){bad++;return}
+items.push({id:++uid,f:f,name:((f.name||'').replace(/\.[^.]+$/,'')||'pasted-image').slice(0,80),url:URL.createObjectURL(f),r:null,err:'',state:'wait'})});
+if(bad)st(bad+' file(s) skipped – only JPG, PNG, WebP, GIF, BMP or AVIF images can be opened. For HEIC photos, convert them to JPG first.','tk-err');
+if(!items.length)return;$('ck-go').disabled=false;prefetch();list();if(!opts().err)runAll()}
+TK.drop($('ck-drop'),addFiles);
+$('ck-drop').addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();$('ck-drop').querySelector('input').click()}});
+$('ck-drop').addEventListener('mouseenter',prefetch);$('ck-drop').addEventListener('focus',prefetch);
+root.addEventListener('dragover',function(e){if(e.dataTransfer&&[].indexOf.call(e.dataTransfer.types||[],'Files')>=0){e.preventDefault();root.classList.add('ck-over')}});
+root.addEventListener('dragleave',function(e){if(!root.contains(e.relatedTarget))root.classList.remove('ck-over')});
+root.addEventListener('drop',function(e){root.classList.remove('ck-over');if(e.defaultPrevented)return;if(e.dataTransfer&&e.dataTransfer.files.length){e.preventDefault();addFiles(e.dataTransfer.files)}});
+document.addEventListener('paste',function(e){if(!root.isConnected||!e.clipboardData)return;var fs=[];[].forEach.call(e.clipboardData.items||[],function(x){if(x.kind==='file'&&/^image\//.test(x.type)){var f=x.getAsFile();if(f)fs.push(f)}});if(fs.length){e.preventDefault();addFiles(fs)}});
+$('ck-add').onclick=function(){$('ck-drop').querySelector('input').click()};
+$('ck-reset').onclick=function(){gen++;killWorker();items.forEach(function(t){URL.revokeObjectURL(t.url);if(t.ou)URL.revokeObjectURL(t.ou)});items=[];closeCmp();list();$('ck-go').disabled=true;$('ck-pw').classList.add('tk-hide');st('Cleared. Add new images to start again.')};
+
+function outName(t,o){return t.name+'-'+o.label+'.'+(t.r&&t.r.kept?((t.f.name||'').split('.').pop()||'jpg'):(o.type==='image/webp'?'webp':'jpg'))}
+function row(t){var o=t.o||opts(),r=t.r,h='<img src="'+(t.ou||t.url)+'" alt=""><div style="min-width:0"><div class="ck-nm" title="'+TK.esc(t.f.name||t.name)+'">'+TK.esc(t.f.name||t.name)+'</div><div class="tk-muted" style="font-size:13.5px">';
+if(t.state==='wait')h+=kbs(t.f.size)+' · waiting…';else if(t.state==='work')h+=kbs(t.f.size)+' · compressing…';else if(t.err)h+='<span class="tk-err">'+TK.esc(t.err)+'</span>';
+else{var pct=Math.min(99,Math.floor((1-r.blob.size/t.f.size)*100));h+='<b style="opacity:1">'+kbs(t.f.size)+' → '+kbs(r.blob.size)+'</b>'+(pct>0?' (−'+pct+'%)':'')+(r.kept?'<span class="ck-tag">original kept</span>':'')+(r.padded?'<span class="ck-tag">padded</span>':'')+(r.low?'<span class="ck-tag w">below minimum</span>':'')+'<br>'+r.W+'×'+r.H+(r.w!==r.W||r.h!==r.H?' → '+r.w+'×'+r.h:'')+' px · '+(r.q<0?'not re-encoded':'quality '+r.q+'%')+' · '+(r.ms/1000).toFixed(2)+' s<br><span class="tk-ok" style="font-weight:500">'+fmtB(r.blob.size)+' ≤ '+fmtB(o.maxB)+' checked</span>'}
+h+='</div></div><div class="ck-acts">';if(r)h+='<button class="tk-btn tk-ghost ck-sm" data-a="cmp" aria-label="Compare '+TK.esc(t.name)+'">Compare</button><button class="tk-btn ck-sm" data-a="dl" aria-label="Download '+TK.esc(t.name)+'">Download</button>';
+h+='<button class="tk-btn tk-ghost ck-sm" data-a="rm" aria-label="Remove '+TK.esc(t.name)+'">Remove</button></div>';return h}
+function list(){var L=$('ck-list');L.innerHTML='';items.forEach(function(t){var d=document.createElement('div');d.className='ck-it'+(t.id===cmpId?' on':'');d.dataset.id=t.id;d.innerHTML=row(t);L.appendChild(d)});summary()}
+function upd(t){var d=$('ck-list').querySelector('[data-id="'+t.id+'"]');if(d){d.innerHTML=row(t);d.className='ck-it'+(t.id===cmpId?' on':'')}summary()}
+$('ck-list').addEventListener('click',function(e){var b=e.target.closest('button[data-a]');if(!b)return;var id=+b.closest('.ck-it').dataset.id,t=items.filter(function(x){return x.id===id})[0];if(!t)return;
+if(b.dataset.a==='dl'&&t.r)TK.dl(t.r.blob,t.on);else if(b.dataset.a==='cmp')openCmp(t);else if(b.dataset.a==='rm'){URL.revokeObjectURL(t.url);if(t.ou)URL.revokeObjectURL(t.ou);items=items.filter(function(x){return x!==t});if(cmpId===id)closeCmp();list();if(!items.length)$('ck-go').disabled=true}});
+function summary(){var done=items.filter(function(t){return t.r}),S=$('ck-sum');$('ck-drop').style.padding=items.length?'16px':'';
+$('ck-zip').classList.toggle('tk-hide',done.length<2);if(!items.length){S.classList.add('tk-hide');return}
+var a=0,b=0,mx=0;done.forEach(function(t){a+=t.f.size;b+=t.r.blob.size;mx=Math.max(mx,t.r.blob.size)});S.classList.remove('tk-hide');
+S.innerHTML='<div><b>'+done.length+' / '+items.length+'</b><span>images done</span></div><div><b>'+kbs(a)+'</b><span>before</span></div><div><b>'+kbs(b)+'</b><span>after</span></div><div><b>'+(done.length?kbs(mx):'–')+'</b><span>largest result</span></div>'}
+
+/* ---------- run ---------- */
+runAll=async function(){var o=tinfo();if(o.err){st(o.err,'tk-err');return}if(!items.length)return;var g=++gen;if(running)killWorker();running=true;
+items.forEach(function(t){t.state='wait';t.err='';t.r=null;t.o=o});list();var pw=$('ck-pw'),pb=$('ck-pb');pw.classList.remove('tk-hide');pb.style.width='0';
+var t0=Date.now(),n=0,errs=0;st('Compressing '+items.length+' image(s)…');$('ck-go').disabled=true;
+for(var i=0;i<items.length;i++){var t=items[i];if(g!==gen)return;t.state='work';upd(t);
+try{var r=await compressOne(t.f,o);if(g!==gen)return;
+if(!(r.blob.size<=o.maxB))throw new Error('verify');r.low=!!(o.minB&&r.blob.size<o.minB);t.r=r;t.state='done';
+if(t.ou)URL.revokeObjectURL(t.ou);t.ou=URL.createObjectURL(r.blob);t.on=outName(t,o)}
+catch(e){if(g!==gen)return;errs++;t.state='done';var m=e.message;t.err=m==='decode'?'This file could not be opened – it may be damaged or a format your browser cannot read (try JPG or PNG).':m==='fmt'?'Your browser cannot save WebP – choose JPG as the output format.':m==='small'?'Even a tiny version of this image is larger than the target – choose a bigger size.':'Compression failed in this browser – try a smaller image or another browser.'}
+n++;pb.style.width=(n/items.length*100)+'%';upd(t);if(t.id===cmpId&&t.r)openCmp(t)}
+running=false;$('ck-go').disabled=false;var low=items.filter(function(t){return t.r&&t.r.low}).length,secs=((Date.now()-t0)/1000).toFixed(1);
+st('Done: '+(n-errs)+' of '+items.length+' image(s) are at most '+o.txt+' ('+fmtB(o.maxB)+', '+secs+' s).'+(low?' '+low+' result(s) are still below the minimum – choose JPG with padding on, or remove the max width/height.':'')+(errs?' '+errs+' failed.':''),errs||low?'tk-err':'tk-ok');
+var first=items.filter(function(t){return t.r})[0];if(first&&!cmpId)openCmp(first)};
+$('ck-go').onclick=function(){runAll()};
+$('ck-zip').onclick=function(){var z=this,done=items.filter(function(t){return t.r});if(!done.length)return;z.disabled=true;z.textContent='Preparing ZIP…';
+TK.load(ZIP).then(function(){var zz=new JSZip(),used={};done.forEach(function(t){var n=t.on,k=1;while(used[n])n=t.on.replace(/(\.[^.]+)$/,'-'+(++k)+'$1');used[n]=1;zz.file(n,t.r.blob)});return zz.generateAsync({type:'blob'})}).then(function(b){TK.dl(b,'compressed-'+done[0].o.label+'.zip');z.disabled=false;z.textContent='Download all (ZIP)'}).catch(function(){z.disabled=false;z.textContent='ZIP failed – try again'})};
+
+/* ---------- compare ---------- */
+function curT(){return items.filter(function(t){return t.id===cmpId})[0]}
+function openCmp(t){if(!t||!t.r)return;cmpId=t.id;[].forEach.call($('ck-list').children,function(d){d.classList.toggle('on',+d.dataset.id===t.id)});$('ck-cmp').classList.remove('tk-hide');
+$('ck-cname').textContent=t.f.name||t.name;$('ck-ib').src=t.url;$('ck-ia').src=t.ou;$('ck-sai').src=t.url;$('ck-sbi').src=t.ou;$('ck-labr').textContent='Compressed '+kbs(t.r.blob.size);
+$('ck-cinfo').textContent='Original '+t.r.W+'×'+t.r.H+' px, '+kbs(t.f.size)+' – result '+t.r.w+'×'+t.r.h+' px, '+kbs(t.r.blob.size)+'. Both are shown at the same size; use 100% or + to inspect details.';lay()}
+function closeCmp(){cmpId=0;$('ck-cmp').classList.add('tk-hide');[].forEach.call($('ck-list').children,function(d){d.classList.remove('on')})}
+$('ck-cx').onclick=closeCmp;
+function lay(){var t=curT();if(!t)return;var W=t.r.W,H=t.r.H,sbs=$('ck-cmode').value==='sbs';$('ck-cwrap').classList.toggle('tk-hide',sbs);$('ck-sbs').classList.toggle('tk-hide',!sbs);
+var box=sbs?$('ck-sa'):$('ck-cwrap'),aw=Math.max(120,(sbs?box.clientWidth:box.clientWidth)-2),ah=Math.max(200,window.innerHeight*(sbs?0.6:0.66)),fit=Math.min(aw/W,ah/H,1),k=zoom||fit,cw=Math.max(1,Math.round(W*k)),ch=Math.max(1,Math.round(H*k));
+if(sbs){['ck-sai','ck-sbi'].forEach(function(i){$(i).style.width=cw+'px';$(i).style.height=ch+'px'})}else{var s=$('ck-stage');s.style.width=cw+'px';s.style.height=ch+'px';setSplit(split)}
+$('ck-zl').textContent=Math.round(k*100)+'%';$('ck-zl').dataset.k=k}
+function setSplit(p){split=Math.max(0,Math.min(100,p));$('ck-topw').style.clipPath='inset(0 '+(100-split)+'% 0 0)';$('ck-line').style.left=split+'%'}
+function zoomTo(z){var t=curT();if(!t)return;zoom=z?Math.max(0.05,Math.min(8,z)):0;lay()}
+$('ck-zf').onclick=function(){zoomTo(0)};$('ck-z1').onclick=function(){zoomTo(1)};$('ck-zi').onclick=function(){zoomTo((+$('ck-zl').dataset.k||1)*1.5)};$('ck-zo').onclick=function(){zoomTo((+$('ck-zl').dataset.k||1)/1.5)};
+$('ck-cmode').onchange=lay;
+var sd=false;function sp(e){var r=$('ck-stage').getBoundingClientRect();setSplit((e.clientX-r.left)/r.width*100)}
+$('ck-stage').addEventListener('pointerdown',function(e){sd=true;try{$('ck-stage').setPointerCapture(e.pointerId)}catch(x){}sp(e)});
+$('ck-stage').addEventListener('pointermove',function(e){if(sd)sp(e)});['pointerup','pointercancel'].forEach(function(n){$('ck-stage').addEventListener(n,function(){sd=false})});
+$('ck-sa').addEventListener('scroll',function(){$('ck-sb').scrollLeft=this.scrollLeft;$('ck-sb').scrollTop=this.scrollTop});
+$('ck-sb').addEventListener('scroll',function(){$('ck-sa').scrollLeft=this.scrollLeft;$('ck-sa').scrollTop=this.scrollTop});
+window.addEventListener('resize',function(){if(cmpId)lay()});
+document.addEventListener('keydown',function(e){if(!root.isConnected||!cmpId)return;var tg=document.activeElement&&document.activeElement.tagName;if(/INPUT|TEXTAREA|SELECT/.test(tg))return;
+if(e.key==='Escape'){closeCmp();return}if(!root.contains(document.activeElement)&&document.activeElement!==document.body)return;
+if(e.key==='+'||e.key==='='){e.preventDefault();$('ck-zi').click()}else if(e.key==='-'){e.preventDefault();$('ck-zo').click()}else if(e.key==='0'){e.preventDefault();zoomTo(0)}
+else if((e.key==='ArrowLeft'||e.key==='ArrowRight')&&document.activeElement===$('ck-cwrap')){e.preventDefault();setSplit(split+(e.key==='ArrowLeft'?-1:1)*(e.shiftKey?10:2))}});
+})();
+</script>

@@ -1,0 +1,48 @@
+{
+ "slug": "passport-photo-maker",
+ "title": "Passport Size Photo Maker",
+ "category": "image-tools",
+ "icon": "Contact",
+ "short_desc": "Passport size photo maker: 35x45 mm, 2x2 inch, PAN and stamp sizes with head guides, white background and printable 4x6 or A4 sheets.",
+ "intro": "This passport size photo maker turns any front-facing photo into an exact passport, visa or PAN photo. Choose India passport 35 x 45 mm, 2 x 2 inch for a US visa, 51 x 51 mm for OCI, PAN 25 x 35 mm, stamp size or a custom size, then drag and zoom to fit the head guide. One click replaces the background with white or light blue using an AI model that runs in your browser, so it works as a passport size photo maker with white background. Download a 300 DPI JPG or a 4x6 or A4 sheet with cut lines as JPG or PDF. Nothing is uploaded.",
+ "how": [
+  "Choose the photo size: India passport 35 x 45 mm, 2 x 2 inch, OCI 51 x 51 mm, PAN, stamp size or custom millimetres.",
+  "Add your photo, then drag, zoom and straighten it so the top of the head is in the green band and the chin is on the red line.",
+  "Click Replace background (AI) for a white or light blue background (or Plain wall for a quick no-download option) and adjust brightness and contrast.",
+  "Download the single photo JPG at 300 DPI, or a 4x6 inch or A4 sheet with the number of copies you want as JPG or PDF, and print it at actual size."
+ ],
+ "faq": [
+  [
+   "What is the passport size photo size in India?",
+   "The printed Indian passport photo is 35 x 45 mm. For Passport Seva 2.0 online upload, the MEA ICAO guidelines ask for a colour 630 x 810 pixel photo on plain white where the face fills 80 to 85% of the frame. This tool makes both: 413 x 531 px at 300 DPI for print, and 630 x 810 px."
+  ],
+  [
+   "How many passport size photos fit on a 4x6 or A4 sheet?",
+   "With a 2 mm gap, eight 35 x 45 mm photos fit on 4x6 inch photo paper and 32 fit on an A4 sheet (the tool turns the sheet when that fits more). Six 2 x 2 inch photos fit on 4x6 paper. Print the JPG or PDF at 100% (actual size) and cut along the grey lines."
+  ],
+  [
+   "Can I make a passport size photo with white background?",
+   "Yes. Click Replace background (AI): a free segmentation model runs in your browser (about 45 MB, downloaded once) and puts the person on white, light blue or any colour. If you stand in front of a plain wall, Plain wall (quick) does it instantly without the download. Check hair edges before printing."
+  ],
+  [
+   "Passport size photo kaise banaye mobile se?",
+   "Mobile par is page ko kholiye, size chuniye (jaise 35 x 45 mm), apni front-facing photo daaliye, ungli se photo ko khiskaiye aur pinch karke zoom kijiye taaki sir green band aur thodi laal line par aaye. Phir white background lagaiye aur Download photo ya 4x6 sheet dabaiye. Photo upload nahi hoti."
+  ],
+  [
+   "Will the passport office accept a photo from this passport size photo maker?",
+   "The tool follows the published size and head guides, but the decision is made by the passport office, embassy or exam body. At an Indian Passport Seva Kendra the photo may be taken on the spot or a fresh photo may be required, so follow your appointment instructions and use a recent, unedited, evenly lit photo."
+  ]
+ ],
+ "seo_title": "Passport Size Photo Maker – White Background, 4x6 & A4",
+ "meta_description": "Passport size photo maker online free: 35x45 mm, 2x2 inch, PAN sizes with head guides, white background and 4x6 or A4 print sheets. No upload. Make yours now.",
+ "focus_keyword": "passport size photo maker",
+ "secondary": [
+  "passport size photo maker online free",
+  "passport size photo maker with white background",
+  "passport size photo maker 4x6",
+  "passport size photo maker a4 sheet",
+  "passport size photo kaise banaye",
+  "passport size photo for pan card"
+ ],
+ "alt": "Passport size photo maker framing a 35x45 mm photo with head guides and a printable 4x6 sheet with cut lines"
+}

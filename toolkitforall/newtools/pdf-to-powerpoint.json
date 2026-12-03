@@ -1,0 +1,35 @@
+{
+ "slug": "pdf-to-powerpoint",
+ "title": "PDF to PowerPoint",
+ "category": "pdf-tools",
+ "icon": "Presentation",
+ "short_desc": "Turn every PDF page into a PowerPoint slide. Creates a .pptx with one full-slide page image per slide, sized to match your PDF.",
+ "intro": "Convert a PDF into a PowerPoint presentation with one slide per page. Each page is rendered as a high-quality image and placed full-size on its own slide, so the layout, fonts and graphics look exactly like the original. The slide size is matched to your first page: 16:9, 4:3 or a custom size. The text on slides is not editable, but you can add notes, text boxes and animations on top, and each page's text can be copied into the speaker notes. Everything runs in your browser; your PDF is never uploaded.",
+ "how": [
+  "Drop your PDF into the box or click to choose it.",
+  "Check the detected slide size, pick an image quality and, if you like, a page range.",
+  "Click Convert to PowerPoint and wait while each page is turned into a slide.",
+  "Click Download .pptx and open it in PowerPoint, Google Slides or Keynote."
+ ],
+ "faq": [
+  [
+   "Can I edit the text on the slides?",
+   "No. Each slide holds a picture of the PDF page, which keeps the design identical but means the words cannot be edited directly. You can still add new text boxes, shapes and animations on top, and the page text is optionally copied into the speaker notes for reuse."
+  ],
+  [
+   "How is the slide size chosen?",
+   "The tool reads the first page of your PDF. If it is close to 16:9 or 4:3 it uses that standard PowerPoint size; otherwise it creates a custom size with the same proportions. You can also force 16:9 or 4:3. Pages with a different shape are centred on a white slide."
+  ],
+  [
+   "Is my PDF uploaded to a server?",
+   "No. The pages are rendered with pdf.js and the .pptx file is built with PptxGenJS, both running inside your browser. Your document stays on your device from start to finish, which makes the tool safe for internal or confidential material."
+  ],
+  [
+   "Why is the PowerPoint file large?",
+   "Every slide contains a full-page image, so file size grows with the number of pages and the quality setting. Choose Standard quality for smaller files to email, or High and Very high when slides will be projected on large screens and must stay sharp."
+  ]
+ ],
+ "seo_title": "PDF to PowerPoint Converter - Free PDF to PPTX",
+ "meta_description": "Convert PDF to PowerPoint online for free. Each page becomes a full-slide image in a .pptx sized to your PDF. Works in your browser with no file upload.",
+ "focus_keyword": "pdf to powerpoint"
+}

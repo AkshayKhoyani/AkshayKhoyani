@@ -1,0 +1,841 @@
+{
+ "qr-code-generator": {
+  "primary": "qr code generator",
+  "secondary": [
+   "qr code generator online free with logo",
+   "qr code generator free no expiration",
+   "qr code generator for payment",
+   "qr code generator for website",
+   "qr code generator free no sign up"
+  ],
+  "seo_title": "QR Code Generator – Free with Logo, PNG & SVG",
+  "meta_description": "QR code generator online free with logo for UPI, Wi-Fi, vCard and links. Codes never expire and need no sign-up. Download PNG or SVG and make yours now.",
+  "intro": "This QR code generator turns a website link, Wi-Fi login, contact card, phone number, SMS, email or UPI payment ID into a scannable code in seconds. It is a qr code generator online free with logo support: tick the logo option, pick colours and a dot style, then download a sharp PNG or vector SVG. Because the codes are static, this is a qr code generator free no expiration – the code keeps working as long as the data inside it is valid. A kirana shop owner in Pune can print a UPI code for the counter, and a café can put its Wi-Fi password on table cards. No account or sign-up is needed.",
+  "extra_faqs": [
+   [
+    "Can I make a QR code for UPI payment?",
+    "Yes. Choose the UPI payment type, enter your UPI ID and payee name, and optionally a fixed amount. Customers scan it with any UPI app such as Google Pay, PhonePe or Paytm. Always test the code with your own phone before printing it for your shop."
+   ],
+   [
+    "How do I make a QR code for a Google Maps location?",
+    "Open the place in Google Maps, tap Share and copy the link. Paste that link into the Website URL type and download the code. When someone scans it, the location opens in their maps app, which is handy for wedding cards, shop flyers and event posters."
+   ]
+  ],
+  "alt": "QR code generator showing a custom UPI payment QR code with a logo in the centre and PNG and SVG download"
+ },
+ "age-calculator": {
+  "primary": "age calculator",
+  "secondary": [
+   "age calculator by date of birth",
+   "age calculator online",
+   "age calculator for a specific date",
+   "age calculator in years and months",
+   "age calculator in days"
+  ],
+  "seo_title": "Age Calculator – Exact Age by Date of Birth, Free",
+  "meta_description": "Free age calculator by date of birth. Get your exact age in years, months and days, plus total months and days, on today or any date. Try it now.",
+  "intro": "This age calculator works out your exact age from your date of birth in years, months and days. As an age calculator by date of birth it also shows the total months and total days you have lived, so it doubles as an age calculator in days. You can leave the As of date empty to use today, or use it as an age calculator for a specific date – useful when a job notification, school admission form or exam like UPSC or SSC asks for your age as on a cut-off date such as 1 August. Enter dates in YYYY-MM-DD format, click Calculate and copy the result.",
+  "extra_faqs": [
+   [
+    "How do I check my age for a school admission or exam cut-off date?",
+    "Enter the date of birth, then type the cut-off date from the notification in the As of date box, for example 2026-03-31. The result shows the exact age on that day in years, months and days, which you can compare with the minimum and maximum age limits."
+   ],
+   [
+    "Can I see my age in total months or total days?",
+    "Yes. Along with the age in years, months and days, the result lists the total number of months and the total number of days between the date of birth and the chosen date. This is handy for baby milestones, insurance forms and fun birthday facts."
+   ]
+  ],
+  "alt": "Age calculator showing exact age in years, months and days from a date of birth with total days lived"
+ },
+ "date-difference-calculator": {
+  "primary": "date difference calculator",
+  "secondary": [
+   "date difference calculator between two dates",
+   "date difference calculator in years and months",
+   "date difference calculator in days",
+   "date difference calculator in weeks",
+   "date difference calculator online"
+  ],
+  "seo_title": "Date Difference Calculator – Days, Weeks, Months Free",
+  "meta_description": "Free date difference calculator between two dates. See the gap in years, months and days plus total days, weeks and hours. Enter two dates and check now.",
+  "intro": "This date difference calculator finds the exact gap between two dates in one click. Enter a start and end date and it shows the result in years, months and days, along with total days, total weeks and total hours. Use it as a date difference calculator in days to count the days left until a visa appointment or loan due date, or as a date difference calculator in years and months to work out service length for an experience letter or a rent agreement period. Leap years are handled automatically, and the tool runs as a simple date difference calculator online with no sign-up or download.",
+  "extra_faqs": [
+   [
+    "Does the result include both the start and end date?",
+    "No. The tool counts the difference between the two dates, so 1 January to 2 January is one day. If you need to count both days, for example for leave applications or hotel bookings counted inclusively, simply add one day to the total days shown."
+   ],
+   [
+    "Can I calculate the difference between dates with time?",
+    "This tool works with dates only, not clock times. The total hours shown are the total days multiplied by 24. For differences that need exact hours and minutes, such as shift timings, use a dedicated time calculator instead of this date tool."
+   ]
+  ],
+  "alt": "Date difference calculator showing the gap between two dates in years, months, days, weeks and hours"
+ },
+ "interest-calculator": {
+  "primary": "interest calculator",
+  "secondary": [
+   "interest calculator online india",
+   "interest calculator in rupees",
+   "interest calculator for fd",
+   "interest calculator in months",
+   "interest calculator formula"
+  ],
+  "seo_title": "Interest Calculator – Simple & Compound Interest Free",
+  "meta_description": "Free interest calculator in rupees for simple and compound interest. Choose yearly, quarterly or monthly compounding and see the total amount instantly.",
+  "intro": "This interest calculator shows simple interest and compound interest side by side for any principal, rate and period. It works as an interest calculator online India users can trust for quick estimates in rupees: enter ₹1,00,000 at 7% for 3 years, choose yearly, half-yearly, quarterly or monthly compounding, and see the interest and total amount for both methods. Students can check textbook sums against the interest calculator formula, and savers can use it as an interest calculator for FD estimates, since most bank FDs compound quarterly. Periods can include part years, so 18 months is simply entered as 1.5 years.",
+  "extra_faqs": [
+   [
+    "How do I calculate interest for months instead of years?",
+    "Enter the period as a decimal number of years. For example, 6 months is 0.5, 9 months is 0.75 and 18 months is 1.5. The calculator then works out simple and compound interest for that exact period using the rate and compounding option you choose."
+   ],
+   [
+    "Will the FD amount match my bank exactly?",
+    "It should be very close if you enter the same rate and choose quarterly compounding, which most Indian banks use for FDs. Small differences can come from the bank's day-count rules, rounding, or TDS deducted on interest, so check the bank's own FD receipt for the final figure."
+   ]
+  ],
+  "alt": "Interest calculator comparing simple and compound interest in rupees with quarterly compounding"
+ },
+ "reading-time-calculator": {
+  "primary": "reading time calculator",
+  "secondary": [
+   "reading time calculator words",
+   "reading time calculator word count",
+   "how long to read aloud calculator",
+   "calculate reading time",
+   "reading time calculator online"
+  ],
+  "seo_title": "Reading Time Calculator – Words, Read & Speak Time",
+  "meta_description": "Free reading time calculator. Paste any text to calculate reading time and speaking time at 150, 200 or 250 wpm, plus a word count. Check your text now.",
+  "intro": "This reading time calculator estimates how long a piece of text takes to read silently and to speak aloud. Paste a blog post, speech, YouTube script or assignment and it counts the words, so it also works as a reading time calculator by words for writers who want a quick word count. Pick slow (150 wpm), average (200 wpm) or fast (250 wpm) reading speed, click Calculate, and you get both reading time and speaking time. That makes it a handy how long to read aloud calculator for school speeches, wedding toasts, podcast intros or a two-minute pitch. It is a simple way to calculate reading time before you publish or present.",
+  "extra_faqs": [
+   [
+    "How long does it take to read 1,000 words?",
+    "At an average speed of 200 words per minute, 1,000 words take about 5 minutes to read silently. Reading the same text aloud takes roughly 7 to 8 minutes, because speaking is slower than silent reading. Paste your text to get an estimate for your own article or script."
+   ],
+   [
+    "How many words do I need for a 5-minute speech?",
+    "A comfortable speaking pace is around 130 words per minute, so a 5-minute speech needs roughly 650 words. Paste your draft into the calculator and check the speaking time, then add or trim lines until it fits the slot you have been given."
+   ]
+  ],
+  "alt": "Reading time calculator showing word count, reading time and speaking time for a pasted article"
+ },
+ "timezone-converter": {
+  "primary": "time zone converter",
+  "secondary": [
+   "time zone converter est to ist",
+   "time zone converter india to usa",
+   "time zone converter uk to india",
+   "time zone converter for meetings",
+   "time zone converter for future date"
+  ],
+  "seo_title": "Time Zone Converter – IST to EST, GMT & More, Free",
+  "meta_description": "Free time zone converter for meetings across IST, EST, GMT, Dubai, Singapore and more. Convert any date and time, with daylight saving handled. Try it.",
+  "intro": "This time zone converter changes any date and time from one zone to another, with India (IST) built in alongside US Eastern, Central, Mountain and Pacific, London, Paris/Berlin, Dubai, Singapore, Tokyo, Sydney and more. Use it as a time zone converter EST to IST before a call with a client in New York, or as a time zone converter UK to India when booking a London interview slot. Because you pick the exact date, it also works as a time zone converter for future dates and applies daylight saving changes automatically. Freelancers, students applying abroad and families with relatives overseas can schedule calls without mental maths.",
+  "extra_faqs": [
+   [
+    "What time is 9 AM EST in India?",
+    "When New York is on Eastern Standard Time, 9 AM EST is 7:30 PM IST on the same day. During US daylight saving time (EDT, roughly March to November) the gap shrinks to 9 hours 30 minutes, so 9 AM EDT is 6:30 PM IST. Enter the exact date to get the right answer."
+   ],
+   [
+    "How do I pick a meeting time for people in India and the USA?",
+    "Convert a few candidate times from IST to the US zone of your attendees. Early morning in the US, around 8 to 10 AM Eastern, usually lands in the Indian evening, which suits most people. Check the actual date, since daylight saving shifts the overlap by an hour."
+   ]
+  ],
+  "alt": "Time zone converter converting a meeting time from IST to EST with date and daylight saving handled"
+ },
+ "area-converter": {
+  "primary": "area converter",
+  "secondary": [
+   "area converter online",
+   "area converter meter to feet",
+   "area convert into square feet",
+   "land area converter online",
+   "area converter calculator"
+  ],
+  "seo_title": "Area Converter – Acre, Hectare, Sq Ft & m² Online",
+  "meta_description": "Free area converter online for square feet, square metres, acres, hectares, sq yards and more. Convert land or flat area in one click and copy the result.",
+  "intro": "This area converter switches between square metres, square kilometres, square feet, square yards, acres, hectares and square miles. As an area converter online it is handy for flat buyers comparing carpet area in square metres with a builder brochure in square feet, or farmers checking hectares against acres on land records. It works as an area converter meter to feet tool for floor plans, and as a land area converter online for plots and farmland. Enter a value, choose the From and To units, run the conversion and copy the answer. The tool converts standard units only; local units such as bigha vary by state.",
+  "extra_faqs": [
+   [
+    "Can I convert bigha, guntha or cent with this tool?",
+    "Not directly, because only standard units are built in. Convert to square feet first, then use the local rate: 1 cent is 435.6 sq ft and 1 guntha is 1,089 sq ft. A bigha differs from state to state, so confirm its size with your local land records office."
+   ],
+   [
+    "How do I convert a flat's area from square metres to square feet?",
+    "Enter the area, choose m² in the From list and ft² in the To list, then convert. One square metre is about 10.764 square feet, so an 80 m² flat is roughly 861 sq ft. This helps when comparing RERA carpet area with builder brochures."
+   ]
+  ],
+  "alt": "Area converter converting square metres to square feet, acres and hectares for land and flat sizes"
+ },
+ "case-converter": {
+  "primary": "case converter",
+  "secondary": [
+   "case converter online",
+   "title case converter online",
+   "sentence case converter online",
+   "upper case converter online",
+   "lower case converter online"
+  ],
+  "seo_title": "Case Converter – Upper, Lower, Title & Sentence Case",
+  "meta_description": "Free case converter online to change text to UPPERCASE, lowercase, Title Case or Sentence case in one click. Paste, convert and copy your text now.",
+  "intro": "This case converter changes the capitalisation of any text in one click. Paste a paragraph and choose UPPERCASE, lowercase, Title Case or Sentence case, then copy the result. It works as a title case converter online for blog headings and YouTube titles, and as a sentence case converter online when you need to fix text that was typed with Caps Lock on. Students can tidy assignment headings, office staff can clean up names copied from Excel, and writers can format headlines without retyping. As a simple case converter online, it needs no account or extension and works the same on phone and laptop.",
+  "extra_faqs": [
+   [
+    "How do I fix text typed with Caps Lock on?",
+    "Paste the text, choose Sentence case and click Convert. Each sentence starts with a capital letter and the rest becomes lowercase. Check proper nouns such as names, cities and brands afterwards, since the tool cannot know which words should stay capitalised."
+   ],
+   [
+    "Can it convert text to camelCase or snake_case?",
+    "No. This tool offers UPPERCASE, lowercase, Title Case and Sentence case, which cover most writing and office needs. Programming styles like camelCase or snake_case are not included, so for variable names you would need a code editor or a developer-focused tool."
+   ]
+  ],
+  "alt": "Case converter changing a sentence to uppercase, lowercase, title case and sentence case online"
+ },
+ "hash-generator": {
+  "primary": "hash generator",
+  "secondary": [
+   "hash generator online",
+   "md5 hash generator online free",
+   "hash generator sha256",
+   "hash generator online sha1",
+   "hash generator from string"
+  ],
+  "seo_title": "Hash Generator – MD5, SHA-1 & SHA-256 Online Free",
+  "meta_description": "Free hash generator online that creates MD5, SHA-1 and SHA-256 hashes from any text in one click. Paste a string, generate and copy the hash value now.",
+  "intro": "This hash generator turns any text into MD5, SHA-1 and SHA-256 hashes at the same time. Paste a string, click Generate and copy whichever hash you need, making it a quick hash generator online for developers, testers and students. Use it as an MD5 hash generator online free to compare a value stored in a database, or as a hash generator SHA256 tool when an API asks for a signed string or checksum. Because it works as a hash generator from string input, it is ideal for checking text values, API keys in test setups and sample data in assignments. The same input always gives the same hash.",
+  "extra_faqs": [
+   [
+    "Can I generate the hash of a file with this tool?",
+    "No. This tool hashes text that you paste or type, not uploaded files. To get a file checksum, use a command such as certutil -hashfile on Windows or sha256sum on Linux and macOS, then compare the result with the checksum published by the download site."
+   ],
+   [
+    "Should I use MD5 or SHA-256 to store passwords?",
+    "Neither is a good choice for passwords, because both are fast to compute and easy to attack with guessing. Use a slow password hashing method such as bcrypt instead. MD5 and SHA-256 are fine for checksums, cache keys and checking whether two pieces of text match."
+   ]
+  ],
+  "alt": "Hash generator creating MD5, SHA-1 and SHA-256 hash values from a text string online"
+ },
+ "length-converter": {
+  "primary": "length converter",
+  "secondary": [
+   "length converter cm to feet",
+   "length converter feet to meter",
+   "length converter inch to cm",
+   "length converter inches to mm",
+   "length converter online"
+  ],
+  "seo_title": "Length Converter – cm to Feet, Inch to cm & More, Free",
+  "meta_description": "Free length converter online for mm, cm, m, km, inches, feet, yards and miles. Convert cm to feet, feet to metres or inches to cm instantly. Try it now.",
+  "intro": "This length converter changes values between millimetres, centimetres, metres, kilometres, inches, feet, yards and miles. Use it as a length converter cm to feet tool to turn a height of 170 cm into feet for a form, or as a length converter feet to meter tool when a room is listed as 12 ft wide and you need metres for furniture. Tailors, students and online shoppers can also use it as a length converter inch to cm for screen sizes, clothing and school projects. Enter the value, pick the From and To units, click Convert and read the result. It is a simple length converter online that works on any phone.",
+  "extra_faqs": [
+   [
+    "How do I convert my height from cm to feet and inches?",
+    "Convert the height from cm to ft first; for example, 170 cm is about 5.58 ft. The whole number is the feet (5). Multiply the decimal part by 12 to get inches: 0.58 × 12 ≈ 7. So 170 cm is about 5 feet 7 inches."
+   ],
+   [
+    "How many centimetres are in one inch?",
+    "One inch is exactly 2.54 centimetres, so a 15.6-inch laptop screen is about 39.6 cm measured diagonally. To go the other way, one centimetre is about 0.394 inches. Choose in and cm in the converter to check any other value instantly."
+   ]
+  ],
+  "alt": "Length converter converting centimetres to feet and inches to centimetres with a list of units"
+ },
+ "text-diff": {
+  "primary": "text compare",
+  "secondary": [
+   "text compare online",
+   "text compare online free",
+   "text compare tool",
+   "text compare for differences",
+   "how to compare text"
+  ],
+  "seo_title": "Text Compare – Find Differences Between Two Texts Free",
+  "meta_description": "Free text compare online tool. Paste two versions and see added and removed lines highlighted with a count of changes. Spot differences fast, try it now.",
+  "intro": "This text compare tool shows what changed between two versions of a text. Paste the original in one box and the edited version in the other, click compare, and it lists the lines that were added or removed along with a count of each. As a text compare online free tool it suits students checking edits to an assignment, writers reviewing a client's changes, and developers comparing two config files or code snippets. It works line by line, so it is ideal as a text compare for differences in lists, scripts, policies and contracts copied from documents. No install or account is needed.",
+  "extra_faqs": [
+   [
+    "Why does a whole line show as changed when I edited only one word?",
+    "The tool compares text line by line, so any edit inside a line marks the full line as removed and the new version as added. For long paragraphs, put each sentence on its own line before comparing to see more precisely where the change is."
+   ],
+   [
+    "How do I compare two lists to find missing items?",
+    "Paste one list in the Original box and the other in the Changed box, with one item per line. Lines marked as removed exist only in the first list, and lines marked as added exist only in the second. Sort both lists first for cleaner results."
+   ]
+  ],
+  "alt": "Text compare tool highlighting added and removed lines between an original and a changed text"
+ },
+ "uuid-generator": {
+  "primary": "uuid generator",
+  "secondary": [
+   "uuid v4 generator online",
+   "random uuid generator online",
+   "guid generator online",
+   "uuid generator online free",
+   "uuid example format"
+  ],
+  "seo_title": "UUID Generator – Random v4 UUIDs in Bulk, Free",
+  "meta_description": "Free UUID generator for random version 4 IDs that also works as a GUID generator online. Create many at once in lower or uppercase and copy them now.",
+  "intro": "This UUID generator creates random version 4 UUIDs for databases, APIs, test data and file names. Enter how many you need, optionally tick Uppercase, click Generate and copy the list. As a UUID v4 generator online it uses random values, so each ID is practically unique without a central counter. Developers can use it as a random UUID generator online while seeding a Postgres or MySQL table, and .NET users can treat it as a GUID generator online, since a GUID is the same 36-character format. Every result follows the standard uuid example format, such as 3f2b8c1e-9a4d-4e7b-b1c2-5d6e7f8a9b0c.",
+  "extra_faqs": [
+   [
+    "Is a UUID the same as a GUID?",
+    "Yes, for practical purposes. GUID is the name Microsoft uses for the same 128-bit identifier, written as 32 hexadecimal characters in five groups separated by hyphens. A version 4 UUID from this tool can be used anywhere a GUID is expected, such as SQL Server or C# code."
+   ],
+   [
+    "What does the 4 in a UUID mean?",
+    "The first digit of the third group shows the UUID version. A 4 means the ID was built from random numbers rather than a timestamp or a name. The first digit of the fourth group is 8, 9, a or b, which marks the standard variant."
+   ]
+  ],
+  "alt": "UUID generator creating a list of random version 4 UUIDs ready to copy"
+ },
+ "ai-background-remover": {
+  "primary": "background remover",
+  "secondary": [
+   "background remover online free",
+   "background remover png",
+   "background remover for passport size photo",
+   "background remover for photo",
+   "background remove kaise kare"
+  ],
+  "seo_title": "Background Remover – Free AI, Transparent PNG Online",
+  "meta_description": "Background remover online free with AI. Get a transparent PNG or a white background for passport photos, right in your browser. Remove a background now.",
+  "intro": "This background remover uses an AI model that runs inside your browser to cut the subject out of a photo automatically. As a background remover online free tool, it lets you keep the background transparent and download a background remover PNG file, or fill it with a solid colour or a blurred version of the original. Choose white for a background remover for passport size photo needs, such as job forms, exam applications or ID cards, then crop to the required size. Product sellers on Meesho or Amazon can also clean up item photos. The model downloads once, about 45 MB, and your photo is not uploaded.",
+  "extra_faqs": [
+   [
+    "How do I make a white background for a passport photo?",
+    "Upload a clear front-facing photo, choose Solid colour as the new background and set it to white, then download as JPG. Crop the result to the size your form asks for, such as 35 x 45 mm, and check the face is fully visible with soft edges."
+   ],
+   [
+    "Why does the first background removal take longer?",
+    "The first time, your browser downloads the AI model, which is about 45 MB. After that it is cached, so later photos are processed much faster. A newer phone or laptop with a modern browser will also process images faster than an older device."
+   ]
+  ],
+  "alt": "Background remover cutting a person out of a photo to create a transparent PNG with a white option"
+ },
+ "crop-image": {
+  "primary": "crop image",
+  "secondary": [
+   "crop image online",
+   "crop image in circle",
+   "crop image online in pixels",
+   "crop image for whatsapp dp",
+   "photo crop kaise kare"
+  ],
+  "seo_title": "Crop Image Online – Free, Exact Pixels & Circle Crop",
+  "meta_description": "Crop image online free: drag to select, type exact pixels, pick a ratio or crop in a circle. Batch crop many photos and download as ZIP. Crop yours now.",
+  "intro": "This crop image tool lets you select part of a photo by dragging, just like taking a screenshot. As a crop image online tool it also accepts exact X, Y, width and height values, so you can crop image online in pixels for job portals, exam forms or website banners. Pick an aspect ratio preset, auto-trim empty borders, or crop image in circle shape for a round WhatsApp DP or LinkedIn profile picture. You can resize the result, change the format, and apply the same crop to many images before downloading them all as a ZIP. Paste a screenshot with Ctrl+V to get started.",
+  "extra_faqs": [
+   [
+    "How do I crop a photo for WhatsApp DP?",
+    "Open the photo, choose the 1:1 square ratio or the Circle crop option, and drag the box over your face. Download the result and set it as your profile photo. A square crop stops WhatsApp from cutting off the top of your head or your chin."
+   ],
+   [
+    "How do I crop a photo to exact pixel size for a form?",
+    "Type the required width and height in the W and H boxes, then drag the box to position it. If the form asks for a different final size, use the Resize option before downloading. Check the file size limit in KB separately, as some portals are strict."
+   ]
+  ],
+  "alt": "Crop image tool selecting part of a photo with exact pixel size and circle crop for a profile picture"
+ },
+ "image-compress": {
+  "primary": "image compressor",
+  "secondary": [
+   "image compressor online",
+   "image compressor online free",
+   "image compressor for website",
+   "how to compress image size in mobile",
+   "image compress kaise kare"
+  ],
+  "seo_title": "Image Compressor – Reduce Image Size Online Free",
+  "meta_description": "Free image compressor online to reduce photo file size with a quality slider from 1 to 100. Make images lighter for websites and forms. Compress one now.",
+  "intro": "This image compressor reduces the file size of a photo by re-saving it at a quality level you choose from 1 to 100. As an image compressor online, it helps bloggers and shop owners use it as an image compressor for website pages, where lighter images load faster on mobile data. It also helps students and job seekers shrink a phone photo before uploading it to an exam or government portal that limits file size. Start around 70 to 80 for a good balance, then lower the number if the file is still too big. It is a free image compressor online free of watermarks and sign-up.",
+  "extra_faqs": [
+   [
+    "How do I compress image size on my mobile?",
+    "Open this page in your phone's browser, tap the upload box and pick the photo from your gallery. Set a quality value, such as 70, and tap Process, then download the smaller file. If it is still above the portal's limit, try again with a lower quality."
+   ],
+   [
+    "Which quality setting should I choose?",
+    "A quality of 70 to 80 usually cuts the file size a lot while the photo still looks sharp on screen. Values below 50 make files much smaller but can show blocky areas. For exam forms with strict KB limits, lower the quality step by step until the size fits."
+   ]
+  ],
+  "alt": "Image compressor reducing a photo's file size with a quality slider for websites and online forms"
+ },
+ "photo-editor": {
+  "primary": "photo editor",
+  "secondary": [
+   "photo editor online free",
+   "photo editor free online",
+   "photo editor online free image editing text",
+   "photo editor for instagram",
+   "photo edit kaise kare"
+  ],
+  "seo_title": "Photo Editor Online Free – Filters, Crop & Text",
+  "meta_description": "Photo editor online free with brightness, contrast, warmth, 8 filters, crop, rotate and text. Export full-size JPG, PNG or WebP. Edit your photo now.",
+  "intro": "This photo editor gives you the essential edits in one place without installing an app. Use it as a photo editor online free tool to adjust brightness, contrast, saturation and warmth, add blur, sharpen or a vignette, or apply one of eight filter presets. Rotate, flip and crop to 1:1, 4:5 or 16:9, which makes it a quick photo editor for Instagram posts and YouTube thumbnails. Need a caption? It also works as a photo editor online free image editing text tool, with fonts, colours and nine positions. Compare with the original at any time, then export the full-resolution image as JPG, PNG or WebP.",
+  "extra_faqs": [
+   [
+    "How do I edit a photo for an Instagram post?",
+    "Upload the photo, choose the 4:5 portrait or 1:1 square crop ratio and apply the crop. Pick a filter or adjust brightness and warmth, add a caption if you like, then export as JPG. A 4:5 crop fills more of the feed on phones than a square image."
+   ],
+   [
+    "Can I add text on a photo with this editor?",
+    "Yes. Type your caption in the Text section, choose a font, size and colour, and pick one of nine positions such as top centre or bottom right. The text is drawn onto the exported image, which is useful for quotes, festival greetings and simple thumbnails."
+   ]
+  ],
+  "alt": "Photo editor online with filter presets, brightness sliders, crop ratios and text caption on a photo"
+ },
+ "audio-trim": {
+  "primary": "trim audio online",
+  "secondary": [
+   "trim audio online free",
+   "trim audio online free mp3",
+   "cut audio online free",
+   "how to trim audio online",
+   "trim audio online free no sign up"
+  ],
+  "seo_title": "Trim Audio Online – Free Audio Cutter, No Sign-Up",
+  "meta_description": "Trim audio online free: set a start time and length to cut the exact part of a song or recording you need. No sign-up or software. Cut your audio now.",
+  "intro": "This tool lets you trim audio online by choosing exactly where the clip starts and how long it lasts. Upload a song, voice note or recording, type the start time in seconds or HH:MM:SS, enter the length, and click Process to download the cut clip. It is a simple way to trim audio online free for a ringtone, an Instagram reel, a WhatsApp status or a school presentation, and it doubles as a cut audio online free tool for removing silence at the beginning of a podcast recording. Common files such as MP3 are supported, and you can trim audio online free with no sign-up.",
+  "extra_faqs": [
+   [
+    "How do I make a 30-second ringtone from a song?",
+    "Play the song and note where your favourite part begins, for example 1:05. Upload the file, enter 00:01:05 as the start and 30 as the length, then click Process. Download the clip and set it as a ringtone in your phone's sound settings."
+   ],
+   [
+    "What time format should I enter for the start and length?",
+    "You can type plain seconds, such as 90, or the HH:MM:SS format, such as 00:01:30. Both mean one minute and thirty seconds. The length is how long the trimmed clip should run from the start point, not the end time."
+   ]
+  ],
+  "alt": "Trim audio online tool with start time and length fields to cut a song or recording"
+ },
+ "video-extract-audio": {
+  "primary": "extract audio from video",
+  "secondary": [
+   "extract audio from video online free",
+   "extract audio from video free mp3",
+   "extract audio from video for ringtone",
+   "how to extract audio from video in mobile",
+   "extract audio from video free no sign up"
+  ],
+  "seo_title": "Extract Audio from Video – Free MP3 Online",
+  "meta_description": "Extract audio from video online free and save it as an MP3. Upload a video, click Process and download the sound track. No sign-up needed. Try it now.",
+  "intro": "This tool helps you extract audio from video files and save the sound as an MP3. Upload a video, click Process, and download the audio track when it is ready. It is an easy way to extract audio from video online free when you want to keep a lecture as a podcast to play on the go, save a song from a wedding or function video you recorded, or pull a voice-over for editing. Many people also extract audio from video for ringtone clips, then trim the part they like. It works in a phone browser and lets you extract audio from video free with no sign-up.",
+  "extra_faqs": [
+   [
+    "How do I extract audio from a video on my mobile?",
+    "Open this page in Chrome or any browser on your phone, tap the upload box and pick the video from your gallery. Tap Process, wait for it to finish, then download the MP3. Large videos take longer to upload on mobile data, so Wi-Fi is better."
+   ],
+   [
+    "Can I paste a YouTube or Instagram link to get the audio?",
+    "No. The tool works with video files you upload from your phone or computer, not links. Only extract audio from videos you recorded yourself or have the right to use, as downloading music from other people's posts may break copyright rules."
+   ]
+  ],
+  "alt": "Extract audio from video tool converting an uploaded video file into an MP3 audio track"
+ },
+ "ocr-text-extractor": {
+  "primary": "image to text ocr",
+  "secondary": [
+   "image to text ocr online free",
+   "image to text ocr hindi",
+   "photo to text ocr online",
+   "pdf image to text converter ocr online",
+   "ocr image to text full form"
+  ],
+  "seo_title": "Image to Text OCR – Free, Hindi & 18 Languages",
+  "meta_description": "Image to text OCR online free for photos, screenshots and scanned PDFs. Supports Hindi, Gujarati, Tamil and more. Copy the text or save it as .txt now.",
+  "intro": "This image to text OCR tool reads the words in a photo, screenshot, receipt or scanned PDF and turns them into editable text. As an image to text OCR online free tool, it supports English, Hindi, English + Hindi, Gujarati, Marathi, Bengali, Tamil, Telugu, Kannada, Punjabi, Urdu and several foreign languages. Use it as image to text OCR Hindi for an old notice or a page from a textbook, or as a photo to text OCR online tool for a printed bill. It also works as a PDF image to text converter for scanned PDFs, up to 30 pages. Copy the text, join broken lines, or download a .txt file.",
+  "extra_faqs": [
+   [
+    "What is the full form of OCR?",
+    "OCR stands for Optical Character Recognition. It is technology that looks at the shapes of letters in an image and converts them into real text you can copy, edit and search. Clear, well-lit photos with straight lines of text give the most accurate results."
+   ],
+   [
+    "How do I convert a Hindi image to text?",
+    "Upload the photo or screenshot, choose Hindi in the language list, or English + Hindi for mixed text, and start the scan. Copy the extracted Devanagari text into Word or Google Docs. Check matras and conjunct letters, since small or blurred print can be misread."
+   ]
+  ],
+  "alt": "Image to text OCR tool extracting Hindi and English text from a photo of a printed page"
+ },
+ "csv-to-pdf": {
+  "primary": "csv to pdf",
+  "secondary": [
+   "csv to pdf converter",
+   "csv to pdf online free",
+   "csv to pdf table format",
+   "how to convert csv to pdf",
+   "convert csv to pdf for free"
+  ],
+  "seo_title": "CSV to PDF – Free Converter to a Clean PDF Table",
+  "meta_description": "Free CSV to PDF converter online. Paste comma-separated data and get a clean PDF table in table format, ready to print or share. Convert your CSV now.",
+  "intro": "This CSV to PDF tool turns comma-separated data into a neat PDF table you can print, email or attach to a report. As a CSV to PDF converter it is handy when a bank, GST portal, school ERP or Google Form gives you a CSV export, and you need a readable document for a manager, client or parent. Open the CSV in a text editor or spreadsheet, copy the rows, paste them into the box with one record per line, and click convert. The data appears in CSV to PDF table format with each value in its own column, and it is a quick way to convert CSV to PDF for free.",
+  "extra_faqs": [
+   [
+    "How do I convert a CSV file exported from Google Forms to PDF?",
+    "Download the responses as CSV, open the file in Notepad or Google Sheets, and copy all the rows including the header. Paste them into the CSV data box and click convert. Very wide sheets with many columns are easier to read if you remove columns you do not need first."
+   ],
+   [
+    "What if my values contain commas?",
+    "Wrap any value that contains a comma in double quotes, which is the standard CSV rule, for example an address like Pune, Maharashtra. Most spreadsheet exports already do this. Check the PDF preview after converting and fix any rows where columns have shifted."
+   ]
+  ],
+  "alt": "CSV to PDF converter turning pasted comma-separated data into a clean printable PDF table"
+ },
+ "jpg-to-pdf": {
+  "primary": "jpg to pdf",
+  "secondary": [
+   "jpg to pdf converter",
+   "jpg to pdf online free",
+   "jpg to pdf in high quality",
+   "jpg to pdf in one page",
+   "jpg to pdf kaise banaye"
+  ],
+  "seo_title": "JPG to PDF – Free Converter, High Quality, No Sign-Up",
+  "meta_description": "Free JPG to PDF converter online. Merge photos into one PDF, reorder, rotate and pick page size, margins and quality. Make a high-quality PDF now.",
+  "intro": "This JPG to PDF tool combines photos into a single PDF or makes one PDF per image. As a JPG to PDF converter it also accepts PNG, WebP and GIF, so you can turn phone photos of Aadhaar, marksheets, receipts or handwritten notes into a document ready to email or upload. Drag thumbnails into the right order, rotate or remove images, and choose page size such as A4, orientation, margins and image fit. Keep quality high for JPG to PDF in high quality prints, or lower it for a smaller file. It works as a JPG to PDF online free tool on phones and computers, with paste support.",
+  "extra_faqs": [
+   [
+    "How do I put two photos of Aadhaar front and back into one PDF?",
+    "Add both photos, drag the front image first, and choose one PDF for all images. Pick A4 and a small margin, then click Convert to PDF. Each photo gets its own page. To fit both on one page, combine them in a photo collage tool first."
+   ],
+   [
+    "How do I make my JPG to PDF file smaller for an upload portal?",
+    "Lower the quality setting before converting, and choose a page size like A4 instead of the original photo size. Fewer pixels and lower quality both cut the file size. If the portal still rejects it, run the PDF through a PDF compressor afterwards."
+   ]
+  ],
+  "alt": "JPG to PDF converter arranging several photos into one PDF with page size, margin and quality options"
+ },
+ "pdf-check-security": {
+  "primary": "check pdf security",
+  "secondary": [
+   "check pdf security online",
+   "check pdf security settings",
+   "how to check if pdf has security",
+   "check pdf protection",
+   "how to check pdf password"
+  ],
+  "seo_title": "Check PDF Security – See Encryption & Permissions",
+  "meta_description": "Check PDF security online free. See if a PDF is encrypted or password protected and which actions like printing or copying are allowed. Check a file now.",
+  "intro": "This tool lets you check PDF security in seconds before you upload or share a file. Choose a PDF and run the check to see whether it is encrypted and which permissions are set, such as printing, copying text or editing. It is useful when you want to check PDF security settings on a bank statement, salary slip or e-ticket, or when a government or job portal rejects a document and you need to know why. Use it to check PDF protection on files you receive, or to answer how to check if a PDF has security before merging or signing it. It reports settings only and does not remove passwords.",
+  "extra_faqs": [
+   [
+    "How do I know if a PDF is password protected?",
+    "Run the file through this checker. If it shows the PDF as encrypted, it has a security handler, which may be an open password or only permission limits. If you cannot open the file in a viewer without typing a password, it has an open password set."
+   ],
+   [
+    "Why can I open a PDF but not print or copy text?",
+    "The PDF has an owner password that limits permissions while still allowing anyone to view it. The checker lists which actions are blocked, such as printing or copying. Ask the sender for an unrestricted copy if you need to print or edit it."
+   ]
+  ],
+  "alt": "Check PDF security tool showing whether a PDF is encrypted and which print and copy permissions are allowed"
+ },
+ "pdf-extract-keywords": {
+  "primary": "extract keywords from pdf",
+  "secondary": [
+   "pdf keyword extractor",
+   "find keywords in pdf",
+   "most frequent words in pdf",
+   "keyword extraction from pdf online"
+  ],
+  "seo_title": "Extract Keywords from PDF – Free Top Word Finder",
+  "meta_description": "Free PDF keyword extractor: extract keywords from PDF files and see the most frequent meaningful words to spot the main topics fast. Upload a PDF now.",
+  "intro": "This tool helps you extract keywords from PDF documents by listing the most frequent meaningful words in the text. It acts as a simple PDF keyword extractor for students revising a long chapter, researchers skimming papers, and job seekers who want to find keywords in PDF job descriptions and mirror them in a resume. Common filler words are ignored, so the list shows the terms that really carry the topic. Choose a text-based PDF, click Process and review the most frequent words in the PDF. Scanned PDFs need OCR first, because they contain images of text rather than text.",
+  "extra_faqs": [
+   [
+    "How can I use PDF keywords to improve my resume?",
+    "Run the job description PDF through the tool and note the skills and terms that appear most often, such as Excel, GST filing or customer support. Use the ones that truly match your experience in your resume and cover letter, in natural sentences rather than a list."
+   ],
+   [
+    "What should I do if my PDF is a scan?",
+    "A scanned PDF stores pictures of pages, so there are no words to count. Run it through a PDF OCR tool first to add a text layer, then upload the new searchable PDF here. Clear scans at good resolution give the best keyword results."
+   ]
+  ],
+  "alt": "Extract keywords from PDF tool listing the most frequent meaningful words found in a document"
+ },
+ "pdf-ocr": {
+  "primary": "pdf ocr",
+  "secondary": [
+   "pdf ocr online free",
+   "making a pdf ocr searchable",
+   "pdf ocr meaning",
+   "pdf ocr free no sign up",
+   "how to ocr pdf file"
+  ],
+  "seo_title": "PDF OCR – Make Scanned PDFs Searchable, Free",
+  "meta_description": "PDF OCR online free: make a scanned PDF searchable by adding a hidden text layer, so you can search and copy text in many languages. OCR your PDF now.",
+  "intro": "This PDF OCR tool turns a scanned PDF into a searchable PDF. It reads the text in each page image and adds an invisible text layer, so you can search with Ctrl+F, select and copy text while the pages look the same. Use it as a PDF OCR online free tool for scanned agreements, old certificates, library books or office files that came from a photocopier. Enter the language code of the document, such as eng for English or eng+deu for English and German, upload the PDF and download the result. Making a PDF OCR searchable this way also helps you find documents later in your files.",
+  "extra_faqs": [
+   [
+    "What is the difference between PDF OCR and image to text?",
+    "PDF OCR keeps your original PDF and adds a hidden text layer, so the file looks the same but becomes searchable. An image to text tool gives you only the plain extracted text to copy or save. Choose PDF OCR when you need to keep the document's layout."
+   ],
+   [
+    "Which language code should I enter?",
+    "Use three-letter Tesseract codes: eng for English, deu for German, fra for French and so on. Join several languages with a plus sign, such as eng+deu, when a document mixes them. Choosing the right language improves accuracy, especially for accents and special characters."
+   ]
+  ],
+  "alt": "PDF OCR tool converting a scanned PDF into a searchable PDF with a selectable text layer"
+ },
+ "pdf-split": {
+  "primary": "split pdf",
+  "secondary": [
+   "split pdf online free",
+   "split pdf pages",
+   "how to split pdf pages",
+   "split pdf free no sign up",
+   "split pdf kaise kare"
+  ],
+  "seo_title": "Split PDF – Extract Pages Online Free, No Sign-Up",
+  "meta_description": "Split PDF online free: extract only the pages you need into a new PDF using page numbers or ranges. No sign-up needed. Split your PDF file now.",
+  "intro": "This tool helps you split PDF files by pulling out just the pages you need into a new document. Upload a PDF, type the pages you want, such as 1-3 or 2,5,7, click Process and download the result. It is a quick way to split PDF online free when a portal asks only for the first page of a marksheet, when you need to send one invoice from a bundle, or when you want a single chapter from an e-book for printing. Students, CAs and office staff can split PDF pages in seconds from a phone or laptop, with no software to install and no account to create.",
+  "extra_faqs": [
+   [
+    "How do I split a PDF into two parts?",
+    "Run the tool twice. First enter the page range for part one, for example 1-10, and download it. Then upload the same PDF again, enter 11 to the last page, such as 11-20, and download the second file. You will have two separate PDFs."
+   ],
+   [
+    "How do I enter pages to extract?",
+    "Type single pages separated by commas and ranges with a hyphen, for example 1,3,5-8. The new PDF keeps those pages in the order of the original file. Check the total page count in your PDF viewer first so you do not enter numbers that do not exist."
+   ]
+  ],
+  "alt": "Split PDF tool extracting selected pages from a PDF into a new file using page ranges"
+ },
+ "pdf-to-powerpoint": {
+  "primary": "pdf to powerpoint",
+  "secondary": [
+   "pdf to powerpoint converter free",
+   "pdf to powerpoint online free",
+   "pdf to powerpoint presentation",
+   "pdf to powerpoint free no sign up",
+   "pdf to ppt kaise banaye"
+  ],
+  "seo_title": "PDF to PowerPoint – Free Converter, One Slide per Page",
+  "meta_description": "PDF to PowerPoint converter free online. Turn every PDF page into a slide in a .pptx that opens in PowerPoint or Google Slides. Convert your PDF now.",
+  "intro": "This PDF to PowerPoint tool turns each page of a PDF into a slide in a .pptx file. It is a PDF to PowerPoint converter free to use, which places each page as a full-slide image, so charts, fonts and layouts look exactly like the original. Teachers can present a PDF chapter in class, students can turn project reports into a PDF to PowerPoint presentation for a viva, and sales teams can pitch from a brochure. Match the slide size to the PDF or pick 16:9 or 4:3, choose image quality and a page range, then download. It works as a PDF to PowerPoint online free tool in your browser.",
+  "extra_faqs": [
+   [
+    "Can I add my own notes or animations after converting?",
+    "Yes. Each slide holds the page as an image, and you can add text boxes, speaker notes, animations and transitions on top in PowerPoint or Google Slides. The original text cannot be edited directly, so retype any lines you want to change."
+   ],
+   [
+    "How do I open the converted file in Google Slides?",
+    "Upload the downloaded .pptx to Google Drive, right-click it and choose Open with Google Slides. Every page appears as a slide in the same order. You can then present it, share a link with classmates or download it again in another format."
+   ]
+  ],
+  "alt": "PDF to PowerPoint converter turning each PDF page into a slide in a pptx presentation"
+ },
+ "redact-pdf": {
+  "primary": "redact pdf",
+  "secondary": [
+   "redact pdf online free",
+   "how to redact pdf for free",
+   "redact pdf free no sign up",
+   "redact pdf meaning",
+   "how to redact pdf without adobe pro"
+  ],
+  "seo_title": "Redact PDF Online Free – Black Out Text for Real",
+  "meta_description": "Redact PDF online free: auto-find emails, phone numbers and words or draw boxes, then flatten pages so hidden text is truly gone. Redact your PDF now.",
+  "intro": "This redact PDF tool blacks out private details for real, not just visually. Drop a PDF, tick emails or phone numbers, type words such as a PAN, account number or name, and click Find and mark. Then check each page, drag to add more boxes and apply redactions. Marked pages are flattened, so the text underneath cannot be copied or searched. It is a way to redact PDF online free before sharing bank statements, salary slips, legal papers or RTI replies, and it answers how to redact PDF without Adobe Pro. The work happens in your browser, with no sign-up needed.",
+  "extra_faqs": [
+   [
+    "What does redact a PDF mean?",
+    "Redacting means permanently removing sensitive information, such as names, phone numbers or account numbers, before sharing a document. Simply drawing a black shape over text is not enough, because the text can still be copied. A proper redaction removes the hidden text, which this tool does by flattening marked pages."
+   ],
+   [
+    "How do I redact my Aadhaar or PAN number in a PDF?",
+    "Type the number in the words box, exactly as it appears, and click Find and mark. If the search misses it, for example because of spacing, drag a box over it by hand. Apply redactions, download, then try selecting the area to confirm the number is gone."
+   ]
+  ],
+  "alt": "Redact PDF tool blacking out email addresses and phone numbers in a PDF before download"
+ },
+ "watermark-pdf": {
+  "primary": "watermark pdf",
+  "secondary": [
+   "watermark pdf online free",
+   "watermark pdf with image",
+   "how to add watermark in pdf",
+   "watermark pdf free online",
+   "pdf watermark kaise lagaye"
+  ],
+  "seo_title": "Watermark PDF – Add Text or Logo Watermark Free",
+  "meta_description": "Watermark PDF online free with text or a logo. Drag it into place, tile it, set opacity and rotation, pick pages and preview live. Watermark your PDF now.",
+  "intro": "This watermark PDF tool adds a text or image watermark to your document with a live preview of the first page. Type words such as CONFIDENTIAL, DRAFT or your firm's name, or upload a logo – the easy way to watermark PDF with image branding. Choose the font, colour, size, opacity and rotation, then drag the mark into place, pick one of nine positions, or tile it across the page. Apply it to all pages, odd or even pages, or a range. It lets you watermark PDF online free before sending quotations, notes or certificates, and the file is processed in your browser.",
+  "extra_faqs": [
+   [
+    "How do I add a DRAFT watermark across every page?",
+    "Type DRAFT in the text box, set a large font size, a light grey colour, opacity around 20 to 30 percent and 45 degree rotation. Choose the centre position or Tiled, select All pages, then download. The text stays readable while the watermark is clearly visible."
+   ],
+   [
+    "Can I put my company logo on a PDF as a watermark?",
+    "Yes. Switch to Image or logo, choose a PNG with a transparent background, and set the width and opacity. Place it in a corner for branding or in the centre as a faint stamp. Preview it on screen before downloading the watermarked PDF."
+   ]
+  ],
+  "alt": "Watermark PDF tool adding a semi-transparent text and logo watermark to a PDF page with live preview"
+ },
+ "meta-length-checker": {
+  "primary": "meta length checker",
+  "secondary": [
+   "meta description length checker",
+   "meta title length checker",
+   "check meta description length",
+   "meta description character limit checker",
+   "seo meta length checker"
+  ],
+  "seo_title": "Meta Length Checker – Title & Description Length Free",
+  "meta_description": "Free meta length checker for SEO titles. Check meta description length too and see if each is too short or too long before you publish. Try it now.",
+  "intro": "This meta length checker counts the characters in your page title and meta description and tells you whether each one is too short, good or too long. As a meta description length checker it helps you stay close to the limits Google usually shows in results, so your snippet is less likely to be cut off with dots. Use it as a meta title length checker for blog posts, product pages and YouTube-style headlines on your website. Bloggers, WordPress users and small business owners can paste a draft, check meta description length in one click, and adjust the wording before publishing.",
+  "extra_faqs": [
+   [
+    "What is a good meta title length?",
+    "Aim for about 50 to 60 characters. Shorter titles may waste space, and longer ones are often cut off in Google results. Put the main keyword near the start, keep it readable, and add a clear benefit or your brand name if there is room."
+   ],
+   [
+    "What is the character limit for a meta description?",
+    "There is no fixed limit, but Google usually shows around 150 to 160 characters on desktop and fewer on mobile. Keeping the description roughly between 120 and 158 characters gives you enough room to explain the page and include a short call to action."
+   ]
+  ],
+  "alt": "Meta length checker showing title and meta description character counts with too short or too long labels"
+ },
+ "title-generator": {
+  "primary": "title generator",
+  "secondary": [
+   "title generator for youtube",
+   "title generator for blog",
+   "youtube title generator online",
+   "headline generator free",
+   "title generator free online"
+  ],
+  "seo_title": "Title Generator – Free Blog & YouTube Title Ideas",
+  "meta_description": "Free title generator for YouTube videos, blog posts and listicles. Enter a topic to get catchy title ideas with character counts, then copy the best one.",
+  "intro": "This title generator gives you catchy headline ideas for a topic in one click. Type a topic or keyword, choose where the title will be used, and optionally your audience, then press Generate titles. It works as a title generator for YouTube videos, a title generator for blog posts, how-to guides and listicles, and for product or landing pages. Each idea shows its character count, so you can keep titles short enough for search results and phone screens. Press Shuffle for more variations, copy the best one and tweak it to your voice. It is a simple headline generator free to use, with no sign-up.",
+  "extra_faqs": [
+   [
+    "How do I write a good YouTube title?",
+    "Keep it under about 60 characters, put the main topic word near the start and promise a clear result, such as a time, number or outcome. Match the title to what the video really shows, since misleading titles hurt watch time. Generate a few ideas and test the strongest."
+   ],
+   [
+    "Does it use AI to write the titles?",
+    "No. It builds titles from proven headline patterns, such as how-to, number lists and question formats, filled in with your topic and audience. This keeps results fast and predictable. Treat them as starting points and edit them so they sound like you and fit your content."
+   ]
+  ],
+  "alt": "Title generator showing catchy YouTube and blog title ideas with character counts for a topic"
+ },
+ "remove-duplicate-lines": {
+  "primary": "remove duplicate lines",
+  "secondary": [
+   "remove duplicate lines online",
+   "remove duplicate lines online free",
+   "remove duplicate lines from list online",
+   "remove duplicate text lines online",
+   "remove duplicate lines from text file"
+  ],
+  "seo_title": "Remove Duplicate Lines – Free Online List Cleaner",
+  "meta_description": "Remove duplicate lines online free. Paste any list to keep only unique lines, with options to ignore case and trim spaces. Clean up your list now.",
+  "intro": "This tool helps you remove duplicate lines from any list in one click. Paste emails, phone numbers, product codes, keywords or names, one per line, and it returns only the unique lines while keeping their original order. As a tool to remove duplicate lines online free, it saves time for marketers cleaning a lead list, teachers merging student rolls, and developers tidying log output. Options let you ignore case, so Delhi and delhi count as the same, and trim spaces, so stray spaces do not hide duplicates. It is also a quick way to remove duplicate lines from a text file: open it, copy, paste and clean.",
+  "extra_faqs": [
+   [
+    "Does it remove duplicate words inside a line?",
+    "No. The tool compares whole lines, so a line is removed only if the entire line already appeared earlier. Repeated words within a sentence stay as they are. To deduplicate words, put each word on its own line first, then run the tool."
+   ],
+   [
+    "How do I find duplicates that differ only in capital letters or spaces?",
+    "Turn on the ignore case option so entries like Rahul and RAHUL match, and turn on trim so leading or trailing spaces are ignored. The first occurrence of each line is kept, and later copies are removed from the result."
+   ]
+  ],
+  "alt": "Remove duplicate lines tool cleaning a pasted list so only unique lines remain in original order"
+ },
+ "text-repeater": {
+  "primary": "text repeater",
+  "secondary": [
+   "text repeater online free",
+   "text repeater for whatsapp",
+   "text repeater 100 times",
+   "text repeater 10 000 times",
+   "text repeater for instagram"
+  ],
+  "seo_title": "Text Repeater – Repeat Text up to 10,000 Times Free",
+  "meta_description": "Text repeater online free: repeat any word, emoji or message up to 10,000 times with a new line, space, comma or no separator. Copy and share it now.",
+  "intro": "This text repeater copies any word, sentence or emoji as many times as you need, up to 10,000 repeats. Type your text, enter the number of times, choose a separator – new line, space, comma or none – and click Get result. It works as a text repeater for WhatsApp birthday wishes or fun messages to friends, and as a text repeater 100 times tool for practice sheets, test data or filler text. It also handles Hindi, Gujarati and other scripts, emojis and symbols. Copy the output and paste it anywhere. Please use it for fun or testing, not for spamming people or groups.",
+  "extra_faqs": [
+   [
+    "How do I send a repeated message on WhatsApp?",
+    "Type the message, set the number of times, choose New line or Space as the separator and click Get result. Copy the output and paste it into the WhatsApp chat. Very long messages may be split or trimmed by the app, so keep the count reasonable."
+   ],
+   [
+    "Can I repeat text 10,000 times?",
+    "Yes, 10,000 is the maximum. Large outputs can be heavy to copy on older phones, and many apps limit message length, so for chats a few hundred repeats is usually plenty. For test data or files, paste the result into a text editor and save it."
+   ]
+  ],
+  "alt": "Text repeater tool repeating a message with emoji many times with a new line separator"
+ },
+ "caesar-cipher": {
+  "primary": "caesar cipher decoder",
+  "secondary": [
+   "caesar cipher decoder with key",
+   "caesar cipher decoder online",
+   "caesar cipher decoder shift 3",
+   "caesar shift decoder online",
+   "how to use caesar cipher"
+  ],
+  "seo_title": "Caesar Cipher Decoder – Encode, Decode & ROT13 Free",
+  "meta_description": "Free Caesar cipher decoder with key. Encode or decode text with any shift, including shift 3 and ROT13, in one click. Decode your secret message now.",
+  "intro": "This Caesar cipher decoder encodes and decodes text by shifting each letter a set number of places in the alphabet. As a Caesar cipher decoder with key, you type the message, enter the shift, choose encode or decode, and click Get result. Use 3 for the classic Caesar cipher decoder shift 3 used by Julius Caesar, or 13 for ROT13, which hides spoilers and puzzle answers online. Students learning cryptography, teachers making classroom puzzles and treasure-hunt organisers can use it as a Caesar shift decoder online. It is also a quick guide to how to use the Caesar cipher by trying different shifts.",
+  "extra_faqs": [
+   [
+    "How do I decode a Caesar cipher without the key?",
+    "Try each shift from 1 to 25 in decode mode and look for the result that forms real words. There are only 25 possible shifts, so this takes a minute. Clues help too: a single-letter word is often A or I in English."
+   ],
+   [
+    "Is ROT13 the same as a Caesar cipher?",
+    "Yes. ROT13 is a Caesar cipher with a shift of 13. Because the English alphabet has 26 letters, applying ROT13 twice returns the original text, so the same step both encodes and decodes. It is used to hide spoilers, not to protect secrets."
+   ]
+  ],
+  "alt": "Caesar cipher decoder encoding and decoding a message with a shift key and ROT13"
+ },
+ "ip-lookup": {
+  "primary": "ip address lookup",
+  "secondary": [
+   "ip address lookup location",
+   "ip address lookup free online",
+   "ip address locator online free",
+   "ip address lookup tool",
+   "ip address kaise search kare"
+  ],
+  "seo_title": "IP Address Lookup – Free Location, ISP & Time Zone",
+  "meta_description": "Free IP address lookup tool to see the approximate location, ISP, coordinates and time zone of any public IP. Check where an IP is from. Look one up now.",
+  "intro": "This IP address lookup shows details about any public IPv4 or IPv6 address. Enter an IP and run the lookup to see its approximate city, region and country, coordinates, time zone, currency and the ISP or organisation that owns it. As an IP address lookup location tool, it helps website owners check where suspicious login attempts or spam comments come from, IT staff read server logs, and people check the sender of a doubtful email from its headers. It is a free IP address lookup tool that needs no sign-up. Keep in mind the location is approximate and shows the network, not a person's home address.",
+  "extra_faqs": [
+   [
+    "Can an IP address show someone's exact home address?",
+    "No. An IP lookup shows the approximate area of the internet provider's network, usually the city or region, plus the ISP name. It cannot show a house address or a person's name. Only the ISP can link an IP to a customer, and only when legally required."
+   ],
+   [
+    "Why does a Jio or Airtel mobile IP show a different city?",
+    "Mobile networks route traffic through a few large gateways, so a phone in Surat may appear to be in Mumbai or another city. This is normal for mobile data. Broadband connections are usually closer to the real city, but they can still be off by some distance."
+   ]
+  ],
+  "alt": "IP address lookup result showing the location, ISP, coordinates and time zone of an IP address"
+ },
+ "robots-txt-generator": {
+  "primary": "robots.txt generator",
+  "secondary": [
+   "robots.txt generator for blogger",
+   "robots txt generator for wordpress",
+   "robots txt generator online",
+   "free robots txt file generator",
+   "how to create robots txt"
+  ],
+  "seo_title": "Robots.txt Generator – Free for Blogger & WordPress",
+  "meta_description": "Free robots.txt generator for Blogger, WordPress and any site. Add user-agent, allow and disallow paths, crawl-delay and sitemap. Create yours now.",
+  "intro": "This robots.txt generator builds a valid robots.txt file for your website in a few clicks. Enter the user-agent, add the paths to disallow and allow, set an optional crawl-delay and add your sitemap URL, then copy the file. It works as a robots.txt generator for Blogger custom robots settings and as a robots txt generator for WordPress sites, where you might block /wp-admin/ but allow admin-ajax.php. Small business owners and new bloggers can use this free robots txt file generator without learning the syntax first. It also shows how to create robots.txt correctly: save the output as robots.txt in your site root.",
+  "extra_faqs": [
+   [
+    "How do I add a custom robots.txt in Blogger?",
+    "In Blogger, open Settings, scroll to Crawlers and indexing, and turn on Enable custom robots.txt. Click Custom robots.txt, paste the file you generated, and save. Include your sitemap line, for example https://yourblog.blogspot.com/sitemap.xml, so Google finds all your posts."
+   ],
+   [
+    "How do I check my site's robots.txt?",
+    "Open yourdomain.com/robots.txt in a browser to see the live file. In Google Search Console, the robots.txt report shows whether Google fetched it and lists any errors. Check it again after changes, since a single wrong Disallow line can block important pages."
+   ]
+  ],
+  "alt": "Robots.txt generator creating a file with user-agent, allow and disallow rules and a sitemap URL"
+ }
+}

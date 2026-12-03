@@ -1,0 +1,35 @@
+{
+ "slug": "watermark-image",
+ "title": "Watermark Image",
+ "category": "image-tools",
+ "icon": "Stamp",
+ "short_desc": "Add a text or logo watermark to many photos at once. Choose position, tiling, opacity and rotation, then download each image or a ZIP.",
+ "intro": "Protect your photos before you share them. This watermark tool stamps a text line or your logo onto one image or a whole batch at once. Pick the font, size, colour, opacity and angle, place the mark in any of nine positions or tile it across the whole picture, and watch the live preview update on your first image. Export in the original format or switch to JPG, PNG or WebP, then download images one by one or together as a ZIP. Everything runs in your browser, so your photos are never uploaded to a server.",
+ "how": [
+  "Drop one or more JPG, PNG or WebP images onto the upload area.",
+  "Choose a text watermark or upload a logo, then set size, colour, opacity and rotation.",
+  "Pick one of nine positions or turn on tiling, and adjust the margin or spacing while watching the live preview.",
+  "Click Watermark all images, then download each file or all of them as a single ZIP."
+ ],
+ "faq": [
+  [
+   "Are my photos uploaded anywhere?",
+   "No. The images are read and drawn on a canvas inside your own browser, and the watermarked files are created on your device. Nothing is sent to a server, so the tool also works for private or unpublished photos."
+  ],
+  [
+   "Will the watermark look the same on images of different sizes?",
+   "Yes. Text size, logo width and margin are set as a percentage of each image's width, so a batch of mixed sizes gets a proportionally identical watermark. The preview shows the first image, and the others follow the same rules."
+  ],
+  [
+   "Does keeping the original format also keep the original quality?",
+   "Keep original format saves each JPG, PNG or WebP back to the same type at full resolution. JPG and WebP are re-encoded at the quality you choose (92% by default), and PNG stays lossless. Image metadata such as EXIF is not copied."
+  ],
+  [
+   "Can I use a transparent PNG logo?",
+   "Yes. Upload any image as the logo; PNG files with transparency work best because only the visible parts are drawn. You can set the logo width as a percentage of the photo, lower its opacity, rotate it, or tile it across the picture."
+  ]
+ ],
+ "seo_title": "Watermark Image Online – Free Batch Photo Watermark",
+ "meta_description": "Watermark images online for free. Add text or a logo to many photos at once, set position, tiling and opacity, then download a ZIP. Runs in your browser.",
+ "focus_keyword": "watermark image"
+}

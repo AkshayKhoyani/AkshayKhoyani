@@ -1,0 +1,35 @@
+{
+ "slug": "jpg-converter",
+ "title": "JPG Converter",
+ "category": "image-tools",
+ "icon": "FileImage",
+ "short_desc": "Convert PNG, WebP, GIF, BMP, SVG and AVIF to JPG, or JPG to PNG and WebP. Batch convert, compare sizes and download all as a ZIP.",
+ "intro": "Convert images to and from JPG in seconds without installing anything. Drop in PNG, WebP, GIF, BMP, SVG or AVIF files and turn them into JPG with the quality you choose; transparent areas are filled with a background colour you pick. Need the other direction? Convert JPG photos to lossless PNG or compact WebP. You can convert many files at once, see each file's size before and after, and download them one by one or together in a ZIP. Everything happens in your browser, so your images are never uploaded.",
+ "how": [
+  "Drop one or more images, or click to choose them.",
+  "Pick the output format: JPG, PNG or WebP.",
+  "Set the quality and, for JPG, the background colour for transparent areas.",
+  "Click Convert, compare the sizes and download each file or all as a ZIP."
+ ],
+ "faq": [
+  [
+   "Which formats can I convert to JPG?",
+   "PNG, WebP, GIF, BMP, SVG and AVIF, plus JPG itself if you want to recompress it. Animated GIFs are converted from their first frame. AVIF works in browsers that can display AVIF, such as current Chrome, Edge, Firefox and Safari."
+  ],
+  [
+   "What happens to transparent backgrounds?",
+   "JPG cannot store transparency, so transparent pixels are filled with the background colour you choose, white by default. If you need to keep transparency, convert to PNG or WebP instead, which both support it."
+  ],
+  [
+   "Can I convert HEIC photos from an iPhone?",
+   "Most browsers cannot open HEIC files, so the tool shows a clear message instead of failing silently. On your iPhone, set Camera Formats to Most Compatible, or share the photo as JPG, then convert or resize it here."
+  ],
+  [
+   "Are my images uploaded?",
+   "No. Each image is decoded and re-encoded with your browser's built-in canvas, entirely on your device. Nothing is sent to a server, there is no file limit set by us, and the ZIP file is also built locally."
+  ]
+ ],
+ "seo_title": "JPG Converter – Convert PNG, WebP, SVG to JPG and Back",
+ "meta_description": "Free JPG converter: turn PNG, WebP, GIF, BMP, SVG and AVIF into JPG, or JPG into PNG and WebP. Batch convert in your browser and download all as a ZIP.",
+ "focus_keyword": "jpg converter"
+}

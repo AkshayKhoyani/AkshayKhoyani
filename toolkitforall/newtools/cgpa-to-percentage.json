@@ -1,0 +1,48 @@
+{
+ "slug": "cgpa-to-percentage",
+ "title": "CGPA to Percentage Calculator",
+ "category": "calculators",
+ "icon": "GraduationCap",
+ "short_desc": "Convert CGPA to percentage with official formulas of CBSE, GTU, VTU, Anna University, DU, RGPV, JNTUH, SPPU and more, plus percentage to CGPA and SGPA to CGPA.",
+ "intro": "This CGPA to percentage calculator uses the conversion rule each board or university publishes, not a guess. Pick CBSE (9.5 × CGPA), GTU ((CGPA − 0.5) × 10), VTU 2015–2022 schemes, Anna University, Delhi University, RGPV, JNTUH, Calicut, SPPU or MAKAUT and see the percentage, the worked formula, the class where the source defines one and a link to the official document. You can also convert percentage to CGPA, average SGPA to CGPA with credits, or enter a custom formula from your grade card. Everything is calculated in your browser.",
+ "how": [
+  "Choose your university or board – the official formula and its source document appear below.",
+  "Enter your CGPA (or switch to Percentage to CGPA and enter your percentage).",
+  "Read the result, the step-by-step working and the class or division if the source defines it; edit A and B if your grade card prints another rule.",
+  "For semester results, open SGPA to CGPA, enter each SGPA and its credits, then convert that CGPA to percentage."
+ ],
+ "faq": [
+  [
+   "How do I convert CGPA to percentage?",
+   "Use the formula of the body that issued your grade card. CBSE: percentage = 9.5 × CGPA. GTU: (CGPA − 0.5) × 10. VTU 2022 scheme, Anna University, RGPV and DU (2022-23 onwards): CGPA × 10. Choose it above and the calculator applies it and links the official document."
+  ],
+  [
+   "What is the GTU CGPA to percentage formula?",
+   "GTU Notification 1 of 2012 sets percentage = (CPI or CGPA − 0.5) × 10. So a CGPA of 8.0 equals 75% and 7.05 equals 65.5%. The same notification defines classes: 7.1 and above First Class with Distinction, 6.5 First Class and 5.5 Second Class."
+  ],
+  [
+   "What is the VTU CGPA to percentage formula?",
+   "It depends on your scheme. VTU's standard formula for the 2015, 2017 and 2018 schemes and the 2021 B.E. regulations is (CGPA − 0.75) × 10. The 2022 B.E./B.Tech regulations (clause 22OB 6.7) use CGPA × 10. Pick the matching scheme in the list."
+  ],
+  [
+   "How do I calculate CGPA from SGPA?",
+   "Most universities take a credit-weighted average: multiply each semester's SGPA by that semester's credits, add them up and divide by the total credits. Enter your SGPAs and credits in the SGPA to CGPA tab. Without credits the tool shows a simple average, which can differ slightly."
+  ],
+  [
+   "Why is Mumbai University or AKTU not in the list?",
+   "We only include formulas we could read in an official circular or regulation. For Mumbai University, AKTU B.Tech and KTU we found conflicting third-party claims, so they are marked as not verified. Use Custom and enter the formula printed on your grade card – your university's own rule always prevails."
+  ]
+ ],
+ "seo_title": "CGPA to Percentage Calculator – Official University Formulas",
+ "meta_description": "Free CGPA to percentage calculator with official formulas for CBSE, GTU, VTU, Anna, DU, RGPV, JNTUH and SPPU, plus percentage to CGPA and SGPA to CGPA.",
+ "focus_keyword": "cgpa to percentage calculator",
+ "secondary": [
+  "cgpa to percentage gtu",
+  "cgpa to percentage vtu",
+  "sgpa to cgpa calculator",
+  "percentage to cgpa calculator",
+  "cgpa to percentage formula",
+  "cgpa to percentage cbse"
+ ],
+ "alt": "CGPA to percentage calculator converting CGPA 8.2 with the official VTU formula and source link"
+}

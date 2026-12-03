@@ -1,0 +1,842 @@
+{
+ "bank-statement-to-excel": {
+  "primary": "bank statement to excel converter",
+  "secondary": [
+   "bank statement pdf to excel converter",
+   "convert bank statement to excel for free",
+   "bank statement to excel converter ai",
+   "bank statement in excel format",
+   "how to convert bank statement to excel"
+  ],
+  "seo_title": "Bank Statement to Excel Converter – Free PDF to XLSX/CSV",
+  "meta_description": "Bank statement to excel converter: convert a bank statement to Excel for free from a text-based PDF and download an XLSX or CSV of transactions. Try it now.",
+  "intro": "This bank statement to excel converter turns a text-based statement PDF into a clean list of transactions you can open in Excel, Google Sheets or your accounting software. It is a bank statement PDF to Excel converter for freelancers, small businesses and anyone who has to reconcile accounts or prepare data for a CA at tax time. To convert a bank statement to Excel for free, keep the private built-in parser, or switch to the optional AI parser when your bank's layout is unusual. Then download the result as .xlsx or .csv. Scanned or photographed statements are not supported, so download the PDF from net banking. Always check the rows before you import them, since bank layouts vary.",
+  "extra_faqs": [
+   [
+    "How do I convert a bank statement to Excel for free?",
+    "Download your statement as a PDF from net banking, upload it here, keep the built-in parser selected and choose Excel (.xlsx) as the output. Click Process and download the file. The built-in parser is free and processes the statement privately."
+   ],
+   [
+    "What is the AI parser option for?",
+    "Banks lay out their statements differently. If the built-in parser misses or merges rows for your bank, switch the Parser to AI, which handles more statement formats. Review the result either way, because any automatic extraction can make mistakes with unusual layouts."
+   ]
+  ],
+  "alt": "Bank statement to excel converter turning a PDF bank statement into an Excel sheet of transactions"
+ },
+ "aspect-ratio-calculator": {
+  "primary": "aspect ratio calculator",
+  "secondary": [
+   "aspect ratio calculator in pixels",
+   "aspect ratio calculator for video",
+   "image aspect ratio calculator online",
+   "screen ratio calculator online",
+   "aspect ratio calculator for images"
+  ],
+  "seo_title": "Aspect Ratio Calculator – Free Online Resize Tool (Pixels)",
+  "meta_description": "Free aspect ratio calculator in pixels: find the simplified ratio of any width and height and the matching size to resize images or video. Try it now.",
+  "intro": "This aspect ratio calculator finds the simplified ratio of any width and height and works out the missing side when you resize. Enter the original size, for example 1920 x 1080, and it shows 16:9; type a new width such as 1280 and you get the matching height of 720. It works as an aspect ratio calculator in pixels for photos, a screen ratio calculator for monitors and phones, and an aspect ratio calculator for video thumbnails, reels and YouTube uploads. Because a ratio has no unit, you can also enter centimetres or inches, as long as both values use the same unit. Designers, video editors and students get an exact answer without manual maths.",
+  "extra_faqs": [
+   [
+    "What aspect ratio should I use for Instagram and YouTube?",
+    "YouTube videos and thumbnails use 16:9, for example 1920 x 1080 or 1280 x 720. Instagram reels and stories use 9:16, such as 1080 x 1920, while portrait feed posts use 4:5 (1080 x 1350). Enter your current size here to see how far it is from these ratios."
+   ],
+   [
+    "Can I calculate an aspect ratio in cm or inches?",
+    "Yes. An aspect ratio compares width to height, so the unit cancels out. Enter both values in centimetres, millimetres or inches and the ratio is the same. Just make sure the original and the new size use the same unit, otherwise the result will be wrong."
+   ]
+  ],
+  "alt": "Aspect ratio calculator showing a 1920 x 1080 size simplified to 16:9 with a new matching height"
+ },
+ "discount-calculator": {
+  "primary": "discount calculator",
+  "secondary": [
+   "discount percentage calculator online",
+   "discount calculator in rupees",
+   "discount price calculator online",
+   "discount formula for selling price",
+   "discount calculator kaise kare"
+  ],
+  "seo_title": "Discount Calculator – Free Online Sale Price & Savings",
+  "meta_description": "Free discount calculator in rupees: enter the price and discount percentage to see the final sale price and how much you save on any offer. Calculate it now.",
+  "intro": "This discount calculator shows the final price and the amount you save as soon as you enter the original price and the discount percentage. It is handy during festive sales like Diwali or Big Billion Days: a Rs 2,499 kurta at 40% off costs Rs 1,499.40 and saves you Rs 999.60. Use it as a discount calculator in rupees or any other currency, a quick discount price calculator online for comparing offers, or a way for shop owners to set sale prices. Students can also check homework answers that use the discount formula for selling price: selling price equals marked price minus marked price times discount divided by 100.",
+  "extra_faqs": [
+   [
+    "How do I calculate a discount on my mobile (discount kaise nikale)?",
+    "Open this page in your phone's browser, type the original or marked price, enter the discount percentage, for example 25, and tap calculate. The tool shows the sale price and the saving instantly. Manually, multiply the price by the percentage and divide by 100 to get the discount."
+   ],
+   [
+    "How do I find the discount percentage if I know the sale price?",
+    "Subtract the sale price from the original price, divide the result by the original price and multiply by 100. For example, a Rs 1,000 item sold for Rs 750 has a discount of 250 divided by 1,000 times 100, which is 25%."
+   ]
+  ],
+  "alt": "Discount calculator showing original price, discount percentage, final sale price and savings in rupees"
+ },
+ "loan-emi-calculator": {
+  "primary": "emi calculator",
+  "secondary": [
+   "emi calculator for home loan",
+   "emi calculator for personal loan",
+   "emi calculator for car loan",
+   "emi calculator in months",
+   "emi calculator online free"
+  ],
+  "seo_title": "EMI Calculator – Free Online Loan EMI Calculator",
+  "meta_description": "Free EMI calculator for home loan, car or personal loans: see the monthly EMI, total interest and total payable in seconds. Enter your loan details now.",
+  "intro": "This EMI calculator shows your monthly instalment, the total interest and the total amount payable for any loan. Enter the loan amount, the annual interest rate and the tenure in months, and it applies the standard reducing-balance EMI formula used by Indian banks and NBFCs. Use it as an EMI calculator for a home loan, an EMI calculator for a personal loan, or to compare car loan offers before you visit the dealer. For example, a Rs 10 lakh loan at 9% for 60 months works out to an EMI of about Rs 20,758. Try different tenures to see how a longer term lowers the EMI but raises the total interest you pay.",
+  "extra_faqs": [
+   [
+    "How is EMI calculated (EMI kaise calculate ki jaati hai)?",
+    "EMI = P x r x (1 + r)^n / ((1 + r)^n - 1), where P is the loan amount, r is the monthly interest rate (annual rate divided by 12 and by 100) and n is the tenure in months. This calculator applies the formula for you."
+   ],
+   [
+    "How do I enter a tenure in years?",
+    "The tenure field takes months, so multiply the years by 12. A 20-year home loan is 240 months, a 5-year car loan is 60 months and a 3-year personal loan is 36 months. You can also enter odd tenures such as 18 or 42 months."
+   ]
+  ],
+  "alt": "EMI calculator showing monthly EMI, total interest and total payable for a home loan"
+ },
+ "sip-calculator": {
+  "primary": "sip calculator",
+  "secondary": [
+   "sip calculator for mutual fund",
+   "sip calculator monthly",
+   "sip calculator for 10 years",
+   "sip calculator in rupees",
+   "sip calculator kaise kare"
+  ],
+  "seo_title": "SIP Calculator – Free Online Mutual Fund Returns Estimate",
+  "meta_description": "Free SIP calculator for mutual fund investors: estimate the future value of a monthly SIP from your amount, return and years. Plan your goals in rupees now.",
+  "intro": "This SIP calculator estimates how much a monthly investment could grow to over time. Enter the amount you invest every month, the expected annual return and the number of years, and it shows the projected value of your SIP. Use it as a SIP calculator for mutual fund plans, index funds or any SIP calculator in rupees for regular monthly investing. For example, Rs 5,000 a month for 10 years at an assumed 12% return grows to roughly Rs 11.6 lakh. Use it to set goals for a child's education, a home down payment or retirement. The result is only a projection: actual mutual fund returns vary with the market and are never guaranteed.",
+  "extra_faqs": [
+   [
+    "How do I use a SIP calculator (SIP calculator kaise kare)?",
+    "Type your monthly SIP amount, for example 2000, enter an expected yearly return such as 10 or 12 percent, and add the number of years you plan to stay invested. Click Calculate to see the projected value. Change the years to compare 10, 15 or 20 year goals."
+   ],
+   [
+    "Does this SIP calculator include step-up or inflation?",
+    "No. It assumes the same monthly amount for the whole period and shows the nominal projected value. To estimate a step-up SIP, run it separately for each stage, and remember that inflation reduces what the final amount will buy in future."
+   ]
+  ],
+  "alt": "SIP calculator estimating the future value of a monthly mutual fund investment in rupees"
+ },
+ "json-formatter": {
+  "primary": "json formatter online",
+  "secondary": [
+   "json formatter and validator",
+   "json beautifier free online",
+   "json formatter in tree view",
+   "json formatter online free no login",
+   "json formatter beautify"
+  ],
+  "seo_title": "JSON Formatter Online – Free Validator & Tree Viewer",
+  "meta_description": "Free JSON formatter online and validator: beautify messy JSON, find errors with exact line numbers and explore a tree view. No login. Paste your JSON now.",
+  "intro": "This JSON formatter online turns minified or messy JSON into clean, indented code and tells you exactly where it is broken. Paste an API response or config file and it works as a JSON formatter and validator, pointing to syntax errors with line numbers so you can fix a missing comma or quote quickly. You can also explore the data as a JSON formatter in tree view, filter properties, and convert the result to CSV or YAML. It is a free JSON beautifier with no login, useful for backend developers testing REST APIs, students learning JavaScript and testers checking payloads. Copy the formatted JSON back into your project when you are done.",
+  "extra_faqs": [
+   [
+    "How do I use a JSON formatter?",
+    "Paste your JSON into the input box and click the button to format and validate it. Valid JSON is shown neatly indented and in a tree you can expand; invalid JSON shows an error with its line number. Fix the error, run it again and copy the result."
+   ],
+   [
+    "Can I convert JSON to CSV or YAML here?",
+    "Yes. After the JSON is validated you can convert it to CSV or YAML from the same tool. CSV works best for an array of similar objects, such as rows from an API, while YAML keeps nested structures and is handy for configuration files."
+   ]
+  ],
+  "alt": "JSON formatter online showing beautified JSON with a validation result and tree view"
+ },
+ "audio-convert": {
+  "primary": "audio converter online",
+  "secondary": [
+   "audio converter online m4a to mp3",
+   "audio converter online mp3 to wav",
+   "audio converter online ogg to mp3",
+   "audio converter to wav",
+   "audio converter free online"
+  ],
+  "seo_title": "Audio Converter Online – Free MP3, WAV, FLAC, M4A, OGG",
+  "meta_description": "Free audio converter online for M4A to MP3, MP3 to WAV and OGG, FLAC or AAC files, with no software to install. Upload your audio and convert it now.",
+  "intro": "This audio converter online changes an audio file into MP3, WAV, OGG, FLAC, AAC or M4A in a few clicks, with nothing to install. Use it as an audio converter online for M4A to MP3 when a phone recording will not play in an older player, as an audio converter online for MP3 to WAV when an editor or a music distributor asks for WAV. It also handles OGG to MP3 for voice notes and FLAC for lossless copies. Podcasters, students and musicians can upload one file, pick the output format and download the converted audio. Files are converted one at a time, and converting a compressed MP3 into WAV or FLAC cannot add back quality that was already lost.",
+  "extra_faqs": [
+   [
+    "How do I convert M4A to MP3 online?",
+    "Upload your M4A file in the Audio file field, choose MP3 in Convert to and click Convert. When processing finishes, download the MP3. The same steps work for WAV, OGG, FLAC and AAC files, and on a phone you can do it in the browser."
+   ],
+   [
+    "Which format should I choose, MP3 or WAV?",
+    "Choose MP3 for small files that play everywhere, such as sharing on WhatsApp or storing music. Choose WAV or FLAC when you need lossless audio for editing, mastering or uploading to a music distributor. WAV files are much larger than MP3."
+   ]
+  ],
+  "alt": "Audio converter online converting an M4A file to MP3 with format options WAV, OGG, FLAC and AAC"
+ },
+ "color-converter": {
+  "primary": "hex to rgb converter",
+  "secondary": [
+   "hex to rgb color converter online",
+   "rgb to hex converter free",
+   "convert rgb to hex",
+   "how to convert hex to rgb",
+   "hex to rgb conversion formula"
+  ],
+  "seo_title": "Hex to RGB Converter – Free HEX, RGB & HSL Color Tool",
+  "meta_description": "Free hex to rgb converter: turn any HEX colour code into RGB and HSL, or convert RGB to HEX, in one click. Paste a colour value and get every format now.",
+  "intro": "This hex to rgb converter turns a colour code like #3b82f6 into its RGB and HSL values instantly, and it works the other way too, so you can convert RGB to HEX by typing rgb(59,130,246). It is a quick hex to rgb color converter online for web developers writing CSS, designers matching brand colours from a style guide, and students learning how screen colours work. Paste one value, click Convert and copy the format you need into your stylesheet, Figma file or presentation. There is no sign-up and no limit on conversions, which makes it a handy free RGB to HEX converter to keep bookmarked.",
+  "extra_faqs": [
+   [
+    "What is the hex to RGB conversion formula?",
+    "A HEX code has three pairs of hexadecimal digits for red, green and blue. Convert each pair to a decimal number from 0 to 255. For #3b82f6, 3b is 59, 82 is 130 and f6 is 246, so the colour is rgb(59,130,246)."
+   ],
+   [
+    "Can I use a 3-digit HEX code like #fff?",
+    "Yes, short HEX codes are a CSS shorthand where each digit is doubled, so #fff means #ffffff, which is white, rgb(255,255,255). If a short code is not accepted, type the full six-digit version and convert it in the same way."
+   ]
+  ],
+  "alt": "Hex to RGB converter showing a HEX colour code converted to RGB and HSL values"
+ },
+ "html-encode": {
+  "primary": "html encode decode online",
+  "secondary": [
+   "html entities encode decode online",
+   "html entity encode decode",
+   "html string decode online",
+   "html escape decode",
+   "html encode vs decode"
+  ],
+  "seo_title": "HTML Encode Decode Online – Free HTML Entity Converter",
+  "meta_description": "Free HTML encode decode online tool: convert special characters to HTML entities and back. A quick HTML entity encode decode helper. Paste your text now.",
+  "intro": "This html encode decode online tool converts special characters such as <, >, & and quotes into HTML entities, and turns entities like &lt; or &amp; back into readable text. Use it as an HTML entity encode decode helper when you need to show code snippets in a blog post, put user text safely into a web page, or clean up an HTML string copied from a database, email template or RSS feed. It also works for HTML string decode online jobs. Choose Encode or Decode, click the button and copy the result. Web developers and bloggers use it daily. Encoding output is one part of preventing XSS, but it does not replace proper validation in your code.",
+  "extra_faqs": [
+   [
+    "What is the difference between HTML encode and decode?",
+    "Encoding replaces characters that have a special meaning in HTML, such as < and &, with entities like &lt; and &amp; so browsers show them as text. Decoding does the reverse and turns those entities back into the original characters."
+   ],
+   [
+    "Is HTML encoding the same as URL encoding?",
+    "No. HTML encoding uses entities like &amp; for text placed inside a web page, while URL encoding uses percent codes like %20 for characters inside a link or query string. Use this tool for page content and a URL encoder for web addresses."
+   ]
+  ],
+  "alt": "HTML encode decode online tool converting special characters to HTML entities and back"
+ },
+ "roman-numeral-converter": {
+  "primary": "roman numeral converter",
+  "secondary": [
+   "number to roman numeral converter online free",
+   "roman numeral converter to numbers",
+   "roman numerals convert to hindu arabic",
+   "roman numeral converter for dates",
+   "roman numeral calculator online"
+  ],
+  "seo_title": "Roman Numeral Converter – Free Numbers to Roman & Back",
+  "meta_description": "Free roman numeral converter: turn numbers 1 to 3999 into Roman numerals, or use it as a Roman numeral converter to numbers for XLII and more. Try it now.",
+  "intro": "This roman numeral converter changes any number from 1 to 3999 into Roman numerals and converts numerals like XLII back into ordinary numbers. Use it as a free number to Roman numeral converter for school homework, clock faces, book chapters, film sequels or event names, or as a Roman numeral converter to numbers when you need to read a date on a building or a copyright line. Students in India learn that Roman numerals convert to Hindu-Arabic numerals, and the result here matches the standard rules taught in class. Choose the direction, enter the value and copy the answer. It also helps when planning a date tattoo or a wedding invitation.",
+  "extra_faqs": [
+   [
+    "How do I write a date in Roman numerals?",
+    "Convert the day, month and year separately and join them with dots or dashes. For 15 August 1947, convert 15, 8 and 1947 to get XV.VIII.MCMXLVII. Double-check every part carefully before using it on a tattoo, ring or invitation."
+   ],
+   [
+    "How do I convert Roman numerals to Hindu-Arabic numerals?",
+    "Choose the Roman to number direction, type the numeral, such as MCMXCIX, and click convert to get 1999. Manually, add the symbol values from left to right, but subtract a smaller symbol that comes before a larger one, as in IX, which is 9."
+   ]
+  ],
+  "alt": "Roman numeral converter changing the number 1947 into MCMXLVII and Roman numerals back to numbers"
+ },
+ "time-converter": {
+  "primary": "time converter calculator",
+  "secondary": [
+   "time conversion online",
+   "time converter calculator hours",
+   "time calculator online milliseconds",
+   "time calculator online hours and minutes",
+   "time converter for time sheet"
+  ],
+  "seo_title": "Time Converter Calculator – Hours, Minutes, Seconds & More",
+  "meta_description": "Free time converter calculator: convert hours, minutes, seconds, milliseconds, days, weeks, months and years. Quick time conversion online. Try it now.",
+  "intro": "This time converter calculator changes a duration from one unit to another: milliseconds, seconds, minutes, hours, days, weeks, months of 30 days and years. Enter a value, choose the from and to units and read the result, decimals included. This time converter calculator for hours and quick time conversion online helps students solving physics or maths problems, developers turning milliseconds into seconds for timeouts, and anyone filling in a time sheet who needs to convert hours into minutes. For example, 7.5 hours is 450 minutes and 90,000 milliseconds is 1.5 minutes. Note that this tool converts lengths of time, not clock times between countries; use a time zone converter for IST to EST.",
+  "extra_faqs": [
+   [
+    "How do I convert hours to minutes and seconds?",
+    "Choose hour as the from unit and minute or second as the to unit, then enter the hours. One hour is 60 minutes or 3,600 seconds, so 2.25 hours becomes 135 minutes or 8,100 seconds. Decimal inputs are supported."
+   ],
+   [
+    "Can I convert decimal hours for a time sheet?",
+    "Yes. Enter the decimal hours, such as 7.75, and convert to minutes to get 465 minutes, which is 7 hours 45 minutes. This helps when payroll or attendance software records work time in decimal hours and you need minutes, or the other way round."
+   ]
+  ],
+  "alt": "Time converter calculator converting hours to minutes, seconds, days and other time units"
+ },
+ "video-convert": {
+  "primary": "video converter online",
+  "secondary": [
+   "video converter online mov to mp4",
+   "video converter free online mp4",
+   "video converter into mp4",
+   "video converter format",
+   "video converter kaise kare"
+  ],
+  "seo_title": "Video Converter Online – Free MP4, MOV, MKV & WebM",
+  "meta_description": "Free video converter online: convert MOV to MP4 or between MP4, MKV and WebM formats, with no software to install. Upload your clip and convert it now.",
+  "intro": "This video converter online changes a video file into MP4, WebM, MKV or MOV without installing any software. A common use is as a video converter online for MOV to MP4, so iPhone clips play on Windows PCs, Android phones and smart TVs, or as a video converter into MP4 for MKV movies that need wider support. Web developers can also create WebM files for websites. It is a free online MP4 video converter: upload one video, pick the output format and download the converted file once processing is complete. Content creators, teachers and students use it to fix format errors before uploading to YouTube, Google Classroom or a college portal. Large files take longer to convert.",
+  "extra_faqs": [
+   [
+    "How do I convert a video on my phone (video convert kaise kare)?",
+    "Open this page in your phone's browser, tap the Video file field and choose a clip from your gallery. Select the output format, such as MP4, tap Convert and download the result when it is ready. No app is required."
+   ],
+   [
+    "Which video format should I choose?",
+    "Choose MP4 for the widest compatibility on phones, PCs, TVs and social media. Use WebM for videos embedded on websites, MOV for Apple editing software, and MKV when you want a flexible container for movies with several audio or subtitle tracks."
+   ]
+  ],
+  "alt": "Video converter online converting a MOV video to MP4 with WebM and MKV format options"
+ },
+ "color-palette-generator": {
+  "primary": "color palette generator",
+  "secondary": [
+   "color palette generator from image",
+   "color palette generator for website",
+   "color palette generator free no sign up",
+   "color palette generator from hex",
+   "color palette generator from one color"
+  ],
+  "seo_title": "Color Palette Generator – Free, From Image or HEX Color",
+  "meta_description": "Free color palette generator: build harmonies from one HEX colour, extract a palette from an image and check WCAG contrast. No sign-up. Make your palette now.",
+  "intro": "This color palette generator builds ready-to-use colour schemes from a single base colour, a random start or a photo. Enter a HEX code and pick a harmony such as analogous, complementary, split complementary, triadic, tetradic, monochromatic or shades and tints from 50 to 900, so it works as a color palette generator from one color. Drop an image to use it as a color palette generator from image and pull out its six main colours. Designers and developers can check text and background pairs with the WCAG contrast checker, then copy CSS variables, a Tailwind config or download a PNG for a website, app or brand kit. It is free with no sign-up.",
+  "extra_faqs": [
+   [
+    "How do I extract a color palette from an image?",
+    "Drop or choose a photo in the extract palette area. The tool reads the image in your browser and shows its six main colours as swatches. Click any swatch to copy its HEX code, or use the colours as the base for a new harmony."
+   ],
+   [
+    "Can I export the palette for CSS or Tailwind?",
+    "Yes. Use Copy CSS variables to get a :root block with your colours, or Copy Tailwind config to get a colors object you can paste into tailwind.config.js. You can also download the palette as a PNG image to share with clients or your team."
+   ]
+  ],
+  "alt": "Color palette generator showing a harmony of HEX colour swatches with a WCAG contrast check"
+ },
+ "gif-maker": {
+  "primary": "gif maker online free",
+  "secondary": [
+   "gif maker from images",
+   "gif maker from video",
+   "gif maker online free no watermark",
+   "gif maker for whatsapp",
+   "how to make a gif for free"
+  ],
+  "seo_title": "GIF Maker Online Free – From Images or Video, No Watermark",
+  "meta_description": "GIF maker online free: a GIF maker from images or a video clip with custom speed, loop and size. No watermark and no upload. Make your animated GIF now.",
+  "intro": "This gif maker online free tool creates animated GIFs from photos or a short video clip right in your browser. As a gif maker from images, it lets you arrange frames, set one speed or a delay per frame and choose how different sizes fit. As a gif maker from video, you pick the start and end time and a frame rate of up to 15 fps. Set the width, loop count and number of colours, check the size estimate and preview before downloading. There is no watermark and nothing is uploaded, so it suits reaction GIFs for WhatsApp, product demos, Diwali greetings and short tutorials. Keep clips short for the smallest files.",
+  "extra_faqs": [
+   [
+    "How do I make a GIF for WhatsApp?",
+    "Create your GIF here from images or a short clip and download it. Keep it small by using a width around 480 px, fewer colours and a few seconds of video. Then share the file in WhatsApp; some phones show GIFs sent as files as a document or short video."
+   ],
+   [
+    "Will my GIF have a watermark?",
+    "No. The GIF is generated entirely in your browser and downloaded exactly as you made it, with no watermark or logo added. Your images and videos are never uploaded, so you can also use private photos or work recordings safely."
+   ]
+  ],
+  "alt": "GIF maker online free creating an animated GIF from images and a video clip with a frame preview"
+ },
+ "image-convert": {
+  "primary": "image converter online",
+  "secondary": [
+   "image converter to png",
+   "image converter online free",
+   "image converter to jpeg",
+   "image converter free no sign up",
+   "how to image convert to jpg"
+  ],
+  "seo_title": "Image Converter Online – Free JPG, PNG, WebP & GIF",
+  "meta_description": "Free image converter online: convert pictures to PNG, JPEG, WebP or GIF in seconds, with no software and no sign-up. Upload an image and convert it now.",
+  "intro": "This image converter online changes a picture from one format to another: JPG, PNG, WebP or GIF. It is useful when a website or exam form rejects your file type, when you need a transparent PNG for a design, or when you want smaller WebP images for a faster blog. Use it as an image converter to PNG, an image converter to JPEG for job portals and government forms, or to turn WebP downloads back into JPG so they open everywhere. Upload one image, choose the output format and download the converted file. It is a free image converter with no sign-up, built for students, bloggers, sellers and designers.",
+  "extra_faqs": [
+   [
+    "How do I convert an image to JPG?",
+    "Upload your PNG, WebP or GIF picture, select JPG in the Convert to list and click Convert. Download the new file when it is ready. JPG has no transparency, so any transparent areas of the original are filled with a solid background."
+   ],
+   [
+    "Does converting change the image size in KB?",
+    "It can. JPG and WebP are usually smaller than PNG for photos, while PNG is larger but keeps sharp edges and transparency. This tool changes the format only; if a form needs a specific size such as under 100 KB, compress or resize the image afterwards."
+   ]
+  ],
+  "alt": "Image converter online converting a picture between JPG, PNG, WebP and GIF formats"
+ },
+ "rotate-image": {
+  "primary": "rotate image online",
+  "secondary": [
+   "rotate image online any angle",
+   "rotate image by 90 degree",
+   "flip image for free",
+   "rotate image free online",
+   "photo rotate kaise kare"
+  ],
+  "seo_title": "Rotate Image Online – Free, Any Angle, Flip & Batch",
+  "meta_description": "Rotate image online free at any angle or by 90 degrees, flip images horizontally or vertically and batch download as ZIP. No upload needed. Try it now.",
+  "intro": "This rotate image online tool straightens and turns pictures with a live preview of every file. Rotate an image by 90 degrees left or right or 180 degrees, or rotate image online at any angle with the slider to fix a tilted horizon or a skewed document photo. You can also flip image for free, horizontally or vertically, for mirror selfies or video call backgrounds. Apply changes to all images at once or to one, choose whether angled images expand or crop to fit, then download one file or a ZIP. Phone rotation stored in EXIF is applied automatically, and your photos never leave your browser.",
+  "extra_faqs": [
+   [
+    "How do I rotate a photo on my phone (photo rotate kaise kare)?",
+    "Open this page in your mobile browser, tap to choose the photo from your gallery and use the rotate left, rotate right or 180 degree buttons, or the slider for any angle. Then tap Download to save the rotated photo to your phone."
+   ],
+   [
+    "How do I rotate several images at once?",
+    "Add all your images, then set the buttons to apply to all images instead of only the selected one. Every rotate or flip is then applied to each file, and you can download them together with Download all as a ZIP file."
+   ]
+  ],
+  "alt": "Rotate image online tool turning a photo 90 degrees with flip and any-angle controls"
+ },
+ "audio-volume": {
+  "primary": "change audio volume online",
+  "secondary": [
+   "adjust audio volume online free",
+   "decrease audio volume online",
+   "how to increase audio volume online",
+   "edit audio volume online",
+   "change sound volume online"
+  ],
+  "seo_title": "Change Audio Volume Online – Free, Make Louder or Quieter",
+  "meta_description": "Change audio volume online for free: make a file louder by 50% or 100%, or decrease audio volume online by half, then download it. Upload your audio now.",
+  "intro": "This change audio volume online tool makes an audio file louder or quieter without editing software. Choose Half to reduce the volume by 50%, Louder to boost it by 50%, or Double to raise it by 100%, then download the adjusted file. It is a simple way to adjust audio volume online free when a voice recording, lecture, WhatsApp voice note or background track is too soft or too loud for your video. You can also decrease audio volume online for loud music. Podcasters, teachers and reel creators can match levels between clips quickly. Boosting very quiet audio also raises background noise, and doubling an already loud track can cause clipping, so use the level that sounds best.",
+  "extra_faqs": [
+   [
+    "How do I increase audio volume online?",
+    "Upload your audio file, choose Louder (+50%) or Double (+100%) in the Volume list and click Convert. Download the new file and play it to check. If it is still too quiet, run the result through the tool again, but listen for distortion."
+   ],
+   [
+    "Can I decrease audio volume online?",
+    "Yes. Choose Half (-50%) to make the audio quieter, for example when background music drowns out a voice-over. Processing takes a few seconds, and you can run it again on the result if you need it even softer."
+   ]
+  ],
+  "alt": "Change audio volume online tool with options to make an audio file louder or quieter"
+ },
+ "video-mute": {
+  "primary": "remove audio from video online",
+  "secondary": [
+   "remove audio from video free",
+   "remove audio from video for instagram reel",
+   "remove audio from video online free without watermark",
+   "how to remove audio from video android",
+   "remove audio from video clip"
+  ],
+  "seo_title": "Remove Audio from Video Online – Free Mute, No Watermark",
+  "meta_description": "Remove audio from video online for free: mute the whole soundtrack of an MP4 or MOV clip with no watermark and no app. Upload your video and mute it now.",
+  "intro": "This remove audio from video online tool deletes the entire soundtrack from a clip so you get a silent video, with no watermark and no app to install. Upload an MP4, MOV or AVI file and download the muted version a few seconds later. It is a quick way to remove audio from video for free before adding new music to an Instagram reel or YouTube Short, to cut out traffic noise or private conversations, or to prepare clips for a presentation. If you wonder how to remove audio from video on Android or iPhone, it works in the browser. Note that it removes all sound, including voices; it cannot keep the voice and remove only the background music.",
+  "extra_faqs": [
+   [
+    "How do I remove audio from a video on Android?",
+    "Open this page in Chrome on your Android phone, tap the Video file field and pick the clip from your gallery. Tap Process and download the silent video. It works the same way on an iPhone in Safari, with no app needed."
+   ],
+   [
+    "Can I remove only the background music and keep the voice?",
+    "No. This tool removes the whole audio track, so voices and music are both gone. To keep speech, you would need a vocal separation tool. After muting, you can add new music or a voice-over in your editing app."
+   ]
+  ],
+  "alt": "Remove audio from video online tool muting the soundtrack of an MP4 clip"
+ },
+ "add-page-numbers": {
+  "primary": "add page numbers to pdf online",
+  "secondary": [
+   "add page numbers to pdf free",
+   "add page numbers to pdf from specific page",
+   "add numbers to pdf online",
+   "put page number in pdf online",
+   "how to add page numbers to pdf"
+  ],
+  "seo_title": "Add Page Numbers to PDF Online – Free, Live Preview",
+  "meta_description": "Add page numbers to PDF online free: start from a specific page, skip the cover, use Page 1 of N formats and see a live preview. No upload. Try it now.",
+  "intro": "This add page numbers to pdf online tool numbers your document with a live preview before you save. Pick one of six positions at the top or bottom or drag the number anywhere, then choose a format such as 1, Page 1, Page 1 of N or 1 / N. You can add page numbers to PDF from a specific page by skipping the cover or numbering only a range, and set the start number, font, size, colour and margin. Mirroring puts numbers on the outer edge for printed books. It is a way to add page numbers to PDF free. It suits project reports, theses, tender documents and court files, is free, and your PDF is never uploaded.",
+  "extra_faqs": [
+   [
+    "How do I start page numbers from a specific page?",
+    "Under Number which pages, choose Skip first page or enter a page range such as 3-20. Then set Start at to the number the first numbered page should show. For example, skip the cover and title page and start at 1 on your first chapter."
+   ],
+   [
+    "Can I add page numbers to a PDF on my phone?",
+    "Yes. Open this page in your mobile browser, choose the PDF from your files, pick the position and format and tap Download numbered PDF. Everything runs on your device, so no app or upload is needed, though very large files work better on a computer."
+   ]
+  ],
+  "alt": "Add page numbers to PDF online with a live preview of Page 1 of N numbering at the bottom of a page"
+ },
+ "edit-pdf": {
+  "primary": "edit pdf online free",
+  "secondary": [
+   "edit pdf free no sign up",
+   "edit pdf free without login",
+   "how to edit pdf file in mobile",
+   "pdf edit kaise kare",
+   "edit pdf for free and download for free"
+  ],
+  "seo_title": "Edit PDF Online Free – Add Text, Images & Shapes",
+  "meta_description": "Edit PDF online free with no sign up: add text, images, highlights, shapes and drawings to any page, then download. Works in your browser. Start editing now.",
+  "intro": "This edit pdf online free tool lets you add new content to any PDF page directly in your browser. Place text boxes with your own font size and colour, draw rectangles and lines, add see-through highlights, sketch with a mouse or finger, and insert a logo, photo or signature image. Move, resize, delete or undo any item. It also answers how to edit a PDF file on mobile, because it works with touch. You can edit PDF free with no sign up or login and download the result straight away, ideal for forms, rent agreements or assignments. Existing text cannot be rewritten, but you can cover it with a white box and type over it.",
+  "extra_faqs": [
+   [
+    "How do I edit a PDF file on mobile (PDF edit kaise kare)?",
+    "Open this page in your phone's browser, tap to choose the PDF, then pick a tool such as Text or Draw and tap on the page to add content. Use your finger to draw or place items, then tap Save edited PDF to download it."
+   ],
+   [
+    "How do I replace a word in my PDF?",
+    "Existing text cannot be edited directly. Choose the Rectangle tool, set a white fill and draw it over the old word, then add a Text box with the new wording on top. The result looks like a replacement when the document is viewed or printed."
+   ]
+  ],
+  "alt": "Edit PDF online free tool adding text, highlights and an image to a PDF page in the browser"
+ },
+ "json-to-pdf": {
+  "primary": "json to pdf converter",
+  "secondary": [
+   "json to pdf online free",
+   "how to convert json to pdf",
+   "json to pdf formatter",
+   "how to save json as pdf",
+   "json to pdf income tax"
+  ],
+  "seo_title": "JSON to PDF Converter – Free Online, Formatted Output",
+  "meta_description": "Free JSON to PDF converter: paste JSON and get a neatly formatted PDF to share, print or archive. Convert JSON to PDF online free, no software needed.",
+  "intro": "This json to pdf converter turns pasted JSON into a neatly indented, readable PDF document. It is useful when you need to share an API response with a client, attach sample data to a report, archive configuration files or print data for a review meeting. Minified JSON is expanded so each key and value is easy to follow, making it a simple JSON to PDF formatter. Paste your JSON, click convert and download the file; this JSON to PDF online free tool needs no software. Developers, testers and students can use it to save JSON as a PDF in seconds. Avoid pasting passwords, API keys or personal data you do not want to share.",
+  "extra_faqs": [
+   [
+    "Can I convert my income tax JSON (AIS or ITR) to PDF?",
+    "You can paste the JSON and get a readable PDF of its keys and values, which helps when checking the data. It is not the official AIS or ITR format, so download the official PDF from the income tax portal for filing or records."
+   ],
+   [
+    "How do I save a JSON file as a PDF?",
+    "Open the .json file in a text editor or browser, select all the content and copy it. Paste it into the JSON box here, click convert and download the PDF. If the JSON contains a syntax error, fix it first so it can be formatted correctly."
+   ]
+  ],
+  "alt": "JSON to PDF converter rendering formatted JSON data into a readable PDF document"
+ },
+ "pdf-compress": {
+  "primary": "compress pdf online",
+  "secondary": [
+   "compress pdf free no sign up",
+   "compress pdf for email",
+   "how to compress pdf file size",
+   "compress pdf for web upload",
+   "compress pdf kaise kare"
+  ],
+  "seo_title": "Compress PDF Online – Free, Choose Compression Level",
+  "meta_description": "Compress PDF online for free: compress PDF for email and web upload with maximum, recommended or light levels. No sign-up. Shrink your PDF file size now.",
+  "intro": "This compress pdf online tool reduces the file size of a PDF so it fits email limits and upload portals. Choose a compression level: Maximum (72 dpi) for the smallest file, Recommended (150 dpi) for a good balance, Light (300 dpi) for print quality, or Minimal for prepress. It helps when you need to compress a PDF for email, for web upload on exam, job or government portals, or for sharing on WhatsApp. Students, job seekers and office staff can upload a PDF of up to 50 MB and download the smaller file. You can compress PDF free with no sign up. Results depend on the content; image-heavy scans shrink most.",
+  "extra_faqs": [
+   [
+    "How do I compress a PDF on my phone (PDF compress kaise kare)?",
+    "Open this page in your mobile browser, tap the PDF file field and choose your document. Select Recommended or Maximum compression, tap Process and download the smaller PDF. No app is needed, and it works on Android and iPhone."
+   ],
+   [
+    "How can I get my PDF under 200 KB or 1 MB?",
+    "Start with Recommended compression and check the size. If it is still too big, run it again with Maximum (72 dpi). Text-only PDFs are often already small, while scanned pages shrink a lot. The tool uses levels, not an exact target size."
+   ]
+  ],
+  "alt": "Compress PDF online tool with compression levels to reduce PDF file size for email and upload"
+ },
+ "pdf-extract-links": {
+  "primary": "extract links from pdf",
+  "secondary": [
+   "extract url from pdf online",
+   "extract all links from pdf",
+   "get links from pdf",
+   "how to extract links from pdf",
+   "extract links from pdf online free"
+  ],
+  "seo_title": "Extract Links from PDF – Free Online URL Extractor",
+  "meta_description": "Extract links from PDF online free: find every URL in a text-based PDF and copy the full list in seconds. Ideal for research and audits. Upload your PDF now.",
+  "intro": "This extract links from pdf tool scans a text-based PDF and lists every web address it finds, so you can copy all the links in one go. Use it to extract URL from PDF online when you are checking references in a research paper, collecting resources from an ebook or course notes, auditing a report before publishing, or testing a brochure for broken links. It is a quick way to extract all links from a PDF without scrolling page by page or clicking each one. Upload the file, run the scan and copy the list. Scanned image PDFs have no readable text, so run OCR on them first.",
+  "extra_faqs": [
+   [
+    "How do I get all links from a PDF?",
+    "Upload the PDF, click the button to scan the document and the tool shows every URL found in its text. Copy the whole list into a spreadsheet or document to check or reuse the links. It works best with PDFs created from Word, Google Docs or websites."
+   ],
+   [
+    "Will it find links hidden behind words?",
+    "The tool reads URLs that appear in the document text, such as https://example.com printed on the page. A clickable word like Click here, whose web address is stored only as a hidden link, may not be listed if the address itself is not written in the text."
+   ]
+  ],
+  "alt": "Extract links from PDF tool listing every URL found in a text-based PDF document"
+ },
+ "pdf-protect": {
+  "primary": "protect pdf with password online",
+  "secondary": [
+   "lock pdf with password online free",
+   "protect pdf file with password free",
+   "how to protect pdf with password in mobile",
+   "how to protect pdf with password without adobe",
+   "how do i protect a pdf with a password"
+  ],
+  "seo_title": "Protect PDF with Password Online – Free PDF Lock",
+  "meta_description": "Protect PDF with password online: lock a PDF with a password online free so only people who know it can open the file. No Adobe needed. Secure yours now.",
+  "intro": "This protect pdf with password online tool encrypts your PDF so it cannot be opened without the password you set. It is a free way to lock PDF with password online before you email salary slips, bank statements, Aadhaar or PAN copies, medical reports or business proposals. To protect a PDF file with password free, you do not need Adobe Acrobat or any software: upload the PDF, type a strong password and download the protected file. This also answers how to protect a PDF with a password without Adobe on a laptop or phone. Share the password separately, for example by phone or SMS, and store it safely, because a forgotten password cannot be recovered.",
+  "extra_faqs": [
+   [
+    "How do I protect a PDF with a password on mobile?",
+    "Open this page in your phone's browser, tap the PDF file field and choose the document. Enter a password, tap Process and download the locked PDF. When anyone opens it, including you, the PDF reader asks for that password."
+   ],
+   [
+    "What makes a good PDF password?",
+    "Use at least 10 characters with a mix of upper and lower case letters, numbers and a symbol, and avoid names, birth dates or mobile numbers. Never send the password in the same email as the PDF; share it through a different channel."
+   ]
+  ],
+  "alt": "Protect PDF with password online tool encrypting a PDF file with a lock"
+ },
+ "pdf-to-csv": {
+  "primary": "pdf to csv converter online",
+  "secondary": [
+   "convert pdf to csv online for free",
+   "pdf to csv converter free no sign up",
+   "how to convert pdf to csv",
+   "pdf to excel csv converter free",
+   "how to convert pdf to csv in excel"
+  ],
+  "seo_title": "PDF to CSV Converter Online – Free Table Extraction",
+  "meta_description": "Free PDF to CSV converter online: convert PDF to CSV online for free from text-based PDFs and open the rows in Excel or Google Sheets. Convert your PDF now.",
+  "intro": "This pdf to csv converter online pulls text rows out of a text-based PDF and saves them as a CSV file, splitting columns wherever there is a wide gap. It is handy for price lists, mark sheets and other tables you want to sort or analyse. Convert a PDF to CSV online for free with no sign-up, then open the file in Excel, Google Sheets or LibreOffice. It works as a PDF to CSV converter free with no sign up. Upload the PDF, run the converter and download the result. Scanned PDFs are not supported, and complex layouts may need a quick cleanup of columns. For bank statements, the dedicated bank statement to Excel converter gives better results.",
+  "extra_faqs": [
+   [
+    "How do I open a CSV from a PDF in Excel?",
+    "Download the CSV from this tool, then open Excel and use File, Open, or Data, From Text/CSV, and select the file. Choose comma as the delimiter if asked. Your rows appear in columns, and you can save the sheet as .xlsx."
+   ],
+   [
+    "What is the difference between CSV and Excel?",
+    "CSV is a plain text file with values separated by commas, which almost every program can read. An Excel .xlsx file can also store formatting, formulas and several sheets. Open the CSV in Excel and save it as .xlsx if you need those extras."
+   ]
+  ],
+  "alt": "PDF to CSV converter online extracting table rows from a PDF into a CSV spreadsheet"
+ },
+ "pdf-to-text": {
+  "primary": "pdf to text converter",
+  "secondary": [
+   "pdf to txt online free",
+   "pdf to text for chatgpt",
+   "pdf se text kaise nikale",
+   "pdf to text free no sign up",
+   "pdf to text file"
+  ],
+  "seo_title": "PDF to Text Converter – Free Online PDF to TXT",
+  "meta_description": "Free PDF to text converter: extract text and download a PDF to text file (.txt) or copy it for notes or ChatGPT. No sign-up, no external service. Try it now.",
+  "intro": "This pdf to text converter extracts the readable text from a PDF and gives it to you as a plain .txt file you can download or copy. Use it as a free PDF to TXT online tool when you need to quote from a report, reuse notes from a college PDF, edit content in Word, or prepare PDF to text for ChatGPT and other AI tools that work better with plain text. There is no sign-up and no external service. Upload a text-based PDF, click extract and download the PDF to text file. Formatting such as fonts, tables and images is not kept, and scanned PDFs need OCR first.",
+  "extra_faqs": [
+   [
+    "How do I extract text from a PDF (PDF se text kaise nikale)?",
+    "Upload the PDF, click the button to extract the text and either copy it or download the .txt file. On a phone this works in the browser too. If the result is empty, your PDF is probably a scanned image and needs an OCR tool."
+   ],
+   [
+    "Why use plain text for ChatGPT or other AI tools?",
+    "Plain text removes layout, images and hidden formatting, so AI chat tools read the content more reliably and you can paste only the parts you need. Check long documents against the tool's input limit and split them into sections if necessary."
+   ]
+  ],
+  "alt": "PDF to text converter extracting plain text from a PDF into a downloadable TXT file"
+ },
+ "scan-to-pdf": {
+  "primary": "scan to pdf online free",
+  "secondary": [
+   "scan document to pdf online",
+   "how to scan to pdf on phone",
+   "scan image to pdf online free",
+   "scan karke pdf kaise banate hain",
+   "scan to pdf for android"
+  ],
+  "seo_title": "Scan to PDF Online Free – Phone Camera Document Scanner",
+  "meta_description": "Scan to PDF online free: scan document to PDF online with your phone camera, then crop, rotate and clean pages in document mode. No app, no upload needed.",
+  "intro": "This scan to pdf online free tool turns your phone or tablet into a document scanner, with no app to install. Take a photo of each page, or scan image to PDF online free from existing pictures, then reorder, rotate, crop or remove pages. Document mode makes scans grayscale, whitens the paper and darkens the text so they look clean. Choose A4, Letter or the original photo size, set margins and quality, and download one PDF. It is an easy way to scan document to PDF online for college assignments, KYC papers, rent agreements, bills and certificates that portals ask you to upload. Everything runs in your browser, so pages are never uploaded.",
+  "extra_faqs": [
+   [
+    "How do I scan a document to PDF on my phone (scan karke PDF kaise banate hain)?",
+    "Open this page in your phone's browser and tap Take photo to open the rear camera. Photograph each page, then crop or rotate if needed. Keep Document mode on and tap Create PDF to download one PDF with all pages."
+   ],
+   [
+    "Can I turn existing photos into a scanned PDF?",
+    "Yes. Instead of using the camera, drop or choose images already on your phone or computer. Each image becomes a page, and Document mode can clean up shadows and colour casts so old photos of documents look like proper scans."
+   ]
+  ],
+  "alt": "Scan to PDF online free tool turning phone camera photos of documents into a clean PDF"
+ },
+ "xml-to-pdf": {
+  "primary": "xml to pdf converter",
+  "secondary": [
+   "xml to pdf online free",
+   "how to convert xml to pdf free",
+   "xml text to pdf online",
+   "xml to pdf viewer",
+   "how to export xml to pdf"
+  ],
+  "seo_title": "XML to PDF Converter – Free Online, Readable Output",
+  "meta_description": "Free XML to PDF converter: paste XML and turn it into a neatly formatted PDF to share, print or archive. Convert XML to PDF online free with no software.",
+  "intro": "This xml to pdf converter renders pasted XML as neatly formatted, readable text in a PDF document. It helps when you need to share a sitemap, RSS feed, API payload, config file or data export with someone who does not use a code editor, or when you want a printable copy for review or records. Use it as an XML to PDF online free tool or simple XML to PDF viewer: paste the XML text, click the button and download the PDF in seconds. Developers, testers, accountants and students use it to archive XML content. The PDF shows the XML structure itself; it does not apply an XSLT stylesheet or turn e-invoice XML into a styled invoice layout.",
+  "extra_faqs": [
+   [
+    "How do I convert an XML file to PDF for free?",
+    "Open the .xml file in Notepad, a browser or any text editor and copy all its content. Paste it into the XML box here, click the button to render the PDF and download it. The PDF keeps the tags and values in a readable layout."
+   ],
+   [
+    "Can I use it as an XML viewer?",
+    "Yes, in a simple way. Converting the XML to PDF gives you a clean, printable view of the tags and values that anyone can open on a phone or computer. For browsing or validating large XML files interactively, a code editor is a better choice."
+   ]
+  ],
+  "alt": "XML to PDF converter rendering formatted XML code into a readable PDF document"
+ },
+ "meta-tag-generator": {
+  "primary": "meta tag generator",
+  "secondary": [
+   "meta tag generator for website",
+   "meta tag generator for blogger",
+   "meta tag generator free",
+   "meta tag generator html",
+   "meta tag generator online"
+  ],
+  "seo_title": "Meta Tag Generator – Free SEO & Open Graph Tags Online",
+  "meta_description": "Free meta tag generator for website owners and bloggers: create SEO title, description, keywords and Open Graph meta tags in HTML. Generate your tags now.",
+  "intro": "This meta tag generator creates the HTML meta tags a page needs for search engines and social sharing. Enter the page title, meta description, keywords, author, page URL and image URL, and it builds the title, description and Open Graph tags that control how your link looks on Facebook, LinkedIn and WhatsApp. Use it as a meta tag generator for a website, a landing page or a meta tag generator for Blogger, where you paste the code into the theme head section. Bloggers, small business owners and students learning SEO get clean HTML without typing it by hand. Keep titles under 60 characters and descriptions near 155.",
+  "extra_faqs": [
+   [
+    "How do I add meta tags in Blogger?",
+    "Generate your tags here and copy the code. In Blogger, go to Theme, click the arrow next to Customise and choose Edit HTML. Paste the tags just below the opening head tag and save. Blogger also has a search description setting for each post."
+   ],
+   [
+    "Do meta tags help my website rank on Google?",
+    "The title tag is an important ranking signal and the meta description can raise clicks from search results, but Google ignores the keywords tag. Open Graph tags do not affect rankings; they control the title, text and image shown when your page is shared."
+   ]
+  ],
+  "alt": "Meta tag generator creating SEO and Open Graph meta tags in HTML for a website"
+ },
+ "find-replace": {
+  "primary": "find and replace text online",
+  "secondary": [
+   "find and replace text online free",
+   "find and replace in text online",
+   "find replace word online",
+   "find and replace online text editor",
+   "find and replace in text file online"
+  ],
+  "seo_title": "Find and Replace Text Online – Free Bulk Word Replacer",
+  "meta_description": "Find and replace text online free: change every occurrence of a word or phrase in your text at once, or delete it. No sign-up needed. Paste your text now.",
+  "intro": "This find and replace text online tool changes every occurrence of a word or phrase in your text in one click. Paste the text, type what to find and what to replace it with, and copy the updated result. Leave the replace box empty to delete the word everywhere. It is a find and replace text online free option when you need to update a company name in a contract, change a date across a template, fix a repeated spelling mistake, or clean data copied from a text file. It also works for find and replace in text file online jobs. It matches exact text, so add spaces to avoid changing parts of longer words.",
+  "extra_faqs": [
+   [
+    "How do I find and replace a word in a text file online?",
+    "Open the .txt file, copy all its content and paste it into the Text box. Enter the word in Find and the new word in Replace with, then click Get result. Copy the updated text back into your file and save it."
+   ],
+   [
+    "Is find and replace case sensitive?",
+    "The tool searches for the exact text you type, so check the capital letters in the Find box carefully. If a word appears with different capitalisation, such as India and INDIA, run the tool once for each version to replace all of them."
+   ]
+  ],
+  "alt": "Find and replace text online tool replacing every occurrence of a word in pasted text"
+ },
+ "remove-line-breaks": {
+  "primary": "remove line breaks online",
+  "secondary": [
+   "remove line breaks from text",
+   "remove all line breaks online",
+   "remove paragraph breaks online",
+   "remove line breaks online free",
+   "how to remove line breaks"
+  ],
+  "seo_title": "Remove Line Breaks Online – Free, Keep Paragraphs Option",
+  "meta_description": "Remove line breaks online free: join broken lines from PDFs and emails into clean text, with an option to keep paragraphs. Paste your text and fix it now.",
+  "intro": "This remove line breaks online tool joins broken lines into clean, flowing text. Text copied from a PDF, email, subtitle file or website often breaks in the middle of sentences, which looks messy in Word, WhatsApp or a form. Paste it here to remove line breaks from text in one click, or turn on Keep paragraph breaks so separate paragraphs stay apart while broken lines inside them are joined. You can remove all line breaks online for single-line data or keep the structure for articles. Students copying notes, writers, bloggers and data-entry staff save time with this free tool, then copy or download the cleaned text.",
+  "extra_faqs": [
+   [
+    "How do I remove line breaks from text copied from a PDF?",
+    "Paste the copied PDF text into the Text box, turn on Keep paragraph breaks so paragraphs stay separate, and click Get result. Lines within each paragraph are joined with spaces. Copy the cleaned text into Word, Google Docs or an email."
+   ],
+   [
+    "Can I remove line breaks but keep the paragraphs?",
+    "Yes. Turn on Keep paragraph breaks. Blank lines between paragraphs are kept, while single line breaks inside a paragraph are replaced with spaces. Turn the option off if you want everything joined into one continuous line."
+   ]
+  ],
+  "alt": "Remove line breaks online tool joining broken lines of pasted text into clean paragraphs"
+ },
+ "text-summarizer": {
+  "primary": "text summarizer online",
+  "secondary": [
+   "text summarizer free no ai",
+   "text summarizer from pdf",
+   "long text summarizer free",
+   "text summarizer for notes",
+   "how to summarize text"
+  ],
+  "seo_title": "Text Summarizer Online – Free, Private, From PDF or Text",
+  "meta_description": "Text summarizer online, free: a long text summarizer free to use for articles or a PDF, with key takeaways and keywords. Private, no AI service. Try it now.",
+  "intro": "This text summarizer online shortens long articles, essays, reports and notes into a clear summary in seconds. Paste your text or upload a PDF or .txt file, choose a summary length from a quick 10% gist to a detailed 50% or more, and pick paragraph or bullet points. You also get key takeaways and the top keywords. It is a long text summarizer, free with no sign-up, and it works as a text summarizer from PDF for up to 100 pages. It picks the most important sentences from your text using a ranking method in your browser rather than an AI service, so your text stays private. Students preparing notes find it especially useful.",
+  "extra_faqs": [
+   [
+    "Does this summarizer use AI?",
+    "No. It uses an extractive method that scores sentences by word frequency and how they relate to each other, then keeps the best ones in their original order. It runs in your browser without sending text to an AI service, so the summary uses your own sentences."
+   ],
+   [
+    "Can I summarize a PDF?",
+    "Yes. Upload a PDF or .txt file instead of pasting text. PDFs are read in your browser, up to 100 pages. Text-based PDFs work best; scanned pages contain no readable text, so convert them with an OCR tool first and paste the result."
+   ]
+  ],
+  "alt": "Text summarizer online creating a short summary, key takeaways and keywords from a long article"
+ },
+ "credit-card-validator": {
+  "primary": "credit card validator",
+  "secondary": [
+   "credit card checker online free",
+   "validator credit card number",
+   "how does credit card validation work",
+   "credit card validation formula",
+   "what is a credit card validator"
+  ],
+  "seo_title": "Credit Card Validator – Free Luhn Number Checker Online",
+  "meta_description": "Free credit card validator: check a card number with the Luhn credit card validation formula and see its brand, such as Visa or Mastercard. Nothing is stored.",
+  "intro": "This credit card validator checks whether a card number has a valid structure using the Luhn checksum, the standard credit card validation formula, and shows which brand it appears to be, such as Visa, Mastercard, or American Express. It is a credit card checker online free for developers testing payment forms, students learning the Luhn algorithm, and shop staff spotting a typo before a manual entry. If you wonder how credit card validation works, enter the number and see it instantly; nothing is stored. A pass only means the digits are correctly formed. It does not confirm that the card is real, active or has a balance, and it never checks the expiry date or CVV.",
+  "extra_faqs": [
+   [
+    "How does credit card validation work?",
+    "The Luhn formula doubles every second digit from the right, subtracts 9 from any result above 9, and adds all the digits together. If the total ends in 0, the number passes. The first digits, called the IIN or BIN, identify the card brand."
+   ],
+   [
+    "Can I use it with test card numbers?",
+    "Yes. Developers often check payment form validation with public test numbers such as 4111 1111 1111 1111, which passes the Luhn check and shows as Visa. Use test numbers rather than real cards when building or debugging checkout pages."
+   ]
+  ],
+  "alt": "Credit card validator checking a card number with the Luhn algorithm and showing the card brand"
+ },
+ "prime-number-checker": {
+  "primary": "prime number checker online",
+  "secondary": [
+   "check prime number",
+   "prime number test online",
+   "prime number kaise check kare",
+   "how to identify prime numbers",
+   "prime number calculator online"
+  ],
+  "seo_title": "Prime Number Checker Online – Free, With Factors",
+  "meta_description": "Free prime number checker online: check a prime number instantly, see whether it is prime or composite, list its factors and find the next prime. Try it now.",
+  "intro": "This prime number checker online tells you instantly whether a whole number is prime or composite. Enter a number to check it, and the tool also lists its factors and shows the next prime number, which makes it more useful than a simple yes or no. Students in classes 6 to 10 can check prime numbers for homework, teachers can prepare worksheets, and programmers can use it as a prime number test online to verify the output of their own code. For example, 91 looks prime but is 7 x 13, while 97 is prime. It is a free prime number calculator online for quick, accurate answers on any device.",
+  "extra_faqs": [
+   [
+    "How do I check if a number is prime (prime number kaise check kare)?",
+    "Divide the number by every prime up to its square root: 2, 3, 5, 7 and so on. If none divides it exactly, the number is prime. For 97, the square root is under 10, and 2, 3, 5 and 7 do not divide it, so 97 is prime."
+   ],
+   [
+    "How do I identify prime numbers quickly?",
+    "Every prime above 2 is odd, and every prime above 5 ends in 1, 3, 7 or 9. Use divisibility rules to rule out 3 (digit sum) and 5 (last digit). The numbers that are left still need testing, or you can enter them here."
+   ]
+  ],
+  "alt": "Prime number checker online showing whether a number is prime, its factors and the next prime"
+ },
+ "text-to-binary": {
+  "primary": "text to binary converter",
+  "secondary": [
+   "binary to text free",
+   "text to binary translator online",
+   "text to binary code",
+   "how to convert text to binary",
+   "text to binary ascii"
+  ],
+  "seo_title": "Text to Binary Converter – Free Online Translator",
+  "meta_description": "Free text to binary converter: turn text into binary code, or decode it with this binary to text free option. Great for learning ASCII codes. Convert now.",
+  "intro": "This text to binary converter turns letters, numbers and symbols into binary code, the 0s and 1s computers use, and also translates binary back into readable text. Choose a direction, paste your input and copy the result. It works as a free binary to text tool for decoding puzzles and secret messages, and as a text to binary translator online for computer science classes, coding practice and quiz rounds. Each character is shown as 8-bit binary based on its character code, so the letter A becomes 01000001, which helps when learning text to binary ASCII tables. Students, teachers and puzzle fans can use it without installing anything.",
+  "extra_faqs": [
+   [
+    "How do I convert text to binary by hand?",
+    "Look up each character's ASCII code, then write that number in base 2 using 8 digits. For example, H is 72, which is 01001000, and i is 105, which is 01101001. So Hi in binary is 01001000 01101001."
+   ],
+   [
+    "How do I convert binary back to text?",
+    "Choose the binary to text direction and paste the binary code, keeping a space between each group of 8 digits. Click convert and the tool shows the readable text. If the output looks wrong, check for missing digits or extra characters."
+   ]
+  ],
+  "alt": "Text to binary converter translating text into 8-bit binary code and binary back to text"
+ }
+}
