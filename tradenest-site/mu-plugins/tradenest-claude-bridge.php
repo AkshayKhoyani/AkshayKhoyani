@@ -4,7 +4,7 @@
  * Description: Keeps on-site trust claims accurate (FSSAI + IEC only), cleans robots.txt, and exposes
  *              product display fields (name/SKU, tagline) to the REST API for admin editing.
  *              Delete this file to revert every change it makes.
- * Version: 1.8.1
+ * Version: 1.8.2
  *
  * @package Tradenest
  */
@@ -1204,3 +1204,22 @@ TNJS
 	},
 	60
 );
+
+// 25) Lead tracking for Google Analytics 4 / Google Ads: WhatsApp, email and phone clicks, quote-form submits, spec PDF downloads.
+// Sends GA4 'generate_lead' (method = whatsapp | email | phone | quote_form) so it can be marked a key event and imported into Google Ads.
+add_action(
+	'wp_footer',
+	function () {
+		if ( is_admin() ) {
+			return;
+		}
+		echo "<script id=\"tn-lead-tracking\">(function(){function ev(n,p){if(typeof window.gtag==='function'){window.gtag('event',n,p);}else{(window.dataLayer=window.dataLayer||[]).push(Object.assign({event:n},p));}}"
+			. "document.addEventListener('click',function(e){var a=e.target&&e.target.closest?e.target.closest('a[href]'):null;if(!a){return;}var h=a.getAttribute('href')||'',m='';"
+			. "if(/wa\\.me|api\\.whatsapp\\.com|^whatsapp:/i.test(h)){m='whatsapp';}else if(/^mailto:/i.test(h)){m='email';}else if(/^tel:/i.test(h)){m='phone';}"
+			. "else if(/\\.pdf(\\?|#|$)/i.test(h)){ev('file_download',{file_extension:'pdf',link_url:h});return;}"
+			. "if(m){ev('generate_lead',{method:m,link_url:h,page_location:location.href});}},true);"
+			. "document.addEventListener('submit',function(e){var f=e.target;if(f&&f.matches&&f.matches('[data-inquiry-form]')){ev('generate_lead',{method:'quote_form',page_location:location.href});}},true);})();</script>\n";
+	},
+	99
+);
+
