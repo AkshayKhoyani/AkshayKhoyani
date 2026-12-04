@@ -64,7 +64,7 @@ def page(key):
     collage = (f'<figure class="tnlp-c1"><img src="{hero_imgs[0]}" alt="{e(prods[0][1])} bulk supplier India" width="1024" height="1024" fetchpriority="high"></figure>'
                f'<figure class="tnlp-c2"><img src="{hero_imgs[1]}" alt="{e(prods[1][1])} bulk supply" width="768" height="768"></figure>'
                f'<figure class="tnlp-c3"><img src="{hero_imgs[2]}" alt="{e(prods[2][1])} bulk supply" width="768" height="768"></figure>'
-               '<div class="tnlp-badge"><strong>B2B only</strong><span>Bulk supply for businesses</span></div>')
+               '<div class="tnlp-badge"><strong>MOQ 5 Kg</strong><span>Trial orders welcome</span></div>')
 
     ranges = "".join(
         f'<a class="tnlp-range" href="{S}/product-category/{s}/"><span class="tnlp-range-img"><img src="{img(CAT_REP[s], "tn-gallery-1")}" alt="{e(n)}" loading="lazy" width="768" height="768"></span>'
@@ -75,11 +75,11 @@ def page(key):
 
     cards = "".join(
         f'<a class="tnlp-prod" href="{S}/products/{s}/"><span class="tnlp-prod-img"><img src="{img(s)}" alt="{e(n)} bulk supplier India" loading="lazy" width="768" height="768"></span>'
-        f'<span class="tnlp-prod-name">{e(n)}</span><span class="tnlp-prod-meta">Bulk B2B &middot; Specs &amp; spec sheet &rarr;</span></a>'
+        f'<span class="tnlp-prod-name">{e(n)}</span><span class="tnlp-prod-meta">MOQ 5 Kg &middot; Specs &amp; spec sheet &rarr;</span></a>'
         for s, n in prods)
 
     why = "".join(check(x) for x in [
-        "<strong>B2B bulk supply only</strong> &mdash; we work with importers, distributors, food manufacturers and brands, not retail or household buyers.",
+        "<strong>Low MOQ of 5 Kg</strong> &mdash; trial an ingredient with your R&amp;D team before you commit to volume.",
         "<strong>80+ ingredients, one supplier</strong> &mdash; consolidate fruit, vegetable, spice and botanical powders in one shipment.",
         "<strong>Dehydrated or spray dried</strong> &mdash; choose the process, mesh size and grade for your application.",
         "<strong>Private label &amp; custom packing</strong> &mdash; bulk bags, or retail-ready pouches and jars for your brand.",
@@ -97,8 +97,8 @@ def page(key):
         ], 1))
 
     faq = [
-        (f"What is your minimum order quantity for {pl}?", "We supply businesses only: importers, distributors, food manufacturers and brands. We do not take retail or household orders. The minimum order depends on the product and packing, and is confirmed with your quote, up to full container loads."),
-        ("Can I get samples before ordering?", "Yes, for business buyers evaluating a bulk order. Tell us your company, product and expected volume, and tick &ldquo;Sample request&rdquo; in the form below."),
+        (f"What is your minimum order quantity for {pl}?", "Our MOQ is 5 Kg per product, so you can trial an ingredient before ordering in bulk. Larger volumes, up to full container loads, are quoted per order."),
+        ("Can I get samples before ordering?", "Yes. Samples are available on request and are usually sent by courier. Tick &ldquo;Sample request&rdquo; in the form below."),
         ("Do you offer private label packing?", "Yes. We supply bulk bags and can pack in smaller private label pouches and jars for your brand."),
         ("Which licences do you hold?", f'Tradenest Naturals is an FSSAI registered food business (Reg. No. 20726031007380) and holds an Import Export Code (IEC 5216916130) from the Government of India. Copies are on our <a href="{S}/licences-registrations/">Licences &amp; Registrations</a> page.'),
         ("Which documents ship with an order?", f"Every order ships with a commercial invoice, packing list and product specification sheet, and we support other export documents as your shipment requires. {e(m['import_note'])}"),
@@ -116,7 +116,7 @@ def page(key):
 <form data-inquiry-form class="tnlp-form" novalidate>
 <div class="tnlp-row"><label>Your name *<input type="text" name="name" required autocomplete="name" placeholder="Full name"></label><label>Company *<input type="text" name="company" required autocomplete="organization" placeholder="Company name"></label></div>
 <div class="tnlp-row"><label>Work email *<input type="email" name="email" required autocomplete="email" placeholder="you@company.com"></label><label>Country *<select name="country">{opts}</select></label></div>
-<div class="tnlp-row"><label>Product of interest<select name="product_interest">{prod_opts}</select></label><label>Quantity<input type="text" name="estimated_quantity" placeholder="e.g. 500 Kg, 1 MT, 20ft FCL"></label></div>
+<div class="tnlp-row"><label>Product of interest<select name="product_interest">{prod_opts}</select></label><label>Quantity<input type="text" name="estimated_quantity" placeholder="e.g. 25 Kg trial, 1 MT, 20ft FCL"></label></div>
 <div class="tnlp-row"><label>WhatsApp / phone<input type="tel" name="whatsapp" autocomplete="tel" placeholder="+1 555 000 0000"></label><label>Enquiry type<select name="inquiry_type"><option value="Bulk Order">Bulk order / price</option><option value="Sample Request">Sample request</option><option value="Private Label">Private label packing</option><option value="Custom Specification">Custom mesh / specification</option></select></label></div>
 <label>Requirement *<textarea name="message" rows="3" required placeholder="Mesh/grade, packing, destination port, target date&hellip;"></textarea></label>
 <input type="text" name="tn_website" value="" tabindex="-1" autocomplete="off" class="tnlp-hp" aria-hidden="true">
@@ -129,12 +129,12 @@ def page(key):
 <section class="tnlp-hero"><div class="tnlp-wrap tnlp-hero-grid"><div class="tnlp-hero-copy">
 <p class="tnlp-eyebrow">Supplier &amp; exporter &middot; Surat, India &middot; Shipping to {e(pl)}</p>
 <h1>{h1}</h1>
-<p class="tnlp-lead">Dehydrated, spray dried, spice and botanical powders for {e(m['people'])} food manufacturers, brands and importers &mdash; bulk B2B supply up to full container loads, with in-house manufacturing of dehydrated vegetable products.</p>
-<ul class="tnlp-chips"><li>FSSAI Registered</li><li>IEC Registered</li><li>B2B bulk only</li><li>Private label</li><li>Samples on request</li></ul>
+<p class="tnlp-lead">Dehydrated, spray dried, spice and botanical powders for {e(m['people'])} food manufacturers, brands and importers &mdash; from a 5 Kg trial order to full container loads, with in-house manufacturing of dehydrated vegetable products.</p>
+<ul class="tnlp-chips"><li>FSSAI Registered</li><li>IEC Registered</li><li>MOQ 5 Kg</li><li>Private label</li><li>Samples on request</li></ul>
 <div class="tnlp-ctas"><a class="tnlp-btn tnlp-btn-gold" href="#tnlp-quote">Get a quote</a><a class="tnlp-btn tnlp-btn-wa" href="{wa}" target="_blank" rel="noopener">WhatsApp +91 92651 28276</a></div>
 <p class="tnlp-micro">Reply within one business day &middot; <a href="mailto:export@tradenestnaturals.com">export@tradenestnaturals.com</a></p>
 </div><div class="tnlp-collage">{collage}</div></div></section>
-<section class="tnlp-stats"><div class="tnlp-wrap"><div><strong>80+</strong><span>ingredients in one catalogue</span></div><div><strong>B2B</strong><span>bulk supply only, no retail</span></div><div><strong>7</strong><span>ingredient ranges</span></div><div><strong>Sea &amp; air</strong><span>FCL / LCL, courier samples</span></div></div></section>
+<section class="tnlp-stats"><div class="tnlp-wrap"><div><strong>80+</strong><span>ingredients in one catalogue</span></div><div><strong>5 Kg</strong><span>minimum order per product</span></div><div><strong>7</strong><span>ingredient ranges</span></div><div><strong>Sea &amp; air</strong><span>FCL / LCL, courier samples</span></div></div></section>
 <section class="tnlp-sec"><div class="tnlp-wrap"><p class="tnlp-kicker">Ingredient ranges</p><h2>Everything your formulation needs, from one Indian supplier</h2><div class="tnlp-ranges">{ranges}</div></div></section>
 <section class="tnlp-sec tnlp-alt"><div class="tnlp-wrap"><p class="tnlp-kicker">Popular with {e(m['people'])} buyers</p><h2>Best-selling powders for {e(pl)}</h2><div class="tnlp-prods">{cards}</div><p class="tnlp-center"><a class="tnlp-btn tnlp-btn-line" href="{S}/products/">View the full catalogue</a></p></div></section>
 <section class="tnlp-sec"><div class="tnlp-wrap tnlp-two"><div><p class="tnlp-kicker">Why Tradenest Naturals</p><h2>Why {e(c)} buyers source from us</h2><ul class="tnlp-ticks">{why}</ul></div><div class="tnlp-panel"><h3>Who we work with in {e(pl)}</h3><ul class="tnlp-dots">{buyers}</ul><h3>Shipping</h3><p>{e(m['ship'])}</p><a class="tnlp-btn tnlp-btn-gold" href="#tnlp-quote">Request prices &amp; samples</a></div></div></section>

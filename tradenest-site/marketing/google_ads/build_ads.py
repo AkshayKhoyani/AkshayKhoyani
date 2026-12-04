@@ -65,10 +65,10 @@ G = [
   ["Food Powders from India", "80+ Bulk Ingredients", "Ingredient Supplier India"], "ingredients"),
 ]
 
-COMMON_H = ["Tradenest Naturals", "For Importers & Food Brands", "B2B Bulk Supply Only", "Private Label Available",
+COMMON_H = ["Tradenest Naturals", "MOQ Just 5 Kg", "Free Samples on Request", "Private Label Available",
             "FSSAI & IEC Registered", "Export Docs Support", "Quote in 1 Business Day", "Ships Worldwide from India",
             "Spec Sheet with Every Quote", "WhatsApp Our Export Desk"]
-DESC = ["B2B bulk supply for importers, food manufacturers and brands. No retail orders.",
+DESC = ["Bulk powders from India. MOQ 5 Kg, free samples and spec sheet with every quote.",
         "FSSAI and IEC registered exporter. Private label packing and worldwide shipping.",
         "Choose mesh, grade and packing. Sea, air and courier shipping. Ask for FOB or CIF price.",
         "80+ fruit, vegetable, spice and herbal powders from one supplier. Request a quote today."]
@@ -94,10 +94,10 @@ NATIVE = [
                       "origano essiccato ingrosso", "fornitore spezie india", "importatore spezie"]),
    ("Polveri Botaniche", ["moringa in polvere ingrosso", "ashwagandha polvere ingrosso", "polveri vegetali ingrosso", "fornitore materie prime erboristeria",
                           "polvere di frutta ingrosso", "polvere di barbabietola", "materie prime integratori botanici"])],
-  ["Tradenest Naturals", "Solo Forniture B2B", "Campioni su Richiesta", "Private Label", "Spezie e Erbe dall'India",
+  ["Tradenest Naturals", "Ordine Minimo 5 Kg", "Campioni su Richiesta", "Private Label", "Spezie e Erbe dall'India",
    "Polveri Disidratate", "Polveri Atomizzate", "Registrati FSSAI e IEC", "Preventivo in 1 Giorno", "Spedizioni in Italia",
    "Oltre 80 Ingredienti", "Scheda Tecnica Inclusa"],
-  ["Polveri, spezie ed erbe dall'India per importatori e industrie. Solo forniture B2B.",
+  ["Polveri disidratate, spezie ed erbe dall'India. Ordine minimo 5 Kg e campioni gratuiti.",
    "Esportatore registrato FSSAI e IEC. Private label, spedizioni via mare o aerea.",
    "Scegliete granulometria, grado e confezione. Scheda tecnica con ogni preventivo.",
    "Oltre 80 polveri di frutta, verdura, spezie ed erbe. Chiedete un preventivo."]),
@@ -106,10 +106,10 @@ NATIVE = [
                             "oregano getrocknet großhandel", "gewürze lieferant indien", "gewürze import indien"]),
    ("Pflanzenpulver", ["moringa pulver großhandel", "ashwagandha pulver großhandel", "gemüsepulver großhandel", "fruchtpulver großhandel",
                        "rote bete pulver großhandel", "zwiebelpulver großhandel", "superfood pulver großhandel"])],
-  ["Tradenest Naturals", "Nur B2B-Großmengen", "Muster auf Anfrage", "Private Label möglich", "Gewürze aus Indien",
+  ["Tradenest Naturals", "Mindestmenge nur 5 Kg", "Muster auf Anfrage", "Private Label möglich", "Gewürze aus Indien",
    "Getrocknete Pulver", "Sprühgetrocknete Pulver", "FSSAI & IEC registriert", "Angebot in 1 Werktag", "Versand nach Deutschland",
    "Über 80 Zutaten", "Spezifikation inklusive"],
-  ["Pulver, Gewürze und Kräuter aus Indien für Importeure und Hersteller. Nur B2B.",
+  ["Getrocknete Pulver, Gewürze und Kräuter aus Indien. Ab 5 Kg, Muster auf Anfrage.",
    "FSSAI- und IEC-registriert. Private Label, Versand per See- oder Luftfracht.",
    "Mesh, Qualität und Verpackung nach Wunsch. Produktspezifikation mit jedem Angebot.",
    "Über 80 Frucht-, Gemüse-, Gewürz- und Kräuterpulver. Jetzt Angebot anfragen."]),
@@ -119,15 +119,15 @@ NEG = ["recipe", "recipes", "benefits", "side effects", "how to", "how to make",
        "capsules", "tablets", "dosage", "uses", "meaning", "in hindi", "jobs", "job", "salary", "careers", "free download",
        "wikipedia", "homemade", "diy", "at home", "plant", "tree", "seeds for planting", "grow", "nutrition facts", "calories",
        "for hair", "for skin", "for face", "weight loss", "review", "reviews", "reddit", "tesco", "1 kg pack", "100g", "200g",
-       "sainsbury", "woolworths", "1kg", "1 kg", "2kg", "2 kg", "5kg", "5 kg", "500g", "500 gm", "250g", "small pack", "small quantity", "household", "home use", "for home", "buy online", "flipkart", "ebay", "etsy", "iherb", "holland and barrett", "asda", "morrisons", "waitrose", "kroger", "whole foods", "trader joe", "coles", "lidl", "aldi", "machine", "dryer machine", "project report", "business plan"]
-NEG_NATIVE = {"it": ["ricetta", "ricette", "benefici", "controindicazioni", "come fare", "fatto in casa", "lavoro", "amazon", "capsule", "proprietà", "1 kg", "500 g", "uso domestico", "negozio online"],
-              "de": ["rezept", "rezepte", "wirkung", "nebenwirkungen", "selber machen", "kaufen dm", "rossmann", "amazon", "kapseln", "job", "1 kg", "500 g", "online kaufen", "für zuhause"]}
+       "sainsbury", "woolworths", "1kg", "1 kg", "2kg", "2 kg", "500g", "500 gm", "250g", "small pack", "household", "home use", "buy online", "flipkart", "ebay", "etsy", "iherb", "holland and barrett", "asda", "morrisons", "waitrose", "kroger", "whole foods", "trader joe", "coles", "lidl", "aldi", "machine", "dryer machine", "project report", "business plan"]
+NEG_NATIVE = {"it": ["ricetta", "ricette", "benefici", "controindicazioni", "come fare", "fatto in casa", "lavoro", "amazon", "capsule", "proprietà", "1 kg", "500 g", "uso domestico"],
+              "de": ["rezept", "rezepte", "wirkung", "nebenwirkungen", "selber machen", "kaufen dm", "rossmann", "amazon", "kapseln", "job", "1 kg", "500 g", "für zuhause"]}
 
 SITELINKS = [("Request a Quote", S + "/contact/", "Send product, quantity, port", "Reply within one business day"),
              ("Product Catalog", S + "/products/", "80+ bulk ingredient powders", "Specs, mesh, moisture, shelf life"),
              ("Licences & Registrations", S + "/licences-registrations/", "FSSAI registered, IEC exporter", "View our certificates"),
              ("Export Markets", S + "/export-markets/", "USA, UK, EU, GCC, Australia", "Shipping and documents")]
-CALLOUTS = ["B2B Bulk Orders Only", "For Food Manufacturers", "Private Label", "Worldwide Shipping", "Spec Sheet Included", "FSSAI Registered", "IEC Exporter", "FOB / CIF Quotes"]
+CALLOUTS = ["MOQ 5 Kg", "Free Samples", "Private Label", "Worldwide Shipping", "Spec Sheet Included", "FSSAI Registered", "IEC Exporter", "FOB / CIF Quotes"]
 
 def chk(h, d):
     for x in h:
@@ -229,7 +229,7 @@ for n, b, *_ in NATIVE:
     guide.append(f"- {n}: {b}")
 guide.append(f"- TOTAL if all enabled: {sum(c[2] for c in CAMPS) + sum(c[1] for c in NATIVE)}")
 guide += ["", "Max CPC values are starting caps; raise them if impressions are low, lower them if clicks are expensive with no enquiries.",
-          "Ad text uses only verified claims: FSSAI registered, IEC exporter, B2B bulk only (no retail / small orders), samples, private label. No health claims (Google restricts them)."]
+          "Ad text uses only verified claims: FSSAI registered, IEC exporter, MOQ 5 Kg, samples, private label. No health claims (Google restricts them)."]
 for g in guide:
     ws.append([g])
 ws.column_dimensions["A"].width = 120; ws["A1"].font = Font(bold=True, size=14)
