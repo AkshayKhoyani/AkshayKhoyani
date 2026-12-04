@@ -6,7 +6,7 @@
  * Changes nothing else: no budgets, no bids, no campaign status, no billing.
  * Run with PREVIEW first: Preview shows every change and every error without applying anything.
  */
-var DATA_URL = 'https://raw.githubusercontent.com/AkshayKhoyani/AkshayKhoyani/3b30ab5d1a691b64a0b9522c735a6ce6c07687a4/tradenest-site/marketing/google_ads/script_data.json';
+var DATA_URL = 'https://raw.githubusercontent.com/AkshayKhoyani/AkshayKhoyani/119d7eee496dab758dcc552c76703c649db913ab/tradenest-site/marketing/google_ads/script_data.json';
 
 function safe(label, fn) { return function (x) { try { fn(x); } catch (e) { ERRS.push(label + ': ' + e); } }; }
 var ERRS = [], paused = 0;
