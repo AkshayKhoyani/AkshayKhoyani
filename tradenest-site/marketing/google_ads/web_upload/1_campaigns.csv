@@ -1,0 +1,9 @@
+Action,Campaign status,Campaign,Campaign type,Networks,Budget,Budget type,Bid strategy type,Language,Location,EU political ads
+Add,Paused,TN | Search | USA,Search,Google search,400,Daily,Maximize clicks,en,United States,No
+Add,Paused,TN | Search | UK,Search,Google search,200,Daily,Maximize clicks,en,United Kingdom,No
+Add,Paused,TN | Search | Europe EN,Search,Google search,250,Daily,Maximize clicks,en; de; nl; it; sv; da; no; fi; fr; es; pl,Germany ; Netherlands ; Belgium ; Italy ; Sweden ; Denmark ; Norway ; Finland ; France ; Spain ; Austria ; Switzerland ; Ireland ; Poland,No
+Add,Paused,TN | Search | Canada,Search,Google search,150,Daily,Maximize clicks,en; fr,Canada,No
+Add,Paused,TN | Search | Australia NZ,Search,Google search,100,Daily,Maximize clicks,en,Australia ; New Zealand,No
+Add,Paused,TN | Search | UAE GCC,Search,Google search,100,Daily,Maximize clicks,en; ar,United Arab Emirates ; Saudi Arabia ; Qatar ; Oman ; Kuwait ; Bahrain,No
+Add,Paused,TN | Search | Italy IT,Search,Google search,80,Daily,Maximize clicks,it,Italy,No
+Add,Paused,TN | Search | Germany DE,Search,Google search,80,Daily,Maximize clicks,de,Germany ; Austria ; Switzerland,No
