@@ -20,31 +20,31 @@ MARKETS = {
    slug="bulk-food-ingredient-powder-supplier-usa", country="USA", place="the USA", people="US",
    title="Bulk Food Ingredient Powders Supplier for USA Importers",
    seo_title="Bulk Ingredient Powders Supplier for USA Importers | Tradenest",
-   desc="Dehydrated, spray dried, spice and botanical powders from India for US food manufacturers, brands and importers. MOQ 5 Kg, private label, samples.",
+   desc="Dehydrated, spray dried, spice and botanical powders from India for US food manufacturers, brands and importers. B2B bulk supply, private label.",
    buyers=["Food and beverage manufacturers", "Seasoning and spice blenders", "Supplement and wellness brands", "Private label and Amazon / DTC brands", "Ethnic and Indian grocery importers", "Distributors and ingredient traders"],
    products=[("premium-moringa-leaf-powder-manufacturers-exporters-tradenest-naturals","Moringa Leaf Powder"),("ashwagandha-powder-price-per-kg-bulk-exporter-manufacturer","Ashwagandha Powder"),("turmeric-powder-wholesale-price-80-mesh-bulk-turmeric-powder","Turmeric Powder"),("onion-powder-price-per-kg-premium-dehydrated-onion-powder-manufacturer-india","Dehydrated Onion Powder"),("premium-spray-dried-garlic-powder-supplier-bulk-wholesale-solutions","Spray Dried Garlic Powder"),("tomato-powder-price-dehydrated-tomato-powder-supplier","Tomato Powder"),("premium-spray-dried-beetroot-powder","Spray Dried Beetroot Powder"),("premium-spray-dried-mango-alphonso-powder","Alphonso Mango Powder")],
    import_note="For shipments to the United States, the US importer of record usually handles FDA Prior Notice and their own supplier verification process. Tell us what your compliance team needs and we will confirm which documents we can provide for your order before you commit.",
-   ship="We ship by sea freight to US ports and by air or courier for samples and small orders. Incoterms such as FOB or CIF can be quoted on request.",
+   ship="We ship by sea freight to US ports and by air or courier for samples and urgent shipments. Incoterms such as FOB or CIF can be quoted on request.",
    timezone="We answer emails and WhatsApp messages quickly and can schedule calls in US morning or evening hours."),
  "uk": dict(
    slug="bulk-food-ingredient-powder-supplier-uk", country="UK", place="the UK", people="UK",
    title="Bulk Food Ingredient Powders Supplier for UK Importers",
    seo_title="Bulk Ingredient Powders Supplier for UK Importers | Tradenest",
-   desc="Dehydrated, spray dried, spice and botanical powders from India for UK food manufacturers, brands and wholesalers. MOQ 5 Kg, private label, samples.",
+   desc="Dehydrated, spray dried, spice and botanical powders from India for UK food manufacturers, brands and wholesalers. B2B bulk supply, private label.",
    buyers=["Food manufacturers and co-packers", "Spice, curry and seasoning blenders", "Health food and supplement brands", "Private label and online brands", "Asian and world-food wholesalers", "Ingredient distributors"],
    products=[("turmeric-powder-wholesale-price-80-mesh-bulk-turmeric-powder","Turmeric Powder"),("dehydrated-red-chilli-powder-manufacturer-and-exporter","Red Chilli Powder"),("coriander-powder-hs-code-09092200-bulk-ground-coriander","Coriander Powder"),("chai-masala-powder-bulk-chai-masala-powder-supplier-india","Chai Masala Powder"),("premium-moringa-leaf-powder-manufacturers-exporters-tradenest-naturals","Moringa Leaf Powder"),("ashwagandha-powder-price-per-kg-bulk-exporter-manufacturer","Ashwagandha Powder"),("onion-powder-price-per-kg-premium-dehydrated-onion-powder-manufacturer-india","Dehydrated Onion Powder"),("premium-dehydrated-kasuri-methi-supplier-india-tradenest-naturals","Kasuri Methi")],
    import_note="For shipments to the United Kingdom, the UK importer usually handles customs clearance and any port health checks. Tell us what your compliance team needs and we will confirm which documents we can provide for your order before you commit.",
-   ship="We ship by sea freight to UK ports such as Felixstowe and Southampton, and by air or courier for samples and small orders. Incoterms such as FOB or CIF can be quoted on request.",
+   ship="We ship by sea freight to UK ports such as Felixstowe and Southampton, and by air or courier for samples and urgent shipments. Incoterms such as FOB or CIF can be quoted on request.",
    timezone="India is only 4.5 to 5.5 hours ahead of the UK, so we can reply and take calls within your working day."),
  "canada": dict(
    slug="bulk-food-ingredient-powder-supplier-canada", country="Canada", people="Canadian",
    title="Bulk Food Ingredient Powders Supplier for Canadian Importers",
    seo_title="Bulk Ingredient Powders Supplier for Canada Importers | Tradenest",
-   desc="Dehydrated, spray dried, spice and botanical powders from India for Canadian food manufacturers, brands and importers. MOQ 5 Kg, private label, samples.",
+   desc="Dehydrated, spray dried, spice and botanical powders from India for Canadian food manufacturers, brands and importers. B2B bulk supply, private label.",
    buyers=["Food and snack manufacturers", "Seasoning and spice blenders", "Natural health and wellness brands", "Private label and online brands", "South Asian grocery importers", "Distributors and ingredient traders"],
    products=[("premium-moringa-leaf-powder-manufacturers-exporters-tradenest-naturals","Moringa Leaf Powder"),("turmeric-powder-wholesale-price-80-mesh-bulk-turmeric-powder","Turmeric Powder"),("ashwagandha-powder-price-per-kg-bulk-exporter-manufacturer","Ashwagandha Powder"),("onion-powder-price-per-kg-premium-dehydrated-onion-powder-manufacturer-india","Dehydrated Onion Powder"),("dehydrated-potato-powder-supplier-bulk-potato-powder-80-mesh","Dehydrated Potato Powder"),("premium-spray-dried-beetroot-powder","Spray Dried Beetroot Powder"),("premium-spray-dried-strawberry-powder","Spray Dried Strawberry Powder"),("chai-masala-powder-bulk-chai-masala-powder-supplier-india","Chai Masala Powder")],
    import_note="For shipments to Canada, the Canadian importer usually holds the import licence and handles clearance with the CFIA and CBSA. Tell us what your compliance team needs and we will confirm which documents we can provide for your order before you commit.",
-   ship="We ship by sea freight to Canadian ports such as Vancouver, Montreal and Halifax, and by air or courier for samples and small orders. Incoterms such as FOB or CIF can be quoted on request.",
+   ship="We ship by sea freight to Canadian ports such as Vancouver, Montreal and Halifax, and by air or courier for samples and urgent shipments. Incoterms such as FOB or CIF can be quoted on request.",
    timezone="We answer emails and WhatsApp messages quickly and can schedule calls in Canadian morning or evening hours."),
 }
 
@@ -73,7 +73,7 @@ MARKETS.update({
    slug="bulk-food-ingredient-powder-supplier-australia", country="Australia & NZ", place="Australia and New Zealand", people="Australian and New Zealand",
    title="Bulk Food Ingredient Powders Supplier for Australia & New Zealand",
    seo_title="Food Ingredient Powders Supplier Australia & NZ | Tradenest",
-   desc="Dehydrated, spray dried, spice and herbal powders from India for food brands, manufacturers and importers in Australia and New Zealand. MOQ 5 Kg, samples on request.",
+   desc="Dehydrated, spray dried, spice and herbal powders from India for food brands, manufacturers and importers in Australia and New Zealand. B2B bulk supply only.",
    buyers=["Food and snack manufacturers", "Spice and seasoning brands", "Health food and supplement brands", "Private label and online brands", "Indian and Asian grocery importers", "Ingredient distributors"],
    products=[("premium-moringa-leaf-powder-manufacturers-exporters-tradenest-naturals","Moringa Leaf Powder"),("turmeric-powder-wholesale-price-80-mesh-bulk-turmeric-powder","Turmeric Powder"),("ashwagandha-powder-price-per-kg-bulk-exporter-manufacturer","Ashwagandha Powder"),("chai-masala-powder-bulk-chai-masala-powder-supplier-india","Chai Masala Powder"),("premium-spray-dried-mango-alphonso-powder","Alphonso Mango Powder"),("premium-spray-dried-beetroot-powder","Spray Dried Beetroot Powder"),("dehydrated-potato-powder-supplier-bulk-potato-powder-80-mesh","Dehydrated Potato Powder"),("premium-spray-dried-garlic-powder-supplier-bulk-wholesale-solutions","Spray Dried Garlic Powder")],
    import_note="Australia and New Zealand have strict biosecurity and imported food rules, and some plant products need import permits or treatment. The importer usually manages these checks, so please confirm requirements for your product with the Department of Agriculture (Australia) or MPI (New Zealand), and tell us which documents you need before you order.",
@@ -94,17 +94,17 @@ MARKETS.update({
    slug="bulk-food-ingredient-powder-supplier-germany", country="Germany", place="Germany, Austria and Switzerland", people="German, Austrian and Swiss",
    title="Bulk Food Ingredient Powders Supplier for Germany, Austria & Switzerland",
    seo_title="Food Ingredient Powders Supplier for Germany | Tradenest",
-   desc="Dehydrated, spray dried, spice and botanical powders from India for food manufacturers, brands and importers in Germany, Austria and Switzerland. MOQ 5 Kg, samples.",
+   desc="Dehydrated, spray dried, spice and botanical powders from India for food manufacturers, brands and importers in Germany, Austria and Switzerland. B2B bulk supply only.",
    buyers=["Food and ingredient manufacturers", "Spice and seasoning blenders (Gewürzwerke)", "Supplement and Nahrungsergänzung brands", "Private label and online brands", "Health food (Reformhaus) and organic-shop suppliers", "Ingredient distributors and traders"],
    products=[(MOR,"Moringa Leaf Powder"),(ASH,"Ashwagandha Powder"),(TUR,"Turmeric Powder"),(ONI,"Dehydrated Onion Powder"),(BEE,"Spray Dried Beetroot Powder"),(WHG,"Wheat Grass Powder"),(ORE,"Dehydrated Oregano Leaves"),(TOM,"Tomato Powder")],
    import_note=EU_NOTE,
-   ship="We ship by sea freight to Hamburg, Bremerhaven and Rotterdam, and by air or courier for samples and small orders. Incoterms such as FOB or CIF can be quoted on request.",
+   ship="We ship by sea freight to Hamburg, Bremerhaven and Rotterdam, and by air or courier for samples and urgent shipments. Incoterms such as FOB or CIF can be quoted on request.",
    timezone="India is 3.5 to 4.5 hours ahead of Central Europe, so we reply and take calls within your working day. You can also read this site in German."),
  "netherlands": dict(
    slug="bulk-food-ingredient-powder-supplier-netherlands", country="Netherlands", place="the Netherlands and Belgium", people="Dutch and Belgian",
    title="Bulk Food Ingredient Powders Supplier for the Netherlands & Belgium",
    seo_title="Food Ingredient Powders Supplier Netherlands & Belgium | Tradenest",
-   desc="Dehydrated, spray dried, spice and botanical powders from India for importers, traders and food manufacturers in the Netherlands and Belgium. MOQ 5 Kg, samples.",
+   desc="Dehydrated, spray dried, spice and botanical powders from India for importers, traders and food manufacturers in the Netherlands and Belgium. B2B bulk supply only.",
    buyers=["Ingredient importers and traders re-exporting across the EU", "Food and snack manufacturers", "Spice and seasoning blenders", "Superfood and supplement brands", "Private label and online brands", "Ethnic and world-food wholesalers"],
    products=[(MOR,"Moringa Leaf Powder"),(TUR,"Turmeric Powder"),(ONI,"Dehydrated Onion Powder"),(GAR,"Spray Dried Garlic Powder"),(BEE,"Spray Dried Beetroot Powder"),(MAN,"Alphonso Mango Powder"),(WHG,"Wheat Grass Powder"),(ASH,"Ashwagandha Powder")],
    import_note=EU_NOTE,
@@ -114,21 +114,21 @@ MARKETS.update({
    slug="bulk-food-ingredient-powder-supplier-sweden-nordics", country="Sweden & Nordic", place="Sweden, Denmark, Norway and Finland", people="Swedish and Nordic",
    title="Bulk Food Ingredient Powders Supplier for Sweden & the Nordics",
    seo_title="Food Ingredient Powders Supplier for Sweden & Nordics | Tradenest",
-   desc="Dehydrated, spray dried, spice and botanical powders from India for food brands, importers and manufacturers in Sweden, Denmark, Norway and Finland. MOQ 5 Kg.",
+   desc="Dehydrated, spray dried, spice and botanical powders from India for food brands, importers and manufacturers in Sweden, Denmark, Norway and Finland. B2B bulk only.",
    buyers=["Food and ingredient manufacturers", "Spice and seasoning brands", "Health food and supplement brands", "Smoothie, juice and functional drink brands", "Private label and online brands", "Ingredient distributors"],
    products=[(MOR,"Moringa Leaf Powder"),(ASH,"Ashwagandha Powder"),(TUR,"Turmeric Powder"),(BLU,"Spray Dried Blueberry Powder"),(BEE,"Spray Dried Beetroot Powder"),(WHG,"Wheat Grass Powder"),(CHAI,"Chai Masala Powder"),(ONI,"Dehydrated Onion Powder")],
    import_note=EU_NOTE+" Norway follows EEA food rules, so the same documents usually apply.",
-   ship="We ship by sea freight to Gothenburg, Aarhus, Oslo and Helsinki (usually via Rotterdam or Hamburg), and by air or courier for samples and small orders.",
+   ship="We ship by sea freight to Gothenburg, Aarhus, Oslo and Helsinki (usually via Rotterdam or Hamburg), and by air or courier for samples and urgent shipments.",
    timezone="India is 3.5 to 4.5 hours ahead of Scandinavia, so we reply and take calls within your working day. You can also read this site in Swedish."),
  "italy": dict(
    slug="bulk-food-ingredient-powder-supplier-italy", country="Italy", place="Italy", people="Italian",
    title="Bulk Food Ingredient Powders Supplier for Italian Importers",
    seo_title="Food Ingredient Powders Supplier for Italy | Tradenest Naturals",
-   desc="Dehydrated, spray dried, spice and botanical powders from India for food manufacturers, erboristerie suppliers and importers in Italy. MOQ 5 Kg, samples.",
+   desc="Dehydrated, spray dried, spice and botanical powders from India for food manufacturers, erboristerie suppliers and importers in Italy. B2B bulk supply only.",
    buyers=["Food and ingredient manufacturers", "Spice and seasoning blenders", "Herbal (erboristeria) and supplement companies", "Bakery, gelato and confectionery producers", "Private label and online brands", "Ingredient distributors"],
    products=[(MOR,"Moringa Leaf Powder"),(ASH,"Ashwagandha Powder"),(TUR,"Turmeric Powder"),(HIB,"Hibiscus Flower Powder"),(MAN,"Alphonso Mango Powder"),(LEM,"Lemon Juice Powder"),(BAS,"Dehydrated Basil Leaves"),(ONI,"Dehydrated Onion Powder")],
    import_note=EU_NOTE,
-   ship="We ship by sea freight to Genoa, La Spezia, Naples and Trieste, and by air or courier for samples and small orders. Incoterms such as FOB or CIF can be quoted on request.",
+   ship="We ship by sea freight to Genoa, La Spezia, Naples and Trieste, and by air or courier for samples and urgent shipments. Incoterms such as FOB or CIF can be quoted on request.",
    timezone="India is 3.5 to 4.5 hours ahead of Italy, so we reply and take calls within your working day. You can also read this site in Italian."),
 })
 
@@ -138,19 +138,19 @@ def page(m):
     prods = "".join(f"<li>{a(P+s+'/', n)}</li>" for s, n in m["products"])
     buyers = "".join(f"<li>{b}</li>" for b in m["buyers"])
     faq = [
-      (f"What is your minimum order quantity for {pl}?", "Our MOQ is 5 Kg per product, so you can trial an ingredient before ordering in bulk. Larger volumes are quoted per order."),
+      (f"What is your minimum order quantity for {pl}?", "We supply businesses only. The minimum order depends on the product and is confirmed with your quote."),
       ("Can I get samples before ordering?", "Yes. Samples are available on request and are usually sent by courier."),
       ("Do you offer private label packing?", "Yes. We supply bulk bags and can pack in smaller private label pouches and jars for your brand."),
       ("Which licences do you hold?", "Tradenest Naturals is an FSSAI registered food business (Reg. No. 20726031007380) and holds an Import Export Code (IEC 5216916130) from the Government of India. Copies are on our <a href=\"https://tradenestnaturals.com/licences-registrations/\">Licences &amp; Registrations</a> page. We also provide export documentation support."),
       ("How do I get a price?", "Send the product, quantity, mesh or grade, packing and destination port to export@tradenestnaturals.com or WhatsApp +91 92651 28276. We reply with a quote, usually within one business day."),
     ]
     faqh = "".join(f"<h3>{q}</h3><p>{ans}</p>" for q, ans in faq)
-    return f"""<p><strong>Tradenest Naturals</strong> is a supplier and exporter of dehydrated, spray dried, spice and botanical powders based in Surat, India, with in-house manufacturing of dehydrated vegetable products. We supply {m['people']} food manufacturers, brands, importers and distributors with consistent bulk ingredients, from a 5 Kg trial order to full container loads.</p>
+    return f"""<p><strong>Tradenest Naturals</strong> is a supplier and exporter of dehydrated, spray dried, spice and botanical powders based in Surat, India, with in-house manufacturing of dehydrated vegetable products. We supply {m['people']} food manufacturers, brands, importers and distributors with consistent bulk ingredients, up to full container loads. We do not take retail or household orders.</p>
 <p><strong>Request a quote:</strong> {a('mailto:export@tradenestnaturals.com','export@tradenestnaturals.com')} | WhatsApp {a('https://wa.me/919265128276','+91 92651 28276')}</p>
 
 <h2>Why {c} buyers source from Tradenest Naturals</h2>
 <ul>
-<li><strong>Low MOQ of 5 Kg</strong>: test a product with your team before committing to volume.</li>
+<li><strong>B2B bulk supply only</strong>: for importers, distributors, food manufacturers and brands.</li>
 <li><strong>80+ ingredients from one supplier</strong>: consolidate fruit, vegetable, spice and herbal powders in one shipment.</li>
 <li><strong>Dehydrated and spray dried options</strong>: choose the process, mesh size and grade that suits your application.</li>
 <li><strong>Private label and custom packing</strong>: bulk bags or retail-ready pouches and jars.</li>

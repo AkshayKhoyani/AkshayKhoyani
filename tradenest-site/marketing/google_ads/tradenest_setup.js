@@ -1,6 +1,7 @@
 /**
  * Tradenest Naturals - one-time Google Ads setup script (account 696-069-5126).
- * Creates: 67 responsive search ads, 3 negative keyword lists (+ attaches them), sitelinks, callouts.
+ * B2B bulk only: ad text targets importers / food manufacturers, retail and small-pack searches are excluded.
+ * Creates: 67 responsive search ads (pauses older 5 Kg-wording ads), 3 negative keyword lists (+ attaches them), sitelinks, callouts.
  * Safe to run more than once: anything that already exists is skipped.
  * Changes nothing else: no budgets, no bids, no campaign status, no billing.
  * Run with PREVIEW first: Preview shows every change and every error without applying anything.
@@ -8,9 +9,12 @@
 var DATA_URL = 'https://raw.githubusercontent.com/AkshayKhoyani/AkshayKhoyani/3b30ab5d1a691b64a0b9522c735a6ce6c07687a4/tradenest-site/marketing/google_ads/script_data.json';
 
 function safe(label, fn) { return function (x) { try { fn(x); } catch (e) { ERRS.push(label + ': ' + e); } }; }
-var ERRS = [];
+var ERRS = [], paused = 0;
+// Old wording that invited small/retail orders. Ads and callouts with it are replaced (B2B bulk only).
+var OLD_TEXT = /5 ?Kg|Free Samples|Ordine Minimo|Mindestmenge|Ab 5/i, OLD_CALLOUTS = ['MOQ 5 Kg', 'Free Samples', 'Samples on Request'];
 
 function main() {
+  ERRS.length = 0; paused = 0;
   var d = JSON.parse(UrlFetchApp.fetch(DATA_URL).getContentText());
   var camps = {}, ags = {}, okAds = 0, skipAds = 0, errs = ERRS;
   var ci = AdsApp.campaigns().get();
@@ -23,16 +27,22 @@ function main() {
   d.ads.forEach(safe('AD', function (a) {
     var g = ags[a.c + '\t' + a.ag];
     if (!g) { errs.push('AD GROUP NOT FOUND: ' + a.c + ' > ' + a.ag); return; }
-    var ai = g.ads().get(), has = false;
-    while (ai.hasNext()) if (ai.next().getType() === 'RESPONSIVE_SEARCH_AD') has = true;
-    if (has) { skipAds++; return; }
+    // An RSA with exactly the new headlines already exists -> skip. Old RSAs (5 Kg / free samples wording) get paused after the new one is created.
+    var want = a.h.slice().sort().join('|'), ai = g.ads().get(), has = false, old = [];
+    while (ai.hasNext()) {
+      var ad = ai.next(); if (ad.getType() !== 'RESPONSIVE_SEARCH_AD' || !ad.isEnabled()) continue;
+      var r = ad.asType().responsiveSearchAd(), hs = r.getHeadlines().map(function (x) { return x.text; });
+      if (hs.slice().sort().join('|') === want) has = true;
+      else if (OLD_TEXT.test(hs.concat(r.getDescriptions().map(function (x) { return x.text; })).join(' '))) old.push(ad);
+    }
+    if (has) { old.forEach(function (o) { o.pause(); paused++; }); skipAds++; return; }
     var op = g.newAd().responsiveSearchAdBuilder()
       .withHeadlines(a.h.map(function (t) { return { text: t }; }))
       .withDescriptions(a.d.map(function (t) { return { text: t }; }))
       .withPath1(a.p1).withPath2(a.p2).withFinalUrl(a.url).build();
-    if (op.isSuccessful()) okAds++; else errs.push('AD ' + a.c + ' > ' + a.ag + ': ' + op.getErrors().join(' | '));
+    if (op.isSuccessful()) { okAds++; old.forEach(function (o) { o.pause(); paused++; }); } else errs.push('AD ' + a.c + ' > ' + a.ag + ': ' + op.getErrors().join(' | '));
   }));
-  Logger.log('RSAs created: ' + okAds + ', already there (skipped): ' + skipAds);
+  Logger.log('RSAs created: ' + okAds + ', already there (skipped): ' + skipAds + ', old 5 Kg ads paused: ' + paused);
 
   // 2) Negative keyword lists (phrase match) + attach to campaigns
   var lists = {}, li = AdsApp.negativeKeywordLists().get();
@@ -44,7 +54,13 @@ function main() {
       lists[name] = r.getResult();
       lists[name].addNegativeKeywords(d.lists[name].map(function (k) { return '"' + k + '"'; }));
       Logger.log('Negative list created: ' + name + ' (' + d.lists[name].length + ' keywords)');
-    } else Logger.log('Negative list already exists (skipped): ' + name);
+    } else {
+      var have = {}, ki = lists[name].negativeKeywords().get();
+      while (ki.hasNext()) have[ki.next().getText().replace(/["\[\]]/g, '').toLowerCase()] = 1;
+      var add = d.lists[name].filter(function (k) { return !have[k.toLowerCase()]; });
+      if (add.length) lists[name].addNegativeKeywords(add.map(function (k) { return '"' + k + '"'; }));
+      Logger.log('Negative list exists: ' + name + ' - new keywords added: ' + add.length);
+    }
   }));
   var preview = AdsApp.getExecutionInfo().isPreview();
   d.attach.forEach(safe('ATTACH', function (x) {
@@ -69,6 +85,12 @@ function main() {
     var r = b.build();
     if (r.isSuccessful()) { c.addSitelink(r.getResult()); nS++; } else errs.push('SITELINK ' + s.t + ': ' + r.getErrors().join(' | '));
   }));
+  var nR = 0;
+  Object.keys(camps).forEach(safe('REMOVE OLD CALLOUT', function (cn) {
+    var c = camps[cn], it = c.extensions().callouts().get(), del = [];
+    while (it.hasNext()) { var x = it.next(); if (OLD_CALLOUTS.indexOf(x.getText()) >= 0) del.push(x); }
+    del.forEach(function (x) { c.removeCallout(x); nR++; });
+  }));
   d.callouts.forEach(safe('CALLOUT', function (o) {
     var c = camps[o.c]; if (!c) { errs.push('CALLOUT campaign not found: ' + o.c); return; }
     var have = {}, it = c.extensions().callouts().get();
@@ -77,6 +99,6 @@ function main() {
     var r = AdsApp.extensions().newCalloutBuilder().withText(o.t).build();
     if (r.isSuccessful()) { c.addCallout(r.getResult()); nC++; } else errs.push('CALLOUT ' + o.t + ': ' + r.getErrors().join(' | '));
   }));
-  Logger.log('Sitelinks added: ' + nS + ', callouts added: ' + nC);
+  Logger.log('Sitelinks added: ' + nS + ', callouts added: ' + nC + ', old callouts removed: ' + nR);
   Logger.log(errs.length ? 'ERRORS (' + errs.length + '):\n' + errs.join('\n') : 'DONE - 0 errors');
 }

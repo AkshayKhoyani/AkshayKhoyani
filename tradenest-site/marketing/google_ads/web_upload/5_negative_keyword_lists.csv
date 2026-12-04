@@ -1,12 +1,23 @@
 Action,Negative keyword list name,Negative keyword,Keyword or list,Match type
+Add,TN Negatives - Common,1 kg,Keyword,Phrase match
 Add,TN Negatives - Common,1 kg pack,Keyword,Phrase match
 Add,TN Negatives - Common,100g,Keyword,Phrase match
+Add,TN Negatives - Common,1kg,Keyword,Phrase match
+Add,TN Negatives - Common,2 kg,Keyword,Phrase match
 Add,TN Negatives - Common,200g,Keyword,Phrase match
+Add,TN Negatives - Common,250g,Keyword,Phrase match
+Add,TN Negatives - Common,2kg,Keyword,Phrase match
+Add,TN Negatives - Common,5 kg,Keyword,Phrase match
+Add,TN Negatives - Common,500 gm,Keyword,Phrase match
+Add,TN Negatives - Common,500g,Keyword,Phrase match
+Add,TN Negatives - Common,5kg,Keyword,Phrase match
 Add,TN Negatives - Common,aldi,Keyword,Phrase match
 Add,TN Negatives - Common,amazon,Keyword,Phrase match
+Add,TN Negatives - Common,asda,Keyword,Phrase match
 Add,TN Negatives - Common,at home,Keyword,Phrase match
 Add,TN Negatives - Common,benefits,Keyword,Phrase match
 Add,TN Negatives - Common,business plan,Keyword,Phrase match
+Add,TN Negatives - Common,buy online,Keyword,Phrase match
 Add,TN Negatives - Common,calories,Keyword,Phrase match
 Add,TN Negatives - Common,capsules,Keyword,Phrase match
 Add,TN Negatives - Common,careers,Keyword,Phrase match
@@ -15,20 +26,30 @@ Add,TN Negatives - Common,costco,Keyword,Phrase match
 Add,TN Negatives - Common,diy,Keyword,Phrase match
 Add,TN Negatives - Common,dosage,Keyword,Phrase match
 Add,TN Negatives - Common,dryer machine,Keyword,Phrase match
+Add,TN Negatives - Common,ebay,Keyword,Phrase match
+Add,TN Negatives - Common,etsy,Keyword,Phrase match
+Add,TN Negatives - Common,flipkart,Keyword,Phrase match
 Add,TN Negatives - Common,for face,Keyword,Phrase match
 Add,TN Negatives - Common,for hair,Keyword,Phrase match
+Add,TN Negatives - Common,for home,Keyword,Phrase match
 Add,TN Negatives - Common,for skin,Keyword,Phrase match
 Add,TN Negatives - Common,free download,Keyword,Phrase match
 Add,TN Negatives - Common,grow,Keyword,Phrase match
+Add,TN Negatives - Common,holland and barrett,Keyword,Phrase match
+Add,TN Negatives - Common,home use,Keyword,Phrase match
 Add,TN Negatives - Common,homemade,Keyword,Phrase match
+Add,TN Negatives - Common,household,Keyword,Phrase match
 Add,TN Negatives - Common,how to,Keyword,Phrase match
 Add,TN Negatives - Common,how to make,Keyword,Phrase match
+Add,TN Negatives - Common,iherb,Keyword,Phrase match
 Add,TN Negatives - Common,in hindi,Keyword,Phrase match
 Add,TN Negatives - Common,job,Keyword,Phrase match
 Add,TN Negatives - Common,jobs,Keyword,Phrase match
+Add,TN Negatives - Common,kroger,Keyword,Phrase match
 Add,TN Negatives - Common,lidl,Keyword,Phrase match
 Add,TN Negatives - Common,machine,Keyword,Phrase match
 Add,TN Negatives - Common,meaning,Keyword,Phrase match
+Add,TN Negatives - Common,morrisons,Keyword,Phrase match
 Add,TN Negatives - Common,near me,Keyword,Phrase match
 Add,TN Negatives - Common,nutrition facts,Keyword,Phrase match
 Add,TN Negatives - Common,plant,Keyword,Phrase match
@@ -42,26 +63,37 @@ Add,TN Negatives - Common,sainsbury,Keyword,Phrase match
 Add,TN Negatives - Common,salary,Keyword,Phrase match
 Add,TN Negatives - Common,seeds for planting,Keyword,Phrase match
 Add,TN Negatives - Common,side effects,Keyword,Phrase match
+Add,TN Negatives - Common,small pack,Keyword,Phrase match
+Add,TN Negatives - Common,small quantity,Keyword,Phrase match
 Add,TN Negatives - Common,tablets,Keyword,Phrase match
 Add,TN Negatives - Common,tesco,Keyword,Phrase match
+Add,TN Negatives - Common,trader joe,Keyword,Phrase match
 Add,TN Negatives - Common,tree,Keyword,Phrase match
 Add,TN Negatives - Common,uses,Keyword,Phrase match
+Add,TN Negatives - Common,waitrose,Keyword,Phrase match
 Add,TN Negatives - Common,walmart,Keyword,Phrase match
 Add,TN Negatives - Common,weight loss,Keyword,Phrase match
+Add,TN Negatives - Common,whole foods,Keyword,Phrase match
 Add,TN Negatives - Common,wikipedia,Keyword,Phrase match
 Add,TN Negatives - Common,woolworths,Keyword,Phrase match
+Add,TN Negatives - Italy IT,500 g,Keyword,Phrase match
 Add,TN Negatives - Italy IT,benefici,Keyword,Phrase match
 Add,TN Negatives - Italy IT,capsule,Keyword,Phrase match
 Add,TN Negatives - Italy IT,come fare,Keyword,Phrase match
 Add,TN Negatives - Italy IT,controindicazioni,Keyword,Phrase match
 Add,TN Negatives - Italy IT,fatto in casa,Keyword,Phrase match
 Add,TN Negatives - Italy IT,lavoro,Keyword,Phrase match
+Add,TN Negatives - Italy IT,negozio online,Keyword,Phrase match
 Add,TN Negatives - Italy IT,proprietà,Keyword,Phrase match
 Add,TN Negatives - Italy IT,ricetta,Keyword,Phrase match
 Add,TN Negatives - Italy IT,ricette,Keyword,Phrase match
+Add,TN Negatives - Italy IT,uso domestico,Keyword,Phrase match
+Add,TN Negatives - Germany DE,500 g,Keyword,Phrase match
+Add,TN Negatives - Germany DE,für zuhause,Keyword,Phrase match
 Add,TN Negatives - Germany DE,kapseln,Keyword,Phrase match
 Add,TN Negatives - Germany DE,kaufen dm,Keyword,Phrase match
 Add,TN Negatives - Germany DE,nebenwirkungen,Keyword,Phrase match
+Add,TN Negatives - Germany DE,online kaufen,Keyword,Phrase match
 Add,TN Negatives - Germany DE,rezept,Keyword,Phrase match
 Add,TN Negatives - Germany DE,rezepte,Keyword,Phrase match
 Add,TN Negatives - Germany DE,rossmann,Keyword,Phrase match
