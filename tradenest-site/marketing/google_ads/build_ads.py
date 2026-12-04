@@ -66,7 +66,7 @@ G = [
 ]
 
 COMMON_H = ["Tradenest Naturals", "MOQ Just 5 Kg", "Free Samples on Request", "Private Label Available",
-            "FSSAI & IEC Registered", "Export Docs Support", "Get a Quote in 24 Hours", "Ships Worldwide from India",
+            "FSSAI & IEC Registered", "Export Docs Support", "Quote in 1 Business Day", "Ships Worldwide from India",
             "Spec Sheet with Every Quote", "WhatsApp Our Export Desk"]
 DESC = ["Bulk powders from India. MOQ 5 Kg, free samples and spec sheet with every quote.",
         "FSSAI and IEC registered exporter. Private label packing and worldwide shipping.",
@@ -95,7 +95,7 @@ NATIVE = [
    ("Polveri Botaniche", ["moringa in polvere ingrosso", "ashwagandha polvere ingrosso", "polveri vegetali ingrosso", "fornitore materie prime erboristeria",
                           "polvere di frutta ingrosso", "polvere di barbabietola", "materie prime integratori botanici"])],
   ["Tradenest Naturals", "Ordine Minimo 5 Kg", "Campioni su Richiesta", "Private Label", "Spezie e Erbe dall'India",
-   "Polveri Disidratate", "Polveri Atomizzate", "Registrati FSSAI e IEC", "Preventivo in 24 Ore", "Spedizioni in Italia",
+   "Polveri Disidratate", "Polveri Atomizzate", "Registrati FSSAI e IEC", "Preventivo in 1 Giorno", "Spedizioni in Italia",
    "Oltre 80 Ingredienti", "Scheda Tecnica Inclusa"],
   ["Polveri disidratate, spezie ed erbe dall'India. Ordine minimo 5 Kg e campioni gratuiti.",
    "Esportatore registrato FSSAI e IEC. Private label, spedizioni via mare o aerea.",
@@ -107,7 +107,7 @@ NATIVE = [
    ("Pflanzenpulver", ["moringa pulver großhandel", "ashwagandha pulver großhandel", "gemüsepulver großhandel", "fruchtpulver großhandel",
                        "rote bete pulver großhandel", "zwiebelpulver großhandel", "superfood pulver großhandel"])],
   ["Tradenest Naturals", "Mindestmenge nur 5 Kg", "Muster auf Anfrage", "Private Label möglich", "Gewürze aus Indien",
-   "Getrocknete Pulver", "Sprühgetrocknete Pulver", "FSSAI & IEC registriert", "Angebot in 24 Stunden", "Versand nach Deutschland",
+   "Getrocknete Pulver", "Sprühgetrocknete Pulver", "FSSAI & IEC registriert", "Angebot in 1 Werktag", "Versand nach Deutschland",
    "Über 80 Zutaten", "Spezifikation inklusive"],
   ["Getrocknete Pulver, Gewürze und Kräuter aus Indien. Ab 5 Kg, Muster auf Anfrage.",
    "FSSAI- und IEC-registriert. Private Label, Versand per See- oder Luftfracht.",
