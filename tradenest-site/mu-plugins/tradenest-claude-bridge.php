@@ -4,7 +4,7 @@
  * Description: Keeps on-site trust claims accurate (FSSAI + IEC only), cleans robots.txt, and exposes
  *              product display fields (name/SKU, tagline) to the REST API for admin editing.
  *              Delete this file to revert every change it makes.
- * Version: 1.8.2
+ * Version: 1.9.0
  *
  * @package Tradenest
  */
@@ -1205,8 +1205,9 @@ TNJS
 	60
 );
 
-// 25) Lead tracking for Google Analytics 4 / Google Ads: WhatsApp, email and phone clicks, quote-form submits, spec PDF downloads.
-// Sends GA4 'generate_lead' (method = whatsapp | email | phone | quote_form) so it can be marked a key event and imported into Google Ads.
+// 25) Lead tracking for Google Analytics 4 / Google Ads (+ Meta Pixel when configured): WhatsApp, email and phone clicks,
+//     successful quote-form submits (counted only when the theme shows its success panel), spec PDF downloads.
+//     Sends GA4 'generate_lead' (method = whatsapp | email | phone | quote_form) and Meta 'Lead'.
 add_action(
 	'wp_footer',
 	function () {
@@ -1214,12 +1215,52 @@ add_action(
 			return;
 		}
 		echo "<script id=\"tn-lead-tracking\">(function(){function ev(n,p){if(typeof window.gtag==='function'){window.gtag('event',n,p);}else{(window.dataLayer=window.dataLayer||[]).push(Object.assign({event:n},p));}}"
+			. "function lead(m,h){ev('generate_lead',{method:m,link_url:h||'',page_location:location.href});if(typeof window.fbq==='function'){window.fbq('track','Lead',{content_category:m});}}"
 			. "document.addEventListener('click',function(e){var a=e.target&&e.target.closest?e.target.closest('a[href]'):null;if(!a){return;}var h=a.getAttribute('href')||'',m='';"
 			. "if(/wa\\.me|api\\.whatsapp\\.com|^whatsapp:/i.test(h)){m='whatsapp';}else if(/^mailto:/i.test(h)){m='email';}else if(/^tel:/i.test(h)){m='phone';}"
 			. "else if(/\\.pdf(\\?|#|$)/i.test(h)){ev('file_download',{file_extension:'pdf',link_url:h});return;}"
-			. "if(m){ev('generate_lead',{method:m,link_url:h,page_location:location.href});}},true);"
-			. "document.addEventListener('submit',function(e){var f=e.target;if(f&&f.matches&&f.matches('[data-inquiry-form]')){ev('generate_lead',{method:'quote_form',page_location:location.href});}},true);})();</script>\n";
+			. "if(m){lead(m,h);}},true);"
+			. "document.addEventListener('submit',function(e){var f=e.target;if(!(f&&f.matches&&f.matches('[data-inquiry-form]'))){return;}var c=f.closest('[data-inquiry-modal]')||f.parentNode,pn=c?c.querySelector('[data-inquiry-success]'):null;"
+			. "if(!pn){lead('quote_form');return;}var t=0,iv=setInterval(function(){t++;if(!pn.classList.contains('hidden')){clearInterval(iv);lead('quote_form');}else if(t>80){clearInterval(iv);}},250);},true);})();</script>\n";
 	},
 	99
 );
 
+// 26) Cookie consent (EEA / UK / Switzerland visitors, detected by browser time zone) wired to the WP Consent API, which
+//     Site Kit turns into Google Consent Mode updates. Optional Meta Pixel from the config key "meta_pixel" (digits only):
+//     loads at once outside Europe, and in Europe only after the visitor accepts. Links to #cookie-settings reopen the banner.
+add_filter(
+	'wp_get_consent_type',
+	function () {
+		return 'optin';
+	}
+);
+add_action(
+	'wp_footer',
+	function () {
+		if ( is_admin() ) {
+			return;
+		}
+		$pixel = preg_replace( '/\D/', '', (string) tn_bridge_config( 'meta_pixel', '' ) );
+		$css   = '#tn-cc{position:fixed;left:16px;bottom:16px;z-index:2147483000;max-width:400px;background:#fff;color:#1A1D20;border-radius:18px;box-shadow:0 24px 60px -20px rgba(0,0,0,.45);border:1px solid #e3e9e4;padding:18px 18px 16px;font:500 14px/1.55 "Plus Jakarta Sans",Inter,system-ui,sans-serif}'
+			. '#tn-cc[hidden]{display:none}#tn-cc b{display:block;font-size:15px;color:#0F382C;margin-bottom:4px}#tn-cc p{margin:0 0 12px;color:#4b5550}#tn-cc a{color:#144A3B;font-weight:700;text-decoration:underline}'
+			. '#tn-cc .tn-cc-b{display:flex;gap:8px}#tn-cc button{flex:1;min-height:42px;border-radius:999px;font:800 14px "Plus Jakarta Sans",Inter,sans-serif;cursor:pointer;border:2px solid #144A3B}'
+			. '#tn-cc .tn-cc-y{background:#144A3B;color:#fff}#tn-cc .tn-cc-n{background:#fff;color:#144A3B}@media(max-width:600px){#tn-cc{left:10px;right:10px;bottom:10px;max-width:none}body:has(.tnlp) #tn-cc{bottom:80px}}';
+		echo '<style id="tn-cc-css">' . $css . '</style>'
+			. '<div id="tn-cc" role="dialog" aria-live="polite" aria-label="Cookie consent" hidden><b>Cookies on Tradenest Naturals</b>'
+			. '<p>We use cookies to measure visits and the performance of our ads. You can accept or reject non-essential cookies. <a href="' . esc_url( home_url( '/privacy-policy/' ) ) . '">Privacy Policy</a></p>'
+			. '<div class="tn-cc-b"><button type="button" class="tn-cc-n" data-tn-cc="deny">Reject</button><button type="button" class="tn-cc-y" data-tn-cc="allow">Accept</button></div></div>' . "\n";
+		echo "<script id=\"tn-consent\">(function(){var PX='" . esc_js( $pixel ) . "',K='tn_consent',box=document.getElementById('tn-cc');"
+			. "var tz='';try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone||'';}catch(e){}var eu=/^Europe\\/|^Atlantic\\/(Reykjavik|Canary|Madeira|Azores|Faroe)/.test(tz);"
+			. "function get(){try{return localStorage.getItem(K);}catch(e){return null;}}function put(v){try{localStorage.setItem(K,v);}catch(e){}}"
+			. "function px(){if(!PX||window.fbq){return;}!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');window.fbq('init',PX);window.fbq('track','PageView');}"
+			. "function apply(v){var a=v==='allow'?'allow':'deny';if(typeof window.wp_set_consent==='function'){['statistics','statistics-anonymous','marketing','preferences'].forEach(function(c){window.wp_set_consent(c,a);});}"
+			. "else if(typeof window.gtag==='function'){var g=a==='allow'?'granted':'denied';window.gtag('consent','update',{ad_storage:g,ad_user_data:g,ad_personalization:g,analytics_storage:g,functionality_storage:g,personalization_storage:g});}"
+			. "if(a==='allow'){px();}}"
+			. "function choose(v){put(v);apply(v);if(box){box.hidden=true;}}"
+			. "if(box){box.addEventListener('click',function(e){var b=e.target.closest('[data-tn-cc]');if(b){choose(b.getAttribute('data-tn-cc'));}});}"
+			. "document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href$=\"#cookie-settings\"]');if(a&&box){e.preventDefault();box.hidden=false;}});"
+			. "var v=get();if(!eu){apply(v==='deny'?'deny':'allow');}else if(v){apply(v);}else if(box){box.hidden=false;}})();</script>\n";
+	},
+	98
+);
