@@ -19,8 +19,8 @@ Set up my website https://employmentjunction.in/ in Google News Publisher Center
    - Short description: "Employment Junction publishes daily Sarkari Naukri updates for India – latest government job notifications, results, admit cards, answer keys, exam dates, syllabus and free mock tests, verified from official notifications."
    Save.
 4. Visual styles / Logos: the logo files must be uploaded from my computer, so first open these two links in new tabs and save each image (ask me to save them if you cannot):
-   - Square logo (512×512): https://employmentjunction.in/wp-content/uploads/2026/03/cropped-employmentjunction-logo-transparent.png
-   - Rectangular logo (800×324): https://employmentjunction.in/wp-content/uploads/2026/11/employmentjunction-logo-optimized.png
+   - Square logo (1024×1024): https://employmentjunction.in/wp-content/uploads/ej-brand/ej-news-logo-square.png
+   - Rectangular logo (862×368): https://employmentjunction.in/wp-content/uploads/ej-brand/ej-news-logo-wide.png
    Then in "Visual styles" click upload for each logo slot and ask me to pick the right file. Save.
 5. "Google News" → create the content sections (type: Feed) one by one, with these names and RSS URLs:
    - Latest Jobs → https://employmentjunction.in/jobs/feed/
