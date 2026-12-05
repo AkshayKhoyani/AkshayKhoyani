@@ -1,0 +1,180 @@
+{
+ "id": "general-science",
+ "order": 10,
+ "title": "General Science Notes for Railway, SSC & State Exams",
+ "intro": "General Science forms a large part of the General Awareness section in RRB NTPC, RRB Group D, RRB ALP, SSC CGL, SSC CHSL, SSC MTS and many state-level exams, and most questions come from NCERT Science books of classes 6 to 10. These notes cover the key concepts, laws, formulas, chemical names and biology facts that are asked again and again. Read a section, then revise the quick-revision list daily, and solve the worked examples yourself once.",
+ "sections": [
+  {
+   "h": "Physics: Motion, Force and Units",
+   "points": [
+    "Distance is the total path length covered and is a scalar, while displacement is the shortest distance from start to end in a given direction and is a vector.",
+    "Speed = distance ÷ time, velocity is speed in a given direction, and acceleration = change in velocity ÷ time, measured in m/s².",
+    "The equations of uniformly accelerated motion are v = u + at, s = ut + ½at² and v² = u² + 2as.",
+    "Example: a car starting from rest with an acceleration of 2 m/s² reaches a speed of 10 m/s in 5 seconds and covers 25 m in that time.",
+    "Newton's first law (law of inertia) says a body stays at rest or in uniform motion unless an external force acts on it.",
+    "Newton's second law gives F = ma, and the SI unit of force is the newton (N), where 1 N = 1 kg·m/s².",
+    "Newton's third law says that every action has an equal and opposite reaction, which explains the recoil of a gun and the motion of a rocket.",
+    "Momentum = mass × velocity, and the acceleration due to gravity near the Earth's surface is about 9.8 m/s².",
+    "Mass is the amount of matter in a body and does not change from place to place, while weight (= mg) is the force of gravity on it and is less on the Moon (about one-sixth).",
+    "The seven SI base units are metre (length), kilogram (mass), second (time), ampere (current), kelvin (temperature), mole (amount of substance) and candela (luminous intensity)."
+   ]
+  },
+  {
+   "h": "Physics: Work, Energy, Sound and Heat",
+   "points": [
+    "Work = force × displacement in the direction of the force, and its SI unit is the joule (J); for example, a 10 N force moving a body 5 m does 50 J of work.",
+    "Kinetic energy = ½mv², so a 2 kg body moving at 3 m/s has 9 J of kinetic energy.",
+    "Potential energy due to height = mgh, and by the law of conservation of energy, energy can neither be created nor destroyed but only changed from one form to another.",
+    "Power = work ÷ time, its SI unit is the watt (W), and 1 horsepower is about 746 W.",
+    "Sound is a mechanical wave that needs a medium and cannot travel through vacuum, and it travels fastest in solids, slower in liquids and slowest in gases.",
+    "Humans can hear frequencies from about 20 Hz to 20,000 Hz; sound below 20 Hz is infrasonic and above 20,000 Hz is ultrasonic.",
+    "Bats and dolphins use ultrasound, and SONAR uses ultrasound to measure the depth of the sea and locate underwater objects.",
+    "An echo is a reflected sound that is heard clearly only if the reflecting surface is at least about 17 m away in air.",
+    "Temperature scales are related by F = (9/5)C + 32 and K = C + 273.15, so normal body temperature of 37 °C equals 98.6 °F, and −40 °C equals −40 °F.",
+    "Heat flows by conduction in solids, by convection in liquids and gases, and by radiation, which needs no medium."
+   ]
+  },
+  {
+   "h": "Physics: Light",
+   "points": [
+    "Light travels in a straight line, and its speed in vacuum is about 3 × 10⁸ m/s.",
+    "In reflection, the angle of incidence equals the angle of reflection, and a plane mirror forms a virtual, erect image of the same size.",
+    "A concave mirror is used in torches, vehicle headlights and by dentists, while a convex mirror is used as a rear-view mirror because it gives a wider field of view.",
+    "Refraction is the bending of light when it passes from one medium to another, and the refractive index n = speed of light in vacuum ÷ speed of light in the medium.",
+    "The mirror formula is 1/v + 1/u = 1/f and the lens formula is 1/v − 1/u = 1/f, using the NCERT sign convention.",
+    "Power of a lens P = 1/f with f in metres, its unit is the dioptre (D), and a convex lens of focal length 50 cm has a power of +2 D.",
+    "Myopia (short-sightedness) is corrected by a concave lens, while hypermetropia (long-sightedness) is corrected by a convex lens.",
+    "Dispersion is the splitting of white light into seven colours by a prism, and the rainbow is formed by dispersion of sunlight in water droplets.",
+    "The sky looks blue because of the scattering of light by particles in the air, and twinkling of stars is due to atmospheric refraction.",
+    "Total internal reflection makes diamonds sparkle and is used in optical fibres."
+   ]
+  },
+  {
+   "h": "Physics: Electricity and Magnetism",
+   "points": [
+    "Electric current is the rate of flow of charge, measured in amperes (A) with an ammeter connected in series, while potential difference is measured in volts (V) with a voltmeter connected in parallel.",
+    "Ohm's law says V = IR at constant temperature, where R is resistance measured in ohms (Ω).",
+    "In series, resistances add (R = R₁ + R₂ + R₃), while in parallel 1/R = 1/R₁ + 1/R₂ + 1/R₃; so 2 Ω, 3 Ω and 6 Ω give 11 Ω in series and 1 Ω in parallel.",
+    "Electric power P = VI = I²R = V²/R, so a 100 W bulb on 220 V draws about 0.45 A and has a resistance of 484 Ω.",
+    "The commercial unit of electrical energy is the kilowatt-hour (kWh), where 1 kWh = 3.6 × 10⁶ J, and a 100 W bulb used for 10 hours consumes 1 kWh.",
+    "Household appliances are connected in parallel so that each gets the full voltage and can be switched on or off independently.",
+    "A fuse works on the heating effect of current and melts to break the circuit when too much current flows, and earthing protects users from electric shocks.",
+    "A magnet has north and south poles; like poles repel and unlike poles attract, and a freely suspended magnet points in the north–south direction.",
+    "An electric current produces a magnetic field (shown by Oersted), and Fleming's left-hand rule gives the direction of force on a current-carrying conductor, which is the basis of an electric motor.",
+    "Electromagnetic induction (Faraday) produces current in a coil by changing the magnetic field, which is the basis of the electric generator, and Fleming's right-hand rule gives the direction of the induced current."
+   ]
+  },
+  {
+   "h": "Chemistry: Matter and Atoms",
+   "points": [
+    "Matter exists mainly in three states – solid, liquid and gas – and changes from one state to another by changing temperature or pressure.",
+    "Sublimation is the direct change of a solid into a gas without becoming liquid, as seen in camphor, naphthalene and dry ice.",
+    "Evaporation is a surface process that causes cooling and happens at all temperatures, while boiling happens throughout the liquid at a fixed temperature.",
+    "An element has only one kind of atom, a compound has two or more elements chemically combined in a fixed ratio, and a mixture has substances physically mixed in any ratio.",
+    "J.J. Thomson discovered the electron, Ernest Rutherford discovered the nucleus through his gold-foil experiment, and James Chadwick discovered the neutron in 1932.",
+    "Atomic number is the number of protons in an atom, and mass number is the total number of protons and neutrons.",
+    "Isotopes have the same atomic number but different mass numbers (for example protium, deuterium and tritium of hydrogen), while isobars have the same mass number but different atomic numbers.",
+    "Electrons fill shells K, L, M and N, holding at most 2, 8, 18 and 32 electrons, following the rule 2n².",
+    "Avogadro's number, 6.022 × 10²³, is the number of particles in one mole of a substance.",
+    "In the modern periodic table, elements are arranged by increasing atomic number, with 18 groups and 7 periods."
+   ]
+  },
+  {
+   "h": "Chemistry: Acids, Bases, Salts, Metals and Non-metals",
+   "points": [
+    "Acids are sour, turn blue litmus red and have a pH less than 7, while bases are bitter, soapy, turn red litmus blue and have a pH more than 7.",
+    "A pH of 7 is neutral (pure water), and the reaction of an acid with a base to form salt and water is called neutralisation.",
+    "Natural acids include citric acid in lemon and orange, lactic acid in curd, tartaric acid in tamarind, acetic acid in vinegar and methanoic (formic) acid in ant and nettle stings.",
+    "The stomach produces hydrochloric acid for digestion, and antacids such as milk of magnesia (magnesium hydroxide) neutralise excess acid.",
+    "Metals are usually lustrous, malleable, ductile and good conductors of heat and electricity, while most non-metals are dull, brittle and poor conductors.",
+    "Mercury is the only metal that is liquid at room temperature, and bromine is the only liquid non-metal.",
+    "Silver and copper are the best conductors of electricity, gold and silver are the most malleable and ductile metals, and graphite is a non-metal that conducts electricity.",
+    "Sodium and potassium are so reactive that they are stored in kerosene, while white phosphorus is stored in water.",
+    "Rusting of iron needs both air (oxygen) and water, and it is prevented by painting, oiling or galvanisation (coating with zinc).",
+    "An alloy is a mixture of a metal with other elements: brass is copper and zinc, bronze is copper and tin, and stainless steel is iron with chromium and nickel."
+   ]
+  },
+  {
+   "h": "Chemistry: Common Compounds and Carbon Compounds",
+   "points": [
+    "Common salt is sodium chloride (NaCl), baking soda is sodium hydrogen carbonate (NaHCO₃) and washing soda is sodium carbonate decahydrate (Na₂CO₃·10H₂O).",
+    "Bleaching powder is calcium oxychloride (CaOCl₂), plaster of Paris is calcium sulphate hemihydrate (CaSO₄·½H₂O) and gypsum is CaSO₄·2H₂O.",
+    "Quicklime is calcium oxide (CaO), slaked lime is calcium hydroxide (Ca(OH)₂) and limestone, chalk and marble are forms of calcium carbonate (CaCO₃).",
+    "Caustic soda is sodium hydroxide (NaOH), blue vitriol is copper sulphate (CuSO₄·5H₂O), green vitriol is ferrous sulphate (FeSO₄·7H₂O) and laughing gas is nitrous oxide (N₂O).",
+    "Dry ice is solid carbon dioxide, and rust is hydrated iron(III) oxide (Fe₂O₃·xH₂O).",
+    "Carbon has a valency of 4 and forms a very large number of compounds because of catenation, its ability to form long chains with other carbon atoms.",
+    "Diamond and graphite are allotropes of carbon: diamond is the hardest natural substance, while graphite is soft, slippery and used as a lubricant and in pencils.",
+    "Alkanes have the general formula CₙH₂ₙ₊₂, alkenes CₙH₂ₙ and alkynes CₙH₂ₙ₋₂, and successive members of a homologous series differ by a CH₂ unit.",
+    "Methane (CH₄) is the main component of natural gas, CNG and biogas, while LPG is mainly butane.",
+    "Ethanol (C₂H₅OH) is the alcohol in drinks and is used as a fuel, vinegar is a dilute solution of ethanoic (acetic) acid, and soap is made from oils and an alkali by saponification."
+   ]
+  },
+  {
+   "h": "Biology: Cell, Plants and Heredity",
+   "points": [
+    "Robert Hooke first observed cells in a cork slice in 1665, and Robert Brown discovered the nucleus in 1831.",
+    "Schleiden and Schwann proposed the cell theory, which states that all plants and animals are made of cells and the cell is the basic unit of life.",
+    "Mitochondria are called the powerhouse of the cell, ribosomes make proteins, and lysosomes are called the suicide bags of the cell.",
+    "Plant cells have a cell wall made of cellulose, chloroplasts and a large central vacuole, which animal cells lack.",
+    "In photosynthesis, green plants use sunlight and chlorophyll to make glucose from carbon dioxide and water, releasing oxygen: 6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂.",
+    "Xylem carries water and minerals from the roots upward, while phloem carries food made in the leaves to other parts of the plant.",
+    "Transpiration is the loss of water vapour from plants, mostly through stomata on the leaves.",
+    "Gregor Mendel is called the Father of Genetics and did his experiments on pea plants.",
+    "In a monohybrid cross, the F₂ generation shows a phenotypic ratio of 3:1, and in a dihybrid cross it shows 9:3:3:1.",
+    "Humans have 23 pairs (46) of chromosomes; females are XX and males are XY, so the sex of the child is decided by the father's chromosome."
+   ]
+  },
+  {
+   "h": "Biology: Human Body Systems",
+   "points": [
+    "The human heart has four chambers – two atria and two ventricles – and arteries carry blood away from the heart while veins carry blood to the heart.",
+    "Red blood cells contain haemoglobin and carry oxygen, white blood cells fight infection and platelets help in blood clotting.",
+    "Karl Landsteiner discovered the ABO blood groups; group O is called the universal donor and group AB the universal recipient.",
+    "Normal blood pressure of an adult is about 120/80 mm Hg, where 120 is systolic and 80 is diastolic pressure.",
+    "Digestion begins in the mouth, where saliva contains the enzyme amylase that starts breaking down starch, and most digestion and absorption happen in the small intestine.",
+    "The liver is the largest gland in the body and produces bile, which helps digest fats, and the skin is the largest organ.",
+    "An adult human has 206 bones; the femur (thigh bone) is the longest and the stapes in the ear is the smallest.",
+    "The kidneys filter blood and form urine, and the nephron is the basic filtering unit of the kidney.",
+    "The pancreas produces insulin, and lack of insulin causes diabetes, while the thyroid makes thyroxine, which needs iodine.",
+    "The brain's cerebrum controls thinking and voluntary actions, the cerebellum maintains balance and posture, and the medulla controls involuntary actions such as breathing and heartbeat."
+   ]
+  },
+  {
+   "h": "Biology: Nutrition, Vitamins and Diseases",
+   "points": [
+    "The main nutrients are carbohydrates, proteins, fats, vitamins, minerals, water and dietary fibre (roughage).",
+    "Deficiency of vitamin A causes night blindness, vitamin B1 (thiamine) causes beriberi, vitamin C causes scurvy and vitamin D causes rickets.",
+    "Vitamin K is needed for blood clotting, vitamin B12 deficiency causes pernicious anaemia, and vitamins A, D, E and K are fat-soluble while B and C are water-soluble.",
+    "Iron deficiency causes anaemia and iodine deficiency causes goitre, while calcium is needed for strong bones and teeth.",
+    "Kwashiorkor is caused by a lack of protein, while marasmus is caused by a lack of both protein and energy (calories).",
+    "Tuberculosis, cholera and typhoid are bacterial diseases, and tuberculosis is caused by Mycobacterium tuberculosis.",
+    "Polio, measles, chickenpox, influenza, dengue and AIDS are viral diseases, and AIDS is caused by HIV.",
+    "Malaria is caused by the protozoan Plasmodium and spread by the female Anopheles mosquito, while dengue is spread by the Aedes mosquito.",
+    "Ringworm and athlete's foot are fungal infections of the skin.",
+    "Edward Jenner developed the first vaccine against smallpox, Alexander Fleming discovered penicillin, and Louis Pasteur developed the rabies vaccine."
+   ]
+  }
+ ],
+ "quick_revision": [
+  "v = u + at; s = ut + ½at²; v² = u² + 2as.",
+  "F = ma; 1 N = 1 kg·m/s²; g ≈ 9.8 m/s².",
+  "KE = ½mv²; PE = mgh; 1 hp ≈ 746 W.",
+  "Speed of light in vacuum ≈ 3 × 10⁸ m/s; sound cannot travel in vacuum.",
+  "Audible range: 20 Hz to 20,000 Hz.",
+  "Myopia → concave lens; hypermetropia → convex lens.",
+  "Power of lens P = 1/f (metres), unit dioptre.",
+  "V = IR; P = VI; 1 kWh = 3.6 × 10⁶ J.",
+  "Motor – Fleming's left-hand rule; generator – right-hand rule.",
+  "37 °C = 98.6 °F; −40 °C = −40 °F; K = C + 273.15.",
+  "Electron – Thomson; nucleus – Rutherford; neutron – Chadwick (1932).",
+  "pH < 7 acidic, 7 neutral, > 7 basic.",
+  "Mercury – liquid metal; bromine – liquid non-metal.",
+  "Baking soda NaHCO₃; washing soda Na₂CO₃·10H₂O; bleaching powder CaOCl₂.",
+  "Plaster of Paris CaSO₄·½H₂O; gypsum CaSO₄·2H₂O.",
+  "Mitochondria – powerhouse; lysosomes – suicide bags.",
+  "Mendel's ratios: 3:1 (monohybrid), 9:3:3:1 (dihybrid).",
+  "206 bones; femur longest; stapes smallest.",
+  "Vitamin A – night blindness; B1 – beriberi; C – scurvy; D – rickets.",
+  "Malaria – Plasmodium via female Anopheles; dengue – virus via Aedes."
+ ]
+}

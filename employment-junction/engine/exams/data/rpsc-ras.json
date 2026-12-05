@@ -1,0 +1,610 @@
+{
+ "slug": "rpsc-ras",
+ "name": "RPSC RAS/RTS Combined Competitive Examination",
+ "short": "RPSC RAS",
+ "group": "UPSC & State PSC",
+ "order": 50,
+ "body": "Rajasthan Public Service Commission (RPSC), Ajmer",
+ "website": "https://rpsc.rajasthan.gov.in",
+ "tagline": "Rajasthan's premier administrative services exam – free guide to the RAS syllabus, pattern, strategy, books, PYQs and mock tests.",
+ "about": [
+  "The Rajasthan State and Subordinate Services Combined Competitive Examination, known as RAS/RTS, is conducted by the Rajasthan Public Service Commission (RPSC), Ajmer. It recruits officers for the Rajasthan Administrative Service (RAS), Rajasthan Police Service (RPS), Rajasthan Accounts Service, Rajasthan Tehsildar Service (RTS) and many other state and subordinate services.",
+  "Selection has three stages – a Preliminary exam (one objective paper on General Knowledge and General Science, screening only), a Main exam of four descriptive papers of 200 marks each, and an interview of 100 marks. The final merit is made from Mains and interview marks only.",
+  "Rajasthan's history, art, culture, geography, economy and administration form a large part of both Prelims and Mains, so Rajasthan GK is the backbone of RAS preparation. The Mains is known for short, precise answers with strict word limits, so regular writing practice in Hindi or English is essential."
+ ],
+ "posts": [
+  "Rajasthan Administrative Service (RAS)",
+  "Rajasthan Police Service (RPS)",
+  "Rajasthan Accounts Service",
+  "Rajasthan Tehsildar Service (RTS)",
+  "Rajasthan Co-operative Service",
+  "Rajasthan Industries Service",
+  "Rajasthan State Tax (Commercial Taxes) Service",
+  "Rajasthan Jail Service, Rajasthan Devasthan Service, Rajasthan Food & Civil Supplies Service",
+  "Rajasthan Women & Child Development, Labour Welfare, Excise and Transport services",
+  "Other state and subordinate services listed in the notification of each year"
+ ],
+ "calendar": [
+  [
+   "Notification & online application",
+   "as per the RPSC exam calendar – check the latest notification"
+  ],
+  [
+   "Preliminary Examination",
+   "usually a few months after the application window"
+  ],
+  [
+   "Prelims result",
+   "usually 1–2 months after the exam"
+  ],
+  [
+   "Main Examination",
+   "usually a few months after the Prelims result"
+  ],
+  [
+   "Interview",
+   "after the Mains result"
+  ],
+  [
+   "Final result",
+   "as announced by RPSC – check the official website"
+  ]
+ ],
+ "eligibility": {
+  "Qualification": "A bachelor's degree from a recognised university (or equivalent). Final-year students can usually apply for Prelims but must pass the degree before the Mains, as per the notification.",
+  "Age limit": "Usually 21 to 40 years, counted on the date given in the notification (normally 1 January of the year after the last date of application). Relaxation is given to reserved-category men and to women of Rajasthan, and to widows, divorcees, ex-servicemen and PwBD candidates, exactly as listed in the latest notification.",
+  "Number of attempts": "No fixed limit on attempts – you can appear as long as you are within the age limit.",
+  "Language": "Working knowledge of Hindi in Devanagari script and knowledge of Rajasthani culture are required, as stated in the rules.",
+  "Nationality & domicile": "Citizen of India. Reservation and age relaxation apply only to bona fide residents of Rajasthan in the reserved categories."
+ },
+ "stages": [
+  {
+   "name": "Preliminary Examination",
+   "nature": "Objective (MCQ) – one paper; screening only, marks not added to the final merit",
+   "papers": [
+    {
+     "paper": "General Knowledge and General Science",
+     "questions": 150,
+     "marks": 200,
+     "duration": "3 hours",
+     "negative": "1/3 of the marks of the question for each wrong answer",
+     "note": "Each question has five options – the fifth option (E) must be darkened if you do not attempt a question. Leaving more than 10% questions completely blank can lead to disqualification; check the OMR instructions in the latest notification."
+    }
+   ]
+  },
+  {
+   "name": "Main Examination",
+   "nature": "Descriptive (written) – 4 papers of 200 marks each (800 marks); no optional subject",
+   "papers": [
+    {
+     "paper": "Paper I – General Studies I",
+     "marks": 200,
+     "duration": "3 hours",
+     "note": "History, economics, sociology, management, accounting & auditing"
+    },
+    {
+     "paper": "Paper II – General Studies II",
+     "marks": 200,
+     "duration": "3 hours",
+     "note": "Administrative ethics, general science & technology, earth science (geography & geology)"
+    },
+    {
+     "paper": "Paper III – General Studies III",
+     "marks": 200,
+     "duration": "3 hours",
+     "note": "Indian political system, public administration, sports & yoga, behaviour and law"
+    },
+    {
+     "paper": "Paper IV – General Hindi and General English",
+     "marks": 200,
+     "duration": "3 hours",
+     "note": "General Hindi 120 marks + General English 80 marks"
+    }
+   ]
+  },
+  {
+   "name": "Interview (Personality Test)",
+   "nature": "100 marks – final merit = Mains (800) + Interview (100) = 900 marks",
+   "papers": []
+  }
+ ],
+ "syllabus": [
+  {
+   "paper": "Prelims – General Knowledge and General Science",
+   "units": [
+    {
+     "title": "History, art, culture, literature, tradition and heritage of Rajasthan",
+     "topics": [
+      "Pre-historic sites and major dynasties of Rajasthan",
+      "Administrative and revenue system of Rajput states",
+      "1857 and freedom movement, peasant and tribal movements, integration of Rajasthan",
+      "Architecture – forts, temples, step-wells; paintings and handicrafts",
+      "Folk music, dance, theatre, fairs, festivals, saints and folk deities",
+      "Rajasthani language and literature, dialects"
+     ]
+    },
+    {
+     "title": "Indian history",
+     "topics": [
+      "Ancient and medieval India – major dynasties, culture and administration",
+      "Modern India – British rule, socio-religious reform, national movement",
+      "Post-independence consolidation and reorganisation of states"
+     ]
+    },
+    {
+     "title": "Geography of the world and India",
+     "topics": [
+      "Major physical features, climate and natural resources",
+      "Environmental and ecological issues",
+      "Agriculture, industries and transport of India"
+     ]
+    },
+    {
+     "title": "Geography of Rajasthan",
+     "topics": [
+      "Physical divisions, climate and drainage",
+      "Soils, natural vegetation, wildlife and biodiversity",
+      "Agriculture, irrigation projects, minerals and energy",
+      "Population, desertification and drought"
+     ]
+    },
+    {
+     "title": "Indian Constitution, political system and governance",
+     "topics": [
+      "Constitution, Fundamental Rights, DPSP, Fundamental Duties",
+      "Union and State executive, legislature and judiciary",
+      "Constitutional and statutory bodies",
+      "Local self-government and Panchayati Raj"
+     ]
+    },
+    {
+     "title": "Political and administrative system of Rajasthan",
+     "topics": [
+      "Governor, Chief Minister, State Assembly, High Court",
+      "Rajasthan Public Service Commission and other state bodies",
+      "District administration and local bodies of Rajasthan",
+      "State Human Rights Commission, Lokayukta, State Election Commission"
+     ]
+    },
+    {
+     "title": "Economic concepts and Indian economy",
+     "topics": [
+      "Basic economics – national income, inflation, money, banking",
+      "Budget, fiscal policy and taxation",
+      "Growth, development, planning and economic reforms"
+     ]
+    },
+    {
+     "title": "Economy of Rajasthan",
+     "topics": [
+      "Agriculture, livestock and industries of Rajasthan",
+      "Infrastructure and resources",
+      "Major development and welfare schemes of the state",
+      "Budget and economic indicators of Rajasthan"
+     ]
+    },
+    {
+     "title": "Science and technology",
+     "topics": [
+      "Basics of everyday science",
+      "Electronics, computers, IT and communication",
+      "Space and defence technology",
+      "Nutrition, health and biotechnology",
+      "Science and technology development in Rajasthan"
+     ]
+    },
+    {
+     "title": "Reasoning and mental ability",
+     "topics": [
+      "Logical reasoning – statements, assumptions, analogy, coding",
+      "Mental ability – series, directions, relations",
+      "Basic numeracy – ratio, percentage, averages, interest, data interpretation"
+     ]
+    },
+    {
+     "title": "Current affairs",
+     "topics": [
+      "Major current events of Rajasthan, India and the world",
+      "Persons and places in the news",
+      "Games and sports"
+     ]
+    }
+   ]
+  },
+  {
+   "paper": "Mains – Paper I (General Studies I)",
+   "units": [
+    {
+     "title": "History",
+     "topics": [
+      "History, art, culture, literature and heritage of Rajasthan",
+      "Indian history and culture – ancient to modern",
+      "Modern world history – renaissance, revolutions, world wars, decolonisation"
+     ]
+    },
+    {
+     "title": "Economics",
+     "topics": [
+      "Indian economy – growth, planning, agriculture, industry, services, public finance",
+      "World economy – globalisation, trade, international institutions",
+      "Economy of Rajasthan – sectors, schemes and development issues"
+     ]
+    },
+    {
+     "title": "Sociology",
+     "topics": [
+      "Indian society – caste, class, family, social change",
+      "Tribal communities and social problems of Rajasthan"
+     ]
+    },
+    {
+     "title": "Management",
+     "topics": [
+      "Concepts of management, leadership and motivation",
+      "Marketing, human resource and strategic management basics"
+     ]
+    },
+    {
+     "title": "Accounting and auditing",
+     "topics": [
+      "Basics of financial accounting and statements",
+      "Auditing concepts and government accounting",
+      "Budgeting and financial control"
+     ]
+    }
+   ]
+  },
+  {
+   "paper": "Mains – Paper II (General Studies II)",
+   "units": [
+    {
+     "title": "Administrative ethics",
+     "topics": [
+      "Ethics and human values",
+      "Attitude, aptitude and emotional intelligence",
+      "Ethics in public administration, integrity and probity",
+      "Contributions of moral thinkers",
+      "Case studies"
+     ]
+    },
+    {
+     "title": "General science and technology",
+     "topics": [
+      "Physics, chemistry and life science basics",
+      "Computers, IT, space and defence technology",
+      "Biotechnology, health and nutrition",
+      "Agriculture, horticulture and animal husbandry with reference to Rajasthan"
+     ]
+    },
+    {
+     "title": "Earth science (geography and geology)",
+     "topics": [
+      "World geography – physical features, climate and resources",
+      "Geography of India",
+      "Geography of Rajasthan – physiography, water resources, minerals, environment",
+      "Geological concepts and natural hazards"
+     ]
+    }
+   ]
+  },
+  {
+   "paper": "Mains – Paper III (General Studies III)",
+   "units": [
+    {
+     "title": "Indian political system, world politics and current affairs",
+     "topics": [
+      "Constitution and its working",
+      "Political system and governance of Rajasthan",
+      "World politics and India's foreign policy",
+      "Current affairs of Rajasthan, India and the world"
+     ]
+    },
+    {
+     "title": "Public administration and management",
+     "topics": [
+      "Concepts and theories of public administration",
+      "Administrative structure of the Union and Rajasthan",
+      "Good governance, accountability, citizen services and e-governance",
+      "Control over administration"
+     ]
+    },
+    {
+     "title": "Sports and yoga, behaviour and law",
+     "topics": [
+      "Sports policy, major sports and players of Rajasthan",
+      "Yoga and its benefits",
+      "Behaviour – intelligence, personality, motivation, stress",
+      "Law – basic concepts, important acts, crimes against women and children, IPR and cyber laws"
+     ]
+    }
+   ]
+  },
+  {
+   "paper": "Mains – Paper IV (General Hindi and General English)",
+   "units": [
+    {
+     "title": "General Hindi (120 marks)",
+     "topics": [
+      "Grammar – sandhi, samas, upsarg, pratyay, synonyms, antonyms, idioms",
+      "Word and sentence correction",
+      "Paragraph and precis writing, expansion",
+      "Official letters, notifications and drafting",
+      "Essay writing in Hindi"
+     ]
+    },
+    {
+     "title": "General English (80 marks)",
+     "topics": [
+      "Grammar and usage – articles, tenses, voice, narration, prepositions",
+      "Vocabulary – synonyms, antonyms, one-word substitution, idioms",
+      "Translation from Hindi to English",
+      "Precis, paragraph and letter writing"
+     ]
+    }
+   ]
+  },
+  {
+   "paper": "Interview",
+   "units": [
+    {
+     "title": "Personality test",
+     "topics": [
+      "Character, personality, address and general awareness",
+      "Knowledge of Rajasthan and its culture",
+      "Suitability for the services"
+     ]
+    }
+   ]
+  }
+ ],
+ "strategy": {
+  "intro": "RAS needs a balance of Rajasthan GK, broad General Studies and crisp answer writing. A 12-month plan suits most first-time aspirants. Prepare Prelims and Mains together from the start, because the Mains syllabus covers and expands everything in Prelims.",
+  "phases": [
+   {
+    "title": "Months 1–3: Foundation",
+    "tasks": [
+     "Read NCERT History, Geography, Polity, Economy and Science (classes 6–12)",
+     "Read the Rajasthan board 'Rajasthan Adhyayan' books for state basics",
+     "Print the official RPSC syllabus and track it unit by unit",
+     "Solve the last 3–5 RAS Prelims papers once"
+    ]
+   },
+   {
+    "title": "Months 4–6: Rajasthan + standard books",
+    "tasks": [
+     "Cover Rajasthan history, art & culture, geography and economy in depth",
+     "Finish standard books for polity, economy and modern history",
+     "Begin writing short answers (15, 50 and 100-word types) daily",
+     "Take topic-wise tests, including Rajasthan GK"
+    ]
+   },
+   {
+    "title": "Months 7–9: Mains-specific subjects",
+    "tasks": [
+     "Prepare management, accounting & auditing, sociology and law basics",
+     "Study administrative ethics with case studies",
+     "Practise General Hindi and General English (Paper IV) weekly",
+     "Collect Rajasthan budget, Economic Review and scheme data"
+    ]
+   },
+   {
+    "title": "Months 10–11: Prelims mode",
+    "tasks": [
+     "Revise all notes 2–3 times",
+     "Attempt full-length Prelims mocks with the five-option OMR rule",
+     "Revise 12 months of Rajasthan and national current affairs"
+    ]
+   },
+   {
+    "title": "After Prelims: Mains and Interview",
+    "tasks": [
+     "Write full-length Mains mocks within the time and word limits",
+     "Revise Rajasthan facts and data for every paper",
+     "After Mains, prepare your bio-data, home-district and Rajasthan culture questions; practise mock interviews"
+    ]
+   }
+  ],
+  "tips": [
+   "Rajasthan GK is the core of RAS – history, art & culture, geography and economy of the state appear in every stage.",
+   "Always darken option E for questions you skip; leaving answers blank can cost marks or even disqualify you.",
+   "Wrong answers cost one-third of a question's marks, so guess only when you can eliminate options.",
+   "Mains answers have strict word limits – practise writing to the point in the given words.",
+   "Paper IV (Hindi 120 + English 80) is fully scoring; do not leave it for the last month.",
+   "Read the Rajasthan budget speech and Economic Review every year for the economy and schemes sections."
+  ]
+ },
+ "books": [
+  {
+   "subject": "Foundation",
+   "items": [
+    [
+     "NCERT History, Geography, Polity & Economics (Classes 6–12)",
+     "NCERT"
+    ],
+    [
+     "Rajasthan Adhyayan (Classes 9–12)",
+     "Board of Secondary Education, Rajasthan"
+    ]
+   ]
+  },
+  {
+   "subject": "Rajasthan History, Art & Culture",
+   "items": [
+    [
+     "Rajasthan ka Itihas, Kala evam Sanskriti",
+     "Hukam Chand Jain & Narayan Lal Mali"
+    ]
+   ]
+  },
+  {
+   "subject": "Rajasthan Geography",
+   "items": [
+    [
+     "Rajasthan ka Bhugol",
+     "H.M. Saxena"
+    ]
+   ]
+  },
+  {
+   "subject": "Rajasthan Economy",
+   "items": [
+    [
+     "Rajasthan Economic Review & Budget (latest)",
+     "Government of Rajasthan"
+    ]
+   ]
+  },
+  {
+   "subject": "Polity",
+   "items": [
+    [
+     "Indian Polity",
+     "M. Laxmikanth"
+    ]
+   ]
+  },
+  {
+   "subject": "Modern History",
+   "items": [
+    [
+     "A Brief History of Modern India",
+     "Rajiv Ahir (Spectrum)"
+    ]
+   ]
+  },
+  {
+   "subject": "Economy",
+   "items": [
+    [
+     "Indian Economy",
+     "Ramesh Singh"
+    ]
+   ]
+  },
+  {
+   "subject": "General Studies",
+   "items": [
+    [
+     "Lucent's General Knowledge",
+     "Lucent Publications"
+    ]
+   ]
+  },
+  {
+   "subject": "English",
+   "items": [
+    [
+     "High School English Grammar and Composition",
+     "Wren & Martin"
+    ]
+   ]
+  },
+  {
+   "subject": "Reasoning",
+   "items": [
+    [
+     "A Modern Approach to Verbal & Non-Verbal Reasoning",
+     "R.S. Aggarwal"
+    ]
+   ]
+  }
+ ],
+ "notes": [],
+ "mock_exam_keys": [],
+ "mock_topics": [
+  "Rajasthan GK",
+  "Constitution & Panchayati Raj",
+  "Ancient History",
+  "Medieval History",
+  "Modern History",
+  "Art & Culture",
+  "Indian Geography",
+  "World Geography",
+  "Economy",
+  "Environment",
+  "Physics",
+  "Chemistry",
+  "Biology",
+  "Current Affairs",
+  "Static GK"
+ ],
+ "pyq_keywords": [
+  "RPSC RAS",
+  "RAS Pre",
+  "RAS Mains"
+ ],
+ "job_search": "RPSC RAS",
+ "faqs": [
+  [
+   "What is the age limit for RPSC RAS?",
+   "Usually 21 to 40 years on the date given in the notification (normally 1 January of the year after the application closes). Reserved-category men, women, widows/divorcees, ex-servicemen and PwBD candidates of Rajasthan get relaxation as per the notification."
+  ],
+  [
+   "Is there negative marking in RAS Prelims?",
+   "Yes. One-third of the marks of a question is deducted for each wrong answer."
+  ],
+  [
+   "What is the option E rule in RAS Prelims?",
+   "Each question has five options; if you do not want to answer a question you must darken the fifth option (E). Leaving more than 10% of questions completely unmarked can lead to disqualification, as per the OMR instructions of the latest notification."
+  ],
+  [
+   "How many papers are there in RAS Mains?",
+   "Four descriptive papers of 200 marks each – GS I, GS II, GS III, and Paper IV (General Hindi 120 + General English 80). There is no optional subject."
+  ],
+  [
+   "What is the total marks for the RAS final merit?",
+   "Mains (800 marks) plus the interview (100 marks) – 900 marks in total. Prelims marks are not counted."
+  ],
+  [
+   "Can candidates from other states apply for RAS?",
+   "Yes, any Indian citizen meeting the eligibility can apply, but reservation and age relaxation are only for bona fide residents of Rajasthan."
+  ],
+  [
+   "How many attempts are allowed in RAS?",
+   "There is no fixed limit on attempts – you can appear as long as you meet the age limit."
+  ],
+  [
+   "Are Employment Junction RAS mock tests free?",
+   "Yes – all syllabus pages, previous year papers, Rajasthan GK tests and mock tests on Employment Junction are free, with no login."
+  ]
+ ],
+ "sources": [
+  "https://rpsc.rajasthan.gov.in"
+ ],
+ "last_checked": "2026-11-29",
+ "official_verified": false,
+ "linked_notes": [
+  [
+   "upsc-cse",
+   "indian-polity"
+  ],
+  [
+   "upsc-cse",
+   "modern-history"
+  ],
+  [
+   "upsc-cse",
+   "ancient-medieval-history"
+  ],
+  [
+   "upsc-cse",
+   "art-culture"
+  ],
+  [
+   "upsc-cse",
+   "indian-geography"
+  ],
+  [
+   "upsc-cse",
+   "indian-economy"
+  ],
+  [
+   "upsc-cse",
+   "environment-ecology"
+  ],
+  [
+   "upsc-cse",
+   "science-technology"
+  ]
+ ]
+}

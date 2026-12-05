@@ -1,0 +1,581 @@
+{
+ "slug": "ssc-cpo",
+ "name": "SSC Sub-Inspector in Delhi Police and Central Armed Police Forces Examination (CPO)",
+ "short": "SSC CPO",
+ "group": "SSC",
+ "order": 50,
+ "body": "Staff Selection Commission (SSC)",
+ "website": "https://ssc.gov.in",
+ "tagline": "Become a Sub-Inspector in Delhi Police or the CAPFs after graduation – free guide to the SSC CPO pattern, syllabus, PET/PST, strategy and mock tests.",
+ "about": [
+  "The Sub-Inspector in Delhi Police and Central Armed Police Forces Examination – popularly called SSC CPO – is held every year by the Staff Selection Commission to recruit Sub-Inspectors (Executive) in Delhi Police (men and women) and Sub-Inspectors (GD) in BSF, CISF, CRPF, ITBP and SSB. From the 2026 notice it also recruits Sub-Inspector (Fire) in CISF (men). All these posts are in Pay Level 6 (₹35,400–1,12,400).",
+  "Graduates aged 20–25 can apply (18–30 for SI Fire). The selection has four stages: Paper I (computer based), Physical Standard Test and Physical Endurance Test, Paper II (computer based) and a Detailed Medical Examination. Paper I is used only for shortlisting; the final merit and force allocation are based on Paper II marks (plus NCC bonus) and the preferences you give.",
+  "The 2026 notice changed the pattern: Paper I is now 100 questions of 1 mark in 1 hour, and Paper II has 60 questions of Reasoning, GK and Quantitative Aptitude plus a separate 100-question English Comprehension part. Fitness, eyesight (6/6 without glasses) and a driving licence (for men opting for Delhi Police) are also important, so prepare for the physical and medical stages along with the written papers."
+ ],
+ "posts": [
+  "Sub-Inspector (Executive) – Male, Delhi Police (Pay Level 6; Group 'C' as classified by Delhi Police)",
+  "Sub-Inspector (Executive) – Female, Delhi Police (Pay Level 6)",
+  "Sub-Inspector (GD) – Border Security Force (BSF), Pay Level 6, Group 'B' Non-Gazetted",
+  "Sub-Inspector (GD) – Central Industrial Security Force (CISF), Pay Level 6, Group 'B' Non-Gazetted",
+  "Sub-Inspector (GD) – Central Reserve Police Force (CRPF), Pay Level 6, Group 'B' Non-Gazetted",
+  "Sub-Inspector (GD) – Indo-Tibetan Border Police (ITBP), Pay Level 6, Group 'B' Non-Gazetted",
+  "Sub-Inspector (GD) – Sashastra Seema Bal (SSB), Pay Level 6, Group 'B' Non-Gazetted",
+  "Sub-Inspector (Fire) – Male, CISF (added in the 2026 notice), Pay Level 6, Group 'B' Non-Gazetted"
+ ],
+ "calendar": [
+  [
+   "Notification & online application",
+   "usually September (the 2026 notice came on 10 September 2026, with about 3 weeks to apply)"
+  ],
+  [
+   "Application correction window",
+   "usually about a week after the last date"
+  ],
+  [
+   "Paper I (CBE)",
+   "usually 2–3 months after the notice (2026 cycle: 23–28 November 2026; the cancelled Shift-I of 26 November is re-held on 2 December 2026)"
+  ],
+  [
+   "Paper I result",
+   "usually about 4 months after Paper I"
+  ],
+  [
+   "PST/PET",
+   "usually a few months after the Paper I result"
+  ],
+  [
+   "Paper II (CBE)",
+   "usually about a year after the notice (the 2025 cycle's Paper II was on 28 November 2026)"
+  ],
+  [
+   "Medical examination & final result",
+   "after Paper II – check the latest notices on ssc.gov.in"
+  ]
+ ],
+ "eligibility": {
+  "Qualification – SI in Delhi Police & SI (GD) in CAPFs": "Bachelor's degree from a recognised university or equivalent, by the closing date of applications. Final-year students can apply only if they have the degree by that date.",
+  "Qualification – SI (Fire) in CISF": "B.Sc. with Physics, Chemistry and Mathematics, OR Class 10 with a three-year diploma in Mechanical, Civil, Electrical, Automobile, Chemical, Mining, Aeronautical or Telecommunication engineering (as per the 2026 notice).",
+  "Driving licence": "Men opting for SI in Delhi Police must hold a valid LMV licence (motorcycle and car) on the date of the PE&MT; without it they are considered only for CAPFs.",
+  "Age limit": "20–25 years as on 1 August of the exam year (2026 notice: born between 02-08-2001 and 01-08-2006). SI (Fire) in CISF: 18–30 years.",
+  "Age relaxation": "SC/ST 5 years, OBC 3 years, Ex-Servicemen 3 years after deducting military service; for Delhi Police, widows/divorced/judicially separated women not remarried up to 35 years (40 for SC/ST). Delhi Police departmental candidates (Constable/HC/ASI with 3 years' service) can apply for the open SI (Exe.) Male vacancies up to 30 years (33 OBC, 35 SC/ST).",
+  "Eyesight": "Near vision N6 (better eye) and N9 (worse eye); distant vision 6/6 (better eye) and 6/9 (worse eye) without glasses or any eye surgery. No knock knee, flat foot, varicose veins or squint; high colour vision required.",
+  "Application fee": "₹100. No fee for women and for SC, ST and eligible Ex-Servicemen candidates."
+ },
+ "stages": [
+  {
+   "name": "Paper I – Computer Based Examination",
+   "nature": "Objective MCQ, used only for shortlisting for PST/PET. Parts I–III in Hindi and English; English Comprehension in English. Minimum marks: UR 30%, OBC/EWS 25%, others 20% (without NCC bonus).",
+   "papers": [
+    {
+     "paper": "Part I – General Intelligence and Reasoning",
+     "questions": 25,
+     "marks": 25,
+     "duration": "15 min sectional timer",
+     "negative": "0.25 per wrong answer",
+     "note": "1 mark per question"
+    },
+    {
+     "paper": "Part II – General Knowledge and General Awareness",
+     "questions": 25,
+     "marks": 25,
+     "duration": "15 min sectional timer",
+     "negative": "0.25 per wrong answer",
+     "note": ""
+    },
+    {
+     "paper": "Part III – Quantitative Aptitude",
+     "questions": 25,
+     "marks": 25,
+     "duration": "15 min sectional timer",
+     "negative": "0.25 per wrong answer",
+     "note": ""
+    },
+    {
+     "paper": "Part IV – English Comprehension",
+     "questions": 25,
+     "marks": 25,
+     "duration": "15 min sectional timer",
+     "negative": "0.25 per wrong answer",
+     "note": "Total: 100 questions, 100 marks, 1 hour (2026 pattern)"
+    }
+   ]
+  },
+  {
+   "name": "Physical Standard Test (PST)",
+   "nature": "Qualifying / elimination only – no marks. Relaxation needs the district certificate in the prescribed format; an appeal on height/chest can be made on the ground.",
+   "papers": [
+    {
+     "paper": "Male – general",
+     "note": "Height 170 cm; chest 80 cm unexpanded, 85 cm expanded (SI Fire CISF: 81/86 cm)"
+    },
+    {
+     "paper": "Male – hill areas (Garhwal, Kumaon, Himachal Pradesh), Gorkhas, Dogras, Marathas, Kashmir Valley, Leh & Ladakh, North-Eastern States and Sikkim",
+     "note": "Height 165 cm; chest 80/85 cm (SI Fire: 81/86 cm). In CAPFs, male Gorkha candidates: 157 cm"
+    },
+    {
+     "paper": "Male – Scheduled Tribes",
+     "note": "Height 162.5 cm; chest 77/82 cm (in CAPFs, ST of North-Eastern States: 157 cm)"
+    },
+    {
+     "paper": "Female – general",
+     "note": "Height 157 cm; no chest measurement"
+    },
+    {
+     "paper": "Female – hill areas, Gorkhas, Dogras, Marathas, Kashmir Valley, Leh & Ladakh, NE States and Sikkim",
+     "note": "Height 155 cm"
+    },
+    {
+     "paper": "Female – Scheduled Tribes",
+     "note": "Height 154 cm"
+    },
+    {
+     "paper": "Weight (all posts)",
+     "note": "Corresponding to height"
+    }
+   ]
+  },
+  {
+   "name": "Physical Endurance Test (PET)",
+   "nature": "Qualifying only. Ex-Servicemen do not take PET (PST still applies).",
+   "papers": [
+    {
+     "paper": "Male",
+     "note": "100 m race in 16 seconds; 1.6 km race in 6.5 minutes; long jump 3.65 m, high jump 1.2 m and shot put (16 lbs) 4.5 m – 3 chances each"
+    },
+    {
+     "paper": "Female",
+     "note": "100 m race in 18 seconds; 800 m race in 4 minutes; long jump 2.7 m and high jump 0.9 m – 3 chances each"
+    }
+   ]
+  },
+  {
+   "name": "Paper II – Computer Based Examination",
+   "nature": "Only for those who qualify PST/PET. Final merit and allocation are based on Paper II marks (plus NCC bonus). Difficulty is higher than Paper I.",
+   "papers": [
+    {
+     "paper": "Part I – General Intelligence and Reasoning",
+     "questions": 20,
+     "marks": 40,
+     "duration": "20 min sectional timer (Parts I–III together 1 hour)",
+     "negative": "0.50 per wrong answer",
+     "note": "2 marks per question"
+    },
+    {
+     "paper": "Part II – General Knowledge and General Awareness",
+     "questions": 20,
+     "marks": 40,
+     "duration": "20 min sectional timer",
+     "negative": "0.50 per wrong answer",
+     "note": ""
+    },
+    {
+     "paper": "Part III – Quantitative Aptitude",
+     "questions": 20,
+     "marks": 40,
+     "duration": "20 min sectional timer",
+     "negative": "0.50 per wrong answer",
+     "note": ""
+    },
+    {
+     "paper": "Part IV – English Comprehension",
+     "questions": 100,
+     "marks": 200,
+     "duration": "1 hour",
+     "negative": "0.50 per wrong answer",
+     "note": "Paper II total: 160 questions, 320 marks"
+    }
+   ]
+  },
+  {
+   "name": "Detailed Medical Examination (DME) & Document Verification",
+   "nature": "Qualifying. Conducted by CAPF medical officers; Review Medical Examination for those declared unfit. Final allocation on Paper II merit and post/force preference.",
+   "papers": []
+  }
+ ],
+ "syllabus": [
+  {
+   "paper": "Paper I & II – General Intelligence and Reasoning",
+   "units": [
+    {
+     "title": "Verbal reasoning",
+     "topics": [
+      "Semantic analogy, classification and series",
+      "Word building",
+      "Coding and decoding",
+      "Statement–conclusion and syllogistic reasoning",
+      "Drawing inferences, critical thinking"
+     ]
+    },
+    {
+     "title": "Number & symbol reasoning",
+     "topics": [
+      "Symbolic/number analogy and classification",
+      "Number series, trends",
+      "Numerical and symbolic operations",
+      "Arithmetical reasoning"
+     ]
+    },
+    {
+     "title": "Non-verbal reasoning",
+     "topics": [
+      "Figural analogy, classification and series",
+      "Space orientation and visualisation",
+      "Venn diagrams",
+      "Punched hole / pattern folding and unfolding, figural pattern completion",
+      "Embedded figures"
+     ]
+    },
+    {
+     "title": "Matching & intelligence",
+     "topics": [
+      "Indexing, address matching, date and city matching",
+      "Classification of centre codes/roll numbers, small and capital letter coding",
+      "Emotional and social intelligence, judgement and decision making"
+     ]
+    }
+   ]
+  },
+  {
+   "paper": "Paper I & II – General Knowledge and General Awareness",
+   "units": [
+    {
+     "title": "Current events",
+     "topics": [
+      "National and international events, sports, awards, schemes"
+     ]
+    },
+    {
+     "title": "History & culture",
+     "topics": [
+      "Ancient, medieval and modern India",
+      "Art and culture"
+     ]
+    },
+    {
+     "title": "Geography",
+     "topics": [
+      "India and neighbouring countries",
+      "World physical geography basics"
+     ]
+    },
+    {
+     "title": "Polity & Constitution",
+     "topics": [
+      "General polity and the Indian Constitution"
+     ]
+    },
+    {
+     "title": "Economy",
+     "topics": [
+      "Economic scene of India – budget, banking, national income"
+     ]
+    },
+    {
+     "title": "Science",
+     "topics": [
+      "Everyday science and scientific research"
+     ]
+    }
+   ]
+  },
+  {
+   "paper": "Paper I & II – Quantitative Aptitude",
+   "units": [
+    {
+     "title": "Arithmetic",
+     "topics": [
+      "Whole numbers, decimals, fractions and relationships between numbers",
+      "Percentage, ratio & proportion, square roots, averages",
+      "Interest, profit & loss, discount",
+      "Partnership business, mixture & alligation",
+      "Time & distance, time & work"
+     ]
+    },
+    {
+     "title": "Algebra & geometry",
+     "topics": [
+      "School algebra identities, elementary surds, graphs of linear equations",
+      "Triangle and its centres, congruence and similarity",
+      "Circle: chords, tangents, angles subtended, common tangents"
+     ]
+    },
+    {
+     "title": "Mensuration",
+     "topics": [
+      "Triangle, quadrilaterals, regular polygons, circle",
+      "Right prism, cone, cylinder, sphere, hemisphere, cuboid, pyramid"
+     ]
+    },
+    {
+     "title": "Trigonometry",
+     "topics": [
+      "Trigonometric ratios, degree and radian measure",
+      "Standard identities, complementary angles",
+      "Heights and distances"
+     ]
+    },
+    {
+     "title": "Data interpretation",
+     "topics": [
+      "Histogram, frequency polygon, bar diagram and pie chart"
+     ]
+    }
+   ]
+  },
+  {
+   "paper": "Paper I & II – English Comprehension",
+   "units": [
+    {
+     "title": "Grammar",
+     "topics": [
+      "Error recognition",
+      "Fill in the blanks using verbs, prepositions, articles",
+      "Sentence structure and sentence completion"
+     ]
+    },
+    {
+     "title": "Vocabulary",
+     "topics": [
+      "Synonyms and antonyms",
+      "Spellings",
+      "Phrases and idiomatic use of words"
+     ]
+    },
+    {
+     "title": "Comprehension",
+     "topics": [
+      "Reading passages with questions",
+      "In Paper II the English part has 100 questions, so speed reading matters"
+     ]
+    }
+   ]
+  }
+ ],
+ "strategy": {
+  "intro": "SSC CPO combines a CGL-level written test with a real physical test. Give 5–6 months to the written papers and start fitness training at the same time – the PET (1.6 km in 6.5 minutes, jumps and shot put for men) comes a few months after Paper I, and Paper II (where English alone is 200 of 320 marks) decides your rank.",
+  "phases": [
+   {
+    "title": "Months 1–2: Foundation",
+    "tasks": [
+     "Complete arithmetic and basic algebra/geometry; memorise tables, squares and cubes",
+     "Study English grammar rules and build vocabulary daily",
+     "Cover all reasoning types including figure-based questions",
+     "Read Lucent GK and NCERTs; begin current affairs notes",
+     "Start jogging, sprints and basic jump practice 4–5 days a week"
+    ]
+   },
+   {
+    "title": "Months 3–4: Advance topics + mocks",
+    "tasks": [
+     "Finish trigonometry, mensuration and data interpretation",
+     "Take topic-wise mock tests on Employment Junction after each chapter",
+     "Attempt Paper I full mocks (100 questions in 60 minutes) twice a week",
+     "Time your 1.6 km (men) / 800 m (women) run every week"
+    ]
+   },
+   {
+    "title": "Before Paper I: Revision",
+    "tasks": [
+     "Solve SSC CPO and CGL Tier 1 previous year papers",
+     "Revise static GK and the last 12 months of current affairs",
+     "Keep accuracy high – 0.25 is cut for every wrong 1-mark answer"
+    ]
+   },
+   {
+    "title": "After Paper I: PST/PET",
+    "tasks": [
+     "Train daily for all PET events with proper coaching for long jump, high jump and shot put (men)",
+     "Keep relaxation certificates (ST/hill area etc.) ready in the prescribed format",
+     "Men opting for Delhi Police: get your LMV (motorcycle + car) licence before the PE&MT date"
+    ]
+   },
+   {
+    "title": "Paper II and medical",
+    "tasks": [
+     "Practise 100-question English sets in 60 minutes – reading comprehension, error spotting, vocabulary",
+     "Revise reasoning, GK and quant at a higher difficulty level",
+     "Get an eye and general health check early – 6/6 vision without glasses is required"
+    ]
+   }
+  ],
+  "tips": [
+   "English decides the final rank – it carries 200 of the 320 marks in Paper II.",
+   "Paper I only shortlists you; aim to clear it comfortably, but the real competition is in Paper II.",
+   "PET is qualifying but eliminates many candidates – shot put and high jump need technique, not just strength.",
+   "Choose force preferences after reading about each force's role and postings; the first available preference on merit is final.",
+   "Men without a car and motorcycle licence lose the Delhi Police option, so plan the licence early.",
+   "An NCC certificate gives 2–5% bonus marks in both papers – claim it correctly in the form."
+  ]
+ },
+ "books": [
+  {
+   "subject": "Quantitative Aptitude",
+   "items": [
+    [
+     "Quantitative Aptitude for Competitive Examinations",
+     "R.S. Aggarwal"
+    ],
+    [
+     "Advance Maths",
+     "Rakesh Yadav"
+    ]
+   ]
+  },
+  {
+   "subject": "Reasoning",
+   "items": [
+    [
+     "A Modern Approach to Verbal & Non-Verbal Reasoning",
+     "R.S. Aggarwal"
+    ]
+   ]
+  },
+  {
+   "subject": "English",
+   "items": [
+    [
+     "Objective General English",
+     "S.P. Bakshi (Arihant)"
+    ],
+    [
+     "High School English Grammar and Composition",
+     "Wren & Martin"
+    ],
+    [
+     "Word Power Made Easy",
+     "Norman Lewis"
+    ]
+   ]
+  },
+  {
+   "subject": "General Knowledge",
+   "items": [
+    [
+     "Lucent's General Knowledge",
+     "Lucent Publications"
+    ],
+    [
+     "NCERT Science & Social Science (Classes 6–10)",
+     "NCERT"
+    ]
+   ]
+  },
+  {
+   "subject": "Previous Year Papers",
+   "items": [
+    [
+     "SSC CPO Sub-Inspector Solved Papers",
+     "Kiran Prakashan"
+    ]
+   ]
+  }
+ ],
+ "notes": [],
+ "mock_exam_keys": [
+  "ssc-cpo-paper-1"
+ ],
+ "mock_topics": [
+  "Percentage",
+  "Profit & Loss",
+  "Simple Interest",
+  "Ratio & Proportion",
+  "Average",
+  "Time & Work",
+  "Speed Time Distance",
+  "Number System",
+  "Simplification",
+  "Algebra",
+  "Geometry",
+  "Mensuration",
+  "Trigonometry",
+  "Data Interpretation",
+  "Analogy",
+  "Classification",
+  "Number Series",
+  "Coding-Decoding",
+  "Blood Relation",
+  "Direction",
+  "Order & Ranking",
+  "English Grammar",
+  "English Vocabulary",
+  "Ancient History",
+  "Medieval History",
+  "Modern History",
+  "Art & Culture",
+  "Constitution & Panchayati Raj",
+  "Indian Geography",
+  "World Geography",
+  "Economy",
+  "Physics",
+  "Chemistry",
+  "Biology",
+  "Static GK",
+  "Current Affairs"
+ ],
+ "pyq_keywords": [
+  "SSC CPO",
+  "Sub-Inspector in Delhi Police",
+  "SI in Delhi Police"
+ ],
+ "job_search": "SSC CPO",
+ "faqs": [
+  [
+   "What is the qualification for SSC CPO?",
+   "A bachelor's degree from a recognised university for SI in Delhi Police and SI (GD) in CAPFs. SI (Fire) in CISF needs B.Sc. (Physics, Chemistry, Maths) or Class 10 with a three-year engineering diploma in a listed branch."
+  ],
+  [
+   "What is the age limit for SSC CPO?",
+   "20 to 25 years as on 1 August of the exam year (18–30 for SI Fire in CISF), with 5 years' relaxation for SC/ST and 3 years for OBC."
+  ],
+  [
+   "What is the new SSC CPO Paper I pattern?",
+   "As per the 2026 notice, Paper I has 100 questions (25 each from Reasoning, GK, Quantitative Aptitude and English), 1 mark each, in 1 hour, with 0.25 mark negative per wrong answer."
+  ],
+  [
+   "Which paper decides the final merit in SSC CPO?",
+   "Paper II. Paper I is used to shortlist for PST/PET; the final merit and force allocation are based on Paper II marks (plus NCC bonus) and your preferences."
+  ],
+  [
+   "What is the PET for SSC CPO?",
+   "Men: 100 m in 16 seconds, 1.6 km in 6.5 minutes, long jump 3.65 m, high jump 1.2 m and 16-lb shot put 4.5 m. Women: 100 m in 18 seconds, 800 m in 4 minutes, long jump 2.7 m and high jump 0.9 m."
+  ],
+  [
+   "Is a driving licence needed for SSC CPO?",
+   "Only for male candidates who want SI in Delhi Police – they need a valid LMV licence for both motorcycle and car on the date of the PE&MT. Others can still be selected for CAPFs."
+  ],
+  [
+   "Can I wear glasses for SSC CPO?",
+   "No. Distant vision must be 6/6 and 6/9 and near vision N6 and N9 without glasses or any corrective surgery."
+  ],
+  [
+   "Are Employment Junction SSC CPO mock tests free?",
+   "Yes. All CPO Paper I mocks, topic tests and study pages on Employment Junction are free, with no login."
+  ]
+ ],
+ "sources": [
+  "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_capf_2026.pdf",
+  "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Important%20notice_revised_dated_26_10_2026.pdf",
+  "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_for_re-exam_SICPO_2026_27112026.pdf",
+  "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Exams_notice_02112026.pdf",
+  "https://ssc.gov.in"
+ ],
+ "last_checked": "2026-11-29",
+ "linked_notes": [
+  [
+   "ssc-cgl",
+   "quantitative-aptitude"
+  ],
+  [
+   "ssc-cgl",
+   "reasoning"
+  ],
+  [
+   "ssc-cgl",
+   "english-grammar"
+  ],
+  [
+   "ssc-cgl",
+   "general-awareness"
+  ]
+ ]
+}

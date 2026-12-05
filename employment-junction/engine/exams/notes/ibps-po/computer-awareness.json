@@ -1,0 +1,161 @@
+{
+ "id": "computer-awareness",
+ "order": 30,
+ "title": "Computer Awareness Notes for Bank, SSC & Police Exams",
+ "intro": "Computer awareness questions appear in IBPS and SBI exams (especially mains and clerk-level papers), RRB Office Assistant, SSC, state police and many state recruitment exams. These notes cover the history of computers, hardware, software, MS Office, networking and the internet, number systems, cyber security and common abbreviations. Most questions test simple facts and definitions, so revise the quick-revision list and the abbreviations repeatedly.",
+ "sections": [
+  {
+   "h": "History and Generations of Computers",
+   "points": [
+    "The abacus is one of the earliest calculating devices, and Blaise Pascal built a mechanical adding machine called the Pascaline in the 17th century.",
+    "Charles Babbage designed the Difference Engine and the Analytical Engine and is called the Father of the Computer.",
+    "Ada Lovelace wrote steps for Babbage's Analytical Engine and is regarded as the first computer programmer.",
+    "ENIAC, completed in the mid-1940s in the USA, was one of the first general-purpose electronic digital computers and used vacuum tubes.",
+    "First-generation computers used vacuum tubes, were very large, produced a lot of heat and were programmed in machine language.",
+    "Second-generation computers used transistors (invented in 1947 at Bell Labs), which made them smaller, faster and more reliable.",
+    "Third-generation computers used integrated circuits (ICs), and fourth-generation computers use microprocessors with very large scale integration (VLSI).",
+    "The Intel 4004, released in 1971, is considered the first commercial microprocessor.",
+    "Fifth-generation computers aim at artificial intelligence, natural language processing and parallel processing.",
+    "Computers are classified by size and power as microcomputers (personal computers), minicomputers, mainframes and supercomputers, and PARAM was an early Indian supercomputer series developed by C-DAC."
+   ]
+  },
+  {
+   "h": "Hardware: Input, Output and the CPU",
+   "points": [
+    "Input devices send data to the computer, for example keyboard, mouse, scanner, microphone, webcam, joystick, light pen and barcode reader.",
+    "Output devices show or give results, for example monitor, printer, speaker, plotter and projector, while a touchscreen works as both input and output.",
+    "MICR is used by banks to read cheque codes, OMR reads marks on answer sheets, and OCR converts printed text into editable text.",
+    "Impact printers such as dot-matrix printers strike the paper, while non-impact printers such as inkjet and laser printers do not.",
+    "The Central Processing Unit (CPU) is called the brain of the computer and has the Arithmetic Logic Unit (ALU), the Control Unit (CU) and registers.",
+    "The ALU performs arithmetic and logical operations, while the Control Unit directs and coordinates all parts of the computer.",
+    "The motherboard is the main circuit board that connects the CPU, memory and other components.",
+    "A computer's clock speed is measured in hertz (for example GHz), which shows how many cycles the processor completes per second.",
+    "The SMPS (Switched Mode Power Supply) converts AC mains power into the DC power used by computer parts, and a UPS gives backup power during a power cut."
+   ]
+  },
+  {
+   "h": "Memory and Storage",
+   "points": [
+    "The memory hierarchy from fastest and costliest to slowest and cheapest is: registers, cache memory, main memory (RAM) and secondary storage.",
+    "RAM (Random Access Memory) is volatile, so its contents are lost when power is switched off, and it holds programs currently in use.",
+    "ROM (Read Only Memory) is non-volatile and stores permanent instructions such as the BIOS, and its types include PROM, EPROM and EEPROM.",
+    "Cache memory is a small, very fast memory between the CPU and RAM that stores frequently used data.",
+    "Secondary storage such as hard disk drives (HDD), solid state drives (SSD), pen drives, CDs and DVDs stores data permanently.",
+    "SSDs use flash memory and have no moving parts, so they are faster and more shock-resistant than HDDs.",
+    "1 nibble = 4 bits, 1 byte = 8 bits, and 1 kilobyte (KB) = 1024 bytes, since 2¹⁰ = 1024.",
+    "The order of storage units is: byte, KB, MB, GB, TB, PB, EB, ZB, YB, each 1024 times the previous one.",
+    "Virtual memory uses part of the hard disk as if it were RAM when the main memory is full."
+   ]
+  },
+  {
+   "h": "Software and Operating Systems",
+   "points": [
+    "Software is a set of programs, and it is divided into system software (which runs the computer) and application software (which does user tasks).",
+    "System software includes the operating system, device drivers and utility programs such as antivirus and disk cleanup tools.",
+    "An operating system manages hardware, memory, files and processes and provides an interface between the user and the computer, for example Windows, Linux, macOS and Android.",
+    "A GUI (Graphical User Interface) uses icons and windows, while a CLI (Command Line Interface) such as MS-DOS uses typed commands.",
+    "Booting is the process of starting a computer: a cold boot starts it from power-off, while a warm boot restarts a running computer.",
+    "When the computer starts, the BIOS runs a POST (Power-On Self Test) to check the hardware.",
+    "A compiler translates the whole program into machine code at once, while an interpreter translates and runs it line by line, and an assembler converts assembly language into machine code.",
+    "Open-source software such as Linux allows users to see and modify its source code, while proprietary software does not.",
+    "Firmware is software permanently stored in hardware, such as the BIOS in ROM."
+   ]
+  },
+  {
+   "h": "MS Office Basics and Common Shortcuts",
+   "points": [
+    "MS Word is a word processor, MS Excel is a spreadsheet, MS PowerPoint is for presentations and MS Access is a database program.",
+    "Common shortcuts are Ctrl+C (copy), Ctrl+X (cut), Ctrl+V (paste), Ctrl+Z (undo), Ctrl+Y (redo) and Ctrl+A (select all).",
+    "Ctrl+S saves a file, F12 opens Save As, Ctrl+N creates a new file, Ctrl+O opens a file and Ctrl+P prints.",
+    "Ctrl+B makes text bold, Ctrl+I makes it italic and Ctrl+U underlines it.",
+    "In MS Word, Ctrl+L, Ctrl+E, Ctrl+R and Ctrl+J give left, centre, right and justified alignment, and F7 runs spelling and grammar check.",
+    "Ctrl+F opens Find, Ctrl+H opens Replace, Ctrl+K inserts a hyperlink and Ctrl+Enter inserts a page break in Word.",
+    "In Excel a cell address is the column letter followed by the row number, such as B5, and every formula begins with the = sign.",
+    "In Excel, $A$1 is an absolute reference that does not change when copied, while A1 is a relative reference, and F2 edits the active cell.",
+    "In PowerPoint, F5 starts the slide show from the first slide and Shift+F5 starts it from the current slide.",
+    "Alt+F4 closes the active window, Alt+Tab switches between open programs, and the Windows key + D shows the desktop."
+   ]
+  },
+  {
+   "h": "Internet and Networking",
+   "points": [
+    "A network connects computers to share data and resources, and by area it is classified as PAN, LAN, MAN and WAN, with the Internet being the largest WAN.",
+    "Common network topologies are bus, star, ring, mesh and tree, and in a star topology all devices connect to a central hub or switch.",
+    "A router connects different networks and forwards data packets, a switch connects devices within a LAN, and a modem converts digital signals to analog and back.",
+    "ARPANET, started in 1969 in the USA, was the forerunner of the Internet, and Tim Berners-Lee invented the World Wide Web in 1989.",
+    "An IP address identifies a device on a network: IPv4 addresses are 32 bits long, while IPv6 addresses are 128 bits long.",
+    "DNS (Domain Name System) converts domain names such as example.com into IP addresses.",
+    "HTTP is the protocol for transferring web pages, and HTTPS is its secure version that encrypts the data using SSL/TLS.",
+    "A URL is the full address of a web page, a web browser displays web pages, and a search engine helps find information on the web.",
+    "SMTP is used to send email, while POP3 and IMAP are used to receive email, and FTP is used to transfer files.",
+    "In email, CC (carbon copy) recipients are visible to all, while BCC (blind carbon copy) recipients are hidden from other recipients."
+   ]
+  },
+  {
+   "h": "Number Systems",
+   "points": [
+    "The binary system has base 2 (digits 0 and 1), octal has base 8 (0–7), decimal has base 10 (0–9) and hexadecimal has base 16 (0–9 and A–F).",
+    "In hexadecimal, A = 10, B = 11, C = 12, D = 13, E = 14 and F = 15.",
+    "To convert decimal to binary, divide repeatedly by 2 and read the remainders from bottom to top: 25 in decimal is 11001 in binary.",
+    "To convert binary to decimal, multiply each digit by its place value (powers of 2): 101101 = 32 + 8 + 4 + 1 = 45.",
+    "One hexadecimal digit equals four binary digits, so FF in hexadecimal is 11111111 in binary, which is 255 in decimal.",
+    "Hexadecimal 1F = 1 × 16 + 15 = 31, and hexadecimal 2A = 2 × 16 + 10 = 42 in decimal.",
+    "One octal digit equals three binary digits, and octal 17 = 1 × 8 + 7 = 15 in decimal.",
+    "Binary addition follows 0 + 0 = 0, 0 + 1 = 1 and 1 + 1 = 10 (0 carry 1), so 1011 + 0110 = 10001, that is 11 + 6 = 17.",
+    "ASCII is a 7-bit code that represents 128 characters, while Unicode can represent characters of almost all world languages."
+   ]
+  },
+  {
+   "h": "Cyber Security Terms",
+   "points": [
+    "Malware is any harmful software, and it includes viruses, worms, trojans, spyware, adware and ransomware.",
+    "A virus attaches itself to a program or file and spreads when that file is run, while a worm spreads by itself across networks without needing a host file.",
+    "A Trojan horse looks like useful software but secretly harms the system or opens a backdoor for attackers.",
+    "Ransomware locks or encrypts a user's files and demands payment to unlock them, and spyware secretly collects a user's information.",
+    "Phishing is a fraud in which fake emails, messages or websites trick users into revealing passwords, OTPs or card details, and vishing and smishing are its phone-call and SMS forms.",
+    "A firewall is hardware or software that monitors network traffic and blocks unauthorised access according to set rules.",
+    "Antivirus software detects and removes malware, and it must be updated regularly to recognise new threats.",
+    "Encryption converts readable data into a coded form so that only someone with the right key can read it.",
+    "Two-factor authentication adds a second check, such as an OTP, on top of a password, which makes accounts much safer.",
+    "A DoS (Denial of Service) attack floods a server with traffic to make it unavailable, and a DDoS attack does this from many computers at once."
+   ]
+  },
+  {
+   "h": "Important Abbreviations",
+   "points": [
+    "ALU – Arithmetic Logic Unit; CU – Control Unit; CPU – Central Processing Unit; GPU – Graphics Processing Unit.",
+    "RAM – Random Access Memory; ROM – Read Only Memory; EEPROM – Electrically Erasable Programmable Read Only Memory.",
+    "BIOS – Basic Input Output System; POST – Power-On Self Test; USB – Universal Serial Bus.",
+    "HDD – Hard Disk Drive; SSD – Solid State Drive; CD-ROM – Compact Disc Read Only Memory; DVD – Digital Versatile Disc.",
+    "LAN – Local Area Network; MAN – Metropolitan Area Network; WAN – Wide Area Network; VPN – Virtual Private Network.",
+    "HTTP – HyperText Transfer Protocol; HTML – HyperText Markup Language; URL – Uniform Resource Locator; WWW – World Wide Web.",
+    "TCP/IP – Transmission Control Protocol/Internet Protocol; DNS – Domain Name System; ISP – Internet Service Provider; FTP – File Transfer Protocol.",
+    "SMTP – Simple Mail Transfer Protocol; POP – Post Office Protocol; IMAP – Internet Message Access Protocol.",
+    "OCR – Optical Character Recognition; OMR – Optical Mark Recognition; MICR – Magnetic Ink Character Recognition.",
+    "ASCII – American Standard Code for Information Interchange; DBMS – Database Management System; SQL – Structured Query Language; PDF – Portable Document Format."
+   ]
+  }
+ ],
+ "quick_revision": [
+  "Father of the Computer: Charles Babbage; first programmer: Ada Lovelace.",
+  "Generations: vacuum tubes → transistors → ICs → microprocessors → AI.",
+  "Intel 4004 (1971): first commercial microprocessor.",
+  "CPU = ALU + CU + registers.",
+  "RAM is volatile; ROM is non-volatile.",
+  "Fastest memory: registers, then cache, then RAM, then secondary storage.",
+  "1 byte = 8 bits; 1 nibble = 4 bits; 1 KB = 1024 bytes.",
+  "MICR – cheques; OMR – answer sheets; OCR – printed text.",
+  "Compiler translates whole program; interpreter translates line by line.",
+  "Ctrl+Z undo, Ctrl+Y redo, F12 Save As, F7 spell check (Word).",
+  "F5 starts slide show from the beginning; Shift+F5 from the current slide.",
+  "$A$1 is an absolute cell reference in Excel.",
+  "IPv4: 32 bits; IPv6: 128 bits.",
+  "DNS converts domain names to IP addresses.",
+  "SMTP sends email; POP3/IMAP receive email.",
+  "WWW invented by Tim Berners-Lee (1989); ARPANET started in 1969.",
+  "(25)₁₀ = (11001)₂; (FF)₁₆ = (255)₁₀; (101101)₂ = (45)₁₀.",
+  "A worm spreads by itself; a virus needs a host file.",
+  "Phishing steals details through fake messages or websites.",
+  "A firewall blocks unauthorised network access."
+ ]
+}

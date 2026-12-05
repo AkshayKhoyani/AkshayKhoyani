@@ -1,0 +1,434 @@
+{
+ "slug": "afcat",
+ "name": "AFCAT – Air Force Common Admission Test (Indian Air Force)",
+ "short": "AFCAT",
+ "group": "Defence",
+ "order": 30,
+ "body": "Indian Air Force (IAF)",
+ "website": "https://afcat.edcil.co.in",
+ "tagline": "Join the Indian Air Force as a Group 'A' officer in Flying or Ground Duty branches – free AFCAT guide: syllabus, pattern, AFSB, strategy and practice tests.",
+ "about": [
+  "The Air Force Common Admission Test (AFCAT) is conducted by the Indian Air Force twice a year to select graduates (men and women) as Group 'A' Gazetted Officers in the Flying Branch and the Ground Duty (Technical and Non-Technical) branches. Applications are made online on afcat.edcil.co.in, and career details are published on careerairforce.gov.in.",
+  "The same notification also covers the NCC Special Entry (Flying) and the GATE Score Entry for technical branches – candidates of these entries do not write AFCAT and are called directly to an Air Force Selection Board (AFSB). AFCAT candidates write one online test of 100 questions, then clear a multi-day AFSB, CPSS (for Flying) and an Air Force medical.",
+  "Officers join on Permanent Commission (PC) or Short Service Commission (SSC) as per the vacancies of each cycle. AFCAT is popular because it is open to graduates of almost every stream, is held twice a year and uses a single, Class-10-to-graduate-level paper – a clear plan for the written test and the AFSB is enough."
+ ],
+ "posts": [
+  "Flying Branch (Pilot)",
+  "Ground Duty (Technical) – Aeronautical Engineer (Electronics) AE(L)",
+  "Ground Duty (Technical) – Aeronautical Engineer (Mechanical) AE(M)",
+  "Ground Duty (Non-Technical) – Weapon Systems (WS)",
+  "Ground Duty (Non-Technical) – Administration",
+  "Ground Duty (Non-Technical) – Logistics",
+  "Ground Duty (Non-Technical) – Accounts",
+  "Ground Duty (Non-Technical) – Education",
+  "Ground Duty (Non-Technical) – Meteorology",
+  "NCC Special Entry (Flying) – no written test",
+  "GATE Score Entry – AE(L) and AE(M), no written test"
+ ],
+ "calendar": [
+  [
+   "AFCAT 01 notification & online application",
+   "usually November – December (AFCAT 01/2027: 12 Nov – 11 Dec 2026)"
+  ],
+  [
+   "AFCAT 01 online exam",
+   "usually late January / February (AFCAT 01/2027: 31 January 2027)"
+  ],
+  [
+   "AFCAT 02 notification & online application",
+   "usually May – June"
+  ],
+  [
+   "AFCAT 02 online exam",
+   "usually August"
+  ],
+  [
+   "AFSB interviews",
+   "usually 1–3 months after the written result; qualified candidates book their own AFSB date online"
+  ],
+  [
+   "Training starts",
+   "AFCAT 01 courses usually start in January of the following year, AFCAT 02 courses in July of the following year"
+  ]
+ ],
+ "eligibility": {
+  "Nationality": "Citizen of India.",
+  "Age – Flying Branch (incl. NCC Special Entry)": "20 to 24 years as on the course start date (up to 26 years for holders of a valid DGCA Commercial Pilot Licence). Example – AFCAT 01/2027: born between 2 Jan 2004 and 1 Jan 2008.",
+  "Age – Ground Duty (Technical & Non-Technical)": "20 to 26 years as on the course start date. Example – AFCAT 01/2027: born between 2 Jan 2002 and 1 Jan 2008.",
+  "Marital status": "Must be unmarried at the start of the course; marriage during training is not allowed.",
+  "Qualification – Flying": "Passed Mathematics and Physics at 10+2 level, plus a minimum 3-year degree in any discipline, or a 4-year BE/B.Tech, or Section A & B of AMIE/Aeronautical Society of India.",
+  "Qualification – Ground Duty (Technical)": "Physics and Mathematics at 10+2, plus a minimum 4-year engineering/technology degree (or integrated PG) in the disciplines listed for AE(L) or AE(M), or AMIE/AeSI Sections A & B; AE(L) also accepts M.Sc. Electronics with B.Sc. Physics. GATE Score Entry needs a BE/B.Tech in a listed discipline and a valid GATE score in a listed GATE paper.",
+  "Qualification – Weapon Systems": "Mathematics and Physics at 10+2, plus a minimum 3-year degree in any discipline or a 4-year BE/B.Tech.",
+  "Qualification – Administration & Logistics": "10+2 pass and a graduate degree (minimum 3 years) in any discipline, or AMIE/AeSI Sections A & B.",
+  "Qualification – Accounts": "10+2 pass and B.Com, or BBA/BMS/BBS with Finance specialisation, or B.Sc. Finance, or qualified CA/CMA/CS/CFA.",
+  "Qualification – Education": "10+2 pass, graduation in any discipline and post-graduation in any discipline.",
+  "Qualification – Meteorology": "10+2 pass and B.Sc. with Physics and Mathematics, or a 4-year engineering degree in the listed streams.",
+  "Important notes": "Only candidates who passed 12th (10+2 pattern) are eligible – a diploma in lieu of 12th is not accepted. Final-year students can apply if they have no backlog. Minimum-percentage rules have changed between cycles, so always check the current notification.",
+  "Height (minimum)": "Flying (pilots) – 162 cm for men and women. Ground Duty – men 157 cm, women 152 cm (relaxed to 152/147 cm for Gorkhas, North-East and hilly regions of Uttarakhand, and 155/150 cm for Lakshadweep).",
+  "Application fee": "₹550 + GST for the AFCAT entry (not charged for NCC Special Entry)."
+ },
+ "stages": [
+  {
+   "name": "AFCAT Online Exam",
+   "nature": "Computer-based, objective, English only – 100 questions, 300 marks; normalised if held in more than one shift",
+   "papers": [
+    {
+     "paper": "AFCAT – General Awareness, Verbal Ability in English, Numerical Ability, and Reasoning & Military Aptitude Test",
+     "questions": 100,
+     "marks": 300,
+     "duration": "2 hours",
+     "negative": "1 mark deducted per wrong answer (+3 for each correct answer; 0 for unattempted)",
+     "note": "Numerical Ability is of Class 10 level; other sections are of graduation level"
+    }
+   ]
+  },
+  {
+   "name": "Air Force Selection Board (AFSB) Testing",
+   "nature": "At 1 AFSB Dehradun, 2 AFSB Mysuru, 3 AFSB Gandhinagar, 4 AFSB Varanasi or 5 AFSB Guwahati",
+   "papers": [
+    {
+     "paper": "Stage I – Officer Intelligence Rating test + Picture Perception and Discussion test",
+     "note": "Screening on Day 1; only Stage I qualifiers continue"
+    },
+    {
+     "paper": "Stage II – Psychological tests, Group tests and Interview",
+     "note": "Psychological tests on Day 1 evening; group tests and interview over the next days"
+    },
+    {
+     "paper": "CPSS (Computerised Pilot Selection System)",
+     "note": "For Flying Branch candidates; a candidate who has failed CPSS/PABT earlier cannot apply for Flying"
+    }
+   ]
+  },
+  {
+   "name": "Medical Examination & Final Merit",
+   "nature": "Air Force medical; final merit on the total of AFCAT marks and AFSB marks, with branch allotted by merit, vacancies, medical fitness and your choices",
+   "papers": []
+  }
+ ],
+ "syllabus": [
+  {
+   "paper": "AFCAT – English (Verbal Ability)",
+   "units": [
+    {
+     "title": "English",
+     "topics": [
+      "Comprehension passages",
+      "Error detection in sentences",
+      "Sentence completion / filling in the correct word",
+      "Synonyms and antonyms",
+      "Cloze test (fill in the gaps in a paragraph)",
+      "Idioms and phrases",
+      "Verbal analogy",
+      "Sentence rearrangement",
+      "Substitution in a sentence and one-word substitution",
+      "Transformation of sentences (complex to simple)",
+      "Homonyms"
+     ]
+    }
+   ]
+  },
+  {
+   "paper": "AFCAT – General Awareness",
+   "units": [
+    {
+     "title": "General Awareness",
+     "topics": [
+      "History",
+      "Geography",
+      "Sports",
+      "National and international organisations",
+      "Art and culture",
+      "Personalities",
+      "Environment and ecology",
+      "Indian polity",
+      "Economy",
+      "Basic science-based knowledge",
+      "Science and technology",
+      "Current affairs (national and international)",
+      "Defence"
+     ]
+    }
+   ]
+  },
+  {
+   "paper": "AFCAT – Numerical Ability (Class 10 level)",
+   "units": [
+    {
+     "title": "Arithmetic and basic maths",
+     "topics": [
+      "Decimal fractions",
+      "Time and work",
+      "Average and percentage",
+      "Profit and loss",
+      "Ratio and proportion",
+      "Simple and compound interest",
+      "Time and distance, including trains and boats & streams",
+      "Area and perimeter, elementary mensuration",
+      "Probability",
+      "Number system and number series",
+      "Mixture and alligation",
+      "Squares, square roots, cubes and cube roots",
+      "HCF and LCM",
+      "Heights and distances",
+      "Statistics – mean, median and mode",
+      "Exponents and powers"
+     ]
+    }
+   ]
+  },
+  {
+   "paper": "AFCAT – Reasoning and Military Aptitude Test",
+   "units": [
+    {
+     "title": "Verbal reasoning",
+     "topics": [
+      "Analogy and classification",
+      "Coding-decoding",
+      "Series completion",
+      "Blood relations and direction sense",
+      "Syllogism and statements"
+     ]
+    },
+    {
+     "title": "Non-verbal (figure) reasoning and spatial ability",
+     "topics": [
+      "Figure series, analogy and odd-one-out",
+      "Mirror and water images",
+      "Embedded and hidden figures",
+      "Dot situation and pattern completion",
+      "Spatial orientation and rotation of figures"
+     ]
+    }
+   ]
+  },
+  {
+   "paper": "AFSB Testing",
+   "units": [
+    {
+     "title": "Stage I",
+     "topics": [
+      "Officer Intelligence Rating (verbal and non-verbal)",
+      "Picture Perception and Discussion test"
+     ]
+    },
+    {
+     "title": "Stage II",
+     "topics": [
+      "Psychological tests (TAT, WAT, SRT, Self Description)",
+      "Group tests (group discussion, group planning, outdoor group tasks, lecturette, command task)",
+      "Personal interview",
+      "CPSS for Flying Branch"
+     ]
+    }
+   ]
+  }
+ ],
+ "strategy": {
+  "intro": "AFCAT is a speed test: 100 questions in 2 hours with +3/–1 marking. A focused 3–4 month plan covering all four sections, plenty of timed practice, and early AFSB preparation works for most graduates.",
+  "phases": [
+   {
+    "title": "Weeks 1–4: Foundation",
+    "tasks": [
+     "Read the latest AFCAT notification and choose your branches (check your degree discipline against the lists)",
+     "Revise Class 8–10 arithmetic: percentage, ratio, averages, time-speed-distance, time and work, interest",
+     "Start daily English practice: grammar rules, 20 words, one comprehension",
+     "Begin a defence-and-current-affairs notebook"
+    ]
+   },
+   {
+    "title": "Weeks 5–9: Full coverage",
+    "tasks": [
+     "Cover static GK – history, geography, polity, economy, science basics",
+     "Practise verbal and non-verbal reasoning, especially figure-based questions that are typical of the Military Aptitude section",
+     "Take topic-wise mock tests on Employment Junction after each topic",
+     "Use the official practice test on afcat.edcil.co.in to get used to the online interface"
+    ]
+   },
+   {
+    "title": "Weeks 10–13: Mocks and revision",
+    "tasks": [
+     "Attempt full-length timed mocks (2 hours) at least twice a week",
+     "Analyse accuracy – with –1 for a wrong answer, a guess needs better than 1-in-4 confidence",
+     "Revise defence news, awards, sports and appointments of the last 6–8 months",
+     "Make a short list of formulas and vocabulary for daily revision"
+    ]
+   },
+   {
+    "title": "After the written result: AFSB and CPSS",
+    "tasks": [
+     "Practise OIR tests and picture discussion daily",
+     "Practise TAT, WAT, SRT and self description honestly",
+     "Prepare for group tasks and interview – know your education, hobbies, the IAF and current affairs",
+     "Flying candidates: learn about CPSS and practise hand-eye coordination; remember it is given only once",
+     "Stay fit – running, push-ups and sit-ups – and check your eyes and BMI early"
+    ]
+   }
+  ],
+  "tips": [
+   "Each correct answer gives 3 marks and a wrong one costs 1 – accuracy matters more than attempts.",
+   "General Awareness is wide; focus on defence, sports, awards, history and geography basics, which appear every cycle.",
+   "Numerical Ability is only Class 10 level, so speed comes from practice, not from new concepts.",
+   "Read the branch-wise qualification lists carefully – a wrong branch choice can make you ineligible.",
+   "The engineering knowledge test (EKT) is not part of the latest AFCAT notifications – technical aspirants should still check each new notification.",
+   "AFSB takes several days; carry all original documents listed in the notification or you may be sent back."
+  ]
+ },
+ "books": [
+  {
+   "subject": "Complete guide",
+   "items": [
+    [
+     "AFCAT (Air Force Common Admission Test) Guide",
+     "Arihant"
+    ]
+   ]
+  },
+  {
+   "subject": "Numerical Ability",
+   "items": [
+    [
+     "Quantitative Aptitude for Competitive Examinations",
+     "R.S. Aggarwal"
+    ]
+   ]
+  },
+  {
+   "subject": "Reasoning",
+   "items": [
+    [
+     "A Modern Approach to Verbal & Non-Verbal Reasoning",
+     "R.S. Aggarwal"
+    ]
+   ]
+  },
+  {
+   "subject": "English",
+   "items": [
+    [
+     "Objective General English",
+     "S.P. Bakshi (Arihant)"
+    ],
+    [
+     "Word Power Made Easy",
+     "Norman Lewis"
+    ]
+   ]
+  },
+  {
+   "subject": "General Awareness",
+   "items": [
+    [
+     "Lucent's General Knowledge",
+     "Lucent Publications"
+    ],
+    [
+     "Manorama Year Book (latest)",
+     "Malayala Manorama"
+    ]
+   ]
+  },
+  {
+   "subject": "AFSB / SSB Interview",
+   "items": [
+    [
+     "SSB Interview: The Complete Guide",
+     "Dr. N.K. Natarajan (Arihant)"
+    ]
+   ]
+  }
+ ],
+ "notes": [],
+ "mock_exam_keys": [],
+ "mock_topics": [
+  "English Grammar",
+  "English Vocabulary",
+  "Current Affairs",
+  "Static GK",
+  "Modern History",
+  "Indian Geography",
+  "Economy",
+  "Environment",
+  "Physics",
+  "Number System",
+  "Simplification",
+  "Percentage",
+  "Profit & Loss",
+  "Simple Interest",
+  "Ratio & Proportion",
+  "Average",
+  "Time & Work",
+  "Speed Time Distance",
+  "Mensuration",
+  "Number Series",
+  "Analogy",
+  "Classification",
+  "Coding-Decoding",
+  "Blood Relation",
+  "Direction"
+ ],
+ "pyq_keywords": [
+  "AFCAT"
+ ],
+ "job_search": "AFCAT",
+ "faqs": [
+  [
+   "How many times is AFCAT conducted in a year?",
+   "Twice – AFCAT 01 (exam usually in January/February) and AFCAT 02 (exam usually in August)."
+  ],
+  [
+   "What is the AFCAT exam pattern?",
+   "One online paper of 100 questions for 300 marks in 2 hours, covering General Awareness, English, Numerical Ability and Reasoning & Military Aptitude. Each correct answer gets 3 marks and 1 mark is deducted for a wrong answer."
+  ],
+  [
+   "Is there an EKT (Engineering Knowledge Test) in AFCAT?",
+   "The latest AFCAT notifications (02/2025 onwards, including 01/2027) list only the AFCAT paper; no separate EKT is mentioned. Always confirm in the notification of your cycle."
+  ],
+  [
+   "What is the age limit for AFCAT?",
+   "Flying Branch: 20–24 years (26 for holders of a valid Commercial Pilot Licence). Ground Duty branches: 20–26 years. Age is counted on the course start date given in the notification."
+  ],
+  [
+   "Can women apply for AFCAT?",
+   "Yes. Women are eligible for Flying and Ground Duty branches as per the vacancies shown for women in each notification."
+  ],
+  [
+   "Is there an AFCAT exam for NCC Special Entry and GATE entry?",
+   "No. NCC Special Entry (Flying) and GATE Score Entry candidates are exempted from the written test and are called directly for AFSB testing."
+  ],
+  [
+   "What is the AFCAT application fee?",
+   "₹550 plus GST for the AFCAT entry; there is no fee for NCC Special Entry."
+  ],
+  [
+   "How long is AFCAT training?",
+   "About 74 weeks for Flying and Ground Duty (Technical) branches and about 50 weeks for Ground Duty (Non-Technical) branches at Air Force training establishments."
+  ]
+ ],
+ "sources": [
+  "https://careerairforce.gov.in/sites/default/files/2026-11/Notification-for-AFCAT-2027.pdf",
+  "https://careerairforce.gov.in/sites/default/files/2026-05/AFCAT-Cycle-02-2026-Notification.pdf",
+  "https://careerairforce.gov.in/sites/default/files/2025-05/Notification%20for%20AFCAT%20Cycle%2002-2025.pdf",
+  "https://careerairforce.gov.in/afcat-entry",
+  "https://afcat.edcil.co.in"
+ ],
+ "last_checked": "2026-11-29",
+ "linked_notes": [
+  [
+   "ssc-cgl",
+   "quantitative-aptitude"
+  ],
+  [
+   "ssc-cgl",
+   "reasoning"
+  ],
+  [
+   "ssc-cgl",
+   "english-grammar"
+  ],
+  [
+   "ssc-cgl",
+   "general-awareness"
+  ]
+ ]
+}

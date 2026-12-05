@@ -1,0 +1,178 @@
+{
+ "neet-ug": {
+  "exam": "NEET UG",
+  "source": "https://neet.nta.nic.in/",
+  "source_doc": "NTA Information Bulletin NEET (UG) 2026 – Pattern of the Test (Chapter 2) and marking scheme",
+  "duration_min": 180,
+  "negative": 1,
+  "marks_per_q": 4,
+  "total_questions": 180,
+  "total_marks": 720,
+  "languages": [
+   "English",
+   "Hindi",
+   "Assamese",
+   "Bengali",
+   "Gujarati",
+   "Kannada",
+   "Malayalam",
+   "Marathi",
+   "Odia",
+   "Punjabi",
+   "Tamil",
+   "Telugu",
+   "Urdu"
+  ],
+  "sections": [
+   {
+    "name": "Physics",
+    "questions": 45,
+    "topics": {
+     "Physics – Units & Measurement": 1,
+     "Physics – Kinematics": 2,
+     "Physics – Laws of Motion": 2,
+     "Physics – Work, Energy & Power": 2,
+     "Physics – Rotational Motion": 3,
+     "Physics – Gravitation": 2,
+     "Physics – Properties of Matter": 3,
+     "Physics – Thermodynamics & Kinetic Theory": 3,
+     "Physics – Oscillations & Waves": 3,
+     "Physics – Electrostatics": 4,
+     "Physics – Current Electricity": 4,
+     "Physics – Magnetism & EMI": 4,
+     "Physics – AC & EM Waves": 2,
+     "Physics – Optics": 4,
+     "Physics – Modern Physics": 3,
+     "Physics – Semiconductors": 3
+    },
+    "weight_basis": "estimated from recent papers"
+   },
+   {
+    "name": "Chemistry",
+    "questions": 45,
+    "topics": {
+     "Chemistry – Basic Concepts & Mole Concept": 2,
+     "Chemistry – Atomic Structure": 3,
+     "Chemistry – Periodic Table & Chemical Bonding": 6,
+     "Chemistry – Thermodynamics & Equilibrium": 6,
+     "Chemistry – Redox & Electrochemistry": 3,
+     "Chemistry – Solutions & Chemical Kinetics": 4,
+     "Chemistry – s, p, d & f Block Elements": 4,
+     "Chemistry – Coordination Compounds": 3,
+     "Chemistry – GOC & Hydrocarbons": 6,
+     "Chemistry – Haloalkanes, Alcohols & Ethers": 3,
+     "Chemistry – Aldehydes, Ketones, Acids & Amines": 3,
+     "Chemistry – Biomolecules": 2
+    },
+    "weight_basis": "estimated from recent papers"
+   },
+   {
+    "name": "Biology (Botany & Zoology)",
+    "questions": 90,
+    "topics": {
+     "Biology – Diversity of Living World": 8,
+     "Biology – Structural Organisation": 8,
+     "Biology – Cell Biology": 8,
+     "Biology – Plant Physiology": 7,
+     "Biology – Human Physiology": 15,
+     "Biology – Reproduction": 10,
+     "Biology – Genetics & Evolution": 16,
+     "Biology – Biology & Human Welfare": 4,
+     "Biology – Biotechnology": 6,
+     "Biology – Ecology": 8
+    },
+    "weight_basis": "estimated from recent papers"
+   }
+  ],
+  "notes": "Official (NEET UG 2026 bulletin): 180 compulsory MCQs (Physics 45, Chemistry 45, Biology 90), 720 marks, 180 minutes, +4 correct / −1 wrong, no optional questions; pen-and-paper OMR test in 13 mediums. Topic weights within subjects are estimated from recent NEET papers and the NMC syllabus."
+ },
+ "jee-main": {
+  "exam": "JEE Main Paper 1 (B.E./B.Tech)",
+  "source": "https://jeemain.nta.nic.in/",
+  "source_doc": "NTA Information Bulletin JEE (Main) 2027 – Pattern of Examination (Section 2.4), Paper 1",
+  "duration_min": 180,
+  "negative": 1,
+  "marks_per_q": 4,
+  "total_questions": 75,
+  "total_marks": 300,
+  "languages": [
+   "English",
+   "Hindi",
+   "Assamese",
+   "Bengali",
+   "Gujarati",
+   "Kannada",
+   "Malayalam",
+   "Marathi",
+   "Odia",
+   "Punjabi",
+   "Tamil",
+   "Telugu",
+   "Urdu"
+  ],
+  "sections": [
+   {
+    "name": "Mathematics",
+    "questions": 25,
+    "topics": {
+     "Maths – Sets, Relations & Functions": 1,
+     "Maths – Complex Numbers & Quadratic Equations": 2,
+     "Maths – Sequences & Series": 2,
+     "Maths – Permutations, Combinations & Binomial Theorem": 2,
+     "Maths – Matrices & Determinants": 2,
+     "Maths – Limits, Continuity & Differentiability": 2,
+     "Maths – Differentiation & Applications": 2,
+     "Maths – Integration & Differential Equations": 3,
+     "Maths – Coordinate Geometry": 3,
+     "Maths – Vectors & 3D Geometry": 3,
+     "Maths – Trigonometry": 1,
+     "Maths – Probability & Statistics": 2
+    },
+    "weight_basis": "estimated from recent papers"
+   },
+   {
+    "name": "Physics",
+    "questions": 25,
+    "topics": {
+     "Physics – Units & Measurement": 1,
+     "Physics – Kinematics": 1,
+     "Physics – Laws of Motion": 1,
+     "Physics – Work, Energy & Power": 1,
+     "Physics – Rotational Motion": 2,
+     "Physics – Gravitation": 1,
+     "Physics – Properties of Matter": 2,
+     "Physics – Thermodynamics & Kinetic Theory": 2,
+     "Physics – Oscillations & Waves": 2,
+     "Physics – Electrostatics": 2,
+     "Physics – Current Electricity": 2,
+     "Physics – Magnetism & EMI": 2,
+     "Physics – AC & EM Waves": 1,
+     "Physics – Optics": 2,
+     "Physics – Modern Physics": 2,
+     "Physics – Semiconductors": 1
+    },
+    "weight_basis": "estimated from recent papers"
+   },
+   {
+    "name": "Chemistry",
+    "questions": 25,
+    "topics": {
+     "Chemistry – Basic Concepts & Mole Concept": 1,
+     "Chemistry – Atomic Structure": 2,
+     "Chemistry – Periodic Table & Chemical Bonding": 3,
+     "Chemistry – Thermodynamics & Equilibrium": 3,
+     "Chemistry – Redox & Electrochemistry": 2,
+     "Chemistry – Solutions & Chemical Kinetics": 2,
+     "Chemistry – s, p, d & f Block Elements": 3,
+     "Chemistry – Coordination Compounds": 2,
+     "Chemistry – GOC & Hydrocarbons": 3,
+     "Chemistry – Haloalkanes, Alcohols & Ethers": 1,
+     "Chemistry – Aldehydes, Ketones, Acids & Amines": 2,
+     "Chemistry – Biomolecules": 1
+    },
+    "weight_basis": "estimated from recent papers"
+   }
+  ],
+  "notes": "Official (JEE Main 2027 bulletin): each subject has Section A (20 MCQs) and Section B (5 numerical-value questions) = 25 questions, 100 marks; total 75 questions, 300 marks, 3 hours, +4 correct / −1 wrong in both sections. Our test engine supports only 4-option MCQs, so the 5 numerical-value questions per subject are given as MCQs in our mock. Topic weights are estimated from recent JEE Main shifts. Real NTA scores are percentile-normalised; our mock shows raw marks."
+ }
+}

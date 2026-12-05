@@ -1,0 +1,371 @@
+{
+ "slug": "rrb-group-d",
+ "name": "RRB Group D – Recruitment for Various Posts in Level 1 of the 7th CPC Pay Matrix",
+ "short": "RRB Group D",
+ "group": "Railway",
+ "order": 20,
+ "body": "Railway Recruitment Boards (RRBs) / Railway Recruitment Cells, Ministry of Railways",
+ "website": "https://www.rrbcdg.gov.in",
+ "tagline": "Lakhs of 10th/ITI pass candidates aim for Railway Level 1 jobs – free RRB Group D guide: CBT pattern, PET, syllabus and mock tests.",
+ "about": [
+  "RRB Group D is the Railway recruitment for posts in Level 1 of the 7th CPC Pay Matrix (initial pay ₹18,000), done through a Centralised Employment Notification. The latest is CEN 09/2025, with 22,195 vacancies across railway zones and production units; applications ran from 31.01.2026 to 02.03.2026.",
+  "Posts include Track Maintainer Grade-IV, Pointsman-B, and Assistants in Bridge, P.Way, Track Machine, Carriage & Wagon, Loco Shed, Operations (Electrical), TRD, TL & AC, and Signal & Telecommunication departments. The minimum qualification is only 10th pass or ITI or NCVT's National Apprenticeship Certificate, which makes it one of the largest exams in India.",
+  "Selection is a single-stage Computer Based Test (CBT), followed by a qualifying Physical Efficiency Test (PET), Document Verification and Medical Examination. PET shortlisting is about three times the vacancies on CBT merit, and the final merit is on CBT marks for those who pass the PET."
+ ],
+ "posts": [
+  "Track Maintainer Grade-IV (Engineering)",
+  "Pointsman-B (Traffic)",
+  "Assistant Bridge, Assistant P.Way and Assistant Track Machine (Engineering)",
+  "Assistant Carriage & Wagon (Mechanical)",
+  "Assistant Loco Shed (Electrical / Diesel), Assistant Operations (Electrical), Assistant TRD, Assistant TL & AC (Electrical)",
+  "Assistant (S&T) – Signal & Telecommunication"
+ ],
+ "calendar": [
+  [
+   "Indicative notice in Employment News",
+   "CEN 09/2025: 27.12.2025"
+  ],
+  [
+   "Online application",
+   "CEN 09/2025: 31.01.2026 to 02.03.2026"
+  ],
+  [
+   "Computer Based Test",
+   "as notified by RRBs – usually some months after applications close"
+  ],
+  [
+   "Physical Efficiency Test (PET)",
+   "after the CBT result"
+  ],
+  [
+   "Document Verification & Medical Examination",
+   "after the PET"
+  ]
+ ],
+ "eligibility": {
+  "Qualification": "10th pass, or ITI, or equivalent, or National Apprenticeship Certificate (NAC) granted by NCVT (CEN 09/2025). You must hold it by the closing date. Diploma/Degree in Engineering is not accepted in place of ITI/CCAA unless specified.",
+  "Age limit": "18 to 33 years as on 01.01.2026 (CEN 09/2025). Upper age relaxation: OBC (NCL) 3 years, SC/ST 5 years, PwBD 10 years (UR/EWS) with more for OBC/SC/ST, ex-servicemen after deducting service, and others as per the CEN.",
+  "Medical standard": "Post-wise – A2 (Pointsman-B), A3 (Assistant Track Machine), B1 for most field posts, C1 for some workshop posts. Check Annexure A of the CEN.",
+  "Application fee": "₹500 (₹400 refunded after appearing in the CBT); ₹250 for SC/ST/ex-servicemen/PwBD/female/transgender/minorities/EBC (refunded after appearing in the CBT).",
+  "One application": "Only one online application is allowed; multiple applications are rejected."
+ },
+ "stages": [
+  {
+   "name": "Computer Based Test (CBT)",
+   "nature": "Single stage (Railways may hold more stages if needed); merit decides PET shortlisting at about 3 times the community-wise vacancies",
+   "papers": [
+    {
+     "paper": "General Science (25) + Mathematics (25) + General Intelligence & Reasoning (30) + General Awareness & Current Affairs (20)",
+     "questions": 100,
+     "marks": 100,
+     "duration": "90 minutes (120 minutes for scribe-eligible candidates)",
+     "negative": "1/3 mark per wrong answer",
+     "note": "Minimum for shortlisting: UR 40%, EWS 40%, OBC-NCL 30%, SC 30%, ST 30% (2 marks relaxation for PwBD if needed)"
+    }
+   ]
+  },
+  {
+   "name": "Physical Efficiency Test (PET)",
+   "nature": "Qualifying. Male: lift and carry 35 kg for 100 m in 2 minutes in one chance, then run 1000 m in 4 min 15 s in one chance. Female (and transgender): lift and carry 20 kg for 100 m in 2 minutes, then run 1000 m in 5 min 40 s. Weight test comes first; failing it ends the PET. PwBD, ex-servicemen and Course Completed Act Apprentices are exempt (CEN 09/2025).",
+   "papers": []
+  },
+  {
+   "name": "Document Verification & Medical Examination",
+   "nature": "Candidates equal to the vacancies (1:1) are called on CBT merit after qualifying PET; medical fitness as per the post's standard",
+   "papers": []
+  }
+ ],
+ "syllabus": [
+  {
+   "paper": "Mathematics",
+   "units": [
+    {
+     "title": "Arithmetic",
+     "topics": [
+      "Number system, BODMAS, decimals, fractions, square root",
+      "LCM and HCF",
+      "Ratio & proportion, percentage",
+      "Profit & loss, simple and compound interest",
+      "Time & work, pipes & cistern, time & distance",
+      "Age calculations, calendar & clock"
+     ]
+    },
+    {
+     "title": "Algebra, geometry and statistics",
+     "topics": [
+      "Algebra",
+      "Geometry and trigonometry",
+      "Mensuration",
+      "Elementary statistics"
+     ]
+    }
+   ]
+  },
+  {
+   "paper": "General Intelligence & Reasoning",
+   "units": [
+    {
+     "title": "Verbal reasoning",
+     "topics": [
+      "Analogies, classification, similarities and differences",
+      "Alphabetical and number series",
+      "Coding-decoding, mathematical operations",
+      "Relationships, directions, jumbling"
+     ]
+    },
+    {
+     "title": "Analytical reasoning",
+     "topics": [
+      "Syllogism, Venn diagram",
+      "Data interpretation and sufficiency",
+      "Conclusions and decision making",
+      "Statement – arguments and assumptions",
+      "Analytical reasoning puzzles"
+     ]
+    }
+   ]
+  },
+  {
+   "paper": "General Science",
+   "units": [
+    {
+     "title": "Physics (Class 10 CBSE level)",
+     "topics": [
+      "Motion, force, work, energy and power",
+      "Gravitation, pressure, sound",
+      "Light – reflection and refraction",
+      "Electricity and magnetic effects of current"
+     ]
+    },
+    {
+     "title": "Chemistry (Class 10 CBSE level)",
+     "topics": [
+      "Matter, atoms and molecules, structure of atom",
+      "Chemical reactions, acids, bases and salts",
+      "Metals and non-metals, carbon compounds",
+      "Periodic classification of elements"
+     ]
+    },
+    {
+     "title": "Life Sciences (Class 10 CBSE level)",
+     "topics": [
+      "Cell and tissues",
+      "Life processes, control and coordination",
+      "Reproduction, heredity and evolution",
+      "Human health and diseases, nutrition",
+      "Environment and natural resources"
+     ]
+    }
+   ]
+  },
+  {
+   "paper": "General Awareness & Current Affairs",
+   "units": [
+    {
+     "title": "Current affairs",
+     "topics": [
+      "Science & technology",
+      "Sports",
+      "Culture",
+      "Personalities",
+      "Economics",
+      "Politics and any other subject of importance"
+     ]
+    },
+    {
+     "title": "Static GK (useful background)",
+     "topics": [
+      "Indian history, polity and geography basics",
+      "Important days, awards and organisations",
+      "Government schemes"
+     ]
+    }
+   ]
+  }
+ ],
+ "strategy": {
+  "intro": "RRB Group D needs balanced preparation: 30 reasoning, 25 maths, 25 science and 20 GK questions in 90 minutes, followed by a tough PET. Start physical practice from day one alongside study – a 3–5 month plan works for most candidates.",
+  "phases": [
+   {
+    "title": "Month 1: Basics",
+    "tasks": [
+     "Cover maths basics: number system, percentage, ratio, profit-loss, interest",
+     "Learn reasoning basics: analogy, series, coding, blood relation, direction",
+     "Read NCERT Class 9–10 science, one chapter a day",
+     "Start jogging 2–3 km daily"
+    ]
+   },
+   {
+    "title": "Month 2: Full syllabus",
+    "tasks": [
+     "Finish time & work, speed-distance, mensuration, geometry, trigonometry",
+     "Revise science with short notes and diagrams",
+     "Read current affairs daily and revise static GK weekly",
+     "Build towards 1000 m run within the time limit; start weight-carry practice"
+    ]
+   },
+   {
+    "title": "Month 3–4: Mocks",
+    "tasks": [
+     "Full CBT mock every 2–3 days with analysis",
+     "Solve previous Group D shift papers",
+     "Topic-wise tests for weak chapters"
+    ]
+   },
+   {
+    "title": "After CBT: PET focus",
+    "tasks": [
+     "Practise the 1000 m run 4–5 days a week with timing",
+     "Practise carrying a sandbag of the required weight for 100 m",
+     "Keep documents and certificates ready for DV"
+    ]
+   }
+  ],
+  "tips": [
+   "Reasoning has 30 questions – the highest – and is quick to score with practice.",
+   "Science is from Class 10 CBSE level; NCERT books cover almost everything.",
+   "Each wrong answer costs 1/3 mark – do not guess blindly.",
+   "PET is qualifying but eliminates many candidates; train for both the weight carry and the run well before the CBT result.",
+   "Weight carrying comes first in the PET – if you drop the sandbag or exceed time, you will not get the running test.",
+   "Choose your railway/RRB and posts after checking the medical (vision) standard of each post."
+  ]
+ },
+ "books": [
+  {
+   "subject": "General Science",
+   "items": [
+    [
+     "NCERT Science (Classes 9–10)",
+     "NCERT"
+    ]
+   ]
+  },
+  {
+   "subject": "General Awareness",
+   "items": [
+    [
+     "Lucent's General Knowledge",
+     "Lucent Publications"
+    ]
+   ]
+  },
+  {
+   "subject": "Mathematics",
+   "items": [
+    [
+     "Quantitative Aptitude for Competitive Examinations",
+     "R.S. Aggarwal"
+    ],
+    [
+     "Magical Book on Quicker Maths",
+     "M. Tyra"
+    ]
+   ]
+  },
+  {
+   "subject": "Reasoning",
+   "items": [
+    [
+     "A Modern Approach to Verbal & Non-Verbal Reasoning",
+     "R.S. Aggarwal"
+    ]
+   ]
+  }
+ ],
+ "notes": [],
+ "mock_exam_keys": [
+  "rrb-group-d"
+ ],
+ "mock_topics": [
+  "Physics",
+  "Chemistry",
+  "Biology",
+  "Number System",
+  "Simplification",
+  "Percentage",
+  "Profit & Loss",
+  "Simple Interest",
+  "Ratio & Proportion",
+  "Average",
+  "Time & Work",
+  "Speed Time Distance",
+  "Algebra",
+  "Geometry",
+  "Mensuration",
+  "Trigonometry",
+  "Analogy",
+  "Classification",
+  "Coding-Decoding",
+  "Blood Relation",
+  "Direction",
+  "Order & Ranking",
+  "Current Affairs",
+  "Static GK",
+  "Modern History",
+  "Indian Geography",
+  "Economy"
+ ],
+ "pyq_keywords": [
+  "RRB Group D"
+ ],
+ "job_search": "RRB Group D",
+ "faqs": [
+  [
+   "What is the qualification for RRB Group D?",
+   "10th pass, or ITI, or equivalent, or National Apprenticeship Certificate (NAC) from NCVT, as per CEN 09/2025."
+  ],
+  [
+   "What is the age limit for RRB Group D?",
+   "18 to 33 years as on 01.01.2026 for CEN 09/2025, with 3 years' relaxation for OBC (NCL), 5 years for SC/ST and more for PwBD and ex-servicemen."
+  ],
+  [
+   "What is the RRB Group D exam pattern?",
+   "One CBT of 100 questions in 90 minutes: General Science 25, Mathematics 25, General Intelligence & Reasoning 30 and General Awareness & Current Affairs 20, with 1/3 negative marking."
+  ],
+  [
+   "What are the PET standards for RRB Group D?",
+   "Men: carry 35 kg for 100 m in 2 minutes and run 1000 m in 4 min 15 s. Women: carry 20 kg for 100 m in 2 minutes and run 1000 m in 5 min 40 s – each in one chance (CEN 09/2025)."
+  ],
+  [
+   "Who is exempt from the Group D PET?",
+   "PwBD candidates, ex-servicemen and Course Completed Act Apprentices are exempt, as per CEN 09/2025."
+  ],
+  [
+   "How many candidates are called for PET?",
+   "About three times the community-wise vacancies, on CBT merit; Railways may change this ratio."
+  ],
+  [
+   "What are the minimum qualifying marks in the Group D CBT?",
+   "UR and EWS 40%, OBC (NCL) 30%, SC 30% and ST 30% for CEN 09/2025, with a possible 2-mark relaxation for PwBD."
+  ],
+  [
+   "Are Employment Junction RRB Group D mock tests free?",
+   "Yes – the full Group D CBT mock and topic-wise tests are completely free."
+  ]
+ ],
+ "sources": [
+  "https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf",
+  "https://rrcjaipur.in/storeWebFiles/1020_18183101.PDF",
+  "https://rrb.indianrailways.gov.in"
+ ],
+ "last_checked": "2026-11-29",
+ "official_verified": false,
+ "linked_notes": [
+  [
+   "ssc-cgl",
+   "quantitative-aptitude"
+  ],
+  [
+   "ssc-cgl",
+   "reasoning"
+  ],
+  [
+   "ssc-cgl",
+   "general-awareness"
+  ],
+  [
+   "rrb-ntpc",
+   "general-science"
+  ]
+ ]
+}

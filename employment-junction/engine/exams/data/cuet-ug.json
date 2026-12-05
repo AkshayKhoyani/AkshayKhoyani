@@ -1,0 +1,381 @@
+{
+ "slug": "cuet-ug",
+ "name": "Common University Entrance Test (Undergraduate) – CUET UG",
+ "short": "CUET UG",
+ "group": "Entrance Exams",
+ "order": 40,
+ "body": "National Testing Agency (NTA), Ministry of Education",
+ "website": "https://cuet.nta.nic.in",
+ "tagline": "One entrance test for UG admission to central and many other universities – free guide to the CUET UG pattern, subjects, eligibility and preparation.",
+ "about": [
+  "CUET (UG) is the Common University Entrance Test for admission to undergraduate programmes in all Central Universities and in many State, Deemed and private universities and other institutions that choose to use it. It is conducted by the National Testing Agency (NTA) and gives students a single window for admission across the country, in place of separate university tests and board-marks-based cut-offs.",
+  "As per the CUET (UG) 2026 information bulletin, the test covers 37 subjects – 13 languages, 23 domain-specific subjects and one General Aptitude Test. A candidate can choose up to five subjects in total. Each test paper is a 60-minute computer-based test with 50 compulsory MCQs; a correct answer gets +5 and a wrong answer −1.",
+  "The CUET score is only the first step: each university publishes its own programme-wise subject requirements and runs its own admission process (for example Delhi University's CSAS). So the most important part of CUET preparation is choosing the right subject combination for the courses you want, and the domain papers follow the NCERT Class 12 syllabus."
+ ],
+ "posts": [
+  "UG programmes (B.A., B.Sc., B.Com., B.Voc., integrated and professional courses) at all Central Universities",
+  "Participating State universities, Deemed universities and private universities",
+  "Other institutions and organisations that adopt CUET (UG) scores",
+  "Integrated teacher education and other programmes as notified by participating institutions"
+ ],
+ "calendar": [
+  [
+   "Information bulletin & online application",
+   "usually January (for 2026: registration from 3 January 2026, last date 30 January 2026 as per the NTA FAQ)"
+  ],
+  [
+   "Correction window and city intimation",
+   "usually February – April"
+  ],
+  [
+   "Admit card",
+   "usually a few days before your exam date"
+  ],
+  [
+   "Exam",
+   "usually May – early June in multiple shifts (2026: 11–31 May 2026, tentative)"
+  ],
+  [
+   "Provisional answer key",
+   "usually 2–3 weeks after the last exam"
+  ],
+  [
+   "Result",
+   "usually late June – July"
+  ],
+  [
+   "University admissions (e.g. DU CSAS)",
+   "usually start right after the result; each university runs its own process"
+  ]
+ ],
+ "eligibility": {
+  "Age limit": "No age limit to appear in CUET (UG); you must meet the age criteria (if any) of the university you want to join.",
+  "Qualification": "Passed Class 12 / equivalent, or appearing in Class 12 in the exam year.",
+  "Qualifying examinations": "Class 12 of a recognised Central/State board, Intermediate/Pre-University, NDA Joint Services Wing course, NIOS (minimum five subjects), any examination recognised as equivalent by AIU/UGC, HSC Vocational, a 3-year AICTE/state-board diploma, GCE A-level, IB Diploma and others listed in the bulletin.",
+  "Subject choice": "You may choose up to 5 subjects (languages, domain subjects and General Aptitude Test together), irrespective of the subjects you studied in Class 12 – but choose them according to the programme-wise eligibility of your target university.",
+  "Programme eligibility": "Each university sets its own minimum marks, subject combination and reservation rules for every course. Check the university's bulletin before choosing subjects.",
+  "Number of attempts": "No limit is stated by NTA; admission is subject to the rules of each university."
+ },
+ "stages": [
+  {
+   "name": "CUET (UG) Computer Based Test",
+   "nature": "CBT in multiple shifts; choose up to 5 test papers from 37 (13 languages + 23 domain subjects + General Aptitude Test). Every test paper: 50 compulsory MCQs, 250 marks, 60 minutes (PwBD: 20 extra minutes per hour); +5 correct, −1 wrong. Question paper in English plus the chosen medium (13 mediums)",
+   "papers": [
+    {
+     "paper": "Languages (any of 13)",
+     "questions": 50,
+     "marks": 250,
+     "duration": "60 minutes per paper",
+     "negative": "−1 per wrong answer",
+     "note": "Assamese, Bengali, English, Gujarati, Hindi, Kannada, Malayalam, Marathi, Odia, Punjabi, Tamil, Telugu, Urdu – reading comprehension, literary aptitude and vocabulary"
+    },
+    {
+     "paper": "Domain-specific subjects (any of 23)",
+     "questions": 50,
+     "marks": 250,
+     "duration": "60 minutes per paper",
+     "negative": "−1 per wrong answer",
+     "note": "Based on the NCERT Class 12 syllabus; Sanskrit is in this group and is not translated"
+    },
+    {
+     "paper": "General Aptitude Test",
+     "questions": 50,
+     "marks": 250,
+     "duration": "60 minutes",
+     "negative": "−1 per wrong answer",
+     "note": "GK, current affairs, mental ability, numerical ability, quantitative reasoning, logical and analytical reasoning"
+    },
+    {
+     "paper": "Maximum per candidate",
+     "questions": 250,
+     "marks": 1250,
+     "duration": "up to 5 papers of 60 minutes each",
+     "negative": "−1 per wrong answer",
+     "note": "Fee is for up to 3 subjects plus a fee for each additional subject. No optional questions – all 50 questions in each paper are compulsory"
+    }
+   ]
+  },
+  {
+   "name": "University Admission Process",
+   "nature": "Not an NTA exam – each university uses CUET (UG) scores in its own programme-wise merit lists and counselling (for example Delhi University's CSAS portal)",
+   "papers": []
+  }
+ ],
+ "syllabus": [
+  {
+   "paper": "Section: Languages (13)",
+   "units": [
+    {
+     "title": "Reading Comprehension",
+     "topics": [
+      "Factual passages",
+      "Literary passages",
+      "Narrative passages"
+     ]
+    },
+    {
+     "title": "Literary Aptitude",
+     "topics": [
+      "Understanding of literary devices, authors and works at school level"
+     ]
+    },
+    {
+     "title": "Vocabulary",
+     "topics": [
+      "Synonyms, antonyms, word usage, idioms and phrases"
+     ]
+    },
+    {
+     "title": "Languages offered",
+     "topics": [
+      "English, Hindi, Assamese, Bengali, Gujarati, Kannada, Malayalam, Marathi, Odia, Punjabi, Tamil, Telugu, Urdu"
+     ]
+    }
+   ]
+  },
+  {
+   "paper": "Section: Domain-specific Subjects (23, NCERT Class 12 syllabus)",
+   "units": [
+    {
+     "title": "Science subjects",
+     "topics": [
+      "Physics",
+      "Chemistry",
+      "Mathematics / Applied Mathematics",
+      "Biology / Biological Science / Biotechnology / Biochemistry",
+      "Environmental Science",
+      "Computer Science / Information Practices",
+      "Agriculture"
+     ]
+    },
+    {
+     "title": "Commerce subjects",
+     "topics": [
+      "Accountancy / Book Keeping",
+      "Business Studies",
+      "Economics / Business Economics"
+     ]
+    },
+    {
+     "title": "Humanities and social science subjects",
+     "topics": [
+      "History",
+      "Political Science",
+      "Geography / Geology",
+      "Sociology",
+      "Psychology",
+      "Anthropology",
+      "Home Science"
+     ]
+    },
+    {
+     "title": "Arts, media and other subjects",
+     "topics": [
+      "Fine Arts / Visual Arts / Commercial Arts",
+      "Performing Arts (Dance, Drama, Music)",
+      "Mass Media / Mass Communication",
+      "Physical Education (Yoga, Sports)",
+      "Knowledge Tradition – Practices in India",
+      "Sanskrit (for Shastric subjects and Sanskrit universities; not translated)"
+     ]
+    },
+    {
+     "title": "How domain papers are set",
+     "topics": [
+      "Questions follow the NCERT Class 12 textbooks of the subject",
+      "The detailed subject-wise syllabus is published by NTA on cuet.nta.nic.in for each year"
+     ]
+    }
+   ]
+  },
+  {
+   "paper": "Section: General Aptitude Test",
+   "units": [
+    {
+     "title": "General Knowledge and Current Affairs",
+     "topics": [
+      "Static GK – history, geography, polity, economy, science",
+      "National and international current affairs"
+     ]
+    },
+    {
+     "title": "General Mental Ability",
+     "topics": [
+      "Series, analogies, coding-decoding, directions, blood relations"
+     ]
+    },
+    {
+     "title": "Numerical Ability and Quantitative Reasoning",
+     "topics": [
+      "Simple application of arithmetic, algebra, geometry, mensuration and statistics"
+     ]
+    },
+    {
+     "title": "Logical and Analytical Reasoning",
+     "topics": [
+      "Statements and conclusions, arrangements, syllogisms, data-based reasoning"
+     ]
+    }
+   ]
+  }
+ ],
+ "strategy": {
+  "intro": "CUET is a speed test on NCERT knowledge: 50 questions in 60 minutes per paper, with −1 for a wrong answer. Start by deciding your target universities and courses, pick the exact subject combination they require, and then prepare each paper from NCERT Class 12 alongside your board exams.",
+  "phases": [
+   {
+    "title": "Step 1 (October – December): Choose subjects",
+    "tasks": [
+     "List 5–10 target courses and check each university's subject requirements",
+     "Finalise up to 5 papers – usually 1 language + 3 domain subjects + General Aptitude Test (if required)",
+     "Read the latest CUET bulletin and subject-wise syllabus on cuet.nta.nic.in"
+    ]
+   },
+   {
+    "title": "Step 2 (December – February): NCERT with boards",
+    "tasks": [
+     "Study NCERT Class 12 textbooks of your domain subjects thoroughly – boards and CUET overlap",
+     "Make one-page summaries of each chapter for quick revision",
+     "Start daily reading of an English newspaper for the language paper"
+    ]
+   },
+   {
+    "title": "Step 3 (March – April, after boards): MCQ practice",
+    "tasks": [
+     "Solve chapter-wise MCQs and previous CUET papers for each subject",
+     "Practise General Aptitude daily – reasoning, arithmetic and current affairs of the last 6–8 months",
+     "Take 60-minute timed tests for each paper on a computer"
+    ]
+   },
+   {
+    "title": "Step 4 (May): Mock tests",
+    "tasks": [
+     "Take at least 10 full mocks for each chosen subject",
+     "Analyse mistakes and revise only from your notes",
+     "Keep track of your exam dates and shifts from the admit card"
+    ]
+   }
+  ],
+  "tips": [
+   "Your subject choice decides your course options – check university eligibility before filling the form.",
+   "All questions are compulsory but each wrong answer costs 1 mark; skip questions you cannot narrow down.",
+   "For the language paper, reading speed matters – practise 2–3 comprehension passages a day.",
+   "Domain papers are NCERT-based; learn the textbook including examples, tables and boxes.",
+   "Practise on screen – CUET is a computer-based test with 60 minutes per paper.",
+   "Fill university application portals (like DU CSAS) on time – the CUET score alone does not give you a seat."
+  ]
+ },
+ "books": [
+  {
+   "subject": "Domain subjects",
+   "items": [
+    [
+     "Class 12 textbooks of your chosen subjects",
+     "NCERT"
+    ],
+    [
+     "NCERT Exemplar Problems (science subjects)",
+     "NCERT"
+    ]
+   ]
+  },
+  {
+   "subject": "English language",
+   "items": [
+    [
+     "High School English Grammar and Composition",
+     "Wren & Martin"
+    ],
+    [
+     "Word Power Made Easy",
+     "Norman Lewis"
+    ]
+   ]
+  },
+  {
+   "subject": "General Aptitude – Reasoning & Quant",
+   "items": [
+    [
+     "A Modern Approach to Verbal & Non-Verbal Reasoning",
+     "R.S. Aggarwal"
+    ],
+    [
+     "Quantitative Aptitude for Competitive Examinations",
+     "R.S. Aggarwal"
+    ]
+   ]
+  },
+  {
+   "subject": "General Aptitude – GK",
+   "items": [
+    [
+     "Lucent's General Knowledge",
+     "Lucent Publications"
+    ]
+   ]
+  }
+ ],
+ "notes": [],
+ "mock_exam_keys": [],
+ "mock_topics": [],
+ "pyq_keywords": [],
+ "job_search": "CUET",
+ "faqs": [
+  [
+   "How many subjects can I choose in CUET UG?",
+   "Up to 5 subjects in total, including languages and the General Aptitude Test, as per the CUET (UG) 2026 bulletin."
+  ],
+  [
+   "How many questions are there in each CUET UG paper?",
+   "50 compulsory MCQs in 60 minutes per test paper, for 250 marks. There are no optional questions in the 2026 pattern."
+  ],
+  [
+   "What is the CUET UG marking scheme?",
+   "+5 for a correct answer, −1 for a wrong answer and 0 for an unanswered question."
+  ],
+  [
+   "How many subjects are offered in CUET UG?",
+   "37 – 13 languages, 23 domain-specific subjects and 1 General Aptitude Test (CUET UG 2026)."
+  ],
+  [
+   "Is there an age limit for CUET UG?",
+   "No. NTA has no age limit, but the university you apply to may have its own age rule."
+  ],
+  [
+   "Can I choose a CUET subject that I did not study in Class 12?",
+   "The bulletin allows you to choose subjects irrespective of your Class 12 subjects, but the university may require specific subjects for a course – always check its eligibility first."
+  ],
+  [
+   "Is CUET UG held online?",
+   "Yes. It is a Computer Based Test (CBT) held in multiple shifts, in 13 mediums."
+  ],
+  [
+   "Does a CUET score guarantee admission?",
+   "No. You must apply separately to each university (for example, through DU's CSAS) and get selected in its programme-wise merit list."
+  ]
+ ],
+ "sources": [
+  "https://cuet.nta.nic.in/",
+  "https://nta.ac.in/cuetexam",
+  "https://cdnbbsr.s3waas.gov.in/s3d1a21da7bca4abff8b0b61b87597de73/uploads/2026/01/2026011697237004.pdf",
+  "https://www.ctuap.ac.in/wp-content/uploads/2026/01/CUET-UG-2026-Information-Bulletin.pdf"
+ ],
+ "last_checked": "2026-11-29",
+ "linked_notes": [
+  [
+   "ssc-cgl",
+   "general-awareness"
+  ],
+  [
+   "ssc-cgl",
+   "reasoning"
+  ],
+  [
+   "ssc-cgl",
+   "quantitative-aptitude"
+  ],
+  [
+   "ssc-cgl",
+   "english-grammar"
+  ]
+ ]
+}

@@ -1,0 +1,435 @@
+{
+ "slug": "bihar-police-constable",
+ "name": "Bihar Police Constable (Sipahi) Recruitment – CSBC",
+ "short": "Bihar Police Constable",
+ "group": "Police",
+ "order": 30,
+ "body": "Central Selection Board of Constable (CSBC), Bihar",
+ "website": "https://csbc.bihar.gov.in",
+ "tagline": "Become a Sipahi in Bihar Police or Bihar Special Armed Police – free guide: syllabus, written exam, PET marks, physical standards, strategy and mock tests.",
+ "about": [
+  "The Central Selection Board of Constable (CSBC), Patna, recruits Constables (Sipahi) for Bihar Police and the Bihar Special Armed Police (BSAP). The latest major drive, Advt. No. 01/2025, advertised 19,838 posts in Pay Level 3 (₹21,700–69,100), with online applications from 18 March to 18 April 2025.",
+  "Selection has three main stages: a qualifying written exam of 100 objective questions at Class 10 (Matric) level, a Physical Efficiency Test (PET) of 100 marks with height and chest/weight measurement, and document verification, followed by a medical test before appointment.",
+  "The special feature of the Bihar Police exam is that the written test is only qualifying (minimum 30%) – the final merit list is prepared on PET marks (running, shot put and high jump). So candidates must clear the written test comfortably and then score as high as possible in the PET."
+ ],
+ "posts": [
+  "Constable (Sipahi) – Bihar Police (district police)",
+  "Constable (Sipahi) – Bihar Special Armed Police (BSAP) battalions"
+ ],
+ "calendar": [
+  [
+   "Notification & online application",
+   "irregular – depends on vacancies (Advt. 01/2025: applications 18 March – 18 April 2025)"
+  ],
+  [
+   "Written exam",
+   "usually 3–6 months after the application window (Advt. 01/2025: held in July–August 2025 in several sittings)"
+  ],
+  [
+   "Written result (for PET shortlist)",
+   "usually 1–3 months after the written exam"
+  ],
+  [
+   "PET and document verification",
+   "usually 1–3 months after the written result"
+  ],
+  [
+   "Final selection list",
+   "usually some months after PET (Advt. 01/2025: 27 May 2026)"
+  ]
+ ],
+ "eligibility": {
+  "Nationality": "Indian citizen only.",
+  "Educational qualification": "Intermediate (10+2) pass, or Maulvi from the Bihar State Madrasa Board, or Shastri (with English) / Acharya (without English) from the Bihar Sanskrit Board, or an equivalent qualification recognised by the state government – by the last date of application.",
+  "Age limit": "General (Unreserved): 18–25 years. BC/EBC men: up to 27 years; BC/EBC women: up to 28 years; SC/ST men and women and transgender: up to 30 years. Home Guards get 5 extra years. In Advt. 01/2025 the minimum age was counted on 1 August 2025 and the maximum age on 1 August 2023.",
+  "Height": "Unreserved and BC men: 165 cm; EBC men: 160 cm; SC/ST men: 160 cm; women of all categories: 155 cm. Transgender candidates: same standards as women.",
+  "Chest (men)": "Unreserved, BC and EBC men: 81 cm unexpanded / 86 cm expanded; SC/ST men: 79 cm / 84 cm. A minimum expansion of 5 cm is compulsory.",
+  "Weight (women)": "Minimum 48 kg for women of all categories.",
+  "Reservation": "Caste-based reservation only for permanent residents of Bihar (candidates from other states are treated as Unreserved). 35% horizontal reservation for women residents of Bihar and other horizontal quotas as per state rules.",
+  "Application fee": "₹180 for SC/ST candidates, all women candidates who are permanent residents of Bihar and transgender candidates; ₹675 for all others (Advt. 01/2025)."
+ },
+ "stages": [
+  {
+   "name": "Written Examination (Stage 1)",
+   "nature": "Objective, OMR based, Matric (Class 10) level – qualifying only; marks are not used in the final merit",
+   "papers": [
+    {
+     "paper": "Hindi, English, Mathematics, Social Science, Science, and General Knowledge & Current Affairs",
+     "questions": 100,
+     "marks": 100,
+     "duration": "2 hours",
+     "negative": "No negative marking was mentioned in the Advt. 01/2025 notice",
+     "note": "1 mark per question; minimum 30% to qualify. About 5 times the vacancies (category-wise) are called for PET. The notice does not fix subject-wise question counts."
+    }
+   ]
+  },
+  {
+   "name": "Physical Efficiency Test (Stage 2) – 100 marks",
+   "nature": "Final merit is made on PET marks; each event must be passed separately. Height and chest/weight are measured (no marks).",
+   "papers": [
+    {
+     "paper": "Running – men: 1 mile (1.6 km)",
+     "marks": 50,
+     "note": "Under 5:00 = 50; 5:00–5:20 = 40; 5:20–5:40 = 30; 5:40–6:00 = 20; more than 6 minutes = fail"
+    },
+    {
+     "paper": "Running – women: 1 km",
+     "marks": 50,
+     "note": "Under 4:00 = 50; 4:00–4:20 = 40; 4:20–4:40 = 30; 4:40–5:00 = 20; more than 5 minutes = fail"
+    },
+    {
+     "paper": "Shot put – men: 16-pound shot",
+     "marks": 25,
+     "note": "Minimum 16 feet. 16–17 ft = 9; 17–18 ft = 13; 18–19 ft = 17; 19–20 ft = 21; above 20 ft = 25"
+    },
+    {
+     "paper": "Shot put – women: 12-pound shot",
+     "marks": 25,
+     "note": "Minimum 12 feet. 12–13 ft = 9; 13–14 ft = 13; 14–15 ft = 17; 15–16 ft = 21; above 16 ft = 25"
+    },
+    {
+     "paper": "High jump – men",
+     "marks": 25,
+     "note": "Minimum 4 feet. 4'0\" = 13; 4'4\" = 17; 4'8\" = 21; 5'0\" = 25"
+    },
+    {
+     "paper": "High jump – women",
+     "marks": 25,
+     "note": "Minimum 3 feet. 3'0\" = 13; 3'4\" = 17; 3'8\" = 21; 4'0\" = 25"
+    }
+   ]
+  },
+  {
+   "name": "Document Verification (Stage 3) & Medical",
+   "nature": "Certificates checked (usually on the PET day); medical test by the appointing authority as per Bihar Police Manual before appointment",
+   "papers": []
+  }
+ ],
+ "syllabus": [
+  {
+   "paper": "Written Exam – Hindi",
+   "units": [
+    {
+     "title": "Hindi language (Class 10 level)",
+     "topics": [
+      "Vyakaran – sandhi, samas, karak, kaal, vachya",
+      "Paryayvachi, vilom, anekarthi and ek shabd",
+      "Muhavare and lokoktiyan",
+      "Vakya shuddhi and vartani",
+      "Apathit gadyansh (unseen passage)",
+      "Hindi literature – major poets, writers and works"
+     ]
+    }
+   ]
+  },
+  {
+   "paper": "Written Exam – English",
+   "units": [
+    {
+     "title": "English language (Class 10 level)",
+     "topics": [
+      "Grammar – tenses, articles, prepositions, voice and narration",
+      "Synonyms and antonyms",
+      "Fill in the blanks and error correction",
+      "One-word substitution and idioms",
+      "Spelling correction",
+      "Comprehension"
+     ]
+    }
+   ]
+  },
+  {
+   "paper": "Written Exam – Mathematics",
+   "units": [
+    {
+     "title": "Arithmetic and basic algebra (Class 10 level)",
+     "topics": [
+      "Number system and simplification",
+      "Percentage, ratio and proportion, average",
+      "Profit and loss, simple and compound interest",
+      "Time and work, time and distance",
+      "Ages and partnership",
+      "Mensuration – area and volume",
+      "Basic algebra and geometry"
+     ]
+    }
+   ]
+  },
+  {
+   "paper": "Written Exam – Social Science",
+   "units": [
+    {
+     "title": "History",
+     "topics": [
+      "Ancient, medieval and modern India",
+      "Indian national movement",
+      "History of Bihar"
+     ]
+    },
+    {
+     "title": "Geography",
+     "topics": [
+      "Physical geography of India and the world",
+      "Resources, agriculture and industries",
+      "Geography of Bihar"
+     ]
+    },
+    {
+     "title": "Civics (Nagrik Shastra)",
+     "topics": [
+      "Indian Constitution, Parliament, judiciary",
+      "Panchayati Raj and local government",
+      "Fundamental rights and duties"
+     ]
+    },
+    {
+     "title": "Economics (Arthashastra)",
+     "topics": [
+      "Basic concepts of the Indian economy",
+      "Money, banking and budget",
+      "Development and government schemes"
+     ]
+    }
+   ]
+  },
+  {
+   "paper": "Written Exam – Science",
+   "units": [
+    {
+     "title": "Physics, Chemistry and Biology (Class 10 level)",
+     "topics": [
+      "Physics – motion, force, work and energy, light, sound, electricity, magnetism",
+      "Chemistry – matter, atoms and molecules, acids-bases-salts, metals and non-metals, carbon compounds",
+      "Biology (Zoology and Botany) – cell, human body systems, nutrition, diseases, plants and reproduction, environment"
+     ]
+    }
+   ]
+  },
+  {
+   "paper": "Written Exam – General Knowledge & Current Affairs",
+   "units": [
+    {
+     "title": "General Knowledge",
+     "topics": [
+      "Bihar GK – history, geography, culture, festivals, administration and schemes",
+      "India – static GK (important days, books and authors, awards, sports)",
+      "National and international current affairs",
+      "Government schemes and appointments"
+     ]
+    }
+   ]
+  }
+ ],
+ "strategy": {
+  "intro": "Because the written test is only qualifying (30%), many candidates under-prepare it – and fail. Prepare the Class 10 syllabus well enough to clear it with a safe margin, then give equal energy to the PET, which decides your final rank. Start running practice on the first day of preparation.",
+  "phases": [
+   {
+    "title": "Weeks 1–4: Basics + fitness start",
+    "tasks": [
+     "Download the advertisement and the syllabus from csbc.bihar.gov.in",
+     "Revise Class 10 NCERT/Bihar Board Science and Social Science",
+     "Start Hindi grammar and basic English grammar side by side",
+     "Begin running daily; learn shot-put and high-jump technique from a trainer or sports teacher"
+    ]
+   },
+   {
+    "title": "Weeks 5–8: Complete the written syllabus",
+    "tasks": [
+     "Finish Maths chapters – percentage, ratio, interest, time-work, mensuration",
+     "Read Bihar GK separately (districts, rivers, history, culture, schemes)",
+     "Read current affairs daily",
+     "Take topic-wise mock tests on Employment Junction after each topic"
+    ]
+   },
+   {
+    "title": "Weeks 9–12: Mocks and revision",
+    "tasks": [
+     "Attempt the full Bihar Police Constable mock test on Employment Junction every week",
+     "Solve previous CSBC constable papers",
+     "Target at least 60–70% in mocks for a safe margin over the 30% minimum",
+     "Men: bring 1.6 km under 5:20; women: bring 1 km under 4:20"
+    ]
+   },
+   {
+    "title": "After the written exam: PET mode",
+    "tasks": [
+     "Train for maximum PET marks – running carries 50 of 100 marks",
+     "Practise shot put (men 16 lb, women 12 lb) and high jump three times a week",
+     "Keep your weight and chest measurement within standards",
+     "Arrange certificates – residence, caste, NCL, EWS, educational – in the prescribed formats and cut-off dates"
+    ]
+   }
+  ],
+  "tips": [
+   "Written marks do not count in the final merit – but scoring below 30% ends your chance, so do not take it lightly.",
+   "Running gives up to 50 PET marks; finishing under 5 minutes (men) or 4 minutes (women) gives full marks.",
+   "Each PET event must be passed separately – a weak shot put or high jump can disqualify you even with a fast run.",
+   "Bihar GK and current affairs are the scoring part of the GK section.",
+   "Reservation benefits apply only to permanent residents of Bihar with certificates issued in the correct format and date.",
+   "Follow only csbc.bihar.gov.in – the board regularly warns about fake recruitment news."
+  ]
+ },
+ "books": [
+  {
+   "subject": "Complete guide",
+   "items": [
+    [
+     "Bihar Police Constable Guide (Hindi)",
+     "Arihant"
+    ]
+   ]
+  },
+  {
+   "subject": "Foundation",
+   "items": [
+    [
+     "NCERT / Bihar Board Science and Social Science (Classes 9–10)",
+     "NCERT / BSTBPC"
+    ]
+   ]
+  },
+  {
+   "subject": "General Knowledge",
+   "items": [
+    [
+     "Lucent's Samanya Gyan",
+     "Lucent Publications"
+    ],
+    [
+     "Bihar Samanya Gyan",
+     "Arihant"
+    ]
+   ]
+  },
+  {
+   "subject": "Hindi",
+   "items": [
+    [
+     "Lucent's Samanya Hindi",
+     "Lucent Publications"
+    ]
+   ]
+  },
+  {
+   "subject": "Mathematics",
+   "items": [
+    [
+     "Quantitative Aptitude for Competitive Examinations",
+     "R.S. Aggarwal"
+    ]
+   ]
+  },
+  {
+   "subject": "English",
+   "items": [
+    [
+     "Objective General English",
+     "S.P. Bakshi (Arihant)"
+    ]
+   ]
+  }
+ ],
+ "notes": [],
+ "mock_exam_keys": [
+  "bihar-police-constable"
+ ],
+ "mock_topics": [
+  "Bihar GK",
+  "Current Affairs",
+  "Static GK",
+  "Ancient History",
+  "Medieval History",
+  "Modern History",
+  "Constitution & Panchayati Raj",
+  "Indian Geography",
+  "World Geography",
+  "Economy",
+  "Physics",
+  "Chemistry",
+  "Biology",
+  "English Grammar",
+  "English Vocabulary",
+  "Number System",
+  "Simplification",
+  "Percentage",
+  "Profit & Loss",
+  "Simple Interest",
+  "Ratio & Proportion",
+  "Average",
+  "Time & Work",
+  "Speed Time Distance",
+  "Mensuration",
+  "Algebra"
+ ],
+ "pyq_keywords": [
+  "Bihar Police"
+ ],
+ "job_search": "Bihar Police Constable",
+ "faqs": [
+  [
+   "What is the qualification for Bihar Police Constable?",
+   "Intermediate (10+2) pass or an equivalent qualification such as Maulvi (Bihar Madrasa Board) or Shastri/Acharya (Bihar Sanskrit Board), by the last date of application."
+  ],
+  [
+   "What is the age limit for Bihar Police Constable?",
+   "18–25 years for Unreserved; up to 27 for BC/EBC men, 28 for BC/EBC women and 30 for SC/ST and transgender candidates; Home Guards get 5 extra years. Cut-off dates are fixed in each advertisement."
+  ],
+  [
+   "Is the written exam counted in the final merit?",
+   "No. The written exam (100 marks, Matric level) is only qualifying with a minimum of 30%. The final merit list is based on the 100-mark PET."
+  ],
+  [
+   "Is there negative marking in the Bihar Police written exam?",
+   "The Advt. 01/2025 notice did not mention any negative marking. Check the notice of each new recruitment."
+  ],
+  [
+   "What is the running test in Bihar Police PET?",
+   "Men run 1 mile (1.6 km) within a maximum of 6 minutes and women run 1 km within 5 minutes; faster times earn more marks, up to 50."
+  ],
+  [
+   "What is the height required for Bihar Police Constable?",
+   "Men: 165 cm (Unreserved/BC) or 160 cm (EBC, SC/ST). Women: 155 cm. Men also need chest 81/86 cm (SC/ST 79/84 cm); women need minimum 48 kg weight."
+  ],
+  [
+   "What is the application fee?",
+   "₹180 for SC/ST, Bihar-resident women and transgender candidates, and ₹675 for all others (Advt. 01/2025)."
+  ],
+  [
+   "Is the Employment Junction Bihar Police mock test free?",
+   "Yes – the full Bihar Police Constable mock test, Bihar GK tests and this guide are free with no login."
+  ]
+ ],
+ "sources": [
+  "https://csbc.bihar.gov.in/",
+  "https://csbc.bihar.gov.in/Advt/Advt-01-2025-Constables.pdf",
+  "https://csbc.bihar.gov.in/Advt/Results-01-2025-Final-27-05-2026.pdf",
+  "https://csbc.bihar.gov.in/Orders/Notice-26-02-09-2025.pdf"
+ ],
+ "last_checked": "2026-11-29",
+ "linked_notes": [
+  [
+   "bpsc-cce",
+   "bihar-gk"
+  ],
+  [
+   "ssc-cgl",
+   "quantitative-aptitude"
+  ],
+  [
+   "ssc-cgl",
+   "reasoning"
+  ],
+  [
+   "ssc-cgl",
+   "english-grammar"
+  ],
+  [
+   "ssc-cgl",
+   "general-awareness"
+  ],
+  [
+   "rrb-ntpc",
+   "general-science"
+  ]
+ ]
+}

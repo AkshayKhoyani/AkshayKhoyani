@@ -1,0 +1,819 @@
+{
+ "slug": "jee-main",
+ "name": "Joint Entrance Examination (Main) – JEE Main",
+ "short": "JEE Main",
+ "group": "Entrance Exams",
+ "order": 20,
+ "body": "National Testing Agency (NTA), Ministry of Education",
+ "website": "https://jeemain.nta.nic.in",
+ "tagline": "Gateway to NITs, IIITs and CFTIs and the qualifying test for JEE Advanced – free guide to the JEE Main pattern, syllabus, eligibility and strategy.",
+ "about": [
+  "JEE (Main) is the national engineering entrance test conducted by the National Testing Agency (NTA). Paper 1 is used for B.E./B.Tech admission to NITs, IIITs, other Centrally Funded Technical Institutions and many state and private colleges, and it is also the screening test for JEE (Advanced), the exam for the IITs. Paper 2A is for B.Arch and Paper 2B is for B.Planning.",
+  "The exam is held in two sessions every year – usually January and April. You can appear in one or both; if you take both, your better NTA score is used for the merit list. Paper 1 is a 3-hour computer-based test with 75 questions (25 each in Mathematics, Physics and Chemistry) for 300 marks, with +4 for a correct answer and −1 for a wrong one in both MCQ and numerical sections.",
+  "Seats at NITs, IIITs and CFTIs are allotted through JoSAA and CSAB counselling on the basis of the JEE Main rank. Because the papers are normalised across many shifts using percentiles, consistent accuracy across all three subjects matters more than brilliance in one."
+ ],
+ "posts": [
+  "B.E./B.Tech at NITs, IIITs and other Centrally Funded Technical Institutions (through JoSAA/CSAB)",
+  "B.E./B.Tech at state government and private colleges that accept JEE Main",
+  "B.Arch (Paper 2A) and B.Planning (Paper 2B)",
+  "Qualifying test for JEE (Advanced) – admission to IITs",
+  "Other programmes using the Paper 1 score – integrated M.Sc./M.Tech, B.Sc., B.Pharm, B.Des and more (as decided by institutes)"
+ ],
+ "calendar": [
+  [
+   "Session 1 application",
+   "usually late October – November (for 2027: 24 October to 22 November 2026)"
+  ],
+  [
+   "Session 1 exam",
+   "usually the second half of January (for 2027: 20, 21, 22, 23, 24 and 28 January 2027)"
+  ],
+  [
+   "Session 2 application",
+   "usually January – February (for 2027: 5 January to 3 February 2027)"
+  ],
+  [
+   "Session 2 exam",
+   "usually the first week of April (for 2027: 2 to 7 April 2027)"
+  ],
+  [
+   "Answer keys & results",
+   "provisional keys a few days after each session; Session 1 NTA scores usually in February, final All India Ranks after Session 2 (usually April)"
+  ],
+  [
+   "JEE Advanced registration & JoSAA counselling",
+   "usually late April – May (JEE Advanced) and June – July (JoSAA)"
+  ]
+ ],
+ "eligibility": {
+  "Age limit": "No age limit to appear in JEE Main; institutes may have their own age rules for admission.",
+  "Year of passing Class 12": "For JEE Main 2027, you must have passed Class 12 (or equivalent) in 2025 or 2026, or be appearing in 2027. Those who passed in 2024 or earlier are not eligible. The passing year is the year you were first declared 'pass'.",
+  "Qualifying examination": "Class 12 of any recognised Central/State board, Intermediate/Pre-University, NDA Joint Services Wing course, NIOS (minimum five subjects), BOSSE Sikkim, a 3-year AICTE/state-board diploma, GCE A-level, IB Diploma, or any examination recognised as equivalent by AIU.",
+  "Number of attempts": "No separate cap is stated; because only three consecutive Class 12 passing years are allowed and there are two sessions a year, a candidate can usually take JEE Main up to 6 times over three years.",
+  "75% criterion (for NITs, IIITs, CFTIs)": "For admission through JoSAA/CSAB you need at least 75% marks in Class 12 (65% for SC/ST) or a place in the top 20 percentile of your board, and a pass in each subject – as stated in the JEE Main 2025 bulletin. The 2027 bulletin refers candidates to JoSAA/CSAB for admission rules, so check their latest business rules.",
+  "For JEE Advanced": "You must be among the top 2,50,000 successful candidates (all categories) of the B.E./B.Tech paper of JEE Main.",
+  "State code of eligibility": "Decided by the State from where you passed Class 12, not by your native place or residence."
+ },
+ "stages": [
+  {
+   "name": "Paper 1 (B.E./B.Tech) – Computer Based Test",
+   "nature": "3 hours, 75 compulsory questions, 300 marks. Each subject has Section A (20 MCQs) and Section B (5 numerical-value questions, answer rounded to the nearest integer). +4 correct, −1 wrong in both sections. Raw marks are converted to percentile-based NTA scores",
+   "papers": [
+    {
+     "paper": "Mathematics",
+     "questions": 25,
+     "marks": 100,
+     "duration": "3 hours (whole paper)",
+     "negative": "−1 per wrong answer (Sections A and B)",
+     "note": "Section A: 20 MCQs · Section B: 5 numerical-value questions"
+    },
+    {
+     "paper": "Physics",
+     "questions": 25,
+     "marks": 100,
+     "negative": "−1 per wrong answer (Sections A and B)",
+     "note": "Section A: 20 MCQs · Section B: 5 numerical-value questions"
+    },
+    {
+     "paper": "Chemistry",
+     "questions": 25,
+     "marks": 100,
+     "negative": "−1 per wrong answer (Sections A and B)",
+     "note": "Section A: 20 MCQs · Section B: 5 numerical-value questions"
+    }
+   ]
+  },
+  {
+   "name": "Paper 2A (B.Arch)",
+   "nature": "3 hours; Mathematics and Aptitude in CBT mode, Drawing on an A4 sheet (pen and paper); 77 questions, 400 marks; −1 for wrong answers except in Drawing",
+   "papers": [
+    {
+     "paper": "Part I – Mathematics",
+     "questions": 25,
+     "marks": 100,
+     "duration": "3 hours (whole paper; 3½ hours if taking 2A and 2B together)",
+     "negative": "−1 per wrong answer",
+     "note": "20 MCQs + 5 numerical"
+    },
+    {
+     "paper": "Part II – Aptitude Test",
+     "questions": 50,
+     "marks": 200,
+     "negative": "−1 per wrong answer",
+     "note": "MCQs"
+    },
+    {
+     "paper": "Part III – Drawing Test",
+     "questions": 2,
+     "marks": 100,
+     "negative": "None",
+     "note": "Offline drawing on A4 sheet"
+    }
+   ]
+  },
+  {
+   "name": "Paper 2B (B.Planning)",
+   "nature": "3 hours, fully CBT; 100 questions, 400 marks; −1 for wrong answers",
+   "papers": [
+    {
+     "paper": "Part I – Mathematics",
+     "questions": 25,
+     "marks": 100,
+     "duration": "3 hours (whole paper)",
+     "negative": "−1 per wrong answer",
+     "note": "20 MCQs + 5 numerical"
+    },
+    {
+     "paper": "Part II – Aptitude Test",
+     "questions": 50,
+     "marks": 200,
+     "negative": "−1 per wrong answer",
+     "note": "MCQs"
+    },
+    {
+     "paper": "Part III – Planning-Based Questions",
+     "questions": 25,
+     "marks": 100,
+     "negative": "−1 per wrong answer",
+     "note": "MCQs"
+    }
+   ]
+  },
+  {
+   "name": "Counselling (JoSAA / CSAB) or JEE Advanced",
+   "nature": "Not an exam by NTA – NIT, IIIT and CFTI seats are allotted by JoSAA and CSAB on the basis of the Common Rank List; the top 2,50,000 Paper 1 candidates can register for JEE (Advanced) for the IITs",
+   "papers": []
+  }
+ ],
+ "syllabus": [
+  {
+   "paper": "Paper 1 – Mathematics",
+   "units": [
+    {
+     "title": "Unit 1: Sets, Relations and Functions",
+     "topics": [
+      "Sets, union, intersection, complement, power set",
+      "Types of relations, equivalence relations",
+      "One-one, onto functions and composition of functions"
+     ]
+    },
+    {
+     "title": "Unit 2: Complex Numbers and Quadratic Equations",
+     "topics": [
+      "Complex numbers in a + ib form, Argand plane, modulus and argument",
+      "Quadratic equations in real and complex systems",
+      "Relation between roots and coefficients, nature of roots, forming equations from given roots"
+     ]
+    },
+    {
+     "title": "Unit 3: Matrices and Determinants",
+     "topics": [
+      "Algebra and types of matrices; determinants of order 2 and 3",
+      "Area of a triangle using determinants; adjoint and inverse",
+      "Consistency and solution of linear equations using matrices"
+     ]
+    },
+    {
+     "title": "Unit 4: Permutations and Combinations",
+     "topics": [
+      "Fundamental principle of counting",
+      "Meaning of P(n, r) and C(n, r) and simple applications"
+     ]
+    },
+    {
+     "title": "Unit 5: Binomial Theorem",
+     "topics": [
+      "Binomial theorem for a positive integral index",
+      "General term, middle term and simple applications"
+     ]
+    },
+    {
+     "title": "Unit 6: Sequence and Series",
+     "topics": [
+      "Arithmetic and geometric progressions",
+      "Inserting AMs and GMs, relation between AM and GM"
+     ]
+    },
+    {
+     "title": "Unit 7: Limit, Continuity and Differentiability",
+     "topics": [
+      "Real functions, inverse functions and graphs of simple functions",
+      "Limits, continuity and differentiability",
+      "Derivatives of trigonometric, inverse trigonometric, log, exponential, composite and implicit functions (up to second order)",
+      "Applications: rate of change, increasing/decreasing functions, maxima and minima"
+     ]
+    },
+    {
+     "title": "Unit 8: Integral Calculus",
+     "topics": [
+      "Integration by substitution, by parts and by partial fractions",
+      "Standard integrals and integration using trigonometric identities",
+      "Fundamental theorem of calculus, properties of definite integrals, area under simple curves"
+     ]
+    },
+    {
+     "title": "Unit 9: Differential Equations",
+     "topics": [
+      "Order and degree",
+      "Variable separable, homogeneous and linear first-order equations"
+     ]
+    },
+    {
+     "title": "Unit 10: Coordinate Geometry",
+     "topics": [
+      "Distance and section formulae, locus, slope",
+      "Straight lines – forms, angle between lines, distance of a point from a line, centroid, orthocentre, circumcentre",
+      "Circle and conic sections (parabola, ellipse, hyperbola) in standard forms"
+     ]
+    },
+    {
+     "title": "Unit 11: Three-Dimensional Geometry",
+     "topics": [
+      "Distance and section formula in space, direction ratios and cosines",
+      "Equation of a line, skew lines and shortest distance"
+     ]
+    },
+    {
+     "title": "Unit 12: Vector Algebra",
+     "topics": [
+      "Addition of vectors, components in 2D and 3D",
+      "Scalar and vector products"
+     ]
+    },
+    {
+     "title": "Unit 13: Statistics and Probability",
+     "topics": [
+      "Mean, median, mode, standard deviation, variance and mean deviation",
+      "Addition and multiplication theorems, Bayes' theorem, probability distribution of a random variable"
+     ]
+    },
+    {
+     "title": "Unit 14: Trigonometry",
+     "topics": [
+      "Trigonometric identities and functions",
+      "Inverse trigonometric functions and their properties"
+     ]
+    }
+   ]
+  },
+  {
+   "paper": "Paper 1 – Physics",
+   "units": [
+    {
+     "title": "Unit 1: Units and Measurements",
+     "topics": [
+      "SI units, least count, significant figures, errors",
+      "Dimensions and dimensional analysis"
+     ]
+    },
+    {
+     "title": "Unit 2: Kinematics",
+     "topics": [
+      "Motion in a straight line and graphs",
+      "Vectors, relative velocity, projectile and uniform circular motion"
+     ]
+    },
+    {
+     "title": "Unit 3: Laws of Motion",
+     "topics": [
+      "Newton's laws, impulse, conservation of momentum",
+      "Friction; dynamics of circular motion, banked roads"
+     ]
+    },
+    {
+     "title": "Unit 4: Work, Energy and Power",
+     "topics": [
+      "Work–energy theorem, conservative forces, power",
+      "Vertical circle; elastic and inelastic collisions"
+     ]
+    },
+    {
+     "title": "Unit 5: Rotational Motion",
+     "topics": [
+      "Centre of mass, torque, angular momentum and its conservation",
+      "Moment of inertia, parallel and perpendicular axes theorems, rolling and rigid-body dynamics"
+     ]
+    },
+    {
+     "title": "Unit 6: Gravitation",
+     "topics": [
+      "Variation of g, Kepler's laws, gravitational potential",
+      "Escape and orbital velocity, satellite energy"
+     ]
+    },
+    {
+     "title": "Unit 7: Properties of Solids and Liquids",
+     "topics": [
+      "Elastic moduli, fluid pressure, viscosity, Bernoulli's principle",
+      "Surface tension; thermal expansion, calorimetry, heat transfer"
+     ]
+    },
+    {
+     "title": "Unit 8: Thermodynamics",
+     "topics": [
+      "Zeroth, first and second laws",
+      "Isothermal and adiabatic processes, reversible and irreversible processes"
+     ]
+    },
+    {
+     "title": "Unit 9: Kinetic Theory of Gases",
+     "topics": [
+      "Kinetic interpretation of pressure and temperature, RMS speed",
+      "Degrees of freedom, equipartition, specific heats, mean free path"
+     ]
+    },
+    {
+     "title": "Unit 10: Oscillations and Waves",
+     "topics": [
+      "SHM, spring and simple pendulum, energy in SHM",
+      "Wave motion, superposition, standing waves, beats"
+     ]
+    },
+    {
+     "title": "Unit 11: Electrostatics",
+     "topics": [
+      "Coulomb's law, field, dipole, Gauss's law",
+      "Potential, capacitors and dielectrics, energy stored"
+     ]
+    },
+    {
+     "title": "Unit 12: Current Electricity",
+     "topics": [
+      "Drift velocity, Ohm's law, resistivity, combinations of resistors and cells",
+      "Kirchhoff's laws, Wheatstone and metre bridge"
+     ]
+    },
+    {
+     "title": "Unit 13: Magnetic Effects of Current and Magnetism",
+     "topics": [
+      "Biot–Savart and Ampere's laws, forces on charges and conductors",
+      "Galvanometer, ammeter and voltmeter; magnetic dipole and magnetic materials"
+     ]
+    },
+    {
+     "title": "Unit 14: Electromagnetic Induction and Alternating Currents",
+     "topics": [
+      "Faraday's and Lenz's laws, self and mutual inductance",
+      "AC circuits, LCR resonance, power factor, generator and transformer"
+     ]
+    },
+    {
+     "title": "Unit 15: Electromagnetic Waves",
+     "topics": [
+      "Displacement current, characteristics of EM waves",
+      "Electromagnetic spectrum and uses"
+     ]
+    },
+    {
+     "title": "Unit 16: Optics",
+     "topics": [
+      "Ray optics – mirrors, lenses, prism, optical instruments",
+      "Wave optics – Huygens' principle, interference, diffraction, polarisation"
+     ]
+    },
+    {
+     "title": "Unit 17: Dual Nature of Matter and Radiation",
+     "topics": [
+      "Photoelectric effect and Einstein's equation",
+      "de Broglie wavelength"
+     ]
+    },
+    {
+     "title": "Unit 18: Atoms and Nuclei",
+     "topics": [
+      "Rutherford and Bohr models, hydrogen spectrum",
+      "Mass defect, binding energy, fission and fusion"
+     ]
+    },
+    {
+     "title": "Unit 19: Electronic Devices",
+     "topics": [
+      "Semiconductor diode, rectifier, LED, photodiode, solar cell, Zener diode",
+      "Logic gates"
+     ]
+    },
+    {
+     "title": "Unit 20: Experimental Skills",
+     "topics": [
+      "Vernier callipers, screw gauge, pendulum, Young's modulus, surface tension, viscosity",
+      "Resonance tube, specific heat, metre bridge, galvanometer, focal length, prism, diode characteristics"
+     ]
+    }
+   ]
+  },
+  {
+   "paper": "Paper 1 – Chemistry",
+   "units": [
+    {
+     "title": "Unit 1: Some Basic Concepts in Chemistry",
+     "topics": [
+      "Mole concept, molar mass, empirical and molecular formula",
+      "Stoichiometry"
+     ]
+    },
+    {
+     "title": "Unit 2: Atomic Structure",
+     "topics": [
+      "Bohr model, dual nature, uncertainty principle",
+      "Quantum numbers, orbitals, electronic configuration"
+     ]
+    },
+    {
+     "title": "Unit 3: Chemical Bonding and Molecular Structure",
+     "topics": [
+      "Ionic and covalent bonds, Fajan's rule, VSEPR",
+      "Hybridisation, resonance, molecular orbital theory, hydrogen bonding"
+     ]
+    },
+    {
+     "title": "Unit 4: Chemical Thermodynamics",
+     "topics": [
+      "First law, enthalpy, Hess's law",
+      "Entropy, Gibbs energy, spontaneity and equilibrium constant"
+     ]
+    },
+    {
+     "title": "Unit 5: Solutions",
+     "topics": [
+      "Concentration terms, Raoult's law",
+      "Colligative properties and van't Hoff factor"
+     ]
+    },
+    {
+     "title": "Unit 6: Equilibrium",
+     "topics": [
+      "Kp, Kc and Le Chatelier's principle",
+      "Ionic equilibrium, pH, buffers, solubility product"
+     ]
+    },
+    {
+     "title": "Unit 7: Redox Reactions and Electrochemistry",
+     "topics": [
+      "Oxidation number, balancing redox reactions",
+      "Conductance, Kohlrausch's law, electrode potential, Nernst equation, batteries and fuel cells"
+     ]
+    },
+    {
+     "title": "Unit 8: Chemical Kinetics",
+     "topics": [
+      "Rate law, order, molecularity, zero- and first-order reactions",
+      "Arrhenius equation and activation energy"
+     ]
+    },
+    {
+     "title": "Unit 9: Classification of Elements and Periodicity",
+     "topics": [
+      "Modern periodic table",
+      "Periodic trends in radius, ionisation enthalpy, electron gain enthalpy, oxidation states"
+     ]
+    },
+    {
+     "title": "Unit 10: p-Block Elements",
+     "topics": [
+      "Groups 13 to 18 – trends in physical and chemical properties",
+      "Anomalous behaviour of the first element"
+     ]
+    },
+    {
+     "title": "Unit 11: d- and f-Block Elements",
+     "topics": [
+      "Transition elements – properties and trends; K2Cr2O7 and KMnO4",
+      "Lanthanoids and actinoids"
+     ]
+    },
+    {
+     "title": "Unit 12: Coordination Compounds",
+     "topics": [
+      "Werner's theory, nomenclature, isomerism",
+      "Valence bond theory, crystal field theory, applications"
+     ]
+    },
+    {
+     "title": "Unit 13: Purification and Characterisation of Organic Compounds",
+     "topics": [
+      "Purification methods and chromatography",
+      "Qualitative and quantitative analysis of organic compounds"
+     ]
+    },
+    {
+     "title": "Unit 14: Some Basic Principles of Organic Chemistry",
+     "topics": [
+      "Nomenclature, isomerism, reactive intermediates",
+      "Electronic effects and types of organic reactions"
+     ]
+    },
+    {
+     "title": "Unit 15: Hydrocarbons",
+     "topics": [
+      "Alkanes, alkenes, alkynes – preparation and reactions",
+      "Benzene – aromaticity and electrophilic substitution"
+     ]
+    },
+    {
+     "title": "Unit 16: Organic Compounds Containing Halogens",
+     "topics": [
+      "Preparation, properties, SN mechanisms",
+      "Environmental effects of chloroform, iodoform, freons, DDT"
+     ]
+    },
+    {
+     "title": "Unit 17: Organic Compounds Containing Oxygen",
+     "topics": [
+      "Alcohols, phenols, ethers",
+      "Aldehydes, ketones and carboxylic acids – important named reactions"
+     ]
+    },
+    {
+     "title": "Unit 18: Organic Compounds Containing Nitrogen",
+     "topics": [
+      "Amines – basicity and identification",
+      "Diazonium salts"
+     ]
+    },
+    {
+     "title": "Unit 19: Biomolecules",
+     "topics": [
+      "Carbohydrates, proteins, enzymes",
+      "Vitamins, nucleic acids and hormones"
+     ]
+    },
+    {
+     "title": "Unit 20: Principles Related to Practical Chemistry",
+     "topics": [
+      "Detection of elements and functional groups; preparation of standard compounds",
+      "Titrations, salt analysis and other experiments"
+     ]
+    }
+   ]
+  },
+  {
+   "paper": "Paper 2A (B.Arch) – Aptitude and Drawing",
+   "units": [
+    {
+     "title": "Part I: Mathematics",
+     "topics": [
+      "Same 14 units as Paper 1 Mathematics"
+     ]
+    },
+    {
+     "title": "Part II: Aptitude Test",
+     "topics": [
+      "Awareness of persons, buildings, materials, objects and textures related to architecture",
+      "Visualising 3-D objects from 2-D drawings; analytical reasoning and mental ability (visual, numerical, verbal)",
+      "Three-dimensional perception: scale, proportion, colour, texture, harmony and contrast",
+      "Transformation of 2-D and 3-D forms, development of surfaces, plans, elevations and 3-D views"
+     ]
+    },
+    {
+     "title": "Part III: Drawing Test",
+     "topics": [
+      "Sketching from memory – urbanscape (public spaces, markets, festivals, street scenes, monuments)",
+      "Landscape (riverfronts, jungles, gardens, trees) and rural life"
+     ]
+    }
+   ]
+  },
+  {
+   "paper": "Paper 2B (B.Planning) – Planning",
+   "units": [
+    {
+     "title": "Part I & II: Mathematics and Aptitude",
+     "topics": [
+      "Same Mathematics units as Paper 1 and the Aptitude Test of Paper 2A"
+     ]
+    },
+    {
+     "title": "Part III Unit 1: General Awareness",
+     "topics": [
+      "General knowledge about prominent cities, development issues and government programmes"
+     ]
+    },
+    {
+     "title": "Part III Unit 2: Social Sciences",
+     "topics": [
+      "Nationalism, colonialism and colonial cities, industrialisation",
+      "Resources, agriculture, water, minerals, industries, national economy, human settlements",
+      "Power sharing, federalism, political parties, democracy, the Constitution",
+      "Economic development, globalisation, poverty, population, urbanisation, rural development"
+     ]
+    },
+    {
+     "title": "Part III Unit 3: Thinking Skills",
+     "topics": [
+      "Comprehension of unseen passages, map reading (scale, distance, direction, area)",
+      "Critical reasoning, charts, graphs and tables, basic statistics and quantitative reasoning"
+     ]
+    }
+   ]
+  }
+ ],
+ "strategy": {
+  "intro": "JEE Main is a test of speed with accuracy across three subjects. Most serious aspirants prepare over Class 11 and 12 alongside boards, then use Session 1 (January) as a real attempt and Session 2 (April) to improve. The plan below assumes about 12 months – shift the dates to your own start, but keep concepts → problems → mocks in that order.",
+  "phases": [
+   {
+    "title": "Months 1–4: Class 11 concepts",
+    "tasks": [
+     "Finish NCERT theory for each chapter first, then solve its exercise and exemplar",
+     "Mathematics: functions, quadratics, sequences, trigonometry, coordinate geometry",
+     "Physics: kinematics, laws of motion, work–energy, rotation, gravitation",
+     "Chemistry: mole concept, atomic structure, bonding, GOC, thermodynamics and equilibrium"
+    ]
+   },
+   {
+    "title": "Months 5–8: Class 12 concepts + problem practice",
+    "tasks": [
+     "Mathematics: calculus (limits to differential equations), vectors, 3D, matrices, probability",
+     "Physics: electrostatics, current, magnetism, EMI, optics, modern physics",
+     "Chemistry: electrochemistry, kinetics, coordination compounds, p/d-block, organic named reactions",
+     "Solve 40–60 problems daily, including numerical-value type questions"
+    ]
+   },
+   {
+    "title": "Months 9–10: Previous papers and Session 1",
+    "tasks": [
+     "Solve recent JEE Main shift papers in 3-hour sittings on a computer screen",
+     "Revise NCERT inorganic chemistry line by line – it gives easy marks",
+     "Take Session 1 seriously and analyse your NTA score subject-wise"
+    ]
+   },
+   {
+    "title": "Months 11–12: Mocks and Session 2",
+    "tasks": [
+     "Two full CBT mocks a week, with a detailed error analysis after each",
+     "Fix weak chapters found in Session 1 and the mocks",
+     "Balance board exam preparation – the 75% criterion matters for NITs/IIITs"
+    ]
+   }
+  ],
+  "tips": [
+   "Practise on a computer – JEE Main is a CBT, and reading questions on screen feels different from paper.",
+   "Numerical-value questions (Section B) also carry −1 now, so do not guess them blindly.",
+   "Chemistry is the fastest-scoring subject for most students; NCERT inorganic and organic named reactions are must-do.",
+   "Attempt the paper in rounds: first the easy questions in all three subjects, then the moderate ones.",
+   "Keep a formula notebook for Physics and Mathematics and revise it every week.",
+   "Do not ignore Class 12 boards – a weak board score can block NIT/IIIT admission even with a good rank."
+  ]
+ },
+ "books": [
+  {
+   "subject": "Foundation",
+   "items": [
+    [
+     "Mathematics, Physics and Chemistry textbooks for Classes 11 and 12",
+     "NCERT"
+    ],
+    [
+     "NCERT Exemplar Problems (PCM)",
+     "NCERT"
+    ]
+   ]
+  },
+  {
+   "subject": "Mathematics",
+   "items": [
+    [
+     "Objective Mathematics",
+     "R.D. Sharma"
+    ],
+    [
+     "The Elements of Coordinate Geometry",
+     "S.L. Loney"
+    ],
+    [
+     "Plane Trigonometry",
+     "S.L. Loney"
+    ]
+   ]
+  },
+  {
+   "subject": "Physics",
+   "items": [
+    [
+     "Concepts of Physics (Vol. 1 & 2)",
+     "H.C. Verma"
+    ],
+    [
+     "Understanding Physics series",
+     "D.C. Pandey"
+    ]
+   ]
+  },
+  {
+   "subject": "Chemistry",
+   "items": [
+    [
+     "Physical Chemistry",
+     "O.P. Tandon"
+    ],
+    [
+     "Concise Inorganic Chemistry",
+     "J.D. Lee"
+    ],
+    [
+     "Organic Chemistry",
+     "Morrison & Boyd"
+    ]
+   ]
+  },
+  {
+   "subject": "Practice",
+   "items": [
+    [
+     "JEE Main previous years' shift-wise papers",
+     "NTA website / any standard publisher"
+    ]
+   ]
+  }
+ ],
+ "notes": [],
+ "mock_exam_keys": [
+  "jee-main"
+ ],
+ "mock_topics": [
+  "Maths – Sets, Relations & Functions",
+  "Maths – Complex Numbers & Quadratic Equations",
+  "Maths – Sequences & Series",
+  "Maths – Permutations, Combinations & Binomial Theorem",
+  "Maths – Matrices & Determinants",
+  "Maths – Limits, Continuity & Differentiability",
+  "Maths – Differentiation & Applications",
+  "Maths – Integration & Differential Equations",
+  "Maths – Coordinate Geometry",
+  "Maths – Vectors & 3D Geometry",
+  "Maths – Trigonometry",
+  "Maths – Probability & Statistics",
+  "Physics – Units & Measurement",
+  "Physics – Kinematics",
+  "Physics – Laws of Motion",
+  "Physics – Work, Energy & Power",
+  "Physics – Rotational Motion",
+  "Physics – Gravitation",
+  "Physics – Properties of Matter",
+  "Physics – Thermodynamics & Kinetic Theory",
+  "Physics – Oscillations & Waves",
+  "Physics – Electrostatics",
+  "Physics – Current Electricity",
+  "Physics – Magnetism & EMI",
+  "Physics – AC & EM Waves",
+  "Physics – Optics",
+  "Physics – Modern Physics",
+  "Physics – Semiconductors",
+  "Chemistry – Basic Concepts & Mole Concept",
+  "Chemistry – Atomic Structure",
+  "Chemistry – Periodic Table & Chemical Bonding",
+  "Chemistry – Thermodynamics & Equilibrium",
+  "Chemistry – Redox & Electrochemistry",
+  "Chemistry – Solutions & Chemical Kinetics",
+  "Chemistry – s, p, d & f Block Elements",
+  "Chemistry – Coordination Compounds",
+  "Chemistry – GOC & Hydrocarbons",
+  "Chemistry – Haloalkanes, Alcohols & Ethers",
+  "Chemistry – Aldehydes, Ketones, Acids & Amines",
+  "Chemistry – Biomolecules"
+ ],
+ "pyq_keywords": [],
+ "job_search": "JEE",
+ "faqs": [
+  [
+   "What is the JEE Main Paper 1 exam pattern?",
+   "75 compulsory questions in 3 hours – 25 each in Mathematics, Physics and Chemistry (20 MCQs + 5 numerical-value questions per subject) – for 300 marks, as per the JEE (Main) 2027 bulletin."
+  ],
+  [
+   "Is there negative marking in JEE Main numerical questions?",
+   "Yes. Both Section A (MCQ) and Section B (numerical value) give +4 for a correct answer and −1 for a wrong answer."
+  ],
+  [
+   "How many times is JEE Main held in a year?",
+   "Twice – Session 1 in January and Session 2 in April. Your best NTA score of the two is used for ranking."
+  ],
+  [
+   "Is there an age limit for JEE Main?",
+   "No. But you must have passed Class 12 in the last two years or be appearing this year (for 2027: passed in 2025/2026 or appearing in 2027)."
+  ],
+  [
+   "What is the 75% criterion?",
+   "For NIT, IIIT and CFTI admission through JoSAA/CSAB you need 75% in Class 12 (65% for SC/ST) or a top-20-percentile position in your board. Check the latest JoSAA/CSAB rules."
+  ],
+  [
+   "How many candidates qualify for JEE Advanced from JEE Main?",
+   "The top 2,50,000 successful candidates (all categories) in the B.E./B.Tech paper, divided by category as per the JEE Advanced rules."
+  ],
+  [
+   "What is the NTA score / percentile?",
+   "Since the exam runs in many shifts, NTA converts raw marks into percentile scores for each shift (calculated to 7 decimal places). The percentile is not the same as percentage of marks."
+  ],
+  [
+   "Are the Employment Junction JEE Main resources free?",
+   "Yes – the syllabus, pattern, eligibility and strategy pages are completely free, with no login."
+  ]
+ ],
+ "sources": [
+  "https://jeemain.nta.nic.in/",
+  "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/10/202610241890224107.pdf",
+  "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/10/20261024683680768.pdf",
+  "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2024/10/2024102824.pdf",
+  "https://josaa.nic.in/"
+ ],
+ "last_checked": "2026-11-29",
+ "linked_notes": []
+}

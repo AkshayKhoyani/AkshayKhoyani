@@ -1,0 +1,657 @@
+{
+ "slug": "gpsc-class-1-2",
+ "name": "GPSC Class 1-2 Combined Competitive Exam (Gujarat Administrative Service Class-1, Gujarat Civil Service Class-1 & Class-2, Gujarat Municipal Chief Officer Service Class-2)",
+ "short": "GPSC Class 1-2",
+ "group": "UPSC & State PSC",
+ "order": 20,
+ "body": "Gujarat Public Service Commission (GPSC), Gandhinagar",
+ "website": "https://gpsc.gujarat.gov.in",
+ "tagline": "Gujarat's top state civil services exam (GAS, DySP, Mamlatdar, TDO and more) – free guide to the new 2025 pattern, syllabus, strategy, Gujarat notes and mock tests.",
+ "about": [
+  "The GPSC Class 1-2 exam is a combined competitive examination conducted by the Gujarat Public Service Commission (GPSC) to fill Class-1 and Class-2 posts of the Gujarat Administrative Service, the Gujarat Civil Service and the Gujarat Municipal Chief Officer Service. It is Gujarat's equivalent of the UPSC Civil Services exam: successful candidates join as Deputy Collector (GAS Junior Scale), Deputy Superintendent of Police, Chief Officer of a municipality and a range of district and state-level Class-2 officer posts.",
+  "The exam has three stages – a Preliminary exam (one objective General Studies paper of 200 marks, screening only), a descriptive Main exam (two qualifying language papers in Gujarati and English plus Essay and four General Studies papers) and a Personality Test (interview). Under the revised scheme used from the 2025 cycle, the final merit is based on Mains Papers 3 to 7 (1250 marks) plus the interview (150 marks) – 1400 marks in all, up from 900 marks in the old pattern.",
+  "Because the syllabus gives heavy weight to Gujarat – its history, culture, literature, geography, economy and government schemes – along with a compulsory Gujarati language paper, the exam rewards candidates who combine UPSC-style General Studies with deep Gujarat-specific knowledge, regular answer writing in Gujarati or English, and close reading of Gujarat's current affairs."
+ ],
+ "posts": [
+  "Gujarat Administrative Service, Class-1 (Junior Scale) – Deputy Collector / Assistant Collector level",
+  "Deputy Superintendent of Police (Unarmed), Class-1",
+  "Government Labour Officer, Class-2",
+  "Assistant District Registrar (Co-operative Societies), Class-2",
+  "Superintendent, Prohibition and Excise, Class-2",
+  "Social Welfare Officer (Developing Castes), Class-2",
+  "Assistant Director, Food and Civil Supplies, Class-2",
+  "Assistant Director of Information (Administration), Class-2",
+  "Chief Officer (Municipality), Gujarat Municipal Chief Officer Service Class-2",
+  "Mamlatdar, Taluka Development Officer, Section Officer (Sachivalaya) and other Class-1/Class-2 posts – reported as added through the addendum to Advt. 5/2026-27; posts and numbers change every cycle, so check the latest advertisement and addendum"
+ ],
+ "calendar": [
+  [
+   "Annual programme",
+   "GPSC publishes a yearly recruitment programme with tentative advertisement and exam months"
+  ],
+  [
+   "Advertisement & online application",
+   "usually announced in the annual programme; the 2026-27 cycle (Advt. 5/2026-27) was open from 2 to 16 April 2026 on gpsc-ojas.gujarat.gov.in"
+  ],
+  [
+   "Consent & consent deposit for Prelims",
+   "a separate notice is issued after applications close – candidates must give consent to appear in the Prelims"
+  ],
+  [
+   "Preliminary Examination",
+   "usually about two months after applications close (7 June 2026 in the 2026-27 cycle)"
+  ],
+  [
+   "Main (written) Examination",
+   "usually about four months after Prelims (5–10 October 2026 was the tentative window in the 2026-27 cycle), at Ahmedabad / Gandhinagar"
+  ],
+  [
+   "Personality Test (Interview)",
+   "usually a few months after the Mains result, at the Commission's office in Gandhinagar"
+  ],
+  [
+   "Final result",
+   "usually soon after the interviews – check gpsc.gujarat.gov.in"
+  ]
+ ],
+ "eligibility": {
+  "Qualification": "A bachelor's degree from a university set up by a central or state Act, an institution established by an Act of Parliament, a deemed university under Section 3 of the UGC Act 1956, or an equivalent qualification recognised by the government as per the recruitment rules. Final-year students (who are at least 20 years old) may apply for Prelims, but must hold the degree by the last date of the Mains application.",
+  "Age limit": "20 to 35 years, counted on the last date of the online application (16/04/2026 for Advt. 5/2026-27).",
+  "Age relaxation (as written in the latest advertisement)": "SC, ST, SEBC and EWS candidates of Gujarat origin: 5 years · Women of these categories (Gujarat origin): 10 years (includes the 5-year women's relaxation) · Unreserved (General) women: 5 years · Persons with disability (40% or more benchmark disability): 10 years · Ex-servicemen (including ECO/SSCO): length of defence service plus 3 years. In every case the upper age cannot exceed 45 years. Gujarat government servants get no relaxation in the upper age limit. Reserved-category candidates from outside Gujarat are treated as unreserved.",
+  "Number of attempts": "The advertisement does not fix a maximum number of attempts – you may appear as long as you are within the age limit.",
+  "Nationality": "Citizen of India, or a subject of Nepal or Bhutan, or a Tibetan refugee or person of Indian origin covered by the categories listed in the advertisement (an eligibility certificate from the government is needed in those cases).",
+  "Gujarati / Hindi language": "Mains Paper 1 (Gujarati, standard of the Gujarat Board's higher-level Gujarati) is compulsory and must be passed with at least 25%. After appointment, officers must pass the Hindi language exam as per the rules, and candidates whose mother tongue is not Gujarati must pass the Gujarati language exam prescribed by the government.",
+  "Computer knowledge": "Basic knowledge of computer use, as required by the Gujarat Civil Services Classification and Recruitment (General) Rules, 1967. Selected candidates must obtain the CCC certificate or an equivalent qualification fixed by the state government before the final appointment order; otherwise they are not eligible for appointment.",
+  "Physical standards": "Posts such as Deputy Superintendent of Police and Superintendent of Prohibition & Excise carry physical standards / fitness conditions under their recruitment rules – read the post-wise conditions in the advertisement.",
+  "Application fee": "Unreserved candidates: ₹100 plus postal or online service charges. Reserved-category candidates of Gujarat origin (SC, ST, SEBC, EWS), candidates with disability and ex-servicemen are exempt. A separate Mains fee notice is issued for Mains-qualified candidates."
+ },
+ "stages": [
+  {
+   "name": "Preliminary Examination",
+   "nature": "Objective (MCQ), graduate level, Gujarati and English medium – screening only; marks are not counted in the final merit. About 15 times the number of vacancies are admitted to Mains.",
+   "papers": [
+    {
+     "paper": "Paper 1 – General Studies",
+     "marks": 200,
+     "duration": "3 hours",
+     "negative": "Yes – as per GPSC's instructions for objective papers (recent GPSC papers deduct 0.3 mark for each wrong, multiple-marked or blank answer); confirm on the call letter",
+     "note": "Syllabus: the uniform General Studies syllabus notified by GPSC for all its Preliminary exams"
+    }
+   ]
+  },
+  {
+   "name": "Main Examination (Written)",
+   "nature": "Descriptive – 7 papers of 3 hours each; Papers 1–2 are qualifying, Papers 3–7 (1250 marks) count for merit. Papers 3–7 can be written in Gujarati or English (choose in the Mains form). Absence from any one paper makes the candidate ineligible.",
+   "papers": [
+    {
+     "paper": "Paper 1 – Gujarati Language",
+     "marks": 300,
+     "duration": "3 hours",
+     "note": "Qualifying only – minimum 25%; medium Gujarati; standard of Gujarat Board's Gujarati (higher level)"
+    },
+    {
+     "paper": "Paper 2 – English Language",
+     "marks": 300,
+     "duration": "3 hours",
+     "note": "Qualifying only – minimum 25%; medium English; standard of Gujarat Board's English (lower level)"
+    },
+    {
+     "paper": "Paper 3 – Essay",
+     "marks": 250,
+     "duration": "3 hours",
+     "note": "Counted in merit"
+    },
+    {
+     "paper": "Paper 4 – General Studies 1",
+     "marks": 250,
+     "duration": "3 hours",
+     "note": "Counted in merit; graduate-level standard"
+    },
+    {
+     "paper": "Paper 5 – General Studies 2",
+     "marks": 250,
+     "duration": "3 hours",
+     "note": "Counted in merit"
+    },
+    {
+     "paper": "Paper 6 – General Studies 3",
+     "marks": 250,
+     "duration": "3 hours",
+     "note": "Counted in merit"
+    },
+    {
+     "paper": "Paper 7 – General Studies 4",
+     "marks": 250,
+     "duration": "3 hours",
+     "note": "Counted in merit"
+    }
+   ]
+  },
+  {
+   "name": "Personality Test (Interview)",
+   "nature": "150 marks – about three times the number of posts are called after document scrutiny. Final merit = Mains Papers 3–7 (1250) + Interview (150) = 1400 marks.",
+   "papers": []
+  }
+ ],
+ "syllabus": [
+  {
+   "paper": "Prelims – Paper 1: General Studies (200 marks)",
+   "units": [
+    {
+     "title": "History of India and Gujarat",
+     "topics": [
+      "Indus Valley Civilisation, Vedic age, Jainism and Buddhism",
+      "Links with Central Asia and their effects",
+      "Ancient, medieval and modern India and the main dynasties of Gujarat – rulers, administration, social, religious and economic life",
+      "Bhakti and Sufi movements",
+      "Coming of the Europeans, Company rule and expansion of British power",
+      "1857 in India and Gujarat; 19th-century socio-religious reform movements in India and Gujarat",
+      "Freedom movement, Indian revolutionaries in India and abroad, national leaders and their contributions",
+      "India and Gujarat after Independence"
+     ]
+    },
+    {
+     "title": "Cultural Heritage of India and Gujarat",
+     "topics": [
+      "Art forms, literature, sculpture, architecture, music and dance",
+      "Saint traditions of India and Gujarat and their social influence",
+      "Living traditions – fairs, festivals, food and dress",
+      "Cultural centres, libraries and Gujarati theatre (plays, songs, theatre groups)",
+      "Tribal life of Gujarat – festivals, fairs, dress and beliefs",
+      "Gujarati literature – streams, trends, major writers and works, literary institutions, Gujarati language and dialects",
+      "Pilgrimage and tourist places of Gujarat and India"
+     ]
+    },
+    {
+     "title": "Indian Polity, Constitution, Social Justice and International Relations",
+     "topics": [
+      "Making and evolution of the Constitution, salient features, important amendments, basic structure, federal issues",
+      "Constitutional, statutory, regulatory and quasi-judicial bodies – powers and functions",
+      "Local self-government (Panchayati Raj and urban bodies)",
+      "Judiciary – structure, judicial review, PIL, landmark judgments",
+      "India's foreign policy, international organisations and agencies",
+      "Major policies and programmes of the Central and Gujarat governments"
+     ]
+    },
+    {
+     "title": "Logical and Analytical Reasoning",
+     "topics": [
+      "Critical and analytical thinking",
+      "Decision making and problem solving",
+      "General mental ability",
+      "Basic numeracy",
+      "Interpreting information from charts, graphs, codes and data"
+     ]
+    },
+    {
+     "title": "Economy of India and Gujarat",
+     "topics": [
+      "Basic economic concepts",
+      "Planning in India – models and changes, economic reforms, NITI Aayog",
+      "Agriculture – crops, cropping pattern, irrigation, land reforms, technology, pricing, credit, marketing, food security, PDS, Green Revolution, organic farming",
+      "Industrial policy, PSUs, privatisation and disinvestment, small industries, SEZs, foreign investment, competition policy",
+      "Infrastructure – water and sanitation, energy, ports, roads, airports, railways, telecom, rural and urban infrastructure",
+      "Demography, poverty, inequality, unemployment and employment policies",
+      "Public finance – taxation, expenditure, debt, subsidies, Centre–State finances, GST, recent fiscal and monetary issues",
+      "Foreign trade and balance of payments after reforms",
+      "Gujarat's economy – education, health, nutrition, growth, agriculture, forests, water, mining, industry, services and infrastructure policy"
+     ]
+    },
+    {
+     "title": "Geography of India, Gujarat and the World",
+     "topics": [
+      "General geography – solar system, earth's motions, time and seasons, interior of the earth, landforms, atmosphere, climate, weather systems, climate change, oceans",
+      "Physical geography of India, Gujarat and the world – physiographic divisions, earthquakes, landslides, drainage, monsoon, cyclones, vegetation, national parks and sanctuaries, soils, rocks and minerals",
+      "Human geography – population, density, sex ratio, literacy, occupational structure, SC/ST, ethnic and linguistic groups, urbanisation, migration",
+      "Economic geography – agriculture, industry, services, mining, forestry, energy, transport and trade",
+      "Geography in current affairs"
+     ]
+    },
+    {
+     "title": "Science and Technology",
+     "topics": [
+      "Science in daily life, innovation policy and contributions of Indian scientists",
+      "ICT – uses in governance and daily life, policies, cyber security",
+      "Space and defence technology – ISRO, DRDO, missions and programmes",
+      "Energy needs, sources, efficiency and policy",
+      "India's nuclear policy and international commitments",
+      "Environment – conservation laws, biodiversity, climate change, pollution, disasters, international protocols",
+      "Biotechnology and nanotechnology – ethical, social and legal issues",
+      "Science and technology institutions of India"
+     ]
+    },
+    {
+     "title": "General Knowledge and Current Affairs",
+     "topics": [
+      "Events of regional (Gujarat), national and international importance"
+     ]
+    }
+   ]
+  },
+  {
+   "paper": "Mains – Paper 1: Gujarati Language (300 marks, qualifying)",
+   "units": [
+    {
+     "title": "Standard and nature",
+     "topics": [
+      "Standard of the Gujarat Secondary and Higher Secondary Education Board's Gujarati (higher level)",
+      "Must be written in Gujarati; minimum 25% needed, marks not added to merit"
+     ]
+    },
+    {
+     "title": "Typical areas tested in GPSC Gujarati papers (confirm with the official Mains syllabus)",
+     "topics": [
+      "Essay (nibandh) and expansion of ideas (vichar vistar)",
+      "Précis / summary writing (sankshepikaran) and comprehension of a passage",
+      "Letter, application and report writing",
+      "Translation from English to Gujarati",
+      "Grammar – samas, alankar, chhand, rudhiprayog and kahevat, sandhi, spelling (jodni) and sentence correction"
+     ]
+    }
+   ]
+  },
+  {
+   "paper": "Mains – Paper 2: English Language (300 marks, qualifying)",
+   "units": [
+    {
+     "title": "Standard and nature",
+     "topics": [
+      "Standard of the Gujarat Board's English (lower level)",
+      "Must be written in English; minimum 25% needed, marks not added to merit"
+     ]
+    },
+    {
+     "title": "Typical areas tested in GPSC English papers (confirm with the official Mains syllabus)",
+     "topics": [
+      "Essay and letter / report writing",
+      "Précis writing and reading comprehension",
+      "Translation from Gujarati to English",
+      "Grammar, usage and vocabulary"
+     ]
+    }
+   ]
+  },
+  {
+   "paper": "Mains – Paper 3: Essay (250 marks)",
+   "units": [
+    {
+     "title": "Essay writing",
+     "topics": [
+      "Essays on topics from society, economy, governance, Gujarat, science, environment and philosophical themes – the number of essays and word limits are given on the question paper",
+      "Can be written in Gujarati or English (option given in the Mains form)",
+      "Tests clarity of thought, structure, balanced arguments and expression"
+     ]
+    }
+   ]
+  },
+  {
+   "paper": "Mains – Papers 4 to 7: General Studies 1, 2, 3 and 4 (250 marks each)",
+   "units": [
+    {
+     "title": "How to read this section",
+     "topics": [
+      "GPSC publishes the detailed paper-wise syllabus of GS 1–4 on its website (Syllabus section) – always follow the official division of topics between the four papers",
+      "The standard is graduate level and the papers are descriptive, so the Prelims subjects are studied in much greater depth with analysis and Gujarat examples"
+     ]
+    },
+    {
+     "title": "History and cultural heritage",
+     "topics": [
+      "Ancient, medieval and modern India with Gujarat's dynasties and freedom fighters",
+      "Post-Independence India and the formation of Gujarat",
+      "Art, architecture, literature, saints, fairs, festivals and tribal culture of India and Gujarat"
+     ]
+    },
+    {
+     "title": "Geography and environment",
+     "topics": [
+      "Physical, human and economic geography of the world, India and Gujarat",
+      "Natural resources, disasters (cyclone, earthquake, drought, flood) and their management",
+      "Environment, biodiversity and climate change"
+     ]
+    },
+    {
+     "title": "Polity, governance and public administration",
+     "topics": [
+      "Constitution, Union and State governments, Gujarat legislature and executive",
+      "Panchayati Raj and urban local bodies in Gujarat",
+      "Governance, e-governance, transparency, RTI, citizen charters and welfare schemes",
+      "Social justice, vulnerable sections, international relations"
+     ]
+    },
+    {
+     "title": "Economy, science and technology",
+     "topics": [
+      "Indian economy and planning, public finance, agriculture, industry, infrastructure",
+      "Gujarat's economy, budget and development policies",
+      "Science and technology, space, ICT, energy, biotechnology and their applications"
+     ]
+    },
+    {
+     "title": "Ethics and public service values",
+     "topics": [
+      "Ethics, integrity and aptitude for public service, attitude and emotional intelligence",
+      "Probity in governance, accountability, codes of conduct, corruption",
+      "Case studies on administrative dilemmas (check which GS paper carries Ethics in the official syllabus)"
+     ]
+    },
+    {
+     "title": "Current affairs",
+     "topics": [
+      "Issues of Gujarat, national and international importance linked to every paper"
+     ]
+    }
+   ]
+  },
+  {
+   "paper": "Personality Test (Interview – 150 marks)",
+   "units": [
+    {
+     "title": "Interview at GPSC, Gandhinagar",
+     "topics": [
+      "Personality, awareness, judgement and suitability for public service",
+      "Questions on your application details, home district, Gujarat's current issues and the post applied for"
+     ]
+    }
+   ]
+  }
+ ],
+ "strategy": {
+  "intro": "GPSC Class 1-2 is best approached as a 10–12 month plan that combines UPSC-style General Studies with Gujarat-specific depth. Since Prelims is now a single 200-mark GS paper and Mains has four GS papers plus Essay, prepare both together from day one, and do not neglect the qualifying Gujarati and English papers – failing either one ends the attempt.",
+  "phases": [
+   {
+    "title": "Months 1–2: Foundation and syllabus mapping",
+    "tasks": [
+     "Print the official Prelims GS syllabus and the Mains paper-wise syllabus from gpsc.gujarat.gov.in and use them as a checklist",
+     "Read Gujarat Board (GSSTB) textbooks of classes 6–12 for History, Geography, Social Science and Economics, plus NCERTs for weak areas",
+     "Start reading one Gujarati and one English newspaper daily; note Gujarat government schemes and events separately",
+     "Solve the last few GPSC Class 1-2 Prelims papers once to understand the level and the share of Gujarat questions"
+    ]
+   },
+   {
+    "title": "Months 3–5: Standard books + Gujarat-specific subjects",
+    "tasks": [
+     "Cover one standard book each for Polity, Modern History, Indian Economy, Geography and Environment",
+     "Make separate notes for Gujarat history (dynasties, Sultanate, freedom movement, Mahagujarat), Gujarat culture and literature, and Gujarat geography",
+     "Read the latest Gujarat Socio-Economic Review and Gujarat Budget highlights for the economy section",
+     "Take topic-wise mock tests (Gujarat History, Gujarat Geography, Gujarat Culture, Polity, Economy) after finishing each subject"
+    ]
+   },
+   {
+    "title": "Months 6–8: Mains integration and answer writing",
+    "tasks": [
+     "Write 2–3 descriptive answers daily in the language you will use in Mains (Gujarati or English)",
+     "Write one full essay every week on social, economic and Gujarat-related themes",
+     "Prepare Ethics theory with examples from Indian and Gujarati personalities, and practise case studies",
+     "Practise Gujarati grammar, précis, translation and letter writing weekly so the qualifying papers are safe"
+    ]
+   },
+   {
+    "title": "Last 2–3 months before Prelims: Prelims mode",
+    "tasks": [
+     "Stop new sources; revise notes at least three times",
+     "Attempt full-length 200-mark GS mocks twice a week under 3-hour conditions and analyse every mistake",
+     "Practise reasoning and data interpretation regularly – they are part of the GS paper now",
+     "Revise 12–15 months of current affairs with special focus on Gujarat"
+    ]
+   },
+   {
+    "title": "After Prelims: Mains and Interview",
+    "tasks": [
+     "Start Mains answer writing immediately – the gap to Mains is usually about four months",
+     "Write full 3-hour mock papers for Essay and each GS paper",
+     "After Mains, prepare for the interview: your application details, home district, Gujarat's current issues and the posts you have opted for"
+    ]
+   }
+  ],
+  "tips": [
+   "Gujarat is the heart of this exam – Gujarat history, culture, literature, geography, economy and schemes appear across Prelims and every Mains paper, so give them separate notes.",
+   "Negative marking makes blind guessing costly – attempt only questions where you can eliminate options, and follow the OMR instructions for unattempted questions exactly.",
+   "Do not take the qualifying Gujarati and English papers lightly: 25% is compulsory in each, and practice in précis, translation and grammar removes the risk.",
+   "Choose your Mains medium (Gujarati or English) early and practise writing only in that medium.",
+   "Follow Gujarat-focused current affairs – state budget, new policies, awards, sports, infrastructure projects and Gujarat-born personalities in the news.",
+   "Use official sources – the GPSC syllabus PDF, Gujarat Socio-Economic Review, Gujarat Budget and government press releases – over unverified notes.",
+   "Solve GPSC previous year papers topic-wise; they show how GPSC frames Gujarat and culture questions."
+  ]
+ },
+ "books": [
+  {
+   "subject": "Foundation",
+   "items": [
+    [
+     "Social Science, History, Geography and Economics textbooks (Classes 6–12)",
+     "Gujarat State Board of School Textbooks (GSSTB)"
+    ],
+    [
+     "NCERT History, Geography, Polity and Economics (Classes 6–12)",
+     "NCERT"
+    ]
+   ]
+  },
+  {
+   "subject": "Polity",
+   "items": [
+    [
+     "Indian Polity",
+     "M. Laxmikanth"
+    ]
+   ]
+  },
+  {
+   "subject": "Modern History",
+   "items": [
+    [
+     "A Brief History of Modern India",
+     "Rajiv Ahir (Spectrum)"
+    ],
+    [
+     "India's Struggle for Independence",
+     "Bipan Chandra"
+    ]
+   ]
+  },
+  {
+   "subject": "Gujarat (history, culture, economy)",
+   "items": [
+    [
+     "Socio-Economic Review, Gujarat State (latest)",
+     "Directorate of Economics and Statistics, Government of Gujarat"
+    ],
+    [
+     "Gujarat Budget documents (latest)",
+     "Finance Department, Government of Gujarat"
+    ],
+    [
+     "Gujarat Vishwakosh (reference for Gujarat history, culture and literature)",
+     "Gujarat Vishwakosh Trust"
+    ],
+    [
+     "Gujarat Rozgar Samachar (weekly)",
+     "Information Department, Government of Gujarat"
+    ]
+   ]
+  },
+  {
+   "subject": "Art & Culture",
+   "items": [
+    [
+     "Indian Art and Culture",
+     "Nitin Singhania"
+    ]
+   ]
+  },
+  {
+   "subject": "Geography",
+   "items": [
+    [
+     "Certificate Physical and Human Geography",
+     "G.C. Leong"
+    ],
+    [
+     "School Atlas",
+     "Oxford"
+    ]
+   ]
+  },
+  {
+   "subject": "Economy",
+   "items": [
+    [
+     "Indian Economy",
+     "Ramesh Singh"
+    ],
+    [
+     "Economic Survey & Union Budget (latest)",
+     "Government of India"
+    ]
+   ]
+  },
+  {
+   "subject": "Environment",
+   "items": [
+    [
+     "Environment",
+     "Shankar IAS Academy"
+    ]
+   ]
+  },
+  {
+   "subject": "Ethics",
+   "items": [
+    [
+     "Lexicon for Ethics, Integrity & Aptitude",
+     "Chronicle"
+    ]
+   ]
+  },
+  {
+   "subject": "Reasoning & Numeracy",
+   "items": [
+    [
+     "A Modern Approach to Verbal & Non-Verbal Reasoning",
+     "R.S. Aggarwal"
+    ],
+    [
+     "Quantitative Aptitude for Competitive Examinations",
+     "R.S. Aggarwal"
+    ]
+   ]
+  },
+  {
+   "subject": "Gujarati & English language papers",
+   "items": [
+    [
+     "Gujarati textbooks (Classes 9–12, with grammar sections)",
+     "Gujarat State Board of School Textbooks (GSSTB)"
+    ],
+    [
+     "High School English Grammar and Composition",
+     "Wren & Martin"
+    ]
+   ]
+  }
+ ],
+ "notes": [],
+ "mock_exam_keys": [],
+ "mock_topics": [
+  "Gujarat History",
+  "Gujarat Geography",
+  "Gujarat Culture",
+  "Gujarat GK",
+  "Gujarati Grammar",
+  "Polity",
+  "Constitution & Panchayati Raj",
+  "Economy",
+  "Modern History",
+  "Ancient History",
+  "Medieval History",
+  "Art & Culture",
+  "Indian Geography",
+  "World Geography",
+  "Environment",
+  "Current Affairs",
+  "Static GK",
+  "Data Interpretation"
+ ],
+ "pyq_keywords": [
+  "GPSC",
+  "Gujarat"
+ ],
+ "job_search": "GPSC",
+ "faqs": [
+  [
+   "What is the new GPSC Class 1-2 exam pattern?",
+   "Prelims is one objective General Studies paper of 200 marks (3 hours), used only for screening. Mains has seven descriptive papers of 3 hours each: Gujarati (300) and English (300) are qualifying with a 25% minimum, while Essay and General Studies 1–4 (250 marks each, 1250 in total) count for merit. The interview carries 150 marks, so the final merit is out of 1400."
+  ],
+  [
+   "What is the age limit for GPSC Class 1-2?",
+   "20 to 35 years on the last date of application. Gujarat-origin SC/ST/SEBC/EWS candidates get 5 years, their women candidates 10 years, unreserved women 5 years and candidates with disability 10 years of relaxation, subject to a maximum of 45 years. Ex-servicemen get their service period plus 3 years."
+  ],
+  [
+   "Is there a limit on the number of attempts?",
+   "No. The advertisement does not fix a maximum number of attempts – you can appear as long as you satisfy the age limit."
+  ],
+  [
+   "Is there negative marking in GPSC Prelims?",
+   "Yes. GPSC applies negative marking in its objective papers as per its instructions (recent GPSC papers deduct 0.3 mark for a wrong, multiple-marked or blank answer). Read the instructions on the call letter and OMR sheet carefully."
+  ],
+  [
+   "Can I write the GPSC Mains in English?",
+   "Yes. Paper 1 must be written in Gujarati and Paper 2 in English, but for Essay and GS 1–4 you choose Gujarati or English in the Mains application form."
+  ],
+  [
+   "Can final-year students apply for GPSC Class 1-2?",
+   "Yes, if they are at least 20 years old. They can appear in Prelims but must have the degree by the last date of the Mains application and send proof with the Mains form."
+  ],
+  [
+   "Do candidates from other states need to know Gujarati?",
+   "Yes in practice – Mains Paper 1 (Gujarati) must be passed with at least 25%, and after appointment candidates whose mother tongue is not Gujarati must pass the Gujarati language exam. Reserved-category candidates from outside Gujarat are treated as unreserved."
+  ],
+  [
+   "Are the Employment Junction GPSC notes and mock tests free?",
+   "Yes – all GPSC notes, syllabus pages, previous year papers and mock tests on Employment Junction are 100% free, with no login."
+  ]
+ ],
+ "sources": [
+  "https://gpsc.gujarat.gov.in/Documents/AdvertismentDocument/ADA-05-202627.pdf",
+  "https://gpsc.gujarat.gov.in",
+  "https://gpsc-ojas.gujarat.gov.in",
+  "https://english.gujaratsamachar.com/news/gujarat/gpsc-revises-gas-exam-pattern-total-marks-increased-to-1400-from-900-66652275903.html"
+ ],
+ "last_checked": "2026-11-29",
+ "official_verified": false,
+ "linked_notes": [
+  [
+   "upsc-cse",
+   "indian-polity"
+  ],
+  [
+   "upsc-cse",
+   "modern-history"
+  ],
+  [
+   "upsc-cse",
+   "ancient-medieval-history"
+  ],
+  [
+   "upsc-cse",
+   "art-culture"
+  ],
+  [
+   "upsc-cse",
+   "indian-geography"
+  ],
+  [
+   "upsc-cse",
+   "indian-economy"
+  ],
+  [
+   "upsc-cse",
+   "environment-ecology"
+  ],
+  [
+   "upsc-cse",
+   "science-technology"
+  ]
+ ]
+}
