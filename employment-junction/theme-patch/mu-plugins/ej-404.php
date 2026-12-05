@@ -124,3 +124,13 @@ add_action( 'rest_api_init', function () {
 		'callback'            => function () { return delete_option( 'ej_404_log' ); },
 	) );
 } );
+
+// Explicit fixes that must win over other plugins' redirects (Rank Math sent this old URL to the homepage = soft 404).
+add_action( 'parse_request', function () {
+	$map = array(
+		'/uppcb-recruitment-2026/' => '/uppcb-recruitment-2026-apply-online-40-aee-aso-vacancy-last-date-28-march/',
+		'/sitemap_news.xml'        => '/news-sitemap.xml',
+	);
+	$p = wp_parse_url( $_SERVER['REQUEST_URI'] ?? '', PHP_URL_PATH );
+	if ( isset( $map[ $p ] ) ) { wp_safe_redirect( home_url( $map[ $p ] ), 301, 'EJ 404 Fixer' ); exit; }
+}, 0 );
