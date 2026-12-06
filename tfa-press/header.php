@@ -62,8 +62,11 @@
 					<span class="brand__tag"><?php bloginfo( 'description' ); ?></span>
 				<?php endif; ?>
 			</div>
-			<?php if ( is_active_sidebar( 'ad-header' ) ) : ?>
-				<div class="masthead__ad"><?php dynamic_sidebar( 'ad-header' ); ?></div>
+			<?php
+			$tfa_head_ad = tfa_get_ad( 'ad-header', 'ad-slot--masthead' );
+			if ( $tfa_head_ad ) :
+				?>
+				<div class="masthead__ad"><?php echo $tfa_head_ad; // phpcs:ignore ?></div>
 			<?php endif; ?>
 		</div>
 	</div>
@@ -99,8 +102,11 @@
 	<div class="nav-scrim" data-close-nav></div>
 </header>
 
-<?php if ( is_active_sidebar( 'ad-below-nav' ) ) : ?>
-	<div class="wrap"><div class="ad-slot ad-slot--header"><?php dynamic_sidebar( 'ad-below-nav' ); ?></div></div>
+<?php
+$tfa_nav_ad = tfa_get_ad( 'ad-below-nav', 'ad-slot--header' );
+if ( $tfa_nav_ad ) :
+	?>
+	<div class="wrap"><?php echo $tfa_nav_ad; // phpcs:ignore ?></div>
 <?php endif; ?>
 
 <main id="content" class="site-main">

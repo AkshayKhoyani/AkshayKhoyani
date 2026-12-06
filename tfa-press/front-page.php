@@ -208,8 +208,9 @@ $total = (int) wp_count_posts()->publish;
 					</div>
 					<div class="posts-list">
 						<?php
-						foreach ( $latest as $p ) {
+						foreach ( $latest as $tfa_i => $p ) {
 							tfa_card( $p, 'list', array( 'heading' => 'h3' ) );
+							tfa_maybe_feed_ad( $tfa_i + 1 );
 						}
 						?>
 					</div>

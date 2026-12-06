@@ -73,9 +73,7 @@ while ( have_posts() ) :
 					?>
 				</div>
 
-				<?php if ( is_active_sidebar( 'ad-after-content' ) ) : ?>
-					<div class="ad-slot"><?php dynamic_sidebar( 'ad-after-content' ); ?></div>
-				<?php endif; ?>
+				<?php tfa_ad( 'ad-after-content', 'ad-slot--after' ); ?>
 
 				<?php
 				$tags = get_the_tags();

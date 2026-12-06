@@ -34,11 +34,11 @@ get_header();
 			<?php if ( have_posts() ) : ?>
 				<div class="posts-list">
 					<?php
-					$first = true;
+					$tfa_i = 0;
 					while ( have_posts() ) :
 						the_post();
-						tfa_card( get_post(), 'list', array( 'heading' => 'h2', 'lcp' => $first ) );
-						$first = false;
+						tfa_card( get_post(), 'list', array( 'heading' => 'h2', 'lcp' => 0 === $tfa_i ) );
+						tfa_maybe_feed_ad( ++$tfa_i );
 					endwhile;
 					?>
 				</div>

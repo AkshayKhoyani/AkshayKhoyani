@@ -7,7 +7,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'TFA_VERSION', '1.0.1' );
+define( 'TFA_VERSION', '1.1.0' );
 define( 'TFA_DIR', get_template_directory() );
 define( 'TFA_URI', get_template_directory_uri() );
 
@@ -15,6 +15,8 @@ require TFA_DIR . '/inc/template-tags.php';
 require TFA_DIR . '/inc/seo.php';
 require TFA_DIR . '/inc/shortcodes.php';
 require TFA_DIR . '/inc/customizer.php';
+require TFA_DIR . '/inc/ads.php';
+require TFA_DIR . '/inc/affiliate.php';
 
 /**
  * Theme setup.
@@ -77,6 +79,7 @@ function tfa_widgets_init() {
 		'ad-in-content'    => array( __( 'Ad: Inside article', 'tfa-press' ), __( 'Inserted after the paragraph number set in Customizer > TFA Press > Ads.', 'tfa-press' ) ),
 		'ad-after-content' => array( __( 'Ad: After article', 'tfa-press' ), __( 'Below the post content.', 'tfa-press' ) ),
 		'ad-sidebar'       => array( __( 'Ad: Sidebar sticky', 'tfa-press' ), __( 'Sticks while scrolling at the bottom of the sidebar.', 'tfa-press' ) ),
+		'ad-in-feed'       => array( __( 'Ad: Between articles in lists', 'tfa-press' ), __( 'Shown between posts on the homepage Latest list, categories and search.', 'tfa-press' ) ),
 		'footer-1'         => array( __( 'Footer column 1', 'tfa-press' ), '' ),
 		'footer-2'         => array( __( 'Footer column 2', 'tfa-press' ), '' ),
 		'footer-3'         => array( __( 'Footer column 3', 'tfa-press' ), '' ),
@@ -235,7 +238,7 @@ function tfa_filter_content( $content ) {
 		function ( $m ) use ( &$toc, &$used ) {
 			$attrs = $m[2];
 			$text  = trim( wp_strip_all_tags( $m[3] ) );
-			if ( '' === $text ) {
+			if ( '' === $text || false !== strpos( $attrs, 'product__name' ) ) {
 				return $m[0];
 			}
 			if ( preg_match( '/\sid=["\']([^"\']+)["\']/', $attrs, $idm ) ) {
@@ -261,30 +264,8 @@ function tfa_filter_content( $content ) {
 		$content
 	);
 
-	// In-article ad after paragraph N.
-	if ( is_active_sidebar( 'ad-in-content' ) ) {
-		$after = max( 1, (int) get_theme_mod( 'tfa_ad_paragraph', 3 ) );
-		ob_start();
-		echo '<div class="ad-slot ad-slot--content">';
-		dynamic_sidebar( 'ad-in-content' );
-		echo '</div>';
-		$ad    = ob_get_clean();
-		$parts = explode( '</p>', $content );
-		$last  = count( $parts ) - 1;
-		if ( $last > $after ) {
-			$out = '';
-			foreach ( $parts as $i => $part ) {
-				$out .= $part;
-				if ( $i < $last ) {
-					$out .= '</p>';
-				}
-				if ( $i === $after - 1 ) {
-					$out .= $ad;
-				}
-			}
-			$content = $out;
-		}
-	}
+	// In-article ads between top-level paragraphs (never inside review boxes or tables).
+	$content = tfa_insert_content_ads( $content );
 
 	// Table of contents before the first H2.
 	$h2_count = count( array_filter( $toc, fn( $t ) => 2 === $t['level'] ) );

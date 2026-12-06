@@ -27,6 +27,7 @@ function tfa_customize_register( $wp_customize ) {
 		'tfa_home'     => __( 'Homepage', 'tfa-press' ),
 		'tfa_article'  => __( 'Articles', 'tfa-press' ),
 		'tfa_ads'      => __( 'Ads', 'tfa-press' ),
+		'tfa_aff'      => __( 'Affiliate links', 'tfa-press' ),
 		'tfa_social'   => __( 'Social & SEO', 'tfa-press' ),
 		'tfa_footer'   => __( 'Footer', 'tfa-press' ),
 	);
@@ -49,6 +50,7 @@ function tfa_customize_register( $wp_customize ) {
 			'number'   => 'absint',
 			'select'   => 'sanitize_key',
 			'color'    => 'sanitize_hex_color',
+			'code'     => 'tfa_sanitize_code',
 		);
 		$wp_customize->add_setting(
 			$id,
@@ -76,7 +78,7 @@ function tfa_customize_register( $wp_customize ) {
 				array(
 					'label'   => $label,
 					'section' => $section,
-					'type'    => $type,
+					'type'    => 'code' === $type ? 'textarea' : $type,
 				),
 				$extra
 			)
@@ -124,7 +126,17 @@ function tfa_customize_register( $wp_customize ) {
 	$add( 'tfa_related', 'tfa_article', __( 'Show related posts', 'tfa-press' ), 'checkbox', true );
 
 	// Ads.
-	$add( 'tfa_ad_paragraph', 'tfa_ads', __( 'Inside-article ad goes after paragraph number', 'tfa-press' ), 'number', 3 );
+	$add( 'tfa_head_code', 'tfa_ads', __( 'Code in <head> (AdSense code / Auto ads, Google Analytics, site verification)', 'tfa-press' ), 'code', '' );
+	$add( 'tfa_body_code', 'tfa_ads', __( 'Code right after <body> (e.g. Google Tag Manager noscript)', 'tfa-press' ), 'code', '' );
+	$add( 'tfa_ads_txt', 'tfa_ads', __( 'ads.txt contents (served at /ads.txt). AdSense: google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0', 'tfa-press' ), 'textarea', '' );
+	$add( 'tfa_ad_paragraph', 'tfa_ads', __( 'Inside-article ad: first one after paragraph number', 'tfa-press' ), 'number', 3 );
+	$add( 'tfa_ad_every', 'tfa_ads', __( 'Inside-article ad: then repeat every N paragraphs (0 = only once)', 'tfa-press' ), 'number', 6 );
+	$add( 'tfa_ad_max', 'tfa_ads', __( 'Inside-article ad: most per article', 'tfa-press' ), 'number', 3 );
+	$add( 'tfa_ad_feed_after', 'tfa_ads', __( 'Ad between articles in lists: after article number (0 = off)', 'tfa-press' ), 'number', 3 );
+
+	// Affiliate.
+	$add( 'tfa_go_links', 'tfa_aff', __( 'Short links, one per line:  jasper = https://jasper.ai/?fpr=you  → use /go/jasper/ in posts', 'tfa-press' ), 'textarea', '' );
+	$add( 'tfa_sticky_cta', 'tfa_aff', __( 'Show sticky "top pick" bar on reviews', 'tfa-press' ), 'checkbox', true );
 
 	// Social & SEO.
 	foreach ( array( 'x', 'facebook', 'instagram', 'youtube', 'pinterest', 'linkedin' ) as $net ) {

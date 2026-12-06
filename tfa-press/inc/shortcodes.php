@@ -74,6 +74,8 @@ function tfa_sc_verdict( $atts, $content = '' ) {
 		);
 	}
 
+	tfa_set_sticky_product( $a['product'], $a['url'], $a['button'], null === $rating ? '' : $rating );
+
 	ob_start();
 	?>
 	<div class="verdict">
@@ -211,4 +213,4 @@ add_shortcode( 'tfa_note', 'tfa_sc_note' );
 function tfa_unautop_shortcodes( $content ) {
 	return preg_replace( '#<p>\s*(\[/?tfa_[^\]]*\])\s*</p>#', '$1', $content );
 }
-add_filter( 'the_content', 'tfa_unautop_shortcodes', 9 );
+add_filter( 'the_content', 'tfa_unautop_shortcodes', 10 );

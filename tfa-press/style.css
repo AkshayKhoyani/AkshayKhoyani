@@ -3,7 +3,7 @@ Theme Name: TFA Press
 Theme URI: https://toolkitforall.com/
 Author: ToolkitForAll
 Description: A fast, SEO-friendly magazine theme for AI tool reviews, comparisons and guides. Newspaper-style layout, built-in review boxes, ad slots, dark mode and schema markup. No jQuery, no page builder.
-Version: 1.0.1
+Version: 1.1.0
 Requires at least: 6.3
 Requires PHP: 7.4
 License: GPL-2.0-or-later
@@ -200,7 +200,15 @@ html.dark .theme-toggle .i-moon { display: none; }
 @media (min-width: 961px) { .drawer-close { display: none; } }
 
 /* ---------- Ad slots ---------- */
+/* Space is reserved before the ad loads so the page does not jump (CLS). */
 .ad-slot { text-align: center; margin: 24px auto; }
+.ad-slot--content, .ad-slot--after, .ad-slot--feed { min-height: 280px; margin: 32px auto; }
+.ad-slot--header { min-height: 110px; }
+.ad-slot--masthead { margin: 0; min-height: 90px; }
+.ad-slot--masthead::before { display: none; }
+.ad-slot--sidebar { min-height: 600px; }
+.ad-slot--feed { padding-bottom: 28px; border-bottom: 1px solid var(--line); margin: 0; }
+.ad-slot ins, .ad-slot iframe { max-width: 100%; margin: 0 auto; }
 .ad-slot::before {
 	content: "Advertisement"; display: block; font-size: 10px; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); margin-bottom: 6px;
 }
@@ -327,6 +335,7 @@ a.thumb:hover img { transform: scale(1.04); }
 /* ---------- Sidebar & widgets ---------- */
 .sidebar { display: flex; flex-direction: column; gap: 36px; }
 .sidebar__sticky { position: sticky; top: 76px; }
+.sidebar .ad-slot--sidebar { margin: 0; }
 .widget { font-size: 15px; }
 .widget-title, .widget .wp-block-heading {
 	font-size: 13px; font-weight: 900; letter-spacing: .12em; text-transform: uppercase;
@@ -479,6 +488,100 @@ a.thumb:hover img { transform: scale(1.04); }
 .note--warning { border-color: color-mix(in srgb, var(--tfa-hot) 40%, transparent); background: color-mix(in srgb, var(--tfa-hot) 8%, var(--surface)); }
 .note--warning .note__title { color: var(--tfa-hot); }
 .note--info .note__title { color: var(--tfa-accent); }
+
+/* Product cards ("Best X" lists) */
+.product {
+	display: grid; grid-template-columns: 120px minmax(0, 1fr) 210px; gap: 22px; align-items: start;
+	border: 1px solid var(--line); border-radius: 16px; background: var(--surface); padding: 22px; margin: 1.8em 0;
+	box-shadow: var(--shadow); scroll-margin-top: 90px; color: var(--ink);
+}
+.product__media { position: relative; }
+.product__media img { width: 120px; height: 120px; object-fit: contain; border-radius: 14px; background: var(--soft); padding: 10px; }
+.product__initial {
+	display: grid; place-items: center; width: 120px; height: 120px; border-radius: 14px; font-size: 48px; font-weight: 900; color: #fff;
+	background: radial-gradient(120% 120% at 0% 0%, var(--tfa-accent), #14161d 75%);
+}
+.product__rank {
+	position: absolute; top: -10px; left: -10px; z-index: 1; background: var(--tfa-hot); color: #fff; font-weight: 900; font-size: 14px;
+	min-width: 36px; height: 36px; border-radius: 50%; display: grid; place-items: center; box-shadow: 0 0 0 3px var(--surface);
+}
+.product__badge {
+	display: inline-block; font-size: 11px; font-weight: 900; letter-spacing: .1em; text-transform: uppercase;
+	color: var(--tfa-accent-ink); background: var(--tfa-accent); padding: 4px 9px; border-radius: 4px; margin-bottom: 8px;
+}
+.entry-content .product__name, .product__name { font-size: 24px; margin: 0 0 6px; color: var(--ink); }
+.product__facts { display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; font-size: 14.5px; color: var(--muted); margin-bottom: 10px; }
+.product__facts .stars svg { width: 15px; height: 15px; }
+.product__facts strong { color: var(--ink); }
+.product__summary { font-size: 16px; line-height: 1.6; color: var(--ink-2); }
+.product__summary p { margin: 0 0 .6em; }
+.product__lists { display: grid; grid-template-columns: 1fr 1fr; gap: 6px 18px; margin-top: 8px; }
+.entry-content .product__lists ul, .product__lists ul { list-style: none; margin: 0; padding: 0; font-size: 14.5px; }
+.product__lists li { position: relative; padding-left: 22px; margin: 4px 0; }
+.product__lists li::before { position: absolute; left: 0; font-weight: 900; }
+.product__pros li::before { content: "✓"; color: var(--tfa-good); }
+.product__cons li::before { content: "✕"; color: var(--tfa-bad); }
+.product__cta { display: flex; flex-direction: column; gap: 10px; align-self: center; }
+.entry-content .product__cta .btn, .product__cta .btn { width: 100%; text-decoration: none; color: var(--tfa-accent-ink); padding: 14px 18px; font-size: 15.5px; }
+.product__coupon {
+	border: 2px dashed var(--tfa-hot); background: color-mix(in srgb, var(--tfa-hot) 8%, var(--surface)); color: var(--ink);
+	border-radius: 8px; padding: 9px 10px; font-size: 13.5px; cursor: pointer;
+}
+@media (max-width: 760px) {
+	.product { grid-template-columns: 80px minmax(0, 1fr); padding: 18px; gap: 16px; }
+	.product__media img, .product__initial { width: 80px; height: 80px; font-size: 34px; }
+	.product__cta { grid-column: 1 / -1; }
+	.product__lists { grid-template-columns: 1fr; }
+}
+
+/* "At a glance" comparison list */
+.glance { border: 2px solid var(--line-strong); border-radius: 16px; overflow: hidden; margin: 0 0 2em; background: var(--surface); color: var(--ink); }
+.glance__title {
+	background: var(--panel); color: var(--panel-ink); font-size: 12px; font-weight: 900; letter-spacing: .14em; text-transform: uppercase; padding: 14px 20px;
+}
+.entry-content .glance__list, .glance__list { list-style: none; margin: 0; padding: 0; }
+.glance__row { display: grid; grid-template-columns: 34px minmax(0, 1fr) auto auto; gap: 14px; align-items: center; padding: 14px 20px; border-top: 1px solid var(--line); margin: 0; }
+.glance__row:first-child { border-top: 0; background: color-mix(in srgb, var(--tfa-accent) 7%, var(--surface)); }
+.glance__row::marker { content: ""; }
+.glance__num { width: 30px; height: 30px; border-radius: 50%; background: var(--soft); display: grid; place-items: center; font-weight: 900; font-size: 14px; }
+.glance__row:first-child .glance__num { background: var(--tfa-hot); color: #fff; }
+.glance__main { display: flex; flex-direction: column; min-width: 0; }
+.entry-content .glance__name, .glance__name { font-weight: 900; font-size: 17px; color: var(--ink); text-decoration: none; }
+.glance__best { font-size: 13.5px; color: var(--muted); }
+.glance__meta { display: flex; gap: 14px; align-items: center; font-size: 14px; white-space: nowrap; }
+.glance__rating { display: inline-flex; align-items: center; gap: 3px; font-weight: 800; }
+.glance__rating svg { width: 14px; height: 14px; fill: var(--tfa-star); }
+.glance__price { color: var(--muted); }
+.entry-content .glance__btn, .glance__btn { text-decoration: none; color: var(--tfa-accent-ink); padding: 10px 16px; font-size: 14px; white-space: nowrap; }
+@media (max-width: 640px) {
+	.glance__row { grid-template-columns: 30px minmax(0, 1fr); padding: 14px 16px; }
+	.glance__meta, .glance__btn { grid-column: 2; }
+	.glance__btn { justify-self: start; }
+}
+
+/* Sticky top-pick bar */
+.sticky-cta {
+	position: fixed; left: 50%; bottom: 16px; z-index: 60; width: min(720px, calc(100% - 24px));
+	display: flex; align-items: center; gap: 14px; padding: 10px 10px 10px 18px; border-radius: 14px;
+	background: var(--panel); color: var(--panel-ink); box-shadow: 0 12px 40px rgba(0, 0, 0, .3);
+	transform: translate(-50%, 140%); transition: transform .3s ease;
+}
+.sticky-cta[hidden] { display: flex; visibility: hidden; }
+.sticky-cta.is-visible { transform: translate(-50%, 0); visibility: visible; }
+.sticky-cta__info { flex: 1; min-width: 0; display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.sticky-cta__kicker { font-size: 10.5px; font-weight: 900; letter-spacing: .12em; text-transform: uppercase; color: #a59cff; width: 100%; line-height: 1; }
+.sticky-cta__info strong { font-size: 16px; }
+.sticky-cta__rating { display: inline-flex; gap: 3px; align-items: center; font-weight: 800; font-size: 14px; }
+.sticky-cta__rating svg { width: 14px; height: 14px; fill: var(--tfa-star); }
+.sticky-cta .btn { flex: none; white-space: nowrap; }
+.sticky-cta__close { flex: none; width: 32px; height: 32px; border: 0; border-radius: 8px; background: transparent; color: inherit; cursor: pointer; opacity: .7; display: grid; place-items: center; }
+.sticky-cta__close svg { width: 16px; height: 16px; stroke: currentColor; fill: none; stroke-width: 2.4; }
+@media (max-width: 560px) {
+	.sticky-cta { bottom: 0; width: 100%; border-radius: 14px 14px 0 0; padding-bottom: max(10px, env(safe-area-inset-bottom)); }
+	.sticky-cta .btn { padding: 11px 14px; font-size: 14px; }
+}
+.has-sticky-cta .to-top { bottom: 96px; }
+@media (max-width: 560px) { .has-sticky-cta .to-top { bottom: 128px; } }
 
 /* ---------- After article ---------- */
 .tags { display: flex; flex-wrap: wrap; gap: 8px; margin: 32px 0; }

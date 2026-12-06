@@ -81,6 +81,42 @@
 		toTop.addEventListener('click', function () { window.scrollTo({ top: 0, behavior: 'smooth' }); });
 	}
 
+	// Sticky top-pick bar: shows after the reader scrolls past the first screen, hides near the footer.
+	var cta = document.querySelector('.sticky-cta');
+	var footer = document.querySelector('.site-footer');
+	var ctaClosed = false;
+	try { ctaClosed = sessionStorage.getItem('tfa_cta_closed') === '1'; } catch (e) {}
+	if (cta && !ctaClosed) {
+		cta.hidden = false;
+		body.classList.add('has-sticky-cta');
+		var ctaTick = false;
+		var updateCta = function () {
+			ctaTick = false;
+			var nearFooter = footer && footer.getBoundingClientRect().top < window.innerHeight;
+			cta.classList.toggle('is-visible', window.scrollY > 700 && !nearFooter);
+		};
+		window.addEventListener('scroll', function () {
+			if (!ctaTick) { ctaTick = true; requestAnimationFrame(updateCta); }
+		}, { passive: true });
+		cta.querySelector('.sticky-cta__close').addEventListener('click', function () {
+			cta.classList.remove('is-visible');
+			cta.remove();
+			body.classList.remove('has-sticky-cta');
+			try { sessionStorage.setItem('tfa_cta_closed', '1'); } catch (e) {}
+		});
+	}
+
+	// Coupon codes: click to copy.
+	document.querySelectorAll('[data-coupon]').forEach(function (btn) {
+		btn.addEventListener('click', function () {
+			if (!navigator.clipboard) { return; }
+			navigator.clipboard.writeText(btn.getAttribute('data-coupon')).then(function () {
+				var strong = btn.querySelector('strong');
+				if (strong) { var old = strong.textContent; strong.textContent = 'Copied!'; setTimeout(function () { strong.textContent = old; }, 1500); }
+			});
+		});
+	});
+
 	// Ticker: gentle auto-scroll when the headlines overflow.
 	var track = document.querySelector('.ticker__track');
 	if (track && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {

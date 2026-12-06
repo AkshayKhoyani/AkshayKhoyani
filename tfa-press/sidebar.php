@@ -72,7 +72,5 @@
 		<?php endif; ?>
 	<?php endif; ?>
 
-	<?php if ( is_active_sidebar( 'ad-sidebar' ) ) : ?>
-		<div class="sidebar__sticky ad-slot"><?php dynamic_sidebar( 'ad-sidebar' ); ?></div>
-	<?php endif; ?>
+	<?php tfa_ad( 'ad-sidebar', 'sidebar__sticky ad-slot--sidebar' ); ?>
 </aside>
