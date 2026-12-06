@@ -18,7 +18,7 @@ One recruitment = one main URL. When the admit card, answer key or result comes 
 - SEO title ends with `| Employment Junction`.
 - Meta description ≤ 160 chars: posts, qualification, selection, last date.
 - Focus keyword = how people search: `<short org> <post> Recruitment 2026`.
-- Slug: short, keyword-first, no dates beyond the year. Job, admit card, result, answer key, syllabus and exam-date pages (new ones, from 6 Dec 2026): short title + official website + notification number, built by wp.py (`job_slug`); never change the URL of an already published page.
+- Slug: short, keyword-first, no dates beyond the year. Job, admit card, result, answer key, syllabus and exam-date pages (new ones, from 6 Dec 2026): short title + official website + notification number, built by wp.py (`job_slug`); never change the URL of an already published page. Every job/admit card/result/answer key/syllabus/exam-date title ends with the official website domain in brackets, added by wp.py (`title_with_site`).
 
 ## Page structure (one H1 only — the theme prints the title)
 1. Summary lines (post date, organization, advt no, job type, mode)

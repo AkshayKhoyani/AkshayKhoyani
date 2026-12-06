@@ -267,6 +267,24 @@ def _slugify(t):
     return re.sub(r"[^a-z0-9]+", "-", t).strip("-")
 
 
+def official_host(s):
+    """Domain of the recruiting body's official website, e.g. sssc.uk.gov.in"""
+    import re
+    from urllib.parse import urlparse
+    links = s.get("links", [])
+    site = next((v for k, v in links if "official website" in k.lower()), "") or s.get("job", {}).get("apply_url", "") \
+        or next((v for k, v in links if "employmentjunction" not in v), "")
+    host = urlparse(site if "://" in site else "https://" + site).netloc.lower()
+    return re.sub(r"^www\.", "", host.split(":")[0])
+
+
+def title_with_site(title, host):
+    """Owner decision 6 Dec 2026: every post title ends with the official website, e.g. '… Posts (sssc.uk.gov.in)'."""
+    if not host or host.lower() in title.lower():
+        return title
+    return f"{title} ({host})"
+
+
 def job_slug(s):
     """New page URL for jobs, admit cards, results, answer keys, syllabus and exam dates (owner decision 6 Dec 2026):
     short title + official website + notification number,
@@ -274,11 +292,7 @@ def job_slug(s):
     import re
     from urllib.parse import urlparse
     base = _slugify(s.get("short") or s["title"].split("–")[0])
-    links = dict(s.get("links", []))
-    site = next((v for k, v in s.get("links", []) if "official website" in k.lower()), "") or s.get("job", {}).get("apply_url", "") \
-        or next(iter(links.values()), "")
-    host = urlparse(site if "://" in site else "https://" + site).netloc.lower()
-    host = re.sub(r"^www\.", "", host.split(":")[0])
+    host = official_host(s)
     advt = ""
     for k, v in s.get("table", []) + s.get("summary", []):
         if re.search(r"^\s*(advt|advertisement)\b|(advt|advertisement|notification|notice|cen|rectt?)\.?\s*(no\b|no\.|number)", k, re.I) and re.search(r"\d", str(v)):
@@ -331,6 +345,8 @@ def main():
     open(os.path.join(out_dir, s["slug"] + ".html"), "w").write(content)
     # content type: ej_job (default, emits JobPosting schema), ej_result, ej_admit_card, ej_answer_key, ej_syllabus, posts
     ptype = s.get("type", "ej_job")
+    if ptype in ("ej_job", "ej_admit_card", "ej_result", "ej_answer_key", "ej_syllabus", "ej_schedule"):
+        s["title"] = title_with_site(s["title"], official_host(s))
     post = {"title": s["title"], "slug": s["slug"], "content": content, "status": a.status,
             "featured_media": media_id, "excerpt": s.get("schema_description", s["seo"]["description"]),
             # the site's own SEO plugin (employmentjunction-seo-suite)
