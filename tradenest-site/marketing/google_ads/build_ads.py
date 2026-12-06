@@ -66,8 +66,8 @@ G = [
 ]
 
 COMMON_H = ["Tradenest Naturals", "MOQ Just 5 Kg", "Free Samples on Request", "Private Label Available",
-            "FSSAI & IEC Registered", "Export Docs Support", "Quote in 1 Business Day", "Ships Worldwide from India",
-            "Spec Sheet with Every Quote", "WhatsApp Our Export Desk"]
+            "FSSAI & IEC Registered", "Quote in 1 Business Day", "Ships Worldwide from India",
+            "Spec Sheet with Every Quote", "Export Docs Support", "WhatsApp Our Export Desk"]
 COMMON_H8 = [h for h in COMMON_H if h not in ("Export Docs Support", "WhatsApp Our Export Desk")]
 DESC = ["Bulk powders from India. MOQ 5 Kg, free samples and spec sheet with every quote.",
         "FSSAI and IEC registered exporter. Private label packing and worldwide shipping.",
@@ -139,20 +139,37 @@ def chk(h, d):
 SMALL = {"di", "e", "in", "per", "and", "for", "of", "from", "und", "für", "all'ingrosso"}
 def tc(k):
     return " ".join(w if w in SMALL else (w.upper() if w in ("uk", "usa", "eu") else w[:1].upper() + w[1:]) for w in k.split())
+import re as _re
+def _ws(h):
+    return frozenset(w for w in _re.findall(r"[a-z\u00e0-\u00ff0-9]+", h.lower()) if w not in ("and", "e", "und", "from", "the", "&"))
+def _similar(x, y):
+    a, b = _ws(x), _ws(y)
+    return a == b or a <= b or b <= a or (len(a & b) >= 2 and len(a ^ b) <= 1)
+NOT_US = _re.compile(r"import|price|\bkg\b")
 def kw_heads(kws, have, n):
-    out, seen = [], {h.lower() for h in have}
+    """Keyword headlines (Google 'include popular keywords'), skipping any that are near-duplicates of existing ones."""
+    out = []
     for k in sorted(kws, key=len):
+        if NOT_US.search(k): continue  # buyer-side words would make us sound like the importer
         h = tc(k)
-        if len(h) <= 30 and h.lower() not in seen and not any(h.lower() in x or x in h.lower() for x in seen):
-            out.append(h); seen.add(h.lower())
+        if len(h) <= 30 and not any(_similar(h, x) for x in have + out):
+            out.append(h)
         if len(out) == n: break
     return out
-def strong(hp, kws, common, descs, d_spec):
-    heads = list(dict.fromkeys(hp + kw_heads(kws, hp, 15 - len(hp) - len(common)) + common))
-    for h in kw_heads(kws, heads, 15):  # top up to 15 if the pools overlap
+D1 = {"en": "{k} from India. MOQ 5 Kg, free samples and a spec sheet with every quote.",
+      "it": "{k} dall'India. Ordine minimo 5 Kg, campioni e scheda tecnica.",
+      "de": "{k} aus Indien. Ab 5 Kg, Muster und Spezifikation auf Anfrage."}
+def strong(hp, kws, common, descs, d_spec, lang="en", nkw=6):
+    """15 distinct headlines: product pool + up to nkw keyword headlines + common pool; 4 descriptions, 2 keyword-specific."""
+    heads = []
+    for h in hp + kw_heads(kws, hp, nkw) + common:
+        if not any(_similar(h, x) for x in heads): heads.append(h)
+    for h in kw_heads(kws, heads, 15):
         if len(heads) >= 15: break
         heads.append(h)
-    return heads[:15], descs[:3] + [d_spec]
+    heads = heads[:15]
+    d1 = next((D1[lang].format(k=tc(k)) for k in sorted(kws, key=len) if not NOT_US.search(k) and len(D1[lang].format(k=tc(k))) <= 90), descs[0])
+    return heads, [d1] + descs[1:3] + [d_spec]
 
 def rsa(camp, ag, heads, descs, url, p1, p2):
     heads = list(dict.fromkeys(heads))[:15]; chk(heads, descs)
@@ -189,7 +206,7 @@ for key, name, budget, locs, langs, cpc, generic in CAMPS:
         for k in kws:
             for mt in ("Phrase", "Exact"):
                 add("Keywords", {"Campaign": name, "Ad Group": ag, "Keyword": k, "Criterion Type": mt, "Status": "Enabled"})
-        H15, D4 = strong(hp, kws, COMMON_H8, DESC, f"{hp[0]} for food manufacturers and importers. Ask for specs and price.")
+        H15, D4 = strong(hp, kws, COMMON_H, DESC, f"{hp[0]} for food manufacturers and importers. Ask for specs and price.")
         add("Ads", rsa(name, ag, H15, D4, url + tag, "bulk", p2, ))
     for n in NEG:
         add("Negatives", {"Campaign": name, "Keyword": n, "Criterion Type": "Campaign negative phrase"})
@@ -211,7 +228,7 @@ for name, budget, locs, lang, cpc, url, p1, groups, heads, descs in NATIVE:
                 add("Keywords", {"Campaign": name, "Ad Group": ag, "Keyword": k, "Criterion Type": mt, "Status": "Enabled"})
         spec = {"it": f"{ag} all'ingrosso dall'India per industrie alimentari e importatori.",
                 "de": f"{ag} im Großhandel aus Indien für Lebensmittelhersteller und Importeure."}[lang]
-        H15, D4 = strong([], kws, heads, descs, spec)
+        H15, D4 = strong([], kws, heads, descs, spec, lang, nkw=5)
         add("Ads", rsa(name, ag, H15, D4, url + tag, p1.lower().replace(" ", "-"), ag.lower().replace(" ", "-")))
     for n in NEG + NEG_NATIVE[lang]:
         add("Negatives", {"Campaign": name, "Keyword": n, "Criterion Type": "Campaign negative phrase"})
