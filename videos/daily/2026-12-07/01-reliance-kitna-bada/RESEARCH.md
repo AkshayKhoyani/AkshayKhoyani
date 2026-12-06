@@ -19,3 +19,11 @@ Official: RIL Q2 FY27 media release 30 Oct 2026 (ril.com), 2Q FY27 analyst deck,
 | New Energy | solar/battery giga factories Jamnagar; kamaai FY28 se (company target) | AR, deck |
 | Anil Ambani alag | 2005 bantwara: Reliance Power/Infra (ADA group) – koi ownership link nahi | Al Jazeera, Britannica |
 Use with care: Jio listing premium 21–27% (open vs close), post-IPO stakes indicative, India #2 abhi pakka nahi (JPL/HDFC Bank/Airtel paas paas).
+
+## Market cap vs desh ki GDP (user sawaal, 6 Dec)
+RIL mcap ₹18.16 lakh cr ÷ USD/INR 92.96 (Yahoo INR=X, 4 Dec) ≈ **$195 bn**.
+IMF World Economic Outlook datamapper API, NGDPD (current US$), 2026 anumaan:
+Morocco $195.6 bn (lagbhag barabar) · Qatar $203.0 bn · Ukraine $229.4 bn · Uzbekistan $178.2 bn · Slovakia $167.1 bn · Kuwait $146.9 bn · Kenya $151.2 bn
+Padosi: Sri Lanka $110.7 bn (RIL ~1.8x) · Nepal $45.6 bn (~4.3x) · Pakistan $450.1 bn · Bangladesh $506.4 bn · India $4,060 bn (RIL ≈ 4.8%).
+191 deshon mein Morocco #59 → RIL mcap ~130 deshon ki GDP se zyada.
+Note: mcap = company ki kul share value; GDP = desh ka ek saal ka utpadan. Comparison sirf size ka andaza, "barabar cheez" nahi (reel mein ye line chahiye).
