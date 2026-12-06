@@ -68,6 +68,7 @@ G = [
 COMMON_H = ["Tradenest Naturals", "MOQ Just 5 Kg", "Free Samples on Request", "Private Label Available",
             "FSSAI & IEC Registered", "Export Docs Support", "Quote in 1 Business Day", "Ships Worldwide from India",
             "Spec Sheet with Every Quote", "WhatsApp Our Export Desk"]
+COMMON_H8 = [h for h in COMMON_H if h not in ("Export Docs Support", "WhatsApp Our Export Desk")]
 DESC = ["Bulk powders from India. MOQ 5 Kg, free samples and spec sheet with every quote.",
         "FSSAI and IEC registered exporter. Private label packing and worldwide shipping.",
         "Choose mesh, grade and packing. Sea, air and courier shipping. Ask for FOB or CIF price.",
@@ -135,6 +136,24 @@ def chk(h, d):
     for x in d:
         assert len(x) <= 90, ("description too long", x, len(x))
 
+SMALL = {"di", "e", "in", "per", "and", "for", "of", "from", "und", "für", "all'ingrosso"}
+def tc(k):
+    return " ".join(w if w in SMALL else (w.upper() if w in ("uk", "usa", "eu") else w[:1].upper() + w[1:]) for w in k.split())
+def kw_heads(kws, have, n):
+    out, seen = [], {h.lower() for h in have}
+    for k in sorted(kws, key=len):
+        h = tc(k)
+        if len(h) <= 30 and h.lower() not in seen and not any(h.lower() in x or x in h.lower() for x in seen):
+            out.append(h); seen.add(h.lower())
+        if len(out) == n: break
+    return out
+def strong(hp, kws, common, descs, d_spec):
+    heads = list(dict.fromkeys(hp + kw_heads(kws, hp, 15 - len(hp) - len(common)) + common))
+    for h in kw_heads(kws, heads, 15):  # top up to 15 if the pools overlap
+        if len(heads) >= 15: break
+        heads.append(h)
+    return heads[:15], descs[:3] + [d_spec]
+
 def rsa(camp, ag, heads, descs, url, p1, p2):
     heads = list(dict.fromkeys(heads))[:15]; chk(heads, descs)
     r = {"Campaign": camp, "Ad Group": ag, "Ad type": "Responsive search ad", "Final URL": url, "Path 1": p1[:15], "Path 2": p2[:15], "Status": "Enabled"}
@@ -170,7 +189,8 @@ for key, name, budget, locs, langs, cpc, generic in CAMPS:
         for k in kws:
             for mt in ("Phrase", "Exact"):
                 add("Keywords", {"Campaign": name, "Ad Group": ag, "Keyword": k, "Criterion Type": mt, "Status": "Enabled"})
-        add("Ads", rsa(name, ag, hp + COMMON_H, DESC, url + tag, "bulk", p2, ))
+        H15, D4 = strong(hp, kws, COMMON_H8, DESC, f"{hp[0]} for food manufacturers and importers. Ask for specs and price.")
+        add("Ads", rsa(name, ag, H15, D4, url + tag, "bulk", p2, ))
     for n in NEG:
         add("Negatives", {"Campaign": name, "Keyword": n, "Criterion Type": "Campaign negative phrase"})
     for t, u, d1, d2 in SITELINKS:
@@ -189,7 +209,10 @@ for name, budget, locs, lang, cpc, url, p1, groups, heads, descs in NATIVE:
         for k in kws:
             for mt in ("Phrase", "Exact"):
                 add("Keywords", {"Campaign": name, "Ad Group": ag, "Keyword": k, "Criterion Type": mt, "Status": "Enabled"})
-        add("Ads", rsa(name, ag, heads, descs, url + tag, p1.lower().replace(" ", "-"), ag.lower().replace(" ", "-")))
+        spec = {"it": f"{ag} all'ingrosso dall'India per industrie alimentari e importatori.",
+                "de": f"{ag} im Großhandel aus Indien für Lebensmittelhersteller und Importeure."}[lang]
+        H15, D4 = strong([], kws, heads, descs, spec)
+        add("Ads", rsa(name, ag, H15, D4, url + tag, p1.lower().replace(" ", "-"), ag.lower().replace(" ", "-")))
     for n in NEG + NEG_NATIVE[lang]:
         add("Negatives", {"Campaign": name, "Keyword": n, "Criterion Type": "Campaign negative phrase"})
     for c in CALLOUTS:

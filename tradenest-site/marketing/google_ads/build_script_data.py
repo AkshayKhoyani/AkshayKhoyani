@@ -17,7 +17,8 @@ lists = {}
 for r in rd("5_negative_keyword_lists.csv"):
     lists.setdefault(r["Negative keyword list name"], []).append(r["Negative keyword"])
 attach = [[r["Negative keyword"], r["Campaign"]] for r in rd("6_attach_negative_lists.csv")]
-sl = [{"c": r["Campaign"], "t": r["Sitelink text"], "url": r["Final URL"], "d1": r["Description"], "d2": r["Description 2"]} for r in rd("7_sitelinks.csv")]
+# Sitelinks are added once at ACCOUNT level in the Google Ads UI (CHROME_PROMPT_fix_week1), so the script adds none.
+sl = [] and [{"c": r["Campaign"], "t": r["Sitelink text"], "url": r["Final URL"], "d1": r["Description"], "d2": r["Description 2"]} for r in rd("7_sitelinks.csv")]
 co = [{"c": r["Campaign"], "t": r["Callout text"]} for r in rd("8_callouts.csv")]
 json.dump({"ads": ads, "lists": lists, "attach": attach, "sitelinks": sl, "callouts": co}, open(os.path.join(D, "script_data.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=0)
 print(len(ads), "ads", {k: len(v) for k, v in lists.items()}, len(attach), "attach", len(sl), "sitelinks", len(co), "callouts")
