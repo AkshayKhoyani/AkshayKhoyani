@@ -3,7 +3,6 @@
 // (refinery, Jio tower + phone, store, oil rig, TV, solar + battery, brass scale, money bag). Fonts: Bricolage Grotesque,
 // Bebas Neue (numbers), DM Serif Display italic (kickers), Poppins (body). No real logos. Facts: RESEARCH.md / SOURCES.md.
 import { mascot } from '/engine/mascot.js';
-import { engagement } from '/engine/engage.js';
 const W = 1080, H = 1920;
 const tl = await (await fetch('./timeline.json')).json();
 const out = document.createElement('canvas'); out.width = W; out.height = H; out.id = 'out'; document.body.appendChild(out);
@@ -58,7 +57,7 @@ function paper(t, accent = GOLD) {
   x.save(); x.translate(540, 760); x.rotate(t * 0.05); x.globalAlpha = 0.09; x.fillStyle = accent;
   for (let k = 0; k < 18; k++) { x.rotate(Math.PI / 9); x.beginPath(); x.moveTo(0, 0); x.lineTo(1400, -110); x.lineTo(1400, 110); x.closePath(); x.fill(); } x.restore();
   dots.forEach(([a, b]) => { const d = Math.min(Math.hypot(a, b), Math.hypot(W - a, H - b)); const r = cl(1 - d / 650) * 9; if (r > 0.4) { x.fillStyle = 'rgba(22,19,15,0.10)'; x.beginPath(); x.arc(a, b, r, 0, 7); x.fill(); } });
-  x.strokeStyle = INK; x.lineWidth = 5; rr(22, 170, W - 44, 1370, 30); x.stroke();
+  x.strokeStyle = INK; x.lineWidth = 5; rr(22, 170, W - 44, 1320, 30); x.stroke();
 }
 function kicker(txt, t, t0, col = RED) { TX(txt, 540, 222, { font: SE(46), c: col, alpha: pr(t, t0, t0 + 0.3) }); }
 function headline(txt, t, t0, col = INK, size = 104) { TX(txt, 540, 310, { font: BR(size), c: col, sc: eb(pr(t, t0, t0 + 0.35)), maxW: 960 }); }
@@ -182,7 +181,7 @@ SEG[0] = t => {
   sticker(rx, 1190, 330, 150, '#ffe1dc', { rot: 0.04 }); TX('MOROCCO GDP', rx, 1150, { font: BR(40) }); TX('$196 bn', rx, 1200, { font: BB(64), c: RED }); TX('IMF 2026', rx, 1240, { font: PO(700, 24), c: '#5b5348' });
   const sp = eb(pr(t, H0.sl - 0.1, H0.sl + 0.3)); if (sp > 0) { sticker(470, 1380, 640, 110, '#dbeafe', { sc: sp, rot: -0.02 }); x.save(); x.translate(470, 1380); x.scale(sp, sp); TX('🇱🇰 SRI LANKA: $111 bn', 0, 2, { font: BR(48), maxW: 580 }); x.restore(); }
   stamp('1.8X', 880, 1380, t, H0.dg, RED, 84, 0.12);
-  TX('*Market cap ≠ GDP · sirf size ka andaza', 540, 1505, { font: PO(600, 26), c: '#6b6357' });
+  TX('*Market cap ≠ GDP · sirf size ka andaza', 540, 1462, { font: PO(600, 26), c: '#6b6357' });
 };
 const S1 = { n1: wt(1, 'number'), beti: wt(1, 'iski'), jio: wt(1, 'jio'), n2: tl.lines[1].words.slice(-2)[0].s };
 PUNCH.push([S1.n1, 0.05], [S1.n2, 0.07]);
@@ -277,7 +276,7 @@ function captions(t) {
   const c = chunks.find(c => t >= c.s && t < c.e); if (!c) return;
   const pop = 1 + 0.08 * (1 - eo(pr(t, c.s, c.s + 0.15)));
   x.font = PO(800, 44); const sp = x.measureText(' ').width, ws = c.map(w => x.measureText(w.w).width), tw = ws.reduce((a, b) => a + b, 0) + sp * (c.length - 1);
-  const pw = tw + 56, Y = 1612; x.save(); x.translate(540, Y); x.scale(pop, pop); x.translate(-540, -Y);
+  const pw = tw + 56, Y = 1566; x.save(); x.translate(540, Y); x.scale(pop, pop); x.translate(-540, -Y);
   const X = 540 - pw / 2; x.globalAlpha = Math.min(pr(t, c.s, c.s + 0.08), 1 - pr(t, c.e - 0.08, c.e));
   x.fillStyle = INK; rr(X + 6, Y - 40, pw, 84, 22); x.fill(); rr(X, Y - 46, pw, 84, 22); x.fillStyle = '#fffaf0'; x.fill(); x.lineWidth = 5; x.strokeStyle = INK; x.stroke();
   let cx = X + 28; x.textBaseline = 'middle'; x.textAlign = 'left'; const last = c.findLastIndex(q => t >= q.s);
@@ -288,13 +287,68 @@ function chrome(t) {
   TX('@financejunction.in', 156, 102, { font: PO(800, 28), a: 'left' });
   TX('not advice', 1030, 102, { font: '500 24px "JetBrains Mono", monospace', a: 'right', c: '#6b6357' });
   x.fillStyle = 'rgba(22,19,15,0.12)'; x.fillRect(0, 0, W, 10); x.fillStyle = RED; x.fillRect(0, 0, W * cl(t / total), 10);
-  TX('Data: RIL Q2 FY27 results · Annual Report 2025-26 · IMF · Yahoo (4 Dec 2026)', 540, 1700, { font: PO(600, 21), c: '#6b6357', maxW: 960 });
+  TX('Data: RIL Q2 FY27 results · Annual Report 2025-26 · IMF · Yahoo (4 Dec 2026)', 540, 1508, { font: PO(600, 21), c: '#6b6357', maxW: 960 });
 }
 function endCard(t) {
   const p = pr(t, total - 1.5, total - 1.2); if (p <= 0) return;
   x.globalAlpha = p; paper(t); const s = eb(pr(t, total - 1.5, total - 1.0)); x.save(); x.translate(540, 780); x.scale(s, s); x.globalCompositeOperation = 'multiply'; x.drawImage(logo, -260, -260, 520, 520); x.restore();
   TX('Follow @financejunction.in 🔔', 540, 1130, { font: BR(60), maxW: 960 }); TX('Not investment advice', 540, 1210, { font: PO(700, 30), c: '#6b6357' }); x.globalAlpha = 1;
 }
+
+// ---------- ONE fixed action bar (user 7 Dec: sirf ek jagah, mast animation) ----------
+// ❤️ LIKE · ➕ FOLLOW · 🔁 REPOST · 🔖 SAVE. A cartoon hand taps one button every ~2.2 s:
+// like = heart burst + count up, follow = morphs to "✓ FOLLOWING", repost = arrows spin + ripple, save = bookmark fills gold + sparkles.
+// During the last question (CTA) the bar grows and fires all four as a fast combo.
+const BTN = [{ k: 'like', l: 'LIKE', c: '#ef4444' }, { k: 'follow', l: 'FOLLOW', c: BLUE }, { k: 'repost', l: 'REPOST', c: GREEN }, { k: 'save', l: 'SAVE', c: GOLD }];
+const burst = Array.from({ length: 10 }, (_, i) => ({ a: -Math.PI / 2 + (i - 4.5) * 0.28, v: 120 + (i % 3) * 50, s: 0.6 + (i % 4) * 0.15 }));
+function heartPath(X, Y, r) { x.beginPath(); x.moveTo(X, Y + r * 0.9); x.bezierCurveTo(X - r * 1.6, Y - r * 0.1, X - r * 0.9, Y - r * 1.3, X, Y - r * 0.45); x.bezierCurveTo(X + r * 0.9, Y - r * 1.3, X + r * 1.6, Y - r * 0.1, X, Y + r * 0.9); x.closePath(); }
+function iconDraw(k, X, Y, r, on, p, t) {
+  x.save(); x.lineJoin = 'round'; x.lineCap = 'round';
+  if (k === 'like') { const pu = on ? 1 + 0.35 * Math.sin(Math.min(p * 3, 1) * Math.PI) : 1; heartPath(X, Y + 2, r * 0.62 * pu); x.fillStyle = on ? '#ef4444' : '#fff'; x.fill(); x.lineWidth = 5; x.strokeStyle = INK; x.stroke(); }
+  if (k === 'follow') { if (on && p > 0.25) { x.strokeStyle = '#fff'; x.lineWidth = 9; x.beginPath(); x.moveTo(X - r * 0.45, Y); x.lineTo(X - r * 0.1, Y + r * 0.35); x.lineTo(X + r * 0.5, Y - r * 0.35); x.stroke(); }
+    else { x.fillStyle = '#fff'; x.strokeStyle = INK; x.lineWidth = 5; x.beginPath(); x.arc(X - r * 0.15, Y - r * 0.28, r * 0.26, 0, 7); x.fill(); x.stroke(); x.beginPath(); x.arc(X - r * 0.15, Y + r * 0.55, r * 0.5, Math.PI, 0); x.closePath(); x.fill(); x.stroke();
+      x.strokeStyle = INK; x.lineWidth = 7; x.beginPath(); x.moveTo(X + r * 0.45, Y - r * 0.2); x.lineTo(X + r * 0.45, Y + r * 0.3); x.moveTo(X + r * 0.2, Y + r * 0.05); x.lineTo(X + r * 0.7, Y + r * 0.05); x.stroke(); } }
+  if (k === 'repost') { x.translate(X, Y); x.rotate(on ? eo(Math.min(p * 1.6, 1)) * Math.PI * 2 : 0); x.strokeStyle = on ? '#fff' : INK; x.lineWidth = 7;
+    x.beginPath(); x.arc(0, 0, r * 0.45, -2.6, 0.2); x.stroke(); x.beginPath(); x.arc(0, 0, r * 0.45, 0.55, 3.35); x.stroke();
+    x.fillStyle = on ? '#fff' : INK; [[0.2, 1], [3.35, 1]].forEach(([a]) => { const ax = Math.cos(a) * r * 0.45, ay = Math.sin(a) * r * 0.45; x.beginPath(); x.moveTo(ax - 9, ay - 4); x.lineTo(ax + 9, ay - 4); x.lineTo(ax, ay + 10); x.closePath(); x.save(); x.translate(ax, ay); x.rotate(a); x.translate(-ax, -ay); x.fill(); x.restore(); }); }
+  if (k === 'save') { const fillH = on ? eo(Math.min(p * 2, 1)) : 0; const bw = r * 0.62, bh = r * 0.9;
+    const path = () => { x.beginPath(); x.moveTo(X - bw / 2, Y - bh / 2); x.lineTo(X + bw / 2, Y - bh / 2); x.lineTo(X + bw / 2, Y + bh / 2); x.lineTo(X, Y + bh / 4); x.lineTo(X - bw / 2, Y + bh / 2); x.closePath(); };
+    path(); x.fillStyle = '#fff'; x.fill(); x.save(); path(); x.clip(); x.fillStyle = GOLD; x.fillRect(X - bw, Y + bh / 2 - bh * fillH, bw * 2, bh * fillH); x.restore(); path(); x.lineWidth = 5; x.strokeStyle = INK; x.stroke(); }
+  x.restore();
+}
+function actionBar(t) {
+  const t0 = 2.6; if (t < t0 || t > total - 1.5) return;
+  const cta = t >= LS(7), inP = eb(pr(t, t0, t0 + 0.45)), grow = cta ? 1 + 0.07 * eb(pr(t, LS(7), LS(7) + 0.5)) : 1;
+  const CY = 1690, gap = 230, n = BTN.length, X0 = 540 - gap * (n - 1) / 2;
+  // which button is "active": normal = one every 2.2s; CTA = fast combo every 0.6s
+  const per = cta ? 0.6 : 2.2, base = cta ? LS(7) : t0, idx = Math.floor((t - base) / per) % n, ph = ((t - base) % per) / per;
+  x.save(); x.translate(540, CY); x.scale(inP * grow, inP * grow); x.translate(-540, -CY);
+  // pill tray
+  x.fillStyle = INK; rr(60 + 8, CY - 78 + 8, 960, 156, 78); x.fill(); rr(60, CY - 78, 960, 156, 78); x.fillStyle = '#fffaf0'; x.fill(); x.lineWidth = 6; x.strokeStyle = INK; x.stroke();
+  BTN.forEach((b, i) => { const X = X0 + i * gap, on = i === idx, p = on ? ph : 0, tap = on && ph > 0.18 && ph < 0.32;
+    const sc = (tap ? 0.86 : 1) * (on ? 1 + 0.08 * Math.sin(Math.min(ph * 4, 1) * Math.PI) : 1);
+    x.save(); x.translate(X, CY - 8); x.scale(sc, sc);
+    if (on && ph > 0.25) { const rp = pr(ph, 0.25, 0.9); x.globalAlpha = 1 - rp; x.strokeStyle = b.c; x.lineWidth = 8; x.beginPath(); x.arc(0, 0, 52 + rp * 50, 0, 7); x.stroke(); x.globalAlpha = 1; }
+    const active = on && ph > 0.25; x.fillStyle = INK; x.beginPath(); x.arc(5, 5, 50, 0, 7); x.fill();
+    x.beginPath(); x.arc(0, 0, 50, 0, 7); x.fillStyle = active && b.k !== 'like' && b.k !== 'save' ? b.c : '#fff'; x.fill(); x.lineWidth = 5; x.strokeStyle = INK; x.stroke();
+    iconDraw(b.k, 0, 0, 52, active, pr(ph, 0.25, 1), t); x.restore();
+    const lab = b.k === 'follow' && active ? '✓ FOLLOWING' : b.l; TX(lab, X, CY + 58, { font: PO(800, b.k === 'follow' && active ? 20 : 24), c: on ? shade(b.c, -0.2) : INK });
+    // per-button tap effects
+    if (on && ph > 0.25) { const e = pr(ph, 0.25, 1);
+      if (b.k === 'like') burst.forEach(q => { const d = eo(e) * q.v; x.globalAlpha = 1 - e; heartPath(X + Math.cos(q.a) * d, CY - 8 + Math.sin(q.a) * d, 14 * q.s); x.fillStyle = '#ef4444'; x.fill(); x.globalAlpha = 1; });
+      if (b.k === 'save') for (let k = 0; k < 6; k++) { const a = k * Math.PI / 3 + t, d = 50 + e * 45; x.globalAlpha = 1 - e; TX('✦', X + Math.cos(a) * d, CY - 8 + Math.sin(a) * d, { font: PO(800, 26), c: GOLD }); x.globalAlpha = 1; }
+      if (b.k === 'like' || b.k === 'save') TX(b.k === 'like' ? '+1 ❤️' : 'SAVED!', X, CY - 100 - e * 40, { font: BR(34), c: b.c, alpha: 1 - e, out: 6, oc: '#fffaf0' }); }
+  });
+  // cartoon tapping hand (drawn, not emoji) moves to the active button
+  const prevX = X0 + ((idx + n - 1) % n) * gap, curX = X0 + idx * gap, hx = prevX + (curX - prevX) * eo(pr(ph, 0, 0.18)), press = ph > 0.18 && ph < 0.32 ? 1 : 0;
+  x.save(); x.translate(hx + 46, CY + 52 - press * 18); x.rotate(-0.45); x.scale(0.85, 0.85);
+  x.fillStyle = '#f2c9a0'; x.strokeStyle = INK; x.lineWidth = 5; rr(-13, -62, 26, 70, 13); x.fill(); x.stroke(); rr(-30, 0, 66, 62, 22); x.fill(); x.stroke();
+  x.fillStyle = '#fff'; rr(-34, 54, 74, 26, 8); x.fill(); x.stroke(); x.restore();
+  x.restore();
+  // headline sticker above tray during CTA combo
+  if (cta) TX('Like · Follow · Repost · Save karo! 🙏', 540, 1420, { font: BR(40), c: RED, sc: eb(pr(t, LS(7) + 0.2, LS(7) + 0.6)), out: 8, oc: '#fffaf0', maxW: 940 });
+}
+
 // Junction Bhai (hidden on chart / illustration scenes so nothing is covered)
 const segStart = i => i === 0 ? 0 : LS(i) - 0.12;
 const seg = t => { let i = 0; for (let k = 0; k < tl.lines.length; k++) if (t >= segStart(k)) i = k; return i; };
@@ -315,7 +369,7 @@ window.renderFrame = t => {
   } else withCam(t, i, SEG[i]);
   fj.overlays.forEach(f => f(t));
   captions(t); chrome(t);
-  engagement(x, t, { total, ctaStart: LS(7) });
+  actionBar(t);
   endCard(t);
 };
 window.DUR = total; renderFrame(0); window.READY = true;
