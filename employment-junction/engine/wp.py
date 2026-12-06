@@ -311,6 +311,8 @@ def job_slug(s):
     if advt:
         a = _slugify(advt)
         a = re.sub(r"^(advt|advertisement|notification|notice)-(no-)?", "", a)
+        if len(a) > 30:  # keep long advt numbers readable: cut at a hyphen
+            a = a[:30].rsplit("-", 1)[0]
         if a and a not in base:
             parts.append("advt-" + a)
     return "-".join(p for p in parts if p)[:120].strip("-")
@@ -357,7 +359,12 @@ def main():
     # JobPosting fields read by the site's employmentjunction-seo-suite plugin
     for k, v in s.get("job", {}).items():
         post["meta"]["ej_" + k] = v
+    if a.update:
+        post.pop("slug", None)  # an existing page keeps its live URL (URLs were renamed on 6 Dec 2026; specs may be older)
     p = req("POST", f"/wp/v2/{ptype}/{a.update}" if a.update else f"/wp/v2/{ptype}", post)
+    if p.get("slug") and p["slug"] != s.get("slug"):
+        s["slug"] = p["slug"]
+        json.dump(s, open(a.spec, "w"), indent=1, ensure_ascii=False)
     req("POST", "/rankmath/v1/updateMeta", {"objectType": "post", "objectID": p["id"], "meta": {
         "rank_math_title": s["seo"]["title"], "rank_math_description": s["seo"]["description"],
         "rank_math_focus_keyword": s["seo"]["keyword"]}})
