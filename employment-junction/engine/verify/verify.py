@@ -180,7 +180,7 @@ class R:
                 "errors": self.errors, "warnings": self.warns, "passed": self.ok, "auto_fixed": self.fixed}
 
 
-PLACEHOLDER = re.compile(r"\b(undefined|NaN|null|lorem ipsum|TODO|FIXME|XXX+|xx/xx|dd/mm/yyyy)\b|\{\{|\}\}|\[\s*(date|link|url|number)\s*\]", re.I)
+PLACEHOLDER = re.compile(r"\b(undefined|NaN|null|lorem ipsum|TODO|FIXME|(?<![/\w])XXX+(?![\w(/])|xx/xx|dd/mm/yyyy)\b|\{\{|\}\}|\[\s*(date|link|url|number)\s*\]", re.I)
 
 
 def check_post(p, ptype, opt):
@@ -248,7 +248,8 @@ def check_post(p, ptype, opt):
         dead = [h for h in external if (res[h][0] in (404, 410) and root_ok(h)) or (res[h][0] == 0 and re.search(r"Name or service|getaddrinfo|resolve", res[h][3]))]
         blocked = [h for h in external if h not in dead and res[h][0] != 200]
         for h in dead: r.E(f"Dead official/external link: {h} ('{seen[h]}') -> {res[h][0] or res[h][3]}")
-        for h in blocked: r.W(f"External link not reachable from checker (may be geo-block/firewall): {h} -> {res[h][0] or res[h][3]}")
+        if blocked:
+            r.W(f"{len(blocked)} official link(s) did not answer the checker (govt sites often block foreign servers – open once in a browser): " + ", ".join(sorted({re.sub(r'^https?://([^/]+).*', r'\1', h) for h in blocked})))
         if external and not dead: r.O(f"{len(external) - len(blocked)}/{len(external)} external links open")
 
     # 4. notification PDF
@@ -262,7 +263,7 @@ def check_post(p, ptype, opt):
         elif st_n == 200 and str(r.id) in ALLOW.get("html_notice", {}):
             r.O("Notice is an official web page (board publishes no PDF)")
         elif st_n == 200:
-            (r.W if mirror else r.E)("Notification link opens a web page, not the PDF itself" + (" (our mirror PDF exists)" if mirror else ""))
+            (r.W if (mirror or ptype != "ej_job") else r.E)("Notification link opens a web page, not the PDF itself" + (" (our mirror PDF exists)" if mirror else ""))
         elif st_n in (404, 410) and fetch(re.sub(r"^(https?://[^/]+).*", r"\1/", nurl), want_body=False)[0] == 200:
             r.E(f"Notification link is dead ({st_n}): {nurl}")
         else:
@@ -292,11 +293,12 @@ def check_post(p, ptype, opt):
         if not jp:
             r.E("JobPosting schema missing (Google Jobs won't show this page)")
         else:
+            not_out = re.search(r"not (yet )?(announced|released|notified)|to be (announced|notified|launched)|will be announced|announced shortly", text, re.I)
             for k in ("title", "description", "datePosted", "validThrough", "hiringOrganization", "jobLocation"):
-                if not jp.get(k): r.E(f"JobPosting.{k} missing")
+                if not jp.get(k): (r.W if k == "validThrough" and not_out else r.E)(f"JobPosting.{k} missing" + (" (dates not announced yet – add when out)" if k == "validThrough" and not_out else ""))
             if not (jp.get("hiringOrganization") or {}).get("name"): r.E("JobPosting.hiringOrganization.name missing")
         v_meta = meta.get("ej_vacancies")
-        v_title = first_int((re.search(r"(?<![\w-])(\d[\d,]*)\s*(?:\+\s*)?(?:posts?|vacanc|seats?|pad)", r.title, re.I) or [None, ""])[0] or "")
+        v_title = first_int((re.search(r"(?<![\w-])(?<!class )(?<!group )(?<!grade )(?<!level )(?<!tier )(?<!type )(?<!phase )(?<!cat )(\d[\d,]*)\s*(?:\+\s*)?(?:(?:class|group|grade|level|tier)[\s-]*[\w]+\s+)?(?:posts?|vacanc|seats?|pad)", r.title, re.I) or [None, ""])[0] or "")
         v_tab = first_int(row_value(rows, r"^total\s*(no\.? of )?(posts?|vacanc|seats?)", r"^(no\.? of |number of )?(posts?|vacanc|seats?)", num=True))
         v_ld = first_int(str((jp or {}).get("totalJobOpenings", "")))
         vals = {k: v for k, v in {"title": v_title, "table": v_tab, "meta": v_meta, "schema": v_ld}.items() if v}
@@ -339,7 +341,10 @@ def check_post(p, ptype, opt):
         for t_ in (meta.get("ej_seo_title") or "", meta.get("ej_seo_desc") or ""):
             for m_ in re.finditer(r"(?:apply by|last date|till|ends?)\s+(\d{1,2})\s+([a-z]{3})", t_, re.I):
                 if last and MONTHS.get(m_.group(2).lower()) and (int(m_.group(1)), MONTHS[m_.group(2).lower()]) != (last.day, last.month):
-                    r.E(f"SEO text says '{m_.group(0)}' but last date is {last:%d %b %Y}")
+                    multi = len(re.findall(r"\b\d{1,2}\s+(?:jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)", t_, re.I)) > 1
+                    (r.W if multi else r.E)(f"SEO text says '{m_.group(0)}' but last date is {last:%d %b %Y}" + (" (several dates – check which applies)" if multi else ""))
+                    if len(re.findall(r"\b\d{1,2}\s+(?:jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)", t_, re.I)) > 1:
+                        continue  # several dates (post-wise / stage-wise): needs analysis, no auto-fix
                     fixed_t = t_.replace(m_.group(0), re.sub(r"\d{1,2}\s+[a-z]{3}", f"{last.day} {last:%b}", m_.group(0), flags=re.I))
                     key = "ej_seo_title" if t_ == meta.get("ej_seo_title") else "ej_seo_desc"
                     r.meta_fix[key] = fixed_t
