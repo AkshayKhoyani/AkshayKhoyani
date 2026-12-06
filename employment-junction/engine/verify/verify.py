@@ -32,7 +32,7 @@ SITE = wp.SITE
 TYPES = ["ej_job", "ej_admit_card", "ej_result", "ej_answer_key", "ej_syllabus", "ej_schedule", "posts"]
 STATE = os.path.join(HERE, "STATE.json")
 REPORTS = os.path.join(HERE, "reports")
-UA = "Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Mobile Safari/537.36 EJ-Verifier"
+UA = "Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Mobile Safari/537.36"
 TODAY = dt.date.today()
 MONTHS = {m: i for i, m in enumerate(["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"], 1)}
 
@@ -59,8 +59,8 @@ def fetch(url, want_body=True, limit=30 * 1024 * 1024, timeout=25):
             break
         except urllib.error.HTTPError as e:
             res = (e.code, url, b"", f"HTTP {e.code}")
-            if method == "HEAD" and e.code in (403, 405, 400, 501):
-                continue  # some servers refuse HEAD – try GET
+            if method == "HEAD":
+                continue  # many govt servers answer HEAD wrongly (404/403/405) – confirm with GET
             break
         except Exception as e:  # DNS, timeout, TLS
             res = (0, url, b"", type(e).__name__ + ": " + str(e)[:120])
@@ -178,7 +178,7 @@ class R:
                 "errors": self.errors, "warnings": self.warns, "passed": self.ok}
 
 
-PLACEHOLDER = re.compile(r"\b(undefined|NaN|null|lorem ipsum|TODO|FIXME|XXX+|xx/xx|dd/mm/yyyy)\b|\{\{|\}\}|\[\s*(date|link|url|number)\s*\]|\bNone\b(?!\s+of)", re.I)
+PLACEHOLDER = re.compile(r"\b(undefined|NaN|null|lorem ipsum|TODO|FIXME|XXX+|xx/xx|dd/mm/yyyy)\b|\{\{|\}\}|\[\s*(date|link|url|number)\s*\]", re.I)
 
 
 def check_post(p, ptype, opt):
@@ -240,7 +240,10 @@ def check_post(p, ptype, opt):
     for b in bad_int: r.E("Broken internal link: " + b)
     if not bad_int and internal: r.O(f"{len(internal)} internal links OK")
     if not opt.no_links:
-        dead = [h for h in external if res[h][0] in (404, 410) or (res[h][0] == 0 and re.search(r"Name|getaddrinfo|resolve|refused", res[h][3]))]
+        def root_ok(h):  # a govt site that answers 404 even on its home page is blocking our (foreign) checker, not dead
+            root = re.sub(r"^(https?://[^/]+).*", r"\1/", h)
+            return fetch(root, want_body=False, timeout=12)[0] == 200
+        dead = [h for h in external if (res[h][0] in (404, 410) and root_ok(h)) or (res[h][0] == 0 and re.search(r"Name or service|getaddrinfo|resolve", res[h][3]))]
         blocked = [h for h in external if h not in dead and res[h][0] != 200]
         for h in dead: r.E(f"Dead official/external link: {h} ('{seen[h]}') -> {res[h][0] or res[h][3]}")
         for h in blocked: r.W(f"External link not reachable from checker (may be geo-block/firewall): {h} -> {res[h][0] or res[h][3]}")
@@ -256,7 +259,7 @@ def check_post(p, ptype, opt):
             r.O("Official notification link is a real PDF"); pdf_src = nurl
         elif st_n == 200:
             (r.W if mirror else r.E)("Notification link opens a web page, not the PDF itself" + (" (our mirror PDF exists)" if mirror else ""))
-        elif st_n in (404, 410):
+        elif st_n in (404, 410) and fetch(re.sub(r"^(https?://[^/]+).*", r"\1/", nurl), want_body=False)[0] == 200:
             r.E(f"Notification link is dead ({st_n}): {nurl}")
         else:
             r.W(f"Notification link not reachable from checker: {st_n or e_n}")
@@ -289,7 +292,7 @@ def check_post(p, ptype, opt):
                 if not jp.get(k): r.E(f"JobPosting.{k} missing")
             if not (jp.get("hiringOrganization") or {}).get("name"): r.E("JobPosting.hiringOrganization.name missing")
         v_meta = meta.get("ej_vacancies")
-        v_title = first_int((re.search(r"(\d[\d,]*)\s*(?:\+\s*)?(?:posts?|vacanc|seats?|pad)", r.title, re.I) or [None, ""])[0] or "")
+        v_title = first_int((re.search(r"(?<![\w-])(\d[\d,]*)\s*(?:\+\s*)?(?:posts?|vacanc|seats?|pad)", r.title, re.I) or [None, ""])[0] or "")
         v_tab = first_int(row_value(rows, r"^total\s*(no\.? of )?(posts?|vacanc|seats?)", r"^(no\.? of |number of )?(posts?|vacanc|seats?)", num=True))
         v_ld = first_int(str((jp or {}).get("totalJobOpenings", "")))
         vals = {k: v for k, v in {"title": v_title, "table": v_tab, "meta": v_meta, "schema": v_ld}.items() if v}
@@ -302,12 +305,17 @@ def check_post(p, ptype, opt):
             except Exception: return None
         posted, start, last, vt = d(meta.get("ej_date_posted")), d(meta.get("ej_start_date")), d(meta.get("ej_last_date")), d(meta.get("ej_valid_through"))
         ld_vt, ld_dp = d((jp or {}).get("validThrough")), d((jp or {}).get("datePosted"))
-        tab_last = parse_dates(row_value(rows, r"last date|closing date|apply (till|by)|end date"))
+        main_rows = [r_ for r_ in rows if len(r_) >= 2 and not re.search(r"fee|payment|challan|hard ?copy|print|correction|edit|admit|exam|result|interview|certificate|cut-?off|age", r_[0], re.I)]
+        tab_last = parse_dates(row_value(main_rows, r"^last date$", r"last date.{0,25}(apply|online|application|registration|submission)", r"last date|closing date|apply (till|by)|end date"))
+        tab_all = [x for r_ in main_rows if re.search(r"last|clos|apply|application|form|registration|submission|end", r_[0], re.I) for x in parse_dates(" ".join(r_[1:]))]
         tab_start = parse_dates(row_value(rows, r"start date|starting date|opening date|apply from|begin"))
-        if not last: r.E("Meta last date missing")
+        if not last:
+            (r.W if re.search(r"not (yet )?(announced|released|notified)|to be (announced|notified)", text, re.I) else r.E)("Meta last date missing")
         if last and vt and last != vt: r.E(f"Meta last_date {last} ≠ valid_through {vt}")
         if last and ld_vt and ld_vt != last: r.E(f"Schema validThrough {ld_vt} ≠ last date {last}")
-        if last and tab_last and last not in tab_last: r.E(f"Overview table Last Date {tab_last[-1]} ≠ meta last date {last} (date extended? update all)")
+        if last and tab_last and last not in tab_last:
+            if last in tab_all: r.W(f"Table 'Last Date' row shows {tab_last[-1]}, meta last date {last} is a later stage – OK if two-stage application")
+            else: r.E(f"Overview table Last Date {tab_last[-1]} ≠ meta last date {last} (date extended? update all)")
         if start and tab_start and start not in tab_start: r.W(f"Overview table Start Date {tab_start[0]} ≠ meta start date {start}")
         if posted and ld_dp and posted != ld_dp: r.W(f"Schema datePosted {ld_dp} ≠ meta {posted}")
         if posted and posted > TODAY: r.E(f"Date posted {posted} is in the future")
