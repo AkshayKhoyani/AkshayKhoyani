@@ -14,6 +14,8 @@ User ka order (27 Nov 2026). Repo `AkshayKhoyani/AkshayKhoyani`, branch `claude/
 > **Slot W trigger ka prompt** "Sun 8:30" likhta hai, par ab wo Friday 7:30 PM par chalta hai; is file ka format sahi hai.
 > **Slot A trigger ka prompt purana hai** (5:30 PM, "30-45 sec, aaj ka close"). Wo ab is file ke 29 Nov wale combo format se override hota hai: PART 1 + PART 2 (brokerage) + PART 3 (kal ka plan), 75–100 sec. Agar prompt aur ye file alag kahein, to ye file sahi hai.
 
+> **OVERRIDE 7 Dec 2026 (Mon), user ka order 6 Dec:** is din A combo (market news) reel NAHI banegi. Uski jagah explainer reel: **"Reliance kitna bada hai?"** (Mukesh Ambani ki Reliance Industries: kaun kaun si companies, kya kaam, profit kahan se, kitni badi). Folder `videos/daily/2026-12-07/01-reliance-kitna-bada/`. Post ~7 PM. Agle din (8 Dec) se normal A combo wapas.
+
 ### 3D duniya (user 30 Nov 2026)
 Mon–Thu A combo reel ab **Trading Floor** duniya mein banegi: spec.json mein `"world": "floor"` (realistic layer apne aap lagta hai; `videos/styles/3d-worlds/README.md`). Baaki slots (W, I, D) abhi purane city look mein, jab tak user na bole.
 Realistic render lamba hai, isliye A trigger ab **6:01 PM** par chalta hai (user: reel 7:00–7:15 tak live). Time-table:
