@@ -305,6 +305,11 @@ def main():
         except SystemExit as err:
             print("IndexNow submit failed:", err)
     print(json.dumps({"id": p["id"], "status": p["status"], "link": p["link"], "media": media_id}))
+    if p["status"] == "publish":
+        # post-publish verifier: re-opens the live page and checks links, dates, numbers, schema, official PDF
+        rc = subprocess.run([sys.executable, os.path.join(HERE, "verify", "verify.py"), "--id", str(p["id"])]).returncode
+        if rc:
+            print("VERIFIER FOUND ERRORS – fix the spec and re-publish with --update", p["id"])
 
 
 if __name__ == "__main__":
