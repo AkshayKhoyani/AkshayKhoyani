@@ -1,10 +1,7 @@
-# Verifier report – 2026-12-06 12:15 UTC
+# Verifier report – 2026-12-06 12:30 UTC
 
 Checked **1** · ❌ errors **0** · ⚠️ warnings **1** · ✅ ok **0**
 
-## ⚠️ [CSPDCL Recruitment 2026 – Apply Online for 1501 AE, JE, DEO & Other Posts (Last Date Extended to 3 Dec)](https://employmentjunction.in/jobs/cspdcl-recruitment-2026-1501-posts/) – `ej_job` id 1977
-- ⚠️ Empty table cells for: General
-- ⚠️ 15 'see official notification' gaps – fill fee/age/vacancy if the notice is out
-- ⚠️ External link not reachable from checker (may be geo-block/firewall): https://web.cspdcl.co.in/#/FrmViewRecruitment -> URLError: <urlopen error [Errno 104] Connection reset by peer>
+## ⚠️ [DRDO NSTL Apprentice Recruitment 2026 – Apply Online for 42 Posts](https://employmentjunction.in/jobs/drdo-nstl-apprentice-recruitment-2026-42-posts/) – `ej_job` id 5776
+- ⚠️ 4 official link(s) did not answer the checker (govt sites often block foreign servers – open once in a browser): drdo.gov.in, nats.education.gov.in, www.apprenticeshipindia.gov.in
 - ⚠️ Notification link not reachable from checker: URLError: <urlopen error [Errno 104] Connection reset by peer>
-- ⚠️ Not found in official PDF (check – may be a corrigendum/later notice): total posts 1501
