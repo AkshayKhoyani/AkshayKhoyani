@@ -31,6 +31,7 @@ import wp  # noqa: E402
 SITE = wp.SITE
 TYPES = ["ej_job", "ej_admit_card", "ej_result", "ej_answer_key", "ej_syllabus", "ej_schedule", "posts"]
 STATE = os.path.join(HERE, "STATE.json")
+ALLOW = json.load(open(os.path.join(HERE, "ALLOW.json"))) if os.path.exists(os.path.join(HERE, "ALLOW.json")) else {}
 REPORTS = os.path.join(HERE, "reports")
 UA = "Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Mobile Safari/537.36"
 TODAY = dt.date.today()
@@ -150,7 +151,7 @@ def pdf_text(url):
         return _pdf_text[url]
     st, _, body, err = fetch(url)
     txt = None
-    if st == 200 and body[:5] == b"%PDF-":
+    if st == 200 and body.lstrip()[:5] == b"%PDF-":
         with tempfile.NamedTemporaryFile(suffix=".pdf") as f:
             f.write(body); f.flush()
             try:
@@ -167,6 +168,7 @@ class R:
         self.id, self.type, self.link = p["id"], ptype, p["link"]
         self.title = p["title"]["raw"]
         self.errors, self.warns, self.ok = [], [], []
+        self.meta_fix, self.rm_title, self.fixed = {}, None, []
 
     def E(self, m): self.errors.append(m)
     def W(self, m): self.warns.append(m)
@@ -175,7 +177,7 @@ class R:
     def dict(self):
         return {"id": self.id, "type": self.type, "title": self.title, "link": self.link,
                 "status": "error" if self.errors else "warn" if self.warns else "ok",
-                "errors": self.errors, "warnings": self.warns, "passed": self.ok}
+                "errors": self.errors, "warnings": self.warns, "passed": self.ok, "auto_fixed": self.fixed}
 
 
 PLACEHOLDER = re.compile(r"\b(undefined|NaN|null|lorem ipsum|TODO|FIXME|XXX+|xx/xx|dd/mm/yyyy)\b|\{\{|\}\}|\[\s*(date|link|url|number)\s*\]", re.I)
@@ -255,8 +257,10 @@ def check_post(p, ptype, opt):
     pdf_src = ""
     if nurl:
         st_n, _, b_n, e_n = fetch(nurl)
-        if st_n == 200 and b_n[:5] == b"%PDF-":
+        if st_n == 200 and b_n.lstrip()[:5] == b"%PDF-":
             r.O("Official notification link is a real PDF"); pdf_src = nurl
+        elif st_n == 200 and str(r.id) in ALLOW.get("html_notice", {}):
+            r.O("Notice is an official web page (board publishes no PDF)")
         elif st_n == 200:
             (r.W if mirror else r.E)("Notification link opens a web page, not the PDF itself" + (" (our mirror PDF exists)" if mirror else ""))
         elif st_n in (404, 410) and fetch(re.sub(r"^(https?://[^/]+).*", r"\1/", nurl), want_body=False)[0] == 200:
@@ -267,7 +271,7 @@ def check_post(p, ptype, opt):
         r.E("No official notification link")
     if mirror:
         st_m, _, b_m, _ = fetch(mirror)
-        if st_m == 200 and b_m[:5] == b"%PDF-":
+        if st_m == 200 and b_m.lstrip()[:5] == b"%PDF-":
             r.O("Mirror notification PDF OK"); pdf_src = pdf_src or mirror
         else:
             r.E(f"Mirror PDF broken: {mirror} ({st_m})")
@@ -296,7 +300,10 @@ def check_post(p, ptype, opt):
         v_tab = first_int(row_value(rows, r"^total\s*(no\.? of )?(posts?|vacanc|seats?)", r"^(no\.? of |number of )?(posts?|vacanc|seats?)", num=True))
         v_ld = first_int(str((jp or {}).get("totalJobOpenings", "")))
         vals = {k: v for k, v in {"title": v_title, "table": v_tab, "meta": v_meta, "schema": v_ld}.items() if v}
-        if len(set(vals.values())) > 1: r.E(f"Vacancy count mismatch: {vals}")
+        if len(set(vals.values())) > 1:
+            r.E(f"Vacancy count mismatch: {vals}")
+            if v_title and v_tab and v_title == v_tab and v_meta != v_title:  # title + table agree -> meta/schema are wrong
+                r.meta_fix["ej_vacancies"] = v_title
         elif vals: r.O(f"Vacancies consistent: {list(vals.values())[0]}")
         else: r.W("Total vacancies not found in title/table/meta")
 
@@ -311,7 +318,8 @@ def check_post(p, ptype, opt):
         tab_start = parse_dates(row_value(rows, r"start date|starting date|opening date|apply from|begin"))
         if not last:
             (r.W if re.search(r"not (yet )?(announced|released|notified)|to be (announced|notified)", text, re.I) else r.E)("Meta last date missing")
-        if last and vt and last != vt: r.E(f"Meta last_date {last} ≠ valid_through {vt}")
+        if last and vt and last != vt:
+            r.E(f"Meta last_date {last} ≠ valid_through {vt}"); r.meta_fix["ej_valid_through"] = str(last)
         if last and ld_vt and ld_vt != last: r.E(f"Schema validThrough {ld_vt} ≠ last date {last}")
         if last and tab_last and last not in tab_last:
             if last in tab_all: r.W(f"Table 'Last Date' row shows {tab_last[-1]}, meta last date {last} is a later stage – OK if two-stage application")
@@ -325,10 +333,17 @@ def check_post(p, ptype, opt):
             m_ = re.match(r"(\d{1,2})\D+([a-z]{3})", tl.group(1).lower())
             if m_ and MONTHS.get(m_.group(2)) and (int(m_.group(1)), MONTHS[m_.group(2)]) != (last.day, last.month):
                 r.E(f"Title/SEO title says last date '{tl.group(1)}' but last date is {last:%d %b %Y}")
+                if not re.search(re.escape(tl.group(1)), r.title, re.I):  # only in the SEO title -> safe to fix
+                    st_ = re.sub(re.escape(tl.group(1)), f"{last.day} {last:%b}", meta.get("ej_seo_title") or "", flags=re.I)
+                    r.meta_fix["ej_seo_title"] = r.rm_title = st_
         for t_ in (meta.get("ej_seo_title") or "", meta.get("ej_seo_desc") or ""):
             for m_ in re.finditer(r"(?:apply by|last date|till|ends?)\s+(\d{1,2})\s+([a-z]{3})", t_, re.I):
                 if last and MONTHS.get(m_.group(2).lower()) and (int(m_.group(1)), MONTHS[m_.group(2).lower()]) != (last.day, last.month):
                     r.E(f"SEO text says '{m_.group(0)}' but last date is {last:%d %b %Y}")
+                    fixed_t = t_.replace(m_.group(0), re.sub(r"\d{1,2}\s+[a-z]{3}", f"{last.day} {last:%b}", m_.group(0), flags=re.I))
+                    key = "ej_seo_title" if t_ == meta.get("ej_seo_title") else "ej_seo_desc"
+                    r.meta_fix[key] = fixed_t
+                    if key == "ej_seo_title": r.rm_title = fixed_t
         if last and last < TODAY:
             if not re.search(r"closed|expired|over|ended|बंद", r.title, re.I):
                 r.W(f"Last date {last} has passed – mark the page 'Closed' or add the next stage (admit card/result)")
@@ -358,6 +373,8 @@ def check_post(p, ptype, opt):
                 if miss: r.W("Not found in official PDF (check – may be a corrigendum/later notice): " + ", ".join(miss))
     else:
         if jp: r.W("JobPosting schema on a non-job page")
+    ok = [a["check"] for a in ALLOW.get("pdf_ok", []) if str(a.get("id")) == str(r.id)]
+    r.warns = [w for w in r.warns if not any(c in w or w in c for c in ok)]
     return r
 
 
@@ -405,6 +422,7 @@ def main():
     ap.add_argument("--no-pdf", action="store_true")
     ap.add_argument("--no-upload", action="store_true")
     ap.add_argument("--force", action="store_true", help="re-check even if the data did not change")
+    ap.add_argument("--fix", action="store_true", help="auto-fix safe mechanical errors (schema date, SEO date, meta vacancies) and re-check")
     opt = ap.parse_args()
     state = json.load(open(STATE)) if os.path.exists(STATE) else {}
     posts = load_posts(opt)
@@ -414,11 +432,24 @@ def main():
         posts = [x for x in posts if state.get(str(x[1]["id"]), {}).get("fp") != fingerprint(x[1])]
     print(f"Verifying {len(posts)} posts…", flush=True)
     results = []
+    def run_one(tp):
+        res = check_post(tp[1], tp[0], opt)
+        if opt.fix and (res.meta_fix or res.rm_title):
+            wp.req("POST", f"/wp/v2/{tp[0]}/{tp[1]['id']}", {"meta": res.meta_fix})
+            if res.rm_title:
+                wp.req("POST", "/rankmath/v1/updateMeta", {"objectType": "post", "objectID": tp[1]["id"], "meta": {"rank_math_title": res.rm_title}})
+            done = [f"{k} -> {v}" for k, v in res.meta_fix.items()]
+            p2 = wp.req("GET", f"/wp/v2/{tp[0]}/{tp[1]['id']}?context=edit&_fields=id,link,title,content,meta,featured_media,date_gmt,modified_gmt,status")
+            _cache.clear()
+            res = check_post(p2, tp[0], opt)
+            res.fixed = done
+            tp[1].update(p2)
+        return res
     with cf.ThreadPoolExecutor(8) as ex:
-        for res in ex.map(lambda tp: check_post(tp[1], tp[0], opt), posts):
+        for res in ex.map(run_one, posts):
             d = res.dict()
             results.append(d)
-            print(f"[{d['status'].upper():5}] {d['type']:13} {d['id']} {d['title'][:70]}" + "".join(f"\n        ✗ {m}" for m in d["errors"]) +
+            print(f"[{d['status'].upper():5}] {d['type']:13} {d['id']} {d['title'][:70]}" + "".join(f"\n        🔧 fixed {m}" for m in d["auto_fixed"]) + "".join(f"\n        ✗ {m}" for m in d["errors"]) +
                   "".join(f"\n        ! {m}" for m in d["warnings"]), flush=True)
     fp = {str(p["id"]): fingerprint(p) for _, p in posts}
     for d in results:
@@ -429,7 +460,7 @@ def main():
     results.sort(key=lambda d: (order[d["status"]], d["type"], -d["id"]))
     summ = {"time_utc": dt.datetime.now(dt.timezone.utc).replace(tzinfo=None).strftime("%Y-%m-%d %H:%M"), "checked": len(results),
             "errors": sum(d["status"] == "error" for d in results), "warnings": sum(d["status"] == "warn" for d in results),
-            "ok": sum(d["status"] == "ok" for d in results)}
+            "ok": sum(d["status"] == "ok" for d in results), "auto_fixed": sum(bool(d["auto_fixed"]) for d in results)}
     os.makedirs(REPORTS, exist_ok=True)
     stamp = dt.datetime.now(dt.timezone.utc).replace(tzinfo=None).strftime("%Y-%m-%d_%H%M")
     json.dump({"summary": summ, "results": results}, open(os.path.join(REPORTS, stamp + ".json"), "w"), indent=1, ensure_ascii=False)
@@ -439,13 +470,13 @@ def main():
         if d["status"] == "ok":
             continue
         md.append(f"## {'❌' if d['status'] == 'error' else '⚠️'} [{d['title']}]({d['link']}) – `{d['type']}` id {d['id']}")
-        md += [f"- ❌ {m}" for m in d["errors"]] + [f"- ⚠️ {m}" for m in d["warnings"]] + [""]
+        md += [f"- 🔧 auto-fixed: {m}" for m in d["auto_fixed"]] + [f"- ❌ {m}" for m in d["errors"]] + [f"- ⚠️ {m}" for m in d["warnings"]] + [""]
     open(os.path.join(REPORTS, stamp + ".md"), "w").write("\n".join(md))
     open(os.path.join(HERE, "LATEST.md"), "w").write("\n".join(md))
     if not opt.no_upload and results:
         try:
             wp.req("POST", "/ej/v1/verify/report", {"summary": summ, "results": [
-                {k: d[k] for k in ("id", "type", "title", "link", "status", "errors", "warnings")} for d in results]})
+                {**{k: d[k] for k in ("id", "type", "title", "link", "status", "errors")}, "warnings": [f"auto-fixed: {m}" for m in d["auto_fixed"]] + d["warnings"]} for d in results]})
         except SystemExit as e:
             print("report upload failed:", e)
     print(json.dumps(summ))
