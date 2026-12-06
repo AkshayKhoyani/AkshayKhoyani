@@ -268,7 +268,8 @@ def _slugify(t):
 
 
 def job_slug(s):
-    """New job URL (owner decision 6 Dec 2026): short title + official website + notification number,
+    """New page URL for jobs, admit cards, results, answer keys, syllabus and exam dates (owner decision 6 Dec 2026):
+    short title + official website + notification number,
     e.g. uksssc-constable-recruitment-2026-sssc-uk-gov-in-advt-84-uksssc-2026"""
     import re
     from urllib.parse import urlparse
@@ -283,6 +284,13 @@ def job_slug(s):
         if re.search(r"^\s*(advt|advertisement)\b|(advt|advertisement|notification|notice|cen|rectt?)\.?\s*(no\b|no\.|number)", k, re.I) and re.search(r"\d", str(v)):
             advt = re.sub(r"\(.*?\)|dated?.*$", "", str(v), flags=re.I).strip()
             break
+    if not advt:  # e.g. "Exam / Recruitment: ... (Advt No. 51/2026)", "CEN 05/2026" in a value or the title
+        rx = re.compile(r"\b(?:advt\.?|advertisement|notification|employment notice|cen)\s*(?:no\.?|number)?\s*[:.\-]?\s*([A-Z0-9][\w./-]*\d[\w./-]*)", re.I)
+        for txt in [str(v) for k, v in s.get("table", []) + s.get("summary", [])] + [s.get("title", "")]:
+            m = rx.search(txt)
+            if m and re.search(r"[/-]", m.group(1)):
+                advt = m.group(1).rstrip(".-/")
+                break
     parts = [base]
     if host and _slugify(host) not in base:
         parts.append(_slugify(host))
@@ -301,10 +309,10 @@ def main():
     ap.add_argument("--update", type=int)
     a = ap.parse_args()
     s = json.load(open(a.spec))
-    if not a.update and s.get("type", "ej_job") == "ej_job" and not s.get("keep_slug"):
+    if not a.update and s.get("type", "ej_job") in ("ej_job", "ej_admit_card", "ej_result", "ej_answer_key", "ej_syllabus", "ej_schedule") and not s.get("keep_slug"):
         new_slug = job_slug(s)
         if new_slug and new_slug != s.get("slug"):
-            print("job URL:", s.get("slug"), "->", new_slug)
+            print("URL:", s.get("slug"), "->", new_slug)
             s["slug"] = new_slug
             json.dump(s, open(a.spec, "w"), indent=1, ensure_ascii=False)  # later --update runs keep the same URL
     out_dir = os.path.join(os.path.dirname(os.path.abspath(a.spec)), "out")
