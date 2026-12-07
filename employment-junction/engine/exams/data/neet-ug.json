@@ -600,11 +600,23 @@
    "items": [
     [
      "Concepts of Physics (Vol. 1 & 2)",
-     "H.C. Verma"
+     "H.C. Verma (Bharati Bhawan)"
     ],
     [
-     "Objective Physics for NEET",
-     "D.C. Pandey"
+     "Objective Physics for NEET (Vol. 1 & 2)",
+     "D.C. Pandey (Arihant)"
+    ],
+    [
+     "Objective NCERT at your Fingertips – Physics",
+     "MTG Editorial Board (MTG Learning Media)"
+    ],
+    [
+     "Pradeep's Fundamental Physics (Class 11 & 12)",
+     "K.L. Gomber & K.L. Gogia (Pradeep Publications)"
+    ],
+    [
+     "Fundamentals of Physics",
+     "Halliday, Resnick & Walker (Wiley)"
     ]
    ]
   },
@@ -613,46 +625,138 @@
    "items": [
     [
      "Physical Chemistry",
-     "O.P. Tandon"
+     "O.P. Tandon (G.R. Bathla Publications)"
     ],
     [
      "Numerical Chemistry",
-     "P. Bahadur"
-    ]
-   ]
-  },
-  {
-   "subject": "Organic & Inorganic Chemistry",
-   "items": [
-    [
-     "Organic Chemistry",
-     "M.S. Chauhan"
+     "P. Bahadur (Sri Balaji Publications)"
     ],
     [
-     "Concise Inorganic Chemistry",
-     "J.D. Lee"
+     "Problems in Physical Chemistry for NEET",
+     "N. Awasthi (Sri Balaji Publications)"
     ]
    ]
   },
   {
-   "subject": "Biology",
+   "subject": "Organic Chemistry",
+   "items": [
+    [
+     "Elementary Problems in Organic Chemistry for NEET",
+     "M.S. Chouhan (Sri Balaji Publications)"
+    ],
+    [
+     "Organic Chemistry",
+     "O.P. Tandon (G.R. Bathla Publications)"
+    ],
+    [
+     "Organic Chemistry",
+     "Morrison, Boyd & Bhattacharjee (Pearson)"
+    ]
+   ]
+  },
+  {
+   "subject": "Inorganic Chemistry",
+   "items": [
+    [
+     "Concise Inorganic Chemistry",
+     "J.D. Lee (Wiley)"
+    ],
+    [
+     "Inorganic Chemistry",
+     "O.P. Tandon (G.R. Bathla Publications)"
+    ],
+    [
+     "Problems in Inorganic Chemistry",
+     "V.K. Jaiswal (Sri Balaji Publications)"
+    ]
+   ]
+  },
+  {
+   "subject": "Chemistry (all branches)",
+   "items": [
+    [
+     "Objective NCERT at your Fingertips – Chemistry",
+     "MTG Editorial Board (MTG Learning Media)"
+    ],
+    [
+     "Modern's ABC of Chemistry (Class 11 & 12)",
+     "S.P. Jauhar (Modern Publishers)"
+    ]
+   ]
+  },
+  {
+   "subject": "Biology (Botany & Zoology)",
    "items": [
     [
      "Trueman's Elementary Biology (Vol. 1 & 2)",
-     "K.N. Bhatia & M.P. Tyagi"
+     "K.N. Bhatia & M.P. Tyagi (Trueman Book Company)"
     ],
     [
      "Objective NCERT at your Fingertips – Biology",
-     "MTG Editorial Board"
+     "MTG Editorial Board (MTG Learning Media)"
+    ],
+    [
+     "Dinesh Objective Biology for NEET",
+     "Dinesh Publications (S. Dinesh & Co.)"
+    ],
+    [
+     "Errorless Biology for NEET",
+     "Universal Book Depot"
+    ],
+    [
+     "Pradeep's A Text Book of Biology (Class 11 & 12)",
+     "P.S. Dhami (Pradeep Publications)"
     ]
    ]
   },
   {
-   "subject": "Practice",
+   "subject": "Previous Year Papers",
    "items": [
     [
-     "NEET previous years' question papers (chapter-wise and full)",
-     "Any standard publisher / NTA website"
+     "NEET Chapterwise Topicwise Solved Papers – Physics, Chemistry, Biology",
+     "Arihant Experts (Arihant)"
+    ],
+    [
+     "NEET Chapter-wise & Topic-wise Solved Papers – Physics, Chemistry, Biology",
+     "Disha Experts (Disha Publication)"
+    ],
+    [
+     "NEET Chapterwise Topicwise Solutions – Physics, Chemistry, Biology",
+     "MTG Editorial Board (MTG Learning Media)"
+    ],
+    [
+     "NEET UG Question Bank – Chapterwise & Topicwise Solved Papers",
+     "Oswaal Editorial Board (Oswaal Books)"
+    ]
+   ]
+  },
+  {
+   "subject": "Practice Sets / Mock Papers",
+   "items": [
+    [
+     "NEET Explorer",
+     "MTG Editorial Board (MTG Learning Media)"
+    ],
+    [
+     "NEET UG Mock Test Papers",
+     "Oswaal Editorial Board (Oswaal Books)"
+    ],
+    [
+     "40 Days Crash Course for NEET – Physics, Chemistry, Biology",
+     "Arihant Experts (Arihant)"
+    ]
+   ]
+  },
+  {
+   "subject": "Complete Guide",
+   "items": [
+    [
+     "Complete NEET Guide – Physics, Chemistry, Biology",
+     "MTG Editorial Board (MTG Learning Media)"
+    ],
+    [
+     "Go To Objective NEET – Physics, Chemistry, Biology",
+     "Disha Experts (Disha Publication)"
     ]
    ]
   }

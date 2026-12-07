@@ -672,8 +672,16 @@
    "subject": "Mathematics",
    "items": [
     [
-     "Objective Mathematics",
-     "R.D. Sharma"
+     "Objective Mathematics for JEE Main",
+     "R.D. Sharma (Dhanpat Rai)"
+    ],
+    [
+     "Cengage Mathematics for JEE Main & Advanced (Algebra, Calculus, Coordinate Geometry, Trigonometry, Vectors & 3D)",
+     "G. Tewani (Cengage)"
+    ],
+    [
+     "Skills in Mathematics for JEE Main & Advanced (series)",
+     "Amit M. Agarwal (Arihant)"
     ],
     [
      "The Elements of Coordinate Geometry",
@@ -682,6 +690,10 @@
     [
      "Plane Trigonometry",
      "S.L. Loney"
+    ],
+    [
+     "Higher Algebra",
+     "Hall & Knight"
     ]
    ]
   },
@@ -690,37 +702,133 @@
    "items": [
     [
      "Concepts of Physics (Vol. 1 & 2)",
-     "H.C. Verma"
+     "H.C. Verma (Bharati Bhawan)"
     ],
     [
-     "Understanding Physics series",
-     "D.C. Pandey"
+     "Understanding Physics series for JEE Main & Advanced",
+     "D.C. Pandey (Arihant)"
+    ],
+    [
+     "Cengage Physics for JEE Main & Advanced (series)",
+     "B.M. Sharma (Cengage)"
+    ],
+    [
+     "Fundamentals of Physics",
+     "Halliday, Resnick & Walker (Wiley)"
+    ],
+    [
+     "Physics Galaxy (series)",
+     "Ashish Arora (GK Publications)"
     ]
    ]
   },
   {
-   "subject": "Chemistry",
+   "subject": "Physical Chemistry",
    "items": [
     [
      "Physical Chemistry",
-     "O.P. Tandon"
+     "O.P. Tandon (G.R. Bathla Publications)"
     ],
     [
-     "Concise Inorganic Chemistry",
-     "J.D. Lee"
+     "Problems in Physical Chemistry for JEE (Main & Advanced)",
+     "N. Awasthi (Sri Balaji Publications)"
     ],
     [
-     "Organic Chemistry",
-     "Morrison & Boyd"
+     "Numerical Chemistry",
+     "P. Bahadur (Sri Balaji Publications)"
+    ],
+    [
+     "Modern Approach to Chemical Calculations",
+     "R.C. Mukherjee (Bharati Bhawan)"
     ]
    ]
   },
   {
-   "subject": "Practice",
+   "subject": "Organic Chemistry",
    "items": [
     [
-     "JEE Main previous years' shift-wise papers",
-     "NTA website / any standard publisher"
+     "Advanced Problems in Organic Chemistry for JEE",
+     "M.S. Chouhan (Sri Balaji Publications)"
+    ],
+    [
+     "Organic Chemistry",
+     "Morrison, Boyd & Bhattacharjee (Pearson)"
+    ],
+    [
+     "GRB Problems in Organic Chemistry for JEE (Main & Advanced)",
+     "Himanshu Pandey (G.R. Bathla Publications)"
+    ],
+    [
+     "Organic Chemistry",
+     "Solomons, Fryhle & Snyder (Wiley)"
+    ]
+   ]
+  },
+  {
+   "subject": "Inorganic Chemistry",
+   "items": [
+    [
+     "Concise Inorganic Chemistry",
+     "J.D. Lee, adapted by Sudarsan Guha (Wiley)"
+    ],
+    [
+     "Problems in Inorganic Chemistry for JEE (Main & Advanced)",
+     "V.K. Jaiswal (Sri Balaji Publications)"
+    ],
+    [
+     "Inorganic Chemistry",
+     "O.P. Tandon (G.R. Bathla Publications)"
+    ]
+   ]
+  },
+  {
+   "subject": "Previous Year Papers",
+   "items": [
+    [
+     "JEE Main Chapterwise Topicwise Solved Papers – Physics, Chemistry, Mathematics",
+     "Arihant Experts (Arihant)"
+    ],
+    [
+     "JEE Main Chapter-wise & Topic-wise Solved Papers – Physics, Chemistry, Mathematics",
+     "Disha Experts (Disha Publication)"
+    ],
+    [
+     "JEE Main Chapterwise Solutions – Physics, Chemistry, Mathematics",
+     "MTG Editorial Board (MTG Learning Media)"
+    ],
+    [
+     "JEE Main Question Bank – Chapterwise & Topicwise Solved Papers",
+     "Oswaal Editorial Board (Oswaal Books)"
+    ]
+   ]
+  },
+  {
+   "subject": "Practice Sets / Mock Papers",
+   "items": [
+    [
+     "JEE Main Explorer",
+     "MTG Editorial Board (MTG Learning Media)"
+    ],
+    [
+     "JEE Main Mock Test Papers",
+     "Oswaal Editorial Board (Oswaal Books)"
+    ],
+    [
+     "40 Days Crash Course for JEE Main – Physics, Chemistry, Mathematics",
+     "Arihant Experts (Arihant)"
+    ]
+   ]
+  },
+  {
+   "subject": "Complete Guide",
+   "items": [
+    [
+     "Master Resource Book for JEE Main – Physics, Chemistry, Mathematics",
+     "Arihant Experts (Arihant)"
+    ],
+    [
+     "Objective Physics, Chemistry, Mathematics for JEE Main",
+     "Disha Experts (Disha Publication)"
     ]
    ]
   }

@@ -322,7 +322,7 @@
    "items": [
     [
      "Concepts of Physics (Vol. 1 & 2)",
-     "H.C. Verma"
+     "H.C. Verma (Bharati Bhawan)"
     ],
     [
      "Problems in General Physics",
@@ -330,13 +330,29 @@
     ],
     [
      "Fundamentals of Physics",
-     "Halliday, Resnick & Walker"
+     "Halliday, Resnick & Walker (Wiley)"
+    ],
+    [
+     "Understanding Physics series for JEE Main & Advanced",
+     "D.C. Pandey (Arihant)"
+    ],
+    [
+     "Cengage Physics for JEE Main & Advanced (series)",
+     "B.M. Sharma (Cengage)"
+    ],
+    [
+     "Physics Galaxy (series)",
+     "Ashish Arora (GK Publications)"
     ]
    ]
   },
   {
    "subject": "Mathematics",
    "items": [
+    [
+     "Cengage Mathematics for JEE Main & Advanced (Algebra, Calculus, Coordinate Geometry, Trigonometry, Vectors & 3D)",
+     "G. Tewani (Cengage)"
+    ],
     [
      "The Elements of Coordinate Geometry",
      "S.L. Loney"
@@ -347,33 +363,108 @@
     ],
     [
      "Problems Plus in IIT Mathematics",
-     "A. Das Gupta"
+     "A. Das Gupta (Bharati Bhawan)"
+    ],
+    [
+     "Skills in Mathematics for JEE Main & Advanced (series)",
+     "Amit M. Agarwal (Arihant)"
+    ],
+    [
+     "Problems in Calculus of One Variable",
+     "I.A. Maron"
     ]
    ]
   },
   {
-   "subject": "Chemistry",
+   "subject": "Physical Chemistry",
    "items": [
     [
-     "Concise Inorganic Chemistry",
-     "J.D. Lee"
+     "Problems in Physical Chemistry for JEE (Main & Advanced)",
+     "N. Awasthi (Sri Balaji Publications)"
     ],
     [
-     "Organic Chemistry",
-     "Morrison & Boyd"
+     "Numerical Chemistry",
+     "P. Bahadur (Sri Balaji Publications)"
+    ],
+    [
+     "Modern Approach to Chemical Calculations",
+     "R.C. Mukherjee (Bharati Bhawan)"
     ],
     [
      "Physical Chemistry",
-     "P.W. Atkins"
+     "P.W. Atkins (Oxford)"
     ]
    ]
   },
   {
-   "subject": "Practice",
+   "subject": "Organic Chemistry",
    "items": [
     [
-     "Previous years' JEE (Advanced) papers with official answer keys",
-     "jeeadv.ac.in archive"
+     "Advanced Problems in Organic Chemistry for JEE",
+     "M.S. Chouhan (Sri Balaji Publications)"
+    ],
+    [
+     "Organic Chemistry",
+     "Morrison, Boyd & Bhattacharjee (Pearson)"
+    ],
+    [
+     "Organic Chemistry",
+     "Solomons, Fryhle & Snyder (Wiley)"
+    ],
+    [
+     "GRB Problems in Organic Chemistry for JEE (Main & Advanced)",
+     "Himanshu Pandey (G.R. Bathla Publications)"
+    ],
+    [
+     "Organic Chemistry",
+     "Clayden, Greeves & Warren (Oxford)"
+    ]
+   ]
+  },
+  {
+   "subject": "Inorganic Chemistry",
+   "items": [
+    [
+     "Concise Inorganic Chemistry",
+     "J.D. Lee, adapted by Sudarsan Guha (Wiley)"
+    ],
+    [
+     "Problems in Inorganic Chemistry for JEE (Main & Advanced)",
+     "V.K. Jaiswal (Sri Balaji Publications)"
+    ],
+    [
+     "Inorganic Chemistry",
+     "O.P. Tandon (G.R. Bathla Publications)"
+    ]
+   ]
+  },
+  {
+   "subject": "Previous Year Papers",
+   "items": [
+    [
+     "JEE Advanced Chapterwise Topicwise Solved Papers – Physics, Chemistry, Mathematics",
+     "Arihant Experts (Arihant)"
+    ],
+    [
+     "JEE Advanced Chapter-wise & Topic-wise Solved Papers – Physics, Chemistry, Mathematics",
+     "Disha Experts (Disha Publication)"
+    ],
+    [
+     "JEE Advanced Chapterwise Solutions – Physics, Chemistry, Mathematics",
+     "MTG Editorial Board (MTG Learning Media)"
+    ]
+   ]
+  },
+  {
+   "subject": "Practice Sets / Mock Papers",
+   "items": [
+    [
+     "JEE Advanced Explorer",
+     "MTG Editorial Board (MTG Learning Media)"
+    ],
+    [
+     "Target JEE Advanced (Solved Papers + Mock Tests)",
+     "Arihant Experts (Arihant)"
     ]
    ]
   }

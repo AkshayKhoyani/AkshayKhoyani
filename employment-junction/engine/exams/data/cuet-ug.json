@@ -266,7 +266,7 @@
  },
  "books": [
   {
-   "subject": "Domain subjects",
+   "subject": "Domain subjects – NCERT base",
    "items": [
     [
      "Class 12 textbooks of your chosen subjects",
@@ -279,37 +279,143 @@
    ]
   },
   {
-   "subject": "English language",
+   "subject": "Language – English",
    "items": [
     [
      "High School English Grammar and Composition",
-     "Wren & Martin"
+     "Wren & Martin (S. Chand)"
     ],
     [
      "Word Power Made Easy",
      "Norman Lewis"
+    ],
+    [
+     "CUET UG English Language (Section IA)",
+     "Arihant Experts (Arihant)"
+    ],
+    [
+     "Objective General English",
+     "S.P. Bakshi (Arihant)"
     ]
    ]
   },
   {
-   "subject": "General Aptitude – Reasoning & Quant",
+   "subject": "Language – Hindi",
+   "items": [
+    [
+     "Samanya Hindi (Hindi)",
+     "Arvind Kumar (Lucent Publications)"
+    ],
+    [
+     "CUET UG Hindi Language (Hindi)",
+     "Arihant Experts (Arihant)"
+    ]
+   ]
+  },
+  {
+   "subject": "Domain – Science (Physics, Chemistry, Maths, Biology)",
+   "items": [
+    [
+     "CUET UG Physics / Chemistry / Mathematics / Biology (Section II)",
+     "Arihant Experts (Arihant)"
+    ],
+    [
+     "CUET UG Question Bank – Physics, Chemistry, Mathematics, Biology",
+     "Oswaal Editorial Board (Oswaal Books)"
+    ],
+    [
+     "Objective NCERT at your Fingertips – Physics, Chemistry, Biology",
+     "MTG Editorial Board (MTG Learning Media)"
+    ]
+   ]
+  },
+  {
+   "subject": "Domain – Commerce (Accountancy, Business Studies, Economics)",
+   "items": [
+    [
+     "CUET UG Accountancy / Business Studies / Economics (Section II)",
+     "Arihant Experts (Arihant)"
+    ],
+    [
+     "CUET UG Question Bank – Accountancy, Business Studies, Economics",
+     "Oswaal Editorial Board (Oswaal Books)"
+    ]
+   ]
+  },
+  {
+   "subject": "Domain – Humanities (History, Political Science, Geography, Sociology, Psychology)",
+   "items": [
+    [
+     "CUET UG History / Political Science / Geography / Sociology / Psychology (Section II)",
+     "Arihant Experts (Arihant)"
+    ],
+    [
+     "CUET UG Question Bank – History, Political Science, Geography",
+     "Oswaal Editorial Board (Oswaal Books)"
+    ]
+   ]
+  },
+  {
+   "subject": "General Test – Reasoning & Quant",
    "items": [
     [
      "A Modern Approach to Verbal & Non-Verbal Reasoning",
-     "R.S. Aggarwal"
+     "R.S. Aggarwal (S. Chand)"
     ],
     [
      "Quantitative Aptitude for Competitive Examinations",
-     "R.S. Aggarwal"
+     "R.S. Aggarwal (S. Chand)"
+    ],
+    [
+     "CUET UG General Test (Section III)",
+     "Arihant Experts (Arihant)"
+    ],
+    [
+     "CUET UG Question Bank – General Test",
+     "Oswaal Editorial Board (Oswaal Books)"
     ]
    ]
   },
   {
-   "subject": "General Aptitude – GK",
+   "subject": "General Test – GK & Current Affairs",
    "items": [
     [
      "Lucent's General Knowledge",
      "Lucent Publications"
+    ],
+    [
+     "Lucent's Samanya Gyan (Hindi)",
+     "Lucent Publications"
+    ],
+    [
+     "General Knowledge",
+     "Manohar Pandey (Arihant)"
+    ]
+   ]
+  },
+  {
+   "subject": "Previous Year Papers",
+   "items": [
+    [
+     "CUET UG Solved Papers – General Test, English & Domain Subjects",
+     "Oswaal Editorial Board (Oswaal Books)"
+    ],
+    [
+     "CUET UG Previous Year Solved Papers",
+     "Arihant Experts (Arihant)"
+    ]
+   ]
+  },
+  {
+   "subject": "Practice Sets / Mock Papers",
+   "items": [
+    [
+     "CUET UG Mock Test Sample Question Papers",
+     "Oswaal Editorial Board (Oswaal Books)"
+    ],
+    [
+     "CUET UG General Test Practice Sets",
+     "Arihant Experts (Arihant)"
     ]
    ]
   }
