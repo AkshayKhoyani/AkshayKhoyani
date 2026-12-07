@@ -123,6 +123,8 @@ Har reel mein apne nakli FOLLOW/REPOST button nahi. `engine/engage.js` se Instag
 
 - 28 Nov skit "paisa ghumao" (business gyaan, cartoon skit, 42s): 4 ghante mein 853 views, avg watch 13.9s (33%), sirf 1 share. Seekh: audience (25–44 trader/investor) ko market/dates chahiye; general skit + bada paisa-daava hook nahi chala. Skit sirf market topic ke saath, 25–30s, aur naye format Instagram "Trial reel" se test (app se).
 
+- 6 Dec Sunday "Dividend · Bonus · Split" reel (5 companies, 49s, NEWS CITY, 7 PM): ~21 ghante mein 13,437 views, reach 10,574, 206 likes, 263 saves, 153 shares, 10 comments, avg watch 15.7s. Isi din subah 10:31 wali IPO reel: 5,355 views, 43 saves. Seekh: "list + dates + 1 seekh line (T+1)" wala utility format sabse zyada save hota hai; D slot jaari rakho, hook mein sabse chaunkane wala action (5:1 bonus) pehle.
+
 ### 23 Nov: weekly calendar reel = 5,887 views, 80 follows, 81 saves, 52 shares
 - "Kal / aaj" mat bolo, **date bolo** (jaise "23 November 2026 ko"). Voice aur screen dono par.
 - Reel **≤ 35–40 sec**. 63 sec wali reel ka average watch 20 sec tha.
