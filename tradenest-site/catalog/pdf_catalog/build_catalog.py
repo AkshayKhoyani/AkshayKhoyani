@@ -96,7 +96,6 @@ def card(c, p, anchor):
     name = p["name"].replace("Premium ", "")
     return (f'<article class="card"{anchor}><a class="ph" href="{e(p["url"])}"><img src="{f2u(os.path.join(B, p["img"]))}" alt=""></a>'
             f'<div class="cb"><a class="nm" href="{e(p["url"])}">{e(name)}</a><span class="ct">{e(c)}</span>'
-            f'<span class="sp">MOQ 5 Kg · Samples · Spec sheet</span><span class="pr">Price: on request</span>'
             f'<div class="links"><a href="{e(p["url"])}">Details ↗</a>'
             + (f'<a href="{e(im)}">IndiaMART ↗</a>' if im else "") + f'<a href="{WA}">WhatsApp</a></div></div></article>')
 
@@ -165,7 +164,7 @@ for i, pg in enumerate(pages):
         if c not in seen:
             seen.add(c); a = f' id="cat-{[x[0] for x in CATS].index(c)}"'
         cards.append(card(c, p, a))
-    prod_pages.append(f'''<section class="page prods"><header class="ph-head"><img class="logo-s" src="{f2u(LOGO)}" alt=""><span>{" · ".join(e(c) for c in cats_here)}</span></header>
+    prod_pages.append(f'''<section class="page prods"><header class="ph-head"><a class="logo-badge sm" href="{SITE}"><img class="logo-s" src="{f2u(LOGO)}" alt="Tradenest Naturals"></a><span>{" · ".join(e(c) for c in cats_here)}</span></header>
 <div class="grid">{"".join(cards)}</div>{foot(N_FRONT + 1 + i)}</section>''')
 
 certs = f'''<section class="page certs"><header class="ph-head"><img class="logo-s" src="{f2u(LOGO)}" alt=""><span>Registrations &amp; certificates</span></header>
