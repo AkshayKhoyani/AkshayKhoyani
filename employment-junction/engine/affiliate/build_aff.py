@@ -60,15 +60,19 @@ def amz(t, a):
     return "https://www.amazon.in/s?" + urllib.parse.urlencode({"k": f"{t} {re.sub(r'\\s*\\(.*?\\)', '', a)} book", "i": "stripbooks"})
 
 
-def book(t, a, best):
+def book(t, a, best, grp=""):
+    """Every recommended book is listed: Flipkart product (cover + Buy Now) when we found a reliable match, else Amazon search."""
     b = BOOKS.get(bkey(t, a)) or {}
-    if not b.get("fk"):
+    if "not a single buyable book" in (b.get("skip") or ""):
         return None
-    return {"t": t, "a": a, "img": b["img"], "fk": b["fk"], "amz": amz(t, a), "best": best}
+    out = {"t": t, "a": a, "amz": amz(t, a), "best": best, "g": grp}
+    if b.get("fk"):
+        out |= {"img": b["img"], "fk": b["fk"]}
+    return out
 
 
 def add(lst, b):
-    if b and all(x["fk"] != b["fk"] for x in lst):
+    if b and all(bkey(x["t"], x["a"]) != bkey(b["t"], b["a"]) and (not b.get("fk") or x.get("fk") != b["fk"]) for x in lst):
         lst.append(b)
 
 
@@ -83,20 +87,23 @@ def sets():
         bl = []
         pre = next((v for kk, v in exam_books.items() if kk in k), None)
         if pre:
-            add(bl, book(*pre, f"Best for {label} – previous year papers"))
+            add(bl, book(*pre, f"Best for {label} – previous year papers", "Previous Year Papers"))
         for grp in d.get("books") or []:
             for t, a in grp.get("items", []):
-                add(bl, book(t, a, f"Best for {label} – {grp['subject']}"))
-        out[k] = {"label": label, "books": bl[:8], "adda": c.get("adda"), "tb": c.get("testbook")}
+                add(bl, book(t, a, f"Best for {label} – {grp['subject']}", grp["subject"]))
+        # covers first inside each subject, subjects in syllabus order
+        order = list(dict.fromkeys(b["g"] for b in bl))
+        bl.sort(key=lambda b: (order.index(b["g"]), not b.get("fk")))
+        out[k] = {"label": label, "books": bl, "adda": c.get("adda"), "tb": c.get("testbook"), "page": f"/exam/{k}/books/"}
     # all-exams essentials (fallback for any govt job without its own exam set)
     bl = []
     for rx, items in G.BOOKS:
         sec = next((v for kk, v in SECTION.items() if rx.startswith(kk)), "Govt exams")
         if sec in ("Child Pedagogy", "Hindi"):
             continue
-        for t, a in items[:1]:
-            add(bl, book(t, a, f"Best for all govt exams – {sec}"))
-    out["general"] = {"label": "Govt Exams", "books": bl[:8], "adda": COURSES["upsc-cse"]["adda"] if COURSES.get("upsc-cse", {}).get("adda", {}).get("generic") else None,
+        for t, a in items[:3]:
+            add(bl, book(t, a, f"Best for all govt exams – {sec}", sec))
+    out["general"] = {"label": "Govt Exams", "books": bl, "adda": COURSES["upsc-cse"]["adda"] if COURSES.get("upsc-cse", {}).get("adda", {}).get("generic") else None,
                       "tb": GENERAL_TB}
     if not out["general"]["adda"]:
         out["general"]["adda"] = next((v["adda"] for v in COURSES.values() if (v.get("adda") or {}).get("generic")), None)
@@ -107,9 +114,9 @@ def sets():
             continue
         bl = []
         for t, a in items:
-            add(bl, book(t, a, f"Best for {sec} – SSC, Railway, Bank & State exams"))
+            add(bl, book(t, a, f"Best for {sec} – SSC, Railway, Bank & State exams", sec))
         for t, a in (G.BOOKS[-1][1] if sec != "General Knowledge" else [])[:1]:
-            add(bl, book(t, a, "Best for General Knowledge – all govt exams"))
+            add(bl, book(t, a, "Best for General Knowledge – all govt exams", "General Knowledge"))
         out["topic-" + re.sub(r"[^a-z]+", "-", sec.lower()).strip("-")] = {"label": sec, "books": bl, "adda": out["general"]["adda"], "tb": GENERAL_TB, "topic_rx": rx}
     return out
 
@@ -143,10 +150,10 @@ def main():
         if not k and x["kind"] in ("topic", "state"):
             k = next((sk for sk, v in S.items() if v.get("topic_rx") and re.search(v["topic_rx"], x["title"], re.I)), None)
         tests[x["slug"]] = k if k in S else "general"
-    data = {"sets": {k: {kk: vv for kk, vv in v.items() if kk != "topic_rx"} for k, v in S.items()}, "posts": posts, "tests": tests}
+    data = {"amazon_tag": json.load(open(os.path.join(ENGINE, "affiliate.json"))).get("amazon_tag", ""), "sets": {k: {kk: vv for kk, vv in v.items() if kk != "topic_rx"} for k, v in S.items()}, "posts": posts, "tests": tests}
     json.dump(data, open(OUT, "w"), ensure_ascii=False, separators=(",", ":"))
     from collections import Counter
-    print("sets", len(S), {k: len(v["books"]) for k, v in S.items()})
+    print("sets", len(S), {k: f'{sum(1 for b in v["books"] if b.get("fk"))}/{len(v["books"])}' for k, v in S.items()})
     print("posts", Counter(posts.values()).most_common(12))
     print("tests", Counter(tests.values()).most_common(8))
     print("size", os.path.getsize(OUT))
