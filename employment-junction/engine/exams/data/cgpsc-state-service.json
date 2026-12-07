@@ -701,5 +701,382 @@
    "upsc-cse",
    "science-technology"
   ]
- ]
+ ],
+ "deep": {
+  "syllabus": {
+   "intro": [
+    "The CGPSC State Service syllabus is built in two layers. Prelims Paper I is split into Part 1 (General Studies of India) and Part 2 (General Knowledge of Chhattisgarh), and Mains has seven papers in which almost every General Studies paper ends with a Chhattisgarh part. So the state is not a small extra topic here – it is roughly half of the work.",
+    "The Mains syllabus is also wider than most state exams. Besides history, polity, economy and geography, it includes Indian and Western philosophy, sociology, mathematics and reasoning, applied science, social laws and human development. This page ranks the units by weight, shows how Prelims and Mains overlap, and lists the parts candidates skip. Check every list against the syllabus attached to the latest advertisement on psc.cg.gov.in."
+   ],
+   "sections": [
+    {
+     "h": "High-priority units",
+     "points": [
+      "Chhattisgarh GK – history, geography, tribes, festivals, folk culture, literature, economy, administration and current affairs – fills Part 2 of Prelims Paper I and a part of GS I, GS III and GS IV in Mains.",
+      "Indian polity and public administration, including the Government of Chhattisgarh, form Part 2 of GS I and give steady Prelims questions.",
+      "Economy of India and Chhattisgarh (GS III Part 1) and the geography of India and Chhattisgarh (GS III Parts 2 and 3) are long, high-mark units.",
+      "Mathematics, reasoning and mental ability in GS II Part 2 are numerical and highly scoring for candidates who practise.",
+      "Welfare schemes and social laws (GS V Part 1) are asked directly and also support essays."
+     ]
+    },
+    {
+     "h": "Medium and lower priority",
+     "points": [
+      "Medium: general science (physics, chemistry, biology topics listed by name in GS II Part 1) – prepare only the listed topics, not whole textbooks.",
+      "Medium: philosophy and ethics in GS IV, including thinkers such as Guru Ghasidas, Vivekananda, Gandhi and Ambedkar.",
+      "Medium: sociology basics and social problems in GS IV Part 2.",
+      "Lower: international organisations and sports in GS V Part 2 – read them through current affairs."
+     ]
+    },
+    {
+     "h": "How Prelims and Mains overlap",
+     "points": [
+      "Prelims Paper I Part 1 topics (history, polity, geography, economy, science) reappear in GS I, GS II and GS III.",
+      "Chhattisgarh GK from Prelims Part 2 is reused in Mains GS I Part 3, GS III Part 3 and GS IV Part 3, and in the Chhattisgarh section of the Essay.",
+      "The Hindi and Chhattisgarhi questions of the Prelims Aptitude Test prepare you for Mains Paper I (Language).",
+      "The Prelims Aptitude Test's numeracy and reasoning overlap with GS II Part 2 of Mains."
+     ]
+    },
+    {
+     "h": "Units candidates skip but should not",
+     "points": [
+      "Chhattisgarhi language – grammar, literature, writers and the Rajbhasha Aayog – is skipped by candidates from other regions, but it appears in both stages.",
+      "Western philosophers from Plato to Sartre in GS IV are left out by many because they look unfamiliar.",
+      "Vedic maths and Indian mathematicians (Aryabhata to Ramanujan) in GS II are short and easy to score.",
+      "Human development, vocational education and educational institutions in GS V Part 3 are often ignored."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "How much of CGPSC Prelims is about Chhattisgarh?",
+     "Part 2 of Prelims Paper I is entirely about Chhattisgarh and is about half of that paper. The Aptitude Test also has Hindi and Chhattisgarhi language questions. So Chhattisgarh GK is one of the biggest blocks of Prelims preparation."
+    ],
+    [
+     "Is there an optional subject in CGPSC Mains?",
+     "No. CGPSC Mains has seven compulsory papers of 200 marks each: Language, Essay and General Studies I to V. All of them are counted in the 1400 Mains marks used for the final merit."
+    ],
+    [
+     "Do I need to learn Chhattisgarhi for CGPSC?",
+     "Yes, at a basic level. Prelims Paper II has Chhattisgarhi language questions without translation, and Mains Paper I has a Chhattisgarhi section on its grammar, literature and writers. A few months of steady practice is enough for most candidates."
+    ],
+    [
+     "Is mathematics part of CGPSC Mains?",
+     "Yes. GS II Part 2 covers arithmetic, Vedic maths, statistics, probability, data interpretation and logical reasoning, along with Indian mathematicians. It is one of the most scoring parts for candidates who practise regularly."
+    ]
+   ]
+  },
+  "exam-pattern": {
+   "intro": [
+    "CGPSC selects candidates in three stages. Prelims has two objective papers of 100 questions and 200 marks each – General Studies and the Aptitude Test – with one-third negative marking. Mains has seven descriptive papers of 200 marks each (1400 marks), and the interview carried 100 marks in recent cycles. The final merit is Mains plus interview; Prelims is only for screening.",
+    "The minimum marks rule is strict: 33% in each paper for unreserved candidates and 23% for reserved categories, in both Prelims papers and every Mains paper. Missing any Mains paper or the interview means elimination. So this exam punishes a single weak paper more than most. The points below explain what each paper tests and how to manage time and negative marking."
+   ],
+   "sections": [
+    {
+     "h": "What each paper tests",
+     "points": [
+      "Prelims Paper I (2 hours): Part 1 on India's history, geography, polity, economy, science, environment and current affairs; Part 2 on Chhattisgarh GK.",
+      "Prelims Paper II, Aptitude Test (2 hours): comprehension, reasoning, decision making, numeracy at Class X level, and Hindi and Chhattisgarhi language questions.",
+      "Mains Paper I (Language): General Hindi, General English and Chhattisgarhi; Paper II (Essay): national and Chhattisgarh essays.",
+      "GS I to GS V test history and polity, science and maths, economy and geography, philosophy and sociology, and welfare laws and human development – each with a Chhattisgarh part where listed."
+     ]
+    },
+    {
+     "h": "How marks become the final merit",
+     "points": [
+      "The merit list for Mains is prepared on Prelims Paper I; the Aptitude Test only needs 33% (23% reserved).",
+      "All seven Mains papers count for the 1400-mark total, including Language and Essay.",
+      "Each Mains paper also has the 33%/23% minimum, so one weak paper can disqualify you.",
+      "The interview marks (100 in recent cycles) are added to Mains for the final list, as per the advertisement."
+     ]
+    },
+    {
+     "h": "Negative marking and time management",
+     "points": [
+      "Each Prelims question carries 2 marks and a wrong answer costs one-third of that, about 0.67 mark.",
+      "A guess between two options gives an expected gain of about +0.67, while a blind guess among four gives almost nothing – eliminate before guessing.",
+      "You get 72 seconds per question in each Prelims paper; finish Part 2 (Chhattisgarh) questions you know first, as they are often quick.",
+      "In Mains, plan time by marks: short answers of 30–60 words in a few minutes, medium and long answers with more time."
+     ]
+    },
+    {
+     "h": "Common mistakes in the CGPSC format",
+     "points": [
+      "Taking the Aptitude Test lightly and failing to reach 33% (23% reserved), which ends the attempt even with a high GS score.",
+      "Ignoring the Chhattisgarhi section of Mains Paper I.",
+      "Writing GS answers without Chhattisgarh examples where the question allows them.",
+      "Leaving the maths and reasoning part of GS II for the end and not finishing it."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "What is the CGPSC Prelims negative marking?",
+     "One-third of the marks of the question is deducted for each wrong answer. Since each question carries 2 marks, a wrong answer costs about 0.67 mark. This applies to both Paper I and Paper II."
+    ],
+    [
+     "Is the language paper counted in CGPSC Mains merit?",
+     "Yes. Unlike some other state exams, all seven Mains papers – including Paper I (Language) and Paper II (Essay) – are counted in the 1400 Mains marks, and each needs at least 33% (23% for reserved)."
+    ],
+    [
+     "What is the CGPSC final merit total?",
+     "Mains carries 1400 marks and the interview carried 100 marks in recent cycles, so the final merit is usually out of 1500. Always check the interview marks given in the latest advertisement."
+    ],
+    [
+     "What happens if I miss one CGPSC Mains paper?",
+     "Absence from any Mains paper or from the interview leads to elimination. You must appear in all seven papers and reach the minimum marks in each to be considered for the interview."
+    ]
+   ]
+  },
+  "eligibility": {
+   "intro": [
+    "CGPSC State Service eligibility starts with a bachelor's degree and a minimum age of 21, but the upper age, relaxations and even the application fee depend on whether you are a Chhattisgarh domicile. In recent cycles the application was free for domiciles, while candidates from other states paid a fee and got no reservation or domicile age relaxation. Read the eligibility table of your advertisement before you pay or apply.",
+    "Some posts in the advertisement need a specific degree or physical standards, such as police and jail posts. Age is counted on the date printed in the advertisement, usually 1 January, and every relaxation is applied on that same date. This page explains these differences with a worked example, lists the documents CGPSC checks before the interview, and shows the most common reasons applications are rejected."
+   ],
+   "sections": [
+    {
+     "h": "Post-wise and domicile-wise differences",
+     "points": [
+      "Most posts, such as Deputy Collector and Naib Tahsildar, need any graduate degree; a few posts in the advertisement need a specific degree.",
+      "DSP and some other uniformed posts have height, chest and eyesight standards given in the advertisement.",
+      "Chhattisgarh domiciles get a higher upper age limit and category relaxations as per state rules; others apply under the general limit.",
+      "SC, ST and OBC reservation is only for Chhattisgarh domiciles with certificates from the state's competent authority."
+     ]
+    },
+    {
+     "h": "How age is calculated – worked example",
+     "points": [
+      "Rule: age is counted on the date fixed in the advertisement, usually 1 January of the stated year.",
+      "Example: if the date is 1 January 2027, a candidate born on 2 January 2006 is only 20 on that date and cannot apply, as the minimum is 21.",
+      "A candidate born on 1 January 2006 turns 21 exactly on 1 January 2027 and meets the minimum age.",
+      "For the upper limit, take the maximum given for your category in the advertisement and compare it with your age on the same date.",
+      "Relaxations for SC, ST, OBC, women and government employees of Chhattisgarh are added only as listed, subject to any overall maximum."
+     ]
+    },
+    {
+     "h": "Documents checked",
+     "points": [
+      "Degree and marksheets, with the result date before the cut-off.",
+      "Class 10 certificate for date of birth.",
+      "Chhattisgarh domicile (mool niwas) certificate and caste certificate from the competent authority of Chhattisgarh.",
+      "OBC non-creamy layer, PwD and other certificates as required, in the prescribed format."
+     ]
+    },
+    {
+     "h": "Common reasons for rejection",
+     "points": [
+      "Other-state candidates choosing a reserved category or claiming domicile relaxation.",
+      "Caste or domicile certificates issued by another state.",
+      "Date of birth or name in the form not matching the Class 10 certificate.",
+      "Not meeting the physical standards of a uniformed post chosen in preferences."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "Can candidates from other states apply for CGPSC?",
+     "Yes. Any Indian citizen with a degree who meets the age limit can apply. However, reservation and domicile age relaxation are only for Chhattisgarh domiciles, and in recent cycles other-state candidates paid an application fee while domiciles applied free."
+    ],
+    [
+     "What is the age cut-off date for CGPSC?",
+     "Age is counted on the date given in the advertisement, usually 1 January of the stated year. The minimum age is 21. Check the upper limit for your category in the latest advertisement on psc.cg.gov.in."
+    ],
+    [
+     "Is a Chhattisgarh domicile certificate needed?",
+     "Only if you claim domicile benefits such as reservation, age relaxation or fee exemption. In that case you must have a valid domicile certificate and caste certificate from the competent authority of Chhattisgarh."
+    ],
+    [
+     "Are there physical standards in CGPSC?",
+     "Yes, for some posts. Uniformed posts such as DSP have height, chest and vision standards given in the advertisement. If you do not meet them, do not select those posts in your preferences."
+    ]
+   ]
+  },
+  "preparation-strategy": {
+   "intro": [
+    "CGPSC preparation needs three tracks running together: national General Studies, Chhattisgarh GK and language, and Mains answer writing. Because every Mains paper counts and has a minimum mark, your plan must also cover less common units such as philosophy, sociology, maths and social laws. Weak preparation in even one paper can end an attempt that is otherwise strong, so balance matters more than depth in a few favourite subjects.",
+    "The timetables below divide the day between these tracks. They also show what a repeater should change, how to spend the last 30 days before Prelims, and how to use CGPSC previous papers, which are available on psc.cg.gov.in along with answer keys. Change the hours to suit your day, but do not drop any of the three tracks for long."
+   ],
+   "sections": [
+    {
+     "h": "Sample daily timetable",
+     "points": [
+      "Full-time (8–9 hours): 2 hours national GS, 2 hours Chhattisgarh GK, 1 hour maths and reasoning, 1 hour newspaper with Chhattisgarh news, 1.5 hours answer writing, 30 minutes Chhattisgarhi or Hindi grammar.",
+      "Working aspirant (4–5 hours): 45 minutes of news in the morning; in the evening 1.5 hours GS or Chhattisgarh GK, 45 minutes maths or reasoning, 45 minutes answer writing.",
+      "Weekend: two essays (one national, one Chhattisgarh), one Aptitude Test practice set and one GS test.",
+      "Revise your Chhattisgarh notebook every Sunday."
+     ]
+    },
+    {
+     "h": "First attempt vs repeat attempt",
+     "points": [
+      "First attempt: finish NCERTs and standard books, build Chhattisgarh notes, and start writing answers by the sixth month.",
+      "Failed Prelims: check whether you lost marks in Part 2 (Chhattisgarh) or to negative marking, and fix that area first.",
+      "Failed Mains: find the paper where marks were lowest; often it is GS II maths, GS IV philosophy or the Language paper.",
+      "Reached interview: revise and keep writing; prepare to speak on Chhattisgarh's tribes, districts and development issues."
+     ]
+    },
+    {
+     "h": "Last 30 days before Prelims",
+     "points": [
+      "Days 1–10: revise Chhattisgarh GK fully, then polity and history; full mock of both papers every two days.",
+      "Days 11–20: revise geography, economy, science and 12 months of current affairs, especially Chhattisgarh's.",
+      "Days 21–27: solve the last three CGPSC Prelims papers in timed conditions.",
+      "Days 28–30: short notes, Chhattisgarhi words and idioms, and rest."
+     ]
+    },
+    {
+     "h": "Using CGPSC previous papers",
+     "points": [
+      "List Chhattisgarh questions from old Prelims by theme – tribes, festivals, rivers, dynasties, schemes – to see what repeats.",
+      "Use old Aptitude Test papers to practise Hindi and Chhattisgarhi passages.",
+      "Use old Mains papers to learn the short, medium and long question formats.",
+      "Compare provisional and final answer keys to learn which facts were disputed."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "How long should I prepare for CGPSC?",
+     "About 10–12 months for most first-time candidates. The Mains syllabus is wide, with seven compulsory papers, so start answer writing and maths practice early instead of waiting for the Prelims result."
+    ],
+    [
+     "How can I prepare Chhattisgarh GK quickly?",
+     "Make one Chhattisgarh notebook with sections for history, geography, tribes, culture, economy, administration and schemes. Fill it from one standard source and the state's Economic Survey, then revise weekly and test yourself with topic-wise mocks."
+    ],
+    [
+     "What should CGPSC repeaters focus on?",
+     "Look at your marks paper by paper. Prelims repeaters should improve Chhattisgarh accuracy and reduce wrong guesses. Mains repeaters should strengthen their weakest paper, since each needs 33% (23% reserved) and all seven count in merit."
+    ],
+    [
+     "Can I prepare for CGPSC while working?",
+     "Yes, with 4–5 focused hours a day: news in the morning, GS or Chhattisgarh GK and maths in the evening, and essays and tests at weekends. Follow one source per subject and revise often."
+    ]
+   ]
+  },
+  "books": {
+   "intro": [
+    "The CGPSC book list combines standard national books with Chhattisgarh sources and language books. Laxmikanth, Spectrum, Leong, Ramesh Singh and Shankar IAS cover the national part. For Chhattisgarh, the latest Economic Survey and state budget are the most reliable sources, supported by one Chhattisgarh GK book of your choice. Old data in guides is a common source of wrong answers, so always update figures from the official documents.",
+    "The Language paper and the Aptitude Test need separate practice from a Hindi grammar book and R.S. Aggarwal. This page explains which parts of each book matter for CGPSC, which parts you can skip, the reading order, what is enough, and the free official resources you should use. A short list revised three times works better than many books read once."
+   ],
+   "sections": [
+    {
+     "h": "How to use each book for CGPSC",
+     "points": [
+      "NCERTs: read History, Geography, Polity and Economics fully; for Science, cover the chapters linked to GS II Part 1 topics such as electricity, metals, polymers and human body systems.",
+      "Laxmikanth: Constitution, Union and state government, judiciary, centre–state relations and local government; add Chhattisgarh's government structure from official sources.",
+      "Ramesh Singh: national income, banking, monetary policy, public finance and reforms for GS III Part 1.",
+      "Shankar IAS Environment: biodiversity, pollution and waste management for Prelims and GS II Part 3.",
+      "Vasudev Nandan Prasad: sandhi, samas, prefixes and suffixes, tatsam–tadbhav and idioms for Mains Paper I and the Aptitude Test."
+     ]
+    },
+    {
+     "h": "Reading order",
+     "points": [
+      "Months 1–2: NCERTs plus a start on Chhattisgarh history and geography.",
+      "Months 3–4: Laxmikanth, Spectrum and Leong with the atlas, alongside Chhattisgarh culture and tribes.",
+      "Months 5–6: Ramesh Singh with the Chhattisgarh Economic Survey, and Shankar IAS.",
+      "From month 4: R.S. Aggarwal for maths and reasoning, and Hindi grammar, a little every day."
+     ]
+    },
+    {
+     "h": "What is enough",
+     "points": [
+      "One standard book per subject, revised three times, is enough for Part 1 of Prelims and most of Mains.",
+      "For Chhattisgarh, one GK book plus the latest Economic Survey and budget is enough.",
+      "For philosophy and sociology, short notes covering each syllabus line are enough.",
+      "For Chhattisgarhi, a basic grammar and literature summary with practice of passages is enough."
+     ]
+    },
+    {
+     "h": "Free official resources",
+     "points": [
+      "psc.cg.gov.in: previous papers, answer keys, syllabus and advertisements.",
+      "Government of Chhattisgarh: Economic Survey and budget documents.",
+      "NCERT e-books on the official NCERT portal.",
+      "Publications of the Chhattisgarh Rajbhasha Aayog for Chhattisgarhi language basics."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "Which book is best for Chhattisgarh GK?",
+     "Choose one standard Chhattisgarh GK book and stick to it. Update it with the latest Chhattisgarh Economic Survey and budget, because guides often carry old data. Reading several state books usually creates confusion in revision."
+    ],
+    [
+     "Which books cover CGPSC philosophy and sociology?",
+     "There is no single official book. Make short notes from standard sources for each syllabus line – Indian schools of philosophy, listed thinkers, Western philosophers and basic sociology concepts – and practise answers from old CGPSC Mains papers."
+    ],
+    [
+     "Do I need a separate book for Chhattisgarhi?",
+     "A short Chhattisgarhi grammar and literature guide is useful, along with Chhattisgarh Rajbhasha Aayog material where available. Most candidates need only the basics plus regular practice of passages, common words and idioms."
+    ],
+    [
+     "Where can I find official CGPSC previous papers?",
+     "CGPSC publishes question papers and answer keys on psc.cg.gov.in. Employment Junction also lists CGPSC previous year papers for free with no login. Use the final answer key to check your answers."
+    ]
+   ]
+  },
+  "mock-tests": {
+   "intro": [
+    "CGPSC mocks must prepare you for two Prelims papers with one-third negative marking and a qualifying bar in the Aptitude Test, and then for seven Mains papers that all count. Many candidates take only GS mocks and then struggle with the Aptitude Test's Hindi and Chhattisgarhi passages or numeracy. Plan mocks for both papers from the start, and add written Mains practice once your basics are in place.",
+    "Employment Junction gives free tests in Chhattisgarh GK, polity, history, geography, economy, environment, science, current affairs, and aptitude topics such as percentage, profit and loss, averages, data interpretation, number series, coding-decoding and direction. The sections below explain how to use them along with full-length practice and how to analyse each test so that weak areas are fixed before the exam."
+   ],
+   "sections": [
+    {
+     "h": "When to start and how many",
+     "points": [
+      "Start topic-wise tests after finishing each subject, from about the third month.",
+      "Start full-length mocks of both Prelims papers 3–4 months before the exam; about 20–25 sets are enough.",
+      "In the last month, take a full Paper I and Paper II mock every two days.",
+      "For Mains, write at least 5–6 full papers for each GS paper, plus Language and Essay practice."
+     ]
+    },
+    {
+     "h": "Section-wise analysis",
+     "points": [
+      "Split Paper I scores into Part 1 (India) and Part 2 (Chhattisgarh); state-specific gaps show up clearly in Part 2.",
+      "For Paper II, track accuracy in numeracy, reasoning, Hindi and Chhattisgarhi separately.",
+      "Count wrong answers per section and reduce guessing where the count is high.",
+      "Add every wrong fact to your Chhattisgarh or subject notes."
+     ]
+    },
+    {
+     "h": "Attempt strategy",
+     "points": [
+      "With 2 marks per question and about 0.67 deducted per wrong answer, guess only after removing two options.",
+      "In Paper I, solve Chhattisgarh questions you are sure of first, then Part 1.",
+      "In Paper II, secure 33% (23% reserved) first with easy questions, then try harder ones.",
+      "Keep the last 10 minutes to check the OMR sheet."
+     ]
+    },
+    {
+     "h": "Using our free tests",
+     "points": [
+      "Take the Chhattisgarh GK test first to find state-level gaps.",
+      "Use aptitude topic tests (percentage, averages, data interpretation, series) for Paper II and GS II Part 2.",
+      "Use the full-length General Studies mock for timing practice.",
+      "Repeat tests after two weeks; they are free and need no login."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "How many mock tests are needed for CGPSC Prelims?",
+     "About 20–25 full-length sets of both papers, plus topic-wise tests, are enough for most candidates. Analyse each mock section by section, especially the Chhattisgarh part of Paper I and the language part of Paper II."
+    ],
+    [
+     "Do I need mocks for the CGPSC Aptitude Test?",
+     "Yes. It is qualifying, but failing it ends your attempt. Practise numeracy, reasoning, and Hindi and Chhattisgarhi passages in timed mocks, so you clear 33% (23% reserved) comfortably on exam day."
+    ],
+    [
+     "Are Employment Junction CGPSC tests free?",
+     "Yes. All topic-wise tests on Employment Junction, including Chhattisgarh GK and aptitude topics, and the full-length General Studies mock are free with no login. You can repeat them as often as you like."
+    ],
+    [
+     "When should I start CGPSC Mains mock tests?",
+     "Start writing a few full papers before Prelims, and move to a regular Mains test schedule right after Prelims. All seven papers count and each has a minimum mark, so practise Language and Essay along with GS."
+    ]
+   ]
+  }
+ }
 }

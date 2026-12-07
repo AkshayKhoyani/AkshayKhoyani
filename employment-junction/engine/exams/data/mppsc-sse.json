@@ -693,5 +693,382 @@
    "upsc-cse",
    "science-technology"
   ]
- ]
+ ],
+ "deep": {
+  "syllabus": {
+   "intro": [
+    "The MPPSC State Service syllabus changed for the 2027 exam (notice dated 26 November 2026). Prelims Paper I now has named units on the Indian knowledge tradition, tribes of Madhya Pradesh, ICT and public health topics such as sickle cell anaemia, and the Mains General Studies papers are split into two parts of 150 marks each. Study from the new syllabus PDF, not from older guides built on the previous scheme.",
+    "Madhya Pradesh is present in nearly every unit – its dynasties, freedom struggle, geography, economy, tribes, dialects and writers. This page ranks the units by weight for both stages, shows where Prelims and Mains overlap, and lists the new or unusual areas that candidates tend to skip. Because the scheme is new, treat the official syllabus as the final word whenever a book or coaching note differs."
+   ],
+   "sections": [
+    {
+     "h": "High-priority units",
+     "points": [
+      "History, culture and literature of MP and the tribes of MP (heritage, PVTGs, folk culture, dialects) are separate Prelims units and also part of GS I and GS II in Mains.",
+      "Geography of India and MP – rivers, plateaus, forests, minerals, crops, irrigation projects – is in Prelims and in GS I Part B.",
+      "Constitutional system of India and MP, including MP's Governor, Assembly, High Court and three-tier Panchayati Raj, feeds Prelims and GS II Part A.",
+      "Economy of India and MP – SDGs, MSME, One District One Product, banking, trade – is in Prelims and GS III Part A.",
+      "Current events of MP, India and the world are a full Prelims unit and support every Mains paper."
+     ]
+    },
+    {
+     "h": "Medium and lower priority",
+     "points": [
+      "Medium: science, environment and health – the named topics such as nutrition, sickle cell anaemia, health policies and space achievements.",
+      "Medium: ICT – computers, AI, robotics, cyber security and e-governance – now a separate Prelims unit.",
+      "Medium: sociology (GS II Part B) and statistics and probability (GS III Part A).",
+      "Lower: general mental ability in GAT beyond Class X numeracy, since GAT is only qualifying for State Service."
+     ]
+    },
+    {
+     "h": "How the stages overlap",
+     "points": [
+      "Almost every Prelims Paper I unit has a matching Mains part, so one set of notes can serve both stages.",
+      "The Indian knowledge tradition in Prelims links to Indian philosophy in GS IV Part A and AYUSH and sanskaras in GS III Part B.",
+      "Tribes and folk culture of MP from Prelims are used in GS I history, GS II sociology and Hindi essays.",
+      "GAT's Hindi comprehension helps with Paper V (General Hindi), which is written in Hindi only."
+     ]
+    },
+    {
+     "h": "Units candidates skip but should not",
+     "points": [
+      "Entrepreneurship, management and personality development (GS IV Part B) – a full 150-mark part with its own 18-mark case study.",
+      "Psychology and psychotherapy basics in GS IV Part A.",
+      "MP dialects – Malvi, Nimadi, Bagheli and Bundeli – and ras and chhand in Paper V.",
+      "Official drafting – letters, circulars, orders, notifications and memoranda – in Paper VI."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "What changed in the MPPSC syllabus for 2027?",
+     "As per MPPSC's notice of 26 November 2026, Prelims papers became 300 marks each with negative marking, and new named units such as tribes of MP and ICT were added. Mains GS papers now have two 150-mark parts, and the interview carries 185 marks."
+    ],
+    [
+     "Which units matter most for MPPSC Prelims?",
+     "MP history and culture, tribes of MP, geography of India and MP, the constitutional system, economy of India and MP, and current events are the core. Science, health and ICT follow. Use the 2027 syllabus PDF to check each unit."
+    ],
+    [
+     "Is management part of the MPPSC Mains syllabus?",
+     "Yes. GS IV Part B covers entrepreneurship, business organisation and management, administration and management, and personality development, with a case study. It is worth 150 marks, so it cannot be skipped."
+    ],
+    [
+     "Are old MPPSC guides still useful for 2027?",
+     "Partly. Content on MP history, geography and polity is still useful, but the structure, marks and several units are new. Match every guide chapter with the 2027 syllabus PDF from mppsc.mp.gov.in before you rely on it."
+    ]
+   ]
+  },
+  "exam-pattern": {
+   "intro": [
+    "Under the 2027 scheme, MPPSC Prelims has two papers of 100 questions and 300 marks each: General Studies, and the General Aptitude Test (GAT). Each correct answer gets 3 marks and each wrong answer loses 1. For State Service, Mains shortlisting is based on Paper I, while GAT is only qualifying; for the State Forest Service, both papers are added.",
+    "Mains has six descriptive papers worth 1500 marks: four GS papers of 300 marks (each in two 150-mark parts), General Hindi and Grammar (200) and Hindi Essay and Draft Writing (100). The interview carries 185 marks, so the final merit is out of 1685. Every Prelims and Mains paper needs at least 40% (30% for SC, ST, OBC, EWS and PwD)."
+   ],
+   "sections": [
+    {
+     "h": "What each paper tests",
+     "points": [
+      "Prelims Paper I (2 hours): India and MP history, geography, polity, economy, science and health, ICT, tribes and current events.",
+      "GAT (2 hours): comprehension, communication, reasoning, decision making, Class X numeracy and Hindi passages without English translation.",
+      "GS I to GS IV: each 150-mark part mixes very short, short and long answers – for example, GS I parts use about 20-, 60- and 200-word answers, and GS IV parts add an 18-mark case study.",
+      "Paper V tests Hindi grammar, translation, administrative terms and MP dialects; Paper VI tests a 1000-word essay, a 500-word essay and official drafting."
+     ]
+    },
+    {
+     "h": "How marks become the final merit",
+     "points": [
+      "Up to 20 times the category-wise vacancies are called to Mains, based on Paper I (State Service).",
+      "All six Mains papers (1500 marks) count, including the two Hindi papers worth 300 marks together.",
+      "About 3 times the posts are called to the 185-mark interview; final merit = Mains + interview = 1685.",
+      "Failing the 40% (30% reserved) minimum in any single paper removes you from the merit list."
+     ]
+    },
+    {
+     "h": "Negative-marking maths and time",
+     "points": [
+      "With +3 and −1, a guess between two options has an expected gain of +1 mark, while a blind guess among four has an expected gain of zero.",
+      "So attempt when you can remove even one option, and avoid pure blind guesses that add risk without expected gain.",
+      "Each Prelims paper gives 72 seconds per question; keep 10 minutes to check the OMR.",
+      "In a 150-mark GS part, a 2-mark answer should take about 2 minutes and a 10- or 11-mark answer about 12 minutes."
+     ]
+    },
+    {
+     "h": "Common mistakes in this format",
+     "points": [
+      "Treating GAT as easy; under the new scheme it still needs 40% (30% reserved) with negative marking.",
+      "Writing beyond the 20/60/200-word limits and running out of time in the second half of a part.",
+      "Writing GS in English and neglecting Hindi practice, though Papers V and VI carry 300 marks.",
+      "Skipping the case studies, which carry 18 marks each in GS IV."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "What is the MPPSC Prelims marking scheme from 2027?",
+     "Each paper has 100 questions for 300 marks. A correct answer gets 3 marks and 1 mark is deducted for each wrong answer (score = 3R − W). Unattempted questions get zero."
+    ],
+    [
+     "Is GAT counted in MPPSC State Service merit?",
+     "No. For the State Service, GAT is qualifying and its marks are not added to the Prelims merit. You still need the minimum marks in it. For the State Forest Service, marks of both papers are added."
+    ],
+    [
+     "How are MPPSC Mains GS papers structured?",
+     "Each GS paper has 300 marks in two parts of 150 marks, each part written in 3 hours. Parts have very short, short and long answers with word limits, and GS IV parts also have an 18-mark case study."
+    ],
+    [
+     "What is the MPPSC final merit total?",
+     "Mains carries 1500 marks and the interview 185, so the final merit is out of 1685 under the 2027 scheme. Prelims is only for screening and its marks are never added to the final total."
+    ]
+   ]
+  },
+  "eligibility": {
+   "intro": [
+    "MPPSC State Service eligibility needs a bachelor's degree and a minimum age of 21, with the upper age limit and relaxations fixed by the Madhya Pradesh government and printed in each advertisement. Reservation and age relaxation are given only to bona fide residents of MP, so other-state candidates should read the general category limit carefully before applying. The upper limits can change between cycles, so never rely on an old advertisement.",
+    "Because the same Prelims also feeds the State Forest Service of Madhya Pradesh, some posts have extra degree and physical requirements. Two Mains papers must be written in Hindi, which is effectively a language requirement for every candidate. This page explains post-wise differences, a worked age example, the documents MPPSC checks, and the common reasons forms get rejected at scrutiny or verification."
+   ],
+   "sections": [
+    {
+     "h": "Post-wise differences",
+     "points": [
+      "State Service posts such as Deputy Collector, Naib Tahsildar and Janpad Panchayat CEO need any graduate degree unless the advertisement says otherwise.",
+      "State Forest Service posts (Assistant Conservator of Forest and Forest Ranger) need a degree in the subjects listed in their advertisement and have physical standards and tests.",
+      "DSP and other uniformed posts have height, chest and eyesight standards given in the advertisement.",
+      "MP domiciles get category reservation and higher age limits; others compete in the unreserved category."
+     ]
+    },
+    {
+     "h": "How age is calculated – worked example",
+     "points": [
+      "Rule: age is counted on the date fixed in the advertisement – often 1 January of the stated year.",
+      "Example: if the date is 1 January 2027, a candidate born on 15 March 2005 is 21 years 9 months old and meets the minimum age.",
+      "A candidate born on 15 March 2006 is only 20 on 1 January 2027 and cannot apply for that cycle.",
+      "For the upper limit, use the maximum for your category in the advertisement and check your age on the same date.",
+      "Relaxations for MP domiciles, reserved categories, women and government employees are applied only as listed."
+     ]
+    },
+    {
+     "h": "Documents checked",
+     "points": [
+      "Degree and marksheets showing that the qualification was completed by the required date.",
+      "High school certificate for date of birth.",
+      "MP domicile (mool niwas) certificate and caste certificate from MP's competent authority; OBC non-creamy layer and EWS certificates where claimed.",
+      "PwD, ex-servicemen and government-employee certificates, if relaxation is claimed."
+     ]
+    },
+    {
+     "h": "Common reasons for rejection",
+     "points": [
+      "Other-state candidates claiming reservation or domicile age relaxation.",
+      "Caste or EWS certificates issued by another state or outside the allowed validity.",
+      "Mismatch of name or date of birth between the form and the high school certificate.",
+      "Applying for forest posts without the required degree subjects."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "What is the minimum age for MPPSC State Service?",
+     "The minimum age is 21 years on the date fixed in the advertisement. The upper age limit and relaxations depend on domicile and category and are given in each advertisement, so check the latest one on mppsc.mp.gov.in."
+    ],
+    [
+     "Can candidates from other states apply for MPPSC?",
+     "Yes. Any Indian citizen with a graduate degree who meets the age limit can apply. Reservation and age relaxation are only for bona fide residents of MP, so other-state candidates apply in the unreserved category."
+    ],
+    [
+     "Do I need to know Hindi for MPPSC?",
+     "Yes, in practice. Paper V (General Hindi and Grammar) and Paper VI (Hindi Essay and Draft Writing) must be written in Hindi and carry 300 Mains marks together. GAT also has Hindi passages without English translation."
+    ],
+    [
+     "Are there separate rules for State Forest Service?",
+     "Yes. ACF and Forest Ranger posts use the same Prelims but need degrees in specified subjects and have physical standards. For forest posts, both Prelims papers are counted. Read the separate forest advertisement for full details."
+    ]
+   ]
+  },
+  "preparation-strategy": {
+   "intro": [
+    "The 2027 MPPSC scheme changes how you should prepare. Prelims now has −1 for each wrong 3-mark answer, so accuracy matters more than before. Mains has eight GS parts of 150 marks with strict word limits, plus 300 marks of Hindi papers. A plan that only reads books, without daily MCQ practice and answer writing, will not work for this pattern.",
+    "The timetables below divide each day between national GS, MP-specific units, Hindi and writing. They also show what repeaters from the old pattern should change, how to use the last 30 days before Prelims, and how to use MPPSC previous papers when the scheme has just changed. Adjust the hours to your situation, but keep MCQs, writing and Hindi in every week."
+   ],
+   "sections": [
+    {
+     "h": "Sample daily timetable",
+     "points": [
+      "Full-time (8–9 hours): 2 hours national GS, 1.5 hours MP history, geography, tribes and economy, 1 hour news, 1.5 hours answer writing (two parts' short answers), 1 hour MCQs, 1 hour Hindi grammar or essay.",
+      "Working aspirant (4–5 hours): 45 minutes of news in the morning; in the evening 1.5 hours GS or MP topics, 45 minutes MCQs and 45 minutes answer writing.",
+      "Weekend: one Hindi essay with one official draft, one GAT practice set and one GS test.",
+      "Revise your MP notebook every week."
+     ]
+    },
+    {
+     "h": "First attempt vs repeat attempt",
+     "points": [
+      "First attempt: build MP basics from official sources and standard books; start short answers in the third month.",
+      "Repeaters from the old scheme: add the new units (ICT, tribes, health topics, entrepreneurship and management) and practise with negative marking.",
+      "Failed Mains: check which GS part was weakest and practise its exact word limits.",
+      "Reached interview: keep writing and prepare MP issues and your district for the 185-mark interview."
+     ]
+    },
+    {
+     "h": "Last 30 days before Prelims",
+     "points": [
+      "Days 1–10: revise MP units and polity; one full mock of both papers every two days.",
+      "Days 11–20: revise geography, economy, science, health and ICT, and 12 months of MP and national news.",
+      "Days 21–27: timed mocks with 3R − W scoring; note how many blind guesses you made.",
+      "Days 28–30: short notes, Hindi passages and rest."
+     ]
+    },
+    {
+     "h": "Using MPPSC previous papers",
+     "points": [
+      "Old Prelims papers still show the MP facts MPPSC likes – dynasties, tribes, rivers, schemes – so classify them by unit.",
+      "Score old papers with the new 3R − W rule to practise careful attempts.",
+      "Use old Mains questions for content, but rewrite answers in the new word limits of each part.",
+      "Read the 2027 syllabus PDF along with old papers to see what is new and has no previous questions yet."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "How should I change my MPPSC strategy for 2027?",
+     "Practise MCQs with the new −1 negative marking, cover the new syllabus units, and write answers in the word limits given for each 150-mark GS part, such as 20/60/200 words in GS I. Also give regular time to the two Hindi papers, which carry 300 marks."
+    ],
+    [
+     "How long does MPPSC preparation take?",
+     "Most first-time candidates need about 10–12 months for Prelims and Mains together. Working aspirants may need longer. Since MPPSC plans more than one State Service exam a year from 2027, follow the latest calendar."
+    ],
+    [
+     "Are old MPPSC previous papers useful now?",
+     "Yes, for content. MP history, geography, tribes and polity questions still repeat in style. But score them with the new 3R − W rule and match them to the new syllabus, since the pattern changed."
+    ],
+    [
+     "Can I write MPPSC Mains in English?",
+     "GS Papers I to IV can be written in Hindi or English. Papers V and VI must be written in Hindi. Many English-medium candidates still lose marks by not practising Hindi writing early."
+    ]
+   ]
+  },
+  "books": {
+   "intro": [
+    "For MPPSC, standard books such as Laxmikanth, Spectrum, Singhania, Leong, Ramesh Singh and Shankar IAS cover the national units. The Madhya Pradesh part – history, tribes, folk culture, geography, economy and schemes – is best built from official state publications, the MP Economic Survey and the state budget, since private guides often carry outdated data. Keep one MP notebook and update it every year.",
+    "The two Hindi papers need a grammar book and regular writing, and GAT needs R.S. Aggarwal-type practice. This page explains which parts of each book matter for the 2027 syllabus, the order of reading, what is enough, and the free official resources to use. A short, fixed list revised several times is the safest approach to a newly changed syllabus."
+   ],
+   "sections": [
+    {
+     "h": "How to use each book for MPPSC",
+     "points": [
+      "NCERTs: read History, Geography, Polity, Economics fully; for Science, cover nutrition, human body, diseases and environment chapters linked to the health units.",
+      "Laxmikanth: Constitution, Union executive, Parliament, judiciary, constitutional bodies and Panchayati Raj; add MP's institutions from state sources.",
+      "Nitin Singhania: art forms, literature, festivals and heritage sites for Indian cultural heritage; add MP's World Heritage sites and folk arts.",
+      "Ramesh Singh: banking, RBI, SEBI, NBFCs, trade and taxation for Prelims economy and GS III Part A.",
+      "Vasudev Nandan Prasad: sandhi, samas, muhavare, lokoktiyan, synonyms and spelling for Paper V."
+     ]
+    },
+    {
+     "h": "Reading order",
+     "points": [
+      "Months 1–2: NCERTs and the 2027 syllabus, with MP history and geography basics.",
+      "Months 3–4: Laxmikanth, Spectrum, Leong and Singhania, plus MP tribes and folk culture.",
+      "Months 5–6: Ramesh Singh with the MP Economic Survey and budget, and Shankar IAS.",
+      "From month 3: daily Hindi grammar and weekly GAT practice from R.S. Aggarwal."
+     ]
+    },
+    {
+     "h": "What is enough",
+     "points": [
+      "One standard book per subject plus official MP data, revised three times, is enough.",
+      "For Mains-only parts such as psychology, entrepreneurship and management, short notes for each syllabus line are enough.",
+      "For ICT and health units, NCERT basics plus current developments are enough.",
+      "For Hindi drafting, learning the formats of letters, orders, circulars and notifications and writing them weekly is enough."
+     ]
+    },
+    {
+     "h": "Free official resources",
+     "points": [
+      "mppsc.mp.gov.in: the 2027 exam plan and syllabus PDF, previous papers, answer keys and notices.",
+      "Government of MP: Economic Survey and budget documents.",
+      "MP government department websites for schemes, including tribal welfare programmes.",
+      "NCERT e-books on the official NCERT portal."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "Which book is best for MP GK?",
+     "There is no official MP GK book. Build MP notes from official sources – the MP Economic Survey, budget documents and department websites – along with one standard MP GK book. Update figures every year, as guides often carry old data."
+    ],
+    [
+     "Which books cover tribes of MP?",
+     "Use official MP tribal welfare department material, state publications and one MP GK book for tribes, PVTGs, festivals, arts and tribal personalities. Prelims now has a separate unit on tribes of MP, so cover it fully."
+    ],
+    [
+     "Do I need books for entrepreneurship and management?",
+     "Short notes covering each line of GS IV Part B are enough – entrepreneurship, business organisation, management principles and personality development. Practise the case study format along with the theory."
+    ],
+    [
+     "Where can I get MPPSC previous papers?",
+     "MPPSC publishes papers and answer keys on mppsc.mp.gov.in. Employment Junction also lists MPPSC previous year papers for free with no login. Score them with the new 3R − W rule for practice."
+    ]
+   ]
+  },
+  "mock-tests": {
+   "intro": [
+    "MPPSC mocks need to change with the 2027 scheme. Prelims is now 3 marks per correct answer and −1 per wrong answer in both papers, with a 40% minimum (30% reserved) in each. A candidate who guesses freely can lose the qualifying mark in GAT or the cut-off in Paper I. Mocks are the place to learn how many questions to attempt, and the old habit of attempting everything must be dropped.",
+    "Employment Junction offers free topic-wise tests in MP GK, polity, history, geography, economy, environment, science, current affairs and GAT topics such as data interpretation, number system, percentage, coding-decoding, blood relation and direction problems, plus a full-length General Studies mock. Use them as described below, score yourself with the 3R − W rule, and record your section-wise accuracy after every test."
+   ],
+   "sections": [
+    {
+     "h": "When to start and how many",
+     "points": [
+      "Start topic-wise tests in the third month, after each subject is complete.",
+      "Start full-length mocks of both Prelims papers 3–4 months before the exam; 20–25 sets are enough.",
+      "In the last month, take a full mock every two days and analyse it the next day.",
+      "For Mains, write at least 4–5 full tests for each GS part and the two Hindi papers."
+     ]
+    },
+    {
+     "h": "Section-wise analysis",
+     "points": [
+      "Split Paper I into MP units (history, geography, tribes, economy, current events) and national units.",
+      "For GAT, track numeracy, reasoning and Hindi comprehension separately.",
+      "Note how many wrong answers came from blind guesses; with −1 each, they cancel your correct answers.",
+      "Rewrite the facts behind every wrong answer into your MP or subject notes."
+     ]
+    },
+    {
+     "h": "Attempt strategy for the 3R − W pattern",
+     "points": [
+      "Attempt every question where you can remove at least one option; avoid pure blind guesses.",
+      "In GAT, secure the 40% (30% reserved) mark first with easy questions, then take harder ones.",
+      "In Paper I, answer MP questions you know first, since they are often quick.",
+      "Fill the OMR in batches and keep 10 minutes for checking."
+     ]
+    },
+    {
+     "h": "Using our free tests",
+     "points": [
+      "Start with the MP GK test to see your state-level gaps.",
+      "Use GAT topic tests (number system, percentage, data interpretation, reasoning) weekly.",
+      "Use the full-length GS mock for timing practice and score it as 3R − W.",
+      "Repeat each test after two weeks; they are free and need no login."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "How many mock tests are needed for MPPSC Prelims?",
+     "About 20–25 full sets of both papers, plus topic-wise tests, are enough for most candidates. Score every mock with the 3R − W rule and track how many blind guesses you made in each section."
+    ],
+    [
+     "Should I attempt all questions in MPPSC Prelims?",
+     "No. With −1 for a wrong 3-mark answer, a pure blind guess has zero expected gain. Attempt questions where you can remove at least one option, and leave the rest blank."
+    ],
+    [
+     "Are Employment Junction MPPSC tests free?",
+     "Yes. All topic-wise tests, including MP GK and GAT topics, and the full-length GS mock are free with no login. You can repeat them as often as you like on any device."
+    ],
+    [
+     "When should I start MPPSC Mains test series?",
+     "Write a few full GS parts and Hindi papers before Prelims, then start a regular Mains test routine right after Prelims. Practise the word limits of each part and the case studies in GS IV."
+    ]
+   ]
+  }
+ }
 }

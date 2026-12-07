@@ -543,5 +543,367 @@
    "upsc-cse",
    "science-technology"
   ]
- ]
+ ],
+ "deep": {
+  "syllabus": {
+   "intro": [
+    "The BPSC CCE syllabus looks short on paper, but each unit carries a Bihar layer that most national-level books do not cover. In Prelims, one General Studies paper of 150 questions mixes national topics with Bihar history, geography, economy and the state's role in the freedom movement. In Mains, GS I, GS II and the Essay carry 900 merit marks and reuse the same depth.",
+    "Because General Hindi and the optional subject are only qualifying, the real Mains competition is in GS I, GS II and the Essay. This page ranks the topics by the weight they usually get in BPSC papers, shows where Prelims and Mains overlap, and lists the parts aspirants often skip even though BPSC keeps asking them. Always cross-check with the syllabus printed in the latest CCE advertisement on bpsc.bihar.gov.in."
+   ],
+   "sections": [
+    {
+     "h": "High-priority topics and why they score",
+     "points": [
+      "Modern Indian history with Bihar's role in the national movement – Champaran, Kunwar Singh in 1857, Quit India in Bihar, peasant movements – appears in Prelims and in GS I every cycle.",
+      "Indian polity with the political and administrative system of Bihar, including Panchayati Raj in Bihar, is a fixed block in GS II and gives steady MCQs in Prelims.",
+      "Economy of Bihar – agriculture, migration, floods, state finances and schemes – is asked in GS II; the Bihar Economic Survey is the most useful single source for data.",
+      "Current events of national, international and Bihar importance carry a large share of Prelims questions and also feed GS I and the Essay."
+     ]
+    },
+    {
+     "h": "Medium and low priority topics",
+     "points": [
+      "Medium: General Science (physics, chemistry, biology at everyday level) – it gives a fair number of Prelims questions but needs only NCERT-level depth.",
+      "Medium: Geography of India and Bihar – physical divisions of Bihar, rivers such as the Kosi and Gandak, floods and soils – useful in both stages.",
+      "Medium: Science and technology and its role in Bihar's development, which forms a separate unit in GS II.",
+      "Lower: General Mental Ability in Prelims – usually a smaller block of questions, but quick marks if your basic arithmetic is sound."
+     ]
+    },
+    {
+     "h": "Overlap between stages, and topics people skip",
+     "points": [
+      "Almost every Prelims unit (history, polity, economy, geography, science, current events) reappears in GS I or GS II, so make one set of notes and add answer-writing points to it.",
+      "Ancient and medieval Bihar (Magadh, Mauryas, Guptas, Nalanda, Vikramshila, Sher Shah) is mainly a Prelims area, while GS I focuses more on modern history and culture.",
+      "Essay topics often draw on Bihar's development issues – migration, floods, education, women's empowerment – so Mains GS notes double as essay material.",
+      "Indian culture – art, architecture and literature from ancient to modern times – is in the GS I syllabus.",
+      "Statistics questions involving averages, percentages and reading tables are skipped by humanities students, yet they are among the most scoring in GS I.",
+      "General Hindi precis (sankshepan) and grammar are skipped by confident Hindi speakers; the 30% qualifying bar still eliminates some candidates."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "Which part of the BPSC syllabus carries the most weight?",
+     "For final merit, GS I, GS II and the Essay (300 marks each) decide your rank. Within them, modern history with Bihar's role, polity and Bihar's administration, economy of India and Bihar, and current events take most of the marks. In Prelims, history, polity, current affairs and science together cover most questions."
+    ],
+    [
+     "Is the optional subject syllabus the same as the graduation syllabus?",
+     "The optional paper follows the subject syllabus published by BPSC, which is broadly at graduation level. Since it is now an objective, qualifying paper, you only need to clear the minimum marks, so choose a subject you studied in college and revise its core topics."
+    ],
+    [
+     "How important is Bihar GK in BPSC?",
+     "Very important. Bihar history, geography, economy, polity and current affairs appear in Prelims and in both GS papers of Mains. Bihar-specific examples and data also improve Essay and GS answers, which is where merit is decided."
+    ],
+    [
+     "Does BPSC change the CCE syllabus often?",
+     "The broad syllabus has been stable, but the scheme changed when the optional paper became objective and qualifying. Always read the syllabus attached to the latest integrated CCE advertisement before starting, as BPSC publishes the detailed syllabus there."
+    ]
+   ]
+  },
+  "exam-pattern": {
+   "intro": [
+    "BPSC CCE is a three-stage exam: an objective Prelims for screening, a written Mains and an interview. Only the Mains merit papers and the interview decide the final rank – 900 Mains marks from GS I, GS II and the Essay plus 120 interview marks, a total of 1020. General Hindi (100 marks) and the objective optional paper (100 marks) must be passed, but their marks are not added.",
+    "Prelims rewards breadth and careful guessing because of the one-fourth negative marking. Mains rewards structured answers that use Bihar facts and data, and the interview checks your awareness of Bihar and your suitability for posts such as SDM and DSP. The details below follow the scheme in recent BPSC notifications, so confirm any change in the advertisement of your own CCE cycle."
+   ],
+   "sections": [
+    {
+     "h": "What each paper actually tests",
+     "points": [
+      "Prelims General Studies (150 questions, 150 marks, 2 hours): breadth across history, polity, geography, economy, science, current events and mental ability, with Bihar questions spread through the paper.",
+      "General Hindi (Mains, qualifying 30%): essay, grammar, precis and comprehension at about secondary level – it checks basic Hindi writing, not literature.",
+      "GS I (300 marks): modern history and culture with Bihar's role, current events, and a numerical part on statistics, graphs and diagrams.",
+      "GS II (300 marks): Indian polity and Bihar's administration, Indian and Bihar economy, geography, and science and technology in India's and Bihar's development.",
+      "Essay (300 marks) and the objective optional paper (100 marks, qualifying): the Essay tests structure and argument; the optional tests subject knowledge through MCQs."
+     ]
+    },
+    {
+     "h": "How marks become the final merit",
+     "points": [
+      "Prelims marks only decide who goes to Mains; they are never added to the final total.",
+      "If you fail General Hindi or the optional paper, your GS and Essay answer books are not considered for merit – so these papers can end an attempt.",
+      "Final merit = GS I + GS II + Essay (900) + interview (120). Post allotment follows rank, category and the post preferences you give, as per the notification.",
+      "Tie-breaking rules, minimum marks for the optional paper and normalisation details, if any, are printed in each advertisement."
+     ]
+    },
+    {
+     "h": "Time management, negative marking and common mistakes",
+     "points": [
+      "In Prelims you get 120 minutes for 150 questions – about 48 seconds per question – so do a first pass of sure answers in about 70 minutes and a second pass for doubtful ones.",
+      "With +1 for a correct answer and −0.25 for a wrong one, a guess between two options gives an expected gain of +0.375, while a blind guess among four gives about +0.06 – so guess only after removing at least one option.",
+      "In GS I, keep 30–40 minutes for the statistics section; leaving it to the end is a common reason for unfinished papers.",
+      "Not reading the OMR instructions of the current cycle – check the admit card and notice for any special 'not attempted' instruction.",
+      "Treating General Hindi as a formality and writing a weak precis, which can push marks near the 30% line.",
+      "Writing GS answers without Bihar examples, data or schemes, which makes answers look generic to the examiner."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "How many questions are there in BPSC Prelims?",
+     "Recent CCE Prelims have one General Studies paper of 150 questions for 150 marks in 2 hours, with one-fourth (0.25) mark deducted for each wrong answer. Always confirm the scheme and OMR instructions in the latest advertisement and admit card."
+    ],
+    [
+     "What happens if I fail General Hindi in BPSC Mains?",
+     "General Hindi is qualifying with a 30% minimum. If you do not reach it, your merit papers are not counted and you cannot reach the interview, however well you did in GS and the Essay."
+    ],
+    [
+     "How much does the interview matter in BPSC?",
+     "The interview carries 120 of the 1020 final marks, roughly 12% of the total. Since many candidates have close Mains scores, a good interview often decides whether you get a top post such as SDM or DSP."
+    ],
+    [
+     "Is there negative marking in the optional paper?",
+     "The optional paper is objective and qualifying. Whether wrong answers are penalised, and the exact minimum marks, are given in the notification of each cycle, so read the scheme for your CCE and practise accordingly."
+    ]
+   ]
+  },
+  "eligibility": {
+   "intro": [
+    "BPSC CCE eligibility looks simple – a graduate degree and an age window – but the minimum age differs by post and the relaxations depend on Bihar residence. One CCE fills many posts, and some posts, such as Deputy Superintendent of Police, add physical standards. Candidates from outside Bihar can apply, but only as Unreserved candidates, with no age relaxation.",
+    "Age is counted on the date fixed in each notification, usually 1 August of the year. Many forms are rejected not because the candidate is ineligible, but because certificates are in the wrong format or issued after the cut-off date. This page explains these points with a worked example and a document checklist, based on recent BPSC notices and verification programmes."
+   ],
+   "sections": [
+    {
+     "h": "Post-wise differences",
+     "points": [
+      "The minimum age is 20, 21 or 22 years depending on the post, so a young graduate may be eligible for some posts in a CCE but not others.",
+      "Police posts such as DSP have physical standards (height, chest, eyesight) given in the notification; you are checked for them before final selection.",
+      "Some posts may require a specific qualification; read the post table of the advertisement before filling in preferences.",
+      "Reserved posts (SC, ST, EBC, BC, EWS) are available only to permanent residents of Bihar; others compete only for Unreserved posts."
+     ]
+    },
+    {
+     "h": "How age is calculated – worked example",
+     "points": [
+      "Age is counted 'as on' the date in the notification – usually 1 August of the year; use the exact date printed in your CCE advertisement.",
+      "Example: if the cut-off date is 1 August 2026 and the maximum age is 37 years, an Unreserved man born on 2 August 1989 is 36 years old on that date and is eligible.",
+      "In the same example, a man born on 1 July 1988 is already 38 on 1 August 2026, so he is over-age unless he belongs to a category with a higher limit.",
+      "Upper limits are usually 37 for Unreserved men, 40 for Unreserved women and BC/EBC, and 42 for SC/ST of Bihar; PwBD and other relaxations are added as per rules."
+     ]
+    },
+    {
+     "h": "Documents checked at verification",
+     "points": [
+      "Graduation degree and marksheets showing the result was declared by the cut-off date in the notification.",
+      "Matriculation certificate as proof of date of birth – the date in your form must match it exactly.",
+      "Caste certificate, non-creamy layer certificate (for BC/EBC) or EWS certificate issued by the competent authority of Bihar, in the format and validity period the notice asks for.",
+      "Recent document verification programmes, such as the one for the 71st CCE, list the exact papers to bring – read that notice when it is published."
+     ]
+    },
+    {
+     "h": "Common reasons forms get rejected",
+     "points": [
+      "Claiming BC, EBC or EWS without a valid Bihar certificate dated within the allowed window.",
+      "Wrong date of birth or name spelling compared with the matriculation certificate.",
+      "Candidates from other states claiming reserved category or women's relaxation meant only for Bihar residents.",
+      "Final-year students whose degree result came after the date allowed in the notification."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "On what date is age calculated for BPSC CCE?",
+     "Age is counted on the date fixed in each notification, usually 1 August of the year. For example, if the date is 1 August 2026, compare your date of birth with that date. Use the exact date in your CCE advertisement, as BPSC states it there."
+    ],
+    [
+     "Can final-year students apply for BPSC CCE?",
+     "It depends on the cut-off date for the degree in the notification. Final-year students should read the advertisement carefully; if the degree must be completed by a certain date and your result comes later, your candidature can be cancelled at verification."
+    ],
+    [
+     "Do women from other states get age relaxation in BPSC?",
+     "No. Women's age relaxation and reservation are for Bihar residents as per the notification. A woman from another state applies as Unreserved and follows the Unreserved age limit stated in the advertisement."
+    ],
+    [
+     "Is there a physical test for BPSC DSP?",
+     "The CCE has no separate physical endurance test in its scheme, but DSP and some other posts have physical and medical standards given in the notification. Candidates who do not meet them are not appointed to those posts, so check them before giving preferences."
+    ]
+   ]
+  },
+  "preparation-strategy": {
+   "intro": [
+    "BPSC CCE preparation has one special feature: the gap between Prelims and Mains is often only a few months, and Mains has three heavy merit papers. So Mains answer writing must start before Prelims. Your daily plan should mix MCQ practice for the 150-question Prelims, answer writing for GS I, GS II and the Essay, and regular Bihar current affairs.",
+    "The timetables below are built around this need. They assume you use the official syllabus as a checklist and BPSC previous year papers as your guide to depth. A repeater should not repeat the same plan; instead, use your last scorecard and the stage where you failed to decide exactly which part of the plan to change, and keep the rest."
+   ],
+   "sections": [
+    {
+     "h": "Sample daily timetable",
+     "points": [
+      "Full-time (8–9 hours): 2 hours of a core GS subject, 1.5 hours of Bihar-specific topics, 1 hour of newspaper and Bihar current affairs, 1.5 hours of answer writing (2 GS answers plus one essay outline), 1 hour of MCQ practice, and 1 hour of revision.",
+      "Working aspirant (4–5 hours): 1 hour before work for newspaper and Bihar news, 2 hours in the evening for one GS subject plus Bihar notes, 45 minutes for 2 answers, and 30 minutes of MCQs.",
+      "Weekends: one full essay, one statistics practice set for GS I, and one sectional Prelims test.",
+      "Keep one weekly slot for General Hindi grammar and precis so the qualifying paper never becomes a risk."
+     ]
+    },
+    {
+     "h": "First attempt vs repeat attempt",
+     "points": [
+      "First attempt: build NCERT basics, finish one standard book per subject, and create a Bihar notebook covering history, geography, economy and schemes.",
+      "Repeater who failed Prelims: your problem is usually accuracy, not coverage – analyse past OMR answers and cut down guesses with low elimination.",
+      "Repeater who failed Mains: get your answers checked, add Bihar data and examples, and practise the statistics section and essay structure.",
+      "Repeater who reached the interview: do not restart from zero – revise, update current affairs, and keep writing so the next Mains is stronger."
+     ]
+    },
+    {
+     "h": "Last 30 days before Prelims",
+     "points": [
+      "Days 1–10: revise polity, modern history and Bihar notes; take one full mock every second day.",
+      "Days 11–20: revise geography, economy, science and the last 12 months of national and Bihar current affairs.",
+      "Days 21–27: solve the last three BPSC Prelims papers in timed conditions and revise the mistakes.",
+      "Days 28–30: only short notes and formulas; sleep on time and practise filling the OMR as per the latest instructions."
+     ]
+    },
+    {
+     "h": "How to use BPSC previous year papers",
+     "points": [
+      "Sort old Prelims questions by unit to see how often Bihar history, Bihar geography and current affairs appear.",
+      "Note repeated themes, such as Bihar's freedom fighters, rivers, Panchayati Raj and the state economy, and revise them first.",
+      "Use old Mains GS papers to practise the exact question styles, especially the statistics and data questions of GS I.",
+      "Read old Essay topics to see BPSC's preference for social and Bihar development themes, then outline at least 20 of them."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "How many months are needed to prepare for BPSC CCE?",
+     "Most first-time aspirants need about 10–12 months for Prelims and Mains together. Working aspirants may need longer. The key is to start Mains answer writing early, because the gap after Prelims is usually short."
+    ],
+    [
+     "Should I prepare Prelims and Mains together for BPSC?",
+     "Yes. Almost all Prelims units appear in GS I and GS II. Studying them together saves time and lets you start writing answers before Prelims, so you are not rushed when the Mains schedule is announced."
+    ],
+    [
+     "How can a working professional prepare for BPSC?",
+     "Use 4–5 hours a day: mornings for newspapers and Bihar news, evenings for one subject and two answers, and weekends for tests and essays. Choose one standard book per subject and avoid collecting too many notes."
+    ],
+    [
+     "What should repeaters change in their BPSC strategy?",
+     "Find the stage where you failed. Prelims failures need accuracy and mock analysis, Mains failures need better answers with Bihar data and the statistics section, and interview failures need practice in speaking about Bihar issues and your profile."
+    ]
+   ]
+  },
+  "books": {
+   "intro": [
+    "The book list for BPSC CCE is short on purpose. NCERTs, Laxmikanth, Spectrum, Ramesh Singh, Leong and Lucent cover the national part, while the Bihar Economic Survey and one Bihar GK book cover the state part. The challenge is not finding more books but knowing which chapters matter for BPSC, which parts to skip, and when to stop adding material.",
+    "This page explains how to use each listed book for this exam, the order in which to read them, and the free official resources that are often more useful than paid notes for a Bihar-focused exam. BPSC's own previous papers and answer keys, available on bpsc.bihar.gov.in, are the best guide to the level of detail you need, and they cost nothing."
+   ],
+   "sections": [
+    {
+     "h": "How to use each book for BPSC",
+     "points": [
+      "NCERTs (Classes 6–12): read History, Geography, Polity and Economics fully; for Science, focus on Classes 9–10 for Prelims general science.",
+      "Laxmikanth's Indian Polity: read chapters on the Constitution, Parliament, state government, Panchayati Raj and constitutional bodies; skip the deep appendix tables.",
+      "Spectrum (Rajiv Ahir): use it for the national movement and add Bihar events such as Champaran and Bihar's role in Quit India from your Bihar book.",
+      "Ramesh Singh's Indian Economy: read basics of planning, banking, budget and agriculture; use the Bihar Economic Survey for state data.",
+      "Lucent's General Knowledge: use for quick revision of facts in science and static GK, not as a primary book."
+     ]
+    },
+    {
+     "h": "Reading order",
+     "points": [
+      "Start with NCERTs, then Laxmikanth, then Spectrum, then Leong with the Oxford atlas for geography.",
+      "Add the Bihar GK book in parallel from the second month, chapter by chapter alongside the related national subject.",
+      "Read Ramesh Singh and the Bihar Economic Survey after you finish polity and history.",
+      "Begin R.S. Aggarwal practice in short daily sessions for mental ability and GS I statistics."
+     ]
+    },
+    {
+     "h": "What is 'enough'",
+     "points": [
+      "One standard book per subject, revised 2–3 times, is enough for both Prelims and Mains.",
+      "For Bihar, one GK book plus the latest Economic Survey and budget highlights is enough; avoid several Bihar books with different data.",
+      "For General Hindi, one grammar book plus practice of precis and essays is enough to clear 30%.",
+      "For the optional, revise your graduation notes against BPSC's syllabus; you do not need advanced texts for a qualifying paper."
+     ]
+    },
+    {
+     "h": "Free official resources",
+     "points": [
+      "BPSC website: previous question papers, answer keys, notices and the official syllabus.",
+      "Finance Department, Government of Bihar: the Bihar Economic Survey and budget documents.",
+      "NCERT e-books on the official NCERT portal for all school textbooks.",
+      "Bihar government department websites and press releases for schemes and current affairs."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "Which is the best book for Bihar GK for BPSC?",
+     "Any one standard Bihar GK book is enough if you revise it well and update it with the latest Bihar Economic Survey and budget. Avoid reading several Bihar books, since their data often differs and wastes revision time in the final months."
+    ],
+    [
+     "Are NCERTs enough for BPSC Prelims?",
+     "NCERTs give the base, but you also need Laxmikanth for polity, Spectrum for modern history and a Bihar GK book. Current affairs of the last 12 months and Bihar-specific facts are also needed beyond NCERTs."
+    ],
+    [
+     "Do I need separate books for BPSC Mains?",
+     "Mostly no. The same books cover GS I and GS II. Add Bihar data from the Economic Survey, and practise statistics questions from R.S. Aggarwal. Answer writing practice matters more than adding extra books to your list."
+    ],
+    [
+     "Where can I find official BPSC previous papers?",
+     "BPSC publishes question papers and answer keys on bpsc.bihar.gov.in. Employment Junction also lists BPSC previous year papers for free. Always verify answers with the official final answer key where BPSC has published one."
+    ]
+   ]
+  },
+  "mock-tests": {
+   "intro": [
+    "Mock tests for BPSC CCE serve two different purposes. For Prelims, they train accuracy and speed for the 150-question paper with one-fourth negative marking. For Mains, written mock papers in GS I, GS II and the Essay train you to finish within three hours. Both are needed, because the time between the two stages is usually short and there is little room to learn writing after Prelims.",
+    "Employment Junction offers free topic-wise tests on Bihar GK, history, geography, polity, economy, environment, science, current affairs and data interpretation, plus a full-length General Studies mock. Use them in the order described below, and analyse each test by section rather than by total score alone. A rising accuracy in Bihar GK and current affairs is a better sign of readiness than one high total."
+   ],
+   "sections": [
+    {
+     "h": "When to start and how many mocks",
+     "points": [
+      "Start topic-wise tests as soon as you finish a subject, from about the third month.",
+      "Begin full-length Prelims mocks 3–4 months before the exam; aim for 25–30 in total.",
+      "In the last month take a full mock every second day, then revise the mistakes on the next day.",
+      "For Mains, write at least 8–10 full GS papers and 6–8 essay papers before the exam."
+     ]
+    },
+    {
+     "h": "How to analyse a mock section-wise",
+     "points": [
+      "Split your score into history, polity, geography, economy, science, current affairs, Bihar and mental ability.",
+      "For each section, note correct, wrong and skipped answers; a high wrong count in one section means you should guess less there.",
+      "Track Bihar questions separately – they decide the cut-off in many cycles.",
+      "Rewrite the facts behind every wrong answer into your short notes so mistakes are not repeated."
+     ]
+    },
+    {
+     "h": "Attempt strategy for BPSC's pattern",
+     "points": [
+      "With −0.25 per wrong answer, attempting a question after eliminating two options is a good bet.",
+      "Do not leave mental ability for the end; solve the quick ones in the first pass.",
+      "For current affairs questions you are unsure of, use your knowledge of Bihar schemes and dates to eliminate options.",
+      "Follow the OMR instructions of the current cycle exactly and practise them in mocks."
+     ]
+    },
+    {
+     "h": "Using our free tests",
+     "points": [
+      "Use the Bihar GK test early to find gaps in Bihar history, geography and economy.",
+      "Take the subject tests (polity, modern history, economy, environment, science) after each subject.",
+      "Use the full-length General Studies mock for timing practice in the last three months.",
+      "All tests are free with no login, so repeat them after two weeks to check retention."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "How many mock tests should I take for BPSC Prelims?",
+     "About 25–30 full-length mocks plus topic-wise tests are enough for most candidates. Quality of analysis matters more than number – revise every wrong answer and track your section-wise accuracy over time."
+    ],
+    [
+     "Are BPSC mock tests on Employment Junction free?",
+     "Yes. All topic-wise tests, including Bihar GK, and the full-length General Studies mock are free with no login. You can take them as many times as you want, on mobile or desktop."
+    ],
+    [
+     "Should I write Mains mocks before Prelims?",
+     "Yes, at least a few. Since the gap between Prelims and Mains is often short, writing some GS and Essay mocks before Prelims makes sure you can finish a three-hour paper with Bihar examples when Mains comes."
+    ],
+    [
+     "How should I use my mock scores?",
+     "Do not judge yourself by one score. Look at the trend in each section, especially Bihar GK and current affairs, and the number of wrong answers. Reduce guesses where accuracy is low and revise those areas first."
+    ]
+   ]
+  }
+ }
 }
