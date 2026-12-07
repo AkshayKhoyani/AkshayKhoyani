@@ -371,33 +371,36 @@
    ]
   },
   {
-   "subject": "Mathematics",
+   "subject": "Mathematics (Paper I)",
    "items": [
     [
      "Mathematics for NDA/NA",
-     "R.S. Aggarwal"
+     "R.S. Aggarwal (S. Chand)"
+    ],
+    [
+     "Mathematics for NDA/NA Entrance Examination",
+     "Arihant"
     ],
     [
      "Objective Mathematics",
-     "R.D. Sharma"
+     "R.D. Sharma (Dhanpat Rai)"
     ]
    ]
   },
   {
-   "subject": "Complete guide",
-   "items": [
-    [
-     "Pathfinder for NDA & NA Entrance Examination",
-     "Arihant"
-    ]
-   ]
-  },
-  {
-   "subject": "English",
+   "subject": "English (GAT Part A)",
    "items": [
     [
      "Objective General English",
      "S.P. Bakshi (Arihant)"
+    ],
+    [
+     "High School English Grammar & Composition",
+     "Wren & Martin (S. Chand)"
+    ],
+    [
+     "Objective English for Competitive Examinations",
+     "Hari Mohan Prasad & Uma Rani Sinha (McGraw Hill)"
     ],
     [
      "Word Power Made Easy",
@@ -406,11 +409,19 @@
    ]
   },
   {
-   "subject": "General Knowledge",
+   "subject": "General Knowledge (GAT Part B)",
    "items": [
     [
      "Lucent's General Knowledge",
      "Lucent Publications"
+    ],
+    [
+     "Samanya Gyan (Hindi)",
+     "Lucent Publications"
+    ],
+    [
+     "General Knowledge",
+     "Manohar Pandey (Arihant)"
     ],
     [
      "Manorama Year Book (latest)",
@@ -419,11 +430,79 @@
    ]
   },
   {
-   "subject": "Previous papers",
+   "subject": "Physics, Chemistry & General Science",
+   "items": [
+    [
+     "Lucent's General Science",
+     "Lucent Publications"
+    ],
+    [
+     "Samanya Vigyan (Hindi)",
+     "Lucent Publications"
+    ]
+   ]
+  },
+  {
+   "subject": "History, Geography & Current Events",
+   "items": [
+    [
+     "A Brief History of Modern India",
+     "Rajiv Ahir (Spectrum)"
+    ],
+    [
+     "Certificate Physical and Human Geography",
+     "G.C. Leong (Oxford)"
+    ],
+    [
+     "School Atlas",
+     "Oxford"
+    ]
+   ]
+  },
+  {
+   "subject": "Previous Year Papers",
    "items": [
     [
      "NDA/NA Chapterwise-Sectionwise Solved Papers",
      "Arihant"
+    ],
+    [
+     "UPSC NDA/NA Mathematics Topic-wise Solved Papers",
+     "Disha Publication"
+    ],
+    [
+     "UPSC NDA/NA General Ability Test Topic-wise Solved Papers",
+     "Disha Publication"
+    ]
+   ]
+  },
+  {
+   "subject": "Practice Sets / Mock Papers",
+   "items": [
+    [
+     "NDA/NA Practice Sets",
+     "Arihant"
+    ],
+    [
+     "NDA/NA Practice Work Book",
+     "Kiran Prakashan"
+    ]
+   ]
+  },
+  {
+   "subject": "Complete Guide",
+   "items": [
+    [
+     "Pathfinder for NDA & NA Entrance Examination",
+     "Arihant"
+    ],
+    [
+     "Pathfinder NDA/NA (Hindi)",
+     "Arihant"
+    ],
+    [
+     "Guide to NDA/NA Entrance Examination",
+     "Disha Publication"
     ]
    ]
   },

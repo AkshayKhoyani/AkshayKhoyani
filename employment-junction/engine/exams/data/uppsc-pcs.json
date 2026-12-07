@@ -633,16 +633,32 @@
    "items": [
     [
      "Indian Polity",
-     "M. Laxmikanth"
+     "M. Laxmikanth (McGraw Hill)"
+    ],
+    [
+     "Bharat ki Rajvyavastha (Hindi)",
+     "M. Laxmikanth (McGraw Hill)"
     ]
    ]
   },
   {
-   "subject": "Modern History",
+   "subject": "History",
    "items": [
     [
      "A Brief History of Modern India",
      "Rajiv Ahir (Spectrum)"
+    ],
+    [
+     "A Brief History of Modern India (Hindi)",
+     "Rajiv Ahir (Spectrum)"
+    ],
+    [
+     "India's Struggle for Independence",
+     "Bipan Chandra (Penguin)"
+    ],
+    [
+     "Ancient and Medieval India",
+     "Poonam Dalal Dahiya (McGraw Hill)"
     ]
    ]
   },
@@ -651,7 +667,11 @@
    "items": [
     [
      "Indian Art and Culture",
-     "Nitin Singhania"
+     "Nitin Singhania (McGraw Hill)"
+    ],
+    [
+     "Bharatiya Kala evam Sanskriti (Hindi)",
+     "Nitin Singhania (McGraw Hill)"
     ]
    ]
   },
@@ -660,7 +680,15 @@
    "items": [
     [
      "Certificate Physical and Human Geography",
-     "G.C. Leong"
+     "G.C. Leong (Oxford)"
+    ],
+    [
+     "Geography of India",
+     "Majid Husain (McGraw Hill)"
+    ],
+    [
+     "Bharat ka Bhugol (Hindi)",
+     "Majid Husain (McGraw Hill)"
     ],
     [
      "School Atlas",
@@ -673,7 +701,11 @@
    "items": [
     [
      "Indian Economy",
-     "Ramesh Singh"
+     "Ramesh Singh (McGraw Hill)"
+    ],
+    [
+     "Bhartiya Arthvyavastha (Hindi)",
+     "Ramesh Singh (McGraw Hill)"
     ]
    ]
   },
@@ -683,6 +715,31 @@
     [
      "Environment",
      "Shankar IAS Academy"
+    ],
+    [
+     "Paryavaran (Hindi)",
+     "Shankar IAS Academy"
+    ]
+   ]
+  },
+  {
+   "subject": "General Science & General Knowledge",
+   "items": [
+    [
+     "Lucent's General Knowledge",
+     "Lucent Publications"
+    ],
+    [
+     "Samanya Gyan (Hindi)",
+     "Lucent Publications"
+    ],
+    [
+     "Lucent's General Science",
+     "Lucent Publications"
+    ],
+    [
+     "Samanya Vigyan (Hindi)",
+     "Lucent Publications"
     ]
    ]
   },
@@ -692,6 +749,10 @@
     [
      "Lexicon for Ethics, Integrity & Aptitude",
      "Chronicle"
+    ],
+    [
+     "Ethics, Integrity and Aptitude",
+     "G. Subba Rao & P.N. Roy Chowdhury (Access Publishing)"
     ]
    ]
   },
@@ -703,6 +764,14 @@
      "Arihant Experts"
     ],
     [
+     "Uttar Pradesh Samanya Gyan (Hindi)",
+     "Lucent Publications"
+    ],
+    [
+     "Uttar Pradesh Samanya Gyan (Hindi)",
+     "Ghatna Chakra"
+    ],
+    [
      "UP Budget and UP Economic Survey (latest)",
      "Government of Uttar Pradesh"
     ]
@@ -712,8 +781,33 @@
    "subject": "General Hindi",
    "items": [
     [
-     "Samanya Hindi",
-     "Arihant / Lucent (any one standard book)"
+     "Samanya Hindi (Hindi)",
+     "Lucent Publications"
+    ],
+    [
+     "Samanya Hindi (Hindi)",
+     "Arihant"
+    ],
+    [
+     "Adhunik Hindi Vyakaran aur Rachna (Hindi)",
+     "Vasudevnandan Prasad (Bharati Bhawan)"
+    ]
+   ]
+  },
+  {
+   "subject": "Essay",
+   "items": [
+    [
+     "Contemporary Essays",
+     "Ramesh Singh (McGraw Hill)"
+    ],
+    [
+     "151 Essays",
+     "Disha Publication"
+    ],
+    [
+     "Nibandh Drishti (Hindi)",
+     "Drishti Publications"
     ]
    ]
   },
@@ -721,12 +815,59 @@
    "subject": "CSAT",
    "items": [
     [
+     "CSAT Manual (General Studies Paper 2)",
+     "McGraw Hill"
+    ],
+    [
      "Quantitative Aptitude for Competitive Examinations",
-     "R.S. Aggarwal"
+     "R.S. Aggarwal (S. Chand)"
     ],
     [
      "A Modern Approach to Verbal & Non-Verbal Reasoning",
-     "R.S. Aggarwal"
+     "R.S. Aggarwal (S. Chand)"
+    ]
+   ]
+  },
+  {
+   "subject": "Previous Year Papers",
+   "items": [
+    [
+     "UPPSC Pre Samanya Adhyayan Solved Papers (Hindi)",
+     "Youth Competition Times"
+    ],
+    [
+     "UPPSC Samanya Adhyayan Purvavalokan (Hindi)",
+     "Ghatna Chakra"
+    ],
+    [
+     "UPPCS Pre General Studies Paper 1 Solved Papers",
+     "Arihant"
+    ]
+   ]
+  },
+  {
+   "subject": "Practice Sets / Mock Papers",
+   "items": [
+    [
+     "UPPSC Pre Practice Sets (Hindi)",
+     "Arihant"
+    ],
+    [
+     "UPPSC Pre Practice Sets (Hindi)",
+     "Youth Competition Times"
+    ]
+   ]
+  },
+  {
+   "subject": "Complete Guide",
+   "items": [
+    [
+     "General Studies Manual Paper 1",
+     "McGraw Hill"
+    ],
+    [
+     "Samanya Adhyayan Manual (Hindi)",
+     "McGraw Hill"
     ]
    ]
   }

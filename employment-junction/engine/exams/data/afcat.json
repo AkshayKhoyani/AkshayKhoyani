@@ -276,11 +276,15 @@
  },
  "books": [
   {
-   "subject": "Complete guide",
+   "subject": "Complete Guide",
    "items": [
     [
      "AFCAT (Air Force Common Admission Test) Guide",
      "Arihant"
+    ],
+    [
+     "Guide to AFCAT",
+     "Disha Publication"
     ]
    ]
   },
@@ -289,16 +293,32 @@
    "items": [
     [
      "Quantitative Aptitude for Competitive Examinations",
-     "R.S. Aggarwal"
+     "R.S. Aggarwal (S. Chand)"
+    ],
+    [
+     "Fast Track Objective Arithmetic",
+     "Rajesh Verma (Arihant)"
+    ],
+    [
+     "Quantitative Aptitude for Competitive Examinations",
+     "Abhijit Guha (McGraw Hill)"
     ]
    ]
   },
   {
-   "subject": "Reasoning",
+   "subject": "Reasoning & Military Aptitude",
    "items": [
     [
      "A Modern Approach to Verbal & Non-Verbal Reasoning",
-     "R.S. Aggarwal"
+     "R.S. Aggarwal (S. Chand)"
+    ],
+    [
+     "A New Approach to Reasoning Verbal & Non-Verbal",
+     "B.S. Sijwali & Indu Sijwali (Arihant)"
+    ],
+    [
+     "Analytical Reasoning",
+     "M.K. Pandey (BSC Publishing)"
     ]
    ]
   },
@@ -308,6 +328,14 @@
     [
      "Objective General English",
      "S.P. Bakshi (Arihant)"
+    ],
+    [
+     "High School English Grammar & Composition",
+     "Wren & Martin (S. Chand)"
+    ],
+    [
+     "Objective English for Competitive Examinations",
+     "Hari Mohan Prasad & Uma Rani Sinha (McGraw Hill)"
     ],
     [
      "Word Power Made Easy",
@@ -323,8 +351,46 @@
      "Lucent Publications"
     ],
     [
+     "General Knowledge",
+     "Manohar Pandey (Arihant)"
+    ],
+    [
+     "Lucent's General Science",
+     "Lucent Publications"
+    ],
+    [
+     "Indian Polity",
+     "M. Laxmikanth (McGraw Hill)"
+    ],
+    [
      "Manorama Year Book (latest)",
      "Malayala Manorama"
+    ]
+   ]
+  },
+  {
+   "subject": "Previous Year Papers",
+   "items": [
+    [
+     "AFCAT Solved Papers",
+     "Arihant"
+    ],
+    [
+     "AFCAT Previous Year Solved Papers",
+     "Disha Publication"
+    ]
+   ]
+  },
+  {
+   "subject": "Practice Sets / Mock Papers",
+   "items": [
+    [
+     "AFCAT Practice Sets",
+     "Arihant"
+    ],
+    [
+     "AFCAT Practice Work Book",
+     "Kiran Prakashan"
     ]
    ]
   },

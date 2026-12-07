@@ -510,11 +510,19 @@
    ]
   },
   {
-   "subject": "Polity",
+   "subject": "Ancient & Medieval History",
    "items": [
     [
-     "Indian Polity",
-     "M. Laxmikanth"
+     "India's Ancient Past",
+     "R.S. Sharma (Oxford)"
+    ],
+    [
+     "History of Medieval India",
+     "Satish Chandra (Orient BlackSwan)"
+    ],
+    [
+     "Ancient and Medieval India",
+     "Poonam Dalal Dahiya (McGraw Hill)"
     ]
    ]
   },
@@ -527,7 +535,24 @@
     ],
     [
      "India's Struggle for Independence",
-     "Bipan Chandra"
+     "Bipan Chandra (Penguin)"
+    ],
+    [
+     "From Plassey to Partition and After",
+     "Sekhar Bandyopadhyay (Orient BlackSwan)"
+    ]
+   ]
+  },
+  {
+   "subject": "Post-Independence & World History (GS I)",
+   "items": [
+    [
+     "India Since Independence",
+     "Bipan Chandra (Penguin)"
+    ],
+    [
+     "Mastering Modern World History",
+     "Norman Lowe (Bloomsbury)"
     ]
    ]
   },
@@ -536,7 +561,20 @@
    "items": [
     [
      "Indian Art and Culture",
-     "Nitin Singhania"
+     "Nitin Singhania (McGraw Hill)"
+    ]
+   ]
+  },
+  {
+   "subject": "Indian Society (GS I)",
+   "items": [
+    [
+     "Social Problems in India",
+     "Ram Ahuja (Rawat Publications)"
+    ],
+    [
+     "Indian Society: Themes and Social Issues",
+     "Nadeem Hasnain (McGraw Hill)"
     ]
    ]
   },
@@ -545,7 +583,15 @@
    "items": [
     [
      "Certificate Physical and Human Geography",
-     "G.C. Leong"
+     "G.C. Leong (Oxford)"
+    ],
+    [
+     "Geography of India",
+     "Majid Husain (McGraw Hill)"
+    ],
+    [
+     "India: A Comprehensive Geography",
+     "D.R. Khullar (Kalyani Publishers)"
     ],
     [
      "School Atlas",
@@ -554,11 +600,45 @@
    ]
   },
   {
-   "subject": "Economy",
+   "subject": "Polity & Governance (GS II)",
+   "items": [
+    [
+     "Indian Polity",
+     "M. Laxmikanth (McGraw Hill)"
+    ],
+    [
+     "Introduction to the Constitution of India",
+     "D.D. Basu (LexisNexis)"
+    ],
+    [
+     "Governance in India",
+     "M. Laxmikanth (McGraw Hill)"
+    ]
+   ]
+  },
+  {
+   "subject": "International Relations (GS II)",
+   "items": [
+    [
+     "Pax Indica",
+     "Shashi Tharoor (Penguin)"
+    ],
+    [
+     "The India Way",
+     "S. Jaishankar (HarperCollins)"
+    ]
+   ]
+  },
+  {
+   "subject": "Economy (GS III)",
    "items": [
     [
      "Indian Economy",
-     "Ramesh Singh"
+     "Ramesh Singh (McGraw Hill)"
+    ],
+    [
+     "Indian Economy",
+     "Nitin Singhania (McGraw Hill)"
     ],
     [
      "Economic Survey & Union Budget (latest)",
@@ -567,11 +647,37 @@
    ]
   },
   {
-   "subject": "Environment",
+   "subject": "Science & Technology (GS III)",
+   "items": [
+    [
+     "Science and Technology",
+     "Ravi P. Agrahari (McGraw Hill)"
+    ],
+    [
+     "Lucent's General Science",
+     "Lucent Publications"
+    ]
+   ]
+  },
+  {
+   "subject": "Environment & Ecology",
    "items": [
     [
      "Environment",
      "Shankar IAS Academy"
+    ],
+    [
+     "Environment and Ecology",
+     "Majid Husain (Access Publishing)"
+    ]
+   ]
+  },
+  {
+   "subject": "Internal Security & Disaster Management (GS III)",
+   "items": [
+    [
+     "Challenges to Internal Security of India",
+     "Ashok Kumar & Vipul Anekant (McGraw Hill)"
     ]
    ]
   },
@@ -581,19 +687,91 @@
     [
      "Lexicon for Ethics, Integrity & Aptitude",
      "Chronicle"
+    ],
+    [
+     "Ethics, Integrity and Aptitude",
+     "G. Subba Rao & P.N. Roy Chowdhury (Access Publishing)"
+    ],
+    [
+     "Ethics, Integrity and Aptitude",
+     "Santosh Ajmera & Nanda Kishore Reddy (McGraw Hill)"
     ]
    ]
   },
   {
-   "subject": "CSAT",
+   "subject": "Essay",
    "items": [
     [
+     "Contemporary Essays",
+     "Ramesh Singh (McGraw Hill)"
+    ],
+    [
+     "151 Essays",
+     "Disha Publication"
+    ]
+   ]
+  },
+  {
+   "subject": "CSAT (GS Paper II)",
+   "items": [
+    [
+     "CSAT Manual (General Studies Paper 2)",
+     "McGraw Hill"
+    ],
+    [
      "Quantitative Aptitude for Competitive Examinations",
-     "R.S. Aggarwal"
+     "R.S. Aggarwal (S. Chand)"
     ],
     [
      "A Modern Approach to Verbal & Non-Verbal Reasoning",
-     "R.S. Aggarwal"
+     "R.S. Aggarwal (S. Chand)"
+    ]
+   ]
+  },
+  {
+   "subject": "Previous Year Papers",
+   "items": [
+    [
+     "UPSC Civil Services IAS Prelims General Studies Topic-wise Solved Papers",
+     "Disha Publication"
+    ],
+    [
+     "IAS Prelims General Studies Paper 1 Chapterwise Solved Papers",
+     "Arihant"
+    ],
+    [
+     "IAS Prelims CSAT Paper 2 Chapterwise Solved Papers",
+     "Arihant"
+    ],
+    [
+     "UPSC Civil Services IAS Mains General Studies Topic-wise Solved Papers",
+     "Disha Publication"
+    ]
+   ]
+  },
+  {
+   "subject": "Practice Sets / Mock Papers",
+   "items": [
+    [
+     "UPSC Civil Services Prelims General Studies Paper 1 Practice Sets",
+     "Arihant"
+    ],
+    [
+     "UPSC Civil Services Prelims CSAT Paper 2 Practice Sets",
+     "Arihant"
+    ]
+   ]
+  },
+  {
+   "subject": "Complete Guide",
+   "items": [
+    [
+     "General Studies Manual Paper 1",
+     "McGraw Hill"
+    ],
+    [
+     "General Studies Paper 1 for Civil Services Preliminary Examination",
+     "Arihant"
     ]
    ]
   }

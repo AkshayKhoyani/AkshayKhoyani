@@ -351,11 +351,19 @@
  },
  "books": [
   {
-   "subject": "Complete guide",
+   "subject": "Complete Guide",
    "items": [
     [
      "Pathfinder CDS Combined Defence Services Entrance Examination",
      "Arihant"
+    ],
+    [
+     "Pathfinder CDS (Hindi)",
+     "Arihant"
+    ],
+    [
+     "Guide to CDS Combined Defence Services Examination",
+     "Disha Publication"
     ]
    ]
   },
@@ -363,12 +371,20 @@
    "subject": "Elementary Mathematics",
    "items": [
     [
-     "NCERT Mathematics (Classes 9–10)",
-     "NCERT"
+     "Quantitative Aptitude for Competitive Examinations",
+     "R.S. Aggarwal (S. Chand)"
+    ],
+    [
+     "Fast Track Objective Arithmetic",
+     "Rajesh Verma (Arihant)"
     ],
     [
      "Quantitative Aptitude for Competitive Examinations",
-     "R.S. Aggarwal"
+     "Abhijit Guha (McGraw Hill)"
+    ],
+    [
+     "NCERT Mathematics (Classes 9–10)",
+     "NCERT"
     ]
    ]
   },
@@ -378,6 +394,14 @@
     [
      "Objective General English",
      "S.P. Bakshi (Arihant)"
+    ],
+    [
+     "High School English Grammar & Composition",
+     "Wren & Martin (S. Chand)"
+    ],
+    [
+     "Objective English for Competitive Examinations",
+     "Hari Mohan Prasad & Uma Rani Sinha (McGraw Hill)"
     ],
     [
      "Word Power Made Easy",
@@ -393,21 +417,72 @@
      "Lucent Publications"
     ],
     [
-     "NCERT History, Geography and Science (Classes 6–10)",
-     "NCERT"
+     "Samanya Gyan (Hindi)",
+     "Lucent Publications"
     ],
     [
-     "Indian Polity",
-     "M. Laxmikanth"
+     "General Knowledge",
+     "Manohar Pandey (Arihant)"
+    ],
+    [
+     "NCERT History, Geography and Science (Classes 6–10)",
+     "NCERT"
     ]
    ]
   },
   {
-   "subject": "Previous papers",
+   "subject": "Everyday Science",
+   "items": [
+    [
+     "Lucent's General Science",
+     "Lucent Publications"
+    ],
+    [
+     "Samanya Vigyan (Hindi)",
+     "Lucent Publications"
+    ]
+   ]
+  },
+  {
+   "subject": "History, Geography & Polity",
+   "items": [
+    [
+     "Indian Polity",
+     "M. Laxmikanth (McGraw Hill)"
+    ],
+    [
+     "A Brief History of Modern India",
+     "Rajiv Ahir (Spectrum)"
+    ],
+    [
+     "Certificate Physical and Human Geography",
+     "G.C. Leong (Oxford)"
+    ]
+   ]
+  },
+  {
+   "subject": "Previous Year Papers",
    "items": [
     [
      "CDS Chapterwise-Sectionwise Solved Papers",
      "Arihant"
+    ],
+    [
+     "UPSC CDS Combined Defence Services Topic-wise Solved Papers",
+     "Disha Publication"
+    ]
+   ]
+  },
+  {
+   "subject": "Practice Sets / Mock Papers",
+   "items": [
+    [
+     "CDS Practice Sets",
+     "Arihant"
+    ],
+    [
+     "CDS Practice Work Book",
+     "Kiran Prakashan"
     ]
    ]
   },
