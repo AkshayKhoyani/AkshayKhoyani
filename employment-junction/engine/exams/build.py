@@ -179,6 +179,15 @@ def build_exam(d):
         body = (f"<p>{E(n['intro'])}</p>" + "".join(f"<h2>{E(sec['h'])}</h2><ul class=\"ejx-facts\">" + "".join(f"<li>{E(p)}</li>" for p in sec["points"]) + "</ul>" for sec in n["sections"]) +
                 ("<h2>⚡ Quick Revision</h2><ol class=\"ejx-steps\">" + "".join(f"<li>{E(q)}</li>" for q in n["quick_revision"]) + "</ol>" if n.get("quick_revision") else ""))
         pages["notes-" + n["id"]] = (n["title"], f"Free {s} notes – {n['title']}. Easy language, exam-focused, with quick revision.", "📝 FREE NOTES", body, None)
+    # 7 Dec 2026: exam-specific "deep" content per sub-page (see DEEP_BRIEF.md) so no sub-page is a templated near-duplicate
+    for sub, dp in (d.get("deep") or {}).items():
+        if sub not in pages or not dp:
+            continue
+        t, sl, tg, body, fq = pages[sub]
+        intro = "".join(f"<p>{E(p)}</p>" for p in dp.get("intro", []))
+        secs = "".join(f"<h2>{E(sec['h'])}</h2><ul class=\"ejx-facts\">" + "".join(f"<li>{E(p)}</li>" for p in sec["points"]) + "</ul>"
+                       for sec in dp.get("sections", []))
+        pages[sub] = (t, sl, tg, intro + body + secs, (fq or []) + [(q, E(a)) for q, a in dp.get("faqs", [])])
     # publish: hub first (parent), then children
     hub_id = upsert(d, "", pages[""], 0, tests)
     for i, (sub, pg) in enumerate([(k, v) for k, v in pages.items() if k]):
