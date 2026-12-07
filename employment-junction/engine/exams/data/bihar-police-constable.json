@@ -271,11 +271,15 @@
  },
  "books": [
   {
-   "subject": "Complete guide",
+   "subject": "Complete Guide",
    "items": [
     [
      "Bihar Police Constable Guide (Hindi)",
      "Arihant"
+    ],
+    [
+     "Bihar Police Constable Guide (Hindi)",
+     "Agrawal Examcart"
     ]
    ]
   },
@@ -289,33 +293,19 @@
    ]
   },
   {
-   "subject": "General Knowledge",
-   "items": [
-    [
-     "Lucent's Samanya Gyan",
-     "Lucent Publications"
-    ],
-    [
-     "Bihar Samanya Gyan",
-     "Arihant"
-    ]
-   ]
-  },
-  {
    "subject": "Hindi",
    "items": [
     [
-     "Lucent's Samanya Hindi",
+     "Lucent's Samanya Hindi (Hindi)",
      "Lucent Publications"
-    ]
-   ]
-  },
-  {
-   "subject": "Mathematics",
-   "items": [
+    ],
     [
-     "Quantitative Aptitude for Competitive Examinations",
-     "R.S. Aggarwal"
+     "Samanya Hindi (Hindi)",
+     "Dr. Vasudev Nandan Prasad (Bharati Bhawan)"
+    ],
+    [
+     "Samanya Hindi (Hindi)",
+     "Arihant"
     ]
    ]
   },
@@ -325,6 +315,99 @@
     [
      "Objective General English",
      "S.P. Bakshi (Arihant)"
+    ],
+    [
+     "High School English Grammar & Composition",
+     "Wren & Martin (S. Chand)"
+    ],
+    [
+     "Objective English for Competitive Examinations",
+     "Hari Mohan Prasad & Uma Rani Sinha (McGraw Hill)"
+    ]
+   ]
+  },
+  {
+   "subject": "Mathematics",
+   "items": [
+    [
+     "Quantitative Aptitude (Hindi)",
+     "R.S. Aggarwal (S. Chand)"
+    ],
+    [
+     "Fast Track Objective Arithmetic (Hindi)",
+     "Rajesh Verma (Arihant)"
+    ],
+    [
+     "Class Notes Maths (Hindi)",
+     "Rakesh Yadav (Rakesh Yadav Readers Publication)"
+    ],
+    [
+     "Quantitative Aptitude for Competitive Examinations",
+     "R.S. Aggarwal (S. Chand)"
+    ]
+   ]
+  },
+  {
+   "subject": "Social Science & General Knowledge",
+   "items": [
+    [
+     "Lucent's Samanya Gyan (Hindi)",
+     "Lucent Publications"
+    ],
+    [
+     "Bihar Samanya Gyan (Hindi)",
+     "Arihant"
+    ],
+    [
+     "Samanya Gyan (Hindi)",
+     "Manohar Pandey (Arihant)"
+    ],
+    [
+     "Lucent's General Knowledge",
+     "Lucent Publications"
+    ]
+   ]
+  },
+  {
+   "subject": "Science",
+   "items": [
+    [
+     "Lucent's Samanya Vigyan (Hindi)",
+     "Lucent Publications"
+    ],
+    [
+     "Lucent's General Science",
+     "Lucent Publications"
+    ],
+    [
+     "Magbook General Science",
+     "Arihant"
+    ]
+   ]
+  },
+  {
+   "subject": "Previous Year Papers",
+   "items": [
+    [
+     "Bihar Police Constable Solved Papers (Hindi)",
+     "Youth Competition Times"
+    ],
+    [
+     "Bihar Police Constable Previous Year Solved Papers (Hindi)",
+     "Kiran Prakashan"
+    ]
+   ]
+  },
+  {
+   "subject": "Practice Sets / Mock Papers",
+   "items": [
+    [
+     "Bihar Police Constable Practice Sets (Hindi)",
+     "Agrawal Examcart"
+    ],
+    [
+     "Bihar Police Constable Practice Sets (Hindi)",
+     "Arihant"
     ]
    ]
   }

@@ -286,11 +286,15 @@
  },
  "books": [
   {
-   "subject": "General Science",
+   "subject": "Complete Guide",
    "items": [
     [
-     "NCERT Science (Classes 9–10)",
-     "NCERT"
+     "RRB ALP & Technician CBT Stage I Guide",
+     "Arihant"
+    ],
+    [
+     "RRB ALP & Technician CBT Stage I Guide (Hindi)",
+     "Arihant"
     ]
    ]
   },
@@ -299,29 +303,125 @@
    "items": [
     [
      "Quantitative Aptitude for Competitive Examinations",
-     "R.S. Aggarwal"
+     "R.S. Aggarwal (S. Chand)"
+    ],
+    [
+     "Fast Track Objective Arithmetic",
+     "Rajesh Verma (Arihant)"
+    ],
+    [
+     "Class Notes Maths",
+     "Rakesh Yadav (Rakesh Yadav Readers Publication)"
     ],
     [
      "Magical Book on Quicker Maths",
-     "M. Tyra"
+     "M. Tyra (BSC Publishing)"
+    ],
+    [
+     "Fast Track Objective Arithmetic (Hindi)",
+     "Rajesh Verma (Arihant)"
     ]
    ]
   },
   {
-   "subject": "Reasoning",
+   "subject": "Mental Ability / General Intelligence & Reasoning",
    "items": [
     [
      "A Modern Approach to Verbal & Non-Verbal Reasoning",
-     "R.S. Aggarwal"
+     "R.S. Aggarwal (S. Chand)"
+    ],
+    [
+     "A New Approach to Reasoning Verbal & Non-Verbal",
+     "B.S. Sijwali & Indu Sijwali (Arihant)"
+    ],
+    [
+     "A Modern Approach to Verbal & Non-Verbal Reasoning (Hindi)",
+     "R.S. Aggarwal (S. Chand)"
     ]
    ]
   },
   {
-   "subject": "Trade (Part B)",
+   "subject": "General Science",
+   "items": [
+    [
+     "Lucent's General Science",
+     "Lucent Publications"
+    ],
+    [
+     "NCERT Science (Classes 9–10)",
+     "NCERT"
+    ],
+    [
+     "Lucent's Samanya Vigyan (Hindi)",
+     "Lucent Publications"
+    ],
+    [
+     "Magbook General Science",
+     "Arihant"
+    ]
+   ]
+  },
+  {
+   "subject": "Basic Science & Engineering (CBT-2 Part A)",
+   "items": [
+    [
+     "RRB ALP & Technician CBT Stage II Basic Science and Engineering",
+     "Arihant"
+    ],
+    [
+     "Engineering Drawing",
+     "N.D. Bhatt (Charotar Publishing)"
+    ],
+    [
+     "Objective Electrical Technology",
+     "V.K. Mehta & Rohit Mehta (S. Chand)"
+    ]
+   ]
+  },
+  {
+   "subject": "Trade (CBT-2 Part B)",
    "items": [
     [
      "Trade theory books for your ITI trade",
      "NIMI (National Instructional Media Institute)"
+    ],
+    [
+     "Elements of Workshop Technology Vol. 1",
+     "S.K. Hajra Choudhury (Media Promoters & Publishers)"
+    ],
+    [
+     "A Textbook of Electrical Technology Vol. 1",
+     "B.L. Theraja & A.K. Theraja (S. Chand)"
+    ]
+   ]
+  },
+  {
+   "subject": "Previous Year Papers",
+   "items": [
+    [
+     "RRB ALP & Technician Chapter-wise Solved Papers",
+     "Youth Competition Times"
+    ],
+    [
+     "RRB ALP & Technician Chapter-wise Solved Papers (Hindi)",
+     "Youth Competition Times"
+    ],
+    [
+     "RRB ALP Previous Year Solved Papers",
+     "Kiran Prakashan"
+    ]
+   ]
+  },
+  {
+   "subject": "Practice Sets / Mock Papers",
+   "items": [
+    [
+     "RRB ALP & Technician Practice Sets",
+     "Arihant"
+    ],
+    [
+     "RRB ALP Practice Sets (Hindi)",
+     "Agrawal Examcart"
     ]
    ]
   }

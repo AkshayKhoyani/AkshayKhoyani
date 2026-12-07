@@ -410,6 +410,92 @@
     [
      "Child Development and Pedagogy for CTET & TETs",
      "Arihant"
+    ],
+    [
+     "Bal Vikas evam Shiksha Shastra (Hindi)",
+     "Arihant"
+    ],
+    [
+     "Child Development & Pedagogy for CTET & STET",
+     "Disha Experts (Disha Publication)"
+    ]
+   ]
+  },
+  {
+   "subject": "Language – Hindi",
+   "items": [
+    [
+     "Hindi Bhasha evam Shiksha Shastra (Hindi)",
+     "Arihant"
+    ],
+    [
+     "Samanya Hindi (Hindi)",
+     "Lucent Publications"
+    ]
+   ]
+  },
+  {
+   "subject": "Language – English",
+   "items": [
+    [
+     "English Language & Pedagogy for CTET & TETs",
+     "Arihant"
+    ],
+    [
+     "High School English Grammar & Composition",
+     "Wren & Martin (S. Chand)"
+    ]
+   ]
+  },
+  {
+   "subject": "Mathematics & Pedagogy",
+   "items": [
+    [
+     "Mathematics & Pedagogy for CTET & TETs",
+     "Arihant"
+    ],
+    [
+     "Ganit evam Shiksha Shastra (Hindi)",
+     "Arihant"
+    ]
+   ]
+  },
+  {
+   "subject": "Environmental Studies & Pedagogy (Paper I)",
+   "items": [
+    [
+     "Environmental Studies & Pedagogy for CTET & TETs",
+     "Arihant"
+    ],
+    [
+     "Paryavaran Adhyayan evam Shiksha Shastra (Hindi)",
+     "Arihant"
+    ]
+   ]
+  },
+  {
+   "subject": "Science & Pedagogy (Paper II)",
+   "items": [
+    [
+     "Science & Pedagogy for CTET & TETs",
+     "Arihant"
+    ],
+    [
+     "Vigyan evam Shiksha Shastra (Hindi)",
+     "Arihant"
+    ]
+   ]
+  },
+  {
+   "subject": "Social Studies & Pedagogy (Paper II)",
+   "items": [
+    [
+     "Social Studies & Pedagogy for CTET & TETs",
+     "Arihant"
+    ],
+    [
+     "Samajik Adhyayan evam Shiksha Shastra (Hindi)",
+     "Arihant"
     ]
    ]
   },
@@ -427,16 +513,20 @@
    ]
   },
   {
-   "subject": "Paper I complete guide",
+   "subject": "Complete Guide – Paper I",
    "items": [
     [
      "CTET Success Master Paper-I (Class I–V)",
+     "Arihant"
+    ],
+    [
+     "CTET Success Master Paper-I (Hindi)",
      "Arihant"
     ]
    ]
   },
   {
-   "subject": "Paper II complete guide",
+   "subject": "Complete Guide – Paper II",
    "items": [
     [
      "CTET Success Master Paper-II Mathematics & Science",
@@ -445,14 +535,39 @@
     [
      "CTET Success Master Paper-II Social Studies/Social Science",
      "Arihant"
+    ],
+    [
+     "CTET Success Master Paper-II Ganit evam Vigyan (Hindi)",
+     "Arihant"
     ]
    ]
   },
   {
-   "subject": "Previous papers",
+   "subject": "Previous Year Papers",
    "items": [
     [
      "CTET Solved Papers (Paper I & II)",
+     "Arihant"
+    ],
+    [
+     "CTET Solved Papers (Hindi)",
+     "Arihant"
+    ],
+    [
+     "CTET Paper I & II Previous Year Solved Papers",
+     "Disha Experts (Disha Publication)"
+    ]
+   ]
+  },
+  {
+   "subject": "Practice Sets / Mock Papers",
+   "items": [
+    [
+     "CTET Paper I Practice Sets",
+     "Arihant"
+    ],
+    [
+     "CTET Paper II Practice Sets",
      "Arihant"
     ]
    ]

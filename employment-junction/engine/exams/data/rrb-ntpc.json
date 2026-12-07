@@ -236,15 +236,15 @@
  },
  "books": [
   {
-   "subject": "General Awareness",
+   "subject": "Complete Guide",
    "items": [
     [
-     "Lucent's General Knowledge",
-     "Lucent Publications"
+     "RRB NTPC Graduate & Undergraduate Level Guide",
+     "Arihant"
     ],
     [
-     "NCERT Science (Classes 9–10)",
-     "NCERT"
+     "RRB NTPC Graduate & Undergraduate Level Guide (Hindi)",
+     "Arihant"
     ]
    ]
   },
@@ -253,20 +253,124 @@
    "items": [
     [
      "Quantitative Aptitude for Competitive Examinations",
-     "R.S. Aggarwal"
+     "R.S. Aggarwal (S. Chand)"
+    ],
+    [
+     "Fast Track Objective Arithmetic",
+     "Rajesh Verma (Arihant)"
+    ],
+    [
+     "Class Notes Maths",
+     "Rakesh Yadav (Rakesh Yadav Readers Publication)"
     ],
     [
      "Magical Book on Quicker Maths",
-     "M. Tyra"
+     "M. Tyra (BSC Publishing)"
+    ],
+    [
+     "Quantitative Aptitude (Hindi)",
+     "R.S. Aggarwal (S. Chand)"
+    ],
+    [
+     "Class Notes Maths (Hindi)",
+     "Rakesh Yadav (Rakesh Yadav Readers Publication)"
     ]
    ]
   },
   {
-   "subject": "Reasoning",
+   "subject": "General Intelligence & Reasoning",
    "items": [
     [
      "A Modern Approach to Verbal & Non-Verbal Reasoning",
-     "R.S. Aggarwal"
+     "R.S. Aggarwal (S. Chand)"
+    ],
+    [
+     "A New Approach to Reasoning Verbal & Non-Verbal",
+     "B.S. Sijwali & Indu Sijwali (Arihant)"
+    ],
+    [
+     "Analytical Reasoning",
+     "M.K. Pandey (BSC Publishing)"
+    ],
+    [
+     "A Modern Approach to Verbal & Non-Verbal Reasoning (Hindi)",
+     "R.S. Aggarwal (S. Chand)"
+    ]
+   ]
+  },
+  {
+   "subject": "General Awareness",
+   "items": [
+    [
+     "Lucent's General Knowledge",
+     "Lucent Publications"
+    ],
+    [
+     "Lucent's Samanya Gyan (Hindi)",
+     "Lucent Publications"
+    ],
+    [
+     "General Knowledge",
+     "Manohar Pandey (Arihant)"
+    ],
+    [
+     "Samanya Gyan (Hindi)",
+     "Manohar Pandey (Arihant)"
+    ],
+    [
+     "NCERT Science (Classes 9–10)",
+     "NCERT"
+    ]
+   ]
+  },
+  {
+   "subject": "General Science (within General Awareness)",
+   "items": [
+    [
+     "Lucent's General Science",
+     "Lucent Publications"
+    ],
+    [
+     "Lucent's Samanya Vigyan (Hindi)",
+     "Lucent Publications"
+    ],
+    [
+     "Magbook General Science",
+     "Arihant"
+    ]
+   ]
+  },
+  {
+   "subject": "Previous Year Papers",
+   "items": [
+    [
+     "RRB NTPC Chapter-wise Solved Papers",
+     "Youth Competition Times"
+    ],
+    [
+     "RRB NTPC Chapter-wise Solved Papers (Hindi)",
+     "Youth Competition Times"
+    ],
+    [
+     "RRB NTPC Previous Year Solved Papers",
+     "Kiran Prakashan"
+    ]
+   ]
+  },
+  {
+   "subject": "Practice Sets / Mock Papers",
+   "items": [
+    [
+     "RRB NTPC Practice Sets",
+     "Arihant"
+    ],
+    [
+     "RRB NTPC Practice Sets (Hindi)",
+     "Agrawal Examcart"
+    ],
+    [
+     "RRB NTPC Practice Sets",
+     "Disha Publication"
     ]
    ]
   }

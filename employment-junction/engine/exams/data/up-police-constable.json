@@ -266,55 +266,129 @@
  },
  "books": [
   {
-   "subject": "Complete guide",
+   "subject": "Complete Guide",
    "items": [
     [
      "UP Police Constable Guide (Hindi)",
      "Arihant"
+    ],
+    [
+     "UP Police Constable Guide (Hindi)",
+     "Agrawal Examcart"
     ]
    ]
   },
   {
-   "subject": "General Hindi",
+   "subject": "General Knowledge (Saamanya Gyan)",
    "items": [
     [
-     "Samanya Hindi",
-     "Dr. Vasudev Nandan Prasad"
+     "Lucent's Samanya Gyan (Hindi)",
+     "Lucent Publications"
     ],
     [
-     "Lucent's Samanya Hindi",
+     "Uttar Pradesh Samanya Gyan (Hindi)",
+     "Arihant"
+    ],
+    [
+     "Samanya Gyan (Hindi)",
+     "Manohar Pandey (Arihant)"
+    ],
+    [
+     "Lucent's Samanya Vigyan (Hindi)",
+     "Lucent Publications"
+    ],
+    [
+     "Lucent's General Knowledge",
      "Lucent Publications"
     ]
    ]
   },
   {
-   "subject": "General Knowledge",
+   "subject": "General Hindi (Saamanya Hindi)",
    "items": [
     [
-     "Lucent's Samanya Gyan",
+     "Lucent's Samanya Hindi (Hindi)",
      "Lucent Publications"
     ],
     [
-     "Uttar Pradesh Samanya Gyan",
+     "Samanya Hindi (Hindi)",
+     "Dr. Vasudev Nandan Prasad (Bharati Bhawan)"
+    ],
+    [
+     "Samanya Hindi (Hindi)",
+     "Arihant"
+    ],
+    [
+     "Samanya Hindi (Hindi)",
+     "Youth Competition Times"
+    ]
+   ]
+  },
+  {
+   "subject": "Numerical & Mental Ability",
+   "items": [
+    [
+     "Quantitative Aptitude (Hindi)",
+     "R.S. Aggarwal (S. Chand)"
+    ],
+    [
+     "Fast Track Objective Arithmetic (Hindi)",
+     "Rajesh Verma (Arihant)"
+    ],
+    [
+     "Class Notes Maths (Hindi)",
+     "Rakesh Yadav (Rakesh Yadav Readers Publication)"
+    ],
+    [
+     "Quantitative Aptitude for Competitive Examinations",
+     "R.S. Aggarwal (S. Chand)"
+    ]
+   ]
+  },
+  {
+   "subject": "Mental Aptitude, IQ & Reasoning Ability",
+   "items": [
+    [
+     "A Modern Approach to Verbal & Non-Verbal Reasoning (Hindi)",
+     "R.S. Aggarwal (S. Chand)"
+    ],
+    [
+     "A Modern Approach to Verbal & Non-Verbal Reasoning",
+     "R.S. Aggarwal (S. Chand)"
+    ],
+    [
+     "A New Approach to Reasoning Verbal & Non-Verbal",
+     "B.S. Sijwali & Indu Sijwali (Arihant)"
+    ]
+   ]
+  },
+  {
+   "subject": "Previous Year Papers",
+   "items": [
+    [
+     "UP Police Constable Solved Papers (Hindi)",
+     "Youth Competition Times"
+    ],
+    [
+     "UP Police Constable Previous Year Solved Papers (Hindi)",
+     "Kiran Prakashan"
+    ],
+    [
+     "UP Police Constable Solved Papers (Hindi)",
      "Arihant"
     ]
    ]
   },
   {
-   "subject": "Numerical Ability",
+   "subject": "Practice Sets / Mock Papers",
    "items": [
     [
-     "Quantitative Aptitude for Competitive Examinations",
-     "R.S. Aggarwal"
-    ]
-   ]
-  },
-  {
-   "subject": "Reasoning",
-   "items": [
+     "UP Police Constable Practice Sets (Hindi)",
+     "Agrawal Examcart"
+    ],
     [
-     "A Modern Approach to Verbal & Non-Verbal Reasoning",
-     "R.S. Aggarwal"
+     "UP Police Constable Practice Sets (Hindi)",
+     "Arihant"
     ]
    ]
   }
