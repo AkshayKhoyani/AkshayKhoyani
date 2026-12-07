@@ -68,7 +68,10 @@ add_action( 'parse_request', function () {
 } );
 
 // List every per-exam sitemap in the Rank Math sitemap index.
+// 7 Dec 2026: no longer listed. Every URL in them is already in ej_exam-sitemap.xml / ej_test-sitemap.xml, so they only
+// repeated ~1,300 URLs (mock tests 31 times over) and some redirecting URLs – bad signals for "Crawled – not indexed".
 add_filter( 'rank_math/sitemap/index', function ( $xml ) {
+	return $xml;
 	foreach ( ej_exam_hubs() as $h ) {
 		$xml .= '<sitemap><loc>' . esc_url( home_url( '/exam-sitemap-' . $h->post_name . '.xml' ) ) . '</loc><lastmod>' . esc_html( get_post_modified_time( 'c', true, $h ) ) . "</lastmod></sitemap>\n";
 	}
