@@ -121,7 +121,7 @@ def main():
     urls = sitemap_urls()
     if "--report" not in ARGS:
         never = [u for u in urls if u not in st]
-        notidx = sorted([u for u in urls if u in st and st[u].get("verdict") != "PASS"], key=lambda u: st[u]["checked"])
+        notidx = sorted([u for u in urls if u in st and st[u].get("verdict") != "PASS" and age_days(st[u]) >= 1], key=lambda u: st[u]["checked"])
         stale = sorted([u for u in urls if u in st and st[u].get("verdict") == "PASS" and age_days(st[u]) >= 7], key=lambda u: st[u]["checked"])
         todo = (never + notidx + stale)[:MAX]
         print(f"{len(urls)} URLs: {len(never)} never checked, {len(notidx)} not indexed, {len(stale)} stale → inspecting {len(todo)}")

@@ -60,13 +60,33 @@ def amz(t, a):
     return "https://www.amazon.in/s?" + urllib.parse.urlencode({"k": f"{t} {re.sub(r'\\s*\\(.*?\\)', '', a)} book", "i": "stripbooks"})
 
 
+EXAM_W = set("ssc cgl chsl mts gd cpo rrb ntpc alp ibps sbi rbi ctet tet htet reet uptet upsc ias nda cds afcat bpsc uppsc mppsc rpsc ras mpsc gpsc cgpsc "
+              "neet jee cuet police delhi bihar oavs kvs nvs dsssb tre kashi navodaya sainik nursing ugc net gate cat clat lic agniveer".split())
+SW = set("the and for of with book books by edition new latest revised a an in to all exam exams examination competitive".split())
+
+
+def _w(s):
+    return [w for w in re.findall(r"[a-z0-9]+", html.unescape(s).lower()) if w not in SW and len(w) > 1]
+
+
+def fk_ok(t, a, fk_title):
+    """Reject Flipkart matches that are a different book: most title words must be present, and the product's own
+    name (first words) must not be for another exam (e.g. 'BPSC TRE ...' for a general Hindi book)."""
+    ours, theirs = set(_w(t)), set(_w(fk_title))
+    if ours and len(ours & theirs) / len(ours) < 0.75:
+        return False
+    name = re.split(r"\s(?:for|by)\s|\||\(|,|–| - ", html.unescape(fk_title), flags=re.I)[0]   # the product's own name, not "For SSC, UPSC..."
+    other = (set(_w(name)) & EXAM_W) - set(_w(t + " " + a)) - {"ssc", "upsc", "ias", "jee", "ctet"}   # broad exams are fine
+    return not other
+
+
 def book(t, a, best, grp=""):
     """Every recommended book is listed: Flipkart product (cover + Buy Now) when we found a reliable match, else Amazon search."""
     b = BOOKS.get(bkey(t, a)) or {}
     if "not a single buyable book" in (b.get("skip") or ""):
         return None
     out = {"t": t, "a": a, "amz": amz(t, a), "best": best, "g": grp}
-    if b.get("fk"):
+    if b.get("fk") and fk_ok(t, a, b.get("fk_title", "")):
         out |= {"img": b["img"], "fk": b["fk"]}
     return out
 
