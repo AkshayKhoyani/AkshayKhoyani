@@ -11,7 +11,10 @@ import qrcode
 
 D = os.path.dirname(os.path.abspath(__file__)); B = os.path.join(D, "build")
 FONTS = os.path.join(D, "..", "..", "marketing", "creatives", "fonts")
-LOGO = os.path.join(D, "..", "brand", "logo.png")
+LOGO_URL = "https://tradenestnaturals.com/wp-content/uploads/2026/11/tradenest-naturals-logo.png"   # the exact logo used on the website
+LOGO = os.path.join(os.path.dirname(os.path.abspath(__file__)), "build", "site-logo.png")
+if not os.path.exists(LOGO):
+    import urllib.request; os.makedirs(os.path.dirname(LOGO), exist_ok=True); urllib.request.urlretrieve(LOGO_URL, LOGO)
 
 # ---------------- company facts (as published on tradenestnaturals.com) ----------------
 SITE = "https://tradenestnaturals.com"
@@ -24,7 +27,7 @@ INSTA = "https://www.instagram.com/tradenest.naturals/"; INSTA_H = "@tradenest.n
 FSSAI = "20726031007380"; IEC = "5216916130"
 FSSAI_VERIFY = "https://foscos.fssai.gov.in/"; IEC_VERIFY = "https://www.dgft.gov.in/CP/?opt=view-any-ice"
 LICENCES = SITE + "/licences-registrations/"; QUOTE = SITE + "/contact/"
-INDIAMART = os.environ.get("INDIAMART_URL", "")          # public IndiaMART catalogue URL, e.g. https://www.indiamart.com/<company>/
+INDIAMART = os.environ.get("INDIAMART_URL", "https://www.indiamart.com/tradenest-international/")          # public IndiaMART catalogue URL, e.g. https://www.indiamart.com/<company>/
 IM_PRODUCTS = {}                                          # optional: website product name -> IndiaMART product URL
 if os.path.exists(os.path.join(D, "indiamart_links.json")):
     IM_PRODUCTS = json.load(open(os.path.join(D, "indiamart_links.json")))
@@ -94,15 +97,18 @@ def card(c, p, anchor):
     return (f'<article class="card"{anchor}><a class="ph" href="{e(p["url"])}"><img src="{f2u(os.path.join(B, p["img"]))}" alt=""></a>'
             f'<div class="cb"><a class="nm" href="{e(p["url"])}">{e(name)}</a><span class="ct">{e(c)}</span>'
             f'<span class="sp">MOQ 5 Kg · Samples · Spec sheet</span><span class="pr">Price: on request</span>'
-            f'<div class="links"><a href="{e(p["url"])}">View details ↗</a>'
+            f'<div class="links"><a href="{e(p["url"])}">Details ↗</a>'
             + (f'<a href="{e(im)}">IndiaMART ↗</a>' if im else "") + f'<a href="{WA}">WhatsApp</a></div></div></article>')
 
 # ---------------- pages ----------------
 mosaic = [p for c, p in ordered][::9][:9]
-logo_w = white_logo()
+logo_w = LOGO   # website logo as-is, shown on a white badge on dark backgrounds
+ONLINE = [(SITE, "Website", "tradenestnaturals.com", "W"), (INDIAMART, "IndiaMART", "Tradenest International", "IM"), (INSTA, "Instagram", INSTA_H, "IG")]
+def online_row(cls="on-row"):
+    return f'<div class="{cls}">' + "".join(f'<a href="{e(u)}"><em class="ic ic-{k.lower()}">{k}</em><span><b>{t}</b><small>{e(h)}</small></span></a>' for u, t, h, k in ONLINE) + '</div>'
 cover = f'''<section class="page cover">
 <div class="mosaic">{''.join(f'<a href="{e(p["url"])}"><img src="{f2u(os.path.join(B, p["img"]))}" alt=""></a>' for p in mosaic)}</div>
-<div class="cv-top"><a href="{SITE}"><img class="logo" src="{f2u(logo_w)}" alt="Tradenest Naturals"></a><a class="cv-site" href="{SITE}">tradenestnaturals.com</a></div>
+<div class="cv-top"><a class="logo-badge" href="{SITE}"><img class="logo" src="{f2u(logo_w)}" alt="Tradenest Naturals"></a><a class="cv-site" href="{SITE}">tradenestnaturals.com</a></div>
 <div class="cv-panel"><p class="kick">Product Catalogue 2026–27</p>
 <h1>Spray dried, dehydrated, spice &amp; herbal powders from India</h1>
 <p class="sub">{len(prods)} bulk ingredients for food manufacturers, brands, importers and distributors. Tap any product to open its specifications.</p>
@@ -130,7 +136,8 @@ about = f'''<section class="page about"><header class="ph-head"><img class="logo
 <p class="ct-line"><a href="{TEL}"><i>Phone</i>{PHONE}</a></p>
 {btn(WA, "WhatsApp now", "wa full")}
 <p class="ct-line"><a href="mailto:{EMAIL}"><i>Email</i>{EMAIL}</a></p>
-<p class="ct-line"><a href="{SITE}"><i>Web</i>tradenestnaturals.com</a> · <a href="{INSTA}">{INSTA_H}</a></p>
+<h3>Find us online</h3>
+{online_row()}
 </aside></div>
 <div class="steps"><h3>How ordering works</h3><ol>
 <li><b>Send your enquiry</b><span>Product, quantity, packing and destination port, by WhatsApp, email or the website form.</span></li>
@@ -169,14 +176,16 @@ certs = f'''<section class="page certs"><header class="ph-head"><img class="logo
 {foot(total - 1)}</section>'''
 
 back = f'''<section class="page back"><div class="bk-in">
-<img class="logo" src="{f2u(logo_w)}" alt="">
+<a class="logo-badge" href="{SITE}"><img class="logo" src="{f2u(logo_w)}" alt="Tradenest Naturals"></a>
 <h2>Let's talk about your next order</h2><p class="sub">Send product, quantity and destination port. We reply within one business day with price, lead time and a specification sheet.</p>
 <div class="bk-grid">
-<a class="bk" href="{WA}"><img src="{qr(WA)}" alt=""><b>WhatsApp now</b><small>{PHONE}</small></a>
+<a class="bk" href="{WA}"><img src="{qr(WA)}" alt=""><b>WhatsApp</b><small>{PHONE}</small></a>
 <a class="bk" href="{SITE}"><img src="{qr(SITE)}" alt=""><b>Website</b><small>tradenestnaturals.com</small></a>
+<a class="bk" href="{INDIAMART}"><img src="{qr(INDIAMART)}" alt=""><b>IndiaMART</b><small>Tradenest International</small></a>
+<a class="bk" href="{INSTA}"><img src="{qr(INSTA)}" alt=""><b>Instagram</b><small>{INSTA_H}</small></a>
 <a class="bk" href="{MAPS}"><img src="{qr(MAPS)}" alt=""><b>Find us</b><small>Google Maps</small></a></div>
 <div class="bk-lines"><a href="{TEL}"><i>Call</i>{PHONE}</a>{btn(WA, "WhatsApp now", "wa")}<a href="mailto:{EMAIL}"><i>Email</i>{EMAIL}</a><a href="mailto:{EMAIL2}"><i>Email</i>{EMAIL2}</a>
-<a href="{MAPS}"><i>Address</i>{ADDRESS}</a><a href="{INSTA}"><i>Instagram</i>{INSTA_H}</a>''' + (f'<a href="{e(INDIAMART)}">IndiaMART catalogue ↗</a>' if INDIAMART else "") + f'''</div>
+<a href="{MAPS}"><i>Address</i>{ADDRESS}</a><a href="{INSTA}"><i>Instagram</i>{INSTA_H}</a><a href="{INDIAMART}"><i>IndiaMART</i>indiamart.com/tradenest-international</a></div>
 <p class="fine">Tradenest Naturals is the brand of Tradenest International, Surat · FSSAI Reg. {FSSAI} · IEC {IEC} · Prices on request</p></div></section>'''
 
 css = open(os.path.join(D, "catalog.css")).read().replace("FONTS/", f2u(FONTS) + "/")

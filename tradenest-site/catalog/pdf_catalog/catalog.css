@@ -67,8 +67,8 @@ footer a{color:#fff}footer b{margin-left:auto;color:var(--gold2)}
 .ct{font-size:7pt;font-weight:700;color:var(--gold);margin-top:.6mm}
 .sp{font-size:7.3pt;color:var(--mut);margin-top:.8mm}
 .pr{font-size:7.3pt;font-weight:700;color:var(--ink);margin-top:.4mm}
-.links{margin-top:auto;display:flex;gap:1.5mm;flex-wrap:wrap}
-.links a{font-size:7pt;font-weight:800;padding:1.2mm 2.2mm;border-radius:4mm;background:var(--g1);color:var(--g8)}
+.links{margin-top:auto;padding-top:1.5mm;display:flex;gap:1.2mm;flex-wrap:nowrap}
+.links a{font-size:6.4pt;font-weight:800;white-space:nowrap;padding:1.1mm 1.9mm;border-radius:4mm;background:var(--g1);color:var(--g8)}
 .links a:first-child{background:var(--g8);color:#fff}
 .links a:last-child{background:var(--wa);color:#fff}
 /* certificates */
@@ -84,7 +84,7 @@ footer a{color:#fff}footer b{margin-left:auto;color:var(--gold2)}
 .back .logo{height:24mm;margin-bottom:12mm}
 .back h2{color:#fff;font-size:28pt;max-width:150mm}
 .back .sub{font-size:11.5pt;color:#DDE9E2;max-width:150mm;margin-bottom:11mm}
-.bk-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:6mm;margin-bottom:11mm}
+.bk-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:4mm;margin-bottom:11mm}
 .bk{background:#fff;color:var(--g9);border-radius:3mm;padding:5mm;text-align:center}
 .bk img{width:100%;aspect-ratio:1;display:block;margin-bottom:3mm}
 .bk b{display:block;font-size:11pt}.bk small{font-size:8pt;color:var(--mut)}
@@ -100,3 +100,14 @@ footer a{color:#fff}footer b{margin-left:auto;color:var(--gold2)}
 .mk{display:flex;flex-wrap:wrap;gap:1.6mm;align-items:center;margin-top:5mm}.mk b{font-size:9pt;color:var(--g7);margin-right:2mm}
 .mk span{font-size:8pt;font-weight:700;background:var(--g1);color:var(--g8);padding:1.2mm 3mm;border-radius:4mm}
 .about .ab-grid{padding-top:8mm}
+
+/* website logo on a white badge (dark backgrounds) */
+.logo-badge{display:inline-block;background:#fff;border-radius:3mm;padding:1.5mm 4mm;line-height:0}
+.cv-top .logo-badge .logo{height:22mm}.back .logo-badge{margin-bottom:10mm}.back .logo-badge .logo{height:24mm;margin:0}
+/* find us online */
+.on-row{display:flex;flex-direction:column;gap:2mm;margin-top:1mm}
+.on-row a{display:flex;align-items:center;gap:3mm;border:.3mm solid var(--rule);border-radius:2.5mm;padding:2mm 3mm}
+.on-row span{display:flex;flex-direction:column}.on-row b{font-size:9pt;color:var(--g9)}.on-row small{font-size:7.5pt;color:var(--mut)}
+.ic{font-style:normal;font-weight:800;font-size:7pt;color:#fff;width:8mm;height:8mm;border-radius:2mm;display:flex;align-items:center;justify-content:center;flex:none}
+.ic-w{background:var(--g9)}.ic-im{background:#2E3192}.ic-ig{background:linear-gradient(45deg,#F58529,#DD2A7B 55%,#8134AF)}
+.bk small{font-size:7pt;white-space:nowrap}.bk b{white-space:nowrap}
