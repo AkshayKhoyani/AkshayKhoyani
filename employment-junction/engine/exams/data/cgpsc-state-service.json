@@ -522,29 +522,82 @@
    ]
   },
   {
-   "subject": "Polity",
+   "subject": "Chhattisgarh GK (History, Geography, Culture, Economy)",
    "items": [
     [
-     "Indian Polity",
-     "M. Laxmikanth"
+     "Chhattisgarh Samanya Gyan (Hindi)",
+     "Arihant Experts (Arihant)"
+    ],
+    [
+     "Chhattisgarh Samagra Adhyayan (Hindi)",
+     "McGraw Hill"
+    ],
+    [
+     "Chhattisgarh Vistrit Adhyayan (Hindi)",
+     "Arihant Experts (Arihant)"
+    ],
+    [
+     "Know Your State Chhattisgarh",
+     "Arihant Experts (Arihant)"
+    ],
+    [
+     "Chhattisgarh Samanya Gyan 5000+ MCQs (Hindi)",
+     "Arihant Experts (Arihant)"
+    ],
+    [
+     "Chhattisgarh Economic Survey & State Budget (latest)",
+     "Government of Chhattisgarh"
     ]
    ]
   },
   {
-   "subject": "Modern History",
+   "subject": "History of India & National Movement",
    "items": [
     [
      "A Brief History of Modern India",
      "Rajiv Ahir (Spectrum)"
+    ],
+    [
+     "Adhunik Bharat ka Itihas (Hindi)",
+     "Rajiv Ahir (Spectrum)"
+    ],
+    [
+     "India's Struggle for Independence",
+     "Bipan Chandra (Penguin)"
+    ],
+    [
+     "Indian Art and Culture",
+     "Nitin Singhania (McGraw Hill)"
     ]
    ]
   },
   {
-   "subject": "Geography",
+   "subject": "Constitution, Polity & Public Administration",
+   "items": [
+    [
+     "Indian Polity",
+     "M. Laxmikanth (McGraw Hill)"
+    ],
+    [
+     "Bharat Ki Rajvyavastha (Hindi)",
+     "M. Laxmikanth (McGraw Hill)"
+    ],
+    [
+     "Lok Prashasan (Hindi)",
+     "B.L. Fadia & Kuldeep Fadia (Sahitya Bhawan)"
+    ]
+   ]
+  },
+  {
+   "subject": "Geography of India",
    "items": [
     [
      "Certificate Physical and Human Geography",
-     "G.C. Leong"
+     "G.C. Leong (Oxford)"
+    ],
+    [
+     "Bharat ka Bhugol (Hindi)",
+     "Majid Husain (McGraw Hill)"
     ],
     [
      "School Atlas",
@@ -557,42 +610,122 @@
    "items": [
     [
      "Indian Economy",
-     "Ramesh Singh"
+     "Ramesh Singh (McGraw Hill)"
     ],
     [
-     "Chhattisgarh Economic Survey & State Budget (latest)",
-     "Government of Chhattisgarh"
+     "Bhartiya Arthvyavastha (Hindi)",
+     "Ramesh Singh (McGraw Hill)"
     ]
    ]
   },
   {
-   "subject": "Environment",
+   "subject": "General Science, Technology & Environment",
    "items": [
     [
+     "Samanya Vigyan (Hindi)",
+     "Lucent Publications"
+    ],
+    [
+     "Science and Technology",
+     "Ravi P. Agrahari (McGraw Hill)"
+    ],
+    [
      "Environment",
+     "Shankar IAS Academy"
+    ],
+    [
+     "Paryavaran (Hindi)",
      "Shankar IAS Academy"
     ]
    ]
   },
   {
-   "subject": "General Hindi",
+   "subject": "General Studies (All-in-one)",
    "items": [
     [
-     "Adhunik Hindi Vyakaran aur Rachna",
-     "Vasudev Nandan Prasad"
+     "Samanya Gyan (Hindi)",
+     "Lucent Publications"
+    ],
+    [
+     "Lucent's General Knowledge",
+     "Lucent Publications"
     ]
    ]
   },
   {
-   "subject": "Aptitude & Reasoning",
+   "subject": "Philosophy, Ethics & Sociology (Mains)",
    "items": [
     [
+     "Lexicon for Ethics, Integrity & Aptitude",
+     "Chronicle"
+    ],
+    [
+     "Ethics, Integrity and Aptitude",
+     "G. Subba Rao & P.N. Roy Chowdhury (Access Publishing)"
+    ],
+    [
+     "Indian Society",
+     "Ram Ahuja (Rawat Publications)"
+    ]
+   ]
+  },
+  {
+   "subject": "Aptitude Test & Mathematics/Reasoning",
+   "items": [
+    [
+     "CGPSC General Aptitude Test Paper-II Study Package",
+     "Arihant Experts (Arihant)"
+    ],
+    [
      "Quantitative Aptitude for Competitive Examinations",
-     "R.S. Aggarwal"
+     "R.S. Aggarwal (S. Chand)"
     ],
     [
      "A Modern Approach to Verbal & Non-Verbal Reasoning",
-     "R.S. Aggarwal"
+     "R.S. Aggarwal (S. Chand)"
+    ],
+    [
+     "Analytical Reasoning",
+     "M.K. Pandey (BSC Publishing)"
+    ]
+   ]
+  },
+  {
+   "subject": "General Hindi & English (Mains Language)",
+   "items": [
+    [
+     "Adhunik Hindi Vyakaran aur Rachna (Hindi)",
+     "Vasudev Nandan Prasad (Bharati Bhawan)"
+    ],
+    [
+     "Samanya Hindi (Hindi)",
+     "Lucent Publications"
+    ],
+    [
+     "High School English Grammar and Composition",
+     "Wren & Martin (S. Chand)"
+    ]
+   ]
+  },
+  {
+   "subject": "Essay (Mains)",
+   "items": [
+    [
+     "Nibandh Drishti (Hindi)",
+     "Drishti Publications"
+    ],
+    [
+     "151 Essays",
+     "Disha Experts (Disha Publication)"
+    ]
+   ]
+  },
+  {
+   "subject": "Previous Year Papers",
+   "items": [
+    [
+     "CGPSC Yearwise/Topicwise Solved Papers – Preliminary Exam Paper 1 & 2 (Hindi)",
+     "Arihant Experts (Arihant)"
     ]
    ]
   }

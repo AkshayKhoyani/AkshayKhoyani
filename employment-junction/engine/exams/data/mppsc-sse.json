@@ -497,51 +497,23 @@
    ]
   },
   {
-   "subject": "Polity",
+   "subject": "Madhya Pradesh GK (History, Culture, Geography, Economy, Tribes)",
    "items": [
     [
-     "Indian Polity",
-     "M. Laxmikanth"
-    ]
-   ]
-  },
-  {
-   "subject": "Modern History",
-   "items": [
-    [
-     "A Brief History of Modern India",
-     "Rajiv Ahir (Spectrum)"
-    ]
-   ]
-  },
-  {
-   "subject": "Art & Culture",
-   "items": [
-    [
-     "Indian Art and Culture",
-     "Nitin Singhania"
-    ]
-   ]
-  },
-  {
-   "subject": "Geography",
-   "items": [
-    [
-     "Certificate Physical and Human Geography",
-     "G.C. Leong"
+     "Madhya Pradesh Samanya Gyan (Hindi)",
+     "Arihant Experts (Arihant)"
     ],
     [
-     "School Atlas",
-     "Oxford"
-    ]
-   ]
-  },
-  {
-   "subject": "Economy",
-   "items": [
+     "Madhya Pradesh Ek Parichay (Hindi)",
+     "McGraw Hill"
+    ],
     [
-     "Indian Economy",
-     "Ramesh Singh"
+     "Madhya Pradesh Vastunishth Samanya Gyan 5000+ MCQs (Hindi)",
+     "Ajay Sharma (Arihant)"
+    ],
+    [
+     "Know Your State Madhya Pradesh",
+     "Arihant Experts (Arihant)"
     ],
     [
      "Madhya Pradesh Economic Survey & State Budget (latest)",
@@ -550,42 +522,218 @@
    ]
   },
   {
-   "subject": "Environment",
+   "subject": "History of India",
    "items": [
     [
+     "A Brief History of Modern India",
+     "Rajiv Ahir (Spectrum)"
+    ],
+    [
+     "Adhunik Bharat ka Itihas (Hindi)",
+     "Rajiv Ahir (Spectrum)"
+    ],
+    [
+     "India's Struggle for Independence",
+     "Bipan Chandra (Penguin)"
+    ],
+    [
+     "India's Ancient Past",
+     "R.S. Sharma (Oxford University Press)"
+    ],
+    [
+     "History of Medieval India",
+     "Satish Chandra (Orient BlackSwan)"
+    ]
+   ]
+  },
+  {
+   "subject": "Art & Culture",
+   "items": [
+    [
+     "Indian Art and Culture",
+     "Nitin Singhania (McGraw Hill)"
+    ],
+    [
+     "Bharatiya Kala evam Sanskriti (Hindi)",
+     "Nitin Singhania (McGraw Hill)"
+    ]
+   ]
+  },
+  {
+   "subject": "Geography of India",
+   "items": [
+    [
+     "Certificate Physical and Human Geography",
+     "G.C. Leong (Oxford)"
+    ],
+    [
+     "Geography of India",
+     "Majid Husain (McGraw Hill)"
+    ],
+    [
+     "Bharat ka Bhugol (Hindi)",
+     "Majid Husain (McGraw Hill)"
+    ],
+    [
+     "School Atlas",
+     "Oxford"
+    ]
+   ]
+  },
+  {
+   "subject": "Constitutional System & Governance",
+   "items": [
+    [
+     "Indian Polity",
+     "M. Laxmikanth (McGraw Hill)"
+    ],
+    [
+     "Bharat Ki Rajvyavastha (Hindi)",
+     "M. Laxmikanth (McGraw Hill)"
+    ],
+    [
+     "Governance in India",
+     "M. Laxmikanth (McGraw Hill)"
+    ]
+   ]
+  },
+  {
+   "subject": "Economy",
+   "items": [
+    [
+     "Indian Economy",
+     "Ramesh Singh (McGraw Hill)"
+    ],
+    [
+     "Bhartiya Arthvyavastha (Hindi)",
+     "Ramesh Singh (McGraw Hill)"
+    ]
+   ]
+  },
+  {
+   "subject": "Science, Environment, Health & ICT",
+   "items": [
+    [
+     "Samanya Vigyan (Hindi)",
+     "Lucent Publications"
+    ],
+    [
+     "Science and Technology",
+     "Ravi P. Agrahari (McGraw Hill)"
+    ],
+    [
      "Environment",
+     "Shankar IAS Academy"
+    ],
+    [
+     "Paryavaran (Hindi)",
      "Shankar IAS Academy"
     ]
    ]
   },
   {
-   "subject": "Madhya Pradesh GK",
+   "subject": "General Studies (All-in-one)",
    "items": [
     [
-     "Official publications and annual reports of MP government departments (latest)",
-     "Government of Madhya Pradesh"
+     "Samanya Gyan (Hindi)",
+     "Lucent Publications"
     ]
    ]
   },
   {
-   "subject": "General Hindi",
+   "subject": "Mains – Sociology, Philosophy, Psychology & Public Administration",
    "items": [
     [
-     "Adhunik Hindi Vyakaran aur Rachna",
-     "Vasudev Nandan Prasad"
+     "Indian Society",
+     "Ram Ahuja (Rawat Publications)"
+    ],
+    [
+     "Social Problems in India",
+     "Ram Ahuja (Rawat Publications)"
+    ],
+    [
+     "Lok Prashasan (Hindi)",
+     "B.L. Fadia & Kuldeep Fadia (Sahitya Bhawan)"
+    ],
+    [
+     "Lexicon for Ethics, Integrity & Aptitude",
+     "Chronicle"
+    ],
+    [
+     "Ethics, Integrity and Aptitude",
+     "G. Subba Rao & P.N. Roy Chowdhury (Access Publishing)"
     ]
    ]
   },
   {
-   "subject": "General Aptitude Test",
+   "subject": "General Aptitude Test (Paper II)",
    "items": [
     [
      "Quantitative Aptitude for Competitive Examinations",
-     "R.S. Aggarwal"
+     "R.S. Aggarwal (S. Chand)"
     ],
     [
      "A Modern Approach to Verbal & Non-Verbal Reasoning",
-     "R.S. Aggarwal"
+     "R.S. Aggarwal (S. Chand)"
+    ],
+    [
+     "Analytical Reasoning",
+     "M.K. Pandey (BSC Publishing)"
+    ],
+    [
+     "MPPSC 15 Practice Sets & Solved Papers – Paper II General Aptitude Test (Hindi)",
+     "Arihant Experts (Arihant)"
+    ]
+   ]
+  },
+  {
+   "subject": "General Hindi, Essay & Draft Writing (Mains)",
+   "items": [
+    [
+     "Adhunik Hindi Vyakaran aur Rachna (Hindi)",
+     "Vasudev Nandan Prasad (Bharati Bhawan)"
+    ],
+    [
+     "Samanya Hindi (Hindi)",
+     "Lucent Publications"
+    ],
+    [
+     "Hindi Vyakaran (Hindi)",
+     "Kamta Prasad Guru"
+    ],
+    [
+     "Nibandh Drishti (Hindi)",
+     "Drishti Publications"
+    ]
+   ]
+  },
+  {
+   "subject": "Previous Year Papers",
+   "items": [
+    [
+     "MPPSC Pre Exam Samanya Adhyayan & Aptitude Test Chapterwise Solved Papers (Hindi)",
+     "Arihant Experts (Arihant)"
+    ],
+    [
+     "MPPSC State Service Pre Exam General Studies & Aptitude Test Chapterwise Solved Papers",
+     "Arihant Experts (Arihant)"
+    ],
+    [
+     "MPPSC Mains Exam Solved Papers (Hindi)",
+     "Arihant Experts (Arihant)"
+    ],
+    [
+     "MPPSC Mains Previous Year Solved Papers (Year-wise)",
+     "Disha Experts (Disha Publication)"
+    ]
+   ]
+  },
+  {
+   "subject": "Practice Sets / Mock Papers",
+   "items": [
+    [
+     "MPPSC 15 Practice Sets & Solved Papers – Paper I General Studies (Hindi)",
+     "Arihant Experts (Arihant)"
     ]
    ]
   }

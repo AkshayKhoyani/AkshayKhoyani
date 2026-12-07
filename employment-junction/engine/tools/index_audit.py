@@ -64,7 +64,7 @@ def inspect(urls, st):
     def one(batch):
         try:
             return wp.req("POST", "/ej/v1/gsc/inspect", {"urls": batch})
-        except SystemExit as e:
+        except (SystemExit, Exception) as e:   # network hiccup: skip this batch, it is retried next run
             return {u: {"code": 0, "body": str(e)} for u in batch}
 
     batches = [urls[i:i + 5] for i in range(0, len(urls), 5)]

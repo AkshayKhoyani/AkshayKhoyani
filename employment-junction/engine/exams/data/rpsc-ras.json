@@ -431,8 +431,12 @@
    "subject": "Rajasthan History, Art & Culture",
    "items": [
     [
-     "Rajasthan ka Itihas, Kala evam Sanskriti",
-     "Hukam Chand Jain & Narayan Lal Mali"
+     "Rajasthan ka Itihas, Kala evam Sanskriti (Hindi)",
+     "Hukam Chand Jain & Narayan Lal Mali (Jain Prakashan Mandir)"
+    ],
+    [
+     "Rajasthani Phuljhari – Itihas evam Kala Sanskriti (Hindi)",
+     "Arihant Experts (Arihant)"
     ]
    ]
   },
@@ -440,8 +444,16 @@
    "subject": "Rajasthan Geography",
    "items": [
     [
+     "Rajasthan ka Bhugol (Hindi)",
+     "L.R. Bhalla (Kuldeep Publication)"
+    ],
+    [
      "Rajasthan ka Bhugol",
      "H.M. Saxena"
+    ],
+    [
+     "Rajasthani Phuljhari – Bhugol evam Arthvyavastha (Hindi)",
+     "Arihant Experts (Arihant)"
     ]
    ]
   },
@@ -449,62 +461,199 @@
    "subject": "Rajasthan Economy",
    "items": [
     [
+     "Rajasthan ki Arthvyavastha (Hindi)",
+     "Laxminarayan Nathuramka (College Book House)"
+    ],
+    [
      "Rajasthan Economic Review & Budget (latest)",
      "Government of Rajasthan"
     ]
    ]
   },
   {
-   "subject": "Polity",
+   "subject": "Rajasthan GK & Polity (Complete)",
    "items": [
     [
-     "Indian Polity",
-     "M. Laxmikanth"
+     "Rajasthan Samanya Gyan (Hindi)",
+     "Arihant Experts (Arihant)"
+    ],
+    [
+     "Rajasthani Phuljhari – Rajvyavastha (Polity) & Static GK (Hindi)",
+     "Arihant Experts (Arihant)"
+    ],
+    [
+     "Rajasthan General Knowledge Chapter-wise Objective Solved Papers (Hindi)",
+     "Agrawal Examcart"
     ]
    ]
   },
   {
-   "subject": "Modern History",
+   "subject": "Indian History",
    "items": [
     [
      "A Brief History of Modern India",
      "Rajiv Ahir (Spectrum)"
+    ],
+    [
+     "Adhunik Bharat ka Itihas (Hindi)",
+     "Rajiv Ahir (Spectrum)"
+    ],
+    [
+     "Indian Art and Culture",
+     "Nitin Singhania (McGraw Hill)"
+    ],
+    [
+     "Bharatiya Kala evam Sanskriti (Hindi)",
+     "Nitin Singhania (McGraw Hill)"
     ]
    ]
   },
   {
-   "subject": "Economy",
+   "subject": "Indian Polity & Governance",
+   "items": [
+    [
+     "Indian Polity",
+     "M. Laxmikanth (McGraw Hill)"
+    ],
+    [
+     "Bharat Ki Rajvyavastha (Hindi)",
+     "M. Laxmikanth (McGraw Hill)"
+    ],
+    [
+     "Governance in India",
+     "M. Laxmikanth (McGraw Hill)"
+    ]
+   ]
+  },
+  {
+   "subject": "Geography of World & India",
+   "items": [
+    [
+     "Certificate Physical and Human Geography",
+     "G.C. Leong (Oxford)"
+    ],
+    [
+     "Bharat ka Bhugol (Hindi)",
+     "Majid Husain (McGraw Hill)"
+    ],
+    [
+     "School Atlas",
+     "Oxford"
+    ]
+   ]
+  },
+  {
+   "subject": "Economic Concepts & Indian Economy",
    "items": [
     [
      "Indian Economy",
-     "Ramesh Singh"
+     "Ramesh Singh (McGraw Hill)"
+    ],
+    [
+     "Bhartiya Arthvyavastha (Hindi)",
+     "Ramesh Singh (McGraw Hill)"
     ]
    ]
   },
   {
-   "subject": "General Studies",
+   "subject": "General Science & Technology",
    "items": [
     [
-     "Lucent's General Knowledge",
+     "Samanya Vigyan (Hindi)",
+     "Lucent Publications"
+    ],
+    [
+     "Science and Technology",
+     "Ravi P. Agrahari (McGraw Hill)"
+    ],
+    [
+     "Lucent's General Science",
      "Lucent Publications"
     ]
    ]
   },
   {
-   "subject": "English",
+   "subject": "General Studies (All-in-one)",
    "items": [
     [
-     "High School English Grammar and Composition",
-     "Wren & Martin"
+     "Lucent's General Knowledge",
+     "Lucent Publications"
+    ],
+    [
+     "Samanya Gyan (Hindi)",
+     "Lucent Publications"
     ]
    ]
   },
   {
-   "subject": "Reasoning",
+   "subject": "Reasoning & Mental Ability",
    "items": [
     [
      "A Modern Approach to Verbal & Non-Verbal Reasoning",
-     "R.S. Aggarwal"
+     "R.S. Aggarwal (S. Chand)"
+    ],
+    [
+     "Analytical Reasoning",
+     "M.K. Pandey (BSC Publishing)"
+    ],
+    [
+     "Quantitative Aptitude for Competitive Examinations",
+     "R.S. Aggarwal (S. Chand)"
+    ]
+   ]
+  },
+  {
+   "subject": "Mains – Sociology, Administration, Ethics",
+   "items": [
+    [
+     "Indian Society",
+     "Ram Ahuja (Rawat Publications)"
+    ],
+    [
+     "Lok Prashasan (Hindi)",
+     "B.L. Fadia & Kuldeep Fadia (Sahitya Bhawan)"
+    ],
+    [
+     "Ethics, Integrity and Aptitude",
+     "G. Subba Rao & P.N. Roy Chowdhury (Access Publishing)"
+    ],
+    [
+     "Lexicon for Ethics, Integrity & Aptitude",
+     "Chronicle"
+    ]
+   ]
+  },
+  {
+   "subject": "General Hindi & General English (Mains)",
+   "items": [
+    [
+     "Samanya Hindi (Hindi)",
+     "Lucent Publications"
+    ],
+    [
+     "Adhunik Hindi Vyakaran aur Rachna (Hindi)",
+     "Vasudev Nandan Prasad (Bharati Bhawan)"
+    ],
+    [
+     "High School English Grammar and Composition",
+     "Wren & Martin (S. Chand)"
+    ],
+    [
+     "Objective General English",
+     "S.P. Bakshi (Arihant)"
+    ]
+   ]
+  },
+  {
+   "subject": "Previous Year Papers",
+   "items": [
+    [
+     "RAS/RTS Prelims Paper 1 General Knowledge & General Science – Solved Papers & Practice Sets (Hindi)",
+     "Arihant Experts (Arihant)"
+    ],
+    [
+     "RPSC RAS/RTS Preliminary Examination General Knowledge and General Science Solved Papers",
+     "Team Prabhat (Prabhat Prakashan)"
     ]
    ]
   }

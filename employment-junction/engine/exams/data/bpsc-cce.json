@@ -358,42 +358,15 @@
    ]
   },
   {
-   "subject": "Polity",
+   "subject": "Bihar GK (History, Geography, Economy, Culture)",
    "items": [
     [
-     "Indian Polity",
-     "M. Laxmikanth"
-    ]
-   ]
-  },
-  {
-   "subject": "Modern History",
-   "items": [
-    [
-     "A Brief History of Modern India",
-     "Rajiv Ahir (Spectrum)"
-    ]
-   ]
-  },
-  {
-   "subject": "Geography",
-   "items": [
-    [
-     "Certificate Physical and Human Geography",
-     "G.C. Leong"
+     "Bihar Samanya Gyan (Hindi)",
+     "Arihant Experts (Arihant)"
     ],
     [
-     "School Atlas",
-     "Oxford"
-    ]
-   ]
-  },
-  {
-   "subject": "Economy",
-   "items": [
-    [
-     "Indian Economy",
-     "Ramesh Singh"
+     "Bihar General Knowledge (Samanya Gyan)",
+     "Arihant Experts"
     ],
     [
      "Bihar Economic Survey (latest)",
@@ -402,42 +375,189 @@
    ]
   },
   {
-   "subject": "Bihar GK",
+   "subject": "History of India & National Movement",
    "items": [
     [
-     "Bihar General Knowledge (Samanya Gyan)",
-     "Arihant Experts"
+     "A Brief History of Modern India",
+     "Rajiv Ahir (Spectrum)"
+    ],
+    [
+     "Adhunik Bharat ka Itihas (Hindi)",
+     "Rajiv Ahir (Spectrum)"
+    ],
+    [
+     "India's Struggle for Independence",
+     "Bipan Chandra (Penguin)"
+    ],
+    [
+     "India's Ancient Past",
+     "R.S. Sharma (Oxford University Press)"
+    ],
+    [
+     "History of Medieval India",
+     "Satish Chandra (Orient BlackSwan)"
+    ],
+    [
+     "Indian Art and Culture",
+     "Nitin Singhania (McGraw Hill)"
     ]
    ]
   },
   {
-   "subject": "General Studies",
+   "subject": "Indian Polity",
+   "items": [
+    [
+     "Indian Polity",
+     "M. Laxmikanth (McGraw Hill)"
+    ],
+    [
+     "Bharat Ki Rajvyavastha (Hindi)",
+     "M. Laxmikanth (McGraw Hill)"
+    ],
+    [
+     "Governance in India",
+     "M. Laxmikanth (McGraw Hill)"
+    ]
+   ]
+  },
+  {
+   "subject": "Geography of India & World",
+   "items": [
+    [
+     "Certificate Physical and Human Geography",
+     "G.C. Leong (Oxford)"
+    ],
+    [
+     "Geography of India",
+     "Majid Husain (McGraw Hill)"
+    ],
+    [
+     "Bharat ka Bhugol (Hindi)",
+     "Majid Husain (McGraw Hill)"
+    ],
+    [
+     "School Atlas",
+     "Oxford"
+    ]
+   ]
+  },
+  {
+   "subject": "Indian Economy",
+   "items": [
+    [
+     "Indian Economy",
+     "Ramesh Singh (McGraw Hill)"
+    ],
+    [
+     "Bhartiya Arthvyavastha (Hindi)",
+     "Ramesh Singh (McGraw Hill)"
+    ]
+   ]
+  },
+  {
+   "subject": "General Science & Technology",
+   "items": [
+    [
+     "Lucent's General Science",
+     "Lucent Publications"
+    ],
+    [
+     "Samanya Vigyan (Hindi)",
+     "Lucent Publications"
+    ],
+    [
+     "Science and Technology",
+     "Ravi P. Agrahari (McGraw Hill)"
+    ]
+   ]
+  },
+  {
+   "subject": "General Studies (All-in-one)",
    "items": [
     [
      "Lucent's General Knowledge",
      "Lucent Publications"
-    ]
-   ]
-  },
-  {
-   "subject": "General Hindi",
-   "items": [
+    ],
     [
-     "Samanya Hindi",
-     "Arihant / Lucent (any one standard book)"
+     "Samanya Gyan (Hindi)",
+     "Lucent Publications"
+    ],
+    [
+     "General Studies Manual (Paper I)",
+     "McGraw Hill"
     ]
    ]
   },
   {
-   "subject": "Mental Ability & Statistics",
+   "subject": "General Mental Ability & Statistics",
    "items": [
     [
      "Quantitative Aptitude for Competitive Examinations",
-     "R.S. Aggarwal"
+     "R.S. Aggarwal (S. Chand)"
     ],
     [
      "A Modern Approach to Verbal & Non-Verbal Reasoning",
-     "R.S. Aggarwal"
+     "R.S. Aggarwal (S. Chand)"
+    ],
+    [
+     "Analytical Reasoning",
+     "M.K. Pandey (BSC Publishing)"
+    ]
+   ]
+  },
+  {
+   "subject": "General Hindi (Mains, qualifying)",
+   "items": [
+    [
+     "Samanya Hindi (Hindi)",
+     "Lucent Publications"
+    ],
+    [
+     "Adhunik Hindi Vyakaran aur Rachna (Hindi)",
+     "Vasudev Nandan Prasad (Bharati Bhawan)"
+    ],
+    [
+     "Hindi Vyakaran (Hindi)",
+     "Kamta Prasad Guru"
+    ]
+   ]
+  },
+  {
+   "subject": "Essay (Mains)",
+   "items": [
+    [
+     "Nibandh Drishti (Hindi)",
+     "Drishti Publications"
+    ],
+    [
+     "151 Essays",
+     "Disha Experts (Disha Publication)"
+    ]
+   ]
+  },
+  {
+   "subject": "Previous Year Papers",
+   "items": [
+    [
+     "BPSC Pre Exam Yearwise & Topicwise Solved Papers (Hindi)",
+     "Arihant Experts (Arihant)"
+    ],
+    [
+     "Bihar PSC (Pre) General Studies & General Science Chapter-wise Solved Papers (Hindi)",
+     "Youth Competition Times (YCT)"
+    ],
+    [
+     "BPSC Prelims Year-wise Solved Papers",
+     "Oswaal Editorial Board (Oswaal Books)"
+    ]
+   ]
+  },
+  {
+   "subject": "Practice Sets / Mock Papers",
+   "items": [
+    [
+     "BPSC Prelims Combined Competitive Exam Test Series – Practice Sets & Solved Papers (Hindi)",
+     "Arihant Experts (Arihant)"
     ]
    ]
   }

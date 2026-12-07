@@ -429,30 +429,12 @@
    ]
   },
   {
-   "subject": "Polity",
-   "items": [
-    [
-     "Indian Polity",
-     "M. Laxmikanth"
-    ]
-   ]
-  },
-  {
-   "subject": "Modern History",
-   "items": [
-    [
-     "A Brief History of Modern India",
-     "Rajiv Ahir (Spectrum)"
-    ],
-    [
-     "India's Struggle for Independence",
-     "Bipan Chandra"
-    ]
-   ]
-  },
-  {
    "subject": "Gujarat (history, culture, economy)",
    "items": [
+    [
+     "Yuva Upnishad General Knowledge (Gujarati)",
+     "Yuva Upnishad Publication"
+    ],
     [
      "Socio-Economic Review, Gujarat State (latest)",
      "Directorate of Economics and Statistics, Government of Gujarat"
@@ -472,11 +454,49 @@
    ]
   },
   {
+   "subject": "History of India",
+   "items": [
+    [
+     "A Brief History of Modern India",
+     "Rajiv Ahir (Spectrum)"
+    ],
+    [
+     "India's Struggle for Independence",
+     "Bipan Chandra (Penguin)"
+    ],
+    [
+     "India's Ancient Past",
+     "R.S. Sharma (Oxford University Press)"
+    ],
+    [
+     "History of Medieval India",
+     "Satish Chandra (Orient BlackSwan)"
+    ]
+   ]
+  },
+  {
    "subject": "Art & Culture",
    "items": [
     [
      "Indian Art and Culture",
-     "Nitin Singhania"
+     "Nitin Singhania (McGraw Hill)"
+    ]
+   ]
+  },
+  {
+   "subject": "Polity, Constitution & Governance",
+   "items": [
+    [
+     "Indian Polity",
+     "M. Laxmikanth (McGraw Hill)"
+    ],
+    [
+     "Indian Polity (Gujarati)",
+     "M. Laxmikanth (McGraw Hill)"
+    ],
+    [
+     "Governance in India",
+     "M. Laxmikanth (McGraw Hill)"
     ]
    ]
   },
@@ -485,7 +505,11 @@
    "items": [
     [
      "Certificate Physical and Human Geography",
-     "G.C. Leong"
+     "G.C. Leong (Oxford)"
+    ],
+    [
+     "Geography of India",
+     "Majid Husain (McGraw Hill)"
     ],
     [
      "School Atlas",
@@ -498,7 +522,7 @@
    "items": [
     [
      "Indian Economy",
-     "Ramesh Singh"
+     "Ramesh Singh (McGraw Hill)"
     ],
     [
      "Economic Survey & Union Budget (latest)",
@@ -507,11 +531,19 @@
    ]
   },
   {
-   "subject": "Environment",
+   "subject": "Environment, Science & Technology",
    "items": [
     [
      "Environment",
      "Shankar IAS Academy"
+    ],
+    [
+     "Science and Technology",
+     "Ravi P. Agrahari (McGraw Hill)"
+    ],
+    [
+     "Lucent's General Science",
+     "Lucent Publications"
     ]
    ]
   },
@@ -521,6 +553,10 @@
     [
      "Lexicon for Ethics, Integrity & Aptitude",
      "Chronicle"
+    ],
+    [
+     "Ethics, Integrity and Aptitude",
+     "G. Subba Rao & P.N. Roy Chowdhury (Access Publishing)"
     ]
    ]
   },
@@ -529,11 +565,19 @@
    "items": [
     [
      "A Modern Approach to Verbal & Non-Verbal Reasoning",
-     "R.S. Aggarwal"
+     "R.S. Aggarwal (S. Chand)"
     ],
     [
      "Quantitative Aptitude for Competitive Examinations",
-     "R.S. Aggarwal"
+     "R.S. Aggarwal (S. Chand)"
+    ],
+    [
+     "Reasoning in Gujarati for Class 1-2 – Tarkik Kasoti (Gujarati)",
+     "Ajay Patel, Sanjay Paghdal & Ashish Mehta (Yuva Upnishad)"
+    ],
+    [
+     "Liberty Maths + Reasoning (Gujarati)",
+     "Liberty Publication"
     ]
    ]
   },
@@ -541,12 +585,59 @@
    "subject": "Gujarati & English language papers",
    "items": [
     [
+     "Liberty Gujarati Vyakaran (Gujarati)",
+     "Jagdish Patel (Liberty Publication)"
+    ],
+    [
      "Gujarati textbooks (Classes 9–12, with grammar sections)",
      "Gujarat State Board of School Textbooks (GSSTB)"
     ],
     [
      "High School English Grammar and Composition",
-     "Wren & Martin"
+     "Wren & Martin (S. Chand)"
+    ],
+    [
+     "Objective General English",
+     "S.P. Bakshi (Arihant)"
+    ]
+   ]
+  },
+  {
+   "subject": "Essay",
+   "items": [
+    [
+     "151 Essays",
+     "Disha Experts (Disha Publication)"
+    ]
+   ]
+  },
+  {
+   "subject": "Mains GS – Previous Year Questions (Gujarati)",
+   "items": [
+    [
+     "GPSC-UPSC Mukhya Pariksha PYQ – Itihas (Gujarati)",
+     "Liberty Publication"
+    ],
+    [
+     "GPSC-UPSC Mukhya Pariksha PYQ – Bhugol (Gujarati)",
+     "Liberty Publication"
+    ],
+    [
+     "GPSC-UPSC Mukhya Pariksha PYQ – Bhartiya Arthtantra (Gujarati)",
+     "Liberty Publication"
+    ],
+    [
+     "GPSC-UPSC Mukhya Pariksha PYQ – Bhartiya Samaj (Gujarati)",
+     "Liberty Publication"
+    ]
+   ]
+  },
+  {
+   "subject": "Previous Year Papers (Prelims)",
+   "items": [
+    [
+     "GPSC 44 Prashnapatro (Gujarati)",
+     "Yuva Upnishad Publication"
     ]
    ]
   }

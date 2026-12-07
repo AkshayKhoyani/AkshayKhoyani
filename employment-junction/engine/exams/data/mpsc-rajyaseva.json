@@ -483,29 +483,32 @@
    ]
   },
   {
-   "subject": "Polity",
-   "items": [
-    [
-     "Indian Polity",
-     "M. Laxmikanth"
-    ]
-   ]
-  },
-  {
-   "subject": "Modern History",
+   "subject": "History (India & Maharashtra)",
    "items": [
     [
      "A Brief History of Modern India",
      "Rajiv Ahir (Spectrum)"
     ],
     [
+     "Adhunik Bharatacha Itihas: Ek Navin Mulyankan (Marathi)",
+     "B.L. Grover & N.K. Belhekar (S. Chand)"
+    ],
+    [
+     "MPSC UPSC Adhunik Bharatacha Itihas (Marathi)",
+     "Ranjan Kolambe"
+    ],
+    [
      "India's Struggle for Independence",
-     "Bipan Chandra"
+     "Bipan Chandra (Penguin)"
+    ],
+    [
+     "Indian Art and Culture",
+     "Nitin Singhania (McGraw Hill)"
     ]
    ]
   },
   {
-   "subject": "Geography",
+   "subject": "Geography (Maharashtra, India & World)",
    "items": [
     [
      "Maharashtra Geography",
@@ -513,16 +516,49 @@
     ],
     [
      "Certificate Physical and Human Geography",
-     "G.C. Leong"
+     "G.C. Leong (Oxford)"
+    ],
+    [
+     "Geography of India",
+     "Majid Husain (McGraw Hill)"
+    ],
+    [
+     "School Atlas",
+     "Oxford"
     ]
    ]
   },
   {
-   "subject": "Economy",
+   "subject": "Polity & Governance",
+   "items": [
+    [
+     "Indian Polity",
+     "M. Laxmikanth (McGraw Hill)"
+    ],
+    [
+     "Indian Polity (Marathi)",
+     "M. Laxmikanth (McGraw Hill / K'Sagar)"
+    ],
+    [
+     "Bharatiya Sanvidhan Aani Rajkaran (Marathi)",
+     "The Unique Academy"
+    ],
+    [
+     "Governance in India",
+     "M. Laxmikanth (McGraw Hill)"
+    ]
+   ]
+  },
+  {
+   "subject": "Economic & Social Development",
    "items": [
     [
      "Indian Economy",
-     "Ramesh Singh"
+     "Ramesh Singh (McGraw Hill)"
+    ],
+    [
+     "Bharatiya Arthavyavastha (Marathi)",
+     "Ranjan Kolambe"
     ],
     [
      "Economic Survey of Maharashtra (latest)",
@@ -531,11 +567,105 @@
    ]
   },
   {
-   "subject": "Environment",
+   "subject": "Environment & General Science",
    "items": [
     [
      "Environment",
      "Shankar IAS Academy"
+    ],
+    [
+     "Lucent's General Science",
+     "Lucent Publications"
+    ],
+    [
+     "Science and Technology",
+     "Ravi P. Agrahari (McGraw Hill)"
+    ]
+   ]
+  },
+  {
+   "subject": "Complete Guide (Prelims)",
+   "items": [
+    [
+     "Rajyaseva Purvapariksha Margdarshak (Marathi)",
+     "The Unique Academy"
+    ],
+    [
+     "Lucent's General Knowledge",
+     "Lucent Publications"
+    ]
+   ]
+  },
+  {
+   "subject": "CSAT (Paper 2)",
+   "items": [
+    [
+     "Quantitative Aptitude for Competitive Examinations",
+     "R.S. Aggarwal (S. Chand)"
+    ],
+    [
+     "A Modern Approach to Verbal & Non-Verbal Reasoning",
+     "R.S. Aggarwal (S. Chand)"
+    ],
+    [
+     "CSAT Manual (General Studies Paper II)",
+     "McGraw Hill"
+    ],
+    [
+     "MPSC CSAT PYQ Paper 2 (Marathi)",
+     "The Unique Academy"
+    ]
+   ]
+  },
+  {
+   "subject": "Marathi & English (Mains)",
+   "items": [
+    [
+     "Sugam Marathi Vyakaran va Lekhan (Marathi)",
+     "M.R. Walimbe (Nitin Prakashan)"
+    ],
+    [
+     "Paripurna Marathi Vyakaran (Marathi)",
+     "Balasaheb Shinde"
+    ],
+    [
+     "High School English Grammar and Composition",
+     "Wren & Martin (S. Chand)"
+    ],
+    [
+     "Objective General English",
+     "S.P. Bakshi (Arihant)"
+    ]
+   ]
+  },
+  {
+   "subject": "Essay (Mains)",
+   "items": [
+    [
+     "151 Essays",
+     "Disha Experts (Disha Publication)"
+    ]
+   ]
+  },
+  {
+   "subject": "GS I – Indian Society",
+   "items": [
+    [
+     "Indian Society",
+     "Ram Ahuja (Rawat Publications)"
+    ],
+    [
+     "Social Problems in India",
+     "Ram Ahuja (Rawat Publications)"
+    ]
+   ]
+  },
+  {
+   "subject": "GS III – Internal Security",
+   "items": [
+    [
+     "Challenges to Internal Security of India",
+     "Ashok Kumar & Vipul Anekant (McGraw Hill)"
     ]
    ]
   },
@@ -545,19 +675,10 @@
     [
      "Lexicon for Ethics, Integrity & Aptitude",
      "Chronicle"
-    ]
-   ]
-  },
-  {
-   "subject": "CSAT",
-   "items": [
-    [
-     "Quantitative Aptitude for Competitive Examinations",
-     "R.S. Aggarwal"
     ],
     [
-     "A Modern Approach to Verbal & Non-Verbal Reasoning",
-     "R.S. Aggarwal"
+     "Ethics, Integrity and Aptitude",
+     "G. Subba Rao & P.N. Roy Chowdhury (Access Publishing)"
     ]
    ]
   }
