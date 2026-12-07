@@ -74,6 +74,7 @@ Har run sirf apne slot ki EK reel banata hai. Mon–Thu: 7 PM combo. Friday: 7:3
 
 ## Instagram handle (user 1 Dec 2026)
 - Caption, pehla comment aur screen text mein account hamesha **@financejunction.in** likho. "@FinanceJunction" ya sirf "Finance Junction" (bina .in) KABHI nahi, wo kisi aur ka hai. Voice mein "Finance Junction follow karo" chal sakta hai.
+- Story 60 sec se lambi nahi jaati (Graph API 2207032). Reel 60s se lambi ho to story ke liye `-t 59.5` wala cut push karke alag se story daalo.
 - Post hone ke baad caption API se nahi badalta (Graph API: Unknown method), isliye post se pehle caption.txt mein handle check karo.
 - Comment pin aur "@mentions kaun kar sakta hai" setting API se nahi hote; user app se karta hai.
 
