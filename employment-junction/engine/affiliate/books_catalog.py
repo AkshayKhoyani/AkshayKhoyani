@@ -49,7 +49,7 @@ def main():
             continue
         # things that are not one buyable book: skip (NCERT sets, newspapers, govt documents, "latest" reports)
         if re.search(r"(?i)ncert .*\(classes|newspaper|the hindu|indian express|yojana|kurukshetra|economic survey|budget|india year ?book|"
-                     r"official|notification|syllabus|website|previous year papers? \(official|pib|current affairs \(monthly", f"{t} {a}"):
+                     r"official|notification|syllabus|website|press release|monetary policy|previous year papers? \(official|pib|current affairs \(monthly", f"{t} {a}"):
             cat[k] = {"title": t, "author": a, "skip": "not a single buyable book"}
             continue
         lang = "hindi" if re.search(r"(?i)hindi|[ऀ-ॿ]", t) else "english"
