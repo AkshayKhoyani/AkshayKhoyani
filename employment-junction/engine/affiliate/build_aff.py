@@ -32,7 +32,7 @@ OUT = os.path.join(HERE, "aff.json")
 
 HUB_RX = [  # first match wins (more specific first)
     ("ssc-chsl", r"\bchsl\b|higher secondary level"), ("ssc-cgl", r"ssc\W*cgl|combined graduate level"), ("ssc-mts", r"ssc\W*mts|multi[- ]tasking"),
-    ("ssc-gd", r"ssc\W*gd|\bgd constable"), ("ssc-cpo", r"\bcpo\b|ssc\W*si\b|assistant commandant"),
+    ("ssc-gd", r"ssc\W*gd|\bgd constable"), ("ssc-cpo", r"\bcpo\b|ssc\W*si\b|ssc.*sub[- ]inspector"),
     ("rrb-alp", r"\balp\b|assistant loco"), ("rrb-group-d", r"group\W*d\b|\blevel[- ]?1\b.*(rrb|rrc|railway)"),
     ("rrb-ntpc", r"rrb\W*ntpc|ntpc\W*(graduate|under|cbt|exam|mock)|station master|goods guard|commercial.*clerk|rrb\b.*(clerk|graduate|undergraduate)"),
     ("ibps-po", r"ibps\W*(rrb\W*)?po\b|ibps.*(probationary|officer scale)"), ("ibps-clerk", r"ibps\W*(rrb\W*)?clerk|ibps.*office assistant"),
@@ -61,7 +61,9 @@ def amz(t, a):
 
 
 EXAM_W = set("ssc cgl chsl mts gd cpo rrb ntpc alp ibps sbi rbi ctet tet htet reet uptet upsc ias nda cds afcat bpsc uppsc mppsc rpsc ras mpsc gpsc cgpsc "
-              "neet jee cuet police delhi bihar oavs kvs nvs dsssb tre kashi navodaya sainik nursing ugc net gate cat clat lic agniveer".split())
+              "neet jee cuet police delhi bihar oavs kvs nvs dsssb tre kashi navodaya sainik nursing ugc net gate cat clat lic agniveer ukpsc ro aro hssc bssc upsssc vdo lekhpal pgt tgt prt kvs".split())
+PUBS = set("arihant disha kiran lucent pinnacle examcart agrawal youth yct oswaal mtg upkar chronicle drishti spectrum mcgraw hill pearson "
+           "cengage wiley eduquity educa zone kd paramount sahitya bhawan ramesh rakesh yadav ghatna chakra unique sagar liberty".split()) - {"hill"}
 SW = set("the and for of with book books by edition new latest revised a an in to all exam exams examination competitive".split())
 
 
@@ -75,9 +77,14 @@ def fk_ok(t, a, fk_title):
     ours, theirs = set(_w(t)), set(_w(fk_title))
     if ours and len(ours & theirs) / len(ours) < 0.75:
         return False
-    name = re.split(r"\s(?:for|by)\s|\||\(|,|–| - ", html.unescape(fk_title), flags=re.I)[0]   # the product's own name, not "For SSC, UPSC..."
-    other = (set(_w(name)) & EXAM_W) - set(_w(t + " " + a)) - {"ssc", "upsc", "ias", "jee", "ctet"}   # broad exams are fine
-    return not other
+    name = re.split(r"\s(?:for|by)\s|\||,|–| - ", html.unescape(fk_title), flags=re.I)[0]   # the product's own name, not "For SSC, UPSC..."
+    other = (set(_w(name)) & EXAM_W) - set(_w(t + " " + a)) - {"ssc", "upsc", "ias", "jee", "ctet", "tet", "neet"}   # broad exams are fine
+    if other:
+        return False
+    # publisher conflict: our book names a publisher, the product names a different one
+    pubs = PUBS & set(_w(t + " " + a))
+    theirs_p = PUBS & set(_w(fk_title))
+    return not (pubs and theirs_p and not (pubs & theirs_p))
 
 
 def book(t, a, best, grp=""):
