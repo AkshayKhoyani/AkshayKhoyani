@@ -32,6 +32,7 @@ function ej_gsc_call( $method, $url, $body = null ) {
 	if ( is_wp_error( $tok ) ) { return array( 'code' => 0, 'body' => $tok->get_error_message() ); }
 	$args = array( 'method' => $method, 'timeout' => 30, 'headers' => array( 'Authorization' => 'Bearer ' . $tok, 'Content-Type' => 'application/json' ) );
 	if ( null !== $body ) { $args['body'] = wp_json_encode( $body ); }
+	elseif ( 'PUT' === $method || 'POST' === $method ) { $args['body'] = ''; $args['headers']['Content-Length'] = '0'; }   // Google wants a length (411 otherwise)
 	$r = wp_remote_request( $url, $args );
 	if ( is_wp_error( $r ) ) { return array( 'code' => 0, 'body' => $r->get_error_message() ); }
 	$raw = wp_remote_retrieve_body( $r );
@@ -41,7 +42,7 @@ function ej_gsc_call( $method, $url, $body = null ) {
 
 add_action( 'rest_api_init', function () {
 	$can  = function () { return current_user_can( 'manage_options' ); };
-	$site = function ( $req ) { return $req->get_param( 'site' ) ? $req->get_param( 'site' ) : 'sc-domain:employmentjunction.in'; };
+	$site = function ( $req ) { return $req->get_param( 'site' ) ? $req->get_param( 'site' ) : 'https://employmentjunction.in/'; };
 	register_rest_route( 'ej/v1', '/gsc/sites', array( 'methods' => 'GET', 'permission_callback' => $can, 'callback' => function () {
 		return ej_gsc_call( 'GET', 'https://www.googleapis.com/webmasters/v3/sites' );
 	} ) );

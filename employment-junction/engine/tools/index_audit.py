@@ -20,7 +20,7 @@ REPORT = os.path.join(HERE, "INDEX_REPORT.md")
 SITE = "https://employmentjunction.in"
 ARGS = sys.argv[1:]
 MAX = int(ARGS[ARGS.index("--max") + 1]) if "--max" in ARGS else 1800
-NOW = datetime.datetime.utcnow()
+NOW = datetime.datetime.now(datetime.timezone.utc).replace(tzinfo=None)
 
 
 def get(u):
@@ -57,27 +57,37 @@ def age_days(r):
 
 
 def inspect(urls, st):
-    done = 0
-    for i in range(0, len(urls), 10):
-        batch = urls[i:i + 10]
-        res = wp.req("POST", "/ej/v1/gsc/inspect", {"urls": batch})
-        for u, r in res.items():
-            if r.get("code") != 200:
-                msg = json.dumps(r.get("body"))[:300]
-                print("ERROR", u, r.get("code"), msg)
-                if r.get("code") in (403, 429, 0):
-                    save(st)
-                    return done
-                continue
-            ir = r["body"].get("inspectionResult", {}).get("indexStatusResult", {})
-            st[u] = {"checked": NOW.strftime("%Y-%m-%d %H:%M"), "verdict": ir.get("verdict"), "state": ir.get("coverageState"),
-                     "crawled": ir.get("lastCrawlTime"), "fetch": ir.get("pageFetchState"), "robots": ir.get("robotsTxtState"),
-                     "indexing": ir.get("indexingState"), "gcanon": ir.get("googleCanonical"), "ucanon": ir.get("userCanonical"),
-                     "sitemaps": ir.get("sitemap"), "referrers": len(ir.get("referringUrls") or [])}
-            done += 1
+    """4 batches of 5 URLs in parallel (API limit 600/min, 2000/day)."""
+    import concurrent.futures as cf
+    done, stop = 0, False
+
+    def one(batch):
+        try:
+            return wp.req("POST", "/ej/v1/gsc/inspect", {"urls": batch})
+        except SystemExit as e:
+            return {u: {"code": 0, "body": str(e)} for u in batch}
+
+    batches = [urls[i:i + 5] for i in range(0, len(urls), 5)]
+    for k in range(0, len(batches), 4):
+        with cf.ThreadPoolExecutor(4) as ex:
+            results = list(ex.map(one, batches[k:k + 4]))
+        for res in results:
+            for u, r in res.items():
+                if r.get("code") != 200:
+                    print("ERROR", u, r.get("code"), json.dumps(r.get("body"))[:300])
+                    if r.get("code") in (403, 429):
+                        stop = True
+                    continue
+                ir = r["body"].get("inspectionResult", {}).get("indexStatusResult", {})
+                st[u] = {"checked": NOW.strftime("%Y-%m-%d %H:%M"), "verdict": ir.get("verdict"), "state": ir.get("coverageState"),
+                         "crawled": ir.get("lastCrawlTime"), "fetch": ir.get("pageFetchState"), "robots": ir.get("robotsTxtState"),
+                         "indexing": ir.get("indexingState"), "gcanon": ir.get("googleCanonical"), "ucanon": ir.get("userCanonical"),
+                         "sitemaps": ir.get("sitemap"), "referrers": len(ir.get("referringUrls") or [])}
+                done += 1
         save(st)
         print(f"inspected {done}/{len(urls)}", flush=True)
-        time.sleep(1)
+        if stop:
+            break
     return done
 
 
