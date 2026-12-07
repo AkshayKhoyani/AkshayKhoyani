@@ -520,5 +520,342 @@
    "rrb-ntpc",
    "general-science"
   ]
- ]
+ ],
+ "deep": {
+  "syllabus": {
+   "intro": [
+    "The NDA syllabus is really three syllabi: Class 11 and 12 Mathematics for Paper I (300 marks), English for Part A of the General Ability Test (200 marks) and a broad General Knowledge section for Part B (400 marks). Because Part B alone is worth more than Maths, a student who is strong in Maths but weak in GK can still miss the written cut-off.",
+    "Inside Part B, the official syllabus itself gives rough weights: Physics about 25 percent, History and Geography about 20 percent each, Chemistry about 15 percent, and General Science and Current Events about 10 percent each. That makes Physics the single most valuable GK subject, worth roughly 100 of the 400 GK marks. The NDA-I 2027 notification keeps this scheme unchanged."
+   ],
+   "sections": [
+    {
+     "h": "Topic priority for NDA",
+     "points": [
+      "High in Maths: trigonometry, calculus (limits, derivatives, integrals, differential equations), matrices and determinants, and analytical geometry of 2D and 3D, which together usually give the largest share of the 120 questions.",
+      "Medium in Maths: algebra (sets, complex numbers, progressions, binomial, permutations), vectors, and statistics with probability.",
+      "High in GAT: Physics with the working of everyday devices, Indian history and freedom movement, physical and Indian geography, and English grammar and vocabulary.",
+      "Medium in GAT: Chemistry basics, biology from general science, and current events of the last six to eight months.",
+      "Lower: very fine details of ancient dynasties and deep world history; learn only the movements and revolutions named in the syllabus."
+     ]
+    },
+    {
+     "h": "How the papers and SSB overlap",
+     "points": [
+      "Class 12 board Physics and Maths overlap heavily with NDA, so board preparation and NDA preparation support each other.",
+      "The GAT history section also includes polity items such as the Constitution, Panchayati Raj and Five Year Plans, which help in the SSB interview too.",
+      "Current events and English are tested again at the SSB through the group discussion, lecturette and interview.",
+      "Air Force aspirants also need hand-eye coordination for CPSS, which is not part of any written syllabus."
+     ]
+    },
+    {
+     "h": "Topics students skip but should not",
+     "points": [
+      "Binary number system and conversion, which is in the official Maths syllabus but not taught in most school books.",
+      "Hyperbolic functions in integration and growth and decay problems in differential equations.",
+      "The list of devices in the Physics syllabus: siphon, hydrometer, pressure cooker, thermos flask, periscope, lightning conductor and fuse.",
+      "Materials used in soap, glass, cement, paints, safety matches and gunpowder in Chemistry.",
+      "Forces shaping the modern world, such as the French, Industrial and Russian Revolutions, in the history section."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "Which part of NDA carries the most marks?",
+     "The General Ability Test carries 600 marks, of which General Knowledge (Part B) is 400 and English (Part A) is 200. Mathematics carries 300. Physics alone is about a quarter of Part B, so it is the highest-value GK subject."
+    ],
+    [
+     "Is the NDA Maths syllabus the same as Class 12 boards?",
+     "Mostly, but not entirely. NDA includes topics like the binary number system and hyperbolic functions in integration, and leaves out linear programming. Use the official NDA syllabus as your checklist rather than your school textbook index."
+    ],
+    [
+     "How much current affairs comes in NDA?",
+     "Current events are about 10 percent of Part B as per the official syllabus, so roughly 10 questions. Focus on important national and world events, sports, awards and prominent personalities from the last six to eight months."
+    ],
+    [
+     "Did the NDA syllabus change in the latest notification?",
+     "No. The NDA-I 2027 notification keeps the same two papers, marks and syllabus as earlier cycles. Always re-read Appendix I of the newest notice, because UPSC prints the official syllabus and weights there."
+    ]
+   ]
+  },
+  "exam-pattern": {
+   "intro": [
+    "NDA is an offline OMR exam with two papers of 2 hours 30 minutes each on the same day. The NDA-I 2027 written exam is on 11 April 2027. Calculators and log tables are not allowed, and no scribe is permitted, so all calculation practice must be done by hand under time pressure. Both papers are long, so stamina across five hours of writing on one day also matters.",
+    "The marks per question differ sharply. In Mathematics, each of the 120 questions carries 2.5 marks and a wrong answer costs about 0.83. In the GAT, each of the 150 questions carries 4 marks and a wrong answer costs about 1.33. One careless GAT error therefore costs more than half a correct Maths answer, so accuracy in GAT is especially valuable."
+   ],
+   "sections": [
+    {
+     "h": "What each paper really tests",
+     "points": [
+      "Mathematics: speed with Class 11 and 12 concepts; 120 questions in 150 minutes gives about 75 seconds each.",
+      "GAT Part A English (50 questions, 200 marks): grammar, vocabulary, comprehension and sentence ordering, set only in English.",
+      "GAT Part B GK (100 questions, 400 marks): factual and conceptual questions from Physics, Chemistry, General Science, History, Geography and Current Events, set in Hindi and English.",
+      "SSB (900 marks): Officer Like Qualities through screening, psychology tests, group tasks and an interview over about five days."
+     ]
+    },
+    {
+     "h": "How marks become the final merit",
+     "points": [
+      "UPSC may fix qualifying marks in any or all subjects and in the total; you must clear them before getting an SSB call.",
+      "At the SSB you must separately clear the Officer Potentiality standard, and Air Force flying aspirants must also clear CPSS.",
+      "Final merit is written (900) plus SSB (900), a total of 1800, in a single combined list; men and women are listed separately against their vacancies.",
+      "Ties are broken by the higher written total, then the higher GAT marks, then the older candidate.",
+      "NDA-I 2027 lists about 394 vacancies, including 24 for women, across Army, Navy, Air Force and the INA 10+2 entry."
+     ]
+    },
+    {
+     "h": "Time management and common mistakes",
+     "points": [
+      "Maths: first pass on direct formula questions (trigonometry values, determinants, derivatives) in about 70 minutes, then return to longer ones.",
+      "GAT: finish English in about 40 minutes and give the rest to GK, leaving 10 minutes for checking the OMR.",
+      "Do not spend three minutes on one calculus question; at 2.5 marks, two quick correct answers are worth more.",
+      "Blind guessing in GAT is costly at minus 1.33 per error; attempt only when you can remove at least two options.",
+      "Check the test booklet series and fill it correctly on the OMR, since a wrong series can spoil the whole sheet."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "How many marks is each NDA question worth?",
+     "In Mathematics each question carries 2.5 marks (120 questions, 300 marks). In the General Ability Test each question carries 4 marks (150 questions, 600 marks). One-third of the question's marks is deducted for a wrong answer."
+    ],
+    [
+     "Is there a sectional cut-off in NDA?",
+     "The notification says UPSC has the discretion to fix qualifying marks in any or all subjects. In practice, candidates need a minimum in each paper as well as overall, so do not neglect English or Maths even if your total looks strong."
+    ],
+    [
+     "How is the NDA final merit list prepared?",
+     "On the total of written marks (900) and SSB marks (900), only for candidates who clear the written qualifying marks, the SSB and the medical. Ties go to the higher written score, then higher GAT marks, then the older candidate."
+    ],
+    [
+     "Can I use a calculator in the NDA exam?",
+     "No. Calculators, log tables and mathematical tables are not allowed in the exam hall. All Maths must be done by hand, so practise mental arithmetic and quick approximation methods during preparation."
+    ]
+   ]
+  },
+  "eligibility": {
+   "intro": [
+    "NDA eligibility is strict and has no relaxations. Every notification gives a fixed three-year birth window linked to the course start date, and there is no age relaxation for any category. Your date of birth is taken only from your Class 10 certificate, and you must stay unmarried until training is complete. A small error in the form can therefore end your candidature even after you clear the SSB.",
+    "Worked example for NDA-I 2027, whose courses start on 1 January 2028: only candidates born between 1 July 2008 and 1 July 2011, both dates included, can apply. A student born on 20 August 2008 is eligible, while one born on 30 June 2008 has missed the window by one day and must look at other entries such as CDS or AFCAT after graduation."
+   ],
+   "sections": [
+    {
+     "h": "Wing-wise differences",
+     "points": [
+      "Army wing: Class 12 pass in any stream, so Commerce and Arts students can apply.",
+      "Navy and Air Force wings, and the INA 10+2 Cadet Entry: Class 12 with Physics, Chemistry and Mathematics.",
+      "Air Force Flying needs CPSS; a candidate who fails CPSS, or who habitually wears glasses, can be considered for Ground Duties, Army, Navy or INA as per choices.",
+      "Women can apply for all wings, but vacancies are small (24 of 394 in NDA-I 2027) and the merit list is separate."
+     ]
+    },
+    {
+     "h": "Medical and physical standards",
+     "points": [
+      "Standards follow the Joint Order Manual of Medical Standards on joinindianarmy.nic.in; read it before applying.",
+      "Permanent tattoos are allowed only on the inner forearm and the back of the hand, with tribal custom cases decided separately.",
+      "Common temporary rejections are ear wax, deviated nasal septum, overweight or underweight and minor eye issues; most can be fixed before the SSB.",
+      "Air Force flying has stricter eyesight and body measurement standards than the Army and Navy wings."
+     ]
+    },
+    {
+     "h": "Documents and reasons forms fail",
+     "points": [
+      "After Stage II at the SSB, you show original Class 10 and Class 12 certificates with one photocopy each.",
+      "Class 12 appearing students who cannot show the original at the SSB must send self-attested copies by the notified date, 24 December 2027 for NDA-I 2027.",
+      "Original certificates from the school principal are accepted if the board has not yet issued them, but photocopies alone are not.",
+      "Forms fail when the date of birth differs from the Class 10 certificate, when a non-PCM student chooses only Navy or Air Force, or when the candidate is married.",
+      "The fee is Rs 100; SC/ST candidates, women and wards of JCOs, NCOs and ORs as specified in the notification are exempt."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "How is age calculated for NDA?",
+     "UPSC gives a birth-date window in each notification instead of a cut-off date. For NDA-I 2027, candidates born between 1 July 2008 and 1 July 2011, both dates included, are eligible. This works out to about 16.5 to 19.5 years at course start."
+    ],
+    [
+     "Is there any age relaxation for SC, ST or OBC in NDA?",
+     "No. NDA has no age relaxation for any category. The same birth-date window applies to everyone, so candidates who fall outside it should look at entries such as CDS, AFCAT or technical entries after graduation."
+    ],
+    [
+     "Can a Commerce student apply for NDA?",
+     "Yes, but only for the Army wing. The Navy and Air Force wings and the INA 10+2 Cadet Entry require Physics, Chemistry and Mathematics in Class 12. Mark your preferences accordingly in the form."
+    ],
+    [
+     "What if my Class 12 result is not out by the SSB?",
+     "You can still attend. Students appearing in Class 12 must submit proof of passing by the date fixed in the notification, which is 24 December 2027 for NDA-I 2027. Missing that date leads to cancellation of candidature."
+    ]
+   ]
+  },
+  "preparation-strategy": {
+   "intro": [
+    "Most NDA aspirants are Class 12 students, so the main challenge is fitting NDA around board exams. Boards usually finish in March and NDA-I is held in April, which leaves only a few weeks for final NDA practice. Class 12 students who want a calmer run often aim for NDA-II, usually in September, after the boards are over. Droppers can target both cycles in the same year.",
+    "This page adds what the general month-wise plan does not: a daily timetable for school students and for full-time droppers, how a first attempt differs from a repeat after an SSB rejection, a 30-day final plan, and a clear method for using UPSC's official NDA question papers, which are free to download from upsc.gov.in and show the true level of difficulty better than any guide book."
+   ],
+   "sections": [
+    {
+     "h": "Sample daily timetable",
+     "points": [
+      "School student: 5:30 to 6:30 run and exercise; after school, 4:30 to 6:30 Maths practice; 7:30 to 8:30 GK (Physics or History); 9:00 to 9:30 English vocabulary.",
+      "Full-time dropper: 6:00 to 7:00 fitness; 8:00 to 11:00 Maths; 11:30 to 1:00 Physics and Chemistry for GK; 3:00 to 5:00 History and Geography; 6:00 to 7:00 English; 8:00 to 9:00 current affairs and error log.",
+      "Weekends: one full Maths and one full GAT paper back to back on Saturday, analysis and revision on Sunday.",
+      "During board exam months, keep at least 45 minutes of NDA GK and English daily so you do not lose touch."
+     ]
+    },
+    {
+     "h": "First attempt versus repeat attempt",
+     "points": [
+      "First attempt: build Class 11 Maths first, since topics like trigonometry and conic sections feed into Class 12 calculus and 3D geometry.",
+      "If you failed the written exam, check whether Maths or GAT was the weak paper, using your marks if UPSC discloses them or your own mock record.",
+      "If you were screened out in Stage I, practise OIR reasoning and PP&DT story writing weekly along with written preparation.",
+      "If you were conference-out, work on genuine habits: reading, sports, team activities and honest self-awareness, not rehearsed answers.",
+      "Track your birth window: a three-year window means at most about six NDA exams before you become overage."
+     ]
+    },
+    {
+     "h": "Last 30 days and using PYQs",
+     "points": [
+      "Days 30 to 11: two full Maths and two full GAT papers per week, plus daily formula-sheet revision.",
+      "Days 10 to 1: revise Physics devices, history and geography notes and current affairs; take the last full mock four days before the exam.",
+      "Solve the last ten years of UPSC NDA papers topic-wise; Maths question types such as determinants, inverse trigonometry and probability repeat often.",
+      "Check answers against official UPSC answer keys, published after the final result of each cycle, rather than unofficial keys."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "Should a Class 12 student target NDA-I or NDA-II?",
+     "Both, if eligible. NDA-I comes soon after board exams, so preparation must run alongside school. NDA-II is held after boards, giving more focused time. Check your birth window, because it decides which attempts are open to you."
+    ],
+    [
+     "How many hours a day does NDA need?",
+     "School students can manage with about 3 hours a day on weekdays and 6 to 8 hours on weekends. Full-time droppers usually study 7 to 8 hours along with daily physical training for the SSB."
+    ],
+    [
+     "How do I use NDA previous year papers?",
+     "Download recent NDA papers from upsc.gov.in and solve them under 2.5-hour timing. Then sort questions by topic and keep an error log. Many Maths and Physics question types repeat with small changes."
+    ],
+    [
+     "When should I start SSB preparation for NDA?",
+     "From the start, at a light level: daily fitness, newspaper reading and speaking practice. After the written exam, move to intensive OIR, PP&DT, TAT, WAT, SRT and group task practice, because SSB marks equal the written marks."
+    ]
+   ]
+  },
+  "books": {
+   "intro": [
+    "NDA books serve three goals: Class 11 and 12 Maths, a wide GK base and English. Most students already own the NCERT Maths books, which cover the core of Paper I, so extra Maths books are mainly for objective-type speed practice. This page tells you which chapters matter for NDA, what to skip, and the order to read them alongside school or full-time study.",
+    "Free official resources are important here. NCERT books are free online, UPSC uploads every NDA question paper on upsc.gov.in with official answer keys after the final result, and the medical standards are on joinindianarmy.nic.in. With these and a few objective books, most aspirants have all the material they need, and the money is better spent on solved papers and an OMR practice pad."
+   ],
+   "sections": [
+    {
+     "h": "How to use each listed book",
+     "points": [
+      "NCERT Maths 11 and 12: do sets, trigonometric functions, complex numbers, sequences, binomial theorem, straight lines, conic sections, limits, matrices, determinants, calculus, vectors, 3D geometry and probability; skip linear programming, which is not in the NDA syllabus.",
+      "R.S. Aggarwal NDA Maths: use its objective exercises after each NCERT chapter for speed, and its chapter on binary numbers, which NCERT does not cover.",
+      "R.D. Sharma Objective Mathematics: only for students already strong in Maths who want harder practice; it is not essential.",
+      "NCERT Science 9 and 10: the main base for Physics and Chemistry in GK; add the devices listed in the NDA syllabus from Lucent.",
+      "Lucent: history, geography, physics and chemistry chapters; Manorama Year Book only for current events and a few world facts.",
+      "S.P. Bakshi and Norman Lewis for English, and the Arihant solved papers and Pathfinder for practice, not first reading."
+     ]
+    },
+    {
+     "h": "Reading order",
+     "points": [
+      "Months 1 to 2: NCERT Maths 11 chapter by chapter, NCERT Science 9 and 10, and English grammar basics.",
+      "Months 3 to 4: NCERT Maths 12, Lucent history and geography, and vocabulary.",
+      "Months 5 onwards: R.S. Aggarwal exercises, solved papers and Manorama for current events.",
+      "After the written exam: the SSB book by N.K. Natarajan alongside physical training."
+     ]
+    },
+    {
+     "h": "What is enough",
+     "points": [
+      "Maths: every NCERT example and exercise of the listed chapters, plus objective practice to solve a typical question in about a minute.",
+      "GK: one pass of NCERT Science and Social Science and Lucent, revised twice, with a separate list of syllabus devices and materials.",
+      "English: about 50 grammar rules and a revised list of 1500 to 2000 words is enough for 50 questions.",
+      "Do not collect multiple full guides; one Pathfinder and one book of solved papers are enough."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "Are NCERT books enough for NDA Maths?",
+     "NCERT covers most of the concepts, but you also need objective practice for speed and a few extra topics like the binary number system. Use NCERT for concepts and R.S. Aggarwal's NDA book for objective-type exercises."
+    ],
+    [
+     "Which book is best for NDA GK?",
+     "Start with NCERT Science (Classes 9 and 10) and Social Science (Classes 6 to 10), then use Lucent for revision and the devices in the Physics syllabus. Add Manorama Year Book only for current events."
+    ],
+    [
+     "Is R.D. Sharma needed for NDA?",
+     "Not for everyone. It is useful for students who are already good in Maths and want tougher practice. Average students gain more from finishing NCERT fully and solving previous NDA papers."
+    ],
+    [
+     "Where can I get NDA previous papers for free?",
+     "UPSC publishes NDA question papers on upsc.gov.in after each exam, and official answer keys after the final result. Download the last ten years of papers and solve them under real 2.5-hour exam timing."
+    ]
+   ]
+  },
+  "mock-tests": {
+   "intro": [
+    "NDA mocks must train you for two different negative-marking risks. In Maths, a wrong answer costs about 0.83 against 2.5 for a right one. In GAT, it costs about 1.33 against 4. In both papers, a blind guess among four options has an expected value of zero, while a guess between two options is worth about 0.83 marks in Maths and 1.33 marks in GAT on average.",
+    "Start topic tests with your first chapters and full papers about two to three months before the exam. A practical target is 15 to 20 full papers of each type, taken in 2.5 hours on paper with an OMR sheet, because NDA is not computer-based and filling bubbles is part of the time pressure. Mocks also build the stamina for two long papers in one day."
+   ],
+   "sections": [
+    {
+     "h": "When and how many",
+     "points": [
+      "First three months: one topic test after each chapter, such as Trigonometry, Algebra, Physics or Modern History.",
+      "Last three months: one full Maths and one full GAT paper per week, rising to two each in the final month.",
+      "Take at least three full mock days with Maths and GAT on the same day, as on the real exam.",
+      "Class 12 students should pause full mocks during board exams and resume them right after."
+     ]
+    },
+    {
+     "h": "How to analyse an NDA mock",
+     "points": [
+      "Maths: list wrong and skipped questions by chapter and note whether the cause was concept, calculation or time.",
+      "GAT English: separate errors into grammar, vocabulary and comprehension.",
+      "GAT GK: tag errors by the six syllabus sections, Physics to Current Events, and compare with their official weights.",
+      "Track net score and accuracy; in GAT, accuracy below about 75 percent usually means you are guessing too much."
+     ]
+    },
+    {
+     "h": "Attempt strategy for this pattern",
+     "points": [
+      "Maths: attempt all questions you can solve in under two minutes; return to the rest only if time is left.",
+      "GAT English: 50 questions are worth 200 marks, so attempt most of them, since language questions are faster than GK.",
+      "GAT GK: attempt sure answers and two-option guesses; leave the rest blank because each error costs 1.33.",
+      "Do not chase equal attempts in both papers; GAT accuracy is often worth more than forcing the last few Maths questions."
+     ]
+    },
+    {
+     "h": "Using our free tests",
+     "points": [
+      "Use our free topic tests in Algebra, Trigonometry, Geometry, Physics, Chemistry, Biology, history, geography, polity, current affairs and English.",
+      "Take a topic test right after finishing a chapter and again after one week to check retention.",
+      "Combine our topic tests with full official UPSC NDA papers for full-length practice.",
+      "Keep a single error log for all tests and revise it every Sunday."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "How many mock tests should I take for NDA?",
+     "About 15 to 20 full Maths and GAT papers in the last three months, plus topic tests earlier, is a practical target. Analysing each one properly is more important than the number you take."
+    ],
+    [
+     "Should I attempt all 120 Maths questions in NDA?",
+     "Usually not. Most candidates cannot solve all 120 correctly in 150 minutes. Attempt the ones you can solve confidently and leave long or doubtful ones, because each wrong answer costs about 0.83 marks."
+    ],
+    [
+     "Is it better to practise NDA mocks online or offline?",
+     "Use both. Online tests are good for topic practice, but the real NDA exam is on an OMR sheet. Take your last several full mocks on paper with an OMR sheet to build the right speed."
+    ],
+    [
+     "Are the NDA tests on Employment Junction free?",
+     "Yes. All topic-wise tests for Maths, GK and English on this page are free with no login. Use them chapter by chapter, record your scores and pair them with official UPSC NDA papers."
+    ]
+   ]
+  }
+ }
 }

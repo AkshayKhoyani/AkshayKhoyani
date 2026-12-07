@@ -430,5 +430,342 @@
    "ssc-cgl",
    "general-awareness"
   ]
- ]
+ ],
+ "deep": {
+  "syllabus": {
+   "intro": [
+    "The AFCAT syllabus has four parts in one paper: General Awareness, Verbal Ability in English, Numerical Ability, and Reasoning and Military Aptitude. The notification does not fix how many of the 100 questions come from each part, and the mix shifts between cycles, so you cannot safely drop any section. Numerical Ability is of Class 10 level, while the other parts are of graduation level.",
+    "What makes AFCAT different from CDS or bank exams is the Military Aptitude part: figure-based and spatial questions such as mirror images, embedded figures, dot situations and rotation of shapes. These are fast to answer once practised and slow if you have never seen them. The same reasoning skills come back in the Officer Intelligence Rating test at the AFSB."
+   ],
+   "sections": [
+    {
+     "h": "Topic priority for AFCAT",
+     "points": [
+      "High: English vocabulary (synonyms, antonyms, analogies, idioms), error detection and comprehension, which are quick to attempt and reward daily practice.",
+      "High: Military Aptitude figure questions and verbal reasoning (series, coding, analogy, classification), which need practice more than theory.",
+      "High: core arithmetic for Numerical Ability: percentage, ratio, average, profit and loss, interest, time-speed-distance and time and work.",
+      "Medium: General Awareness from history, geography, polity, science and defence, plus sports, awards and current affairs.",
+      "Lower: rare arithmetic items such as heights and distances or advanced probability, and deep economy topics; learn only the basics."
+     ]
+    },
+    {
+     "h": "Overlap between AFCAT and AFSB",
+     "points": [
+      "Verbal and non-verbal reasoning from AFCAT is tested again in the AFSB Stage I OIR test.",
+      "Defence awareness (IAF aircraft, commands, exercises, history and gallantry awards) helps in both General Awareness and the AFSB interview.",
+      "English comprehension and expression help in the Picture Perception and Discussion test, the psychology tests and the lecturette.",
+      "Flying candidates must also prepare for CPSS, which tests instrument reading and coordination and is not in the written syllabus."
+     ]
+    },
+    {
+     "h": "Topics candidates skip but should not",
+     "points": [
+      "Embedded and hidden figures, dot situations and spatial rotation, which many engineers and graduates have never practised.",
+      "Transformation of sentences and homonyms in English, which are named in the syllabus and appear without warning.",
+      "Mixture and alligation, boats and streams, and trains in Numerical Ability.",
+      "Defence general awareness: IAF aircraft and their origin, major exercises, IAF history and recent appointments.",
+      "Statistics basics (mean, median and mode) and exponents, which are short topics with sure marks."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "Which section has the most questions in AFCAT?",
+     "The notification does not fix a section-wise split, and it varies by cycle. All four sections usually have a meaningful share, so prepare English, General Awareness, Numerical Ability and Reasoning with Military Aptitude together instead of betting on one."
+    ],
+    [
+     "What is the Military Aptitude part of AFCAT?",
+     "It is mainly non-verbal reasoning: figure series, analogies, mirror and water images, embedded figures, dot situations and spatial rotation. These test visual and spatial ability that is useful for an officer, especially in flying."
+    ],
+    [
+     "Is there an EKT for technical branches in the latest AFCAT?",
+     "The recent notifications, including AFCAT 01/2027, list only the AFCAT paper and no separate Engineering Knowledge Test. Technical aspirants should still read each new notification, since the IAF can change the scheme."
+    ],
+    [
+     "Is the AFCAT Numerical Ability section difficult?",
+     "The topics are only Class 10 level, but time is tight across 100 questions. Speed comes from practising arithmetic shortcuts, tables, squares and cubes daily rather than learning advanced maths."
+    ]
+   ]
+  },
+  "exam-pattern": {
+   "intro": [
+    "AFCAT is a single online test of 100 questions for 300 marks in 2 hours, set only in English. Each correct answer earns 3 marks, each wrong answer loses 1 mark, and an unattempted question scores zero. If the exam runs in more than one shift, scores are normalised, so your raw score may differ from the score used for the merit list.",
+    "The written score is only the first filter. Candidates who clear the IAF's cut-off book an AFSB date online, then go through a multi-day board, CPSS for Flying aspirants and the Air Force medical. Branch allotment is based on combined merit, vacancies in each branch, medical fitness and the choices you filled in the application. NCC Special Entry and GATE Score Entry candidates skip the written test and join directly at the AFSB stage."
+   ],
+   "sections": [
+    {
+     "h": "What the paper actually tests",
+     "points": [
+      "General Awareness: wide but shallow knowledge of history, geography, polity, science, sports, culture, defence and current affairs.",
+      "Verbal Ability: vocabulary and grammar at graduation level, including cloze tests, sentence completion and rearrangement.",
+      "Numerical Ability: Class 10 arithmetic under time pressure, usually one-step or two-step questions.",
+      "Reasoning and Military Aptitude: verbal reasoning plus figure and spatial questions that test quick visual judgement."
+     ]
+    },
+    {
+     "h": "How marks become the final merit",
+     "points": [
+      "The IAF decides the AFCAT cut-off separately for each cycle; it is not fixed in advance in the notification.",
+      "Only AFCAT qualifiers (plus NCC Special Entry and GATE Score Entry candidates) are called to the AFSB at Dehradun, Mysuru, Gandhinagar, Varanasi or Guwahati.",
+      "AFSB Stage I is a screening test; only Stage I qualifiers stay for psychology tests, group tests and the interview.",
+      "Final merit combines AFCAT and AFSB performance, subject to the Air Force medical; Flying also needs a CPSS pass.",
+      "The CPSS or PABT grade is given only once in life, and a candidate who failed it earlier cannot apply for Flying again."
+     ]
+    },
+    {
+     "h": "Time management and common mistakes",
+     "points": [
+      "With 120 minutes for 100 questions, aim for about 40 seconds per vocabulary or GK question to save time for reasoning and arithmetic.",
+      "A good order for many candidates is GK first, then English, then reasoning, then arithmetic; choose your order through mocks and stick to it.",
+      "Mark doubtful questions for review in the online interface instead of staying on them.",
+      "Blind guessing has no benefit: at +3 and minus 1, a random guess among four options has an expected value of zero.",
+      "Try the official practice test on the AFCAT website before the exam so the screen layout and review buttons are familiar."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "What is the marking scheme of AFCAT?",
+     "Each correct answer gets 3 marks and each wrong answer loses 1 mark. Unattempted questions get zero. With 100 questions, the maximum is 300 marks, and the exam lasts 2 hours."
+    ],
+    [
+     "Is there a sectional cut-off in AFCAT?",
+     "The IAF decides an overall cut-off for each cycle. Sectional cut-offs are not stated as a rule in recent notifications, but a very weak section usually pulls your total below the cut-off."
+    ],
+    [
+     "Why are AFCAT scores normalised?",
+     "When the exam is held in more than one shift, papers can differ slightly in difficulty. Normalisation adjusts scores so candidates in a harder shift are not at a disadvantage. The method is decided by the conducting body."
+    ],
+    [
+     "Is AFCAT conducted in Hindi?",
+     "No. The AFCAT paper is set in English only. This makes reading speed important across all sections, including reasoning and arithmetic word problems, so candidates from Hindi-medium backgrounds should practise reading English daily."
+    ]
+   ]
+  },
+  "eligibility": {
+   "intro": [
+    "AFCAT eligibility depends mainly on the branch, and the most common mistakes come from degree-discipline lists, the Class 12 requirement and age. Age is counted on the course start date, not on the exam date, and different branches have different windows in the same notification. A wrong branch choice can make an otherwise good candidate ineligible at the AFSB, after all the effort of clearing the written test.",
+    "Worked example for AFCAT 01/2027: Flying needs birth between 2 January 2004 and 1 January 2008, and Ground Duty between 2 January 2002 and 1 January 2008. A graduate born on 15 May 2003 is too old for Flying, unless he or she holds a valid DGCA Commercial Pilot Licence, but can apply for Ground Duty. One born on 1 January 2004 missed the Flying window by one day."
+   ],
+   "sections": [
+    {
+     "h": "Branch-wise differences",
+     "points": [
+      "Flying: Physics and Maths at 10+2, plus any 3-year degree or a 4-year B.E. or B.Tech.",
+      "Ground Duty (Technical), AE(L) and AE(M): a 4-year engineering degree in the listed disciplines; GATE Score Entry candidates also need a valid GATE score in a listed paper.",
+      "Weapon Systems: Physics and Maths at 10+2 with any degree; Meteorology: B.Sc. with Physics and Maths or listed engineering streams.",
+      "Administration and Logistics: any degree; Accounts: B.Com, or BBA, BMS or BBS with finance, or CA, CMA, CS or CFA; Education: post-graduation in any subject.",
+      "NCC Special Entry (Flying) candidates with an NCC Air Wing C certificate skip the written test but must meet the Flying conditions."
+     ]
+    },
+    {
+     "h": "Physical and medical standards",
+     "points": [
+      "Minimum height is 162 cm for Flying, and 157 cm for men and 152 cm for women in Ground Duty, with relaxations for some regions as listed in the notification.",
+      "Flying candidates also have limits on leg length, thigh length and sitting height, which are measured at the medical.",
+      "Eyesight standards for Flying are stricter than for Ground Duty; check the notification's medical section before choosing branches.",
+      "Candidates must be unmarried at the start of training, and marriage during training is not allowed."
+     ]
+    },
+    {
+     "h": "Documents and reasons applications fail",
+     "points": [
+      "Bring all original certificates listed in the notification to the AFSB: Class 10, Class 12, degree mark sheets of all years or semesters, and any category, NCC or GATE documents.",
+      "A diploma in place of Class 12 is not accepted for any AFCAT branch, which surprises many polytechnic students.",
+      "Final-year students can apply only if they have no pending backlogs, and must prove passing by the date in the notification.",
+      "Applications also fail when the degree discipline is not in the listed set for AE(L) or AE(M), when minimum marks rules of that cycle are not met, or when a past CPSS or PABT failure is hidden.",
+      "The AFCAT fee is Rs 550 plus GST; NCC Special Entry candidates pay no fee."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "How is age calculated for AFCAT?",
+     "Age is counted on the course start date given in the notification. For AFCAT 01/2027, Flying candidates had to be born between 2 January 2004 and 1 January 2008, and Ground Duty candidates between 2 January 2002 and 1 January 2008."
+    ],
+    [
+     "Can a diploma holder apply for AFCAT?",
+     "Only if he or she has also passed Class 12 under the 10+2 pattern. AFCAT does not accept a diploma in place of Class 12, even for technical branches. Check the Class 12 subject rules for your branch too."
+    ],
+    [
+     "Can I apply for Flying if I failed CPSS earlier?",
+     "No. The pilot aptitude test is given only once in a lifetime. A candidate who has failed CPSS or PABT earlier, through AFCAT, NDA, CDS or any other entry, cannot apply for the Flying Branch again."
+    ],
+    [
+     "Is there a minimum percentage for AFCAT?",
+     "Minimum-percentage rules for the degree and Class 12 have changed between cycles and differ by branch. Read the qualification table in the current notification carefully before applying, because the AFSB checks mark sheets."
+    ]
+   ]
+  },
+  "preparation-strategy": {
+   "intro": [
+    "AFCAT is held twice a year, with the online exam usually in late January or February and again in August, so most candidates prepare for three to four months per cycle, often alongside a final-year degree or a job. The written test is short, so the real risk is not syllabus size but low accuracy under the +3 and minus 1 marking.",
+    "This page adds what the general plan does not: daily timetables for full-time and working aspirants, how a repeat attempt should differ after an AFSB rejection, a final 30-day plan, and how to use past papers when the IAF does not publish official question papers the way UPSC does, and how to treat the memory-based papers found in most guides."
+   ],
+   "sections": [
+    {
+     "h": "Sample daily timetable",
+     "points": [
+      "Full-time: 6:00 to 7:00 run and exercise; 8:00 to 9:30 Numerical Ability; 10:00 to 11:30 English; 2:00 to 3:30 reasoning and military aptitude figures; 4:30 to 5:30 General Awareness; 8:00 to 9:00 defence news and error log.",
+      "Working or final-year: 6:00 to 7:00 alternate arithmetic and reasoning; 20 minutes of vocabulary on the commute; 9:00 to 10:00 pm General Awareness and current affairs.",
+      "Weekends: one full 2-hour mock on Saturday and full analysis plus AFSB practice on Sunday.",
+      "Add 20 to 30 minutes of physical training daily from the first week; AFSB and medicals come within a few months of the result."
+     ]
+    },
+    {
+     "h": "First attempt versus repeat attempt",
+     "points": [
+      "First attempt: build arithmetic speed and figure reasoning first, since they need the most practice time.",
+      "If you missed the written cut-off, check accuracy before attempts: many candidates fail AFCAT by losing marks to wrong answers.",
+      "If you were screened out at Stage I, practise OIR tests and picture stories every week along with written preparation.",
+      "If you were recommended but lost Flying at CPSS, remember the grade is final; plan for Ground Duty branches in future cycles.",
+      "Repeat candidates can also apply through CDS (AFA) or other entries in the same year to get more selection board exposure."
+     ]
+    },
+    {
+     "h": "Last 30 days and past papers",
+     "points": [
+      "Days 30 to 11: three full mocks a week, revision of formulas, word lists and defence awareness notes.",
+      "Days 10 to 1: two more mocks, revision of your error log and the last six to eight months of current affairs.",
+      "Past AFCAT papers available in guides are memory-based; use them to see question types, but do not trust every answer key.",
+      "Use the official practice test on the AFCAT website at least twice, close to the exam, to get used to the interface."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "How long does AFCAT preparation take?",
+     "For most graduates, three to four months of steady work is enough for the written test. Candidates weak in arithmetic or English may need five to six months. Start AFSB preparation alongside, because the board follows soon after the result."
+    ],
+    [
+     "Can I prepare for AFCAT while working?",
+     "Yes. About two hours on weekdays and a full mock every weekend usually works. Focus weekday time on arithmetic and reasoning practice and use commutes for vocabulary and current affairs."
+    ],
+    [
+     "Are official AFCAT previous year papers available?",
+     "The IAF does not publish past question papers the way UPSC does. Guides contain memory-based papers that show question types. Use them for practice, and use the official practice test on the AFCAT website for the real interface."
+    ],
+    [
+     "What should I do after a CPSS failure?",
+     "The CPSS grade is permanent, so you cannot apply for the Flying Branch again. You can still apply for Ground Duty (Technical or Non-Technical) branches through AFCAT, or for other services through CDS and other entries."
+    ]
+   ]
+  },
+  "books": {
+   "intro": [
+    "Most books on the AFCAT list are general competitive-exam books, so the key is picking the chapters that match AFCAT's four sections and its Military Aptitude questions. This page explains which parts of each book matter, what to skip, the reading order, and what counts as enough for a 100-question paper with +3 and minus 1 marking. Fewer books, revised well, suit this exam best.",
+    "Free resources cover a lot. The official AFCAT website has a practice test, careerairforce.gov.in has branch details and notifications, PIB defence releases cover IAF news, and NCERT Class 6 to 10 books give the base for General Awareness. Since the IAF does not publish past papers, memory-based papers in guides should be used with care, mainly to learn question types."
+   ],
+   "sections": [
+    {
+     "h": "How to use each listed book",
+     "points": [
+      "Arihant AFCAT guide: use its section-wise practice and memory-based papers to learn question types; do not treat it as a complete theory source.",
+      "R.S. Aggarwal Quantitative Aptitude: do percentage, ratio, average, profit and loss, interest, time-speed-distance, time and work, mixtures and mensuration; skip advanced permutations and data sufficiency.",
+      "R.S. Aggarwal Reasoning: the non-verbal part on mirror images, embedded figures, dot situations, figure series and cubes is most useful for Military Aptitude.",
+      "S.P. Bakshi: error detection, sentence completion, cloze tests, idioms and rearrangement chapters; Norman Lewis builds vocabulary for analogies and synonyms.",
+      "Lucent: history, geography, polity and science chapters for static GK; Manorama Year Book only for current affairs, awards and sports."
+     ]
+    },
+    {
+     "h": "Reading order",
+     "points": [
+      "Weeks 1 to 3: arithmetic basics and English grammar from S.P. Bakshi.",
+      "Weeks 4 to 8: Lucent for General Awareness, non-verbal reasoning practice and Norman Lewis for vocabulary.",
+      "Weeks 9 onwards: the Arihant guide and full mocks, with Manorama and defence news for current affairs.",
+      "After the written result: the AFSB section of N.K. Natarajan's SSB book, with daily psychology test practice."
+     ]
+    },
+    {
+     "h": "What is enough and free resources",
+     "points": [
+      "Enough for Numerical Ability means you can solve any Class 10 level arithmetic question in under a minute.",
+      "Enough for English means a revised word list of about 1500 words, idioms and the 40 to 50 most common grammar errors.",
+      "Enough for General Awareness means one pass of Lucent plus a defence notebook with IAF aircraft, exercises, commands and awards.",
+      "Use careerairforce.gov.in to read about branches, training and AFSB procedures, which helps both in choosing branches and at the interview."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "Is the Arihant AFCAT guide enough?",
+     "It is good for practice and for seeing question types, but its theory is short. Pair it with R.S. Aggarwal for arithmetic and reasoning, S.P. Bakshi for English and Lucent for General Awareness for a complete base."
+    ],
+    [
+     "Which book is best for AFCAT Military Aptitude?",
+     "The non-verbal section of R.S. Aggarwal's Verbal and Non-Verbal Reasoning covers most figure types, such as mirror images, embedded figures and dot situations. Practise a set daily, because speed matters more than theory."
+    ],
+    [
+     "Do I need NCERT books for AFCAT?",
+     "They are helpful for General Awareness, especially Class 6 to 10 history, geography and science. You do not need higher NCERTs, because AFCAT questions are factual and of moderate depth."
+    ],
+    [
+     "Where can I find free official AFCAT material?",
+     "The AFCAT website offers an official practice test, and careerairforce.gov.in has notifications, branch details and AFSB information. PIB defence releases from the Ministry of Defence are useful for current IAF news, exercises and inductions."
+    ]
+   ]
+  },
+  "mock-tests": {
+   "intro": [
+    "AFCAT mocks are mainly about accuracy. At +3 for a right answer and minus 1 for a wrong one, a random guess among four options has an expected value of zero, but a guess between two options is worth about 1 mark on average. Your mocks should show you how often your two-option guesses are actually right, section by section.",
+    "Start topic tests in the first weeks and full-length mocks about six to eight weeks before the exam. A practical target is 15 to 25 full mocks, all taken online in 2 hours to match the real computer-based test. Use the official practice test on the AFCAT website at least twice before exam day, so that the real screen, timer and review buttons feel familiar."
+   ],
+   "sections": [
+    {
+     "h": "When and how many",
+     "points": [
+      "Weeks 1 to 6: one topic test after each chapter, such as Percentage, Coding-Decoding or English Vocabulary.",
+      "Weeks 7 to 10: two full mocks a week; final three weeks: three full mocks a week.",
+      "Keep the real exam timing of your shift for at least the last five mocks.",
+      "Do not take more mocks than you can analyse; one analysed mock is worth more than three unchecked ones."
+     ]
+    },
+    {
+     "h": "How to analyse an AFCAT mock",
+     "points": [
+      "Split your score into the four sections and note attempts, correct, wrong and net marks for each.",
+      "Calculate accuracy per section; below about 80 percent means you are taking too many risky attempts.",
+      "For reasoning, note which figure types (mirror, embedded, dot, rotation) cause errors and practise those first.",
+      "For General Awareness, separate static GK errors from defence and current affairs errors, because they need different fixes."
+     ]
+    },
+    {
+     "h": "Attempt strategy for this pattern",
+     "points": [
+      "Attempt every question you are sure of and those where you can remove two options; leave blind guesses blank.",
+      "English and General Awareness questions are fast, so finish them early and bank time for arithmetic.",
+      "Skip long arithmetic questions on the first pass and return if time permits.",
+      "Use the review flag only for questions you plan to return to, and check all flagged items in the last 10 minutes."
+     ]
+    },
+    {
+     "h": "Using our free tests",
+     "points": [
+      "Take our free topic tests for English Grammar, Vocabulary, Static GK, Current Affairs, history, geography, economy and physics for General Awareness and English.",
+      "Use the Number System, Percentage, Profit and Loss, Interest, Average, Time and Work, Speed and Mensuration tests for Numerical Ability.",
+      "Use the Analogy, Classification, Coding-Decoding, Blood Relation and Direction tests for verbal reasoning, and add figure practice from your reasoning book.",
+      "Retake each topic test after a week and track whether accuracy improves."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "How many mock tests should I give for AFCAT?",
+     "About 15 to 25 full mocks in the last six to eight weeks, plus topic tests earlier, works for most candidates. The number matters less than analysing every mock section-wise and fixing error types."
+    ],
+    [
+     "How many questions should I attempt in AFCAT?",
+     "There is no fixed safe number. Attempt every question you know and those where you can remove two options. With +3 and minus 1, high accuracy on fewer attempts often beats many risky attempts."
+    ],
+    [
+     "Is there an official AFCAT mock test?",
+     "Yes. The AFCAT website usually provides a practice test that shows the real interface. Use it at least twice before the exam, along with full mocks from other sources for content practice."
+    ],
+    [
+     "Are the AFCAT tests on Employment Junction free?",
+     "Yes. All topic-wise tests for English, General Awareness, Numerical Ability and reasoning on this page are free with no login. Use them chapter by chapter and track your accuracy each time."
+    ]
+   ]
+  }
+ }
 }

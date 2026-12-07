@@ -755,5 +755,380 @@
    "jee-main",
    "chemistry-key-facts"
   ]
- ]
+ ],
+ "deep": {
+  "syllabus": {
+   "intro": [
+    "NEET (UG) follows the syllabus notified by the National Medical Commission, which is built on NCERT Class 11 and 12. Biology carries 90 of the 180 questions, usually about 45 from Botany and 45 from Zoology, so it alone decides half of the 720 marks. Physics and Chemistry have 45 questions each. Within Biology, a handful of units such as genetics, human physiology and ecology give a large share of the questions every year.",
+    "The NMC syllabus in use since the 2024 exam is shorter in Biology than older NEET syllabi. The units on this page no longer list chapters such as Transport in Plants, Mineral Nutrition, Digestion and Absorption, Strategies for Enhancement in Food Production and Environmental Issues, while Physics and Chemistry now include experimental skills and practical chemistry units. Use the latest NMC list, not old guide books, to decide what to study."
+   ],
+   "sections": [
+    {
+     "h": "High-priority units",
+     "points": [
+      "Biology: genetics and molecular basis of inheritance, human physiology (all six chapters), reproduction in plants and humans, ecology and biodiversity, cell structure and cell cycle, and biotechnology.",
+      "Chemistry: organic chemistry from GOC to amines, coordination compounds, p-block and d-block from NCERT, chemical bonding, and equilibrium and electrochemistry numericals.",
+      "Physics: electrostatics, current electricity, ray and wave optics, modern physics (dual nature, atoms, nuclei), semiconductors, and laws of motion and rotation.",
+      "These units together usually supply well over half the paper, so they deserve the earliest and most repeated revision."
+     ]
+    },
+    {
+     "h": "Medium and low priority",
+     "points": [
+      "Medium: plant kingdom and animal kingdom classification, morphology and anatomy of flowering plants, photosynthesis and respiration, thermodynamics, kinetics, solutions, gravitation, SHM and waves.",
+      "Medium: Physics experimental skills and Chemistry practical units, which are short, newly added and often asked in direct form.",
+      "Low but scoring: biomolecules in Chemistry, EM waves, units and dimensions, and the frog anatomy section in structural organisation.",
+      "No unit is truly skippable, because Biology questions often come from a single NCERT line, table or diagram label."
+     ]
+    },
+    {
+     "h": "How the syllabus overlaps with boards and JEE",
+     "points": [
+      "NEET Biology and Chemistry overlap closely with CBSE Class 11 and 12, so board study supports NEET directly.",
+      "NEET Physics and Chemistry units match JEE Main's unit list in many places, but NEET questions are less calculation-heavy and more direct.",
+      "Class 11 chapters (plant and animal kingdom, human physiology, mechanics, GOC) carry roughly as many questions as Class 12 ones; do not treat Class 11 as finished.",
+      "Since the NCERT textbooks were rationalised, some lines in older guide books are no longer in the syllabus; always map your study to the NMC unit list."
+     ]
+    },
+    {
+     "h": "Topics students usually skip and should not",
+     "points": [
+      "Plant families (Malvaceae, Cruciferae, Leguminosae, Compositae, Gramineae) and floral formulae, which give direct questions.",
+      "NCERT examples, tables and diagram labels in Biology, the source of many statement-based questions.",
+      "Practical chemistry: salt analysis, titrations and preparation of compounds like Mohr's salt and potash alum.",
+      "Physics experiments such as the screw gauge, Vernier callipers and metre bridge, now explicitly in the syllabus."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "Which subject carries the most marks in NEET UG?",
+     "Biology. It has 90 of the 180 questions and 360 of 720 marks, usually split about equally between Botany and Zoology. Physics and Chemistry have 45 questions and 180 marks each."
+    ],
+    [
+     "Was the NEET syllabus reduced?",
+     "Yes. The NMC syllabus used since 2024 is shorter in Biology; chapters such as Transport in Plants, Mineral Nutrition, Digestion and Absorption and Environmental Issues are not in the current list. Physics and Chemistry added experimental and practical units."
+    ],
+    [
+     "Is NEET UG fully based on NCERT?",
+     "The syllabus is notified by the NMC and is based on NCERT Class 11 and 12. In practice most Biology questions and a large share of Chemistry questions come from NCERT lines, tables and diagrams, while Physics needs extra numerical practice."
+    ],
+    [
+     "Which Class 11 chapters are most important for NEET?",
+     "Human physiology, cell structure and cell cycle, plant and animal kingdom, and plant physiology in Biology; GOC, chemical bonding and equilibrium in Chemistry; and laws of motion, rotation and thermodynamics in Physics."
+    ]
+   ]
+  },
+  "exam-pattern": {
+   "intro": [
+    "NEET (UG) is a single-shift, pen-and-paper exam from 2:00 PM to 5:00 PM with 180 compulsory multiple-choice questions for 720 marks: 45 each in Physics and Chemistry and 90 in Biology. Each correct answer gets +4 and each wrong answer −1. Answers are marked on an OMR sheet, and the bulletin closes entry to the centre at 1:30 PM, so late arrival means no exam.",
+    "Since everyone writes the same paper at the same time, there is no normalisation. The NEET score directly decides the All India Rank. Candidates must also reach the qualifying percentile (50th for General and EWS, 40th for SC, ST and OBC-NCL, 45th for PwBD General and EWS) to be eligible for counselling. Ties are broken by a fixed order of subject marks and accuracy."
+   ],
+   "sections": [
+    {
+     "h": "What each subject tests",
+     "points": [
+      "Biology: recall and understanding of NCERT, often as statement-based, assertion-reason or match-the-column questions.",
+      "Chemistry: inorganic and organic facts from NCERT plus short physical chemistry numericals.",
+      "Physics: formula application and concept questions, usually the most time-consuming section for medical aspirants.",
+      "All 180 questions are compulsory; there are no optional questions in the current pattern."
+     ]
+    },
+    {
+     "h": "Tie-breaking and merit",
+     "points": [
+      "Equal scores are resolved first by higher marks in Biology, then Chemistry, then Physics.",
+      "If still tied, the candidate with the lower ratio of incorrect to correct answers overall ranks higher, then the same ratio in Biology, Chemistry and Physics in turn.",
+      "If all these are exhausted, the 2026 bulletin says the tie will be settled by a random process under an independent expert committee.",
+      "Separate merit lists are used by MCC for the 15 percent All India Quota and central institutions, and by states for their quota seats."
+     ]
+    },
+    {
+     "h": "Time management in 180 minutes",
+     "points": [
+      "A common order is Biology (about 60 minutes), Chemistry (about 45 minutes), then Physics (about 60 minutes), leaving 15 minutes for OMR checking.",
+      "Read every option in statement-based Biology questions; one word such as 'all' or 'only' often changes the answer.",
+      "In Physics, do one round of direct questions first and come back to long numericals.",
+      "Fill the OMR after every 30–45 questions rather than at the end."
+     ]
+    },
+    {
+     "h": "Common mistakes in this format",
+     "points": [
+      "Wrong bubbling: marking the answer of question 41 in row 42 after skipping one. Check the question number each time you skip.",
+      "Guessing blindly. With −1 per wrong answer, four random guesses on average give 0 marks for the risk taken.",
+      "Overwriting or partial darkening on the OMR, which the machine may not read correctly.",
+      "Reaching the centre late; the gates close at 1:30 PM as per the bulletin."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "How are ties broken in NEET UG?",
+     "By higher marks in Biology, then Chemistry, then Physics. Then by a lower ratio of incorrect to correct answers overall, and then subject-wise in Biology, Chemistry and Physics. If still tied, the 2026 bulletin says a random process overseen by an independent expert committee is used."
+    ],
+    [
+     "Is NEET UG normalised?",
+     "No. NEET is a single-shift, pen-and-paper exam with one question paper set for everyone, so raw marks out of 720 are used directly to prepare the All India Rank and the qualifying percentile."
+    ],
+    [
+     "What is the qualifying percentile for NEET?",
+     "50th percentile for General and EWS, 40th for SC, ST and OBC-NCL, 45th for PwBD General and EWS, and 40th for PwBD SC, ST and OBC-NCL. The government can lower it if enough candidates do not qualify."
+    ],
+    [
+     "What time do the NEET gates close?",
+     "As per the 2026 bulletin, the last entry to the examination centre is 1:30 PM for the 2:00 PM exam. Candidates arriving after 1:30 PM are not allowed to enter, so plan to reach well before that."
+    ]
+   ]
+  },
+  "eligibility": {
+   "intro": [
+    "NEET (UG) has a minimum age but no upper age limit and no limit on attempts. For NEET 2026, you had to be born on or before 31 December 2009, because the rule is that you must complete 17 years on or before 31 December of the exam year. The Class 12 subjects must include Physics, Chemistry, Biology or Biotechnology, and English, with practicals.",
+    "Writing NEET and getting a seat are two different checks. NTA lets you appear while still in Class 12, but the counselling authority checks your Class 12 result, PCB percentage, category and domicile before allotment. The NEET 2025 bulletin asked for 50 percent in PCB for General and EWS and 40 percent for SC, ST and OBC-NCL; check the current rules of your counselling authority."
+   ],
+   "sections": [
+    {
+     "h": "Age calculation with an example",
+     "points": [
+      "The cut-off is 31 December of the exam year. For NEET 2026, a candidate born on 31 December 2009 is eligible, while one born on 1 January 2010 is not.",
+      "There is no upper age limit, as stated in the NEET 2026 bulletin, so older candidates and repeaters can appear.",
+      "There is no limit on the number of attempts.",
+      "The date of birth in the Class 10 certificate is used to verify age."
+     ]
+    },
+    {
+     "h": "Course-wise and quota-wise differences",
+     "points": [
+      "MBBS and BDS: NEET qualification at the required percentile plus Class 12 PCB marks as per NMC and DCI rules.",
+      "BAMS, BUMS, BSMS and BHMS: All India Quota counselling by AACCC with their own percentile and marks rules.",
+      "B.Sc. Nursing in the Military Nursing Service and BVSc & AH (15 percent VCI quota) also use NEET scores, with their own eligibility conditions.",
+      "State quota (85 percent in government colleges) usually needs state domicile; the All India Quota does not."
+     ]
+    },
+    {
+     "h": "Documents checked at counselling",
+     "points": [
+      "NEET admit card and score card, Class 10 certificate for date of birth, and Class 10 and 12 mark sheets.",
+      "Category certificate (SC, ST, OBC-NCL in the central format for AIQ, EWS for the current year), checked by the counselling authority.",
+      "For PwBD, a permanent UDID card, plus a medical assessment at a designated centre during counselling to claim the PwBD category for medical admission.",
+      "Domicile certificate and other state-specific documents for state quota seats."
+     ]
+    },
+    {
+     "h": "Common reasons for application problems",
+     "points": [
+      "Uploading a photograph different from the one you carry on exam day; the bulletin advises keeping 6–8 identical passport photographs.",
+      "Aadhaar details (name, date of birth, photo) not matching other documents; the bulletin advises updating Aadhaar first.",
+      "Wrong category: state-list OBC candidates choosing OBC-NCL in the central sense.",
+      "Mismatches between the name in the form and in Class 10 records, which delay counselling verification."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "What is the minimum age for NEET UG 2026?",
+     "You must complete 17 years on or before 31 December 2026, which means you must be born on or before 31 December 2009. There is no upper age limit as per the NEET 2026 bulletin."
+    ],
+    [
+     "Is there a limit on NEET attempts?",
+     "No. The bulletin does not limit attempts, and there is no upper age limit. Candidates can appear every year as long as they meet the minimum age and qualification conditions."
+    ],
+    [
+     "Can I write NEET while appearing in Class 12?",
+     "Yes. Students appearing in Class 12 can apply, but they must pass with the required subjects and marks before the first round of counselling. The counselling authority verifies the result before allotting a seat."
+    ],
+    [
+     "Is domicile needed for NEET?",
+     "Not for writing NEET or for All India Quota seats. Domicile matters for state quota seats, which make up most government college seats, and each state sets its own domicile rules in its counselling notice."
+    ]
+   ]
+  },
+  "preparation-strategy": {
+   "intro": [
+    "NEET is won on accuracy across 180 questions and on depth in NCERT Biology. A student scoring 340 or more in Biology needs far fewer marks from Physics than one with a weak Biology base. So the plan below starts and ends with NCERT Biology, builds Chemistry around NCERT and short numericals, and gives Physics daily problem practice because it is the slowest section for most aspirants.",
+    "NTA publishes the question paper and answer key after each exam, and NEET papers from earlier years are widely available. The best use of them is to learn how NCERT lines are converted into statement-based and assertion-reason questions. Since the syllabus was revised in 2024, check that each old question belongs to a chapter still in the NMC list before practising it."
+   ],
+   "sections": [
+    {
+     "h": "Sample daily timetable",
+     "points": [
+      "Dropper or full-time (9–10 hours): 3 hours Biology (NCERT reading plus 100 MCQs), 2.5 hours Physics, 2.5 hours Chemistry, 1 hour revision of the error notebook.",
+      "Class 12 student (5 hours after school): 2 hours Biology, 1.5 hours Physics, 1.5 hours Chemistry, with board topics chosen to match NEET chapters.",
+      "Weekly: one full 180-question test on an OMR sheet at 2:00–5:00 PM, the real exam timing.",
+      "Daily: 20 minutes on diagrams and tables from NCERT Biology."
+     ]
+    },
+    {
+     "h": "First attempt vs repeat attempt",
+     "points": [
+      "First attempt: finish NCERT Biology at least three times before the exam; this matters more than any extra book.",
+      "First attempt: do not leave Class 11 for the end, since about half the paper comes from it.",
+      "Repeat attempt: compare subject-wise marks from your last score card. Many repeaters lose most in Physics and Chemistry, not Biology.",
+      "Repeat attempt: change your practice method, not just the books; use timed sections and error analysis from the first month."
+     ]
+    },
+    {
+     "h": "Last 30 days plan",
+     "points": [
+      "Days 30–16: a full mock every second day; on other days, one full NCERT Biology reading cycle and Physics formula revision.",
+      "Days 15–6: a full mock every day at 2:00 PM, followed by 2 hours of analysis; finish the last NCERT Biology reading.",
+      "Days 5–1: only revision of the error notebook, inorganic tables and Physics formulas. Download the admit card and check the centre.",
+      "Plan to reach the centre well before 1:30 PM, when entry closes."
+     ]
+    },
+    {
+     "h": "How to use previous NEET papers",
+     "points": [
+      "Solve the last ten years' papers in 3-hour sittings, removing questions from chapters no longer in the syllabus.",
+      "For Biology errors, find the exact NCERT line behind each question and underline it in your book.",
+      "Track how many Physics questions were direct formula questions; most papers have many, and these should become sure marks.",
+      "Use official NTA answer keys for checking, not memory-based keys."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "How many times should I read NCERT Biology for NEET?",
+     "At least three full readings before the exam, plus targeted re-reading of chapters where you make errors. Many top scorers read it five or more times, because questions often come from single lines, tables and diagram labels."
+    ],
+    [
+     "How should a NEET repeater plan the year?",
+     "Start with your last score card. Find the subject that lost most marks, give it extra daily time, and take timed sectional tests from the first month. Keep NCERT Biology revision going throughout so it does not slip."
+    ],
+    [
+     "Which subject should I attempt first in NEET?",
+     "Many students start with Biology because it is fastest and builds confidence, then Chemistry, then Physics. Test your order in mocks and keep the one that gives your best score."
+    ],
+    [
+     "How many hours a day are needed for NEET?",
+     "Droppers usually study 9–10 hours a day. Class 12 students can manage with 5–6 hours after school if they align board topics with NEET chapters and practise MCQs every day."
+    ]
+   ]
+  },
+  "books": {
+   "intro": [
+    "For NEET, NCERT Class 11 and 12 textbooks are the most important books, especially for Biology, where many questions follow the book's lines. The listed reference books support practice: H.C. Verma and D.C. Pandey for Physics, O.P. Tandon and P. Bahadur for physical chemistry, M.S. Chauhan and J.D. Lee for organic and inorganic chemistry, and Trueman and MTG's NCERT at your Fingertips for Biology.",
+    "Free official resources go a long way for NEET. NCERT textbooks and exemplar problems are free on the NCERT website, the NMC syllabus is printed in the NEET bulletin, and NTA publishes question papers with answer keys after each exam on neet.nta.nic.in. Buy extra books only to fill the gaps that NCERT reading and past papers have clearly shown you."
+   ],
+   "sections": [
+    {
+     "h": "How to use each listed book",
+     "points": [
+      "NCERT Biology: read line by line, including summaries, tables, diagrams and boxed examples; this is the core of 360 marks.",
+      "Trueman's Elementary Biology: use only for topics where NCERT is brief and you need more explanation; do not read it cover to cover.",
+      "MTG NCERT at your Fingertips: use for chapter-wise MCQs after each NCERT reading.",
+      "H.C. Verma: concepts and basic problems; D.C. Pandey: NEET-level MCQs chapter by chapter.",
+      "O.P. Tandon and P. Bahadur for physical chemistry numericals; M.S. Chauhan for organic problem practice; J.D. Lee only for difficult inorganic topics."
+     ]
+    },
+    {
+     "h": "Reading order",
+     "points": [
+      "NCERT chapter, then NCERT exemplar for that chapter.",
+      "Then one MCQ book per subject for the same chapter.",
+      "Then previous NEET questions of that chapter.",
+      "After the syllabus is covered, full papers and mocks."
+     ]
+    },
+    {
+     "h": "What is enough",
+     "points": [
+      "NCERT Biology plus one MCQ book is enough for Biology for most students.",
+      "For Chemistry, NCERT for inorganic and organic plus one numerical book for physical chemistry is enough.",
+      "For Physics, one concept book and one MCQ book with past papers is enough; NEET Physics rarely needs JEE Advanced level books.",
+      "If you have to choose between another book and another NCERT reading, choose NCERT."
+     ]
+    },
+    {
+     "h": "Free official resources",
+     "points": [
+      "neet.nta.nic.in: the information bulletin with the NMC syllabus, public notices, provisional and final answer keys, and the OMR display after the exam.",
+      "NCERT textbooks for Classes 11 and 12 in Physics, Chemistry and Biology, free on the NCERT website, plus the exemplar problems.",
+      "The CBSE lab manuals for Class 11 and 12, useful for the new experimental skills and practical chemistry units.",
+      "mcc.nic.in for previous years' AIQ seat allotment results, useful to set a realistic target score."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "Is NCERT enough for NEET Biology?",
+     "For most of the paper, yes. Most Biology questions are based on NCERT lines, tables and diagrams. Add one MCQ book for practice and previous NEET papers, and use reference books only for topics where NCERT feels too brief."
+    ],
+    [
+     "Should I read Trueman's Biology for NEET?",
+     "Only selectively. Trueman's gives extra explanation, but the exam is NCERT-focused. Use it for difficult topics like genetics or plant physiology if NCERT is not clear enough, not as a replacement for NCERT."
+    ],
+    [
+     "Which Physics book is best for NEET?",
+     "H.C. Verma for concepts and D.C. Pandey for NEET-level MCQs, along with NCERT and NEET previous papers. Very advanced books like Irodov are not needed, since NEET Physics questions are mostly direct formula and concept applications."
+    ],
+    [
+     "Where can I get official NEET previous papers?",
+     "NTA publishes question papers and answer keys after each exam on neet.nta.nic.in. Use them to practise in 3-hour sittings on an OMR sheet and to check which NCERT lines are turned into questions."
+    ]
+   ]
+  },
+  "mock-tests": {
+   "intro": [
+    "NEET mocks should feel like exam day: 180 questions, 3 hours, a pen-and-paper OMR sheet, and the 2:00 PM to 5:00 PM slot. Accuracy is the key measure, because every wrong answer costs 1 mark and a large number of students score within a few marks of each other. Mocks show which subject is costing you most and whether your bubbling is fast and accurate.",
+    "This page lists our free NEET full mock and topic tests across Physics (from units and measurement to semiconductors), Chemistry (from mole concept to biomolecules) and Biology (from diversity of living world to ecology). Use the topic tests after finishing each chapter, and take the full mock in the final months, printed and answered on a separate OMR sheet whenever possible."
+   ],
+   "sections": [
+    {
+     "h": "When to start and how many",
+     "points": [
+      "Start chapter-wise topic tests from the first month of preparation.",
+      "Start full 180-question mocks about five months before the exam, once NCERT has been covered once.",
+      "Take 30–40 full mocks in total, including the last ten years' NEET papers.",
+      "In the last month, take a full mock every day or every second day at 2:00 PM."
+     ]
+    },
+    {
+     "h": "How to analyse a NEET mock",
+     "points": [
+      "Record attempts, correct and wrong answers separately for Physics, Chemistry, Botany and Zoology.",
+      "Mark each wrong Biology answer as forgot NCERT line, misread statement, or never studied.",
+      "Count silly mistakes such as wrong bubbling and calculation slips; these are the cheapest marks to recover.",
+      "Compare time spent per subject with your plan, especially Physics."
+     ]
+    },
+    {
+     "h": "Attempt strategy for this pattern",
+     "points": [
+      "Attempt every Biology question you can narrow to two options; Biology accuracy is usually highest.",
+      "In Physics and Chemistry, guess only after removing two options.",
+      "Aim for 95 percent accuracy in Biology and 85 percent or more in Physics and Chemistry.",
+      "Keep the last 10–15 minutes for checking that each bubble matches the right question number."
+     ]
+    },
+    {
+     "h": "Using our free tests",
+     "points": [
+      "Take the free NEET full mock in one 3-hour sitting at 2:00 PM, with a printed OMR sheet if you can.",
+      "Use Biology topic tests such as Genetics & Evolution, Human Physiology and Ecology after each NCERT reading.",
+      "Use Physics topic tests such as Electrostatics and Modern Physics to build speed in your slowest subject.",
+      "All tests are free with no login, so repeat weak topics after a week."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "How many NEET mock tests should I take?",
+     "About 30–40 full mocks including the last ten years' NEET papers is enough for most students, with careful analysis after each one. Chapter-wise topic tests during the year are in addition to these full-length tests."
+    ],
+    [
+     "Should I practise NEET mocks on OMR sheets?",
+     "Yes. NEET is a pen-and-paper OMR exam. Bubbling 180 answers takes time and causes mistakes, so practise with a printed OMR sheet in at least the last 15 full mocks before the exam."
+    ],
+    [
+     "What accuracy is good in NEET mocks?",
+     "Aim for about 95 percent in Biology and 85–90 percent in Physics and Chemistry. With −1 for each wrong answer, accuracy affects your score as much as the number of questions attempted."
+    ],
+    [
+     "Are the NEET mocks on this page free?",
+     "Yes. The NEET full mock and all the topic tests listed on this page are free with no login needed. Use them along with NTA's previous NEET papers for complete practice."
+    ]
+   ]
+  }
+ }
 }

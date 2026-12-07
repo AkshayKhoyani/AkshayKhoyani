@@ -2162,8 +2162,8 @@
   "duration_min": 60,
   "negative": 0.25,
   "marks_per_q": 1,
-  "total_questions": 200,
-  "total_marks": 200,
+  "total_questions": 100,
+  "total_marks": 100,
   "languages": [
    "English",
    "Hindi"

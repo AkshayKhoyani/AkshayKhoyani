@@ -529,5 +529,371 @@
   "https://ncte.gov.in"
  ],
  "last_checked": "2026-11-29",
- "linked_notes": []
+ "linked_notes": [],
+ "deep": {
+  "syllabus": {
+   "intro": [
+    "The CTET syllabus looks wide, but the marks follow a clear pattern. In Paper I about 90 of the 150 questions are pedagogy: all 30 Child Development and Pedagogy (CDP) questions, 15 pedagogy questions in each language, and 15 each in Mathematics and EVS. In Paper II about 80 of 150 are pedagogy: CDP 30, language pedagogy 30 and 20 subject-pedagogy questions. So the theory of teaching decides more marks than school content.",
+    "The content part is set from NCERT textbooks, but the CBSE bulletin says the difficulty and linkages can go one stage higher: up to the Secondary stage for Paper I and up to the Senior Secondary stage for Paper II. That is why a Class 5 EVS topic like water can come with a Class 9 style fact, and why reading only the primary books is not enough."
+   ],
+   "sections": [
+    {
+     "h": "Where the marks are in each paper",
+     "points": [
+      "CDP: 15 questions on child development, 5 on inclusive education and children with special needs, and 10 on learning and pedagogy. The same split applies in Paper I and Paper II.",
+      "Paper I Mathematics and EVS: 15 content plus 15 pedagogy each. The content is NCERT Class I–V, but EVS questions often draw on Class VI–X science and geography facts.",
+      "Paper II Maths & Science: 20 content plus 10 pedagogy in each subject. Social Studies: 40 content (History, Geography, Social and Political Life) plus 20 pedagogy.",
+      "Overlap: CDP and both language sections are almost identical in Paper I and Paper II (only the age focus changes from 6–11 to 11–14 years), so a candidate writing both papers prepares them once."
+     ]
+    },
+    {
+     "h": "Topic priority list",
+     "points": [
+      "High: Piaget's stages and terms (schema, assimilation, accommodation), Vygotsky (ZPD, scaffolding, private speech), Kohlberg's moral stages, assessment for learning and CCE, learning disabilities, and the pedagogy units of your Paper I or Paper II subjects.",
+      "High: language pedagogy terms such as acquisition vs learning, LSRW skills, whole-language approach, remedial teaching, multilingualism as a resource, and the role of grammar in context.",
+      "Medium: Paper I EVS themes (family and friends, food, shelter, water, travel, things we make and do) and Paper I number work, measurement, money and data handling.",
+      "Low but not zero: theories that appear only now and then, such as Gardner's multiple intelligences, Bruner, Bandura and Thorndike. Learn their core idea in two lines each."
+     ]
+    },
+    {
+     "h": "Topics candidates usually skip and should not",
+     "points": [
+      "Language II passages: many candidates choose English or Sanskrit as Language II without practice and lose easy comprehension marks.",
+      "Paper I Mathematics pedagogy questions on children's errors (for example a child writing 23 + 18 = 311); these come every edition and need the error-analysis idea.",
+      "EVS pedagogy lines from NCERT's EVS textbook approach (Looking Around) and the NCF 2005 view of EVS as an integrated subject in Classes III–V.",
+      "NEP 2020 ideas on foundational literacy and numeracy, play-based learning and competency-based assessment, which now appear inside CDP and pedagogy questions."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "Which part of the CTET syllabus carries the most marks?",
+     "Pedagogy. Across CDP, language pedagogy and subject pedagogy, about 90 of 150 questions in Paper I and about 80 of 150 in Paper II test teaching-learning ideas rather than school facts. CDP alone is 30 questions in both papers."
+    ],
+    [
+     "Is the CTET content only from NCERT Classes I–VIII?",
+     "The topics are from NCERT, but the CBSE bulletin states that the difficulty and linkages can go up to the Secondary stage for Paper I and the Senior Secondary stage for Paper II. So learn the NCERT chapter and the connected higher-class concept."
+    ],
+    [
+     "Is the syllabus the same for both CTET editions in a year?",
+     "Yes, the structure and topic list in the information bulletin have stayed the same across recent editions. Always read the syllabus pages of the bulletin for the edition you apply for on ctet.nic.in before you start."
+    ],
+    [
+     "Do I need to study Language II as seriously as Language I?",
+     "Yes. Language II carries 30 marks, half of them pedagogy. Language I tests proficiency in the medium of instruction, while Language II tests comprehension and communication, so the passages are prose only but must still be read carefully."
+    ]
+   ]
+  },
+  "exam-pattern": {
+   "intro": [
+    "CTET is an OMR-based pen-and-paper test. In the September 2026 bulletin, Paper II was scheduled in the morning (9:30 AM to 12:00 noon) and Paper I in the evening (2:30 PM to 5:00 PM) on the same day, so a candidate can sit both. Each paper has 150 one-mark questions in 2½ hours and there is no negative marking. The main paper is bilingual (Hindi and English).",
+    "There is no normalisation and no rank. Your raw score out of 150 is printed on the mark sheet, and 90 marks (60 percent) makes you TET pass as per the NCTE notification of 11 February 2011. CBSE does not allow re-checking or re-evaluation of the result. Mark sheets and eligibility certificates are issued digitally in DigiLocker, with a QR code that recruiters can verify."
+   ],
+   "sections": [
+    {
+     "h": "What each section actually tests",
+     "points": [
+      "CDP: applying psychology to a classroom situation. Most questions give a scenario (a child who is slow in reading, a group activity) and ask for the most child-centred teacher response.",
+      "Language I: proficiency in the medium of instruction through one prose or drama passage and one poem, plus pedagogy of language teaching.",
+      "Paper I Mathematics and EVS: half simple content questions at primary level and half pedagogy questions on how children learn these subjects.",
+      "Paper II Maths & Science or Social Studies: content up to upper primary level with higher-stage linkages, plus subject pedagogy (10 per subject in Maths & Science, 20 in Social Studies)."
+     ]
+    },
+    {
+     "h": "How the score is used",
+     "points": [
+      "Pass mark is 90 out of 150 for everyone in the CTET itself. Concessions for SC, ST, OBC and differently-abled candidates are given by school managements under their own reservation policy, not by CBSE.",
+      "The certificate is valid for life, and there is no limit on attempts, so you can sit again to improve your score.",
+      "The bulletin advises employers to give weightage to the CTET score in recruitment. KVS, NVS and other central bodies decide that weightage in their own notifications.",
+      "Paper I qualifies you for Classes I–V and Paper II for Classes VI–VIII. Passing one does not cover the other level."
+     ]
+    },
+    {
+     "h": "Time management in 150 minutes",
+     "points": [
+      "There are 150 minutes for 150 questions, so one minute per question is the budget. Language passages need more time and CDP needs less.",
+      "Suggested order: Language I (about 25 minutes), CDP (25), Language II (25), then your Mathematics, EVS or Paper II subject (60), leaving about 15 minutes to check the OMR.",
+      "Read the passage questions first, then the passage, so you know what to look for in long Language II prose.",
+      "In Paper I Mathematics, content questions are quick; save time there for pedagogy questions, which have long, similar-looking options."
+     ]
+    },
+    {
+     "h": "Common mistakes in the CTET format",
+     "points": [
+      "Using a pencil. The OMR must be filled only with your own blue or black ball point pen; CBSE does not supply pens and pencil marking is not accepted.",
+      "Leaving questions blank. With no negative marking, every unanswered question is a lost chance. Mark your best guess before time ends.",
+      "Answering a language section you did not choose. Attempt only the Language I and Language II you selected in the application.",
+      "Picking the strict or punishment-based option in pedagogy questions. CTET answer keys consistently favour inclusive, activity-based and learner-centred choices."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "Is there any sectional cut-off in CTET?",
+     "No. The bulletin sets only one condition: 60 percent or more of the total, which is 90 out of 150. You can score low in one section and still pass if your total reaches 90."
+    ],
+    [
+     "Which CTET paper is held first?",
+     "In the September 2026 bulletin, Paper II was in the morning shift (9:30 AM–12:00 noon) and Paper I in the evening shift (2:30–5:00 PM). The timings for each edition are given in its bulletin and admit card."
+    ],
+    [
+     "Can I get my CTET answer sheet re-evaluated?",
+     "No. The bulletin says there will be no re-checking or re-evaluation of the result. You can only challenge the provisional answer key during the window CBSE opens after the exam, with the fee given in that notice."
+    ],
+    [
+     "Is the CTET question paper in Hindi?",
+     "The main question paper is bilingual in Hindi and English. The Language I and Language II sections are in the languages you chose from the list of 20 languages given in the bulletin."
+    ]
+   ]
+  },
+  "eligibility": {
+   "intro": [
+    "CTET eligibility is set by NCTE, not CBSE. The bulletin asks every applicant to check the NCTE Minimum Qualifications regulations on ncte.gov.in, and says clearly that being allowed to sit the test does not mean CBSE has verified your eligibility. The recruiting body (KVS, NVS, a state or a school) checks it again at the time of appointment, so a wrong claim can cost you a job later.",
+    "The level you want to teach decides the paper. Paper I is for Classes I–V and usually needs Class 12 plus an elementary teacher-education qualification such as the 2-year D.El.Ed. or the 4-year B.El.Ed. Paper II is for Classes VI–VIII and usually needs graduation plus a D.El.Ed. or B.Ed., or an integrated B.A./B.Sc.Ed. Candidates in the final year of these courses can also apply."
+   ],
+   "sections": [
+    {
+     "h": "Paper-wise differences",
+     "points": [
+      "Paper I (Classes I–V): Class 12 with the required percentage plus D.El.Ed., B.El.Ed. or another NCTE-recognised elementary course. After the Supreme Court judgment of August 2023 (Devesh Sharma case), B.Ed. is not accepted for primary teacher posts by central recruiters; check NCTE's current notice.",
+      "Paper II (Classes VI–VIII): graduation plus D.El.Ed. or B.Ed. with the required percentage, or a 4-year integrated course such as B.A.Ed., B.Sc.Ed. or B.El.Ed.",
+      "Paper II subject: you must choose Mathematics & Science or Social Studies/Social Science. Other subject teachers (for example language teachers) may choose either one.",
+      "If you hold both types of qualification, you may appear in both papers in the same edition for a combined fee."
+     ]
+    },
+    {
+     "h": "Age, relaxation and attempts",
+     "points": [
+      "The CTET bulletin fixes no minimum or maximum age. Age is checked only by the employer, as on the closing date given in its own recruitment notice.",
+      "Worked example: a candidate born on 15 July 1990 is 36 on the 12–13 December 2026 exam dates and can still sit CTET. Whether she can apply for a KVS or NVS post depends on that body's age limit and relaxation rules.",
+      "NCTE allows up to 5 percent relaxation in the qualifying marks of the minimum educational qualification for SC, ST, OBC and differently-abled candidates.",
+      "There is no limit on the number of attempts. Many candidates who already passed sit CTET again to improve their score for recruitment weightage."
+     ]
+    },
+    {
+     "h": "Documents checked at verification",
+     "points": [
+      "CTET mark sheet and eligibility certificate downloaded from DigiLocker, which recruiters verify through the QR code.",
+      "Class 10 certificate for date of birth, and the Class 12 and graduation mark sheets showing the required percentage.",
+      "D.El.Ed., B.El.Ed. or B.Ed. degree or diploma from an NCTE-recognised institution, with final marks if you applied while appearing.",
+      "Category certificate (SC, ST, OBC-NCL) and disability certificate, if you used category fees or will claim relaxation in recruitment."
+     ]
+    },
+    {
+     "h": "Common reasons CTET forms get rejected",
+     "points": [
+      "Not choosing the Paper II subject. The bulletin says such applications will be rejected and the fee forfeited without further notice.",
+      "Choosing the same language for Language I and Language II, which the rules do not allow.",
+      "Uploading a photograph that does not clearly match you; the photograph is matched with the candidate at the exam centre.",
+      "Fee not paid by the last date or the transaction not confirmed, so no confirmation page is generated."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "Can final-year D.El.Ed. or B.Ed. students apply for CTET?",
+     "Yes. The bulletin lets candidates appearing in the final examination of their teacher-education course apply and enter marks of earlier years or semesters. The recruiter will later check that you passed the course with the required percentage."
+    ],
+    [
+     "Is B.Ed. valid for CTET Paper I?",
+     "Since the Supreme Court judgment of August 2023, B.Ed. holders are not treated as eligible for primary teacher (Classes I–V) posts by central recruiters. B.Ed. remains valid for Paper II. Check the current NCTE notification before choosing Paper I."
+    ],
+    [
+     "Is there an upper age limit for CTET?",
+     "No. CBSE does not fix any age limit for appearing. Age limits apply only when you apply for a teaching post, and they are calculated as on the date given in that recruitment notice."
+    ],
+    [
+     "Does CTET eligibility need state domicile?",
+     "No. CTET is a central test open to candidates from any state of India. Domicile rules, if any, are part of state or school recruitment notices, not of the CTET itself, so check them only when you apply for a post."
+    ]
+   ]
+  },
+  "preparation-strategy": {
+   "intro": [
+    "CTET preparation is lighter on facts and heavier on judgement. With no negative marking and a fixed pass mark of 90, the aim is to make CDP and pedagogy your strongest area, because 80–90 marks in each paper come from it. NCERT content is the second layer, and the two language sections are the third, won mostly through daily passage practice.",
+    "Most candidates are D.El.Ed. or B.Ed. students or working teachers, so the plan below gives two timetables. Previous CTET papers are your most important material. CBSE repeats ideas such as Piaget's stages, Vygotsky's ZPD, formative assessment and inclusive education in every edition, set in new classroom situations, so solving old papers teaches you exactly how CBSE frames the correct answer."
+   ],
+   "sections": [
+    {
+     "h": "Sample daily timetable",
+     "points": [
+      "Full-time (6 hours): 2 hours CDP, 1.5 hours NCERT content for your paper, 1 hour subject pedagogy, 1 hour language passages and pedagogy, 30 minutes revising notes.",
+      "Working aspirant or B.Ed. student (2.5 hours): 1 hour CDP or pedagogy, 45 minutes NCERT content, 30 minutes on one Language II passage, 15 minutes on theorist notes.",
+      "Weekends: one full previous CTET paper in 2½ hours at the real slot (morning for Paper II, afternoon for Paper I), then check every wrong answer.",
+      "Keep one notebook only for pedagogy terms such as scaffolding, assimilation, formative assessment and remedial teaching, with a one-line meaning and an example for each."
+     ]
+    },
+    {
+     "h": "First attempt vs repeat attempt",
+     "points": [
+      "First attempt: spend the first three weeks on CDP before NCERT content. Candidates who start with facts often run short of time for pedagogy, which carries more marks.",
+      "First attempt: if you hold D.El.Ed., B.Ed. or both, decide early whether to sit both papers; shared CDP and languages make the second paper much less extra work.",
+      "Repeat attempt: use your last score card to find the section that kept you below 90. Most repeaters lose marks in language or subject pedagogy, not content.",
+      "Repeat attempt: stop reading new guide books. Re-solve the last 10 CTET papers and write down why each official key answer is correct."
+     ]
+    },
+    {
+     "h": "Last 30 days plan",
+     "points": [
+      "Days 30–21: a previous CTET paper every alternate day; on other days revise CDP theorists and inclusive education.",
+      "Days 20–11: subject pedagogy, NCF 2005 and NEP 2020 key ideas, plus one Language II passage daily.",
+      "Days 10–4: full mocks at the exact exam timing, bubbling an OMR sheet with a ball point pen.",
+      "On exam day, the bulletin asks candidates to report 120 minutes before the start: 7:30 AM for Paper II and 12:30 PM for Paper I in the last edition."
+     ]
+    },
+    {
+     "h": "How to use previous CTET papers",
+     "points": [
+      "Solve papers from the last four to five years first, since they match the current pedagogy focus better than very old papers.",
+      "Sort wrong CDP answers by theme: development principles, theorists, assessment, inclusion, motivation. The theme with most errors becomes next week's study topic.",
+      "For pedagogy options, write a rule from each key, such as 'the option using children's own experience is usually right'. These rules repeat across editions.",
+      "Compare your score with the 90-mark pass line each time. Two papers in a row above 100 is a good sign you are ready."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "How many months are enough to prepare for CTET?",
+     "Most D.El.Ed. and B.Ed. candidates need 3 to 4 months of daily study. Teachers who already know the pedagogy can manage in 8 to 10 weeks if they practise previous papers seriously, because the language and content parts are at school level."
+    ],
+    [
+     "Should I prepare for Paper I and Paper II together?",
+     "If you are eligible for both, yes. CDP and both language sections are almost the same in the two papers, so the second paper mainly adds Paper I EVS and Maths content or Paper II subject content and its pedagogy."
+    ],
+    [
+     "What is a safe score target in CTET mocks?",
+     "Aim for 100 to 105 out of 150 in timed mocks. The real paper can feel tougher in the hall, and a 10 to 15 mark buffer above the 90-mark pass line protects you against a difficult CDP or language section."
+    ],
+    [
+     "Are CTET questions repeated from previous papers?",
+     "Exact questions rarely repeat, but concepts do. Piaget's stages, Vygotsky's ZPD, Kohlberg, assessment for learning, learning disabilities and child-centred language teaching appear in almost every edition in new classroom situations."
+    ]
+   ]
+  },
+  "books": {
+   "intro": [
+    "For CTET, the NCERT textbooks are the content syllabus and the official previous papers are the real guide to pedagogy. A commercial CDP book and one Success Master guide are useful for organising theory, but no single book copies the way CBSE frames pedagogy questions. Use the books in the order below, use solved papers from the second month, and stop adding new books once each section is covered.",
+    "The books listed here are Arihant's Child Development and Pedagogy, the NCERT Classes I–VIII books, CTET Success Master for Paper I and Paper II, and a solved papers collection. Free official material matters just as much: the CTET bulletin syllabus, NCERT textbooks on ncert.nic.in, the NCF 2005 document and the NEP 2020 text, on which many pedagogy questions are based."
+   ],
+   "sections": [
+    {
+     "h": "How to use each listed book",
+     "points": [
+      "Child Development and Pedagogy (Arihant): read the chapters on development principles, Piaget, Vygotsky, Kohlberg, inclusive education, assessment and motivation in full. Skim long histories of psychology and rarely asked theorists.",
+      "NCERT Classes I–V (Paper I): read the Class III–V EVS books (Looking Around) and the Maths books (Math-Magic) fully, including the teacher's notes, since pedagogy questions come from them.",
+      "NCERT Classes VI–VIII (Paper II): Maths and Science, or History, Geography and Social and Political Life, depending on your subject. Do the in-text questions and boxes, not just chapter summaries.",
+      "CTET Success Master Paper I or Paper II: use it for subject pedagogy chapters and the practice sets at the end; skip its content chapters if you have already done NCERT."
+     ]
+    },
+    {
+     "h": "Reading order",
+     "points": [
+      "Step 1: the syllabus pages of the latest CTET bulletin, so you know the unit-wise question split.",
+      "Step 2: the CDP book, finishing child development and inclusive education before learning and pedagogy.",
+      "Step 3: NCERT content for your paper, with subject pedagogy from Success Master side by side.",
+      "Step 4: language pedagogy chapters and daily unseen passages in your Language I and Language II.",
+      "Step 5: solved previous papers, then full mocks."
+     ]
+    },
+    {
+     "h": "What is enough",
+     "points": [
+      "One CDP book plus your own notebook of terms is enough. Two or three CDP books usually repeat the same theory and confuse definitions.",
+      "For content, NCERT is enough. Paper II candidates may add Class IX–X NCERT for chapters with higher-stage linkages, such as electricity or the Constitution.",
+      "One Success Master book for your paper and one solved papers collection are enough for practice before you move to full mocks.",
+      "Language II needs no grammar book if you read and practise passages; a basic grammar revision from your school book is sufficient."
+     ]
+    },
+    {
+     "h": "Free official resources",
+     "points": [
+      "ctet.nic.in: the information bulletin with the detailed syllabus, public notices on exam dates, and provisional answer keys after each edition.",
+      "NCERT textbooks for Classes I–VIII, free to read and download from the NCERT website.",
+      "National Curriculum Framework 2005 and its position papers on language, mathematics and EVS, which explain the approach behind many pedagogy keys.",
+      "The NEP 2020 document from the Ministry of Education, for foundational literacy and numeracy and competency-based assessment."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "Is NCERT enough for the CTET content part?",
+     "Yes for most candidates. The content questions are based on NCERT Classes I–V for Paper I and VI–VIII for Paper II, with linkages up to the next stage. Read the NCERT chapter fully, including activities and boxes, before using any guide."
+    ],
+    [
+     "Which book is best for CTET CDP?",
+     "Any one standard CDP book, such as Arihant's listed on this page, is enough if you read it with previous CTET papers. The way CBSE frames CDP questions matters more than the book, so solving old papers is essential."
+    ],
+    [
+     "Do I need separate books for CTET Paper I and Paper II?",
+     "CDP and language preparation is common. For subject content and pedagogy, use the Success Master guide for your paper (Paper I, Paper II Maths & Science, or Paper II Social Studies) along with the matching NCERT books."
+    ],
+    [
+     "Where can I get official CTET answer keys?",
+     "CBSE publishes the provisional answer keys and the challenge window on ctet.nic.in after each edition. Use them to check previous papers, since unofficial keys sometimes mark a different pedagogy option."
+    ]
+   ]
+  },
+  "mock-tests": {
+   "intro": [
+    "For CTET, mock tests do two main jobs: they train you to judge pedagogy options inside 150 minutes, and they build comfort with long language passages. Since there is no negative marking, mock analysis is not about accuracy versus attempts. It is about finding which section keeps you below the 90-mark pass line and which pedagogy ideas you keep misreading.",
+    "This page lists our free CTET full mocks for Paper I, Paper II Maths & Science and Paper II Social Studies, and topic tests on Child Development & Pedagogy, NEP 2020, English grammar and vocabulary, environment, science, history, geography, Constitution and Panchayati Raj, and maths topics. Use the topic tests while studying and the full mocks in the last six to eight weeks."
+   ],
+   "sections": [
+    {
+     "h": "When to start and how many",
+     "points": [
+      "Start topic tests from week two, after each CDP or subject chapter, using the Child Development & Pedagogy and subject topic tests on this page.",
+      "Start full mocks about eight weeks before the exam, once CDP and your subject content are covered at least once.",
+      "Take 12 to 15 full mocks for one paper, plus 8 to 10 previous CTET papers. Candidates sitting both papers should add about 8 mocks of the second paper.",
+      "In the last two weeks take three full mocks a week at the real timing: morning for Paper II and afternoon for Paper I."
+     ]
+    },
+    {
+     "h": "How to analyse a CTET mock",
+     "points": [
+      "Write five section scores after every mock: CDP, Language I, Language II, and the two subject parts (Maths and EVS for Paper I, or your Paper II subject).",
+      "Split each subject score into content and pedagogy. Most candidates find their pedagogy score is the one stuck below 60 percent.",
+      "For every wrong pedagogy answer, write why the key option is more learner-centred than yours. Over time this builds the judgement CBSE tests.",
+      "Check language mistakes: were they from the passage (reading too fast) or from pedagogy terms (not knowing what 'whole language approach' means)?"
+     ]
+    },
+    {
+     "h": "Attempt strategy for the CTET pattern",
+     "points": [
+      "Attempt all 150 questions. With no negative marking, a blank answer can never score, while a reasoned guess often does.",
+      "In pedagogy questions, cross out options that blame the child, focus on rote memory, or use punishment or labelling; the remaining choice is usually correct.",
+      "In language passages, answer vocabulary and grammar questions first, as they need only one line of the passage.",
+      "In Paper I Maths and EVS, solve the 15 content questions fast and spend saved time on the 15 pedagogy questions."
+     ]
+    },
+    {
+     "h": "Using our free tests well",
+     "points": [
+      "Take the free Paper I or Paper II full mock without a break to build stamina for 2½ hours.",
+      "Use the NEP 2020 and Child Development & Pedagogy topic tests twice: once after reading theory and again in the last month.",
+      "Paper II Social Studies candidates should use the Ancient, Medieval and Modern History, Indian Geography and Constitution topic tests; Maths & Science candidates should use the Number System, Algebra, Geometry, Mensuration and Science tests.",
+      "Paper I candidates can use the Environment, Biology and Number System tests for EVS and Maths content practice."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "How many CTET mock tests should I take?",
+     "About 12 to 15 full mocks plus 8 to 10 previous CTET papers for one paper is enough for most candidates. If you sit both papers, add around 8 full mocks for the second paper, since CDP and languages are shared."
+    ],
+    [
+     "What score in CTET mocks means I am ready?",
+     "Consistently scoring 100 or more out of 150 in timed mocks is a good sign. The pass mark is 90, and a margin of 10 to 15 marks covers the stress of the real exam."
+    ],
+    [
+     "Should I guess in CTET when unsure?",
+     "Yes. CTET has no negative marking, so always mark an answer. In pedagogy questions, removing options that are teacher-centred or punish the child usually leaves you with one or two good choices."
+    ],
+    [
+     "Are CTET mocks on this site based on the latest pattern?",
+     "Yes. Our free CTET mocks follow the bulletin pattern of 150 one-mark questions in five sections, including the Paper II choice of Maths & Science or Social Studies. Always confirm any changes in the latest bulletin."
+    ]
+   ]
+  }
+ }
 }

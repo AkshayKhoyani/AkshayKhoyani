@@ -657,5 +657,361 @@
   "https://upsc.gov.in/examinations/exam-calendar"
  ],
  "last_checked": "2026-11-29",
- "linked_notes": []
+ "linked_notes": [],
+ "deep": {
+  "syllabus": {
+   "intro": [
+    "The UPSC CSE syllabus looks endless, but its weight is uneven. In Prelims GS Paper I, each of the 100 questions carries 2 marks, and in recent years polity, environment, economy, history with art and culture, and geography have together taken most of the paper, with science and pure current affairs making up the rest. The exact split changes every year, so plan by broad trends rather than fixed numbers.",
+    "In Mains, the merit list is built from 1750 written marks: four GS papers (1000), the Essay (250) and the two optional papers (500). That means the optional alone is more than a quarter of the written score, and GS IV (Ethics) is a full 250-mark paper with no Prelims counterpart. Paper A (Indian language) and Paper B (English) carry no merit marks but must be cleared at 25% each."
+   ],
+   "sections": [
+    {
+     "h": "Topic priority for UPSC CSE",
+     "points": [
+      "High: Indian Polity (Prelims plus GS II), Economy (Prelims plus GS III), Environment and Biodiversity (Prelims plus GS III), and Modern History with the freedom struggle (Prelims plus GS I).",
+      "High: GS IV Ethics and the Essay, because together they give 500 marks and need practice rather than reading.",
+      "Medium: Art and Culture, Indian and World Geography with maps, International Relations, Science and Technology in the news.",
+      "Medium: Indian Society, Governance, Social Justice and Internal Security, which are mostly Mains-only and best prepared through answer writing.",
+      "Lower: Ancient and medieval political history in fine detail; learn their culture, religion and architecture side, which UPSC asks far more often."
+     ]
+    },
+    {
+     "h": "How Prelims and Mains overlap",
+     "points": [
+      "Prelims GS I maps almost fully onto GS I, II and III of Mains, so one set of notes can serve both if you add analysis points for Mains.",
+      "GS IV, World History (18th century onwards), post-independence consolidation and Disaster Management appear only in Mains.",
+      "The Essay paper draws on everything; a good GS II and GS III base gives you examples, data and committee names for essays.",
+      "Optionals such as Political Science and IR, Sociology, Geography and Public Administration overlap heavily with GS; pure literature or engineering optionals do not, so they need separate time."
+     ]
+    },
+    {
+     "h": "Topics aspirants skip but should not",
+     "points": [
+      "CSAT basic numeracy and data interpretation: several candidates who clear the GS I cut-off are eliminated every year for missing 66 marks in Paper II.",
+      "Paper A Indian language: if you score below 25% here, your Essay, GS and optional papers are not taken into account at all.",
+      "Maps of India and the world: rivers, straits, national parks and places in the news give easy Prelims marks.",
+      "World History and Indian Society in GS I, which many leave for the end and then write thin answers on.",
+      "Moral thinkers and emotional intelligence in GS IV, which are short but asked almost every year."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "Which subject gives the most questions in UPSC Prelims?",
+     "No single subject dominates every year. Polity, environment, economy and history with culture usually provide the largest blocks, while current affairs runs through all of them. Study PYQs from the last ten years topic-wise to see the pattern rather than trusting one year's paper."
+    ],
+    [
+     "Is the optional subject still important after the GS changes?",
+     "Yes. The optional carries 500 of the 1750 written marks, so a strong optional can lift your rank by hundreds of places. Choose one you can finish within six months and that overlaps with GS if possible."
+    ],
+    [
+     "Do I need to study the full CSAT syllabus?",
+     "You need enough to score at least 66 out of 200 with a margin. Comprehension, basic numeracy and reasoning cover most questions. Candidates from non-maths backgrounds should start CSAT practice early instead of leaving it for the last month."
+    ],
+    [
+     "Did the syllabus change in the latest notification?",
+     "The CSE 2026 notification (Notice No. 05/2026-CSE) kept the same Prelims and Mains scheme and syllabus. The changes were procedural, such as live photo capture in the application form and new rules for candidates already allocated a service. Always re-read Section III of the newest notice."
+    ]
+   ]
+  },
+  "exam-pattern": {
+   "intro": [
+    "UPSC CSE is really two different exams joined together. Prelims is an OMR-based screening test with negative marking where only GS Paper I decides the cut-off, while Mains is a handwritten test of 1750 marks over five days in which speed, structure and legibility matter as much as knowledge. The 2026 Mains, for example, was spread over 21 to 23 August and 29 to 30 August.",
+    "As per the notification, about twelve to thirteen times the number of vacancies are admitted to Mains and about twice the number of vacancies are called for the Personality Test. With roughly 933 vacancies announced for CSE 2026, that meant over eleven thousand Mains seats and about two thousand interview calls. The real fight is to enter that Mains list and then score in the seven merit papers."
+   ],
+   "sections": [
+    {
+     "h": "What each paper really tests",
+     "points": [
+      "GS Paper I (100 questions, 200 marks): elimination skill and conceptual clarity, since many statement-type questions ask which statements are correct.",
+      "CSAT (80 questions, 200 marks): reading speed and Class 10 maths under time pressure; it is qualifying at 33%, but it is not easy.",
+      "GS Mains papers (20 questions, 250 marks): usually ten 10-mark answers of about 150 words and ten 15-mark answers of about 250 words in 3 hours.",
+      "GS IV has a case-study section in which each case usually carries 20 marks, testing practical decision-making rather than theory.",
+      "Essay: two essays of 125 marks each, one from each section, testing structure and balance across about 1000 to 1200 words."
+     ]
+    },
+    {
+     "h": "How marks become your final rank",
+     "points": [
+      "Final merit is the Mains written total (Papers I to VII, 1750 marks) plus the Personality Test (275 marks), a total of 2025.",
+      "Prelims marks are never added; even a top Prelims score only gets you into Mains.",
+      "The interview has no minimum qualifying marks, but the Mains written part has a cut-off fixed by the Commission.",
+      "Tie-breaking: higher marks in the compulsory papers (Essay and GS I to IV) plus the interview rank higher, then the compulsory papers alone, then the older candidate."
+     ]
+    },
+    {
+     "h": "Time management per paper",
+     "points": [
+      "GS Prelims: do a first pass of sure answers in about 60 minutes, a second pass with elimination, and keep 10 minutes to fill the OMR carefully.",
+      "CSAT: solve comprehension first if you are a strong reader; leave lengthy maths sets for the end.",
+      "GS Mains: about 7 minutes for a 10-mark answer and 11 minutes for a 15-mark answer leaves a short buffer; never leave a question fully blank.",
+      "Essay: spend 20 to 30 minutes planning each essay before writing."
+     ]
+    },
+    {
+     "h": "Common format mistakes",
+     "points": [
+      "Each wrong answer costs one-third of the question's marks (0.66 in GS I, 0.83 in CSAT), and marking two options counts as wrong.",
+      "Writing outside the given space in the question-cum-answer booklet; UPSC's own page on common mistakes in conventional papers warns about this.",
+      "Writing your name or roll number inside answers, which can get the paper cancelled.",
+      "Ignoring Paper A and Paper B: they are checked together with the others, and failing either one makes the rest of your Mains count for nothing."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "How is the Prelims cut-off decided?",
+     "The Commission fixes the qualifying marks on GS Paper I, for each category, after checking that the candidate has at least 33% in CSAT. Cut-off figures are released only after the full exam cycle ends, so treat online predictions with caution."
+    ],
+    [
+     "What is the negative marking in UPSC Prelims?",
+     "One-third of the marks assigned to a question is deducted for each wrong answer: about 0.66 in GS Paper I and 0.83 in CSAT. A blank answer gets no penalty, and marking more than one option is treated as wrong."
+    ],
+    [
+     "How many marks is the UPSC interview?",
+     "The Personality Test carries 275 marks and has no minimum qualifying score. It is added to the 1750 Mains marks to make the final total of 2025, so a strong interview can move your rank considerably."
+    ],
+    [
+     "Is there normalisation in UPSC CSE?",
+     "The notification does not provide for normalisation, as every candidate writes the same paper in the same session. In Mains, the optional subjects are different, and the Commission uses its own evaluation process, which it does not publish in detail."
+    ]
+   ]
+  },
+  "eligibility": {
+   "intro": [
+    "UPSC CSE eligibility is simple on paper, a graduate degree and an age window, but most problems come from details: the age cut-off date, the counting of attempts and the rules for people already in service. The Commission checks original documents only after you qualify for the interview, so a mistake in your form can surface after two years of effort.",
+    "For CSE 2026 the age was counted as on 1 August 2026. A General or EWS candidate had to be born not earlier than 2 August 1994 and not later than 1 August 2005. So a candidate born on 2 August 1994 was eligible, while one born a day earlier, on 1 August 1994, was not. Category relaxation simply moves the earliest allowed birth date back by the relaxed years."
+   ],
+   "sections": [
+    {
+     "h": "Age and attempts by category",
+     "points": [
+      "General/EWS: 21 to 32 years and 6 attempts. For 2026, birth on or after 2 August 1994.",
+      "OBC: upper age 35 and 9 attempts, so birth on or after 2 August 1991 for CSE 2026.",
+      "SC/ST: upper age 37 and unlimited attempts within the age limit, so birth on or after 2 August 1989 for CSE 2026.",
+      "PwBD: 9 attempts for General, EWS and OBC, unlimited for SC/ST, with extra age relaxation as per the notification.",
+      "An attempt is counted the moment you sit in any one paper of Prelims, even if your candidature is cancelled later."
+     ]
+    },
+    {
+     "h": "Service-wise and in-service rules",
+     "points": [
+      "IAS, IPS and IFS are open only to citizens of India; some other Central services allow other categories listed in the notification.",
+      "A serving IAS or IFS officer selected through an earlier CSE cannot appear again while in that service.",
+      "Someone already selected for IPS cannot be allocated IPS again through a later CSE.",
+      "As per the CSE 2026 rules, a candidate allocated IPS or a Group A service can appear in the very next CSE only after taking a one-time exemption from training; a later attempt needs resignation.",
+      "Physical standards apply to IPS and some police and railway services, and the medical examination takes place at notified hospitals after the interview."
+     ]
+    },
+    {
+     "h": "Documents and common reasons for rejection",
+     "points": [
+      "Your date of birth is taken only from the Class 10 (matriculation) certificate; any mismatch with your form is treated as misrepresentation.",
+      "Final-year students must upload proof of passing the degree with the Mains application (DAF), not later.",
+      "OBC (non-creamy layer), EWS, SC/ST and PwBD certificates must be in the prescribed format and valid for the relevant dates.",
+      "The CSE 2026 form required both an uploaded photograph and a live photo capture; unclear or mismatched photos can cause trouble later.",
+      "Fee of Rs 100 is waived for women, SC/ST and PwBD candidates; others must make sure the payment is confirmed."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "How is the age calculated for UPSC CSE?",
+     "Age is counted as on 1 August of the exam year. For CSE 2026, a General candidate had to be born between 2 August 1994 and 1 August 2005, both dates included. Add the category relaxation to the upper limit to find your own window."
+    ],
+    [
+     "Does applying without appearing count as an attempt?",
+     "No. Only appearing in at least one paper of the Preliminary Examination counts. If you apply and do not sit for any paper, you keep that attempt for the future."
+    ],
+    [
+     "Can I apply if I am already in a Group A service?",
+     "Yes, with conditions. Under the CSE 2026 rules, a candidate allocated a service through an earlier CSE got a one-time opportunity to appear in CSE 2026 or 2027 without resigning. For later attempts, you have to resign. Read the restrictions section of the current notification."
+    ],
+    [
+     "When does UPSC verify my documents?",
+     "The Commission checks original documents only after you qualify for the Personality Test. Admission to Prelims and Mains is provisional, so any wrong claim about age, category or qualification can lead to cancellation even at the final stage."
+    ]
+   ]
+  },
+  "preparation-strategy": {
+   "intro": [
+    "UPSC CSE strategy must handle three very different tests in one year: an objective Prelims around late May, a written Mains only about three months later, and an interview the following year. In 2026, for example, Mains began on 21 August. That short gap is why serious aspirants prepare Mains answers before Prelims, not after, and keep the optional ready well before the Prelims result.",
+    "The plan below adds what the general month-wise strategy on this site does not cover: a daily timetable for full-time and for working aspirants, the difference between a first attempt and a repeat attempt, a day-by-day outline for the last 30 days before Prelims, and a simple method for using UPSC's own previous year papers for both Prelims and Mains."
+   ],
+   "sections": [
+    {
+     "h": "Sample daily timetable",
+     "points": [
+      "Full-time: 6:30 to 7:30 newspaper and notes; 8:00 to 12:00 one GS subject; 1:00 to 3:00 optional; 4:00 to 5:30 answer writing (2 to 3 answers); 6:30 to 8:00 CSAT or revision; 8:30 to 9:30 PYQs on the day's topic.",
+      "Working aspirant (weekdays): 5:30 to 7:30 GS reading; 30 minutes of current affairs on the commute; 8:30 to 10:30 pm optional or answer writing.",
+      "Working aspirant (weekends): one full Prelims or Mains mock on Saturday and one full revision block of the week's topics on Sunday.",
+      "Keep one day a fortnight for Essay and Ethics case studies, which are hard to practise in small slots."
+     ]
+    },
+    {
+     "h": "First attempt versus repeat attempt",
+     "points": [
+      "First attempt: finish NCERTs and one standard book per subject before joining a test series; do not over-collect sources.",
+      "First attempt: pick the optional by the fourth month, since its 500 marks need at least five to six months of work.",
+      "Repeat after failing Prelims: check whether CSAT or GS I let you down, and fix accuracy with heavy mock analysis rather than reading new books.",
+      "Repeat after failing Mains: get your marksheet when UPSC releases it and see which papers dragged you down; most such candidates need better answer structure, not more content.",
+      "Repeat after the interview: keep Prelims practice going from day one; many interview-stage candidates fail the next Prelims through overconfidence."
+     ]
+    },
+    {
+     "h": "Last 30 days before Prelims",
+     "points": [
+      "Days 30 to 16: revise polity, economy and environment notes fully and take three full GS mocks a week.",
+      "Days 15 to 6: revise history, culture, geography and science; go through 12 to 18 months of current affairs once more.",
+      "Two CSAT mocks a week throughout, even if you are confident in maths.",
+      "Last 5 days: only short notes, maps and PYQ statements; no new topics."
+     ]
+    },
+    {
+     "h": "Using UPSC previous year papers",
+     "points": [
+      "Download GS and CSAT papers from upsc.gov.in and sort ten years of Prelims questions by topic to see what UPSC returns to.",
+      "For each wrong PYQ option, find why it is wrong; UPSC often reuses the same trap in new words.",
+      "Use Mains PYQs as your answer-writing question bank; rewrite old questions with current examples.",
+      "Read the UPSC page on common mistakes in conventional papers before your first Mains mock."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "How many hours should a working professional study for UPSC?",
+     "Most working aspirants who succeed manage about 4 hours on weekdays and 8 to 10 hours on weekends. Choose an optional that overlaps with GS, and use weekends for full mocks, because short daily slots alone rarely build exam stamina."
+    ],
+    [
+     "Should I start Mains answer writing before Prelims?",
+     "Yes. In recent cycles, Mains has started about three months after Prelims, which is too short to learn answer writing from scratch. Write two or three answers a day from the topics you study, and switch fully to Prelims mode only in the last two months."
+    ],
+    [
+     "How should I use the gap between Prelims and Mains?",
+     "Start the day after Prelims without waiting for results. Finish the optional revision, write at least one full-length paper for each GS paper and the Essay in 3 hours, and prepare GS IV case studies with your own examples."
+    ],
+    [
+     "What should a repeat aspirant change first?",
+     "Look at where you failed. If it was Prelims, focus on mock analysis and CSAT. If it was Mains, study your marksheet and fix answer structure. Repeating the same books in the same way usually gives the same result."
+    ]
+   ]
+  },
+  "books": {
+   "intro": [
+    "The UPSC book list on this site is short on purpose. Each book is useful only for certain chapters, and reading cover to cover is the most common way aspirants waste their first year. This page tells you which parts of each listed book matter for CSE, which to skip on the first read, and in what order to read them.",
+    "Free official material is often more useful than another guide. The Economic Survey and Union Budget, NCERTs, PIB releases and UPSC's own question papers and answer keys on upsc.gov.in are all free, and UPSC builds many questions directly from government documents. A serious aspirant can cover most of the syllabus with these free documents plus five or six core books."
+   ],
+   "sections": [
+    {
+     "h": "How to use each listed book",
+     "points": [
+      "Laxmikanth (Polity): read the chapters on Fundamental Rights, DPSP, Parliament, the Supreme Court, federalism, emergency provisions and constitutional bodies twice; use the appendices only for revision.",
+      "Spectrum (Modern History): focus on 1857 onwards, the Governor-General acts and the moderate to Gandhian phases; Bipan Chandra adds depth for GS I answers.",
+      "Nitin Singhania (Art and Culture): temple architecture, Buddhist and Jain art, painting, classical dances and Bhakti-Sufi movements; skip long lists of minor artists.",
+      "G.C. Leong: the physical geography and climate chapters matter most; pair it with NCERT Class 11 geography and the Oxford School Atlas.",
+      "Ramesh Singh (Economy): use it as a reference for inflation, banking, the external sector and agriculture, not for a cover-to-cover read; NCERT macroeconomics and the Economic Survey come first.",
+      "Shankar IAS Environment: protected areas, conventions, biodiversity and climate change chapters are Prelims gold; the Lexicon is for GS IV terms and thinkers."
+     ]
+    },
+    {
+     "h": "Reading order",
+     "points": [
+      "Months 1 to 2: NCERTs for classes 6 to 12 in history, geography, polity and economics.",
+      "Months 3 to 5: Laxmikanth, Spectrum and Leong with the atlas, then Singhania and Shankar.",
+      "Month 6 onwards: Economic Survey summary chapters, Budget highlights and the Lexicon, alongside the optional.",
+      "CSAT books (R.S. Aggarwal) only for the chapters where your mock scores are weak."
+     ]
+    },
+    {
+     "h": "What is enough and free resources",
+     "points": [
+      "Enough means one source per subject revised three times, plus your own one-page notes per topic.",
+      "Previous question papers for Prelims and Mains are free on upsc.gov.in under question papers; official answer keys for Prelims are released after the whole exam cycle ends.",
+      "Specimen question-cum-answer booklets on upsc.gov.in show exactly how much space you get for each Mains answer.",
+      "PIB, PRS Legislative Research, the India Year Book and the Economic Survey are free and cover most government-scheme and bill questions."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "Do I need to read Bipan Chandra if I have read Spectrum?",
+     "For Prelims, Spectrum is usually enough. Bipan Chandra's India's Struggle for Independence helps in GS I Mains, where you need analysis of movements and leaders. Read selected chapters on the national movement's phases rather than the whole book."
+    ],
+    [
+     "Is Ramesh Singh necessary for UPSC economy?",
+     "Not cover to cover. NCERT Class 11 and 12 economics, the Economic Survey and the Budget give most of what UPSC asks. Use Ramesh Singh as a reference for topics such as banking and the external sector when your basics are clear."
+    ],
+    [
+     "Where can I find official UPSC answer keys?",
+     "UPSC publishes answer keys for Prelims on upsc.gov.in only after the final result of that year's examination. Use them with the question papers from the same website to check your PYQ practice accurately."
+    ],
+    [
+     "How many books are too many for UPSC?",
+     "If you cannot revise a source at least twice before Prelims, it is one too many. Most successful candidates use one main book per subject plus NCERTs, government documents and their own notes."
+    ]
+   ]
+  },
+  "mock-tests": {
+   "intro": [
+    "UPSC Prelims is a test of judgement under negative marking, so mocks are not optional. With +2 for a right answer and minus 0.66 for a wrong one in GS Paper I, a pure guess among four options has an expected score of zero, but a guess after removing two options is worth about 0.67 marks on average. Mocks teach you which guesses are which.",
+    "Start topic-wise tests as soon as you finish each subject, and move to full-length GS and CSAT mocks about four to five months before Prelims. Many serious aspirants write somewhere between 30 and 50 full GS papers and at least 10 to 15 CSAT papers in the final months. For Mains, the equivalent is full 3-hour answer-writing papers checked by someone else."
+   ],
+   "sections": [
+    {
+     "h": "When and how many",
+     "points": [
+      "Months 1 to 6: topic-wise tests only, one after each chapter or subject.",
+      "Five to two months before Prelims: two full GS mocks a week and one CSAT mock a week.",
+      "Last two months: three GS mocks a week and two CSAT mocks; keep the 9:30 am and 2:30 pm exam timings.",
+      "For Mains, write at least one full mock for each GS paper, the Essay and both optional papers before the real exam."
+     ]
+    },
+    {
+     "h": "How to analyse a UPSC mock",
+     "points": [
+      "Mark every question as known, eliminated-to-two, eliminated-to-one or blind guess, then check the net marks in each group.",
+      "If eliminated-to-two answers are giving you net positive marks, keep taking them; if blind guesses are negative, stop them.",
+      "Tag every wrong answer by subject (polity, environment and so on) and by cause: fact gap, misreading a statement, or overthinking.",
+      "In CSAT, track time spent on maths separately from comprehension; your weak area is usually the one eating time."
+     ]
+    },
+    {
+     "h": "Attempt strategy for this pattern",
+     "points": [
+      "GS Paper I: attempt every question you are sure of and those reduced to two options; leave blind guesses blank.",
+      "Statement questions with 'only one', 'only two' or 'all three' options need careful reading; most negative marks come from these.",
+      "CSAT: you need 66 marks, about 27 correct answers at 2.5 marks each with no errors; aim for a safe margin rather than a high score.",
+      "Never mark two options on the OMR, which is treated as a wrong answer with the same penalty."
+     ]
+    },
+    {
+     "h": "Using our free tests",
+     "points": [
+      "Take the topic-wise tests on this page (polity, history, geography, economy, environment, science and current affairs) right after finishing each subject.",
+      "Use the full Prelims GS Paper I mock under 2-hour timing to check your elimination skill.",
+      "Retake a topic test after a week; if your score does not rise, revise your notes before moving on.",
+      "Pair each test with the matching UPSC PYQs from our previous papers section for real question style."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "How many mock tests are enough for UPSC Prelims?",
+     "There is no fixed number, but most successful candidates write 30 to 50 full GS mocks and 10 to 15 CSAT mocks, with careful analysis of each. Ten analysed mocks are worth more than forty taken without review."
+    ],
+    [
+     "Should I guess in UPSC Prelims?",
+     "Guess only when you can remove at least two options. A blind guess among four options has an expected score of zero in both papers, while an educated guess between two options gives a positive average return."
+    ],
+    [
+     "Are mock test scores a good predictor of the real cut-off?",
+     "Not exactly. Test series papers vary in difficulty. Compare your rank within a large test series and your accuracy rate rather than raw marks, and judge progress over several weeks."
+    ],
+    [
+     "Are the Employment Junction UPSC mock tests free?",
+     "Yes. All topic-wise tests and the full Prelims GS mock on this page are free with no login. Use them alongside the official UPSC question papers, and record your net score and accuracy after each test."
+    ]
+   ]
+  }
+ }
 }

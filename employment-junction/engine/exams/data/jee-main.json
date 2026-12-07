@@ -815,5 +815,380 @@
   "https://josaa.nic.in/"
  ],
  "last_checked": "2026-11-29",
- "linked_notes": []
+ "linked_notes": [],
+ "deep": {
+  "syllabus": {
+   "intro": [
+    "JEE Main Paper 1 gives the same weight to Mathematics, Physics and Chemistry: 25 questions and 100 marks each. Inside each subject, though, a few units carry most of the questions across shifts. Calculus and coordinate geometry dominate Mathematics, electricity and modern physics are a large share of Physics, and Chemistry is split fairly evenly between physical, organic and inorganic, with inorganic set very close to NCERT lines.",
+    "The NTA syllabus was trimmed from the 2024 cycle, and the units on this page follow that revised list. Topics such as mathematical reasoning and mathematical induction in Mathematics, and surface chemistry, s-block elements, hydrogen, polymers, environmental chemistry and chemistry in everyday life in Chemistry, are no longer part of the Paper 1 syllabus. From 2025 the five Section B numerical questions per subject are also compulsory, with no internal choice."
+   ],
+   "sections": [
+    {
+     "h": "High-priority units",
+     "points": [
+      "Mathematics: limits, continuity and differentiability, applications of derivatives, definite integrals and area, differential equations, conics, vectors and 3D geometry, and matrices and determinants.",
+      "Physics: electrostatics, current electricity, magnetic effects and EMI, ray and wave optics, modern physics (photoelectric effect, Bohr model, nuclei) and rotational motion.",
+      "Chemistry: coordination compounds, p-block and d-block from NCERT, chemical bonding, thermodynamics and equilibrium, electrochemistry, and aldehydes, ketones and amines with named reactions.",
+      "These units together usually give more than half the questions in a shift, and they also overlap heavily with JEE Advanced."
+     ]
+    },
+    {
+     "h": "Medium and low priority",
+     "points": [
+      "Medium: sequences and series, binomial theorem, probability, complex numbers, kinematics, laws of motion, work–energy, gravitation, SHM and waves, mole concept, atomic structure, solutions and kinetics.",
+      "Medium: Physics experimental skills and semiconductor devices, which are short chapters with direct, formula-based questions.",
+      "Low but not to be skipped: sets and relations, statistics, units and dimensions, EM waves, and biomolecules in Chemistry. Each is small and usually asked in a direct way.",
+      "Paper 2A and 2B candidates share the Mathematics syllabus with Paper 1, so their maths preparation follows the same priorities."
+     ]
+    },
+    {
+     "h": "How Paper 1 overlaps with boards and JEE Advanced",
+     "points": [
+      "Almost every JEE Main unit is in the NCERT Class 11 and 12 books, so board preparation directly supports Main.",
+      "JEE Advanced uses a broader syllabus with more depth. Strong Main preparation in calculus, mechanics and organic mechanisms is the base for Advanced.",
+      "Inorganic Chemistry in Main is close to NCERT text and tables, while Advanced asks more reasoning; NCERT reading is needed for both.",
+      "Physics experimental skills in Main match practicals in the CBSE Class 11 and 12 lab manuals."
+     ]
+    },
+    {
+     "h": "Topics students skip and should not",
+     "points": [
+      "Experimental skills in Physics (vernier, screw gauge, metre bridge): one or two questions per shift, usually easy.",
+      "Principles related to practical chemistry and purification of organic compounds, which are short and often direct.",
+      "Statistics and the probability distribution of a random variable, which are quick marks for students who practise them.",
+      "Semiconductor devices and logic gates, among the most predictable questions in Physics."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "Which subject is the most scoring in JEE Main?",
+     "For most students, Chemistry, because NCERT-based inorganic and organic questions can be answered quickly. Mathematics usually takes the most time. All three subjects have 100 marks each, so the best plan is balanced scores rather than one strong subject."
+    ],
+    [
+     "Was the JEE Main syllabus reduced?",
+     "Yes. From the 2024 cycle NTA released a revised, shorter syllabus, and later bulletins follow it. Some topics were removed, such as mathematical reasoning and mathematical induction and several Chemistry units, so always use the syllabus in the latest JEE Main bulletin."
+    ],
+    [
+     "Is the JEE Main syllabus the same as boards?",
+     "Largely yes. The units are based on NCERT Class 11 and 12 content, but JEE questions need faster problem solving and combine concepts. A few board topics are not in JEE Main, and the reverse is also true in places."
+    ],
+    [
+     "Is there a choice in Section B of JEE Main now?",
+     "No. Since 2025, each subject has 20 MCQs in Section A and 5 compulsory numerical-value questions in Section B. All 75 questions must be treated as compulsory, and wrong answers in both sections lose 1 mark."
+    ]
+   ]
+  },
+  "exam-pattern": {
+   "intro": [
+    "Paper 1 is a 3-hour computer-based test with 75 questions and 300 marks: in each subject, Section A has 20 MCQs and Section B has 5 numerical-value questions. Each correct answer gets +4 and each wrong answer −1 in both sections. Section B answers are typed on an on-screen numeric keypad and must be rounded off to the nearest integer, as the JEE (Main) 2027 bulletin explains.",
+    "Since Paper 1 of JEE Main is held over many shifts in two sessions, NTA converts raw marks into percentile-based NTA scores for each shift. If you write both sessions, your better Total NTA score counts. The score is used for the merit list, for JoSAA and CSAB counselling and for selecting the top 2,50,000 candidates who can register for JEE Advanced conducted by the IITs."
+   ],
+   "sections": [
+    {
+     "h": "How marks become your rank",
+     "points": [
+      "Raw marks are converted to a percentile within your shift, calculated to 7 decimal places. A 99 percentile means you scored at or above 99 percent of your shift.",
+      "Session 1 and Session 2 scores are merged; only the better Total NTA score is kept, not the best subject scores from different sessions.",
+      "Ties in Total NTA score are broken by the NTA score in Mathematics, then Physics, then Chemistry, then by a lower ratio of wrong to correct answers overall and subject-wise. If still tied, candidates share the rank.",
+      "There is no sectional cut-off for the NTA merit list, but very low scores in one subject hurt because the tie-break and total both reward balance."
+     ]
+    },
+    {
+     "h": "Time management for 180 minutes",
+     "points": [
+      "A common plan: Chemistry first (about 45 minutes), then Physics (about 60 minutes), then Mathematics (about 65 minutes), keeping 10 minutes to review.",
+      "Use rounds within each subject: solve all one-step questions first, mark longer ones for review, and return only if time remains.",
+      "Do not get stuck on one Section B question; without options to check against, a calculation error costs both time and a mark.",
+      "Look at the question palette at the 90-minute mark. If you have attempted fewer than 35 questions, speed up on the easiest pending ones."
+     ]
+    },
+    {
+     "h": "Negative marking maths",
+     "points": [
+      "With +4 and −1, a guess between two options gives an expected gain of 1.5 marks; between four options it is only 0.25 marks.",
+      "Section B also has −1 now, so do not enter a random integer. Enter an answer only when your working is complete.",
+      "Ten wrong answers cost 10 marks, which at a mid-range score can mean a big percentile drop in a crowded shift.",
+      "Accuracy of 85–90 percent on attempted questions is a sensible target in mocks."
+     ]
+    },
+    {
+     "h": "Common CBT mistakes",
+     "points": [
+      "Typing a decimal in Section B when the bulletin asks you to round off to the nearest integer.",
+      "Clicking Mark for Review without saving an answer; check how marked-and-answered questions are treated in the instructions on the screen.",
+      "Not using the rough sheets given at the centre properly; number your work so you can recheck quickly.",
+      "Choosing an exam medium you are not comfortable reading at speed; questions in English can be checked against the regional version if you opted for one."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "How is the JEE Main percentile calculated?",
+     "For each shift, NTA computes the percentage of candidates who scored equal to or less than you, to 7 decimal places. This is done for each subject and the total. The detailed method is in the normalisation appendix of the JEE Main bulletin."
+    ],
+    [
+     "If I write both sessions, which score counts?",
+     "The better of your two Total NTA scores. NTA does not combine your best Physics from one session with your best Mathematics from another; it uses the complete score of the better session."
+    ],
+    [
+     "How are ties broken in JEE Main?",
+     "By NTA score in Mathematics, then Physics, then Chemistry. If still equal, the candidate with the lower ratio of incorrect to correct answers, overall and then subject-wise, ranks higher. After that, tied candidates get the same rank."
+    ],
+    [
+     "Is there negative marking for numerical questions in JEE Main?",
+     "Yes. Section B numerical-value questions carry +4 for a correct answer and −1 for a wrong one, the same as Section A MCQs. Answers must be entered as integers rounded off as per the instructions."
+    ]
+   ]
+  },
+  "eligibility": {
+   "intro": [
+    "JEE Main has no age limit, but it has a strict year-of-passing rule. For JEE Main 2027, you must have passed Class 12 or an equivalent examination in 2025 or 2026, or be appearing in 2027. Candidates who first passed in 2024 or earlier cannot apply, even if they later appeared for improvement. The passing year is the year in which you were first declared pass.",
+    "Separate rules apply at the next step. For NITs, IIITs and CFTIs through JoSAA and CSAB, the last published rule was 75 percent in Class 12 (65 percent for SC and ST) or a place in the top 20 percentile of your board. For JEE Advanced, you must be among the top 2,50,000 Paper 1 candidates and meet the IIT age and attempt rules too."
+   ],
+   "sections": [
+    {
+     "h": "Paper-wise and programme-wise differences",
+     "points": [
+      "Paper 1 (B.E./B.Tech): Class 12 with Physics and Mathematics, plus one of Chemistry, Biotechnology, Biology or a technical vocational subject, as per JoSAA rules for NITs and IIITs. Institutes may set more conditions.",
+      "Paper 2A (B.Arch): admission rules of the Council of Architecture and JoSAA usually require Physics, Chemistry and Mathematics in Class 12.",
+      "Paper 2B (B.Planning): Mathematics in Class 12 is usually required for admission.",
+      "Your state code of eligibility is the state from where you passed or are appearing in Class 12, not your native state. It decides home-state quota seats at NITs."
+     ]
+    },
+    {
+     "h": "Year of passing and attempts, with an example",
+     "points": [
+      "Worked example: a student who passed Class 12 in March 2025 can sit JEE Main 2026 and 2027 but not 2028.",
+      "A student appearing in Class 12 in 2027 can take both sessions of 2027, 2028 and 2029, so up to six sittings in total.",
+      "A student who failed Class 12 in 2025 and passed in 2026 counts 2026 as the passing year.",
+      "There is no age limit for JEE Main itself. JEE Advanced has its own age rule (for 2027, born on or after 1 October 2002, with five years' relaxation for SC, ST and PwD)."
+     ]
+    },
+    {
+     "h": "Documents checked",
+     "points": [
+      "During registration, identity verification through the national single sign-on with Aadhaar, PAN, Driving Licence or APAAR, as described in the 2027 bulletin.",
+      "At JoSAA or CSAB: JEE Main score card, Class 10 certificate for date of birth, and Class 12 mark sheet for the 75 percent or top 20 percentile rule.",
+      "Category certificates in the central format: OBC-NCL and GEN-EWS certificates issued on or after the date given in JoSAA rules, and SC, ST and PwD certificates.",
+      "Photo ID matching the name and photograph uploaded in the application."
+     ]
+    },
+    {
+     "h": "Common reasons for trouble",
+     "points": [
+      "Wrong year of passing or wrong state code of eligibility, which can affect home-state seats later.",
+      "OBC candidates choosing OBC-NCL when their caste is only in a state list, not the central list.",
+      "Mismatch between the name or date of birth in the form and the Class 10 certificate.",
+      "Low Class 12 marks: a good JEE Main rank cannot overcome failing the 75 percent or top 20 percentile rule at NITs and IIITs."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "Is there an age limit for JEE Main 2027?",
+     "No. There is no age limit to appear. The condition is the year of passing Class 12: you must have passed in 2025 or 2026, or be appearing in 2027. Institutes may have their own age rules for admission."
+    ],
+    [
+     "How many attempts are allowed in JEE Main?",
+     "No separate cap is stated, but the year-of-passing rule limits you to three consecutive years, with two sessions in each. So most candidates can sit JEE Main up to six times."
+    ],
+    [
+     "Is 75 percent in Class 12 compulsory for NITs?",
+     "The last published rule needs 75 percent in Class 12 (65 percent for SC and ST) or a top 20 percentile position in your board. The 2027 bulletin refers to JoSAA and CSAB for admission rules, so check their latest business rules."
+    ],
+    [
+     "What is the state code of eligibility in JEE Main?",
+     "It is the state from where you passed or are appearing in Class 12, not your native state or address. It decides your home-state quota at NITs. For students who studied abroad, the bulletin explains which state code applies."
+    ]
+   ]
+  },
+  "preparation-strategy": {
+   "intro": [
+    "JEE Main rewards students who are fast and accurate across all three subjects at once. Since the paper has 75 compulsory questions with negative marking in both sections, and the percentile is calculated within a crowded shift, the plan below for JEE Main aspirants focuses on NCERT-based concept building first, then problem speed, and finally full papers in the real 3-hour computer format.",
+    "Two sessions give you a natural checkpoint. Treat Session 1 in January as a real attempt, then use the gap before Session 2 in April to repair the weak chapters it exposed. NTA publishes the question paper and answer key of each shift, so by now there are dozens of recent shift papers, more than enough for chapter-wise practice and full mocks."
+   ],
+   "sections": [
+    {
+     "h": "Sample daily timetable",
+     "points": [
+      "Full-time or dropper (8–9 hours): 3 hours on a new topic, 3 hours of problems from the same topic, 1.5 hours revising an old chapter, 1 hour of NCERT inorganic chemistry reading.",
+      "Class 12 student with school (4–5 hours): 1.5 hours on the day's topic, 2 hours of mixed problems, 1 hour of board work or NCERT reading.",
+      "Weekly: one full 3-hour paper on a computer on Sunday at 9:00 AM or 3:00 PM, the usual JEE Main shift timings.",
+      "Keep one formula sheet for Mathematics and Physics and one NCERT-lines notebook for inorganic chemistry; revise both every week."
+     ]
+    },
+    {
+     "h": "First attempt vs repeat attempt",
+     "points": [
+      "First attempt (Class 12): do not skip boards. The 75 percent or top 20 percentile rule can block an NIT seat even with a good rank.",
+      "First attempt: if you plan to write JEE Advanced, keep the depth from Class 11 in mechanics and calculus, since they serve both exams.",
+      "Repeat attempt: use your Session 1 and Session 2 subject-wise percentiles to find the weakest subject, and give it 40 percent of study time.",
+      "Repeat attempt: check that your year of passing still allows the attempt you plan."
+     ]
+    },
+    {
+     "h": "Last 30 days before a session",
+     "points": [
+      "Days 30–16: one full shift paper every two days, alternating with chapter revision for the topics where you lost most marks.",
+      "Days 15–6: a full paper every day at your expected shift time, followed by a 2-hour review.",
+      "Days 5–1: formula sheets, NCERT inorganic tables and organic reaction maps only. No new chapters.",
+      "Before Session 2, spend the first week after Session 1 on the chapters that cost you marks, using that session's papers."
+     ]
+    },
+    {
+     "h": "How to use previous JEE Main papers",
+     "points": [
+      "Solve recent shift papers first; each session has many shifts, so recent years alone give a large question bank.",
+      "Use older shift papers chapter-wise during the concept phase, and recent full papers as timed mocks.",
+      "Check every answer against the final NTA key, not the provisional key, since some answers change after challenges.",
+      "Note repeated ideas in Chemistry (coordination isomerism counts, p-block structures, named reactions); they recur across shifts."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "How should I divide time between the three JEE Main subjects?",
+     "Give the most time to your weakest subject, but never drop any. Many students give about 40 percent to Mathematics, 35 percent to Physics and 25 percent to Chemistry, and use NCERT reading to make Chemistry quick to score."
+    ],
+    [
+     "Should I write both sessions of JEE Main?",
+     "Yes. Writing both gives two chances, and only the better Total NTA score is used. Session 1 also gives real exam experience and a subject-wise percentile that shows where to improve before April."
+    ],
+    [
+     "How many previous JEE Main papers should I solve?",
+     "Solve at least 30–40 recent shift papers as full timed tests and use older shifts chapter-wise during concept building. Recent papers best reflect the revised syllabus and the compulsory Section B format, so give them priority in the final months."
+    ],
+    [
+     "Can I prepare for JEE Main and boards together?",
+     "Yes. The syllabus overlaps heavily, especially in Chemistry. Keep about one hour a day for board-style writing in Class 12, and two to three weeks before boards focus mainly on board practice."
+    ]
+   ]
+  },
+  "books": {
+   "intro": [
+    "For JEE Main, NCERT Class 11 and 12 textbooks are the first books in all three subjects, and in inorganic chemistry they are nearly the whole syllabus. The listed reference books add problem practice: R.D. Sharma and S.L. Loney for Mathematics, H.C. Verma and D.C. Pandey for Physics, and O.P. Tandon, J.D. Lee and Morrison & Boyd for Chemistry. Use them selectively.",
+    "Free official material is unusually strong for JEE Main. NTA publishes the question paper of every shift with its answer key, the bulletin has the official syllabus, and NCERT textbooks and exemplar problems are free on the NCERT website. A student who truly masters NCERT, one problem book per subject and recent shift papers has covered everything this exam really needs."
+   ],
+   "sections": [
+    {
+     "h": "How to use each listed book",
+     "points": [
+      "NCERT and NCERT Exemplar: read theory and solve all exercises first. Exemplar MCQs are close to JEE Main level in Physics and Chemistry.",
+      "R.D. Sharma Objective Mathematics: use for chapter-wise MCQ practice after NCERT; do not try to finish every exercise.",
+      "S.L. Loney Coordinate Geometry and Trigonometry: use the straight lines, circles and conics chapters and trigonometric identities; skip very old-style long problems.",
+      "H.C. Verma: read the theory and solve the objective and exercise questions; D.C. Pandey for chapter-wise JEE Main level MCQs.",
+      "O.P. Tandon for physical chemistry numericals, J.D. Lee only for p-block and d-block understanding, and Morrison & Boyd only for mechanisms you find unclear."
+     ]
+    },
+    {
+     "h": "Reading order",
+     "points": [
+      "NCERT theory and exercises for a chapter.",
+      "One reference problem book per subject for that chapter.",
+      "Previous JEE Main questions of that chapter.",
+      "After the whole syllabus is covered, recent full shift papers in timed mode."
+     ]
+    },
+    {
+     "h": "What is enough",
+     "points": [
+      "One problem book per subject plus NCERT and exemplar is enough for JEE Main.",
+      "J.D. Lee and Morrison & Boyd are heavy university-style books; for JEE Main, use them only as reference, not cover to cover.",
+      "In inorganic chemistry, the NCERT text and tables give more marks than any extra book.",
+      "Stop adding new books after Class 12 half-yearly exams; spend the remaining time on papers and revision."
+     ]
+    },
+    {
+     "h": "Free official resources",
+     "points": [
+      "jeemain.nta.nic.in: the information bulletin with the official syllabus, public notices, and the question papers and keys for each shift.",
+      "NCERT textbooks and exemplar problems for Classes 11 and 12, free on the NCERT website.",
+      "The normalisation appendix in the bulletin, which explains how your percentile is calculated.",
+      "josaa.nic.in: previous years' opening and closing ranks, useful for setting a target rank."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "Is NCERT enough for JEE Main?",
+     "NCERT is enough for most inorganic chemistry and much of organic chemistry, and it is the base for all subjects. For Mathematics and Physics, you need one problem book per subject and previous shift papers to reach the speed JEE Main demands."
+    ],
+    [
+     "Is H.C. Verma enough for JEE Main Physics?",
+     "H.C. Verma with NCERT gives strong concepts. Add one MCQ book such as D.C. Pandey and recent JEE Main shift papers for exam-level practice. Irodov is not needed for JEE Main."
+    ],
+    [
+     "Which book is best for JEE Main Chemistry?",
+     "Start with NCERT, which is the most important book for inorganic and many organic questions. Use O.P. Tandon or a similar book for physical chemistry numericals, and J.D. Lee only to understand difficult inorganic topics."
+    ],
+    [
+     "Where can I get JEE Main previous papers for free?",
+     "NTA publishes question papers and final answer keys after each session on jeemain.nta.nic.in. Use older shifts for chapter-wise practice during the year and recent shifts as full timed tests on a computer in the last months."
+    ]
+   ]
+  },
+  "mock-tests": {
+   "intro": [
+    "JEE Main is a percentile game inside a shift, so mocks are about consistency: scoring well in all three subjects in one 3-hour sitting on a computer screen. A good mock routine also trains you to handle Section B numericals, which now carry −1 for a wrong answer, so they need the same care as MCQs instead of being treated as free guesses.",
+    "This page links our free JEE Main full mock and topic tests across Mathematics (from sets and functions to probability), Physics (from units and measurement to semiconductors) and Chemistry (from mole concept to biomolecules). Use the topic tests while finishing each chapter, and use the full mock along with recent NTA shift papers for timed practice in the final months."
+   ],
+   "sections": [
+    {
+     "h": "When to start and how many",
+     "points": [
+      "Start topic tests as soon as each chapter is complete, from Class 11.",
+      "Start full 3-hour mocks about four months before Session 1, once at least 70 percent of the syllabus is done.",
+      "Take 30–40 full mocks before Session 1, including recent shift papers, and 15–20 more before Session 2.",
+      "In the last month take a full mock every day or every second day."
+     ]
+    },
+    {
+     "h": "How to analyse a JEE Main mock",
+     "points": [
+      "Write subject-wise marks, attempts and wrong answers, and separate Section A and Section B.",
+      "Mark each wrong answer as concept gap, calculation error, misread question or guess. Calculation errors are the easiest marks to recover.",
+      "Note time spent per subject. If Mathematics regularly takes over 75 minutes, reorder subjects or skip long questions earlier.",
+      "Re-solve every wrong question without looking at the solution two days later."
+     ]
+    },
+    {
+     "h": "Attempt strategy for this pattern",
+     "points": [
+      "Attempt Section B only when you have a full solution; it carries −1 now.",
+      "In Section A, guess only after removing two options.",
+      "Aim to attempt 60–65 questions with 90 percent accuracy rather than all 75 with many errors.",
+      "Do not leave a subject for the end; a blank subject hurts the total and the tie-break, which starts with Mathematics."
+     ]
+    },
+    {
+     "h": "Using our free tests",
+     "points": [
+      "Take the free JEE Main full mock at your expected shift time on a computer, without breaks.",
+      "Use subject topic tests such as Electrostatics, Coordination Compounds or Integration & Differential Equations after finishing each chapter.",
+      "Repeat topic tests for weak chapters after a week to check improvement.",
+      "All our tests are free with no login, so you can retake them in the final weeks."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "How many mock tests are needed for JEE Main?",
+     "Most students do well with 30–40 full mocks before Session 1 and another 15–20 before Session 2, with careful analysis after each. Include recent NTA shift papers as part of this count."
+    ],
+    [
+     "Should I attempt all 75 questions in JEE Main?",
+     "Not if it means guessing. Every wrong answer in both sections costs 1 mark. Attempting 60–65 questions with high accuracy usually gives a better score and percentile than attempting all 75 carelessly."
+    ],
+    [
+     "What is a good mock score for JEE Main?",
+     "It depends on your target. Track your mock percentile trend rather than one score, and compare with NTA's past score-to-percentile data. Steady improvement in accuracy and subject balance matters more than one high mock."
+    ],
+    [
+     "Are the JEE Main mocks here free?",
+     "Yes. The full JEE Main mock and all subject topic tests listed on this page are free with no login. Use them alongside NTA's previous shift papers for complete practice."
+    ]
+   ]
+  }
+ }
 }

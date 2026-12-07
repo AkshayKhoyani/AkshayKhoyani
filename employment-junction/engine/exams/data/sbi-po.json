@@ -565,5 +565,336 @@
    "ssc-cgl",
    "english-grammar"
   ]
- ]
+ ],
+ "deep": {
+  "syllabus": {
+   "intro": [
+    "The SBI PO syllabus is spread over three phases, and each phase weights subjects differently. Phase I Prelims gives English the most questions (40 of 100), with Quantitative Aptitude and Reasoning at 30 each. Phase II Mains gives 60 marks each to Reasoning & Computer Aptitude, Data Analysis & Interpretation and General/Economy/Banking Awareness, but only 20 to English, plus a 30-mark typed Descriptive Test. Phase III tests communication through a Group Exercise and an Interview.",
+    "So English is the gatekeeper in Prelims but a minor scorer in Mains, while DI and awareness are the opposite. In Mains DAI, 30 questions carry 60 marks, so each question is worth 2 marks – the heaviest per question in any common bank exam. The descriptive test is about workplace writing – an e-mail, a situation analysis, and a report or précis – not a long essay, which makes it different from IBPS PO."
+   ],
+   "sections": [
+    {
+     "h": "Topic priority for SBI PO",
+     "points": [
+      "High: Data Interpretation in all forms – caselet, missing-data, radar and mixed graphs – and data sufficiency, for Prelims Quant and the 60-mark Mains DAI test.",
+      "High: reading comprehension, cloze test and para jumbles, because English has 40 of the 100 Prelims questions.",
+      "High: puzzles and logical reasoning (assumptions, arguments, courses of action) for Mains Reasoning & Computer Aptitude.",
+      "High: banking, economy and current affairs – 60 questions in 45 minutes in Mains.",
+      "Medium: computer aptitude, arithmetic word problems, quantity comparison and coded inequality.",
+      "Low: small reasoning topics and static GK lists, which appear only a few times."
+     ]
+    },
+    {
+     "h": "How the three phases overlap",
+     "points": [
+      "Prelims Quant and Reasoning are the base for Mains DAI and Reasoning, which are set at a clearly higher level.",
+      "Banking and economy reading serves three purposes: the awareness test, the situation analysis in the descriptive test, and the interview.",
+      "English reading for Prelims RC also builds the writing skill needed for the e-mail and report in Mains.",
+      "Group Exercise and Interview topics usually come from banking, economy and current social issues – the same material as Mains awareness."
+     ]
+    },
+    {
+     "h": "Topics candidates skip but should not",
+     "points": [
+      "Computer aptitude: it sits inside the 60-mark Mains reasoning test and needs only a few weeks.",
+      "Situation analysis practice: it tests judgement as a bank officer and cannot be crammed in a week.",
+      "Data sufficiency in DAI: a common question type worth 2 marks each in Mains.",
+      "Typing practice: the descriptive test is typed on computer right after the objective test."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "Is SBI PO syllabus different from IBPS PO?",
+     "The topics overlap heavily, but the weight differs. SBI PO Prelims has 40 English questions, Mains includes computer aptitude, DAI has only 30 questions for 60 marks, and the descriptive test asks for an e-mail, situation analysis and report or précis instead of an essay and comprehension."
+    ],
+    [
+     "What is asked in the SBI PO situation analysis?",
+     "You are given a workplace or customer situation and must explain what you would do and why, in clear points. It checks practical judgement and communication. Choose one of two given situations and answer within the time and word limits."
+    ],
+    [
+     "Is computer aptitude asked in SBI PO Prelims?",
+     "No. Computer aptitude is part of the Mains Reasoning & Computer Aptitude test only (40 questions, 60 marks, 50 minutes). Prelims has just English Language, Quantitative Aptitude and Reasoning Ability, so start computer basics a few weeks before Prelims to save time later."
+    ],
+    [
+     "What topics come in the SBI PO Group Exercise?",
+     "SBI does not publish a topic list. Group Exercise topics are usually from banking, economy, technology and social issues. Prepare by reading current banking news and practising short group discussions with friends."
+    ]
+   ]
+  },
+  "exam-pattern": {
+   "intro": [
+    "SBI PO has three phases. Phase I Prelims is 100 questions in 1 hour: English 40, Quantitative Aptitude 30 and Reasoning 30, each in a 20-minute window. There is no sectional cut-off; about 10 times the vacancies in each category are called for Mains on aggregate marks. Phase II Mains has an objective test of 200 marks in 3 hours and a 30-mark Descriptive Test in 30 minutes, with minimum marks needed in every section and in total.",
+    "Phase III has a mandatory Psychometric Test, then a Group Exercise (20 marks) and an Interview (30 marks), with minimum qualifying marks set by the bank. About 3 times the vacancies are called for Phase III. Final merit uses only Phase II and Phase III: Mains (230 marks) is converted to 75 and Phase III (50 marks) to 25, giving a final score out of 100, category-wise. Prelims marks are not counted."
+   ],
+   "sections": [
+    {
+     "h": "Mains sections and marks per question",
+     "points": [
+      "Reasoning & Computer Aptitude: 40 questions, 60 marks, 50 minutes – 1.5 marks each, penalty 0.375.",
+      "Data Analysis & Interpretation: 30 questions, 60 marks, 45 minutes – 2 marks each, penalty 0.5.",
+      "General/Economy/Banking Awareness: 60 questions, 60 marks, 45 minutes – 1 mark each, penalty 0.25.",
+      "English Language: 40 questions, 20 marks, 40 minutes – 0.5 mark each, penalty 0.125.",
+      "Descriptive Test: e-mail, situation analysis, and report or précis, each with a choice of two, 30 marks in 30 minutes, typed."
+     ]
+    },
+    {
+     "h": "Time management",
+     "points": [
+      "Prelims English: grammar and fillers in about 8 minutes, then RC; 40 questions in 20 minutes means 30 seconds each.",
+      "Prelims Quant: series and quadratic questions first, then DI.",
+      "Mains DAI: read all sets first; start with the one with the simplest numbers, since each question is 2 marks.",
+      "Mains Awareness: about 45 seconds per question; do one quick pass, then review.",
+      "Descriptive: about 10 minutes per question; plan for 2 minutes before typing."
+     ]
+    },
+    {
+     "h": "Common mistakes in this format",
+     "points": [
+      "Treating English as minor: it is 40 percent of Prelims questions.",
+      "Guessing in DAI: a wrong answer costs half a mark.",
+      "Ignoring the descriptive test: it needs minimum marks like every other section.",
+      "Skipping the psychometric test or rushing it: it is mandatory, and the profile goes to the interview panel.",
+      "Underestimating Phase III: it decides 25 percent of the final merit."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "Is there a sectional cut-off in SBI PO?",
+     "Not in Prelims, where candidates are ranked on aggregate marks. In Mains, there is a minimum in every section and in total, including the descriptive test. Phase III also has minimum qualifying marks set by the bank."
+    ],
+    [
+     "How is the SBI PO final merit calculated?",
+     "Mains out of 230 is converted to 75, and Phase III out of 50 (Group Exercise 20 plus Interview 30) is converted to 25. The total out of 100 decides the category-wise merit list. Candidates must pass Phase II and Phase III separately."
+    ],
+    [
+     "Is the SBI PO descriptive test typed or written?",
+     "It is typed on computer, right after the objective Mains test. It has three questions: an e-mail, a situation analysis, and a report or précis, each with a choice of two, for 30 marks in 30 minutes."
+    ],
+    [
+     "Is the psychometric test qualifying in SBI PO?",
+     "It is mandatory but used for personality profiling; the results are placed before the interview panel. There are no right or wrong answers, but you must take it to be considered further."
+    ]
+   ]
+  },
+  "eligibility": {
+   "intro": [
+    "SBI PO has one post – Probationary Officer in Junior Management Grade Scale-I – and no branch or State-wise differences. You need graduation in any discipline. Final-year students may apply provisionally, but must show proof of passing on or before 30.09.2026 for the 2026–27 cycle; integrated dual degree holders have the same deadline. SBI also checks credit history, and a loan or credit card default not regularised before the offer letter makes you ineligible.",
+    "Age is counted as on 01.04.2026: 21 to 30 years, meaning born not earlier than 02.04.1996 and not later than 01.04.2005, both dates included. Example: a candidate born on 01.04.2005 is just eligible, but one born on 02.04.2005 is under-age. An OBC (NCL) candidate born on 15.08.1994 is eligible, because 3 years of relaxation moves the earliest birth date back to 02.04.1993."
+   ],
+   "sections": [
+    {
+     "h": "Attempt limits – unique to SBI PO",
+     "points": [
+      "General/EWS: 6 attempts.",
+      "General (PwBD), EWS (PwBD), OBC and OBC (PwBD): 9 attempts.",
+      "SC/ST and SC/ST (PwBD): no limit.",
+      "An attempt is counted only when you appear in Mains; appearing only in Prelims does not count."
+     ]
+    },
+    {
+     "h": "Category relaxations",
+     "points": [
+      "OBC (NCL) 3 years, SC/ST 5 years.",
+      "PwBD 10 years (Gen/EWS), 13 years (OBC), 15 years (SC/ST).",
+      "Ex-servicemen, ECOs and SSCOs with at least 5 years of service: 5 years.",
+      "OBC creamy layer candidates must apply as General."
+     ]
+    },
+    {
+     "h": "Documents and common reasons for rejection",
+     "points": [
+      "Graduation proof with the date of passing on or before the date in the advertisement.",
+      "Caste, EWS or PwBD certificate in the Government of India format.",
+      "Credit history: unpaid loans or credit card dues must be cleared before the offer of appointment.",
+      "Signature in capital letters, or a signature not matching the uploaded one, is not accepted at the exam.",
+      "Applying after using up the allowed number of Mains attempts for your category."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "How many attempts are allowed in SBI PO?",
+     "Six for General/EWS, nine for OBC and for General/EWS PwBD candidates, and no limit for SC/ST. Only appearing in the Main exam counts as an attempt; appearing only in Prelims does not."
+    ],
+    [
+     "Does a poor CIBIL score make me ineligible for SBI PO?",
+     "The advertisement says candidates with a record of default in repaying loans or credit card dues, not regularised before the offer of appointment, are not eligible. Check your credit report early and clear any overdue amounts."
+    ],
+    [
+     "Can final-year students apply for SBI PO?",
+     "Yes, provisionally. They must produce proof of passing graduation on or before the date in the advertisement, which was 30.09.2026 for the 2026–27 cycle. If the result is not declared by then, the candidature is cancelled even if the candidate has cleared the exam."
+    ],
+    [
+     "What is the SBI PO age limit?",
+     "21 to 30 years as on 01.04.2026 for the 2026–27 cycle, meaning born between 02.04.1996 and 01.04.2005, both included. Note the minimum is 21, one year more than IBPS PO. Reserved categories, PwBD and ex-servicemen get the relaxations listed in the advertisement."
+    ]
+   ]
+  },
+  "preparation-strategy": {
+   "intro": [
+    "SBI PO preparation needs three tracks running together: aptitude speed (Prelims), depth and writing (Mains), and communication (Phase III). The usual gap between Prelims (around August) and Mains (around September) is very short, so you cannot start Mains preparation after the Prelims result. Spend about 60 percent of your time on Prelims-level subjects, 30 percent on Mains-only areas such as awareness, computer aptitude and descriptive writing, and 10 percent on reading for Phase III.",
+    "Use memory-based papers of the last three SBI PO cycles to understand the level, especially for English, DI and puzzles. Solve one early to see the gap, then re-solve all in the last month with the real 20-minute timers. For Mains, note how many awareness questions came from banking and economy versus general current affairs, and practise the e-mail and situation analysis formats asked in recent papers."
+   ],
+   "sections": [
+    {
+     "h": "Sample daily timetable",
+     "points": [
+      "Full-time (8–9 hours): 2 hours DI and quant, 2 hours reasoning, 1.5 hours English, 1.5 hours banking and economy, 30 minutes computer aptitude, 1 hour mock or sectional test.",
+      "Working aspirant (3–4 hours): 1 hour DI or puzzles in the morning, 30 minutes of banking news during the commute, 2 hours of sectional tests and English in the evening.",
+      "Twice a week: type one e-mail and one situation analysis within 20 minutes.",
+      "Weekends: one full Prelims mock and one Mains section test."
+     ]
+    },
+    {
+     "h": "First attempt vs repeat attempt",
+     "points": [
+      "First attempt: two months of basics before full mocks; start reading banking news from day one.",
+      "Repeat attempt: check which phase you failed. If Prelims, push English and accuracy. If Mains, focus on DAI and awareness. If Phase III, practise group discussion and interview skills.",
+      "Remember the attempt limit: only Mains appearances count, so prepare fully before appearing in Mains.",
+      "Both: IBPS PO preparation overlaps, but take SBI-specific mocks in the last month."
+     ]
+    },
+    {
+     "h": "Last 30 days plan",
+     "points": [
+      "Days 1–15: daily Prelims mocks with analysis, extra English practice.",
+      "Days 16–30: alternate Prelims and Mains mocks, plus descriptive writing twice a week.",
+      "Revise six to eight months of banking and economy notes twice.",
+      "Revise computer basics in short daily sessions."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "How many months are needed for SBI PO?",
+     "Most aspirants need 6–8 months. The first two months go to basics; after that, mocks, banking awareness, computer aptitude and descriptive writing run together. Working aspirants usually need 9–10 months, and should not appear in Mains unprepared because each Mains appearance uses an attempt."
+    ],
+    [
+     "When should I prepare for the Group Exercise and Interview?",
+     "Start light reading early and focus fully after Mains. Practise group discussions with friends on banking and social topics, prepare your introduction, and know about SBI, its history and its recent initiatives."
+    ],
+    [
+     "How do I prepare for the SBI PO descriptive test?",
+     "Practise typing formal e-mails, situation analyses and reports or précis within time. Use simple language, clear structure and correct formats. Read banking news for content and get your answers checked if possible."
+    ],
+    [
+     "Should I prepare for SBI PO and IBPS PO together?",
+     "Yes, most topics overlap. But SBI PO has more English in Prelims, computer aptitude in Mains, a different descriptive test, and a Group Exercise. Take exam-specific mocks for each in the final month."
+    ]
+   ]
+  },
+  "books": {
+   "intro": [
+    "SBI PO needs a small set of good books plus a lot of timed practice. R.S. Aggarwal and Rajesh Verma cover arithmetic methods, M.K. Pandey covers puzzles and logical reasoning, and S.P. Bakshi and Wren & Martin cover grammar. Norman Lewis helps with vocabulary for the 40-question Prelims English section. For Mains DI, banking awareness and the descriptive test, practice sets and official sources matter more than any printed book.",
+    "A sensible order is: calculation speed (M. Tyra), arithmetic chapters, puzzles and logical reasoning, grammar and vocabulary, and then the Mains-only areas – computer aptitude, banking awareness and descriptive writing. The Union Budget and Economic Survey summaries and RBI press releases are the best free sources for awareness, and they also give you facts and examples for the situation analysis, the report or précis, and the interview."
+   ],
+   "sections": [
+    {
+     "h": "How to use the listed books for SBI PO",
+     "points": [
+      "R.S. Aggarwal, Quantitative Aptitude: arithmetic, probability and permutation-combination; skip trigonometry, heights and distances and logarithms, which SBI PO does not ask.",
+      "Rajesh Verma, Fast Track Objective Arithmetic: word problems and quick methods; solve each exercise with a timer to build Prelims speed.",
+      "M. Tyra: only the calculation and approximation chapters; they shorten every DI question.",
+      "M.K. Pandey: puzzles, seating, input-output, data sufficiency and the statement-argument-assumption chapters for Mains.",
+      "S.P. Bakshi and Wren & Martin: rules behind error detection, phrase replacement and fillers; skip essay and letter chapters, as SBI asks for an e-mail and report format instead.",
+      "Norman Lewis: vocabulary for RC and cloze, about 20–30 minutes a day."
+     ]
+    },
+    {
+     "h": "Free official resources",
+     "points": [
+      "The SBI careers page: the advertisement, the 'acquaint yourself' information handouts for each phase and notices such as the psychometric test notice.",
+      "rbi.org.in: monetary policy statements and press releases for the 60-question awareness test.",
+      "indiabudget.gov.in: Budget speech and Economic Survey summaries for economy questions and descriptive content.",
+      "pib.gov.in: schemes, appointments and summits, read as weekly summaries.",
+      "SBI's own annual report highlights and press releases, useful for the interview question 'why SBI'."
+     ]
+    },
+    {
+     "h": "What is enough",
+     "points": [
+      "One book per subject plus your own notes; a second book in the same subject rarely adds marks.",
+      "For DI, daily timed sets from mocks matter more than another book, because Mains DAI questions are worth 2 marks each.",
+      "For awareness, six to eight months of notes revised two or three times.",
+      "For the descriptive test, 15–20 typed e-mails, situation analyses and reports or précis, each checked for format and grammar."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "Which book is best for SBI PO English?",
+     "Use S.P. Bakshi or Wren & Martin for grammar rules and Norman Lewis for vocabulary. Most improvement, however, comes from reading one editorial daily and timed RC practice, since English has 40 of the 100 Prelims questions and only 20 minutes."
+    ],
+    [
+     "Is there a book for the SBI PO descriptive test?",
+     "Any guide that shows formal e-mail, report and précis formats can help, but practice matters more. Type answers to past-style questions in 10 minutes each, then check structure, tone, word limit and grammar. Keep sentences short and use banking facts from your notes."
+    ],
+    [
+     "Do I need a computer aptitude book for SBI PO?",
+     "A basic computer awareness book for bank exams is useful, because computer aptitude is part of the 60-mark Mains Reasoning test. Cover fundamentals, operating systems, MS Office, internet, networking, database basics, cyber security and abbreviations in three to four weeks."
+    ],
+    [
+     "Are NCERT books useful for SBI PO?",
+     "NCERT Class 11–12 Economics can help you understand terms like inflation, fiscal deficit and repo rate, which appear in awareness questions, the descriptive test and the interview. It is optional; history, geography and science NCERTs are not needed."
+    ]
+   ]
+  },
+  "mock-tests": {
+   "intro": [
+    "Start SBI PO full mocks after about two months of basics, once all puzzle types, simple DI and core grammar are covered. Because English has 40 of the 100 Prelims questions and there is no sectional cut-off, Prelims mocks teach you how to build the highest total from three 20-minute windows. For Mains, practise the full 3 hour 30 minute sitting, including the typed descriptive test, as stamina and typing speed both matter.",
+    "This page does not list a full-length SBI PO mock yet. It does list free topic-wise tests in DI, number series, simplification, arithmetic chapters, coding, blood relation, direction, ranking, inequality, grammar, vocabulary, banking, economy and current affairs – use them for daily practice of weak areas. The free IBPS PO Prelims mocks on our IBPS PO page are good extra practice for Quant and Reasoning, though their section sizes differ."
+   ],
+   "sections": [
+    {
+     "h": "How many mocks and when",
+     "points": [
+      "Months 1–2: topic tests only, two or three a day.",
+      "Months 3–5: two or three full Prelims-pattern mocks a week, with sectional tests on other days.",
+      "Final month before Prelims: a mock daily or on alternate days; many aspirants take 40–50 in total.",
+      "After Prelims: 10–15 full Mains mocks, including the descriptive test typed on a computer."
+     ]
+    },
+    {
+     "h": "How to analyse an SBI PO mock",
+     "points": [
+      "Track marks, attempts and accuracy for each section, even though Prelims shortlisting is on the total.",
+      "In English, mark each error as grammar, vocabulary or RC inference, and practise that type next day.",
+      "In DI, check whether you lost marks to calculation or to wrong reading of the data.",
+      "In Reasoning, note which puzzles you abandoned and how many minutes they cost.",
+      "In Mains mocks, check whether you reached the minimum in every section, since each has a cut-off."
+     ]
+    },
+    {
+     "h": "Attempt strategy for this pattern",
+     "points": [
+      "Prelims English: about 28–32 careful attempts in 20 minutes; it carries the most questions.",
+      "Prelims Quant and Reasoning: about 20–25 attempts each with high accuracy.",
+      "Mains DAI: attempt only sets you can finish; a wrong answer costs 0.5 mark.",
+      "Mains Awareness: answer known questions fast and avoid blind guesses; 60 questions in 45 minutes leaves little time to think.",
+      "Descriptive: never leave a question blank; a short, well-formatted answer earns more than an unfinished long one."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "Are there free SBI PO mock tests on this page?",
+     "This page lists free topic-wise tests in quant, reasoning, English, banking, economy and current affairs. A full-length SBI PO mock is not listed yet, so use the topic tests for daily practice and full SBI PO pattern mocks for timing practice."
+    ],
+    [
+     "When should I start SBI PO mocks?",
+     "After about two months of basics, when you have covered arithmetic, all puzzle types, DI basics and grammar. Before that, topic tests build chapter-wise accuracy, and full mocks taken too early only show a low score without telling you what to fix."
+    ],
+    [
+     "How many SBI PO mocks are enough?",
+     "Serious aspirants usually take 40–50 Prelims mocks and 10–15 Mains mocks. Analysis matters more than the count: after each mock, find the section and topic where you lost marks or time, and fix it before the next one."
+    ],
+    [
+     "Can I use IBPS PO mocks for SBI PO?",
+     "Partly. Quant and Reasoning topics are similar, so IBPS PO mocks give good extra practice. But SBI PO Prelims has 40 English and 30 each of Quant and Reasoning, so take SBI PO pattern mocks in the final weeks."
+    ]
+   ]
+  }
+ }
 }

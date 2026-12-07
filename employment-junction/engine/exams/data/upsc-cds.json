@@ -517,5 +517,341 @@
    "upsc-cse",
    "modern-history"
   ]
- ]
+ ],
+ "deep": {
+  "syllabus": {
+   "intro": [
+    "The CDS syllabus is short, but marks are spread very differently across the three papers. English and General Knowledge each have 120 questions for 100 marks, so one question is worth about 0.83 marks, while Elementary Mathematics has 100 questions of exactly 1 mark each. OTA candidates face only English and GK, so for them English carries half of the written total.",
+    "There is no overlap between written stages because CDS has a single written stage, but the GK and English you prepare are used again at the SSB, in the lecturette, group discussion and interview. The official syllabus in the CDS-I 2027 notification is the same as in recent cycles, and the scheme of papers has not changed. So your best guide to priorities is the official syllabus plus the pattern of recent UPSC papers."
+   ],
+   "sections": [
+    {
+     "h": "Where most questions come from",
+     "points": [
+      "English: error spotting, sentence improvement, ordering of words and sentences, synonyms and antonyms, and comprehension passages usually make up most of the 120 questions.",
+      "GK: everyday science (physics, chemistry and biology) is usually the largest single block, followed by history, geography, polity and economy, with defence and other current events.",
+      "Maths: arithmetic and number theory together form the biggest share, followed by geometry with mensuration, algebra, trigonometry and statistics.",
+      "The exact split changes every paper; count topics in the last eight to ten CDS papers yourself to see the trend."
+     ]
+    },
+    {
+     "h": "Topic priority list",
+     "points": [
+      "High: English grammar rules and vocabulary, arithmetic (percentage, profit and loss, interest, time-speed-distance, time and work), geometry and mensuration, and physics and biology in GK.",
+      "Medium: algebra and trigonometry identities, modern Indian history, Indian geography, polity basics, and defence current affairs such as exercises, inductions and appointments.",
+      "Lower: ancient and medieval history details, world geography beyond maps, and economy beyond basic concepts; these still appear but give fewer marks per hour of study.",
+      "OTA-only candidates should move all Maths time to English, because each English question carries the same weight as a GK question."
+     ]
+    },
+    {
+     "h": "Topics candidates skip but should not",
+     "points": [
+      "Logarithms and the use of log tables, which are named in the official Maths syllabus and often come as easy questions.",
+      "Statistics (histograms, frequency polygons, mean, median and mode), which needs one week of practice for several sure marks.",
+      "Number theory: divisibility tests, Euclidean algorithm, HCF and LCM, which many graduates have not seen since school.",
+      "Heights and distances in trigonometry, and surface area and volume of cones, cylinders and spheres.",
+      "Comprehension in English, which aspirants skip in practice and then lose time on in the real paper."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "Which CDS paper decides selection the most?",
+     "For IMA, INA and AFA all three papers count equally at 100 marks each, but English and Maths usually separate candidates more than GK. For OTA, the written total is only English and GK, so English often decides who crosses the qualifying marks."
+    ],
+    [
+     "Is coordinate geometry part of the CDS Maths syllabus?",
+     "The official CDS syllabus does not list coordinate geometry or probability. It covers arithmetic, number theory, algebra, trigonometry, geometry, mensuration and statistics. Give unlisted topics the lowest priority and focus on what the notification names."
+    ],
+    [
+     "How much current affairs is asked in CDS GK?",
+     "Usually a modest share of the 120 questions, mostly defence news, sports, awards, summits and appointments from the last six to eight months. Static science, history and geography still bring more marks per hour of study."
+    ],
+    [
+     "Did the CDS syllabus change in the latest notification?",
+     "No. The CDS-I 2027 notification kept the same three papers, codes, marks and syllabus as recent cycles. Women were again considered only for the SSC Women (Non-Technical) course at OTA, so check each new notice for any change."
+    ]
+   ]
+  },
+  "exam-pattern": {
+   "intro": [
+    "CDS is an OMR-based, pen-and-paper exam in which all papers are held on the same day, usually English first, then GK, then Maths. The CDS-I 2027 exam is on 11 April 2027. Each paper is 2 hours, and you must mark answers with a black ball pen only, so practice should be on printed OMR sheets, not only on a phone.",
+    "The marks per question are not the same in each paper. In English and GK each question is worth about 0.83 marks and a wrong answer costs about 0.28. In Maths each question is worth 1 mark and a wrong answer costs about 0.33. Blank answers carry no penalty in any paper, so leaving a doubtful question is always allowed."
+   ],
+   "sections": [
+    {
+     "h": "What each paper actually tests",
+     "points": [
+      "English (Code 11): speed of reading and grammar instinct; 120 questions in 120 minutes leave one minute per question including passages.",
+      "General Knowledge (Code 12): breadth over depth; most questions are one-line facts or concepts from science, history, geography and polity.",
+      "Elementary Mathematics (Code 13): Class 10 concepts with time pressure; 100 questions in 120 minutes give about 72 seconds each.",
+      "The English paper is set only in English, while GK and Maths are set in both Hindi and English."
+     ]
+    },
+    {
+     "h": "How marks become the final merit",
+     "points": [
+      "UPSC fixes minimum qualifying marks in the written exam at its discretion; the notification does not publish them in advance.",
+      "Written qualifiers go to the SSB, where they must also meet the SSB's own qualifying standard.",
+      "Final merit is written plus SSB: 300 plus 300 for IMA, INA and AFA, and 200 plus 200 for OTA, prepared separately for each academy.",
+      "Ties are broken by the higher written total, then the higher GK marks, then the older candidate, with marks rounded to two decimals.",
+      "Selection also depends on medical fitness, your order of preference and the vacancies; CDS-I 2027 lists about 451 vacancies in all."
+     ]
+    },
+    {
+     "h": "Time management and common mistakes",
+     "points": [
+      "English: do vocabulary and error questions first and keep 25 to 30 minutes for passages.",
+      "GK: one fast pass of 60 to 70 minutes for sure answers, then return only to questions where you can remove two options.",
+      "Maths: skip any sum that takes more than two minutes on the first pass; most aspirants lose marks by getting stuck on one geometry figure.",
+      "Do not mark academy preferences carelessly in the form: a male candidate applying for both a Permanent Commission and OTA must put OTA last, or OTA is treated as last anyway.",
+      "Fill the OMR in the same pass as you solve, not all at the end, to avoid running out of time."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "What is the marking scheme of each CDS paper?",
+     "English and GK: 120 questions for 100 marks, about 0.83 per question, with about 0.28 deducted for each wrong answer. Maths: 100 questions for 100 marks, 1 per question, with about 0.33 deducted. Unanswered questions carry no penalty."
+    ],
+    [
+     "Are there sectional cut-offs in CDS?",
+     "UPSC may fix minimum qualifying marks in each paper as well as in the total. In practice, the Commission publishes the cut-off marks after the cycle ends. A very low score in any paper, especially English, is risky."
+    ],
+    [
+     "Are CDS written marks normalised?",
+     "No normalisation is mentioned in the notification, because all candidates write the same papers on the same day. Your raw marks after negative marking are added to your SSB marks for the final merit."
+    ],
+    [
+     "How are ties broken in the CDS final merit list?",
+     "As per the notification, the candidate with more written marks ranks higher. If still equal, more marks in the General Knowledge paper decide, and after that the older candidate is placed higher."
+    ]
+   ]
+  },
+  "eligibility": {
+   "intro": [
+    "CDS eligibility changes by academy, so the same person can be eligible for OTA but not for IMA, or for IMA but not for AFA. Age is fixed by a birth-date window printed in each notification, linked to the start of the course, and your date of birth is taken only from your Class 10 certificate. Once entered in the form, it cannot be changed later.",
+    "Worked example for CDS-I 2027: IMA and INA need birth between 1 January 2004 and 1 January 2009, AFA between 1 January 2004 and 1 January 2008, and OTA between 1 January 2003 and 1 January 2009. A man born on 15 June 2003 can therefore apply only for OTA, while one born on 10 March 2008 qualifies for IMA, INA and OTA, but is too young for AFA."
+   ],
+   "sections": [
+    {
+     "h": "Academy-wise differences",
+     "points": [
+      "IMA and OTA: any degree; INA: engineering, or B.Sc. with Physics plus Physics and Maths at 10+2; AFA: a degree with Physics and Maths at 10+2, or B.E.",
+      "IMA, INA and OTA men must be unmarried; for AFA, candidates below 25 must be unmarried and married candidates of 25 or more get no family accommodation in training.",
+      "Women are considered only for the SSC Women (Non-Technical) course at OTA and must give OTA as their only choice.",
+      "Male divorcees and widowers are not treated as unmarried and cannot apply for any CDS course.",
+      "NCC C certificate holders compete for reserved seats at IMA, INA and AFA but have no reservation at OTA."
+     ]
+    },
+    {
+     "h": "Medical and physical points",
+     "points": [
+      "Standards follow the armed forces medical manual on joinindianarmy.nic.in; read it before the SSB, not after.",
+      "Habitual wearers of spectacles are not eligible for the Air Force, and the pilot aptitude test (CPSS or PABT) is given only once in life.",
+      "Anyone who failed CPSS or PABT earlier cannot opt for AFA again through CDS.",
+      "Common temporary rejections at medicals are ear wax, overweight, underweight and minor eye problems, which can be fixed in advance."
+     ]
+    },
+    {
+     "h": "Documents and reasons forms fail",
+     "points": [
+      "After SSB Stage II, you give photocopies of your Class 10 certificate and your degree or provisional degree with all semester mark sheets.",
+      "Final-year students must bring a bonafide certificate to the SSB and prove passing by the academy's date: 1 January 2028 for IMA and INA, 13 November 2027 for AFA and 1 April 2028 for OTA in CDS-I 2027.",
+      "Army first-choice candidates must register on joinindianarmy.nic.in with the same e-mail given to UPSC, or they may miss the SSB call.",
+      "Forms fail when the date of birth differs from the Class 10 certificate, when the qualification does not match the academy chosen, or when the fee of Rs 200 is not paid (women and SC/ST are exempt)."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "Can I apply for OTA after crossing the IMA age limit?",
+     "Yes. OTA allows candidates up to 25 years, while IMA allows only up to 24. In CDS-I 2027, men born between 1 January 2003 and 31 December 2003 could apply only for OTA. Choose OTA as your only preference in that case."
+    ],
+    [
+     "Can a B.Com graduate apply for INA or AFA?",
+     "Not for INA, which needs an engineering degree or B.Sc. with Physics. For AFA, any degree is accepted only if you studied Physics and Maths at 10+2. A B.Com graduate without them can still apply for IMA and OTA."
+    ],
+    [
+     "When must final-year students show their degree?",
+     "By the date fixed for each academy in the notification. For CDS-I 2027 it is 1 January 2028 for IMA and INA, 13 November 2027 for AFA and 1 April 2028 for OTA. No extension is given for late university results."
+    ],
+    [
+     "Can women apply for IMA through CDS?",
+     "Not in the current notifications. In CDS-I 2027, women are considered only for the Short Service Commission (Non-Technical) course at OTA Chennai, with 18 seats. Check each new notification for any change."
+    ]
+   ]
+  },
+  "preparation-strategy": {
+   "intro": [
+    "Most CDS aspirants are final-year students or working graduates, so strategy has to fit around college or a job. Because CDS runs twice a year, with papers usually in April and September, a realistic plan is one full preparation cycle of five to six months, followed by an SSB plan that starts before the written result comes out. Many candidates also write AFCAT or other entries in the same year for extra chances.",
+    "This page adds what the month-wise strategy does not: a daily timetable for full-time and working aspirants, how a first attempt differs from a repeat attempt after an SSB rejection, a 30-day final plan, and a method for using UPSC's own CDS question papers, which are uploaded on upsc.gov.in after each exam and are the most reliable guide to the real difficulty level."
+   ],
+   "sections": [
+    {
+     "h": "Sample daily timetable",
+     "points": [
+      "Full-time: 6:00 to 7:00 run and exercise; 8:00 to 10:00 Maths; 10:30 to 12:00 English grammar and a passage; 2:00 to 4:00 GK static; 5:00 to 6:00 current affairs; 8:00 to 9:00 PYQ practice.",
+      "Working or college: 6:00 to 7:30 Maths or English on alternate days; 30 minutes of vocabulary on the commute; 9:00 to 10:30 pm GK and current affairs.",
+      "Weekends: one full paper under 2-hour timing on Saturday and full analysis plus revision on Sunday.",
+      "Keep 20 minutes of physical training daily from the start, because SSB group tasks and the medical come quickly after the result."
+     ]
+    },
+    {
+     "h": "First attempt versus repeat attempt",
+     "points": [
+      "First attempt: build Class 10 Maths and English grammar first; GK can be covered faster with Lucent and NCERT notes.",
+      "If you failed the written exam, check which paper was weakest and spend half your time on it in the next cycle.",
+      "If you were screened out at SSB Stage I, practise OIR reasoning and PP&DT stories weekly even while preparing for the written test.",
+      "If you were conference-out after Stage II, work on consistency between your psychology tests, interview answers and group behaviour, not on rehearsed lines.",
+      "Repeat candidates can apply for both CDS and AFCAT or other entries in the same year to get more SSB exposure."
+     ]
+    },
+    {
+     "h": "Last 30 days and using PYQs",
+     "points": [
+      "Days 30 to 11: one full mock of each paper every week, plus daily formula and vocabulary revision.",
+      "Days 10 to 1: revise defence current affairs, science one-liners and your error log; take the last full mock four days before the exam.",
+      "Solve UPSC CDS papers of the last eight to ten years subject-wise; English error patterns and Maths question types repeat often.",
+      "Check your PYQ answers against official UPSC answer keys, which are released after the final result of that cycle."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "Can I prepare for CDS along with my final year of college?",
+     "Yes, and many selected candidates do. Two focused hours on weekdays and one full mock every weekend are enough if you start five to six months early. Final-year students can apply but must prove passing by the date fixed for each academy."
+    ],
+    [
+     "Should I prepare for SSB before the CDS written result?",
+     "Yes. SSB dates can come within a few months of the result, and SSB marks equal your written marks. Start OIR practice, picture stories and fitness during written preparation so you do not lose time later."
+    ],
+    [
+     "How do I use CDS previous year papers?",
+     "Download recent CDS papers from upsc.gov.in and solve them under 2-hour timing. Then sort questions by topic to find repeated areas, and maintain an error log of wrong English rules, Maths shortcuts and GK facts."
+    ],
+    [
+     "How long does CDS preparation take?",
+     "For a graduate with average Class 10 Maths and English, five to six months of steady work is usually enough for the written exam. OTA-only candidates who skip Maths can often prepare in three to four months."
+    ]
+   ]
+  },
+  "books": {
+   "intro": [
+    "For CDS, the right parts of a few books matter more than a long list. Most books on our list are written for many exams, so this page tells you which chapters actually match the CDS syllabus, which you can safely skip, and the order that works for a graduate who is preparing alongside college or a job. OTA-only aspirants can drop the Maths books entirely.",
+    "Free official material covers a lot. UPSC uploads every CDS question paper on upsc.gov.in, the official answer keys follow after the final result, and NCERT Class 9 and 10 Maths and Science books are free online. Defence current affairs can be followed through PIB releases from the Ministry of Defence. With these in hand, you need to buy very few books."
+   ],
+   "sections": [
+    {
+     "h": "How to use each listed book",
+     "points": [
+      "NCERT Maths 9 and 10: do the chapters on real numbers, polynomials, linear equations, quadratic equations, triangles, circles, trigonometry, areas and volumes, and statistics; these match the CDS syllabus closely.",
+      "R.S. Aggarwal Quantitative Aptitude: use the arithmetic chapters for speed practice; skip topics such as permutations or probability that the CDS syllabus does not name.",
+      "S.P. Bakshi: the error spotting, sentence improvement, ordering and comprehension chapters are the most useful for the 120-question English paper.",
+      "Norman Lewis: read a few sessions a week for roots and word families rather than finishing it in one go.",
+      "Lucent: history, geography, polity and general science chapters; skip long tables of minor facts. Read only the basic chapters of Laxmikanth, since CDS polity questions are simple.",
+      "Pathfinder and Arihant solved papers: use mainly for previous papers and topic practice, not as your first reading source."
+     ]
+    },
+    {
+     "h": "Reading order",
+     "points": [
+      "Weeks 1 to 4: NCERT Maths 9 and 10, and S.P. Bakshi grammar rules.",
+      "Weeks 5 to 12: Lucent and NCERT Science for GK, R.S. Aggarwal arithmetic for speed, and Norman Lewis for vocabulary.",
+      "Weeks 13 onwards: solved papers and the Pathfinder, then the SSB book by N.K. Natarajan after the written exam.",
+      "OTA-only candidates skip the Maths books and add more English practice in their place."
+     ]
+    },
+    {
+     "h": "What is enough",
+     "points": [
+      "Enough for Maths means you can solve any NCERT Class 10 example in under two minutes.",
+      "Enough for English means you have notes on about 50 common grammar errors and a list of 1500 to 2000 words you have revised.",
+      "Enough for GK means one pass of Lucent and NCERT science plus a current affairs notebook for the last eight months.",
+      "Read the official CDS notification and the medical standards on joinindianarmy.nic.in once; they are free and part of your preparation too."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "Is Pathfinder enough for CDS?",
+     "Pathfinder is good for practice and PYQs, but its theory is brief. Pair it with NCERT Maths and Science, S.P. Bakshi for English, and Lucent for GK. Use Pathfinder mainly in the second half of your preparation."
+    ],
+    [
+     "Do I need Laxmikanth for CDS?",
+     "Not the full book. CDS polity questions are basic, such as articles, Parliament and Fundamental Rights. Read only the core chapters, or rely on Lucent and NCERT polity books, and give the saved time to English."
+    ],
+    [
+     "Which free resources help most for CDS?",
+     "Previous CDS question papers and answer keys on upsc.gov.in, NCERT Class 6 to 10 books, PIB defence releases, and the medical standards on joinindianarmy.nic.in. Together they cover a large part of what you need."
+    ],
+    [
+     "Which book should OTA-only candidates focus on?",
+     "OTA candidates write only English and GK, so S.P. Bakshi, Norman Lewis and Lucent are the core. Spend the time others use for Maths on comprehension practice and on defence current affairs."
+    ]
+   ]
+  },
+  "mock-tests": {
+   "intro": [
+    "In CDS, mocks matter because the three papers have different negative-marking maths. In English and GK, a blind guess among four options gives an expected score of zero, but a guess between two options earns about 0.28 marks on average. In Maths the same logic holds at 1 mark against minus 0.33. Mocks show whether your guesses are really educated.",
+    "Start topic-wise tests in the first month and full-length papers about two months before the exam. A practical target is 12 to 15 full papers of each subject you write, all on a printed OMR sheet with a black ball pen, because CDS is not a computer-based test. Filling bubbles by hand takes real time, and that time must be built into your practice."
+   ],
+   "sections": [
+    {
+     "h": "When and how many",
+     "points": [
+      "First two to three months: one topic test after every chapter, such as Number System, Geometry or English Grammar.",
+      "Last two months: two full papers per subject per week for IMA, INA and AFA aspirants.",
+      "OTA-only candidates can take three English and two GK papers a week instead.",
+      "Take at least two full mock days with all papers back to back, as on the real exam day."
+     ]
+    },
+    {
+     "h": "How to analyse a CDS mock",
+     "points": [
+      "English: separate errors into grammar rule, vocabulary and comprehension, and note which type wastes time.",
+      "GK: tag mistakes by subject (physics, biology, history, geography, polity, current affairs) and revise the weakest tag before the next test.",
+      "Maths: note the questions you skipped and solve them later without a timer; if you can solve them slowly, the problem is speed, not concept.",
+      "Track net score after negative marking and your accuracy rate; aim to keep accuracy above about 80 percent."
+     ]
+    },
+    {
+     "h": "Attempt strategy for this pattern",
+     "points": [
+      "English: attempt almost all vocabulary and error questions you are sure of; guess on passages only when two options are clearly wrong.",
+      "GK: leave pure guesses blank, because random marking across 120 questions quietly eats into your score.",
+      "Maths: attempt all direct formula questions first, then return to long word problems.",
+      "Never leave the last ten minutes for OMR filling alone; mark as you go and check roll number and booklet series first."
+     ]
+    },
+    {
+     "h": "Using our free tests",
+     "points": [
+      "Use the free topic-wise tests on this page for English Grammar, Vocabulary, GK subjects and each Maths chapter from Number System to Trigonometry.",
+      "OTA candidates can ignore the Maths topic tests and repeat the English and GK ones.",
+      "After each test, open the matching chapter in your book and fix the errors before moving to the next topic.",
+      "Combine our topic tests with full official CDS papers from upsc.gov.in for complete practice."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "How many CDS mock tests should I take?",
+     "About 12 to 15 full papers per subject in the last two months is a practical target, along with topic tests earlier. What matters more is analysing each paper and fixing the error types before the next one."
+    ],
+    [
+     "Should I attempt all 120 GK questions in CDS?",
+     "No. Attempt the ones you know and those where you can remove two options. With about 0.28 marks lost per wrong answer, random guesses on the rest do not help on average and often reduce your score."
+    ],
+    [
+     "Can I practise CDS mocks online?",
+     "Yes, for content, but the real CDS exam is on an OMR sheet with a black ball pen. Take at least the last five full mocks on paper with an OMR sheet to build real speed and accuracy."
+    ],
+    [
+     "Are the CDS tests on Employment Junction free?",
+     "Yes. All topic-wise tests for English, GK and Elementary Mathematics are free with no login. Use them chapter by chapter, note your score each time, and pair them with official UPSC CDS papers."
+    ]
+   ]
+  }
+ }
 }

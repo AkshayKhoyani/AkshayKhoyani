@@ -377,5 +377,370 @@
    "ssc-cgl",
    "english-grammar"
   ]
- ]
+ ],
+ "deep": {
+  "syllabus": {
+   "intro": [
+    "CUET (UG) has no single syllabus. You write up to five of the 37 test papers (13 languages, 23 domain subjects and the General Aptitude Test), and each has its own syllabus on cuet.nta.nic.in. So syllabus planning starts with the programme rules of your target universities: a B.Com. (Hons.) seat may need a language plus Accountancy, Business Studies and Mathematics, while a B.A. programme may accept almost any domain combination.",
+    "Since the 2025 cycle, NTA has kept a slimmer format: 37 subjects in place of the older 60-plus list, 50 compulsory questions per paper with no optional choice, and domain papers set on the NCERT syllabus. Subjects that were removed, such as Entrepreneurship or Legal Studies, are now covered for most programmes through the General Aptitude Test, so check how your university treats them."
+   ],
+   "sections": [
+    {
+     "h": "Where the questions come from",
+     "points": [
+      "Domain papers follow the NCERT Class 12 textbooks closely. In History, Political Science and Biology, many questions are built on one line, table or box of the NCERT chapter.",
+      "Language papers test reading comprehension (factual, literary and narrative passages), literary aptitude and vocabulary. Passages usually carry the largest share of questions.",
+      "The General Aptitude Test mixes general knowledge, current affairs, mental ability, numerical ability at Class 8–10 level and logical reasoning.",
+      "Mathematics and Applied Mathematics are listed together; read the subject syllabus carefully, because calculus, matrices, probability and linear programming get the most weight."
+     ]
+    },
+    {
+     "h": "Topic priority within common papers",
+     "points": [
+      "High: English reading comprehension and vocabulary; Accountancy partnership and company accounts; Business Studies principles and marketing; Economics national income and money and banking.",
+      "High: Political Science contemporary world politics and politics in India since independence; History Themes in Indian History Parts I–III, especially sources and maps.",
+      "Medium: General Aptitude current affairs of the last 6–8 months, arithmetic (percentages, ratio, profit and loss, time and work) and syllogisms.",
+      "Low but scoring: literary devices in the language paper and NCERT case studies in Sociology and Psychology, which need only a quick reading but are often skipped."
+     ]
+    },
+    {
+     "h": "How CUET overlaps with your Class 12 boards",
+     "points": [
+      "The domain syllabus and the CBSE Class 12 syllabus are almost the same, so board preparation in December–February also covers your domain papers.",
+      "The difference is the format. Boards ask long answers; CUET asks 50 MCQs in 60 minutes, so you must recall facts and examples quickly.",
+      "Assertion-reason, statement-based and match-the-following questions are common in CUET, so practise these formats after boards.",
+      "Students who took a subject in Class 11 only, or not at all, can still choose it in CUET, but they must cover the full NCERT book from the start."
+     ]
+    },
+    {
+     "h": "Mistakes in syllabus planning",
+     "points": [
+      "Choosing five papers when your target programmes need three or four. Each extra paper takes revision time from the papers that count.",
+      "Skipping the General Aptitude Test when a programme you want (often management, integrated or vocational courses) asks for it.",
+      "Ignoring the subject-wise syllabus PDF on cuet.nta.nic.in, which is the only official list of chapters for each paper.",
+      "Treating the language paper as easy. Many students lose 30–40 marks through careless passage reading and vocabulary guesses."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "Is the CUET UG domain syllabus only Class 12?",
+     "The bulletin says domain subjects follow the NCERT syllabus, and in practice the papers are set on the Class 12 NCERT textbooks. Always check the subject-wise syllabus published on cuet.nta.nic.in for your year before you start."
+    ],
+    [
+     "Which CUET subjects should I choose?",
+     "Choose from your target universities' programme-wise rules, not from your board subjects. Most programmes need one language plus two or three domain subjects, and some also need the General Aptitude Test. Keep one backup subject only if a second programme needs it."
+    ],
+    [
+     "Are optional questions still given in CUET UG?",
+     "No. Since 2025, every paper has 50 compulsory questions in 60 minutes, as stated in the 2026 bulletin. The older format of attempting 40 out of 50 questions is no longer used."
+    ],
+    [
+     "What does the General Aptitude Test cover?",
+     "General knowledge, current affairs, general mental ability, numerical ability, quantitative reasoning (simple arithmetic, algebra, geometry, mensuration and statistics) and logical and analytical reasoning, as per the CUET (UG) 2026 bulletin."
+    ]
+   ]
+  },
+  "exam-pattern": {
+   "intro": [
+    "Every CUET (UG) paper has the same shape: 50 compulsory MCQs, 60 minutes, 250 marks, with +5 for a correct answer and −1 for a wrong one. PwBD candidates get 20 extra minutes per hour. The test is computer-based and held over many shifts, and the question paper is shown in English and the medium you chose in the form. If the two versions differ, the English version prevails.",
+    "Because the same subject is held in different shifts, NTA normalises raw marks using the equipercentile method, separately for each subject, and issues a normalised score for each paper. Universities then build their own merit lists from these scores. Delhi University, for example, uses programme-wise subject combinations through its CSAS portal, and each university sets its own tie-breaking rules for equal scores."
+   ],
+   "sections": [
+    {
+     "h": "What each paper type tests",
+     "points": [
+      "Language papers check reading speed and accuracy more than grammar rules; long passages take most of the time.",
+      "Domain papers check recall of NCERT facts and simple application. Accountancy, Mathematics, Physics and Chemistry include numerical questions that need quick calculation without a calculator.",
+      "The General Aptitude Test checks breadth: current affairs, static GK, reasoning and arithmetic in one 60-minute paper.",
+      "Each paper is separate, so a weak shift in one subject does not affect your score in another."
+     ]
+    },
+    {
+     "h": "How scores become admission",
+     "points": [
+      "NTA gives a normalised score for each paper. There is no single CUET rank or total out of 1250.",
+      "Each university decides which papers count for each programme, how they are added, and any minimum score.",
+      "Some programmes add marks of a language and the best domain subjects; others use specific named subjects, so the same scores can rank you differently for two courses.",
+      "You must register on each university's own portal after the result. A CUET score with no university application gives no seat."
+     ]
+    },
+    {
+     "h": "Time and negative-marking maths",
+     "points": [
+      "With 60 minutes for 50 questions you have about 72 seconds each. Do a first round of sure answers in 35–40 minutes, then return to the rest.",
+      "One wrong answer costs 1 mark while a correct one gives 5, so a guess is worth it only when you can cut the choice to two options.",
+      "Blind guessing on four options gives an expected gain of only 0.5 marks and adds risk; it is usually better to skip.",
+      "In domain numericals, skip any calculation longer than two minutes on the first pass."
+     ]
+    },
+    {
+     "h": "Common CBT mistakes in CUET",
+     "points": [
+      "Answering in a medium different from the one chosen in the form. The bulletin requires the same medium and it cannot be changed later.",
+      "Forgetting to click Save and Next, so the answer is not recorded.",
+      "Not checking the shift and date for each paper on the admit card; papers of one candidate may fall on different days.",
+      "Spending too long on the first passage of the language paper and rushing the last 15 questions."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "How is the CUET UG score normalised?",
+     "When a subject is held in more than one shift, NTA converts raw marks into percentiles for each shift and then uses the equipercentile method to give normalised scores. This is done separately for each subject, as explained in the bulletin's normalisation appendix."
+    ],
+    [
+     "Is it worth guessing in CUET UG?",
+     "Only when you can remove two wrong options. A correct answer gives 5 marks and a wrong one costs 1, so a 50-50 guess has a good expected value, but random guessing among four options adds risk for little gain."
+    ],
+    [
+     "Is there a CUET UG rank?",
+     "No. NTA does not publish an all-India rank or a combined total. It gives subject-wise normalised scores, and each university prepares programme-wise merit lists from the subject combination it requires, using its own rules for adding scores and breaking ties."
+    ],
+    [
+     "How long is each CUET paper?",
+     "Each test paper is 60 minutes with 50 compulsory questions for 250 marks. PwBD candidates get compensatory time of 20 minutes for each hour, as per the CUET (UG) 2026 bulletin, so the timing of every subject is the same."
+    ]
+   ]
+  },
+  "eligibility": {
+   "intro": [
+    "To sit CUET (UG), NTA needs only one thing: that you have passed Class 12 or an equivalent examination, or are appearing in it in the exam year. There is no age limit and no attempt limit at the NTA level. The real eligibility test comes later, when each university checks your Class 12 subjects and marks against its own programme rules before admission.",
+    "So the important question is not 'Can I write CUET?' but 'Will the courses I want accept my board marks and CUET subjects?' A science student can write History in CUET, but a university may still ask for a minimum Class 12 percentage, or a particular Class 12 subject such as Mathematics for B.Com. (Hons.) or economics courses. Read each programme's table before registering."
+   ],
+   "sections": [
+    {
+     "h": "Programme-wise differences",
+     "points": [
+      "Science programmes (B.Sc. Hons. Physics, Chemistry, Life Sciences) usually need the matching CUET domain papers and the same subjects in Class 12.",
+      "Commerce and economics programmes often require Mathematics or Applied Mathematics in Class 12 and in CUET, plus a minimum percentage in it.",
+      "Humanities programmes usually accept a language plus any domain combination, but the subjects chosen may decide how many marks count.",
+      "Integrated teacher-education programmes and some professional courses use the General Aptitude Test along with domain or language papers."
+     ]
+    },
+    {
+     "h": "Age, appearing status and reservation",
+     "points": [
+      "There is no age limit in the bulletin. A student who passed Class 12 in 2022 can write CUET 2026 if the university accepts gap-year candidates.",
+      "Worked example: a student appearing in Class 12 boards in March 2026 can apply in January 2026, write CUET in May 2026 and must show the passed mark sheet at admission.",
+      "Students giving improvement exams choose the option 'Passed' in the form, as per the NTA FAQ.",
+      "Category benefits follow the central lists: OBC-NCL only if your caste is in the central OBC list, and EWS as per the Government of India rules. State-list OBC candidates must choose General."
+     ]
+    },
+    {
+     "h": "Documents checked at admission",
+     "points": [
+      "Class 10 certificate for name and date of birth, and Class 12 mark sheet showing the required subjects and percentage.",
+      "CUET (UG) score card downloaded from the NTA website, and the confirmation page of your application.",
+      "Category certificate (SC, ST, OBC-NCL in central format, EWS for the current year) and PwBD certificate where claimed.",
+      "Documents can be uploaded from DigiLocker during the CUET application, which reduces name and date mismatches later."
+     ]
+    },
+    {
+     "h": "Common reasons forms run into trouble",
+     "points": [
+      "Using a mobile number or email that belongs to a cyber cafe or friend; NTA sends all updates only to the registered contacts.",
+      "Choosing the wrong subject combination and noticing it after the correction window, when changes are no longer allowed.",
+      "Selecting OBC from a state list when the caste is not in the central OBC-NCL list.",
+      "Submitting more than one application; NTA allows only one application per candidate."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "Can a student who passed Class 12 two years ago write CUET UG?",
+     "Yes. NTA has no age limit and no restriction on the year of passing in the CUET bulletin. Some universities or programmes may have their own rules for gap years or year of passing, so check them before applying."
+    ],
+    [
+     "Can I write CUET if my board result is not out yet?",
+     "Yes. Candidates appearing in Class 12 in the exam year can apply. You must show the passing mark sheet with the required subjects and marks when the university admits you."
+    ],
+    [
+     "Does my Class 12 percentage matter for CUET?",
+     "Not for writing CUET. It matters at admission, because many universities set a minimum Class 12 percentage, overall or in a subject, for each programme. Check the eligibility table in each university's admission bulletin."
+    ],
+    [
+     "Can I take a CUET subject I did not study in Class 12?",
+     "The bulletin lets you choose any subjects irrespective of Class 12. But a university may require that the subject was also studied in Class 12, so a subject from outside your stream may not be accepted for every programme."
+    ]
+   ]
+  },
+  "preparation-strategy": {
+   "intro": [
+    "CUET (UG) preparation runs alongside Class 12 boards, which is its biggest advantage. The domain syllabus is NCERT, so board study covers most of the content. What boards do not train is speed: 50 questions in 60 minutes with negative marking. The plan below uses December to February for NCERT depth and the weeks after boards, usually March to May, for MCQ speed.",
+    "Previous CUET papers are best used subject by subject. NTA has published question papers with answer keys after each cycle, and these show the exact mix of direct NCERT questions, statement-based questions and assertion-reason items. Since the format changed in 2025 to 50 compulsory questions in 60 minutes, give the 2025 and later papers more weight when you time yourself."
+   ],
+   "sections": [
+    {
+     "h": "Sample daily timetable",
+     "points": [
+      "Class 12 student (December–February): 3–4 hours for board subjects as usual, plus 30 minutes of MCQs from the same chapter and 20 minutes of one English passage.",
+      "After boards (March–May, full-time): three 60-minute timed papers a day (one domain subject, the language and either another domain or General Aptitude), then 2 hours reviewing mistakes.",
+      "Drop-year or working student: 2 hours on weekdays (one domain chapter plus 25 MCQs and one passage) and two full papers on each weekend day.",
+      "General Aptitude candidates: 20 minutes of current affairs and 20 minutes of arithmetic or reasoning every day from January."
+     ]
+    },
+    {
+     "h": "First attempt vs repeat attempt",
+     "points": [
+      "First attempt: fix your subject combination before January registration, using two or three target universities' bulletins.",
+      "First attempt: do not neglect boards, since many programmes also have a minimum Class 12 percentage.",
+      "Repeat attempt: compare last year's normalised scores with the closing scores of your target programmes and choose papers where improvement is realistic.",
+      "Repeat attempt: domain content does not change much, so spend most time on timed practice and the General Aptitude Test."
+     ]
+    },
+    {
+     "h": "Last 30 days plan",
+     "points": [
+      "Days 30–16: one full 60-minute paper of each chosen subject every two days, and NCERT revision of the chapters where you lost marks.",
+      "Days 15–6: one full paper a day per subject in the time slot of your likely shift; revise current affairs of the past six to eight months.",
+      "Days 5–1: only revision notes, formula sheets and accounting formats. Download the admit card and check the date and shift of each paper.",
+      "If your papers fall on different days, revise each subject in the two days before its own paper."
+     ]
+    },
+    {
+     "h": "How to use previous CUET papers",
+     "points": [
+      "Solve the 2025 papers first, since they match the 50-question, 60-minute pattern exactly.",
+      "Mark each question as direct NCERT line, concept application or calculation; this shows how much time each type needs.",
+      "For language papers, note the types of passage asked (factual, literary, narrative) and practise the type you score lowest in.",
+      "Use the official answer keys from NTA, not memory-based keys, to check your work."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "Can I prepare for CUET UG along with boards?",
+     "Yes, and you should. The domain papers are based on the NCERT syllabus, which is also the board syllabus. Add daily MCQs from the chapters you study for boards, then switch to timed papers after the board exams end."
+    ],
+    [
+     "How many hours a day are needed for CUET?",
+     "During boards, 45–60 minutes extra is enough for MCQs and passages. After boards, 6–7 hours a day of timed papers and analysis for about eight weeks works well for most students."
+    ],
+    [
+     "Is coaching necessary for CUET UG?",
+     "Not for most students. NCERT textbooks, previous CUET papers and timed practice cover the domain papers. Students who need the General Aptitude Test may need extra practice in reasoning and arithmetic, which standard books cover."
+    ],
+    [
+     "How should a repeater prepare for CUET?",
+     "Start from your last scorecard and the closing scores of your target programmes. Keep the papers that count, drop extra ones, and focus on speed, accuracy and the General Aptitude Test if your programmes need it."
+    ]
+   ]
+  },
+  "books": {
+   "intro": [
+    "For CUET (UG), NCERT Class 12 textbooks are the main books for every domain paper, and nothing replaces them. The other listed books support the language paper (Wren & Martin, Word Power Made Easy) and the General Aptitude Test (R.S. Aggarwal's reasoning and quantitative aptitude books, Lucent's General Knowledge). Use them only for the papers that your target programmes actually require.",
+    "Free official resources cover most of your CUET preparation. NCERT textbooks and exemplar problems are free on the NCERT website. The subject-wise syllabus and past question papers with final answer keys are on cuet.nta.nic.in, and each university's admission bulletin lists the subject requirements for every programme. Spend money on extra books only after you have fully used these free sources."
+   ],
+   "sections": [
+    {
+     "h": "How to use each listed book",
+     "points": [
+      "NCERT Class 12 textbooks: read every line, including boxes, tables, source extracts and maps. In History, the Themes in Indian History sources are a frequent question base.",
+      "NCERT Exemplar (science subjects): use the MCQ and short-answer parts for Physics, Chemistry, Biology and Mathematics; skip long-answer sections.",
+      "Wren & Martin: revise only parts of speech, tenses, voice and narration, and common errors. CUET English needs grammar in context, not rules.",
+      "Word Power Made Easy: do one session a day for vocabulary; synonym, antonym and idiom questions are a direct reward."
+     ]
+    },
+    {
+     "h": "Books for the General Aptitude Test",
+     "points": [
+      "R.S. Aggarwal Verbal and Non-Verbal Reasoning: series, analogy, coding-decoding, blood relations, direction sense and syllogism chapters are enough.",
+      "R.S. Aggarwal Quantitative Aptitude: percentages, ratio, averages, profit and loss, simple and compound interest, time and work, and mensuration basics.",
+      "Lucent's General Knowledge: Indian polity, history and geography chapters for static GK; skip deep science sections.",
+      "Current affairs: a monthly magazine or free government sources such as PIB for the last 6–8 months."
+     ]
+    },
+    {
+     "h": "Reading order and what is enough",
+     "points": [
+      "First NCERT for each domain subject during boards, then exemplar MCQs, then previous CUET papers.",
+      "Language books from January, alongside daily reading of an English newspaper editorial.",
+      "General Aptitude books after boards if you started late, or from January if your programme needs that paper.",
+      "Enough means: NCERT read twice, all previous CUET papers solved, and 10 or more timed mocks per subject. More guide books rarely add marks."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "Is NCERT enough for CUET UG domain papers?",
+     "For most domain subjects, yes. The bulletin states that domain papers follow the NCERT syllabus, and most questions come from NCERT Class 12 text, examples and tables. Add exemplar MCQs for science and previous CUET papers for practice."
+    ],
+    [
+     "Which book is best for the CUET English paper?",
+     "No single book is needed. Daily reading of passages and editorials, plus a vocabulary book such as Word Power Made Easy and a basic grammar revision from Wren & Martin, covers reading comprehension, literary aptitude and vocabulary."
+    ],
+    [
+     "Where can I get official CUET previous papers?",
+     "NTA publishes question papers and final answer keys of past CUET cycles on cuet.nta.nic.in and nta.ac.in. Use them to understand question types and to time yourself in the 50-question, 60-minute format."
+    ],
+    [
+     "Do I need Lucent's GK book for CUET?",
+     "Only if one of your target programmes requires the General Aptitude Test. In that case, use Lucent for static GK on polity, history and geography, and add current affairs of the last six to eight months."
+    ]
+   ]
+  },
+  "mock-tests": {
+   "intro": [
+    "CUET (UG) mocks are about speed and accuracy in a 60-minute window. Every paper has 50 compulsory questions with −1 for a wrong answer, and you may write up to five papers spread over different days, so you need one mock routine per subject, not one combined mock. Timed practice on a computer matters because CUET is a CBT with Save and Next and a review palette.",
+    "This page links our free study notes on general awareness, reasoning, quantitative aptitude and English grammar, which map directly to the General Aptitude Test and the English language paper. For domain subjects, use NCERT-based chapter tests and NTA's previous papers set in a 60-minute timer, and practise the CBT screen through the mock test facility NTA usually provides on its website."
+   ],
+   "sections": [
+    {
+     "h": "When to start and how many",
+     "points": [
+      "Start chapter-wise MCQ tests in December with board preparation, and full 60-minute papers in March after the boards end.",
+      "Take at least 10 full mocks for each chosen subject, including all available previous CUET papers.",
+      "In the last three weeks, take a mock of each subject at least every second day in the shift timing you expect.",
+      "Do at least two days with three back-to-back papers, since some candidates get several papers on one day."
+     ]
+    },
+    {
+     "h": "How to analyse a CUET mock",
+     "points": [
+      "Record attempted, correct, wrong and skipped for each paper, and calculate net marks out of 250.",
+      "Find your accuracy: if it is below 85 percent, attempt fewer guesses; if it is above 95 percent with many skips, attempt more.",
+      "For domain papers, sort errors into not studied, forgot NCERT detail, or misread statement; each needs a different fix.",
+      "For the language paper, check time per passage; more than 8 minutes per passage means you need faster reading practice."
+     ]
+    },
+    {
+     "h": "Attempt strategy per paper",
+     "points": [
+      "Language paper: start with vocabulary and literary aptitude questions, then passages, shortest first.",
+      "Domain papers: first round for direct NCERT facts (about 35 minutes), second round for statements and calculations.",
+      "General Aptitude: do reasoning and GK quickly; leave long arithmetic word problems for the end.",
+      "Guess only after removing two options. At +5 and −1, a 50-50 guess is worth taking but a blind guess usually is not."
+     ]
+    },
+    {
+     "h": "Using our free resources",
+     "points": [
+      "Use our free general awareness notes for static GK revision before General Aptitude mocks.",
+      "Use the reasoning and quantitative aptitude notes to revise methods, then test yourself with 25-question timed sets.",
+      "Use the English grammar notes to fix errors found in language mocks.",
+      "All our notes and guides are free with no login, so revise them again in the last two weeks."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "How many mock tests are enough for CUET UG?",
+     "About 10 to 15 timed papers for each chosen subject, including all previous CUET papers of that subject, is enough for most students. Quality of analysis matters more than adding more mocks."
+    ],
+    [
+     "Should I take CUET mocks on a computer?",
+     "Yes. CUET is a computer-based test, so practise on a screen with a 60-minute timer, using the question palette and Save and Next. NTA usually provides a mock test facility on its website for this."
+    ],
+    [
+     "What accuracy should I aim for in CUET mocks?",
+     "Aim for 90 percent or higher. With +5 for a correct answer and −1 for a wrong one, high accuracy with 45 attempts usually scores better than 50 attempts with many wrong answers."
+    ],
+    [
+     "Does this site have full CUET mock tests?",
+     "This page currently links free notes on general awareness, reasoning, quantitative aptitude and English grammar. For full papers, use NTA's previous CUET question papers with official answer keys in a 60-minute timer."
+    ]
+   ]
+  }
+ }
 }

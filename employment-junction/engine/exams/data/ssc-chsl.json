@@ -628,5 +628,337 @@
    "ibps-po",
    "computer-awareness"
   ]
- ]
+ ],
+ "deep": {
+  "syllabus": {
+   "intro": [
+    "The CHSL syllabus is set at Class 12 level, but the Maths in it is mostly Class 10 school maths, the same arithmetic, algebra, geometry and trigonometry list used in CGL Tier 1. What makes CHSL different is where the marks go. In Tier 2, Section I (Maths 30 + Reasoning 30) and Section II (English 40 + GA 20) carry 180 marks each, and only these 360 marks decide your rank.",
+    "That means English alone is worth 120 marks in the stage that counts, double the weight of General Awareness. Reasoning and Maths have 90 marks each. The Computer Knowledge Test and the skill or typing test must also be passed, but they do not add marks. A candidate who plans study hours around these numbers usually does better than one who studies every topic equally."
+   ],
+   "sections": [
+    {
+     "h": "Topic priority for CHSL",
+     "points": [
+      "High: English grammar and vocabulary. Tier 2 has 40 English questions, more than any other subject, and Tier 1 has 25 more.",
+      "High: arithmetic (percentage, ratio, average, profit and loss, interest, time and work, time and distance). These form most of the CHSL Maths section in both tiers.",
+      "Medium: algebra, geometry, trigonometry and mensuration. CHSL asks fewer and easier questions here than CGL, so learn the standard results and practise SSC-level questions only.",
+      "Medium: reasoning. It has 25 questions in Tier 1 and 30 in Tier 2, but most types are fixed, so scores rise quickly with practice.",
+      "Lower: GA. It has only 20 questions in Tier 2, so cover static basics and 6–12 months of current affairs, without chasing rare facts."
+     ]
+    },
+    {
+     "h": "How Tier 1 and Tier 2 overlap",
+     "points": [
+      "All four Tier 1 subjects come back in Tier 2 at a higher level. There is no new subject to learn, except computer knowledge and typing.",
+      "Tier 2 Maths adds statistics and probability (mean, median, mode, standard deviation, simple probability), which are not in the Tier 1 list.",
+      "Tier 2 English has two or more passages, one usually from a story or book and one from a news editorial. Tier 1 has only shorter comprehension.",
+      "The Computer Knowledge Test (15 questions, 45 marks) covers Windows, MS Office, internet, e-mail and cyber security, the same areas as the CGL computer test.",
+      "The skill test (DEO) or typing test (LDC/JSA) is held in Session II on the same day as the Tier 2 written test, so typing must be ready before Tier 2."
+     ]
+    },
+    {
+     "h": "Topics candidates skip but should not",
+     "points": [
+      "Voice and narration: they appear in both tiers and follow fixed rules that can be learnt in a week.",
+      "Cloze passages: one passage gives several questions, so skipping it loses many marks at once.",
+      "Non-verbal reasoning (paper folding, embedded figures, figure series): it is quick to solve once the patterns are familiar.",
+      "Computer security terms (virus, worm, Trojan, phishing): CKT questions repeat these often, and CKT must be passed.",
+      "Typing practice: many CHSL candidates clear the written exam but fail the typing or skill test, which they could have passed with daily practice."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "Is SSC CHSL syllabus at 12th level?",
+     "The eligibility is Class 12, but most topics, especially Maths, are at Class 10 level. English and reasoning are at the level of general competitive exams, not of the Class 12 board syllabus."
+    ],
+    [
+     "Which subject carries the most marks in CHSL Tier 2?",
+     "English. It has 40 questions worth 120 marks out of the 360 marks of Sections I and II that decide merit. Maths and Reasoning carry 90 marks each, and GA carries 60."
+    ],
+    [
+     "Is the CHSL syllabus the same as CGL?",
+     "The topics are similar, but CHSL questions are easier, Tier 2 has fewer English and GA questions, there is no Statistics or Finance paper, and CHSL has a typing or data-entry skill test in place of CGL's DEST."
+    ],
+    [
+     "Is statistics asked in CHSL?",
+     "Yes, in Tier 2 Mathematical Abilities: tables and graphs, mean, median, mode, standard deviation and simple probability. It is not listed in Tier 1, so add it after finishing the Tier 1 topics."
+    ]
+   ]
+  },
+  "exam-pattern": {
+   "intro": [
+    "CHSL runs in two computer based tiers. Tier 1 has 100 questions in 60 minutes with four 15-minute sectional timers, and its only job is to shortlist candidates for Tier 2. Tier 2 is the real exam: Session I holds Sections I to III in 2 hours 15 minutes, and Session II, on the same day, holds the skill test for DEO or the typing test for LDC/JSA.",
+    "Marks change between the tiers. Tier 1 gives 2 marks for a correct answer and deducts 0.50 for a wrong one. Tier 2 gives 3 marks and deducts 1 mark. Each section must be cleared, and separate cut-offs may be fixed for three post groups: DEO in the ministries that need Science with Maths, other DEO posts, and LDC/JSA. Your post choices therefore decide which cut-off applies to you."
+   ],
+   "sections": [
+    {
+     "h": "How the final merit is made",
+     "points": [
+      "Minimum qualifying marks in Tier 1 and in each of Sections I, II and III of Tier 2 are 30% for UR, 25% for OBC/EWS and 20% for the other categories.",
+      "Merit is the total of Section I and Section II of Tier 2 (360 marks). The CKT and the skill or typing test only need to be passed.",
+      "Scores from different shifts are normalised using SSC's method, and the normalised score decides merit and cut-off.",
+      "Tie-break order: Section I marks of Tier 2, then Tier 1 marks, then date of birth with the older candidate first. Tier 1 marks therefore matter if there is a tie.",
+      "Once you get your first available preference on merit, you are not considered for any other post, so the order in the option form is binding."
+     ]
+    },
+    {
+     "h": "Time management",
+     "points": [
+      "Tier 1: 15 minutes per section is about 36 seconds per question. In GA, answer at once or skip, and use the time saved on English passages.",
+      "Tier 2 Section I: 30 minutes for 30 Maths questions and 30 minutes for 30 Reasoning questions. Go through each section twice, answering the easy questions first.",
+      "Tier 2 Section II: 40 minutes for 40 English questions and 20 minutes for 20 GA questions. Keep about 15 minutes for the two comprehension passages.",
+      "CKT: 15 minutes for 15 questions. There is time to read each option carefully, which matters because a wrong answer costs 1 mark.",
+      "Typing test: 10 minutes. 35 wpm in English is about 10,500 key depressions per hour, and 30 wpm in Hindi is about 9,000."
+     ]
+    },
+    {
+     "h": "Common mistakes in the CHSL format",
+     "points": [
+      "Choosing Hindi typing in the form without practising the Mangal font: the medium chosen in the application cannot be changed later.",
+      "Underestimating the DEO test for the ministries needing Science with Maths. It requires 15,000 key depressions per hour, which means typing almost all of a 3,700–4,000 key passage in 15 minutes.",
+      "Guessing in Tier 2 at the same rate as in Tier 1: the penalty rises from a quarter to a third of the question's marks.",
+      "Neglecting the CKT: failing it removes a candidate from merit, however high their score in Sections I and II."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "How many marks decide the CHSL final merit?",
+     "360 marks: Section I (Maths and Reasoning, 180) plus Section II (English and GA, 180) of Tier 2. Tier 1, the CKT and the skill or typing test do not add marks, but each must be qualified."
+    ],
+    [
+     "How is a tie broken in SSC CHSL?",
+     "As per the 2026 notice, the candidate with more marks in Tier 2 Section I ranks higher. If still tied, Tier 1 marks are compared, and then the older candidate ranks higher."
+    ],
+    [
+     "What is the DEO skill test speed in CHSL?",
+     "15,000 key depressions per hour for DEO posts in the specified ministries (Consumer Affairs, Food and Public Distribution, SSC, Culture) and 8,000 per hour for other DEO posts, each tested over 15 minutes on an English passage."
+    ],
+    [
+     "Can I change my typing test language after applying for CHSL?",
+     "No. The choice of Hindi or English for the LDC/JSA typing test, made in the online form, is final. Choose the language you can type faster and more accurately in."
+    ]
+   ]
+  },
+  "eligibility": {
+   "intro": [
+    "CHSL eligibility is simple compared with CGL: one age band, 18 to 27 years, for all posts, and Class 12 pass as the basic qualification. Only one post group has an extra subject condition. Because the posts are clerical and data-entry jobs with no physical test (except in BRO), most rejections come from paperwork rather than from the eligibility rules themselves.",
+    "Two different dates matter. Age is counted on 1 August of the exam year (1 August 2026 for the 2026 cycle), while the qualification must be held by the cut-off date given in the notice, which was 7 October 2026 in that cycle. Read both dates in your cycle's notice, because a Class 12 result declared late can still be accepted if it comes before the qualification cut-off date."
+   ],
+   "sections": [
+    {
+     "h": "Age calculation with an example",
+     "points": [
+      "2026 notice: candidates born between 02-08-1999 and 01-08-2008 were eligible without relaxation.",
+      "A UR candidate born on 10-03-1999 was too old by a few months, so they could not apply.",
+      "The same candidate with an OBC certificate gets 3 years more, so anyone born on or after 02-08-1996 qualifies, and they become eligible.",
+      "SC/ST candidates get 5 years and PwBD candidates 10 years more (13 for OBC and 15 for SC/ST PwBD), as per the notice.",
+      "Age is taken from the date of birth in your matriculation certificate, not from any later document."
+     ]
+    },
+    {
+     "h": "Post-wise differences",
+     "points": [
+      "LDC/JSA (Level 2): Class 12 in any stream; typing test of 35 wpm in English or 30 wpm in Hindi.",
+      "DEO/DEO Grade A in the Ministry of Consumer Affairs, Food and Public Distribution, the Staff Selection Commission and the Ministry of Culture: Class 12 in the Science stream with Mathematics.",
+      "Other DEO posts: Class 12 in any stream, with a skill test of 8,000 key depressions per hour.",
+      "LDC posts in BRO are for men only and include physical standards; read the BRO annexure before ranking them.",
+      "There is no limit on the number of attempts for CHSL; only the upper age limit stops you from applying again."
+     ]
+    },
+    {
+     "h": "Documents and common rejection reasons",
+     "points": [
+      "Name, date of birth and parents' names must be written exactly as in the Class 10 certificate; a mismatch can lead to cancellation at verification.",
+      "The live photo must be clear, without cap or spectacles. Capturing a photo of an old photograph leads to rejection, unless Aadhaar-based authentication was used.",
+      "Category, EWS and PwBD certificates must be in the format given in the notice and valid on the dates it states.",
+      "Applications with unpaid fees, and multiple applications from one person, are rejected.",
+      "PwBD candidates seeking exemption from typing must bring a Civil Surgeon's certificate in the prescribed format."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "Can a Class 12 appearing student apply for SSC CHSL?",
+     "Yes, provided the result is declared and the qualification is held by the cut-off date in the notice (07-10-2026 in the 2026 notice). Without proof of passing by that date, the candidature is cancelled at verification."
+    ],
+    [
+     "Is Science stream required for CHSL?",
+     "Only for DEO and DEO Grade A posts in the Ministry of Consumer Affairs, Food and Public Distribution, the SSC and the Ministry of Culture, where Class 12 must be in Science with Mathematics. All other CHSL posts accept any stream."
+    ],
+    [
+     "Can graduates apply for SSC CHSL?",
+     "Yes. The minimum qualification is Class 12, and a higher qualification does not make you ineligible. Many graduates write CHSL alongside CGL, since the syllabus is similar and preparation for one supports the other."
+    ],
+    [
+     "What is the CHSL age limit for OBC candidates?",
+     "Up to 30 years, the general 27 plus 3 years. In the 2026 cycle, an OBC candidate born on or after 02-08-1996 and not later than 01-08-2008 was eligible, subject to a valid OBC certificate."
+    ]
+   ]
+  },
+  "preparation-strategy": {
+   "intro": [
+    "A CHSL plan has three parts that need different kinds of practice: the Tier 1 speed test, the Tier 2 accuracy test, and the typing or skill test in Session II. Most candidates plan only for the written exam and start typing in the final weeks, which is the most common reason qualified candidates miss out on a post. A good plan builds all three skills side by side from the first month.",
+    "Most of the CHSL syllabus is school-level, so a 4–6 month plan works well for a candidate with an average base. Weekly time should follow the Tier 2 marks: English (120 marks) first, then Maths and Reasoning (90 each), and GA (60) last. Typing gets a short daily slot from the first week, as speed builds slowly over months and cannot be crammed in the final week."
+   ],
+   "sections": [
+    {
+     "h": "Sample daily timetable",
+     "points": [
+      "Full-time (7–8 hours): 2 hours English, 2 hours Maths, 1 hour Reasoning, 1 hour GA, 30 minutes typing, and 1 hour of mocks or revision.",
+      "Working or college student (3 hours): 1 hour English, 1 hour Maths, 30 minutes Reasoning or GA on alternate days, and 20 minutes of typing.",
+      "Weekend for working aspirants: one full Tier 1 mock and its analysis on Saturday, and revision plus a typing test on Sunday.",
+      "DEO aspirants for the 15,000 key-depression posts should give typing 30–45 minutes a day, as that speed takes months to reach."
+     ]
+    },
+    {
+     "h": "First attempt vs repeat attempt",
+     "points": [
+      "First attempt: cover the full Tier 1 syllabus in about three months, then move to mocks. Leave statistics and CKT for after Tier 1.",
+      "Repeat attempt: compare your last Tier 2 scores in Sections I and II. If English was low, work on it first, since it carries the most marks.",
+      "Repeaters who failed the typing or skill test should take a timed typing test every day.",
+      "Graduates writing both CGL and CHSL can use one plan, adding only the CGL Tier 2 depth and CHSL typing on top."
+     ]
+    },
+    {
+     "h": "Last 30 days and previous papers",
+     "points": [
+      "Days 30–15: one full Tier 1 mock every other day; on the days in between, revise topics from your error notebook.",
+      "Days 15–5: revise vocabulary lists, formulas and GA notes; take a 10-minute typing test every day in your chosen medium.",
+      "Last 5 days: light mocks only, check the exam centre and keep your admit card and ID ready.",
+      "Solve CHSL papers from the last three cycles shift-wise. Note the GA topics that repeat, such as Indian culture, polity and sports.",
+      "Download the answer key and your response sheet from ssc.gov.in while the link is open, and analyse it like a mock."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "How many months are needed to prepare for CHSL?",
+     "Four to six months is usually enough for a candidate with a reasonable Class 10 base. Add one or two months if your English or arithmetic is weak, and start typing practice in the first month whatever your level."
+    ],
+    [
+     "When should I start typing practice for CHSL?",
+     "From the first month. Practise 15–20 minutes a day in the medium chosen in the form. DEO aspirants for the 15,000 key-depression posts need longer daily practice, as that speed takes months to build."
+    ],
+    [
+     "Can I prepare for CHSL and CGL together?",
+     "Yes. The subjects overlap almost fully. Prepare to CGL depth in Maths and English, add CHSL typing practice, and take mocks of both exams in the weeks before each one."
+    ],
+    [
+     "How should I use CHSL previous year papers?",
+     "Solve them under exam conditions with the timer, one shift at a time. Then list repeated question types, especially in GA and English vocabulary, and revise those lists in the last month."
+    ]
+   ]
+  },
+  "books": {
+   "intro": [
+    "CHSL needs fewer books than most aspirants buy. The listed books cover more than CHSL asks, so the skill lies in choosing chapters. Use previous CHSL papers as the guide: if a topic has not appeared in recent CHSL shifts, do not spend long on its advanced exercises in reference books. Mark the chapters CHSL actually tests in the index of each book, and leave the rest for later if time allows.",
+    "Your typing practice does not come from a book, but it needs as much planning as the written subjects. A free typing tutor with an SSC-style 10-minute or 15-minute test mode is enough. Hindi-medium candidates must practise in Mangal font, since the notice allows no other font. English-medium LDC aspirants should aim for 35 wpm with very few errors, and DEO aspirants should practise long passages, not short sentences."
+   ],
+   "sections": [
+    {
+     "h": "How to use the listed books",
+     "points": [
+      "R.S. Aggarwal Quantitative Aptitude: use the arithmetic chapters fully, and do the basic exercises for algebra and geometry; skip topics like stocks, shares and logarithms.",
+      "Rajesh Verma Fast Track Arithmetic: use its short methods for percentage, ratio and time and work, which help the 15-minute Tier 1 section.",
+      "R.S. Aggarwal Reasoning: verbal and non-verbal sections both matter; skip the long logical-puzzle chapters, which CHSL seldom asks.",
+      "S.P. Bakshi Objective English: practise error spotting, fill in the blanks, idioms and one-word substitution. Use Wren & Martin only to look up rules for the questions you get wrong.",
+      "Lucent GK: read history, polity, geography and science; keep current affairs from a monthly source."
+     ]
+    },
+    {
+     "h": "Reading order and what is enough",
+     "points": [
+      "Month 1: arithmetic from R.S. Aggarwal or Rajesh Verma, Bakshi grammar, and NCERT science for Classes 6–10.",
+      "Months 2–3: algebra, geometry and trigonometry basics, reasoning chapters, Lucent GK, and Arihant computer awareness.",
+      "Month 4 onwards: Kiran CHSL chapter-wise solved papers become your main book.",
+      "Enough means you can solve most CHSL questions on a topic without looking at the answers. You do not need to finish every exercise in the reference books."
+     ]
+    },
+    {
+     "h": "Free official and open resources",
+     "points": [
+      "ssc.gov.in: the full CHSL notice, with the syllabus, typing rules and post-wise qualifications.",
+      "Answer keys and response sheets, put up for a limited window after each tier; save them for later practice.",
+      "NCERT Science and Social Science for Classes 6–10 (free on ncert.nic.in): the base for most CHSL GA questions.",
+      "The SSC evaluation guidelines for the skill and typing tests, put up on the Commission's website, as mentioned in the notice."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "Which is the best book for CHSL English?",
+     "S.P. Bakshi's Objective General English, used with CHSL previous papers. It covers the question types CHSL asks. Use Wren & Martin only as a grammar reference for the rules you keep getting wrong."
+    ],
+    [
+     "Do I need advance Maths books for CHSL?",
+     "Usually not. CHSL algebra, geometry and trigonometry questions are easier than CGL's. The basic chapters of R.S. Aggarwal plus CHSL previous papers are generally enough. Add more only if your mock scores in these topics stay low."
+    ],
+    [
+     "Which book should I use for CHSL typing practice?",
+     "No book is needed. Use a typing tutor with timed tests and type passages of about 2,000 key depressions. Practise in English or in Hindi with Mangal font, matching your choice in the form."
+    ],
+    [
+     "Is Lucent GK enough for CHSL?",
+     "Lucent covers most static GA, and NCERT science fills in the gaps. Add a monthly current affairs source for the last 6–12 months. With only 20 GA questions in Tier 2, this is usually enough."
+    ]
+   ]
+  },
+  "mock-tests": {
+   "intro": [
+    "CHSL mocks have to train two different habits. Tier 1 mocks are about speed: 100 questions in four 15-minute blocks. Tier 2 mocks are about accuracy: 3-mark questions with a 1-mark penalty and fixed sectional times. You also need typing mocks, because the skill or typing test is the stage where many candidates fail. A written score that is good enough for merit does not help if the typing test is not passed on the same day.",
+    "Start full Tier 1 mocks after you finish arithmetic, basic grammar and the main reasoning types, usually around month two or three. Before that, short topic tests teach more. Track every mock score in a simple table, with section-wise marks and time used, so you can see which section is holding your total back. A score that stays flat for three or four mocks means it is time to go back to topic practice."
+   ],
+   "sections": [
+    {
+     "h": "How many and how often",
+     "points": [
+      "Month 2–3: one full Tier 1 mock a week and two or three topic tests on alternate days.",
+      "Last 6–8 weeks before Tier 1: three to four full mocks a week, for about 25 to 35 in total.",
+      "Between Tier 1 and Tier 2: two Tier 2 mocks a week, with Sections I to III in one 2 hours 15 minutes sitting.",
+      "Typing: a full 10-minute (LDC/JSA) or 15-minute (DEO) test every day in the final month before Tier 2."
+     ]
+    },
+    {
+     "h": "Section-wise analysis",
+     "points": [
+      "English: sort your wrong answers into grammar, vocabulary and passage questions, and work on the group with the most errors.",
+      "Maths: note any question that took over 90 seconds; plan to skip it on the first pass next time.",
+      "Reasoning: most errors come from careless reading in coding and series; mark these separately from questions you did not know.",
+      "GA: if most wrong answers come from one subject, such as art and culture or science, revise that subject from your notes.",
+      "Add up the marks lost to negative marking in every mock; in Tier 2 this number should keep falling."
+     ]
+    },
+    {
+     "h": "Attempt strategy and our free tests",
+     "points": [
+      "Tier 1: with a 0.50 penalty on a 2-mark question, a guess after removing two options adds marks on average, so attempt it.",
+      "Tier 2: answer when you have ruled out at least two options. A blind guess among four loses marks on average.",
+      "Our free SSC CHSL Tier 1 full mock follows the 2026 pattern of four 25-question sections. Take it with the timer and no breaks.",
+      "Use our free topic tests on percentage, algebra, geometry, English grammar, vocabulary, polity and science to fix the chapters your mock analysis shows are weak.",
+      "No login is needed, so keep your own record of scores and error types after each attempt."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "How many mocks should I take for SSC CHSL?",
+     "About 25–35 full Tier 1 mocks and 10–15 Tier 2 mocks are usually enough, with a typing test most days before Tier 2. Careful analysis of each mock matters more than the total number."
+    ],
+    [
+     "Should I guess answers in CHSL?",
+     "In Tier 1, a guess after ruling out two options is worth taking. In Tier 2, where a wrong answer costs 1 of 3 marks, avoid blind guesses and answer only when at least two options are ruled out."
+    ],
+    [
+     "Are typing mocks needed for CHSL?",
+     "Yes. The typing and skill tests are qualifying, and many candidates fail them. Take timed tests of 10 minutes (LDC/JSA) or 15 minutes (DEO) regularly, in the medium you chose in the form."
+    ],
+    [
+     "Is the Employment Junction CHSL mock free?",
+     "Yes. Our CHSL Tier 1 full mock and topic tests are free and need no login. They follow the four-section, 100-question Tier 1 pattern with 0.50 negative marking, so the timing feels like the real exam."
+    ]
+   ]
+  }
+ }
 }
