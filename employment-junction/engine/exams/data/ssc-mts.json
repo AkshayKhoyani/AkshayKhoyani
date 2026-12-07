@@ -298,24 +298,48 @@
  },
  "books": [
   {
-   "subject": "Mathematics",
+   "subject": "Numerical and Mathematical Ability",
    "items": [
     [
      "Quantitative Aptitude for Competitive Examinations",
-     "R.S. Aggarwal"
+     "R.S. Aggarwal (S. Chand)"
     ],
     [
      "Fast Track Objective Arithmetic",
      "Rajesh Verma (Arihant)"
+    ],
+    [
+     "Fast Track Objective Arithmetic (Hindi)",
+     "Rajesh Verma (Arihant)"
+    ],
+    [
+     "SSC Mathematics Chapterwise Solved Papers",
+     "Kiran Prakashan"
+    ],
+    [
+     "SSC Mathematics Chapterwise Solved Papers (Hindi)",
+     "Kiran Prakashan"
     ]
    ]
   },
   {
-   "subject": "Reasoning",
+   "subject": "Reasoning Ability and Problem Solving",
    "items": [
     [
      "A Modern Approach to Verbal & Non-Verbal Reasoning",
-     "R.S. Aggarwal"
+     "R.S. Aggarwal (S. Chand)"
+    ],
+    [
+     "A New Approach to Reasoning Verbal & Non-Verbal",
+     "B.S. Sijwalii & Indu Sijwali (Arihant)"
+    ],
+    [
+     "A New Approach to Reasoning Verbal & Non-Verbal (Hindi)",
+     "B.S. Sijwalii & Indu Sijwali (Arihant)"
+    ],
+    [
+     "SSC Reasoning Chapterwise Solved Papers",
+     "Kiran Prakashan"
     ]
    ]
   },
@@ -323,17 +347,29 @@
    "subject": "General Awareness",
    "items": [
     [
-     "NCERT Social Science & Science (Classes 6–10)",
-     "NCERT"
-    ],
-    [
      "Lucent's General Knowledge",
      "Lucent Publications"
+    ],
+    [
+     "Samanya Gyan (Hindi)",
+     "Lucent Publications"
+    ],
+    [
+     "General Knowledge",
+     "Manohar Pandey (Arihant)"
+    ],
+    [
+     "Samanya Gyan (Hindi)",
+     "Manohar Pandey (Arihant)"
+    ],
+    [
+     "NCERT Social Science & Science (Classes 6–10)",
+     "NCERT"
     ]
    ]
   },
   {
-   "subject": "English",
+   "subject": "English Language and Comprehension",
    "items": [
     [
      "Objective General English",
@@ -341,7 +377,15 @@
     ],
     [
      "High School English Grammar and Composition",
-     "Wren & Martin"
+     "Wren & Martin (S. Chand)"
+    ],
+    [
+     "SSC English Chapterwise Solved Papers",
+     "Kiran Prakashan"
+    ],
+    [
+     "Plinth to Paramount (English for General Competitions)",
+     "Neetu Singh (KD Publications)"
     ]
    ]
   },
@@ -351,6 +395,40 @@
     [
      "SSC MTS Chapter-wise Solved Papers",
      "Kiran Prakashan"
+    ],
+    [
+     "SSC MTS Chapter-wise Solved Papers (Hindi)",
+     "Kiran Prakashan"
+    ],
+    [
+     "SSC MTS Chapterwise Solved Papers (Hindi)",
+     "Youth Competition Times"
+    ]
+   ]
+  },
+  {
+   "subject": "Practice Sets / Mock Papers",
+   "items": [
+    [
+     "SSC MTS Practice Sets",
+     "Arihant"
+    ],
+    [
+     "SSC MTS & Havaldar Practice Sets (Hindi)",
+     "Agrawal Examcart"
+    ]
+   ]
+  },
+  {
+   "subject": "Complete Guide",
+   "items": [
+    [
+     "SSC MTS Multi Tasking (Non-Technical) Staff Guide",
+     "Arihant"
+    ],
+    [
+     "SSC MTS Multi Tasking (Non-Technical) Staff Guide (Hindi)",
+     "Arihant"
     ]
    ]
   }

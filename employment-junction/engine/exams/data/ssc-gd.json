@@ -336,29 +336,65 @@
    "items": [
     [
      "Quantitative Aptitude for Competitive Examinations",
-     "R.S. Aggarwal"
+     "R.S. Aggarwal (S. Chand)"
     ],
     [
      "Fast Track Objective Arithmetic",
      "Rajesh Verma (Arihant)"
+    ],
+    [
+     "Fast Track Objective Arithmetic (Hindi)",
+     "Rajesh Verma (Arihant)"
+    ],
+    [
+     "SSC Mathematics Chapterwise Solved Papers",
+     "Kiran Prakashan"
+    ],
+    [
+     "SSC Mathematics Chapterwise Solved Papers (Hindi)",
+     "Kiran Prakashan"
     ]
    ]
   },
   {
-   "subject": "Reasoning",
+   "subject": "General Intelligence and Reasoning",
    "items": [
     [
      "A Modern Approach to Verbal & Non-Verbal Reasoning",
-     "R.S. Aggarwal"
+     "R.S. Aggarwal (S. Chand)"
+    ],
+    [
+     "A New Approach to Reasoning Verbal & Non-Verbal",
+     "B.S. Sijwalii & Indu Sijwali (Arihant)"
+    ],
+    [
+     "A New Approach to Reasoning Verbal & Non-Verbal (Hindi)",
+     "B.S. Sijwalii & Indu Sijwali (Arihant)"
+    ],
+    [
+     "SSC Reasoning Chapterwise Solved Papers",
+     "Kiran Prakashan"
     ]
    ]
   },
   {
-   "subject": "General Knowledge",
+   "subject": "General Knowledge and General Awareness",
    "items": [
     [
      "Lucent's General Knowledge",
      "Lucent Publications"
+    ],
+    [
+     "Samanya Gyan (Hindi)",
+     "Lucent Publications"
+    ],
+    [
+     "General Knowledge",
+     "Manohar Pandey (Arihant)"
+    ],
+    [
+     "Samanya Gyan (Hindi)",
+     "Manohar Pandey (Arihant)"
     ],
     [
      "NCERT Social Science & Science (Classes 6–10)",
@@ -372,6 +408,14 @@
     [
      "Objective General English",
      "S.P. Bakshi (Arihant)"
+    ],
+    [
+     "High School English Grammar and Composition",
+     "Wren & Martin (S. Chand)"
+    ],
+    [
+     "SSC English Chapterwise Solved Papers",
+     "Kiran Prakashan"
     ]
    ]
   },
@@ -381,6 +425,14 @@
     [
      "Samanya Hindi",
      "Lucent Publications"
+    ],
+    [
+     "Adhunik Hindi Vyakaran aur Rachna",
+     "Vasudevnandan Prasad (Bharati Bhawan)"
+    ],
+    [
+     "Sampoorna Hindi Vyakaran aur Rachna",
+     "Arvind Kumar (Lucent Publications)"
     ]
    ]
   },
@@ -390,6 +442,40 @@
     [
      "SSC GD Constable Solved Papers",
      "Kiran Prakashan"
+    ],
+    [
+     "SSC GD Constable Solved Papers (Hindi)",
+     "Kiran Prakashan"
+    ],
+    [
+     "SSC GD Constable Chapterwise Solved Papers (Hindi)",
+     "Youth Competition Times"
+    ]
+   ]
+  },
+  {
+   "subject": "Practice Sets / Mock Papers",
+   "items": [
+    [
+     "SSC GD Constable Practice Sets (Hindi)",
+     "Agrawal Examcart"
+    ],
+    [
+     "SSC GD Constable Practice Sets",
+     "Arihant"
+    ]
+   ]
+  },
+  {
+   "subject": "Complete Guide",
+   "items": [
+    [
+     "SSC GD Constable Guide",
+     "Arihant"
+    ],
+    [
+     "SSC GD Constable Guide (Hindi)",
+     "Arihant"
     ]
    ]
   }
