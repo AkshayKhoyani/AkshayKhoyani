@@ -126,6 +126,8 @@ Har reel mein apne nakli FOLLOW/REPOST button nahi. `engine/engage.js` se Instag
 
 - 6 Dec Sunday "Dividend · Bonus · Split" reel (5 companies, 49s, NEWS CITY, 7 PM): ~21 ghante mein 13,437 views, reach 10,574, 206 likes, 263 saves, 153 shares, 10 comments, avg watch 15.7s. Isi din subah 10:31 wali IPO reel: 5,355 views, 43 saves. Seekh: "list + dates + 1 seekh line (T+1)" wala utility format sabse zyada save hota hai; D slot jaari rakho, hook mein sabse chaunkane wala action (5:1 bonus) pehle.
 
+- 7 Dec "Reliance kitna bada hai?" explainer (61s, custom 2D magazine design, 7 PM): ~20 ghante mein sirf 1,474 views, 13 likes, 6 saves, 2 shares, avg watch 11.1s (61s ka 18%). Usi waqt 6 Dec D reel 17,333 views / 312 saves. Seekh: (1) bina khabar wala evergreen explainer hamari audience par nahi chalta (pehle bhi 274–761 views), (2) 61s bahut lamba, log ~11s mein chale gaye, (3) "Morocco GDP" hook dur ki baat hai, viewer ke kaam ka nahi. Aage: explainer sirf kisi khabar ke din (results, IPO, bada event), 30–35s, hook mein viewer ke kaam ki baat; aur pehle Instagram "Trial reel" se test.
+
 ### 23 Nov: weekly calendar reel = 5,887 views, 80 follows, 81 saves, 52 shares
 - "Kal / aaj" mat bolo, **date bolo** (jaise "23 November 2026 ko"). Voice aur screen dono par.
 - Reel **≤ 35–40 sec**. 63 sec wali reel ka average watch 20 sec tha.
