@@ -102,7 +102,10 @@ Repeat violation par account suspend ho sakta hai, isliye VOICE (TTS) text mein 
 - Loan/udhaar se darana ya kisi ko pressure dena.
 Shak ho to line ko neutral, educational tone mein likho ("Business mein paisa ghoomta kaise hai?").
 
-## Engagement pointers (user request 29 Nov)
+## Engagement (user 7 Dec 2026, NAYA niyam)
+Like/Follow/Repost/Save ab **sirf ek jagah**: neeche ek fixed animated action bar (`engine/actionbar.js`, NEWS CITY mein apne aap). Instagram UI ki taraf alag-alag jagah pointers (engage.js) BAND. Custom scene mein: `actionBar(ctx, t, { start: 2.6, end: total - 1.5, ctaStart, y: 1690 })`, captions us bar se upar rakho.
+
+## (PURANA, ab band) Engagement pointers (user request 29 Nov)
 Har reel mein apne nakli FOLLOW/REPOST button nahi. `engine/engage.js` se Instagram ke ASLI buttons ki taraf ishaara: 👇 Follow (neeche-baayein, username ke paas), 👉 Like ❤️ / Comment 💬 / Share ✈️ (daayein column). NEWS CITY mein ye pehle se laga hai; custom scene mein `engagement(ctx, t, { total, plan })` use karo aur share ke waqt captions chhupao (`isOn`).
 
 ## Kabhi mat karo
