@@ -1,0 +1,16 @@
+{
+ "voice": "7b9mYhmnp0y2qSH1FnBL",
+ "model": "eleven_v4",
+ "voice_settings": {"stability": 0.5, "similarity_boost": 0.8},
+ "speed": 1.2, "lead": 0.1, "gap": 0.15, "tail": 0.6,
+ "lines": [
+  {"text": "[dramatic]| नौ_दिसंबर:|9_December: Eternal छह_परसेंट|6% उछला!|uchhla! और|Aur दस_दिसंबर_को|10_December_ko Fed और|aur US महंगाई!|mahangai!", "min": 3.6},
+  {"text": "पार्ट_वन,|Part_1, नौ_दिसंबर_का|9_December_ka हिसाब।|hisaab. Nifty पच्चीस_हज़ार_नौ_सौ_तिरसठ,|25,963, अट्ठाईस|28 point ऊपर।|upar. Sensex भी|bhi हल्का_ऊपर।|halka_upar."},
+  {"text": "[excited]| IT सबसे_ऊपर,|sabse_upar, डेढ़_परसेंट|1.4%. HCL_Tech तीन_परसेंट,|3%, Infosys दो_परसेंट।|2%. PSU_bank भी|bhi ऊपर।|upar."},
+  {"text": "[concerned]| Realty सबसे_नीचे,|sabse_neeche, Adani_Enterprises दो_परसेंट|2% गिरा।|gira. वजह:|Wajah: Fed से_पहले|se_pehle सावधानी।|saavdhaani."},
+  {"text": "[excited]| पार्ट_टू,|Part_2, दस_दिसंबर_का|10_December_ka प्लान।|plan. पहला:|Pehla: रात_साढ़े_बारह_बजे|raat_12:30_baje Fed का|ka फ़ैसला,|faisla, सुबह|subah market पर|par नज़र।|nazar.", "min": 5.0},
+  {"text": "दूसरा:|Doosra: शाम_सात_बजे|shaam_7_baje अमेरिका_का|America_ka CPI, यानी|yaani महंगाई_का_data.|mahangai_ka_data."},
+  {"text": "तीसरा:|Teesra: Milestone_Gears और|aur Mehta_Hitech IPO का|ka आखिरी_दिन,|aakhri_din, और|aur Sensex की|ki weekly_expiry."},
+  {"text": "Fed के_बाद|ke_baad market ऊपर?|upar? ऊपर_एक,|Upar_1, नीचे_दो|neeche_2 comment करो,|karo, और|aur Finance_Junction follow_करो!|follow_karo!", "min": 3.6}
+ ]
+}
