@@ -1,25 +1,24 @@
-# Google index status – 2026-12-07 08:47 UTC
+# Google index status – 2026-12-09 09:25 UTC
 
-**1 of 1413 sitemap URLs are indexed (0%).**
+**1 of 1500 sitemap URLs are indexed (0%).**
 
 | Section | URLs | Indexed | Not indexed (reason: count) |
 |---|---|---|---|
-| mock-test | 277 | 0 | URL is unknown to Google: 276, Crawled - currently not indexed: 1 |
+| mock-test | 278 | 0 | URL is unknown to Google: 277, Crawled - currently not indexed: 1 |
 | private-jobs | 257 | 0 | URL is unknown to Google: 257 |
 | exam | 251 | 0 | URL is unknown to Google: 249, Crawled - currently not indexed: 2 |
-| jobs | 182 | 0 | URL is unknown to Google: 179, not checked yet: 3 |
-| results | 113 | 0 | URL is unknown to Google: 112, Crawled - currently not indexed: 1 |
-| admit-card | 85 | 0 | URL is unknown to Google: 84, Crawled - currently not indexed: 1 |
-| answer-key | 78 | 0 | URL is unknown to Google: 77, Crawled - currently not indexed: 1 |
-| exam-dates | 53 | 0 | URL is unknown to Google: 53 |
-| syllabus | 49 | 0 | URL is unknown to Google: 49 |
-| other pages | 35 | 0 | URL is unknown to Google: 35 |
+| jobs | 211 | 0 | URL is unknown to Google: 211 |
+| results | 133 | 0 | URL is unknown to Google: 132, Crawled - currently not indexed: 1 |
+| admit-card | 93 | 0 | URL is unknown to Google: 92, Crawled - currently not indexed: 1 |
+| answer-key | 92 | 0 | URL is unknown to Google: 91, Crawled - currently not indexed: 1 |
+| exam-dates | 59 | 0 | URL is unknown to Google: 59 |
+| syllabus | 56 | 0 | URL is unknown to Google: 56 |
+| other pages | 37 | 0 | URL is unknown to Google: 37 |
 | state/category hubs | 32 | 0 | URL is unknown to Google: 32 |
 | home | 1 | 1 | – |
 
 ## All reasons
 
-- URL is unknown to Google: 1403
+- URL is unknown to Google: 1493
 - Crawled - currently not indexed: 6
-- not checked yet: 3
 - indexed: 1
