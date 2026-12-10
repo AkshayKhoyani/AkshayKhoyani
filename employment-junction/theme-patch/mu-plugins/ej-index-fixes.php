@@ -91,3 +91,24 @@ add_filter( 'the_content', function ( $c ) {
 	if ( false === strpos( $c, 'ejp-share' ) ) { return $c; }
 	return preg_replace( '~<div class="ejp-share">.*?</div>\s*</div>~s', '', $c, 1 );
 }, 25 );
+
+/* ---------- 5: server page cache (Hostinger LiteSpeed) — faster responses for Googlebot ---------- */
+// guests only, 6 h lifetime (keeps guest nonces on cached pages valid: WP nonces live 12-24 h)
+add_action( 'send_headers', function () {
+	if ( is_admin() || is_user_logged_in() || ( defined( 'REST_REQUEST' ) && REST_REQUEST ) || 'GET' !== ( $_SERVER['REQUEST_METHOD'] ?? 'GET' ) ) {
+		header( 'X-LiteSpeed-Cache-Control: no-cache' );
+		return;
+	}
+	header( 'X-LiteSpeed-Cache-Control: public,max-age=21600' );
+} );
+add_action( 'template_redirect', function () {
+	if ( is_404() || is_search() || is_preview() ) { header( 'X-LiteSpeed-Cache-Control: no-cache', true ); }
+}, 0 );
+// any publish/update/delete purges the whole page cache so jobs and results are never stale
+function ej_lsc_purge_all() {
+	if ( ! headers_sent() ) { header( 'X-LiteSpeed-Purge: *' ); }
+}
+add_action( 'save_post', function ( $id ) { if ( ! wp_is_post_revision( $id ) ) { ej_lsc_purge_all(); } } );
+foreach ( array( 'deleted_post', 'trashed_post', 'edited_terms', 'wp_update_nav_menu', 'switch_theme', 'customize_save_after', 'update_option_sidebars_widgets' ) as $h ) {
+	add_action( $h, 'ej_lsc_purge_all' );
+}
