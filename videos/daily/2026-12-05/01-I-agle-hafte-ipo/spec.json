@@ -1,0 +1,23 @@
+{"seed": 35,
+ "hook": [["AGLE HAFTE 5 IPO 🔔"], ["Aakhri wala ₹1,494 Cr 💰", "#ffffff", "#0b2545"]],
+ "hookSub": "7–11 Dec · SAVE KARO 📌",
+ "stops": [
+  {"line": 1, "gate": ["SOM", "7–9 DEC", "1/5 🔩", "#f4cf6a"], "prop": {"type": "exchange", "text": "IPO"}, "label": "GUJARAT VICTORY FORGINGS", "labelBg": "#92400e",
+   "hud": {"value": "₹142–152", "label": "price band", "color": "gold"},
+   "callouts": [{"text": "1 lot = 98 shares", "at": 0.35, "color": "gold"}, {"text": "Issue ₹281.20 Cr", "at": 0.6, "color": "blue"}]},
+  {"line": 2, "gate": ["MANGAL", "8–10 DEC", "2/5 ⚙️", "#4ade80"], "prop": {"type": "exchange", "text": "IPO"}, "label": "MEHTA HITECH", "labelBg": "#166534",
+   "hud": {"value": "₹225–240", "label": "price band", "color": "green"},
+   "callouts": [{"text": "1 lot = 60 shares", "at": 0.35, "color": "gold"}, {"text": "Issue ₹153.50 Cr", "at": 0.6, "color": "blue"}]},
+  {"line": 3, "gate": ["MANGAL", "8–10 DEC", "3/5 🚜", "#4ade80"], "prop": {"type": "exchange", "text": "IPO"}, "label": "MILESTONE GEARS", "labelBg": "#166534",
+   "hud": {"value": "₹211–222", "label": "price band", "color": "green"},
+   "callouts": [{"text": "1 lot = 67 shares", "at": 0.35, "color": "gold"}, {"text": "Issue ₹975 Cr", "at": 0.6, "color": "blue"}]},
+  {"line": 4, "gate": ["BUDH", "9–11 DEC", "4/5 🏦", "#93c5fd"], "prop": {"type": "exchange", "text": "IPO"}, "label": "VERITAS FINANCE", "labelBg": "#1e3a8a",
+   "hud": {"value": "₹333–351", "label": "price band", "color": "blue"},
+   "callouts": [{"text": "1 lot = 42 shares", "at": 0.35, "color": "gold"}, {"text": "Issue ₹1,183.57 Cr", "at": 0.6, "color": "blue"}]},
+  {"line": 5, "gate": ["BUDH", "9–11 DEC", "5/5 SABSE BADA 💰", "#c084fc"], "prop": {"type": "exchange", "text": "IPO"}, "label": "INCRED HOLDINGS", "labelBg": "#581c87",
+   "hud": {"value": "₹123–130", "label": "price band", "color": "gold"},
+   "callouts": [{"text": "1 lot = 115 shares", "at": 0.35, "color": "gold"}, {"text": "Issue ₹1,494.05 Cr", "at": 0.6, "color": "blue"}]}
+ ],
+ "mascot": [{"line": 0, "mood": "shock"}, {"line": 1, "mood": "point"}, {"line": 2, "mood": "point"}, {"line": 3, "mood": "happy"}, {"line": 4, "mood": "point"}, {"line": 5, "mood": "think"}, {"line": 6, "mood": "thumbs", "to": 0.5}, {"line": 6, "mood": "wave", "at": 0.5}],
+ "cta": "Follow karo 🔔",
+ "endNote": "Data: Chittorgarh · IPO Watch · AngelOne (5 Dec 2026)\nRHP padho. Not investment advice."}

@@ -1,0 +1,62 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Brokerage sample</title><style>html,body{margin:0;background:#000}</style></head>
+<body><script type="module">
+import { mascot } from '/engine/mascot.js';
+const W = 1080, H = 1920, out = document.createElement('canvas'); out.width = W; out.height = H; out.id = 'out'; document.body.appendChild(out);
+const x = out.getContext('2d');
+await Promise.all(['900','800','700','600'].map(w => document.fonts.load(`${w} 40px Inter`))); await document.fonts.load('800 40px "JetBrains Mono"');
+await document.fonts.load('40px "Noto Color Emoji"', '📊👀🏭🚗✈️👇🔔🔁👆');
+const L = u => new Promise(r => { const i = new Image(); i.onload = () => r(i); i.src = u; });
+const [studio, vault, logo] = await Promise.all([L('./bg-studio.png'), L('./bg-vault.png'), L('/brand/logo-transparent.png')]);
+const F = (w, s) => `${w} ${s}px Inter, "Noto Color Emoji", sans-serif`, M = s => `800 ${s}px "JetBrains Mono", monospace`;
+const rr = (X, Y, w, h, r) => { x.beginPath(); x.roundRect(X, Y, w, h, r); };
+const C = { BUY: ['#16a34a', '#dcfce7'], ACCUMULATE: ['#d97706', '#fef3c7'], NEUTRAL: ['#64748b', '#f1f5f9'] };
+const fj = { ctx: x, overlays: [] };
+let mood = 'point'; await mascot(fj, { appear: -1, moods: [{ t0: -1, t1: 99, mood: 'point' }], pos: () => ({ x: 930, y: 1452, s: 0.56 }) });
+function bg(img) { x.save(); x.filter = 'blur(10px) saturate(1.2)'; x.drawImage(img, -30, -30, W + 60, H + 60); x.restore(); const g = x.createLinearGradient(0, 0, 0, H); g.addColorStop(0, 'rgba(2,6,23,0.65)'); g.addColorStop(0.5, 'rgba(2,6,23,0.4)'); g.addColorStop(1, 'rgba(2,6,23,0.75)'); x.fillStyle = g; x.fillRect(0, 0, W, H); }
+function chrome(n) {
+  x.save(); rr(48, 56, 92, 92, 22); x.fillStyle = '#fff'; x.fill(); x.drawImage(logo, 250, 75, 755, 755, 58, 66, 72, 72); x.restore();
+  x.font = F(900, 30); const t = 'BROKERAGE KI RAAY · NOV 2026'; const w = x.measureText(t).width + 40; rr(160, 72, w, 60, 30); x.fillStyle = '#f4cf6a'; x.fill(); x.fillStyle = '#0b2545'; x.textBaseline = 'middle'; x.textAlign = 'left'; x.fillText(t, 180, 103);
+  if (n) { x.font = M(30); x.textAlign = 'right'; x.fillStyle = '#fff'; x.fillText(n, 1030, 103); }
+  x.fillStyle = 'rgba(2,6,23,0.85)'; x.fillRect(0, 1700, W, 70); x.font = F(700, 24); x.fillStyle = '#cbd5e1'; x.textAlign = 'center';
+  x.fillText('Brokerage ki raay · hamari salah nahi · Not investment advice · Source: Business Standard', 540, 1736);
+}
+function footer() { [['🔔 FOLLOW', '#f4cf6a', 330], ['🔁 REPOST', '#ffffff', 700]].forEach(([l, c, X]) => { x.font = F(900, 38); const w = x.measureText(l).width + 60; rr(X - w / 2, 1590, w, 72, 36); x.fillStyle = c; x.fill(); x.fillStyle = '#0b1020'; x.textAlign = 'center'; x.fillText(l, X, 1628); }); }
+function caption(s) { x.font = F(800, 46); const w = x.measureText(s).width + 64; rr(540 - w / 2, 1460, w, 84, 20); x.fillStyle = 'rgba(17,19,26,0.94)'; x.fill(); x.fillStyle = '#fff'; x.textAlign = 'center'; x.fillText(s, 540, 1504); }
+function card(c) {
+  rr(70, 230, 940, 930, 44); x.fillStyle = 'rgba(255,255,255,0.97)'; x.shadowColor = 'rgba(0,0,0,0.4)'; x.shadowBlur = 40; x.fill(); x.shadowColor = 'transparent';
+  x.beginPath(); x.arc(190, 360, 70, 0, 7); x.fillStyle = '#eef2ff'; x.fill(); x.font = '80px "Noto Color Emoji"'; x.textAlign = 'center'; x.fillText(c.icon, 190, 368);
+  x.font = M(44); const tw = x.measureText(c.sym).width + 44; rr(290, 300, tw, 64, 14); x.fillStyle = '#0b2545'; x.fill(); x.fillStyle = '#f4cf6a'; x.textAlign = 'left'; x.fillText(c.sym, 312, 334);
+  x.font = F(900, 66); x.fillStyle = '#0b2545'; x.fillText(c.name, 290, 420);
+  x.font = F(600, 30); x.fillStyle = '#64748b'; x.fillText(c.sector, 290, 470);
+  x.fillStyle = '#e2e8f0'; x.fillRect(120, 530, 840, 3);
+  x.font = F(700, 32); x.fillStyle = '#64748b'; x.fillText('Brokerage', 120, 600);
+  x.font = F(900, 44); const bw = x.measureText(c.broker).width + 56; rr(120, 630, bw, 80, 40); x.fillStyle = '#e0e7ff'; x.fill(); x.fillStyle = '#1e3a8a'; x.fillText(c.broker, 148, 672);
+  const [fg, bgc] = C[c.rating]; x.save(); x.translate(760, 680); x.rotate(-0.08); x.font = F(900, c.rating.length > 6 ? 58 : 96);
+  const sw = x.measureText(c.rating).width + 70; rr(-sw / 2, -80, sw, 160, 24); x.fillStyle = bgc; x.fill(); x.lineWidth = 8; x.strokeStyle = fg; x.stroke(); x.fillStyle = fg; x.textAlign = 'center'; x.fillText(c.rating, 0, 6); x.restore();
+  x.fillStyle = '#e2e8f0'; x.fillRect(120, 790, 840, 3);
+  x.textAlign = 'left'; x.font = F(700, 32); x.fillStyle = '#64748b'; x.fillText('Brokerage ka target', 120, 860);
+  x.font = F(900, 110); x.fillStyle = '#0b2545'; x.fillText('₹' + c.target, 120, 960);
+  x.font = F(700, 32); x.fillStyle = '#64748b'; x.fillText('Report: ' + c.date, 120, 1060);
+  x.font = F(600, 26); x.fillStyle = '#94a3b8'; x.fillText('Target guarantee nahi hota', 120, 1120);
+}
+window.DUR = 4;
+window.renderFrame = t => {
+  const f = Math.floor(t + 1e-6); x.setTransform(1, 0, 0, 1, 0, 0); x.globalAlpha = 1; x.textBaseline = 'middle';
+  if (f === 0) { bg(studio); chrome('');
+    x.textAlign = 'center'; [['12 BADI COMPANIES', '#0b2545', '#ffffff', 330, 88], ['BROKERAGE KI RAAY 📊', '#ffffff', '#0b2545', 470, 80], ['Sab BUY nahi! 👀', '#ffffff', '#e11d48', 610, 76]].forEach(([s, fg, b, y, z]) => { x.font = F(900, z); const w = x.measureText(s).width + 80; rr(540 - w / 2, y - z * 0.8, w, z * 1.6, 28); x.fillStyle = b; x.fill(); x.fillStyle = fg; x.fillText(s, 540, y + 4); });
+    const syms = ['INDIGO','ZYDUSLIFE','TATASTEEL','HINDZINC','EICHERMOT','TMPV','TATAPOWER','M&M','BHARTIARTL','BEL','BANKBARODA','RELIANCE'];
+    syms.forEach((s, i) => { const X = 200 + (i % 3) * 340, Y = 800 + Math.floor(i / 3) * 110; x.font = M(34); const w = x.measureText(s).width + 36; rr(X - w / 2, Y - 34, w, 68, 14); x.fillStyle = 'rgba(11,37,69,0.92)'; x.fill(); x.strokeStyle = '#f4cf6a'; x.lineWidth = 3; x.stroke(); x.fillStyle = '#f4cf6a'; x.fillText(s, X, Y + 2); });
+    caption('12 badi companies par kya kaha?');
+  }
+  if (f === 1) { bg(studio); chrome('3 / 12'); card({ icon: '🏭', sym: 'TATASTEEL', name: 'Tata Steel', sector: 'Metal · Nifty 50', broker: 'Emkay', rating: 'BUY', target: '210', date: '23 Nov 2026' }); caption('Tata Steel: Emkay, Buy'); }
+  if (f === 2) { bg(vault); chrome('5 / 12'); card({ icon: '🏍️', sym: 'EICHERMOT', name: 'Eicher Motors', sector: 'Auto · Nifty 50', broker: 'Motilal Oswal', rating: 'NEUTRAL', target: '7,420', date: '16 Nov 2026' }); caption('Eicher: Motilal, Neutral'); }
+  if (f === 3) { bg(studio); chrome('');
+    x.textAlign = 'center'; x.font = F(900, 64); x.fillStyle = '#fff'; x.fillText('12 companies ka score', 540, 300);
+    [['7', 'BUY', '#16a34a'], ['1', 'ACCUMULATE', '#d97706'], ['4', 'NEUTRAL', '#64748b']].forEach(([n, l, c], i) => { const Y = 440 + i * 205; rr(140, Y - 90, 800, 180, 36); x.fillStyle = 'rgba(255,255,255,0.96)'; x.fill(); x.font = F(900, 120); x.fillStyle = c; x.textAlign = 'left'; x.fillText(n, 200, Y + 6); x.font = F(900, 64); x.fillText(l, 340, Y + 4); });
+    x.textAlign = 'center'; x.font = F(900, 50); rr(90, 1010, 900, 104, 30); x.fillStyle = '#e11d48'; x.fill(); x.fillStyle = '#fff'; x.fillText('Aur kis company ki raay chahiye? 👇', 540, 1064);
+    caption('Comment mein NSE code likho!');
+  }
+  footer(); fj.overlays.forEach(o => { x.save(); o(t); x.restore(); });
+};
+renderFrame(0); window.READY = true;
+</script></body></html>

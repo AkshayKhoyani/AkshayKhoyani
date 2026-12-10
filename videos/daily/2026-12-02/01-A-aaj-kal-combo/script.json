@@ -1,0 +1,17 @@
+{
+ "voice": "7b9mYhmnp0y2qSH1FnBL",
+ "model": "eleven_v4",
+ "voice_settings": {"stability": 0.5, "similarity_boost": 0.8},
+ "speed": 1.2, "lead": 0.1, "gap": 0.15, "tail": 0.6,
+ "lines": [
+  {"text": "[dramatic]| दो_दिसंबर:|2_December: Sensex आठ_सौ_बावन|852 point गिरा!|gira! और|Aur तीन_दिसंबर_को|3_December_ko क्या?|kya?", "min": 3.6},
+  {"text": "पार्ट_वन,|Part_1, दो_दिसंबर_का|2_December_ka हिसाब।|hisaab. Nifty पच्चीस_हज़ार_छह_सौ_सत्तर,|25,670, दो_सौ_तेईस|223 नीचे।|neeche. दो_दिन_में|Do_din_mein चार_सौ_अस्सी|480 point गए।|gaye."},
+  {"text": "[concerned]| IT सबसे_नीचे,|sabse_neeche, सवा_दो_परसेंट।|2.24%. TCS लगभग_चार_परसेंट|~4% गिरा।|gira."},
+  {"text": "वजह:|Wajah: RBI rate बढ़ने_का_डर,|badhne_ka_dar, और|aur crude छियानवे_डॉलर|$96 के_पार।|ke_paar."},
+  {"text": "पर|Par Trent पौने_चार_परसेंट|3.8% ऊपर,|upar, Adani_Ports दो_परसेंट|2% ऊपर।|upar."},
+  {"text": "[excited]| पार्ट_टू,|Part_2, तीन_दिसंबर_का|3_December_ka प्लान।|plan. पहला:|Pehla: Encube_Ethicals का|ka अट्ठाईस_सौ_करोड़_का|₹2,830_crore_ka IPO खुलेगा।|khulega.", "min": 5.0},
+  {"text": "दूसरा:|Doosra: Matangi_Rubber IPO का|ka आखिरी_दिन,|aakhri_din, और|aur Sensex की|ki weekly_expiry."},
+  {"text": "तीसरा:|Teesra: रात_साढ़े_आठ_बजे|Raat_8:30_baje US का|ka ISM_services data. और|Aur RBI का_फ़ैसला|ka_faisla चार_दिसंबर|4_December सुबह_दस_बजे।|subah_10_baje."},
+  {"text": "RBI rate बढ़ाएगा?|badhayega? हाँ_एक,|Haan_1, ना_दो|na_2 comment करो,|karo, और|aur Finance_Junction follow_करो!|follow_karo!", "min": 3.6}
+ ]
+}

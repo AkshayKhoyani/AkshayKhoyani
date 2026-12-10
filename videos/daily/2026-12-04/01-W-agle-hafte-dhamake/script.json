@@ -1,0 +1,15 @@
+{
+ "voice": "7b9mYhmnp0y2qSH1FnBL",
+ "model": "eleven_v4",
+ "voice_settings": {"stability": 0.5, "similarity_boost": 0.8},
+ "speed": 1.2, "lead": 0.1, "gap": 0.15, "tail": 0.6,
+ "lines": [
+  {"text": "[dramatic]| RBI ने|ne repo_rate छह_परसेंट|6% किया!|kiya! और|Aur अगले_हफ़्ते|agle_hafte चार_बड़े_धमाके।|4_bade_dhamake.", "min": 3.6},
+  {"text": "[serious]| पहले|Pehle recap: चार_दिसंबर_को|4_December_ko RBI ने|ne आधा_परसेंट|0.5% बढ़ाया।|badhaya. Nifty हफ़्ते_में|hafte_mein बानवे|92 point ऊपर,|upar, पच्चीस_हज़ार_सात_सौ|25,699 पर_बंद।|par_band."},
+  {"text": "धमाका_एक,|Dhamaka_1, सात_दिसंबर:|7_December: NSE का|ka नया_टाइम।|naya_time. F&O पौने_चार_बजे_तक,|3:45_tak, और|aur closing_auction साढ़े_तीन_से|3:30_se पौने_चार|3:40."},
+  {"text": "धमाका_दो:|Dhamaka_2: IPO की_लाइन।|ki_line. Milestone_Gears का|ka नौ_सौ_पचहत्तर_करोड़_का|₹975_crore_ka IPO, आठ_से_दस_दिसंबर।|8-10_December. और|Aur तीन_listing भी।|3_listing_bhi."},
+  {"text": "[serious]| धमाका_तीन,|Dhamaka_3, नौ_दिसंबर:|9_December: अमेरिका_के|America_ke Fed का|ka फ़ैसला।|faisla."},
+  {"text": "धमाका_चार,|Dhamaka_4, दस_दिसंबर:|10_December: शाम_सात_बजे|shaam_7_baje अमेरिका_की|America_ki महंगाई,|mahangai, CPI data."},
+  {"text": "[curious]| सबसे_बड़ा|Sabse_bada कौन?|kaun? एक,|1, दो,|2, तीन_या_चार?|3_ya_4? Comment करो,|karo, save करो,|karo, और|aur Finance_Junction follow_करो!|follow_karo!", "min": 4.6}
+ ]
+}

@@ -1,0 +1,16 @@
+{
+ "voice": "7b9mYhmnp0y2qSH1FnBL",
+ "model": "eleven_v4",
+ "voice_settings": {"stability": 0.5, "similarity_boost": 0.8},
+ "speed": 1.2, "lead": 0.1, "gap": 0.15, "tail": 0.6,
+ "lines": [
+  {"text": "[dramatic]| आठ_दिसंबर:|8_December: market सपाट,|sapaat, पर|par Titan तीन_परसेंट|3% चमका!|chamka! और|Aur नौ_दिसंबर_को|9_December_ko Fed का|ka फ़ैसला!|faisla!", "min": 3.6},
+  {"text": "पार्ट_वन,|Part_1, आठ_दिसंबर_का|8_December_ka हिसाब।|hisaab. Nifty पच्चीस_हज़ार_नौ_सौ_पैंतीस,|25,935, सिर्फ़_चौदह|sirf_14 point ऊपर।|upar. Sensex भी|bhi लगभग_सपाट।|lagbhag_sapaat."},
+  {"text": "[excited]| Realty और|aur consumer_durables दो_परसेंट|2% ऊपर।|upar. Titan तीन_परसेंट,|3%, HCL_Tech लगभग_तीन_परसेंट।|~3%."},
+  {"text": "[concerned]| पर|Par BEL तीन_परसेंट|3% गिरा,|gira, Axis_Bank दो_परसेंट।|~2%. वजह:|Wajah: Fed से_पहले|se_pehle सावधानी।|saavdhaani. Crude नब्बे_डॉलर_के_पास।|$90_ke_paas."},
+  {"text": "[excited]| पार्ट_टू,|Part_2, नौ_दिसंबर_का|9_December_ka प्लान।|plan. पहला:|Pehla: अमेरिका_के|America_ke Fed का|ka फ़ैसला,|faisla, India में|mein रात_लगभग_साढ़े_बारह_बजे।|raat_~12:30_baje.", "min": 5.0},
+  {"text": "दूसरा:|Doosra: Monomark और|aur Swara_Baby की|ki listing."},
+  {"text": "तीसरा:|Teesra: InCred और|aur Veritas_Finance के|ke IPO खुलेंगे,|khulenge, और|aur Gujarat_Victory का|ka आखिरी_दिन।|aakhri_din."},
+  {"text": "Fed rate बढ़ाएगा?|badhayega? हाँ_एक,|Haan_1, ना_दो|na_2 comment करो,|karo, और|aur Finance_Junction follow_करो!|follow_karo!", "min": 3.6}
+ ]
+}

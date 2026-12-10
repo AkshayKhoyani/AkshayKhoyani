@@ -1,0 +1,16 @@
+{
+ "voice": "7b9mYhmnp0y2qSH1FnBL",
+ "model": "eleven_v4",
+ "voice_settings": {"stability": 0.5, "similarity_boost": 0.8},
+ "speed": 1.2, "lead": 0.1, "gap": 0.15, "tail": 0.6,
+ "lines": [
+  {"text": "[dramatic]| एक_दिसंबर:|1_December: Nifty दो_सौ_सत्तावन|257 point फिसला!|fisla! और|Aur दो_दिसंबर_को|2_December_ko क्या?|kya?", "min": 3.6},
+  {"text": "पार्ट_वन,|Part_1, एक_दिसंबर_का|1_December_ka हिसाब।|hisaab. Nifty पच्चीस_हज़ार_आठ_सौ_तिरानवे,|25,893, Sensex पाँच_सौ_अड़तीस|538 नीचे।|neeche."},
+  {"text": "[concerned]| Auto सबसे_नीचे,|sabse_neeche, Bajaj_Auto तीन_परसेंट|3% गिरा।|gira. November की|ki बिक्री|bikri अंदाज़े_से_कम|andaaze_se_kam रही।|rahi."},
+  {"text": "पर|Par Tata_Motors_PV साढ़े_तीन_परसेंट|3.5% ऊपर।|upar. वजह:|Wajah: November की|ki तेज़ी_के_बाद|teji_ke_baad मुनाफ़ावसूली।|munafavasooli."},
+  {"text": "[excited]| पार्ट_टू,|Part_2, दो_दिसंबर_का|2_December_ka प्लान।|plan. पहला:|Pehla: RBI की|ki तीन_दिन_की|3_din_ki बैठक|baithak शुरू,|shuru, फ़ैसला|faisla चार_दिसंबर|4_December सुबह_दस_बजे।|subah_10_baje.", "min": 5.0},
+  {"text": "दूसरा:|Doosra: Monomark_Engineering का|ka IPO खुलेगा,|khulega, price_band साठ_से_पैंसठ_रुपये।|₹60-65."},
+  {"text": "तीसरा:|Teesra: आज_रात|Aaj_raat साढ़े_आठ_बजे|8:30_baje US का|ka ISM और|aur JOLTS data. और|Aur auto shares पर|par नज़र।|nazar."},
+  {"text": "RBI rate बढ़ाएगा?|badhayega? हाँ_एक,|Haan_1, ना_दो|na_2 comment करो,|karo, और|aur Finance_Junction follow_करो!|follow_karo!", "min": 3.6}
+ ]
+}

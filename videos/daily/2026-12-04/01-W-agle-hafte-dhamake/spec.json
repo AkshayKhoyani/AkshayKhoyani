@@ -1,0 +1,22 @@
+{"seed": 34,
+ "hook": [["REPO 6% 🔥 +0.50%"], ["Agle hafte 4 dhamake 💣", "#ffffff", "#0b2545"]],
+ "hookSub": "7–11 Dec · SAVE KARO 📌",
+ "stops": [
+  {"line": 1, "gate": ["RECAP", "4 DEC", "RBI: REPO 6.00% 🏦", "#f87171"], "prop": {"type": "bank"}, "label": "RBI +50 bps · vote 5-1", "labelBg": "#b91c1c",
+   "hud": {"value": "6.00%", "label": "Repo · 4 Dec", "color": "red"},
+   "callouts": [{"text": "Nifty 25,699 · hafte mein +92", "at": 0.55, "color": "green"}, {"text": "GDP anumaan 7.5% · CPI 5.3%", "at": 0.8, "color": "gold"}]},
+  {"line": 2, "gate": ["SOM", "7 DEC", "NSE NAYA TIME ⏰", "#f4cf6a"], "prop": {"type": "exchange", "text": "NSE"}, "label": "F&O 3:45 PM TAK", "labelBg": "#92400e",
+   "hud": {"value": "3:45 PM", "label": "F&O close", "color": "gold"},
+   "callouts": [{"text": "Closing auction 3:30–3:40 PM", "at": 0.6, "color": "blue"}]},
+  {"line": 3, "gate": ["8–10 DEC", "IPO KI LINE", "MILESTONE GEARS ⚙️", "#4ade80"], "prop": {"type": "exchange", "text": "IPO"}, "label": "₹975 CR · ₹211–222", "labelBg": "#166534",
+   "hud": {"value": "₹975 Cr", "label": "Milestone Gears", "color": "green"},
+   "callouts": [{"text": "Listing: Matangi 8 Dec · Monomark, Swara 9 Dec", "at": 0.6, "color": "blue"}]},
+  {"line": 4, "gate": ["BUDH", "9 DEC", "US FED FAISLA 🇺🇸", "#93c5fd"], "prop": {"type": "us"}, "label": "FOMC 8–9 DEC", "labelBg": "#1e3a8a",
+   "hud": {"value": "9 Dec", "label": "US Fed (US time)", "color": "blue"}},
+  {"line": 5, "gate": ["GURU", "10 DEC", "US CPI 🔥", "#93c5fd"], "prop": {"type": "jobs"}, "label": "US MAHANGAI DATA", "labelBg": "#1e3a8a",
+   "hud": {"value": "7 PM", "label": "IST · 10 Dec", "color": "blue"},
+   "callouts": [{"text": "Nov CPI · BLS", "at": 0.5, "color": "gold"}]}
+ ],
+ "mascot": [{"line": 0, "mood": "shock"}, {"line": 1, "mood": "worried"}, {"line": 2, "mood": "point"}, {"line": 3, "mood": "happy"}, {"line": 4, "mood": "think"}, {"line": 5, "mood": "point"}, {"line": 6, "mood": "thumbs", "to": 0.5}, {"line": 6, "mood": "wave", "at": 0.5}],
+ "cta": "Follow karo 🔔",
+ "endNote": "Dates: RBI · NSE · US Fed · US BLS · Chittorgarh\nNot investment advice."}
