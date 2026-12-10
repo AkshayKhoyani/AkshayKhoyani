@@ -111,3 +111,14 @@ eligibility (one of: high school, associate degree, bachelor degree, professiona
 
 ## Homepage / theme
 - Theme files patched (backups in `theme-patch/orig/`): `front-page.php` (newest-first across all sections, live ticker, last-date countdown, tabs, mock-test banner, hubs), `single.php` (related = same section), `sidebar.php` (CPT-based), `inc/breadcrumbs.php` (Home › Section › Title instead of "Archives"). Upload with `theme-patch/up.sh` after `php -l`.
+
+## Indexing rules (Dec 2026 audit — INDEXING_DIAGNOSIS.md) — MUST follow
+Google crawls this site slowly; the audit found crawl waste and a "scaled content" pattern. Every run must:
+1. **Never change a published URL/slug.** No slug "clean-ups". If a URL is truly wrong, 301 it (never delete).
+2. **No bulk re-saves.** Only update a page when its facts actually change. Don't loop `--update` over all pages; `hubs.py` full refresh only touches hub pages.
+3. **Steady publishing: 5–15 new pages per day in total**, well-sourced, not bulk drops of dozens.
+4. **Each page must add real value over aggregators:** official PDF link, vacancy table from the notice, real dates, a short Hindi summary. No thin or near-duplicate pages. Merge instead of creating a second page on the same topic.
+5. **One sitemap system:** Rank Math `/sitemap_index.xml` (+ `/news-sitemap.xml`). `/sitemap.xml` 301s there (mu-plugin `ej-index-fixes.php`). Don't submit other sitemaps.
+6. **No AMP.** AMP plugin is off, the theme AMP module is filtered off, `/amp/` and `?amp` URLs 301 to canonical.
+7. **Affiliate box on job/result/test pages stays short** (3 books + 1 course + link to `/exam/<slug>/books/`). Full book lists only on exam Books pages.
+8. No HowTo schema; no noindex anywhere; Indexing API for /jobs/ only.

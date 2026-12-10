@@ -62,4 +62,10 @@ add_action( 'rest_api_init', function () {
 		if ( 0 !== strpos( $feed, home_url( '/' ) ) ) { return new WP_Error( 'ej_gsc', 'Only this site\'s sitemaps' ); }
 		return ej_gsc_call( 'PUT', 'https://www.googleapis.com/webmasters/v3/sites/' . rawurlencode( $site( $req ) ) . '/sitemaps/' . rawurlencode( $feed ) );
 	} ) );
+	// remove a stale/overlapping sitemap submission (indexing audit Dec 2026)
+	register_rest_route( 'ej/v1', '/gsc/sitemap-delete', array( 'methods' => 'POST', 'permission_callback' => $can, 'callback' => function ( $req ) use ( $site ) {
+		$feed = esc_url_raw( $req->get_param( 'feed' ) );
+		if ( 0 !== strpos( $feed, home_url( '/' ) ) ) { return new WP_Error( 'ej_gsc', 'Only this site\'s sitemaps' ); }
+		return ej_gsc_call( 'DELETE', 'https://www.googleapis.com/webmasters/v3/sites/' . rawurlencode( $site( $req ) ) . '/sitemaps/' . rawurlencode( $feed ) );
+	} ) );
 } );

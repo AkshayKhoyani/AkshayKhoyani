@@ -144,8 +144,7 @@ def render(s):
         out.append(f"<h3>{e(q)}</h3><p>{a_}</p>")
     out.append("<h2>📝 Final Words</h2>")
     out += [f"<p>{p}</p>" for p in s["final"]]
-    out.append(f'<div class="ejp-share"><p>📢 Is bharti ki jaankari doston ke saath share karein</p><div class="ejp-bt" style="justify-content:center">'
-               f'<a class="ejp-btn wa" href="{wa}" target="_blank" rel="noopener">💬 WhatsApp</a><a class="ejp-btn tg" href="{tg}" target="_blank" rel="noopener">✈️ Telegram</a></div></div>')
+    # (share box comes from the ej-share mu-plugin; no second in-content box — indexing audit Dec 2026)
     out.append('<p class="ejp-note"><strong>Disclaimer:</strong> Employment Junction is an independent information portal and is not affiliated with any government '
                'body. Always verify details from the official notification before applying. We never charge money for any job.</p>')
     out.append("</div>")

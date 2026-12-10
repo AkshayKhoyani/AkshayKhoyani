@@ -32,7 +32,7 @@ function ej_aff_amz( $u ) {
 	return ( $t && false === strpos( $u, 'tag=' ) ) ? $u . ( false === strpos( $u, '?' ) ? '?' : '&' ) . 'tag=' . rawurlencode( $t ) : $u;
 }
 
-function ej_aff_card( $b, $rel ) {
+function ej_aff_card( $b, $rel, $compact = false ) {
 	$e   = 'esc_html';
 	$amz = ej_aff_amz( $b['amz'] );
 	$o   = '<div class="ejaf-b"><span class="ejaf-best">⭐ ' . $e( $b['best'] ) . '</span>';
@@ -40,14 +40,14 @@ function ej_aff_card( $b, $rel ) {
 		$o .= '<a class="ejaf-bi" href="' . esc_url( $b['fk'] ) . '" ' . $rel . ' data-aff="book-flipkart"><img src="' . esc_url( $b['img'] ) . '" alt="' . esc_attr( $b['t'] . ' by ' . $b['a'] ) . '" loading="lazy" width="200" height="200"></a>'
 			. '<h4>' . $e( $b['t'] ) . '</h4><small>' . $e( $b['a'] ) . '</small>'
 			. '<a class="ejaf-buy" href="' . esc_url( $b['fk'] ) . '" ' . $rel . ' data-aff="book-flipkart"><img src="' . esc_url( ej_aff_logo( 'flipkart' ) ) . '" alt="" width="18" height="18">Buy Now</a>'
-			. '<a class="ejaf-alt" href="' . esc_url( $amz ) . '" ' . $rel . ' data-aff="book-amazon"><img src="' . esc_url( ej_aff_logo( 'amazon' ) ) . '" alt="" width="14" height="14">Also on Amazon</a></div>';
+			. ( $compact ? '' : '<a class="ejaf-alt" href="' . esc_url( $amz ) . '" ' . $rel . ' data-aff="book-amazon"><img src="' . esc_url( ej_aff_logo( 'amazon' ) ) . '" alt="" width="14" height="14">Also on Amazon</a>' ) . '</div>';
 		return $o;
 	}
 	$fk = 'https://www.flipkart.com/search?q=' . rawurlencode( $b['t'] . ' ' . preg_replace( '/\s*\(.*?\)/', '', $b['a'] ) );
 	$o .= '<a class="ejaf-bi ejaf-ph c' . ( abs( crc32( $b['t'] ) ) % 6 ) . '" href="' . esc_url( $amz ) . '" ' . $rel . ' data-aff="book-amazon"><span><b>' . $e( $b['t'] ) . '</b><i>' . $e( $b['a'] ) . '</i></span></a>'
 		. '<h4>' . $e( $b['t'] ) . '</h4><small>' . $e( $b['a'] ) . '</small>'
 		. '<a class="ejaf-buy amz" href="' . esc_url( $amz ) . '" ' . $rel . ' data-aff="book-amazon"><img src="' . esc_url( ej_aff_logo( 'amazon' ) ) . '" alt="" width="18" height="18">Buy on Amazon</a>'
-		. '<a class="ejaf-alt" href="' . esc_url( $fk ) . '" ' . $rel . ' data-aff="book-flipkart"><img src="' . esc_url( ej_aff_logo( 'flipkart' ) ) . '" alt="" width="14" height="14">Also on Flipkart</a></div>';
+		. ( $compact ? '' : '<a class="ejaf-alt" href="' . esc_url( $fk ) . '" ' . $rel . ' data-aff="book-flipkart"><img src="' . esc_url( ej_aff_logo( 'flipkart' ) ) . '" alt="" width="14" height="14">Also on Flipkart</a>' ) . '</div>';
 	return $o;
 }
 
@@ -94,7 +94,7 @@ function ej_aff_block( $key, $where = 'post' ) {
 			. '<small>Live classes · Video course · Mock tests · eBooks</small>' . $pr
 			. '<a class="ejaf-buy" href="' . esc_url( $a['url'] ) . '" ' . $rel . ' data-aff="course-adda247"><img src="' . esc_url( ej_aff_logo( 'adda247' ) ) . '" alt="" width="18" height="18">Join Now on Adda247</a></div></div>';
 	}
-	if ( ! empty( $set['tb'] ) ) {
+	if ( ! empty( $set['tb'] ) && 'books' === $where ) { // short box elsewhere: 1 course only
 		$t  = $set['tb'];
 		$c .= '<div class="ejaf-c"><a class="ejaf-ci tb" href="' . esc_url( $t['url'] ) . '" ' . $rel . ' data-aff="course-testbook"><img src="' . esc_url( ej_aff_logo( 'testbook' ) ) . '" alt="Testbook" loading="lazy" width="120" height="120"></a><div class="ejaf-cb">'
 			. '<span class="ejaf-best">🎯 Exam-level mock tests</span><h3>Testbook Pass – ' . ( 'general' === $key ? 'All Govt Exams' : $e( $label ) ) . ' Test Series</h3>'
@@ -120,14 +120,11 @@ function ej_aff_block( $key, $where = 'post' ) {
 			}
 			$o .= '</div>';
 		} else {
-			$lim = 'post' === $where ? 4 : 8;
-			$o  .= '<div class="ejaf-bs">' . implode( '', array_map( function ( $b ) use ( $rel ) { return ej_aff_card( $b, $rel ); }, array_slice( $all, 0, $lim ) ) ) . '</div>';
-			if ( $n > $lim ) {
-				$o .= '<details class="ejaf-more"><summary>📚 Show all ' . $n . ' books' . ( 'general' === $key ? '' : ' for ' . $e( $label ) ) . ' ▾</summary><div class="ejaf-bs">'
-					. implode( '', array_map( function ( $b ) use ( $rel ) { return ej_aff_card( $b, $rel ); }, array_slice( $all, $lim ) ) ) . '</div></details>';
-			}
+			// Indexing audit (Dec 2026): job/result/test pages carry a short box only (3 books, 1 link each).
+			// The complete subject-wise list lives on /exam/<slug>/books/.
+			$o .= '<div class="ejaf-bs">' . implode( '', array_map( function ( $b ) use ( $rel ) { return ej_aff_card( $b, $rel, true ); }, array_slice( $all, 0, 3 ) ) ) . '</div>';
 			if ( ! empty( $set['page'] ) ) {
-				$o .= '<p class="ejaf-all"><a href="' . esc_url( home_url( $set['page'] ) ) . '">📖 Subject-wise book list for ' . $e( $label ) . ' →</a></p>';
+				$o .= '<p class="ejaf-all"><a href="' . esc_url( home_url( $set['page'] ) ) . '">📖 See all ' . $n . ' books for ' . $e( $label ) . ' (subject-wise) →</a></p>';
 			}
 		}
 	}

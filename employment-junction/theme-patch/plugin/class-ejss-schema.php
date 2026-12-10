@@ -97,7 +97,8 @@ class EJSS_Schema {
 			}
 			// (Regular Pages get Organization + WebSite + Breadcrumb + optional FAQ, no Article.)
 
-			// HowTo (How to Apply / How to Check Result) — built from the post's own steps.
+			// HowTo removed (indexing audit Dec 2026): Google retired HowTo rich results in 2023, so it was only noise.
+			if ( false ) :
 			if ( 'ej_job' === $post->post_type ) {
 				$ht = self::how_to( $post, 'How to Apply for ' . get_the_title( $post ) );
 				if ( $ht ) { $graph[] = $ht; }
@@ -105,6 +106,7 @@ class EJSS_Schema {
 				$ht = self::how_to( $post, 'How to Check ' . get_the_title( $post ) );
 				if ( $ht ) { $graph[] = $ht; }
 			}
+			endif;
 
 			$faq = self::faq( $post );
 			if ( $faq ) {
