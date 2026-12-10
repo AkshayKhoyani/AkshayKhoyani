@@ -1,4 +1,4 @@
-# Verifier agent – what the scheduled checker run does (every 4 hours, ~2½ h after each content run)
+# Verifier agent – what the scheduled checker run does (ONCE a day, 18:41 IST, after the daily content run)
 
 Owner's order (6 Dec 2026): the checker is the last line of defence. If the content agent made any mistake, the checker
 finds it, analyses it against the official source, FIXES it on the live site and reports. After the checker, no mistake

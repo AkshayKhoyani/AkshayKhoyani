@@ -116,7 +116,7 @@ eligibility (one of: high school, associate degree, bachelor degree, professiona
 Google crawls this site slowly; the audit found crawl waste and a "scaled content" pattern. Every run must:
 1. **Never change a published URL/slug.** No slug "clean-ups". If a URL is truly wrong, 301 it (never delete).
 2. **No bulk re-saves.** Only update a page when its facts actually change. Don't loop `--update` over all pages; `hubs.py` full refresh only touches hub pages.
-3. **Steady publishing: 5–15 new pages per day in total**, well-sourced, not bulk drops of dozens.
+3. **Publish every genuinely new official notice of the day (no minimum, no maximum), once a day.** One page per notice; never pad with rewrites/thin pages and never mass-create old/backfill pages in one go.
 4. **Each page must add real value over aggregators:** official PDF link, vacancy table from the notice, real dates, a short Hindi summary. No thin or near-duplicate pages. Merge instead of creating a second page on the same topic.
 5. **One sitemap system:** Rank Math `/sitemap_index.xml` (+ `/news-sitemap.xml`). `/sitemap.xml` 301s there (mu-plugin `ej-index-fixes.php`). Don't submit other sitemaps.
 6. **No AMP.** AMP plugin is off, the theme AMP module is filtered off, `/amp/` and `?amp` URLs 301 to canonical.

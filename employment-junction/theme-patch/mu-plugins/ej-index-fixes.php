@@ -65,10 +65,12 @@ add_action( 'wp', function () {
 // remember a content fingerprint; bump _ej_lastmod only when title/content actually change
 add_action( 'save_post', function ( $id, $p ) {
 	if ( wp_is_post_revision( $id ) || 'publish' !== $p->post_status ) { return; }
-	$h   = md5( $p->post_title . "\n" . $p->post_content );
-	$old = get_post_meta( $id, '_ej_chash', true );
+	// auto-generated boxes (<!-- ej-related -->, ej-mock, ej-hindi … from hubs.py) don't count as a real change
+	$body = preg_replace( '~<!-- ej-([a-z0-9]+) -->.*?<!-- /ej-\1 -->~s', '', $p->post_content );
+	$h    = md5( $p->post_title . "\n" . trim( $body ) );
+	$old = get_post_meta( $id, '_ej_chash2', true );
 	if ( $old === $h ) { return; }
-	update_post_meta( $id, '_ej_chash', $h );
+	update_post_meta( $id, '_ej_chash2', $h );
 	if ( '' !== $old ) { update_post_meta( $id, '_ej_lastmod', gmdate( 'Y-m-d H:i:s' ) ); }
 }, 10, 2 );
 
