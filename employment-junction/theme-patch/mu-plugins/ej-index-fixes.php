@@ -25,6 +25,12 @@ add_action( 'init', function () {
 		exit;
 	}
 
+	// bare exam folders have no page of their own: send them to the exams hub
+	if ( preg_match( '~^/(exam|exams)/?$~i', $path ) ) {
+		wp_redirect( home_url( '/competitive-exams/' ), 301, 'EJ' );
+		exit;
+	}
+
 	// AMP twins -> canonical
 	$q = (string) wp_parse_url( $uri, PHP_URL_QUERY );
 	parse_str( $q, $qa );
