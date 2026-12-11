@@ -1,0 +1,2537 @@
+[
+ {
+  "q": "How many moles are present in 22 g of CO₂? (C = 12, O = 16)",
+  "o": [
+   "2.0",
+   "1.0",
+   "0.25",
+   "0.5"
+  ],
+  "a": 3,
+  "e": "Molar mass of CO₂ = 44 g/mol; n = 22/44 = 0.5 mol.",
+  "topic": "Chemistry – Basic Concepts & Mole Concept",
+  "level": "easy"
+ },
+ {
+  "q": "Number of water molecules in 9 g of H₂O is:",
+  "o": [
+   "1.505×10²³",
+   "5.420×10²⁴",
+   "3.011×10²³",
+   "6.022×10²³"
+  ],
+  "a": 2,
+  "e": "n = 9/18 = 0.5 mol; molecules = 0.5 × 6.022×10²³ = 3.011×10²³.",
+  "topic": "Chemistry – Basic Concepts & Mole Concept",
+  "level": "easy"
+ },
+ {
+  "q": "4 g of NaOH is dissolved in water to make 250 mL of solution. The molarity is:",
+  "o": [
+   "0.1 M",
+   "0.4 M",
+   "1.6 M",
+   "0.016 M"
+  ],
+  "a": 1,
+  "e": "n = 4/40 = 0.1 mol; M = 0.1 mol / 0.250 L = 0.4 M.",
+  "topic": "Chemistry – Basic Concepts & Mole Concept",
+  "level": "easy"
+ },
+ {
+  "q": "The mass percentage of carbon in CO₂ is:",
+  "o": [
+   "33.33%",
+   "27.27%",
+   "72.73%",
+   "12.00%"
+  ],
+  "a": 1,
+  "e": "%C = (12/44) × 100 = 27.27%.",
+  "topic": "Chemistry – Basic Concepts & Mole Concept",
+  "level": "easy"
+ },
+ {
+  "q": "Which of the following has 3 significant figures?",
+  "o": [
+   "2500",
+   "2.050",
+   "0.0025",
+   "0.00250"
+  ],
+  "a": 3,
+  "e": "Leading zeros are not significant; the trailing zero after the decimal is. 0.00250 → 2, 5, 0 = 3 significant figures (2.050 has 4).",
+  "topic": "Chemistry – Basic Concepts & Mole Concept",
+  "level": "easy"
+ },
+ {
+  "q": "A compound contains 40% C, 6.67% H and 53.33% O by mass. Its empirical formula is:",
+  "o": [
+   "CH₄O",
+   "CHO",
+   "C₂H₄O",
+   "CH₂O"
+  ],
+  "a": 3,
+  "e": "Mole ratio C : H : O = 40/12 : 6.67/1 : 53.33/16 = 3.33 : 6.67 : 3.33 = 1 : 2 : 1, so CH₂O.",
+  "topic": "Chemistry – Basic Concepts & Mole Concept",
+  "level": "medium"
+ },
+ {
+  "q": "2 g of H₂ reacts with 32 g of O₂ to form water. The mass of water formed is:",
+  "o": [
+   "9 g",
+   "36 g",
+   "34 g",
+   "18 g"
+  ],
+  "a": 3,
+  "e": "2H₂ + O₂ → 2H₂O. 1 mol H₂ needs only 0.5 mol O₂, so H₂ is limiting; 1 mol H₂ gives 1 mol H₂O = 18 g.",
+  "topic": "Chemistry – Basic Concepts & Mole Concept",
+  "level": "medium"
+ },
+ {
+  "q": "Taking the molar volume of a gas as 22.4 L, the volume occupied by 8 g of O₂ is:",
+  "o": [
+   "11.2 L",
+   "2.8 L",
+   "22.4 L",
+   "5.6 L"
+  ],
+  "a": 3,
+  "e": "n = 8/32 = 0.25 mol; V = 0.25 × 22.4 = 5.6 L.",
+  "topic": "Chemistry – Basic Concepts & Mole Concept",
+  "level": "easy"
+ },
+ {
+  "q": "18 g of glucose (C₆H₁₂O₆) is dissolved in 500 g of water. The molality of the solution is:",
+  "o": [
+   "0.2 m",
+   "0.4 m",
+   "0.036 m",
+   "0.1 m"
+  ],
+  "a": 0,
+  "e": "n = 18/180 = 0.1 mol; m = 0.1 mol / 0.5 kg = 0.2 mol/kg.",
+  "topic": "Chemistry – Basic Concepts & Mole Concept",
+  "level": "medium"
+ },
+ {
+  "q": "A solution contains 46 g of ethanol (C₂H₅OH) and 36 g of water. The mole fraction of ethanol is:",
+  "o": [
+   "0.56",
+   "0.50",
+   "0.67",
+   "0.33"
+  ],
+  "a": 3,
+  "e": "n(ethanol) = 46/46 = 1 mol, n(water) = 36/18 = 2 mol; x = 1/3 = 0.33.",
+  "topic": "Chemistry – Basic Concepts & Mole Concept",
+  "level": "medium"
+ },
+ {
+  "q": "The number of atoms in 4.6 g of sodium (Na = 23) is:",
+  "o": [
+   "6.022×10²³",
+   "2.770×10²⁴",
+   "1.204×10²³",
+   "3.011×10²²"
+  ],
+  "a": 2,
+  "e": "n = 4.6/23 = 0.2 mol; atoms = 0.2 × 6.022×10²³ = 1.204×10²³.",
+  "topic": "Chemistry – Basic Concepts & Mole Concept",
+  "level": "medium"
+ },
+ {
+  "q": "Mass of CaO obtained by complete decomposition of 50 g of CaCO₃ (Ca = 40) is:",
+  "o": [
+   "56 g",
+   "28 g",
+   "22 g",
+   "14 g"
+  ],
+  "a": 1,
+  "e": "CaCO₃ → CaO + CO₂. 50 g = 0.5 mol CaCO₃ gives 0.5 mol CaO = 0.5 × 56 = 28 g.",
+  "topic": "Chemistry – Basic Concepts & Mole Concept",
+  "level": "medium"
+ },
+ {
+  "q": "Volume of 0.5 M H₂SO₄ required to completely neutralise 50 mL of 1 M NaOH is:",
+  "o": [
+   "50 mL",
+   "100 mL",
+   "25 mL",
+   "200 mL"
+  ],
+  "a": 0,
+  "e": "n(NaOH) = 0.05 mol; H₂SO₄ + 2NaOH, so n(H₂SO₄) = 0.025 mol; V = 0.025/0.5 = 0.05 L = 50 mL.",
+  "topic": "Chemistry – Basic Concepts & Mole Concept",
+  "level": "medium"
+ },
+ {
+  "q": "Commercial sulphuric acid is 98% H₂SO₄ by mass with density 1.84 g/mL. Its molarity is:",
+  "o": [
+   "9.2 M",
+   "36.8 M",
+   "10.0 M",
+   "18.4 M"
+  ],
+  "a": 3,
+  "e": "1 L has mass 1840 g, of which 0.98 × 1840 = 1803.2 g is H₂SO₄ = 1803.2/98 = 18.4 mol; so 18.4 M.",
+  "topic": "Chemistry – Basic Concepts & Mole Concept",
+  "level": "hard"
+ },
+ {
+  "q": "A 2 M NaCl solution has density 1.1 g/mL. Its molality is approximately (NaCl = 58.5 g/mol):",
+  "o": [
+   "1.97 m",
+   "1.82 m",
+   "2.20 m",
+   "2.03 m"
+  ],
+  "a": 3,
+  "e": "1 L solution = 1100 g; NaCl = 2 × 58.5 = 117 g; water = 983 g. m = 2/0.983 = 2.03 mol/kg.",
+  "topic": "Chemistry – Basic Concepts & Mole Concept",
+  "level": "hard"
+ },
+ {
+  "q": "According to Bohr's model, the energy of the electron in the second orbit of a hydrogen atom is:",
+  "o": [
+   "−6.8 eV",
+   "−3.4 eV",
+   "−13.6 eV",
+   "−1.51 eV"
+  ],
+  "a": 1,
+  "e": "Eₙ = −13.6/n² eV; for n = 2, E = −13.6/4 = −3.4 eV.",
+  "topic": "Chemistry – Atomic Structure",
+  "level": "easy"
+ },
+ {
+  "q": "The maximum number of electrons that can be accommodated in the shell with n = 3 is:",
+  "o": [
+   "8",
+   "9",
+   "32",
+   "18"
+  ],
+  "a": 3,
+  "e": "Maximum electrons in a shell = 2n² = 2 × 9 = 18.",
+  "topic": "Chemistry – Atomic Structure",
+  "level": "easy"
+ },
+ {
+  "q": "The total number of orbitals in the shell with principal quantum number n = 4 is:",
+  "o": [
+   "8",
+   "16",
+   "4",
+   "32"
+  ],
+  "a": 1,
+  "e": "Number of orbitals in a shell = n² = 16 (one 4s, three 4p, five 4d, seven 4f).",
+  "topic": "Chemistry – Atomic Structure",
+  "level": "easy"
+ },
+ {
+  "q": "Which of the following is isoelectronic with neon?",
+  "o": [
+   "Na⁺",
+   "K⁺",
+   "Cl⁻",
+   "Li⁺"
+  ],
+  "a": 0,
+  "e": "Ne has 10 electrons; Na⁺ has 11 − 1 = 10 electrons. K⁺ and Cl⁻ have 18, Li⁺ has 2.",
+  "topic": "Chemistry – Atomic Structure",
+  "level": "easy"
+ },
+ {
+  "q": "Lines of the Balmer series of the hydrogen spectrum lie in the:",
+  "o": [
+   "microwave region",
+   "visible region",
+   "ultraviolet region",
+   "infrared region"
+  ],
+  "a": 1,
+  "e": "Balmer series (transitions ending at n = 2) falls in the visible region; Lyman is UV, Paschen and later are IR.",
+  "topic": "Chemistry – Atomic Structure",
+  "level": "easy"
+ },
+ {
+  "q": "The number of radial nodes in a 4p orbital is:",
+  "o": [
+   "0",
+   "3",
+   "1",
+   "2"
+  ],
+  "a": 3,
+  "e": "Radial nodes = n − l − 1 = 4 − 1 − 1 = 2.",
+  "topic": "Chemistry – Atomic Structure",
+  "level": "medium"
+ },
+ {
+  "q": "The de Broglie wavelength of an electron (m = 9.109×10⁻³¹ kg) moving at 1.0×10⁶ m/s is (h = 6.626×10⁻³⁴ J s):",
+  "o": [
+   "1.45 nm",
+   "0.0727 nm",
+   "0.727 nm",
+   "7.27 nm"
+  ],
+  "a": 2,
+  "e": "λ = h/(mv) = 6.626×10⁻³⁴ / (9.109×10⁻³¹ × 10⁶) = 7.27×10⁻¹⁰ m = 0.727 nm.",
+  "topic": "Chemistry – Atomic Structure",
+  "level": "medium"
+ },
+ {
+  "q": "The energy of a photon of wavelength 500 nm is (h = 6.626×10⁻³⁴ J s, c = 3×10⁸ m/s):",
+  "o": [
+   "3.98×10⁻¹⁹ J",
+   "3.98×10⁻²⁸ J",
+   "1.99×10⁻¹⁹ J",
+   "6.63×10⁻¹⁹ J"
+  ],
+  "a": 0,
+  "e": "E = hc/λ = (6.626×10⁻³⁴ × 3×10⁸)/(500×10⁻⁹) = 3.98×10⁻¹⁹ J.",
+  "topic": "Chemistry – Atomic Structure",
+  "level": "medium"
+ },
+ {
+  "q": "Using R_H = 1.097×10⁷ m⁻¹, the wavelength of light emitted when an electron in a hydrogen atom falls from n = 3 to n = 2 is about:",
+  "o": [
+   "122 nm",
+   "486 nm",
+   "656 nm",
+   "1875 nm"
+  ],
+  "a": 2,
+  "e": "1/λ = R(1/2² − 1/3²) = 1.097×10⁷ × 5/36 = 1.524×10⁶ m⁻¹, so λ = 6.56×10⁻⁷ m ≈ 656 nm.",
+  "topic": "Chemistry – Atomic Structure",
+  "level": "medium"
+ },
+ {
+  "q": "According to the (n + l) rule, which of these orbitals is filled first?",
+  "o": [
+   "4p",
+   "4s",
+   "5s",
+   "3d"
+  ],
+  "a": 1,
+  "e": "(n + l): 4s = 4, 3d = 5, 4p = 5, 5s = 5. The lowest (n + l) value, 4s, fills first.",
+  "topic": "Chemistry – Atomic Structure",
+  "level": "medium"
+ },
+ {
+  "q": "The ground-state electronic configuration of chromium (Z = 24) is:",
+  "o": [
+   "[Ar] 3d⁶",
+   "[Ar] 3d⁵ 4s¹",
+   "[Ar] 3d³ 4s² 4p¹",
+   "[Ar] 3d⁴ 4s²"
+  ],
+  "a": 1,
+  "e": "Half-filled d subshell gives extra stability (exchange energy), so Cr is 3d⁵ 4s¹ instead of 3d⁴ 4s².",
+  "topic": "Chemistry – Atomic Structure",
+  "level": "medium"
+ },
+ {
+  "q": "The number of unpaired electrons in Fe³⁺ (Z of Fe = 26) is:",
+  "o": [
+   "5",
+   "3",
+   "4",
+   "6"
+  ],
+  "a": 0,
+  "e": "Fe = [Ar] 3d⁶ 4s²; Fe³⁺ = [Ar] 3d⁵, which has 5 unpaired electrons.",
+  "topic": "Chemistry – Atomic Structure",
+  "level": "medium"
+ },
+ {
+  "q": "Which set of quantum numbers is NOT allowed?",
+  "o": [
+   "n = 4, l = 0, mₗ = 0",
+   "n = 2, l = 2, mₗ = 0",
+   "n = 3, l = 2, mₗ = +2",
+   "n = 2, l = 1, mₗ = −1"
+  ],
+  "a": 1,
+  "e": "l can take values 0 to n − 1 only; for n = 2, l cannot be 2.",
+  "topic": "Chemistry – Atomic Structure",
+  "level": "medium"
+ },
+ {
+  "q": "The total number of electrons with l = 1 in an iron atom (Z = 26) is:",
+  "o": [
+   "8",
+   "12",
+   "14",
+   "6"
+  ],
+  "a": 1,
+  "e": "l = 1 means p electrons. Fe: 1s² 2s² 2p⁶ 3s² 3p⁶ 3d⁶ 4s² → 2p⁶ + 3p⁶ = 12.",
+  "topic": "Chemistry – Atomic Structure",
+  "level": "hard"
+ },
+ {
+  "q": "Taking the radius of the first Bohr orbit of hydrogen as 52.9 pm, the radius of the third orbit of Li²⁺ is:",
+  "o": [
+   "17.6 pm",
+   "158.7 pm",
+   "52.9 pm",
+   "476.1 pm"
+  ],
+  "a": 1,
+  "e": "rₙ = 52.9 × n²/Z pm = 52.9 × 9/3 = 158.7 pm.",
+  "topic": "Chemistry – Atomic Structure",
+  "level": "hard"
+ },
+ {
+  "q": "The ionisation energy of a ground-state He⁺ ion is:",
+  "o": [
+   "54.4 eV",
+   "27.2 eV",
+   "13.6 eV",
+   "122.4 eV"
+  ],
+  "a": 0,
+  "e": "E = 13.6 Z²/n² eV = 13.6 × 4/1 = 54.4 eV needed to remove the electron from n = 1.",
+  "topic": "Chemistry – Atomic Structure",
+  "level": "hard"
+ },
+ {
+  "q": "The most electronegative element in the periodic table is:",
+  "o": [
+   "Chlorine",
+   "Fluorine",
+   "Nitrogen",
+   "Oxygen"
+  ],
+  "a": 1,
+  "e": "Fluorine has the highest electronegativity (4.0 on the Pauling scale).",
+  "topic": "Chemistry – Periodic Table & Chemical Bonding",
+  "level": "easy"
+ },
+ {
+  "q": "Which of the following has the largest atomic radius?",
+  "o": [
+   "Na",
+   "Si",
+   "Mg",
+   "Al"
+  ],
+  "a": 0,
+  "e": "Atomic radius decreases across a period as nuclear charge increases; Na is the leftmost of period 3 here.",
+  "topic": "Chemistry – Periodic Table & Chemical Bonding",
+  "level": "easy"
+ },
+ {
+  "q": "The hybridisation of carbon atoms in ethyne (C₂H₂) is:",
+  "o": [
+   "sp²",
+   "dsp²",
+   "sp",
+   "sp³"
+  ],
+  "a": 2,
+  "e": "Each carbon in HC≡CH forms two σ bonds and is linear, so it is sp hybridised.",
+  "topic": "Chemistry – Periodic Table & Chemical Bonding",
+  "level": "easy"
+ },
+ {
+  "q": "Which of the following molecules has zero dipole moment?",
+  "o": [
+   "BF₃",
+   "NH₃",
+   "CHCl₃",
+   "H₂O"
+  ],
+  "a": 0,
+  "e": "BF₃ is trigonal planar and symmetrical, so the bond dipoles cancel.",
+  "topic": "Chemistry – Periodic Table & Chemical Bonding",
+  "level": "easy"
+ },
+ {
+  "q": "The IUPAC name (temporary) of the element with atomic number 101 is:",
+  "o": [
+   "Unnilnilium",
+   "Unnilunium",
+   "Unnilbium",
+   "Ununnilium"
+  ],
+  "a": 1,
+  "e": "Roots: 1 = un, 0 = nil, 1 = un → un-nil-unium (Unu); the element is mendelevium.",
+  "topic": "Chemistry – Periodic Table & Chemical Bonding",
+  "level": "medium"
+ },
+ {
+  "q": "Among B, C, N and O, the element with the highest first ionisation enthalpy is:",
+  "o": [
+   "N",
+   "C",
+   "B",
+   "O"
+  ],
+  "a": 0,
+  "e": "N has a stable half-filled 2p³ configuration, so its IE is higher than that of O (2p⁴).",
+  "topic": "Chemistry – Periodic Table & Chemical Bonding",
+  "level": "medium"
+ },
+ {
+  "q": "Which element has the most negative electron gain enthalpy?",
+  "o": [
+   "Cl",
+   "O",
+   "Br",
+   "F"
+  ],
+  "a": 0,
+  "e": "F's small 2p subshell causes strong electron–electron repulsion, so Cl has the most negative electron gain enthalpy.",
+  "topic": "Chemistry – Periodic Table & Chemical Bonding",
+  "level": "medium"
+ },
+ {
+  "q": "According to VSEPR theory, the shape of SF₄ is:",
+  "o": [
+   "Tetrahedral",
+   "Square planar",
+   "See-saw",
+   "Trigonal pyramidal"
+  ],
+  "a": 2,
+  "e": "S has 4 bond pairs and 1 lone pair (sp³d); the lone pair takes an equatorial position giving a see-saw shape.",
+  "topic": "Chemistry – Periodic Table & Chemical Bonding",
+  "level": "medium"
+ },
+ {
+  "q": "The shape of ClF₃ molecule is:",
+  "o": [
+   "See-saw",
+   "Trigonal planar",
+   "Trigonal pyramidal",
+   "T-shaped"
+  ],
+  "a": 3,
+  "e": "Cl has 3 bond pairs and 2 lone pairs (sp³d); both lone pairs are equatorial, giving a T shape.",
+  "topic": "Chemistry – Periodic Table & Chemical Bonding",
+  "level": "medium"
+ },
+ {
+  "q": "Which of the following has the smallest bond angle?",
+  "o": [
+   "H₂O",
+   "CH₄",
+   "NH₃",
+   "BF₃"
+  ],
+  "a": 0,
+  "e": "H₂O (104.5°) has two lone pairs, NH₃ (107°) one, CH₄ is 109.5° and BF₃ is 120°.",
+  "topic": "Chemistry – Periodic Table & Chemical Bonding",
+  "level": "easy"
+ },
+ {
+  "q": "Which of the following molecules is paramagnetic according to molecular orbital theory?",
+  "o": [
+   "O₂",
+   "H₂",
+   "N₂",
+   "F₂"
+  ],
+  "a": 0,
+  "e": "O₂ has two unpaired electrons in the π*2p orbitals, so it is paramagnetic.",
+  "topic": "Chemistry – Periodic Table & Chemical Bonding",
+  "level": "medium"
+ },
+ {
+  "q": "The bond order of the superoxide ion O₂⁻ is:",
+  "o": [
+   "1.5",
+   "1",
+   "2",
+   "2.5"
+  ],
+  "a": 0,
+  "e": "O₂⁻ has 17 electrons: Nb = 10, Na = 7; bond order = (10 − 7)/2 = 1.5.",
+  "topic": "Chemistry – Periodic Table & Chemical Bonding",
+  "level": "medium"
+ },
+ {
+  "q": "Which of the following species has a bond order of 2.5?",
+  "o": [
+   "O₂⁺",
+   "O₂⁻",
+   "O₂",
+   "N₂"
+  ],
+  "a": 0,
+  "e": "O₂⁺ (15 electrons): Nb = 10, Na = 5, bond order = 2.5. O₂ = 2, O₂⁻ = 1.5, N₂ = 3.",
+  "topic": "Chemistry – Periodic Table & Chemical Bonding",
+  "level": "hard"
+ },
+ {
+  "q": "Which of the following has the highest lattice enthalpy?",
+  "o": [
+   "NaCl",
+   "MgO",
+   "KCl",
+   "NaF"
+  ],
+  "a": 1,
+  "e": "Lattice enthalpy increases with ionic charge and decreases with ionic size; MgO has doubly charged small ions.",
+  "topic": "Chemistry – Periodic Table & Chemical Bonding",
+  "level": "medium"
+ },
+ {
+  "q": "The number of σ and π bonds in acrylonitrile (CH₂=CH−C≡N) is:",
+  "o": [
+   "5 σ and 4 π",
+   "6 σ and 2 π",
+   "9 σ and 3 π",
+   "6 σ and 3 π"
+  ],
+  "a": 3,
+  "e": "σ: 3 C–H + 1 (C=C) + 1 (C–C) + 1 (C≡N) = 6; π: 1 in C=C + 2 in C≡N = 3.",
+  "topic": "Chemistry – Periodic Table & Chemical Bonding",
+  "level": "hard"
+ },
+ {
+  "q": "Which of the following is an intensive property?",
+  "o": [
+   "Temperature",
+   "Enthalpy",
+   "Mass",
+   "Volume"
+  ],
+  "a": 0,
+  "e": "Intensive properties do not depend on the amount of matter; temperature is intensive, the others are extensive.",
+  "topic": "Chemistry – Thermodynamics & Equilibrium",
+  "level": "easy"
+ },
+ {
+  "q": "A reaction with ΔH > 0 and ΔS > 0 will be spontaneous:",
+  "o": [
+   "at all temperatures",
+   "at low temperature",
+   "at high temperature",
+   "at no temperature"
+  ],
+  "a": 2,
+  "e": "ΔG = ΔH − TΔS becomes negative only when TΔS exceeds ΔH, i.e. at high temperature.",
+  "topic": "Chemistry – Thermodynamics & Equilibrium",
+  "level": "easy"
+ },
+ {
+  "q": "The pH of a 0.001 M HCl solution at 25 °C is:",
+  "o": [
+   "11",
+   "3",
+   "1",
+   "2"
+  ],
+  "a": 1,
+  "e": "HCl is a strong acid: [H⁺] = 10⁻³ M, pH = −log(10⁻³) = 3.",
+  "topic": "Chemistry – Thermodynamics & Equilibrium",
+  "level": "easy"
+ },
+ {
+  "q": "The pH of a 0.01 M NaOH solution at 25 °C is:",
+  "o": [
+   "12",
+   "13",
+   "2",
+   "10"
+  ],
+  "a": 0,
+  "e": "[OH⁻] = 10⁻² M, pOH = 2, pH = 14 − 2 = 12.",
+  "topic": "Chemistry – Thermodynamics & Equilibrium",
+  "level": "easy"
+ },
+ {
+  "q": "For the reaction N₂(g) + 3H₂(g) ⇌ 2NH₃(g), Kp and Kc are related as:",
+  "o": [
+   "Kp = Kc(RT)⁻²",
+   "Kp = Kc",
+   "Kp = Kc(RT)²",
+   "Kp = Kc(RT)⁻¹"
+  ],
+  "a": 0,
+  "e": "Kp = Kc(RT)^Δn with Δn = 2 − 4 = −2.",
+  "topic": "Chemistry – Thermodynamics & Equilibrium",
+  "level": "medium"
+ },
+ {
+  "q": "For N₂(g) + 3H₂(g) ⇌ 2NH₃(g), increasing the pressure at constant temperature will:",
+  "o": [
+   "change the value of Kc",
+   "have no effect on the equilibrium",
+   "shift the equilibrium towards NH₃",
+   "shift the equilibrium towards N₂ and H₂"
+  ],
+  "a": 2,
+  "e": "By Le Chatelier's principle, higher pressure favours the side with fewer gas moles (2 vs 4). K depends only on temperature.",
+  "topic": "Chemistry – Thermodynamics & Equilibrium",
+  "level": "easy"
+ },
+ {
+  "q": "1 mol of an ideal gas expands isothermally and reversibly at 300 K from 10 L to 20 L. The work done on the gas is:",
+  "o": [
+   "−0.75 kJ",
+   "−1.73 kJ",
+   "−3.46 kJ",
+   "+1.73 kJ"
+  ],
+  "a": 1,
+  "e": "w = −nRT ln(V₂/V₁) = −1 × 8.314 × 300 × ln 2 = −1729 J ≈ −1.73 kJ.",
+  "topic": "Chemistry – Thermodynamics & Equilibrium",
+  "level": "medium"
+ },
+ {
+  "q": "For N₂(g) + 3H₂(g) → 2NH₃(g) at 298 K, the value of ΔH − ΔU is:",
+  "o": [
+   "+4.96 kJ",
+   "−2.48 kJ",
+   "−4.96 kJ",
+   "−9.91 kJ"
+  ],
+  "a": 2,
+  "e": "ΔH − ΔU = Δn_g RT = (−2) × 8.314 × 298 = −4955 J ≈ −4.96 kJ.",
+  "topic": "Chemistry – Thermodynamics & Equilibrium",
+  "level": "medium"
+ },
+ {
+  "q": "For a reaction ΔH = +30 kJ/mol and ΔS = +100 J/(K mol). Above what temperature does it become spontaneous?",
+  "o": [
+   "300 K",
+   "3000 K",
+   "30 K",
+   "0.3 K"
+  ],
+  "a": 0,
+  "e": "At equilibrium ΔG = 0, so T = ΔH/ΔS = 30000/100 = 300 K; above this ΔG < 0.",
+  "topic": "Chemistry – Thermodynamics & Equilibrium",
+  "level": "medium"
+ },
+ {
+  "q": "Given: C(s) + O₂(g) → CO₂(g), ΔH = −393.5 kJ; CO(g) + ½O₂(g) → CO₂(g), ΔH = −283.0 kJ. The enthalpy of formation of CO(g) is:",
+  "o": [
+   "+110.5 kJ/mol",
+   "−110.5 kJ/mol",
+   "−283.0 kJ/mol",
+   "−676.5 kJ/mol"
+  ],
+  "a": 1,
+  "e": "By Hess's law, subtract the second equation from the first: ΔfH(CO) = −393.5 − (−283.0) = −110.5 kJ/mol.",
+  "topic": "Chemistry – Thermodynamics & Equilibrium",
+  "level": "medium"
+ },
+ {
+  "q": "The equilibrium constant of a reaction at 298 K is 10. Its standard Gibbs energy change is:",
+  "o": [
+   "+5.70 kJ/mol",
+   "−5.70 kJ/mol",
+   "−2.48 kJ/mol",
+   "−13.1 kJ/mol"
+  ],
+  "a": 1,
+  "e": "ΔG° = −RT ln K = −8.314 × 298 × 2.303 × log 10 = −5705 J/mol ≈ −5.70 kJ/mol.",
+  "topic": "Chemistry – Thermodynamics & Equilibrium",
+  "level": "medium"
+ },
+ {
+  "q": "The Ksp of AgCl at 298 K is 1.8×10⁻¹⁰. Its solubility in pure water is:",
+  "o": [
+   "1.34×10⁻¹⁰ mol/L",
+   "1.34×10⁻⁵ mol/L",
+   "1.8×10⁻¹⁰ mol/L",
+   "9.0×10⁻¹¹ mol/L"
+  ],
+  "a": 1,
+  "e": "Ksp = s², so s = √(1.8×10⁻¹⁰) = 1.34×10⁻⁵ mol/L.",
+  "topic": "Chemistry – Thermodynamics & Equilibrium",
+  "level": "medium"
+ },
+ {
+  "q": "The enthalpy of vaporisation of water at its boiling point (373 K) is 40.79 kJ/mol. The entropy of vaporisation is:",
+  "o": [
+   "40.79 J/(K mol)",
+   "218.8 J/(K mol)",
+   "0.109 J/(K mol)",
+   "109.4 J/(K mol)"
+  ],
+  "a": 3,
+  "e": "ΔS = ΔH/T = 40790/373 = 109.4 J K⁻¹ mol⁻¹.",
+  "topic": "Chemistry – Thermodynamics & Equilibrium",
+  "level": "medium"
+ },
+ {
+  "q": "The pH of 0.1 M acetic acid (Ka = 1.8×10⁻⁵) is approximately:",
+  "o": [
+   "3.87",
+   "2.87",
+   "4.74",
+   "1.00"
+  ],
+  "a": 1,
+  "e": "[H⁺] = √(Ka·C) = √(1.8×10⁻⁶) = 1.34×10⁻³ M; pH = −log(1.34×10⁻³) = 2.87.",
+  "topic": "Chemistry – Thermodynamics & Equilibrium",
+  "level": "hard"
+ },
+ {
+  "q": "A buffer contains 0.1 M CH₃COOH and 0.2 M CH₃COONa. If pKa of acetic acid is 4.74, the pH of the buffer is:",
+  "o": [
+   "5.04",
+   "5.44",
+   "4.74",
+   "4.44"
+  ],
+  "a": 0,
+  "e": "Henderson equation: pH = pKa + log([salt]/[acid]) = 4.74 + log 2 = 4.74 + 0.30 = 5.04.",
+  "topic": "Chemistry – Thermodynamics & Equilibrium",
+  "level": "hard"
+ },
+ {
+  "q": "The solubility of Mg(OH)₂ in water is 1×10⁻⁴ mol/L. Its solubility product is:",
+  "o": [
+   "4×10⁻¹²",
+   "1×10⁻⁸",
+   "2×10⁻⁸",
+   "1×10⁻¹²"
+  ],
+  "a": 0,
+  "e": "Mg(OH)₂ ⇌ Mg²⁺ + 2OH⁻; Ksp = s(2s)² = 4s³ = 4 × (10⁻⁴)³ = 4×10⁻¹².",
+  "topic": "Chemistry – Thermodynamics & Equilibrium",
+  "level": "hard"
+ },
+ {
+  "q": "The oxidation number of chromium in K₂Cr₂O₇ is:",
+  "o": [
+   "+12",
+   "+6",
+   "+7",
+   "+3"
+  ],
+  "a": 1,
+  "e": "2(+1) + 2x + 7(−2) = 0 gives 2x = 12, x = +6.",
+  "topic": "Chemistry – Redox & Electrochemistry",
+  "level": "easy"
+ },
+ {
+  "q": "In acidic medium MnO₄⁻ is reduced to Mn²⁺. The number of electrons gained per MnO₄⁻ ion is:",
+  "o": [
+   "2",
+   "5",
+   "3",
+   "7"
+  ],
+  "a": 1,
+  "e": "Mn changes from +7 to +2, a gain of 5 electrons.",
+  "topic": "Chemistry – Redox & Electrochemistry",
+  "level": "easy"
+ },
+ {
+  "q": "The standard reduction potentials are E°(Zn²⁺/Zn) = −0.76 V and E°(Cu²⁺/Cu) = +0.34 V. The E° of the Daniell cell is:",
+  "o": [
+   "1.10 V",
+   "0.76 V",
+   "−1.10 V",
+   "0.42 V"
+  ],
+  "a": 0,
+  "e": "E°cell = E°cathode − E°anode = 0.34 − (−0.76) = 1.10 V.",
+  "topic": "Chemistry – Redox & Electrochemistry",
+  "level": "easy"
+ },
+ {
+  "q": "The electrolyte used in a lead storage battery is:",
+  "o": [
+   "Dilute hydrochloric acid",
+   "Dilute sulphuric acid (about 38%)",
+   "Potassium hydroxide solution",
+   "Ammonium chloride paste"
+  ],
+  "a": 1,
+  "e": "A lead storage battery has a Pb anode and PbO₂ cathode dipped in about 38% H₂SO₄ solution.",
+  "topic": "Chemistry – Redox & Electrochemistry",
+  "level": "easy"
+ },
+ {
+  "q": "Which of the following is the strongest reducing agent in aqueous solution?",
+  "o": [
+   "Na",
+   "K",
+   "Li",
+   "Zn"
+  ],
+  "a": 2,
+  "e": "Lithium has the most negative standard reduction potential (about −3.05 V), so it is the strongest reducing agent.",
+  "topic": "Chemistry – Redox & Electrochemistry",
+  "level": "easy"
+ },
+ {
+  "q": "The oxidation number of oxygen in OF₂ is:",
+  "o": [
+   "−2",
+   "−1",
+   "+1",
+   "+2"
+  ],
+  "a": 3,
+  "e": "F is always −1; x + 2(−1) = 0 gives x = +2.",
+  "topic": "Chemistry – Redox & Electrochemistry",
+  "level": "medium"
+ },
+ {
+  "q": "The oxidation number of sulphur in peroxomonosulphuric acid H₂SO₅ is:",
+  "o": [
+   "+4",
+   "+7",
+   "+8",
+   "+6"
+  ],
+  "a": 3,
+  "e": "H₂SO₅ has one peroxide O–O (each O −1) and three O at −2: 2(+1) + x + 3(−2) + 2(−1) = 0 gives x = +6.",
+  "topic": "Chemistry – Redox & Electrochemistry",
+  "level": "hard"
+ },
+ {
+  "q": "Which of the following is a disproportionation reaction?",
+  "o": [
+   "Zn + CuSO₄ → ZnSO₄ + Cu",
+   "2H₂O₂ → 2H₂O + O₂",
+   "CaCO₃ → CaO + CO₂",
+   "NaOH + HCl → NaCl + H₂O"
+  ],
+  "a": 1,
+  "e": "In H₂O₂, oxygen (−1) is both reduced to −2 (H₂O) and oxidised to 0 (O₂).",
+  "topic": "Chemistry – Redox & Electrochemistry",
+  "level": "medium"
+ },
+ {
+  "q": "The standard Gibbs energy change for the Daniell cell (E° = 1.10 V, n = 2) is (F = 96500 C/mol):",
+  "o": [
+   "+212.3 kJ/mol",
+   "−106.2 kJ/mol",
+   "−212.3 kJ/mol",
+   "−424.6 kJ/mol"
+  ],
+  "a": 2,
+  "e": "ΔG° = −nFE° = −2 × 96500 × 1.10 = −212300 J/mol = −212.3 kJ/mol.",
+  "topic": "Chemistry – Redox & Electrochemistry",
+  "level": "medium"
+ },
+ {
+  "q": "Calculate E for Zn | Zn²⁺(0.1 M) || Cu²⁺(1 M) | Cu at 298 K, given E° = 1.10 V and 2.303RT/F = 0.059 V.",
+  "o": [
+   "1.16 V",
+   "1.13 V",
+   "1.07 V",
+   "1.10 V"
+  ],
+  "a": 1,
+  "e": "E = E° − (0.059/2) log([Zn²⁺]/[Cu²⁺]) = 1.10 − 0.0295 × log(0.1) = 1.10 + 0.0295 = 1.13 V.",
+  "topic": "Chemistry – Redox & Electrochemistry",
+  "level": "medium"
+ },
+ {
+  "q": "A current of 2 A is passed through CuSO₄ solution for 965 s. The mass of copper deposited is (Cu = 63.5, F = 96500 C/mol):",
+  "o": [
+   "6.350 g",
+   "0.318 g",
+   "1.270 g",
+   "0.635 g"
+  ],
+  "a": 3,
+  "e": "Q = 2 × 965 = 1930 C = 0.02 mol e⁻; Cu²⁺ + 2e⁻ → Cu gives 0.01 mol Cu = 0.635 g.",
+  "topic": "Chemistry – Redox & Electrochemistry",
+  "level": "medium"
+ },
+ {
+  "q": "The charge required to deposit 1 mol of aluminium from Al³⁺ ions is:",
+  "o": [
+   "2.895×10⁵ C",
+   "9.65×10⁴ C",
+   "3.217×10⁴ C",
+   "1.93×10⁵ C"
+  ],
+  "a": 0,
+  "e": "Al³⁺ + 3e⁻ → Al needs 3 F = 3 × 96500 = 289500 C.",
+  "topic": "Chemistry – Redox & Electrochemistry",
+  "level": "easy"
+ },
+ {
+  "q": "Given Λ°m (S cm² mol⁻¹): HCl = 426, CH₃COONa = 91, NaCl = 126. The Λ°m of CH₃COOH by Kohlrausch's law is:",
+  "o": [
+   "209",
+   "643",
+   "391",
+   "461"
+  ],
+  "a": 2,
+  "e": "Λ°(CH₃COOH) = Λ°(HCl) + Λ°(CH₃COONa) − Λ°(NaCl) = 426 + 91 − 126 = 391 S cm² mol⁻¹.",
+  "topic": "Chemistry – Redox & Electrochemistry",
+  "level": "medium"
+ },
+ {
+  "q": "The conductivity of 0.1 M KCl solution is 1.29×10⁻² S cm⁻¹. Its molar conductivity is:",
+  "o": [
+   "12.9 S cm² mol⁻¹",
+   "129 S cm² mol⁻¹",
+   "1290 S cm² mol⁻¹",
+   "1.29 S cm² mol⁻¹"
+  ],
+  "a": 1,
+  "e": "Λm = κ × 1000/C = 1.29×10⁻² × 1000/0.1 = 129 S cm² mol⁻¹.",
+  "topic": "Chemistry – Redox & Electrochemistry",
+  "level": "medium"
+ },
+ {
+  "q": "For a cell reaction with n = 2 and E°cell = 0.236 V at 298 K, the equilibrium constant is (2.303RT/F = 0.059 V):",
+  "o": [
+   "1×10¹⁶",
+   "1×10⁴",
+   "8",
+   "1×10⁸"
+  ],
+  "a": 3,
+  "e": "log K = nE°/0.059 = 2 × 0.236/0.059 = 8, so K = 10⁸.",
+  "topic": "Chemistry – Redox & Electrochemistry",
+  "level": "hard"
+ },
+ {
+  "q": "The potential of a hydrogen electrode (p(H₂) = 1 bar) dipped in a solution of pH 3 at 298 K is (2.303RT/F = 0.059 V):",
+  "o": [
+   "+0.177 V",
+   "−0.059 V",
+   "−0.177 V",
+   "0.000 V"
+  ],
+  "a": 2,
+  "e": "For 2H⁺ + 2e⁻ → H₂, E = −(0.059/2) log(1/[H⁺]²) = −0.059 × pH = −0.059 × 3 = −0.177 V.",
+  "topic": "Chemistry – Redox & Electrochemistry",
+  "level": "hard"
+ },
+ {
+  "q": "The vapour pressure of a pure solvent is 100 mm Hg. A non-volatile solute is added so that the mole fraction of the solvent becomes 0.9. The vapour pressure of the solution is:",
+  "o": [
+   "10 mm Hg",
+   "100 mm Hg",
+   "111 mm Hg",
+   "90 mm Hg"
+  ],
+  "a": 3,
+  "e": "Raoult's law: p = x(solvent) × p° = 0.9 × 100 = 90 mm Hg.",
+  "topic": "Chemistry – Solutions & Chemical Kinetics",
+  "level": "easy"
+ },
+ {
+  "q": "Assuming complete dissociation, the van't Hoff factor of K₂SO₄ is:",
+  "o": [
+   "2",
+   "3",
+   "1",
+   "4"
+  ],
+  "a": 1,
+  "e": "K₂SO₄ → 2K⁺ + SO₄²⁻ gives 3 ions, so i = 3.",
+  "topic": "Chemistry – Solutions & Chemical Kinetics",
+  "level": "easy"
+ },
+ {
+  "q": "The unit of the rate constant of a first-order reaction is:",
+  "o": [
+   "L² mol⁻² s⁻¹",
+   "mol L⁻¹ s⁻¹",
+   "L mol⁻¹ s⁻¹",
+   "s⁻¹"
+  ],
+  "a": 3,
+  "e": "For order n, units of k = (mol L⁻¹)^(1−n) s⁻¹; for n = 1 this is s⁻¹.",
+  "topic": "Chemistry – Solutions & Chemical Kinetics",
+  "level": "easy"
+ },
+ {
+  "q": "The rate constant of a first-order reaction is 0.0693 min⁻¹. Its half-life is:",
+  "o": [
+   "100 min",
+   "1 min",
+   "0.1 min",
+   "10 min"
+  ],
+  "a": 3,
+  "e": "t½ = 0.693/k = 0.693/0.0693 = 10 min.",
+  "topic": "Chemistry – Solutions & Chemical Kinetics",
+  "level": "easy"
+ },
+ {
+  "q": "A rate constant has units mol⁻¹ L s⁻¹. The order of the reaction is:",
+  "o": [
+   "1",
+   "2",
+   "3",
+   "0"
+  ],
+  "a": 1,
+  "e": "(mol L⁻¹)^(1−n) = mol⁻¹ L when 1 − n = −1, i.e. n = 2.",
+  "topic": "Chemistry – Solutions & Chemical Kinetics",
+  "level": "medium"
+ },
+ {
+  "q": "6 g of urea (molar mass 60 g/mol) is dissolved in 500 g of water. The elevation in boiling point is (Kb of water = 0.52 K kg/mol):",
+  "o": [
+   "0.52 K",
+   "0.052 K",
+   "0.104 K",
+   "1.04 K"
+  ],
+  "a": 2,
+  "e": "m = (6/60)/0.5 = 0.2 mol/kg; ΔTb = Kb·m = 0.52 × 0.2 = 0.104 K.",
+  "topic": "Chemistry – Solutions & Chemical Kinetics",
+  "level": "medium"
+ },
+ {
+  "q": "The depression in freezing point of a 0.1 m aqueous NaCl solution, assuming complete dissociation, is (Kf = 1.86 K kg/mol):",
+  "o": [
+   "0.372 K",
+   "0.093 K",
+   "0.558 K",
+   "0.186 K"
+  ],
+  "a": 0,
+  "e": "i = 2; ΔTf = i·Kf·m = 2 × 1.86 × 0.1 = 0.372 K.",
+  "topic": "Chemistry – Solutions & Chemical Kinetics",
+  "level": "medium"
+ },
+ {
+  "q": "The osmotic pressure of a 0.1 mol/L solution of a non-electrolyte at 300 K is (R = 8.314 J/mol·K):",
+  "o": [
+   "2.49×10² Pa",
+   "2.49×10⁵ Pa",
+   "2.49×10³ Pa",
+   "8.31×10⁴ Pa"
+  ],
+  "a": 1,
+  "e": "π = CRT with C = 0.1 mol/L = 100 mol/m³: π = 100 × 8.314 × 300 = 2.49×10⁵ Pa.",
+  "topic": "Chemistry – Solutions & Chemical Kinetics",
+  "level": "medium"
+ },
+ {
+  "q": "Which mixture shows negative deviation from Raoult's law?",
+  "o": [
+   "Ethanol + acetone",
+   "Carbon disulphide + acetone",
+   "n-Hexane + n-heptane",
+   "Chloroform + acetone"
+  ],
+  "a": 3,
+  "e": "Chloroform forms a hydrogen bond with acetone, making solute–solvent attraction stronger, so vapour pressure is lower than predicted.",
+  "topic": "Chemistry – Solutions & Chemical Kinetics",
+  "level": "medium"
+ },
+ {
+  "q": "The rate constant of a first-order reaction is 2.303×10⁻² s⁻¹. The time required for 99% completion is:",
+  "o": [
+   "30.1 s",
+   "100 s",
+   "460.6 s",
+   "200 s"
+  ],
+  "a": 3,
+  "e": "t = (2.303/k) log([A]₀/[A]) = (2.303/2.303×10⁻²) × log 100 = 100 × 2 = 200 s.",
+  "topic": "Chemistry – Solutions & Chemical Kinetics",
+  "level": "medium"
+ },
+ {
+  "q": "The half-life of a zero-order reaction with initial concentration [A]₀ and rate constant k is:",
+  "o": [
+   "2k/[A]₀",
+   "[A]₀/2k",
+   "1/(k[A]₀)",
+   "0.693/k"
+  ],
+  "a": 1,
+  "e": "For zero order [A] = [A]₀ − kt; setting [A] = [A]₀/2 gives t½ = [A]₀/2k.",
+  "topic": "Chemistry – Solutions & Chemical Kinetics",
+  "level": "medium"
+ },
+ {
+  "q": "For a reaction, rate = k[A][B]². If the concentrations of both A and B are doubled, the rate becomes:",
+  "o": [
+   "8 times",
+   "4 times",
+   "2 times",
+   "6 times"
+  ],
+  "a": 0,
+  "e": "New rate = k(2[A])(2[B])² = 2 × 4 = 8 times the original rate.",
+  "topic": "Chemistry – Solutions & Chemical Kinetics",
+  "level": "medium"
+ },
+ {
+  "q": "A first-order reaction is 75% complete in 60 minutes. Its half-life is:",
+  "o": [
+   "15 min",
+   "30 min",
+   "40 min",
+   "45 min"
+  ],
+  "a": 1,
+  "e": "75% completion = 2 half-lives (100 → 50 → 25), so t½ = 60/2 = 30 min.",
+  "topic": "Chemistry – Solutions & Chemical Kinetics",
+  "level": "hard"
+ },
+ {
+  "q": "The rate of a reaction doubles when the temperature is raised from 300 K to 310 K. The activation energy is approximately (R = 8.314 J/mol·K):",
+  "o": [
+   "107.2 kJ/mol",
+   "5.36 kJ/mol",
+   "26.8 kJ/mol",
+   "53.6 kJ/mol"
+  ],
+  "a": 3,
+  "e": "log 2 = (Ea/2.303R)(1/300 − 1/310), so Ea = 2.303 × 8.314 × 0.301 × (300 × 310/10) ≈ 53.6 kJ/mol.",
+  "topic": "Chemistry – Solutions & Chemical Kinetics",
+  "level": "hard"
+ },
+ {
+  "q": "2 g of a non-electrolyte dissolved in 100 g of benzene lowers its freezing point by 0.40 K. If Kf of benzene is 5.12 K kg/mol, the molar mass of the solute is:",
+  "o": [
+   "512 g/mol",
+   "256 g/mol",
+   "128 g/mol",
+   "25.6 g/mol"
+  ],
+  "a": 1,
+  "e": "M = (1000 × Kf × w₂)/(ΔTf × w₁) = (1000 × 5.12 × 2)/(0.40 × 100) = 256 g/mol.",
+  "topic": "Chemistry – Solutions & Chemical Kinetics",
+  "level": "hard"
+ },
+ {
+  "q": "The chemical formula of Plaster of Paris is:",
+  "o": [
+   "CaSO₄·½H₂O",
+   "CaSO₄·2H₂O",
+   "CaSO₄",
+   "CaCO₃·H₂O"
+  ],
+  "a": 0,
+  "e": "Plaster of Paris is calcium sulphate hemihydrate, CaSO₄·½H₂O; gypsum is CaSO₄·2H₂O.",
+  "topic": "Chemistry – s, p, d & f Block Elements",
+  "level": "easy"
+ },
+ {
+  "q": "The most common oxidation state of lanthanoids is:",
+  "o": [
+   "+3",
+   "+5",
+   "+2",
+   "+4"
+  ],
+  "a": 0,
+  "e": "All lanthanoids show the +3 state; +2 and +4 occur only for some (e.g. Eu²⁺, Ce⁴⁺).",
+  "topic": "Chemistry – s, p, d & f Block Elements",
+  "level": "easy"
+ },
+ {
+  "q": "Which of the following hydrogen halides is the strongest acid in water?",
+  "o": [
+   "HBr",
+   "HCl",
+   "HF",
+   "HI"
+  ],
+  "a": 3,
+  "e": "Acid strength increases HF < HCl < HBr < HI because the H–X bond dissociation enthalpy decreases down the group.",
+  "topic": "Chemistry – s, p, d & f Block Elements",
+  "level": "easy"
+ },
+ {
+  "q": "Which of the following ions is colourless in aqueous solution?",
+  "o": [
+   "Ni²⁺",
+   "Cu²⁺",
+   "Zn²⁺",
+   "Fe³⁺"
+  ],
+  "a": 2,
+  "e": "Zn²⁺ has a completely filled 3d¹⁰ configuration, so no d–d transition is possible.",
+  "topic": "Chemistry – s, p, d & f Block Elements",
+  "level": "easy"
+ },
+ {
+  "q": "Among the alkali metal ions, the one with the highest hydration enthalpy is:",
+  "o": [
+   "Na⁺",
+   "Li⁺",
+   "K⁺",
+   "Cs⁺"
+  ],
+  "a": 1,
+  "e": "Hydration enthalpy decreases with increasing ionic size; Li⁺ is the smallest.",
+  "topic": "Chemistry – s, p, d & f Block Elements",
+  "level": "medium"
+ },
+ {
+  "q": "Which alkali metal reacts directly with nitrogen to form a nitride?",
+  "o": [
+   "Rb",
+   "Na",
+   "K",
+   "Li"
+  ],
+  "a": 3,
+  "e": "Lithium, unlike other alkali metals, combines directly with N₂ to form Li₃N.",
+  "topic": "Chemistry – s, p, d & f Block Elements",
+  "level": "medium"
+ },
+ {
+  "q": "In group 13, the +1 oxidation state is most stable for:",
+  "o": [
+   "B",
+   "Tl",
+   "Al",
+   "Ga"
+  ],
+  "a": 1,
+  "e": "Due to the inert pair effect, the stability of the +1 state increases down the group and is maximum for thallium.",
+  "topic": "Chemistry – s, p, d & f Block Elements",
+  "level": "medium"
+ },
+ {
+  "q": "Boric acid (H₃BO₃) is best described as a:",
+  "o": [
+   "weak monobasic Lewis acid",
+   "strong tribasic protic acid",
+   "strong monobasic protic acid",
+   "weak tribasic protic acid"
+  ],
+  "a": 0,
+  "e": "B(OH)₃ accepts an OH⁻ from water to form [B(OH)₄]⁻ and H⁺, so it acts as a weak monobasic Lewis acid.",
+  "topic": "Chemistry – s, p, d & f Block Elements",
+  "level": "medium"
+ },
+ {
+  "q": "The shape of XeF₄ is:",
+  "o": [
+   "See-saw",
+   "Square pyramidal",
+   "Square planar",
+   "Tetrahedral"
+  ],
+  "a": 2,
+  "e": "Xe has 4 bond pairs and 2 lone pairs (sp³d²); the lone pairs are trans, giving a square planar shape.",
+  "topic": "Chemistry – s, p, d & f Block Elements",
+  "level": "medium"
+ },
+ {
+  "q": "Zirconium and hafnium have almost identical atomic radii because of:",
+  "o": [
+   "actinoid contraction",
+   "lanthanoid contraction",
+   "inert pair effect",
+   "diagonal relationship"
+  ],
+  "a": 1,
+  "e": "The poor shielding by 4f electrons causes lanthanoid contraction, so Hf (5d) has nearly the same size as Zr (4d).",
+  "topic": "Chemistry – s, p, d & f Block Elements",
+  "level": "medium"
+ },
+ {
+  "q": "Zn, Cd and Hg are not regarded as transition elements because:",
+  "o": [
+   "they have completely filled d orbitals in the ground state and in their common oxidation states",
+   "they do not form any compounds",
+   "they have partially filled f orbitals",
+   "they are liquids at room temperature"
+  ],
+  "a": 0,
+  "e": "Transition elements have incompletely filled d orbitals; Zn, Cd, Hg are d¹⁰ both as atoms and in their common ions.",
+  "topic": "Chemistry – s, p, d & f Block Elements",
+  "level": "medium"
+ },
+ {
+  "q": "On adding acid to a yellow solution of chromate ions (CrO₄²⁻), it turns orange because:",
+  "o": [
+   "chromium is oxidised to +7",
+   "Cr(VI) is reduced to Cr(III)",
+   "chromate is converted to dichromate (Cr₂O₇²⁻)",
+   "chromate is converted to CrO₅"
+  ],
+  "a": 2,
+  "e": "2CrO₄²⁻ + 2H⁺ ⇌ Cr₂O₇²⁻ + H₂O; chromium stays +6 and only the pH-dependent interconversion occurs.",
+  "topic": "Chemistry – s, p, d & f Block Elements",
+  "level": "medium"
+ },
+ {
+  "q": "Actinoids show a greater range of oxidation states than lanthanoids mainly because:",
+  "o": [
+   "5f, 6d and 7s orbitals have comparable energies",
+   "actinoids have smaller atomic radii",
+   "4f orbitals are more diffuse than 5f",
+   "actinoids are all radioactive"
+  ],
+  "a": 0,
+  "e": "The 5f, 6d and 7s levels are close in energy, so a variable number of electrons can be used in bonding.",
+  "topic": "Chemistry – s, p, d & f Block Elements",
+  "level": "medium"
+ },
+ {
+  "q": "The spin-only magnetic moment of Fe²⁺ (Z of Fe = 26) is:",
+  "o": [
+   "5.92 BM",
+   "4.90 BM",
+   "2.83 BM",
+   "3.87 BM"
+  ],
+  "a": 1,
+  "e": "Fe²⁺ is 3d⁶ with n = 4 unpaired electrons; μ = √(n(n+2)) = √24 = 4.90 BM.",
+  "topic": "Chemistry – s, p, d & f Block Elements",
+  "level": "medium"
+ },
+ {
+  "q": "Which of the following ions has a spin-only magnetic moment of 3.87 BM?",
+  "o": [
+   "Mn²⁺",
+   "Cu²⁺",
+   "Ti³⁺",
+   "Cr³⁺"
+  ],
+  "a": 3,
+  "e": "μ = √(n(n+2)) = 3.87 BM for n = 3. Cr³⁺ is 3d³ (3 unpaired); Mn²⁺ has 5, Cu²⁺ and Ti³⁺ have 1.",
+  "topic": "Chemistry – s, p, d & f Block Elements",
+  "level": "hard"
+ },
+ {
+  "q": "The number of P–O–P bonds in a molecule of P₄O₁₀ is:",
+  "o": [
+   "10",
+   "5",
+   "4",
+   "6"
+  ],
+  "a": 3,
+  "e": "In P₄O₁₀ each of the six edges of the P₄ tetrahedron is bridged by an O atom, and four O atoms are terminal (P=O).",
+  "topic": "Chemistry – s, p, d & f Block Elements",
+  "level": "hard"
+ },
+ {
+  "q": "Orthophosphorous acid (H₃PO₃) is:",
+  "o": [
+   "monobasic",
+   "tribasic",
+   "tetrabasic",
+   "dibasic"
+  ],
+  "a": 3,
+  "e": "H₃PO₃ has two P–OH groups and one P–H bond; only the OH hydrogens are ionisable, so it is dibasic.",
+  "topic": "Chemistry – s, p, d & f Block Elements",
+  "level": "hard"
+ },
+ {
+  "q": "The coordination number of cobalt in [Co(NH₃)₆]Cl₃ is:",
+  "o": [
+   "6",
+   "3",
+   "4",
+   "9"
+  ],
+  "a": 0,
+  "e": "Six NH₃ ligands are directly bonded to Co, so the coordination number is 6.",
+  "topic": "Chemistry – Coordination Compounds",
+  "level": "easy"
+ },
+ {
+  "q": "The oxidation state of iron in K₄[Fe(CN)₆] is:",
+  "o": [
+   "+4",
+   "+2",
+   "+6",
+   "+3"
+  ],
+  "a": 1,
+  "e": "4(+1) + x + 6(−1) = 0 gives x = +2.",
+  "topic": "Chemistry – Coordination Compounds",
+  "level": "easy"
+ },
+ {
+  "q": "Which of the following is an ambidentate ligand?",
+  "o": [
+   "H₂O",
+   "NO₂⁻",
+   "NH₃",
+   "en"
+  ],
+  "a": 1,
+  "e": "NO₂⁻ can bind through N (nitrito-N) or through O (nitrito-O).",
+  "topic": "Chemistry – Coordination Compounds",
+  "level": "easy"
+ },
+ {
+  "q": "EDTA⁴⁻ is a:",
+  "o": [
+   "hexadentate ligand",
+   "monodentate ligand",
+   "tetradentate ligand",
+   "bidentate ligand"
+  ],
+  "a": 0,
+  "e": "EDTA binds through two N atoms and four carboxylate O atoms, i.e. six donor sites.",
+  "topic": "Chemistry – Coordination Compounds",
+  "level": "easy"
+ },
+ {
+  "q": "The complex cis-[Pt(NH₃)₂Cl₂] (cisplatin) is used:",
+  "o": [
+   "in photography",
+   "as a catalyst for hydrogenation of alkenes",
+   "in the treatment of cancer",
+   "to treat lead poisoning"
+  ],
+  "a": 2,
+  "e": "Cisplatin inhibits the growth of tumours and is used as an anticancer drug.",
+  "topic": "Chemistry – Coordination Compounds",
+  "level": "easy"
+ },
+ {
+  "q": "The IUPAC name of [Co(NH₃)₅Cl]Cl₂ is:",
+  "o": [
+   "Pentaamminechloridocobalt(III) chloride",
+   "Chloridopentaamminecobalt(III) dichloride",
+   "Pentaamminecobalt(III) trichloride",
+   "Pentaamminechloridocobalt(II) chloride"
+  ],
+  "a": 0,
+  "e": "Ligands in alphabetical order (ammine before chlorido); Co is +3 since x + 0 − 1 = +2 for the complex ion.",
+  "topic": "Chemistry – Coordination Compounds",
+  "level": "medium"
+ },
+ {
+  "q": "The number of ions produced per formula unit when [Co(NH₃)₆]Cl₃ dissolves in water is:",
+  "o": [
+   "7",
+   "3",
+   "4",
+   "6"
+  ],
+  "a": 2,
+  "e": "[Co(NH₃)₆]Cl₃ → [Co(NH₃)₆]³⁺ + 3Cl⁻, i.e. 4 ions.",
+  "topic": "Chemistry – Coordination Compounds",
+  "level": "medium"
+ },
+ {
+  "q": "One mole of CoCl₃·5NH₃ is treated with excess AgNO₃ solution. The number of moles of AgCl precipitated is:",
+  "o": [
+   "1",
+   "0",
+   "2",
+   "3"
+  ],
+  "a": 2,
+  "e": "The compound is [Co(NH₃)₅Cl]Cl₂; only the 2 ionisable Cl⁻ outside the coordination sphere precipitate as AgCl.",
+  "topic": "Chemistry – Coordination Compounds",
+  "level": "medium"
+ },
+ {
+  "q": "Which of the following ligands produces the strongest crystal field splitting?",
+  "o": [
+   "F⁻",
+   "CN⁻",
+   "H₂O",
+   "I⁻"
+  ],
+  "a": 1,
+  "e": "In the spectrochemical series I⁻ < F⁻ < H₂O < NH₃ < en < CN⁻ < CO, CN⁻ is a strong-field ligand.",
+  "topic": "Chemistry – Coordination Compounds",
+  "level": "easy"
+ },
+ {
+  "q": "[Ni(CN)₄]²⁻ is:",
+  "o": [
+   "tetrahedral and paramagnetic",
+   "square planar and paramagnetic",
+   "square planar and diamagnetic",
+   "tetrahedral and diamagnetic"
+  ],
+  "a": 2,
+  "e": "Strong-field CN⁻ pairs the 3d⁸ electrons of Ni²⁺; dsp² hybridisation gives a square planar diamagnetic complex.",
+  "topic": "Chemistry – Coordination Compounds",
+  "level": "medium"
+ },
+ {
+  "q": "[NiCl₄]²⁻ is paramagnetic while [Ni(CN)₄]²⁻ is diamagnetic. The hybridisation of Ni in [NiCl₄]²⁻ is:",
+  "o": [
+   "d²sp³",
+   "dsp²",
+   "sp³d²",
+   "sp³"
+  ],
+  "a": 3,
+  "e": "Cl⁻ is a weak-field ligand; the two unpaired 3d electrons remain, and Ni uses sp³ orbitals (tetrahedral).",
+  "topic": "Chemistry – Coordination Compounds",
+  "level": "medium"
+ },
+ {
+  "q": "The number of unpaired electrons in [CoF₆]³⁻ is:",
+  "o": [
+   "0",
+   "4",
+   "6",
+   "2"
+  ],
+  "a": 1,
+  "e": "Co³⁺ is 3d⁶; F⁻ is a weak-field ligand, so it is a high-spin outer orbital (sp³d²) complex with 4 unpaired electrons.",
+  "topic": "Chemistry – Coordination Compounds",
+  "level": "medium"
+ },
+ {
+  "q": "Which pair represents ionisation isomers?",
+  "o": [
+   "[Co(NH₃)₅(NO₂)]Cl₂ and [Co(NH₃)₅(ONO)]Cl₂",
+   "[Co(NH₃)₆][Cr(CN)₆] and [Cr(NH₃)₆][Co(CN)₆]",
+   "[Co(NH₃)₅(SO₄)]Br and [Co(NH₃)₅Br]SO₄",
+   "cis- and trans-[Pt(NH₃)₂Cl₂]"
+  ],
+  "a": 2,
+  "e": "Ionisation isomers exchange a ligand inside the coordination sphere with an ion outside, giving different ions in solution. The others are coordination, geometrical and linkage isomers.",
+  "topic": "Chemistry – Coordination Compounds",
+  "level": "medium"
+ },
+ {
+  "q": "Which of the following complexes shows optical isomerism?",
+  "o": [
+   "[Co(en)₃]³⁺",
+   "[Co(NH₃)₆]³⁺",
+   "[Pt(NH₃)₂Cl₂]",
+   "trans-[Co(NH₃)₄Cl₂]⁺"
+  ],
+  "a": 0,
+  "e": "[Co(en)₃]³⁺ has no plane of symmetry and exists as non-superimposable mirror images (d and l forms).",
+  "topic": "Chemistry – Coordination Compounds",
+  "level": "medium"
+ },
+ {
+  "q": "The number of geometrical isomers of [Co(NH₃)₃(NO₂)₃] is:",
+  "o": [
+   "2",
+   "3",
+   "4",
+   "0"
+  ],
+  "a": 0,
+  "e": "An octahedral MA₃B₃ complex exists as facial (fac) and meridional (mer) isomers.",
+  "topic": "Chemistry – Coordination Compounds",
+  "level": "hard"
+ },
+ {
+  "q": "Ignoring pairing energy, the crystal field stabilisation energy of a low-spin d⁶ octahedral complex is:",
+  "o": [
+   "−2.4 Δo",
+   "−1.2 Δo",
+   "−0.4 Δo",
+   "−1.6 Δo"
+  ],
+  "a": 0,
+  "e": "Low-spin d⁶ is t₂g⁶ eg⁰: CFSE = 6 × (−0.4 Δo) = −2.4 Δo.",
+  "topic": "Chemistry – Coordination Compounds",
+  "level": "hard"
+ },
+ {
+  "q": "The spin-only magnetic moment of [MnBr₄]²⁻ (a tetrahedral complex of Mn²⁺) is:",
+  "o": [
+   "3.87 BM",
+   "4.90 BM",
+   "1.73 BM",
+   "5.92 BM"
+  ],
+  "a": 3,
+  "e": "Mn²⁺ is 3d⁵; in a tetrahedral field with weak Br⁻ ligands all 5 electrons stay unpaired: μ = √35 = 5.92 BM.",
+  "topic": "Chemistry – Coordination Compounds",
+  "level": "hard"
+ },
+ {
+  "q": "The IUPAC name of CH₃CH(CH₃)CH₂CH₃ is:",
+  "o": [
+   "Pentane",
+   "3-Methylbutane",
+   "2-Methylbutane",
+   "2-Ethylpropane"
+  ],
+  "a": 2,
+  "e": "The longest chain has 4 carbons with a methyl group at C-2 (lowest locant): 2-methylbutane.",
+  "topic": "Chemistry – GOC & Hydrocarbons",
+  "level": "easy"
+ },
+ {
+  "q": "Which of the following carbocations is the most stable?",
+  "o": [
+   "(CH₃)₂CH⁺",
+   "CH₃⁺",
+   "CH₃CH₂⁺",
+   "(CH₃)₃C⁺"
+  ],
+  "a": 3,
+  "e": "Stability order 3° > 2° > 1° > methyl, due to +I effect and hyperconjugation of alkyl groups.",
+  "topic": "Chemistry – GOC & Hydrocarbons",
+  "level": "easy"
+ },
+ {
+  "q": "Homolytic cleavage of a covalent bond produces:",
+  "o": [
+   "carbanions",
+   "ion pairs",
+   "free radicals",
+   "carbocations"
+  ],
+  "a": 2,
+  "e": "In homolysis each atom takes one electron of the shared pair, giving species with unpaired electrons.",
+  "topic": "Chemistry – GOC & Hydrocarbons",
+  "level": "easy"
+ },
+ {
+  "q": "Which conformation of ethane is the most stable?",
+  "o": [
+   "Skew (gauche) at 30°",
+   "All conformations are equally stable",
+   "Staggered",
+   "Eclipsed"
+  ],
+  "a": 2,
+  "e": "In the staggered form the C–H bonds are farthest apart, minimising torsional strain.",
+  "topic": "Chemistry – GOC & Hydrocarbons",
+  "level": "easy"
+ },
+ {
+  "q": "The number of α-hydrogens available for hyperconjugation in the tert-butyl carbocation (CH₃)₃C⁺ is:",
+  "o": [
+   "3",
+   "12",
+   "9",
+   "6"
+  ],
+  "a": 2,
+  "e": "Each of the three CH₃ groups attached to C⁺ has 3 α-hydrogens: 3 × 3 = 9.",
+  "topic": "Chemistry – GOC & Hydrocarbons",
+  "level": "medium"
+ },
+ {
+  "q": "In Lassaigne's test for nitrogen, the Prussian blue colour is due to the formation of:",
+  "o": [
+   "Fe(SCN)₃",
+   "Na₂[Fe(CN)₅NOS]",
+   "Fe₄[Fe(CN)₆]₃",
+   "Na₄[Fe(CN)₆]"
+  ],
+  "a": 2,
+  "e": "Sodium cyanide formed in fusion gives ferrocyanide which reacts with Fe³⁺ to form iron(III) hexacyanidoferrate(II), Fe₄[Fe(CN)₆]₃.",
+  "topic": "Chemistry – GOC & Hydrocarbons",
+  "level": "medium"
+ },
+ {
+  "q": "Which effect is temporary and operates only in the presence of an attacking reagent?",
+  "o": [
+   "Inductive effect",
+   "Electromeric effect",
+   "Hyperconjugation",
+   "Resonance effect"
+  ],
+  "a": 1,
+  "e": "The electromeric effect is the complete transfer of a π-electron pair on demand of an attacking reagent; it vanishes when the reagent is removed.",
+  "topic": "Chemistry – GOC & Hydrocarbons",
+  "level": "medium"
+ },
+ {
+  "q": "The major product of the addition of HBr to propene (no peroxide) is:",
+  "o": [
+   "Propane",
+   "2-Bromopropane",
+   "1-Bromopropane",
+   "1,2-Dibromopropane"
+  ],
+  "a": 1,
+  "e": "Markovnikov's rule: Br adds to the carbon with fewer H atoms via the more stable 2° carbocation.",
+  "topic": "Chemistry – GOC & Hydrocarbons",
+  "level": "easy"
+ },
+ {
+  "q": "In the presence of benzoyl peroxide, HBr adds to propene to give mainly:",
+  "o": [
+   "Propan-2-ol",
+   "1-Bromopropane",
+   "2-Bromopropane",
+   "1,2-Dibromopropane"
+  ],
+  "a": 1,
+  "e": "Peroxide (Kharasch) effect: free-radical addition of HBr gives the anti-Markovnikov product. It is not seen with HCl or HI.",
+  "topic": "Chemistry – GOC & Hydrocarbons",
+  "level": "medium"
+ },
+ {
+  "q": "Ozonolysis of but-2-ene followed by treatment with Zn/H₂O gives:",
+  "o": [
+   "two molecules of methanal",
+   "two molecules of ethanal",
+   "one molecule each of methanal and propanal",
+   "propanone and methanal"
+  ],
+  "a": 1,
+  "e": "CH₃CH=CHCH₃ is cleaved at the double bond, each half giving CH₃CHO.",
+  "topic": "Chemistry – GOC & Hydrocarbons",
+  "level": "medium"
+ },
+ {
+  "q": "Kolbe's electrolysis of an aqueous solution of sodium acetate gives at the anode:",
+  "o": [
+   "propane",
+   "methane",
+   "ethene",
+   "ethane"
+  ],
+  "a": 3,
+  "e": "2CH₃COO⁻ → 2CH₃• + 2CO₂ at the anode, and two methyl radicals combine to give C₂H₆.",
+  "topic": "Chemistry – GOC & Hydrocarbons",
+  "level": "medium"
+ },
+ {
+  "q": "Which of the following is the most acidic?",
+  "o": [
+   "Ethene",
+   "Ethyne",
+   "Methane",
+   "Ethane"
+  ],
+  "a": 1,
+  "e": "The sp-hybridised carbon in ethyne has 50% s-character, holds electrons more tightly and releases H⁺ more easily.",
+  "topic": "Chemistry – GOC & Hydrocarbons",
+  "level": "medium"
+ },
+ {
+  "q": "The number of structural isomers possible for hexane (C₆H₁₄) is:",
+  "o": [
+   "3",
+   "6",
+   "5",
+   "4"
+  ],
+  "a": 2,
+  "e": "n-hexane, 2-methylpentane, 3-methylpentane, 2,2-dimethylbutane and 2,3-dimethylbutane: 5 isomers.",
+  "topic": "Chemistry – GOC & Hydrocarbons",
+  "level": "medium"
+ },
+ {
+  "q": "The electrophile involved in the nitration of benzene with a mixture of conc. HNO₃ and conc. H₂SO₄ is:",
+  "o": [
+   "NO⁺",
+   "NO₂⁻",
+   "NO₂⁺",
+   "HNO₃"
+  ],
+  "a": 2,
+  "e": "H₂SO₄ protonates HNO₃, which loses water to form the nitronium ion NO₂⁺.",
+  "topic": "Chemistry – GOC & Hydrocarbons",
+  "level": "medium"
+ },
+ {
+  "q": "Which substituent on a benzene ring is meta-directing?",
+  "o": [
+   "−OH",
+   "−NH₂",
+   "−NO₂",
+   "−CH₃"
+  ],
+  "a": 2,
+  "e": "−NO₂ withdraws electrons by −R and −I effects, decreasing electron density mainly at ortho and para positions.",
+  "topic": "Chemistry – GOC & Hydrocarbons",
+  "level": "medium"
+ },
+ {
+  "q": "Which of the following species is aromatic?",
+  "o": [
+   "Cyclooctatetraene (tub-shaped)",
+   "Cyclobutadiene",
+   "Cyclopentadienyl cation",
+   "Cyclopentadienyl anion"
+  ],
+  "a": 3,
+  "e": "The cyclopentadienyl anion is planar, cyclic and fully conjugated with 6 π electrons (4n + 2, n = 1), obeying Hückel's rule.",
+  "topic": "Chemistry – GOC & Hydrocarbons",
+  "level": "hard"
+ },
+ {
+  "q": "A mixture of CH₃Br and C₂H₅Br treated with sodium in dry ether gives a mixture of alkanes. Which of the following is NOT formed?",
+  "o": [
+   "Ethane",
+   "Methane",
+   "Butane",
+   "Propane"
+  ],
+  "a": 1,
+  "e": "Wurtz reaction couples the alkyl groups: CH₃–CH₃ (ethane), CH₃–C₂H₅ (propane) and C₂H₅–C₂H₅ (butane). A single CH₃ cannot give methane this way.",
+  "topic": "Chemistry – GOC & Hydrocarbons",
+  "level": "hard"
+ },
+ {
+  "q": "An SN2 reaction at a chiral carbon proceeds with:",
+  "o": [
+   "retention of configuration",
+   "no change in optical activity",
+   "racemisation",
+   "inversion of configuration"
+  ],
+  "a": 3,
+  "e": "The nucleophile attacks from the side opposite to the leaving group (backside attack), causing Walden inversion.",
+  "topic": "Chemistry – Haloalkanes, Alcohols & Ethers",
+  "level": "easy"
+ },
+ {
+  "q": "Which alkyl halide reacts fastest by the SN1 mechanism?",
+  "o": [
+   "(CH₃)₂CHBr",
+   "(CH₃)₃CBr",
+   "CH₃Br",
+   "CH₃CH₂Br"
+  ],
+  "a": 1,
+  "e": "SN1 goes through a carbocation; the tertiary carbocation is the most stable.",
+  "topic": "Chemistry – Haloalkanes, Alcohols & Ethers",
+  "level": "easy"
+ },
+ {
+  "q": "Lucas reagent (conc. HCl + anhydrous ZnCl₂) produces turbidity immediately at room temperature with:",
+  "o": [
+   "propan-1-ol",
+   "methanol",
+   "propan-2-ol",
+   "2-methylpropan-2-ol"
+  ],
+  "a": 3,
+  "e": "Tertiary alcohols react immediately with Lucas reagent; primary alcohols do not give turbidity at room temperature.",
+  "topic": "Chemistry – Haloalkanes, Alcohols & Ethers",
+  "level": "easy"
+ },
+ {
+  "q": "Which alkyl bromide is the most reactive towards SN2 reaction?",
+  "o": [
+   "(CH₃)₂CHBr",
+   "(CH₃)₃CBr",
+   "CH₃CH₂Br",
+   "CH₃Br"
+  ],
+  "a": 3,
+  "e": "SN2 reactivity decreases with steric hindrance: CH₃X > 1° > 2° > 3°.",
+  "topic": "Chemistry – Haloalkanes, Alcohols & Ethers",
+  "level": "medium"
+ },
+ {
+  "q": "Treatment of 2-bromobutane with alcoholic KOH gives mainly:",
+  "o": [
+   "butane",
+   "but-1-ene",
+   "but-2-ene",
+   "butan-2-ol"
+  ],
+  "a": 2,
+  "e": "β-elimination follows Saytzeff's rule: the more substituted alkene (but-2-ene) is the major product.",
+  "topic": "Chemistry – Haloalkanes, Alcohols & Ethers",
+  "level": "medium"
+ },
+ {
+  "q": "The conversion of an alkyl chloride to an alkyl iodide by NaI in dry acetone is called the:",
+  "o": [
+   "Sandmeyer reaction",
+   "Wurtz reaction",
+   "Swarts reaction",
+   "Finkelstein reaction"
+  ],
+  "a": 3,
+  "e": "NaCl formed is insoluble in dry acetone, driving the halogen exchange forward (Finkelstein reaction).",
+  "topic": "Chemistry – Haloalkanes, Alcohols & Ethers",
+  "level": "medium"
+ },
+ {
+  "q": "Alkyl fluorides are best prepared by heating alkyl chlorides or bromides with:",
+  "o": [
+   "F₂ in the dark",
+   "AgF or Hg₂F₂ (Swarts reaction)",
+   "HF gas at room temperature",
+   "NaF in dry acetone"
+  ],
+  "a": 1,
+  "e": "Swarts reaction uses metallic fluorides such as AgF, Hg₂F₂, CoF₂ or SbF₃.",
+  "topic": "Chemistry – Haloalkanes, Alcohols & Ethers",
+  "level": "medium"
+ },
+ {
+  "q": "Chloroform is stored in closed dark bottles filled to the brim because in air and light it is oxidised to:",
+  "o": [
+   "methylene chloride",
+   "phosgene (COCl₂)",
+   "chloral",
+   "carbon tetrachloride"
+  ],
+  "a": 1,
+  "e": "2CHCl₃ + O₂ → 2COCl₂ + 2HCl in light; phosgene is extremely poisonous.",
+  "topic": "Chemistry – Haloalkanes, Alcohols & Ethers",
+  "level": "medium"
+ },
+ {
+  "q": "Which of the following is the most acidic?",
+  "o": [
+   "p-Nitrophenol",
+   "Phenol",
+   "Ethanol",
+   "p-Cresol"
+  ],
+  "a": 0,
+  "e": "The −NO₂ group at para position stabilises the phenoxide ion by −R and −I effects; −CH₃ destabilises it; ethanol is weaker than phenol.",
+  "topic": "Chemistry – Haloalkanes, Alcohols & Ethers",
+  "level": "medium"
+ },
+ {
+  "q": "Phenol treated with chloroform and aqueous NaOH, followed by acid hydrolysis, gives:",
+  "o": [
+   "benzoic acid",
+   "salicylaldehyde",
+   "chlorobenzene",
+   "salicylic acid"
+  ],
+  "a": 1,
+  "e": "This is the Reimer–Tiemann reaction, introducing a −CHO group at the ortho position.",
+  "topic": "Chemistry – Haloalkanes, Alcohols & Ethers",
+  "level": "medium"
+ },
+ {
+  "q": "Sodium phenoxide heated with CO₂ under pressure, followed by acidification, gives:",
+  "o": [
+   "salicylaldehyde",
+   "benzoic acid",
+   "phenyl acetate",
+   "salicylic acid"
+  ],
+  "a": 3,
+  "e": "This is Kolbe's reaction; the phenoxide ion undergoes electrophilic substitution by CO₂ at the ortho position.",
+  "topic": "Chemistry – Haloalkanes, Alcohols & Ethers",
+  "level": "medium"
+ },
+ {
+  "q": "Hydroboration–oxidation of propene (B₂H₆ followed by H₂O₂/OH⁻) gives:",
+  "o": [
+   "propanal",
+   "propan-2-ol",
+   "propane-1,2-diol",
+   "propan-1-ol"
+  ],
+  "a": 3,
+  "e": "Boron adds to the less substituted carbon; oxidation replaces it with −OH, giving the anti-Markovnikov alcohol.",
+  "topic": "Chemistry – Haloalkanes, Alcohols & Ethers",
+  "level": "medium"
+ },
+ {
+  "q": "Methylmagnesium bromide reacts with propanone, and the product is hydrolysed. The alcohol obtained is:",
+  "o": [
+   "2-methylpropan-2-ol",
+   "butan-2-ol",
+   "propan-2-ol",
+   "2-methylpropan-1-ol"
+  ],
+  "a": 0,
+  "e": "CH₃MgBr adds to (CH₃)₂C=O to form (CH₃)₃C–OMgBr, which hydrolyses to the tertiary alcohol (CH₃)₃COH.",
+  "topic": "Chemistry – Haloalkanes, Alcohols & Ethers",
+  "level": "medium"
+ },
+ {
+  "q": "Haloarenes such as chlorobenzene are much less reactive towards nucleophilic substitution than haloalkanes mainly because:",
+  "o": [
+   "the C–Cl bond acquires partial double bond character due to resonance",
+   "haloarenes are insoluble in water",
+   "the benzene ring donates electrons by +I effect",
+   "chlorine is more electronegative in haloarenes"
+  ],
+  "a": 0,
+  "e": "Delocalisation of the Cl lone pair into the ring gives the C–Cl bond partial double bond character, making it harder to break (sp² carbon also helps).",
+  "topic": "Chemistry – Haloalkanes, Alcohols & Ethers",
+  "level": "medium"
+ },
+ {
+  "q": "Which of the following alcohols is chiral?",
+  "o": [
+   "Butan-2-ol",
+   "Butan-1-ol",
+   "Propan-2-ol",
+   "2-Methylpropan-2-ol"
+  ],
+  "a": 0,
+  "e": "In butan-2-ol, C-2 bears four different groups: H, OH, CH₃ and C₂H₅.",
+  "topic": "Chemistry – Haloalkanes, Alcohols & Ethers",
+  "level": "easy"
+ },
+ {
+  "q": "The best method to prepare tert-butyl methyl ether by Williamson synthesis is:",
+  "o": [
+   "(CH₃)₃C–Br + CH₃ONa",
+   "(CH₃)₃C–OH + CH₃OH with conc. H₂SO₄ at 413 K",
+   "(CH₃)₃C–Br + CH₃OH",
+   "(CH₃)₃C–ONa + CH₃Br"
+  ],
+  "a": 3,
+  "e": "Williamson synthesis is SN2; a tertiary halide with a strong base (alkoxide) undergoes elimination to give an alkene, so the methyl halide must be used.",
+  "topic": "Chemistry – Haloalkanes, Alcohols & Ethers",
+  "level": "hard"
+ },
+ {
+  "q": "Anisole (methoxybenzene) on heating with HI gives:",
+  "o": [
+   "phenol and methyl iodide",
+   "benzene and methanol",
+   "iodobenzene and methanol",
+   "iodobenzene and methyl iodide"
+  ],
+  "a": 0,
+  "e": "The O–C(aryl) bond has partial double bond character, so I⁻ attacks the methyl carbon: C₆H₅OCH₃ + HI → C₆H₅OH + CH₃I.",
+  "topic": "Chemistry – Haloalkanes, Alcohols & Ethers",
+  "level": "hard"
+ },
+ {
+  "q": "Which of the following gives a silver mirror with Tollens' reagent?",
+  "o": [
+   "Propanone",
+   "Ethanoic acid",
+   "Ethanal",
+   "Ethanol"
+  ],
+  "a": 2,
+  "e": "Aldehydes are oxidised by Tollens' reagent, reducing Ag⁺ to metallic silver; ketones generally do not react.",
+  "topic": "Chemistry – Aldehydes, Ketones, Acids & Amines",
+  "level": "easy"
+ },
+ {
+  "q": "Reduction of a carbonyl group to a CH₂ group using zinc amalgam and conc. HCl is called:",
+  "o": [
+   "Clemmensen reduction",
+   "Wolff–Kishner reduction",
+   "Cannizzaro reaction",
+   "Rosenmund reduction"
+  ],
+  "a": 0,
+  "e": "Clemmensen reduction converts >C=O to >CH₂ with Zn-Hg/conc. HCl.",
+  "topic": "Chemistry – Aldehydes, Ketones, Acids & Amines",
+  "level": "easy"
+ },
+ {
+  "q": "Aniline is a weaker base than methylamine because:",
+  "o": [
+   "the lone pair on nitrogen is delocalised into the benzene ring",
+   "nitrogen in aniline is sp³ hybridised",
+   "aniline has a higher molar mass",
+   "methylamine is a gas"
+  ],
+  "a": 0,
+  "e": "Resonance makes the N lone pair of aniline less available for protonation, whereas the +I effect of CH₃ increases electron density on N in methylamine.",
+  "topic": "Chemistry – Aldehydes, Ketones, Acids & Amines",
+  "level": "easy"
+ },
+ {
+  "q": "The carbylamine test (CHCl₃ + alcoholic KOH) is given by:",
+  "o": [
+   "tertiary amines only",
+   "secondary amines only",
+   "all amines",
+   "primary amines only"
+  ],
+  "a": 3,
+  "e": "Only primary (aliphatic and aromatic) amines form foul-smelling isocyanides with CHCl₃ and alcoholic KOH.",
+  "topic": "Chemistry – Aldehydes, Ketones, Acids & Amines",
+  "level": "easy"
+ },
+ {
+  "q": "Which of the following does NOT give the iodoform test?",
+  "o": [
+   "Propan-2-ol",
+   "Ethanol",
+   "Propanone",
+   "Methanol"
+  ],
+  "a": 3,
+  "e": "The iodoform test needs a CH₃CO− group or CH₃CH(OH)− group; methanol has neither.",
+  "topic": "Chemistry – Aldehydes, Ketones, Acids & Amines",
+  "level": "medium"
+ },
+ {
+  "q": "Which of the following undergoes the Cannizzaro reaction?",
+  "o": [
+   "Ethanal",
+   "Propanal",
+   "Propanone",
+   "Benzaldehyde"
+  ],
+  "a": 3,
+  "e": "The Cannizzaro reaction is given by aldehydes without an α-hydrogen, such as HCHO and C₆H₅CHO.",
+  "topic": "Chemistry – Aldehydes, Ketones, Acids & Amines",
+  "level": "medium"
+ },
+ {
+  "q": "Which of the following undergoes aldol condensation?",
+  "o": [
+   "Benzaldehyde",
+   "Ethanal",
+   "Methanal",
+   "2,2-Dimethylpropanal"
+  ],
+  "a": 1,
+  "e": "Aldol condensation needs at least one α-hydrogen; only ethanal has one among these.",
+  "topic": "Chemistry – Aldehydes, Ketones, Acids & Amines",
+  "level": "medium"
+ },
+ {
+  "q": "Acyl chlorides are reduced to aldehydes with H₂ over palladium on barium sulphate. This is the:",
+  "o": [
+   "Rosenmund reduction",
+   "Gattermann–Koch reaction",
+   "Etard reaction",
+   "Stephen reaction"
+  ],
+  "a": 0,
+  "e": "Rosenmund reduction: RCOCl + H₂ → RCHO + HCl using Pd/BaSO₄ (poisoned catalyst).",
+  "topic": "Chemistry – Aldehydes, Ketones, Acids & Amines",
+  "level": "medium"
+ },
+ {
+  "q": "Which of the following is the strongest acid?",
+  "o": [
+   "ClCH₂COOH",
+   "CF₃COOH",
+   "Cl₂CHCOOH",
+   "CH₃COOH"
+  ],
+  "a": 1,
+  "e": "Electron-withdrawing groups stabilise the carboxylate ion; three F atoms (most electronegative) have the greatest −I effect.",
+  "topic": "Chemistry – Aldehydes, Ketones, Acids & Amines",
+  "level": "medium"
+ },
+ {
+  "q": "Carboxylic acids having an α-hydrogen are halogenated at the α-position with Cl₂ or Br₂ in the presence of red phosphorus. This is the:",
+  "o": [
+   "Hofmann bromamide reaction",
+   "Kolbe electrolysis",
+   "Hell–Volhard–Zelinsky reaction",
+   "Reimer–Tiemann reaction"
+  ],
+  "a": 2,
+  "e": "The HVZ reaction gives α-halocarboxylic acids.",
+  "topic": "Chemistry – Aldehydes, Ketones, Acids & Amines",
+  "level": "medium"
+ },
+ {
+  "q": "Acetamide on treatment with Br₂ and aqueous NaOH gives:",
+  "o": [
+   "ethylamine",
+   "acetic acid",
+   "acetonitrile",
+   "methylamine"
+  ],
+  "a": 3,
+  "e": "Hofmann bromamide degradation gives a primary amine with one carbon less than the amide: CH₃CONH₂ → CH₃NH₂.",
+  "topic": "Chemistry – Aldehydes, Ketones, Acids & Amines",
+  "level": "medium"
+ },
+ {
+  "q": "Hinsberg's reagent, used to distinguish primary, secondary and tertiary amines, is:",
+  "o": [
+   "benzenesulphonyl chloride",
+   "acetyl chloride",
+   "p-toluidine",
+   "benzoyl chloride"
+  ],
+  "a": 0,
+  "e": "C₆H₅SO₂Cl gives an alkali-soluble sulphonamide with 1°, an insoluble one with 2°, and no reaction with 3° amines.",
+  "topic": "Chemistry – Aldehydes, Ketones, Acids & Amines",
+  "level": "medium"
+ },
+ {
+  "q": "Toluene reacts with chromyl chloride (CrO₂Cl₂) in CS₂, followed by hydrolysis, to give:",
+  "o": [
+   "benzyl alcohol",
+   "benzoic acid",
+   "benzyl chloride",
+   "benzaldehyde"
+  ],
+  "a": 3,
+  "e": "This is the Etard reaction; the chromium complex formed hydrolyses to benzaldehyde.",
+  "topic": "Chemistry – Aldehydes, Ketones, Acids & Amines",
+  "level": "medium"
+ },
+ {
+  "q": "Benzenediazonium chloride is warmed with CuCN/KCN. The product is:",
+  "o": [
+   "benzylamine",
+   "benzonitrile",
+   "aniline",
+   "phenyl isocyanide"
+  ],
+  "a": 1,
+  "e": "Sandmeyer reaction: ArN₂⁺Cl⁻ + CuCN → ArCN + N₂.",
+  "topic": "Chemistry – Aldehydes, Ketones, Acids & Amines",
+  "level": "medium"
+ },
+ {
+  "q": "In aqueous solution, the strongest base among the following is:",
+  "o": [
+   "NH₃",
+   "CH₃NH₂",
+   "(CH₃)₂NH",
+   "(CH₃)₃N"
+  ],
+  "a": 2,
+  "e": "In water, combined +I effect, solvation and steric factors give the order (CH₃)₂NH > CH₃NH₂ > (CH₃)₃N > NH₃.",
+  "topic": "Chemistry – Aldehydes, Ketones, Acids & Amines",
+  "level": "hard"
+ },
+ {
+  "q": "Gabriel phthalimide synthesis cannot be used to prepare aniline because:",
+  "o": [
+   "aryl halides do not undergo nucleophilic substitution with the phthalimide anion",
+   "phthalimide is not acidic",
+   "aniline decomposes in KOH",
+   "aniline is a tertiary amine"
+  ],
+  "a": 0,
+  "e": "The phthalimide anion cannot displace halogen from an aryl halide, so aromatic primary amines are not obtained.",
+  "topic": "Chemistry – Aldehydes, Ketones, Acids & Amines",
+  "level": "hard"
+ },
+ {
+  "q": "Sodium ethanoate heated with soda lime gives:",
+  "o": [
+   "propane",
+   "methane",
+   "ethene",
+   "ethane"
+  ],
+  "a": 1,
+  "e": "Decarboxylation: CH₃COONa + NaOH (CaO) → CH₄ + Na₂CO₃; the product has one carbon less.",
+  "topic": "Chemistry – Aldehydes, Ketones, Acids & Amines",
+  "level": "hard"
+ },
+ {
+  "q": "Glucose is classified as an:",
+  "o": [
+   "ketohexose",
+   "ketopentose",
+   "aldohexose",
+   "aldopentose"
+  ],
+  "a": 2,
+  "e": "Glucose (C₆H₁₂O₆) has six carbons and an aldehyde group.",
+  "topic": "Chemistry – Biomolecules",
+  "level": "easy"
+ },
+ {
+  "q": "Which of the following is a non-reducing sugar?",
+  "o": [
+   "Sucrose",
+   "Glucose",
+   "Maltose",
+   "Lactose"
+  ],
+  "a": 0,
+  "e": "In sucrose the reducing groups of glucose (C1) and fructose (C2) are both involved in the glycosidic bond.",
+  "topic": "Chemistry – Biomolecules",
+  "level": "easy"
+ },
+ {
+  "q": "Which amino acid is optically inactive?",
+  "o": [
+   "Leucine",
+   "Alanine",
+   "Valine",
+   "Glycine"
+  ],
+  "a": 3,
+  "e": "Glycine (H₂N–CH₂–COOH) has two H atoms on the α-carbon, so it has no chiral centre.",
+  "topic": "Chemistry – Biomolecules",
+  "level": "easy"
+ },
+ {
+  "q": "Which base is present in DNA but not in RNA?",
+  "o": [
+   "Cytosine",
+   "Thymine",
+   "Uracil",
+   "Adenine"
+  ],
+  "a": 1,
+  "e": "DNA contains A, G, C and T; RNA contains uracil in place of thymine.",
+  "topic": "Chemistry – Biomolecules",
+  "level": "easy"
+ },
+ {
+  "q": "Which of the following vitamins is fat-soluble?",
+  "o": [
+   "Vitamin A",
+   "Vitamin B₁₂",
+   "Vitamin C",
+   "Vitamin B₁"
+  ],
+  "a": 0,
+  "e": "Vitamins A, D, E and K are fat-soluble; B-group and C are water-soluble.",
+  "topic": "Chemistry – Biomolecules",
+  "level": "easy"
+ },
+ {
+  "q": "Hydrolysis of sucrose gives:",
+  "o": [
+   "two molecules of D-glucose",
+   "two molecules of D-fructose",
+   "D-(+)-glucose and D-(−)-fructose",
+   "D-glucose and D-galactose"
+  ],
+  "a": 2,
+  "e": "Sucrose is a disaccharide of α-D-glucose and β-D-fructose; hydrolysis gives equimolar glucose and fructose (invert sugar).",
+  "topic": "Chemistry – Biomolecules",
+  "level": "medium"
+ },
+ {
+  "q": "Maltose is composed of:",
+  "o": [
+   "two β-D-glucose units linked through C1–C6",
+   "β-D-galactose and β-D-glucose linked through C1–C4",
+   "two α-D-glucose units linked through C1–C4",
+   "α-D-glucose and β-D-fructose linked through C1–C2"
+  ],
+  "a": 2,
+  "e": "Maltose has C1 of one α-D-glucose linked to C4 of another; it is a reducing sugar.",
+  "topic": "Chemistry – Biomolecules",
+  "level": "medium"
+ },
+ {
+  "q": "Lactose (milk sugar) is made up of:",
+  "o": [
+   "α-D-glucose and β-D-fructose",
+   "β-D-galactose and β-D-glucose",
+   "α-D-galactose and α-D-fructose",
+   "two α-D-glucose units"
+  ],
+  "a": 1,
+  "e": "Lactose has a glycosidic link between C1 of β-D-galactose and C4 of β-D-glucose.",
+  "topic": "Chemistry – Biomolecules",
+  "level": "medium"
+ },
+ {
+  "q": "In amylopectin, the branching occurs through:",
+  "o": [
+   "peptide linkages",
+   "C1–C6 glycosidic linkages",
+   "C1–C4 β-glycosidic linkages",
+   "C1–C2 glycosidic linkages"
+  ],
+  "a": 1,
+  "e": "Amylopectin has chains of α-D-glucose linked C1–C4, with branches formed by C1–C6 linkages.",
+  "topic": "Chemistry – Biomolecules",
+  "level": "medium"
+ },
+ {
+  "q": "Which of the following is an essential amino acid?",
+  "o": [
+   "Valine",
+   "Alanine",
+   "Glutamic acid",
+   "Glycine"
+  ],
+  "a": 0,
+  "e": "Essential amino acids such as valine, leucine, lysine and phenylalanine cannot be synthesised in the body.",
+  "topic": "Chemistry – Biomolecules",
+  "level": "medium"
+ },
+ {
+  "q": "In the α-helix structure of proteins, the chain is stabilised by:",
+  "o": [
+   "ionic bonds between side chains only",
+   "hydrogen bonds between −NH and >C=O groups of the same chain",
+   "disulphide bonds only",
+   "hydrogen bonds between two different chains only"
+  ],
+  "a": 1,
+  "e": "The polypeptide coils into a right-handed helix with H-bonds between the −NH of one amino acid and the >C=O of another in the same chain.",
+  "topic": "Chemistry – Biomolecules",
+  "level": "medium"
+ },
+ {
+  "q": "During denaturation of a protein:",
+  "o": [
+   "peptide bonds are hydrolysed",
+   "secondary and tertiary structures are destroyed but the primary structure is intact",
+   "the primary structure is destroyed",
+   "the protein gains new biological activity"
+  ],
+  "a": 1,
+  "e": "Denaturation (e.g. boiling an egg) breaks H-bonds and other interactions, but the amino acid sequence is unchanged.",
+  "topic": "Chemistry – Biomolecules",
+  "level": "medium"
+ },
+ {
+  "q": "The sugar present in DNA is:",
+  "o": [
+   "β-D-2-deoxyribose",
+   "β-D-fructose",
+   "β-D-ribose",
+   "α-D-glucose"
+  ],
+  "a": 0,
+  "e": "DNA has 2-deoxyribose (no −OH at C2); RNA has ribose.",
+  "topic": "Chemistry – Biomolecules",
+  "level": "medium"
+ },
+ {
+  "q": "α-D-glucose and β-D-glucose differ in configuration at:",
+  "o": [
+   "C5",
+   "C4",
+   "C2",
+   "C1"
+  ],
+  "a": 3,
+  "e": "They are anomers, differing only in the orientation of the −OH group at the hemiacetal carbon C1.",
+  "topic": "Chemistry – Biomolecules",
+  "level": "medium"
+ },
+ {
+  "q": "Prolonged heating of glucose with HI gives n-hexane. This shows that glucose has:",
+  "o": [
+   "six carbon atoms in a straight chain",
+   "five hydroxyl groups",
+   "an aldehyde group",
+   "a cyclic hemiacetal structure"
+  ],
+  "a": 0,
+  "e": "Complete reduction to n-hexane indicates that all six carbons are linked in an unbranched chain.",
+  "topic": "Chemistry – Biomolecules",
+  "level": "hard"
+ },
+ {
+  "q": "Which observation could NOT be explained by the open-chain structure of glucose and led to the cyclic structure?",
+  "o": [
+   "Glucose forms a cyanohydrin with HCN",
+   "Glucose forms a pentaacetate with acetic anhydride",
+   "Glucose is oxidised to gluconic acid by bromine water",
+   "Glucose does not give Schiff's test and does not react with NaHSO₃"
+  ],
+  "a": 3,
+  "e": "Despite having a −CHO group, glucose does not give Schiff's test, the 2,4-DNP test or the NaHSO₃ addition product, because the aldehyde is tied up in a cyclic hemiacetal.",
+  "topic": "Chemistry – Biomolecules",
+  "level": "hard"
+ },
+ {
+  "q": "Glucose reacts with acetic anhydride to form a pentaacetate. This confirms the presence of:",
+  "o": [
+   "five aldehyde groups",
+   "five −OH groups",
+   "a ketone group",
+   "five carbon atoms"
+  ],
+  "a": 1,
+  "e": "Each −OH is acetylated; formation of a pentaacetate shows five hydroxyl groups on different carbons.",
+  "topic": "Chemistry – Biomolecules",
+  "level": "hard"
+ }
+]

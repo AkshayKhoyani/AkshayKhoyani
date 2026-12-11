@@ -1,0 +1,1246 @@
+{
+ "slug": "ssc-cgl",
+ "name": "SSC Combined Graduate Level Examination (CGL)",
+ "short": "SSC CGL",
+ "group": "SSC",
+ "order": 10,
+ "body": "Staff Selection Commission (SSC)",
+ "website": "https://ssc.gov.in",
+ "tagline": "The biggest graduate-level exam for Group B & C central government jobs – free guide to the Tier 1 & Tier 2 pattern, full syllabus, strategy, books and mock tests.",
+ "about": [
+  "The Combined Graduate Level Examination (CGL) is held every year by the Staff Selection Commission (SSC) to fill Group 'B' and Group 'C' posts in central ministries, departments, constitutional bodies and offices such as CBIC, CBDT, CAG, CBI, NIA, ED, Department of Posts and the Central Secretariat. Any graduate can apply, and one exam opens the door to more than 30 different posts from Pay Level 4 to Pay Level 8.",
+  "The exam is fully computer based and has two tiers. Tier 1 (100 questions, 1 hour) is only a screening test. Tier 2 decides the final merit: Paper I (Maths, Reasoning, English, General Awareness, a qualifying Computer Knowledge Test and a qualifying Data Entry Speed Test) is compulsory for everyone, Paper II (Statistics) is only for JSO and Statistical Investigator posts, and Paper III (Finance & Economics) is only for Assistant Audit Officer and Assistant Accounts Officer posts. There is no interview.",
+  "Posts are allotted on 'merit-cum-preference', so your Tier 2 score and the order of posts you choose in the online option form decide your job. Some posts (Inspector in CBIC/CBN, SI in CBI/NIA/NCB) also have physical and medical standards that are checked by the department after selection, so read the post-wise requirements before giving preferences."
+ ],
+ "posts": [
+  "Pay Level 8 (₹47,600–1,51,100): Assistant Audit Officer (Central & State cadre) and Assistant Accounts Officer (State cadre) in the Indian Audit & Accounts Department (C&AG)",
+  "Pay Level 7 (₹44,900–1,42,400): Assistant Section Officer (CSS, Intelligence Bureau, Railways, MEA, AFHQ, MeitY and other ministries)",
+  "Pay Level 7: Inspector of Income Tax (CBDT)",
+  "Pay Level 7: Inspector – Central Excise, Preventive Officer and Examiner (CBIC)",
+  "Pay Level 7: Assistant Enforcement Officer (Directorate of Enforcement)",
+  "Pay Level 7: Sub Inspector (CBI)",
+  "Pay Level 7: Inspector Posts (Department of Posts) and Inspector (Central Bureau of Narcotics)",
+  "Pay Level 6 (₹35,400–1,12,400): Assistant / ASO in other ministries, Executive Assistant (CBIC), Research Assistant (NHRC), Divisional Accountant (C&AG)",
+  "Pay Level 6: Sub Inspector (NIA), Sub-Inspector / Junior Intelligence Officer (NCB), Junior Statistical Officer (MoSPI), Statistical Investigator Grade-II (MHA), Office Superintendent (CBDT), Section Head (DGFT)",
+  "Pay Level 5 (₹29,200–92,300): Auditor (C&AG, CGDA, other departments), Accountant / Junior Accountant (C&AG, CGA, other departments)",
+  "Pay Level 4 (₹25,500–81,100): Postal Assistant / Sorting Assistant, Senior Secretariat Assistant / UDC, Senior Administrative Assistant (MES), Tax Assistant (CBDT & CBIC), Sub-Inspector (CBN)"
+ ],
+ "calendar": [
+  [
+   "Notification & online application",
+   "usually around May–June (the 2026 notice came on 21 May 2026, with about a month to apply)"
+  ],
+  [
+   "Application correction window",
+   "usually about a week after the last date"
+  ],
+  [
+   "Tier 1 (CBE)",
+   "usually August–October (2026 cycle: 30 September to 30 October 2026)"
+  ],
+  [
+   "Tier 1 answer key & result",
+   "answer key soon after the exam; result usually 2–3 months after the exam"
+  ],
+  [
+   "Tier 2 (CBE)",
+   "usually about 2–3 months after Tier 1 (2026 notice: tentatively December 2026)"
+  ],
+  [
+   "Option-cum-preference form & final result / allocation",
+   "usually a few months after Tier 2 – check the latest notices on ssc.gov.in"
+  ]
+ ],
+ "eligibility": {
+  "Qualification": "Bachelor's degree from a recognised university for all posts, held by the cut-off date in the notice (1 August in the 2026 notice). Final-year students can apply if they pass by that date.",
+  "Junior Statistical Officer (JSO)": "Any bachelor's degree with at least 60% marks in Mathematics in Class 12, OR a bachelor's degree with Statistics as one of the subjects.",
+  "Statistical Investigator Grade-II": "Bachelor's degree in Statistics, Mathematics, Economics, Demography, Population Studies, Operations Research, IT, Computer Science/Engineering/Technology/Application, Data Science or Artificial Intelligence (as per the 2026 notice).",
+  "AAO / AAO (State cadre)": "Any degree; State-cadre posts also need proficiency (matric level certificate) in the regional/official language of that State. CA, CMA, CS, M.Com, MBA (Finance) etc. are only 'desirable'.",
+  "Age limit": "Depends on the post, counted on 1 August of the exam year: 18–27 years (most Level 4–5 posts), 18–30 years (most Level 6–8 posts), 20–30 years (ASO in CSS/Railways/MEA/AFHQ, SI in CBI) and 18–32 years (JSO).",
+  "Age relaxation": "SC/ST 5 years, OBC 3 years, PwBD 10 years (13 for OBC, 15 for SC/ST), Ex-Servicemen 3 years after deducting military service, plus extra relaxation for central government employees and widows/divorced women for Group C posts – as per the notice.",
+  "Nationality": "Citizen of India, or a subject of Nepal/Bhutan, or a person of Indian origin migrated from the listed countries (with an eligibility certificate). BRO vacancies are for male candidates only.",
+  "Application fee": "₹100. No fee for women and for SC, ST, PwBD and eligible Ex-Servicemen candidates."
+ },
+ "stages": [
+  {
+   "name": "Tier 1 – Computer Based Examination",
+   "nature": "Objective MCQ – screening only (marks not added to final merit). Questions in English & Hindi (English section in English only).",
+   "papers": [
+    {
+     "paper": "General Intelligence & Reasoning",
+     "questions": 25,
+     "marks": 50,
+     "duration": "15 min sectional timer",
+     "negative": "0.50 per wrong answer",
+     "note": ""
+    },
+    {
+     "paper": "General Awareness",
+     "questions": 25,
+     "marks": 50,
+     "duration": "15 min sectional timer",
+     "negative": "0.50 per wrong answer",
+     "note": ""
+    },
+    {
+     "paper": "Quantitative Aptitude",
+     "questions": 25,
+     "marks": 50,
+     "duration": "15 min sectional timer",
+     "negative": "0.50 per wrong answer",
+     "note": "Class 10 level"
+    },
+    {
+     "paper": "English Comprehension",
+     "questions": 25,
+     "marks": 50,
+     "duration": "15 min sectional timer",
+     "negative": "0.50 per wrong answer",
+     "note": "Total: 100 questions, 200 marks, 1 hour (80 minutes for scribe-eligible candidates)"
+    }
+   ]
+  },
+  {
+   "name": "Tier 2 – Paper I (compulsory for all posts)",
+   "nature": "Objective CBE in two sessions on the same day; every section must be qualified separately. Merit = Section I + Section II marks.",
+   "papers": [
+    {
+     "paper": "Section I – Mathematical Abilities (30 Q) + Reasoning & General Intelligence (30 Q)",
+     "questions": 60,
+     "marks": 180,
+     "duration": "1 hour (30 min sectional timer each)",
+     "negative": "1 mark per wrong answer",
+     "note": "3 marks per question; Maths at Matriculation level"
+    },
+    {
+     "paper": "Section II – English Language & Comprehension (45 Q) + General Awareness (25 Q)",
+     "questions": 70,
+     "marks": 210,
+     "duration": "1 hour (40 min English + 20 min GA)",
+     "negative": "1 mark per wrong answer",
+     "note": "3 marks per question; English at 10+2 level"
+    },
+    {
+     "paper": "Section III – Computer Knowledge Test",
+     "questions": 20,
+     "marks": 60,
+     "duration": "15 minutes",
+     "negative": "1 mark per wrong answer",
+     "note": "Qualifying only; higher cut-off for posts needing computer proficiency"
+    },
+    {
+     "paper": "Section IV – Data Entry Speed Test (DEST), Session II",
+     "questions": "One data entry task",
+     "marks": "Qualifying",
+     "duration": "15 minutes",
+     "negative": "Max errors allowed: UR 20%, OBC/EWS 25%, others 30%",
+     "note": "About 2000 key depressions; higher standard for Tax Assistant, ASO (CSS/MEA/AFHQ), Inspector (CBIC), PA/SA etc."
+    }
+   ]
+  },
+  {
+   "name": "Tier 2 – Paper II (Statistics)",
+   "nature": "Only for candidates shortlisted for Junior Statistical Officer and Statistical Investigator Grade-II",
+   "papers": [
+    {
+     "paper": "Statistics",
+     "questions": 100,
+     "marks": 200,
+     "duration": "2 hours",
+     "negative": "0.50 per wrong answer",
+     "note": "Graduation level; merit for these posts = Paper I (Sec I + II) + Paper II"
+    }
+   ]
+  },
+  {
+   "name": "Tier 2 – Paper III (General Studies – Finance & Economics)",
+   "nature": "Only for candidates shortlisted for Assistant Audit Officer / Assistant Accounts Officer",
+   "papers": [
+    {
+     "paper": "General Studies (Finance & Economics)",
+     "questions": 100,
+     "marks": 200,
+     "duration": "2 hours",
+     "negative": "0.50 per wrong answer",
+     "note": "Part A Finance & Accounts (80 marks), Part B Economics & Governance (120 marks); merit = Paper I (Sec I + II) + Paper III"
+    }
+   ]
+  },
+  {
+   "name": "Option form, Document Verification & allocation",
+   "nature": "No interview. Online option-cum-preference form, then First Round of Tentative Allocation (FRTA) and final result on merit-cum-preference. Documents, physical and medical standards are checked by the user department.",
+   "papers": []
+  }
+ ],
+ "syllabus": [
+  {
+   "paper": "Tier 1 – General Intelligence & Reasoning",
+   "units": [
+    {
+     "title": "Verbal reasoning",
+     "topics": [
+      "Semantic analogy, semantic classification and semantic series",
+      "Word building and dictionary-style arrangement",
+      "Coding and decoding, small & capital letter/number coding",
+      "Blood relations, directions, order and ranking",
+      "Statement–conclusion, syllogistic reasoning and drawing inferences"
+     ]
+    },
+    {
+     "title": "Number & symbolic reasoning",
+     "topics": [
+      "Symbolic/number analogy and classification",
+      "Number series and missing numbers",
+      "Numerical and symbolic operations, trends",
+      "Arithmetical reasoning"
+     ]
+    },
+    {
+     "title": "Non-verbal reasoning",
+     "topics": [
+      "Figural analogy, classification and series",
+      "Space orientation and space visualisation",
+      "Venn diagrams",
+      "Punched-hole / paper folding and unfolding, figural pattern completion",
+      "Embedded figures, mirror and water images"
+     ]
+    },
+    {
+     "title": "Matching & other skills",
+     "topics": [
+      "Indexing, address matching, date and city matching",
+      "Classification of centre codes / roll numbers",
+      "Critical thinking, emotional intelligence and social intelligence",
+      "Problem solving, analysis, judgement and decision making"
+     ]
+    }
+   ]
+  },
+  {
+   "paper": "Tier 1 – General Awareness",
+   "units": [
+    {
+     "title": "Current events",
+     "topics": [
+      "National and international news of the last 6–12 months",
+      "Government schemes, appointments, awards, sports, summits"
+     ]
+    },
+    {
+     "title": "History & culture of India",
+     "topics": [
+      "Ancient, medieval and modern Indian history",
+      "Freedom struggle",
+      "Art, culture, dances, festivals and monuments"
+     ]
+    },
+    {
+     "title": "Geography",
+     "topics": [
+      "Physical geography of India and the world",
+      "Rivers, soils, climate, resources and neighbouring countries"
+     ]
+    },
+    {
+     "title": "Polity & economy",
+     "topics": [
+      "Constitution, Parliament, judiciary and constitutional bodies",
+      "Basic economy: budget, banking, national income, economic scene"
+     ]
+    },
+    {
+     "title": "Everyday science & scientific research",
+     "topics": [
+      "Physics, chemistry and biology of daily life",
+      "Space, defence, technology and health in the news"
+     ]
+    },
+    {
+     "title": "Static GK",
+     "topics": [
+      "Important days, books & authors, firsts, headquarters of organisations"
+     ]
+    }
+   ]
+  },
+  {
+   "paper": "Tier 1 – Quantitative Aptitude (Class 10 level)",
+   "units": [
+    {
+     "title": "Arithmetic",
+     "topics": [
+      "Whole numbers, decimals, fractions, relationship between numbers",
+      "Percentage, ratio & proportion, square roots, averages",
+      "Simple and compound interest, profit & loss, discount",
+      "Partnership, mixture & alligation",
+      "Time & distance, time & work"
+     ]
+    },
+    {
+     "title": "Algebra",
+     "topics": [
+      "Basic algebraic identities and elementary surds",
+      "Graphs of linear equations"
+     ]
+    },
+    {
+     "title": "Geometry",
+     "topics": [
+      "Triangle and its centres, congruence and similarity",
+      "Circle: chords, tangents, angles subtended by chords, common tangents"
+     ]
+    },
+    {
+     "title": "Mensuration",
+     "topics": [
+      "Triangle, quadrilaterals, regular polygons, circle",
+      "Prism, cone, cylinder, sphere, hemisphere, cuboid, pyramid"
+     ]
+    },
+    {
+     "title": "Trigonometry",
+     "topics": [
+      "Trigonometric ratios, degree and radian measure",
+      "Standard identities, complementary angles",
+      "Heights and distances"
+     ]
+    },
+    {
+     "title": "Data handling",
+     "topics": [
+      "Histogram, frequency polygon, bar diagram and pie chart"
+     ]
+    }
+   ]
+  },
+  {
+   "paper": "Tier 1 – English Comprehension",
+   "units": [
+    {
+     "title": "Understanding correct English",
+     "topics": [
+      "Reading comprehension and cloze passages",
+      "Error spotting, sentence improvement, fill in the blanks",
+      "Synonyms, antonyms, one-word substitution, idioms & phrases, spellings",
+      "Sentence rearrangement (para jumbles), voice and narration"
+     ]
+    }
+   ]
+  },
+  {
+   "paper": "Tier 2 Paper I – Section I: Mathematical Abilities",
+   "units": [
+    {
+     "title": "Number systems & arithmetic",
+     "topics": [
+      "Whole numbers, decimals, fractions, relationship between numbers",
+      "Percentages, ratio & proportion, square roots, averages",
+      "Simple & compound interest, profit & loss, discount, partnership, mixture & alligation",
+      "Time & distance, time & work"
+     ]
+    },
+    {
+     "title": "Algebra & geometry",
+     "topics": [
+      "School algebra identities, elementary surds, graphs of linear equations",
+      "Triangles and their centres, congruence, similarity; circles, chords and tangents"
+     ]
+    },
+    {
+     "title": "Mensuration & trigonometry",
+     "topics": [
+      "2D figures and 3D solids (prism, cone, cylinder, sphere, pyramid, cuboid)",
+      "Trigonometric ratios, identities, complementary angles, simple heights & distances"
+     ]
+    },
+    {
+     "title": "Statistics & probability",
+     "topics": [
+      "Tables and graphs: histogram, frequency polygon, bar diagram, pie chart",
+      "Mean, median, mode and standard deviation",
+      "Simple probability"
+     ]
+    }
+   ]
+  },
+  {
+   "paper": "Tier 2 Paper I – Section I: Reasoning & General Intelligence",
+   "units": [
+    {
+     "title": "Verbal and non-verbal reasoning",
+     "topics": [
+      "Semantic, symbolic/number and figural analogy, classification and series",
+      "Coding-decoding, numerical and symbolic operations, trends",
+      "Space orientation, Venn diagrams, drawing inferences",
+      "Paper folding/punched hole, figural pattern completion, embedded figures",
+      "Critical thinking, problem solving, emotional and social intelligence, word building"
+     ]
+    }
+   ]
+  },
+  {
+   "paper": "Tier 2 Paper I – Section II: English Language & Comprehension (10+2 level)",
+   "units": [
+    {
+     "title": "Grammar & vocabulary",
+     "topics": [
+      "Vocabulary, grammar, sentence structure",
+      "Spot the error, fill in the blanks, sentence improvement",
+      "Synonyms/homonyms, antonyms, misspelt words",
+      "Idioms & phrases, one-word substitution",
+      "Active/passive voice, direct/indirect narration"
+     ]
+    },
+    {
+     "title": "Comprehension skills",
+     "topics": [
+      "Shuffling of sentence parts and of sentences in a passage",
+      "Cloze passage",
+      "Three or more comprehension passages – at least one simple story/book based and others on current affairs reports or editorials"
+     ]
+    }
+   ]
+  },
+  {
+   "paper": "Tier 2 Paper I – Section II: General Awareness",
+   "units": [
+    {
+     "title": "Same scope as Tier 1, deeper level",
+     "topics": [
+      "Current events and everyday science",
+      "History, culture and geography of India and neighbouring countries",
+      "Economic scene, general policy and scientific research"
+     ]
+    }
+   ]
+  },
+  {
+   "paper": "Tier 2 Paper I – Section III: Computer Knowledge Test",
+   "units": [
+    {
+     "title": "Computer basics",
+     "topics": [
+      "Organisation of a computer, CPU, input/output devices",
+      "Computer memory and its organisation, backup devices, ports",
+      "Windows Explorer and keyboard shortcuts"
+     ]
+    },
+    {
+     "title": "Software",
+     "topics": [
+      "Windows operating system",
+      "Basics of MS Word, MS Excel and PowerPoint"
+     ]
+    },
+    {
+     "title": "Internet & e-mail",
+     "topics": [
+      "Web browsing and searching, downloading and uploading",
+      "Managing an e-mail account, e-banking"
+     ]
+    },
+    {
+     "title": "Networking & cyber security",
+     "topics": [
+      "Networking devices and protocols",
+      "Security threats – hacking, virus, worms, Trojans – and preventive measures"
+     ]
+    }
+   ]
+  },
+  {
+   "paper": "Tier 2 Paper I – Section IV: Data Entry Speed Test",
+   "units": [
+    {
+     "title": "Typing an English passage on computer",
+     "topics": [
+      "About 2000 key depressions in 15 minutes",
+      "Accuracy is judged by the percentage of errors (qualifying only)",
+      "PwBD-OH candidates may get exemption only for some posts, as per the notice"
+     ]
+    }
+   ]
+  },
+  {
+   "paper": "Tier 2 Paper II – Statistics (JSO / SI Gr-II only)",
+   "units": [
+    {
+     "title": "Data and descriptive statistics",
+     "topics": [
+      "Primary and secondary data, methods of collection, tabulation, graphs and frequency distributions",
+      "Mean, median, mode; quartiles, deciles, percentiles",
+      "Range, quartile deviation, mean deviation, standard deviation, relative dispersion",
+      "Moments, skewness and kurtosis"
+     ]
+    },
+    {
+     "title": "Correlation & regression",
+     "topics": [
+      "Scatter diagram, correlation coefficient, regression lines",
+      "Spearman's rank correlation, association of attributes",
+      "Multiple and partial correlation (three variables)"
+     ]
+    },
+    {
+     "title": "Probability & distributions",
+     "topics": [
+      "Definitions of probability, conditional and compound probability, Bayes' theorem",
+      "Random variables, expectation and variance, higher moments",
+      "Binomial, Poisson, Normal and Exponential distributions; joint distribution of two discrete variables"
+     ]
+    },
+    {
+     "title": "Sampling & inference",
+     "topics": [
+      "Population and sample, sampling and non-sampling errors",
+      "Random, stratified, multistage, cluster, systematic, purposive, quota sampling",
+      "Point and interval estimation, properties of estimators, methods of estimation",
+      "Testing of hypothesis: Z, t, chi-square and F tests, confidence intervals"
+     ]
+    },
+    {
+     "title": "Applied statistics",
+     "topics": [
+      "Analysis of variance (one-way and two-way)",
+      "Time series: components, trend and seasonal variation",
+      "Index numbers: construction, formulae, base shifting, cost of living index"
+     ]
+    }
+   ]
+  },
+  {
+   "paper": "Tier 2 Paper III – General Studies: Finance & Economics (AAO only)",
+   "units": [
+    {
+     "title": "Part A – Finance & Accounts (80 marks)",
+     "topics": [
+      "Nature, scope and limitations of financial accounting; concepts, conventions and GAAP",
+      "Single and double entry, books of original entry, journal, ledger, trial balance",
+      "Bank reconciliation, rectification of errors",
+      "Manufacturing, trading, profit & loss appropriation accounts and balance sheet",
+      "Capital vs revenue expenditure, depreciation, valuation of inventories",
+      "Non-profit organisation accounts, receipts & payments, income & expenditure",
+      "Bills of exchange, self-balancing ledgers"
+     ]
+    },
+    {
+     "title": "Part B – Economics & Governance (120 marks)",
+     "topics": [
+      "Comptroller & Auditor General – constitutional provisions and role",
+      "Finance Commission – role and functions",
+      "Basic economics: scope, central problems, production possibility curve",
+      "Demand and supply, elasticity, consumer behaviour (Marshallian and indifference curve)",
+      "Production and cost: law of variable proportions, returns to scale",
+      "Market forms: perfect competition, monopoly, monopolistic competition, oligopoly",
+      "Indian economy: sectors, national income, population, poverty and unemployment, infrastructure",
+      "Economic reforms since 1991 – LPG and disinvestment",
+      "Money and banking: RBI, commercial banks, RRBs, payment banks, monetary/fiscal policy",
+      "Budget, fiscal deficit, balance of payments, FRBM Act 2003",
+      "Role of IT in governance"
+     ]
+    }
+   ]
+  }
+ ],
+ "strategy": {
+  "intro": "Most serious aspirants need 6–9 months for CGL. Because Tier 1 is only a filter and Tier 2 decides your post, prepare for both together – the Tier 2 Maths, Reasoning, English and GA syllabus is the same as Tier 1, only deeper and with 1-mark negative marking.",
+  "phases": [
+   {
+    "title": "Months 1–2: Basics",
+    "tasks": [
+     "Finish arithmetic chapters (percentage, ratio, profit & loss, interest, time & work, speed–distance) with tables, squares and cubes memorised",
+     "Read one English grammar book chapter by chapter and start a daily vocabulary list",
+     "Cover reasoning topic by topic – analogy, series, coding, blood relation, direction, non-verbal",
+     "Start Lucent GK and a daily 20-minute current affairs habit"
+    ]
+   },
+   {
+    "title": "Months 3–4: Advance maths + GA depth",
+    "tasks": [
+     "Study algebra, geometry, mensuration and trigonometry – these carry heavy weight in Tier 2",
+     "Revise NCERT science (classes 6–10) and history/polity basics for GA",
+     "Take one sectional test daily and topic-wise mock tests on Employment Junction",
+     "Learn MS Office, internet and cyber security basics for the Computer Knowledge Test"
+    ]
+   },
+   {
+    "title": "Months 5–6: Tier 1 mock phase",
+    "tasks": [
+     "Attempt full-length Tier 1 mocks 3–4 times a week in a 60-minute sitting with sectional timers",
+     "Analyse every mock: note wrong questions in an error notebook",
+     "Solve SSC previous year papers – SSC repeats patterns and even questions",
+     "Practise typing 15 minutes daily so DEST is not a last-minute worry"
+    ]
+   },
+   {
+    "title": "After Tier 1: Tier 2 mode",
+    "tasks": [
+     "Practise 3-mark questions with 1-mark negative – accuracy matters more than attempts",
+     "Read comprehension passages and editorials daily for the 45-question English part",
+     "Revise static GK and 12 months of current affairs",
+     "JSO/AAO aspirants: complete Paper II Statistics or Paper III Finance & Economics with previous papers"
+    ]
+   },
+   {
+    "title": "Before final allocation",
+    "tasks": [
+     "Study the post-wise physical/medical standards and job profiles",
+     "Fill the option-cum-preference form carefully – it cannot be changed later",
+     "Keep all certificates (degree, category, EWS, PwBD) ready for document verification"
+    ]
+   }
+  ],
+  "tips": [
+   "Speed + accuracy: in Tier 1 you have just 15 minutes per section – practise with the sectional timer on.",
+   "Maths and English decide Tier 2 ranks; give them about 60% of your study time.",
+   "Do not guess blindly in Tier 2 – a wrong answer costs 1 mark against 3 marks for a right one.",
+   "Every section of Tier 2 Paper I must be qualified separately, so do not ignore the Computer Knowledge Test or GA.",
+   "Typing practice of 15 minutes a day for two months is enough for DEST; higher standards apply to Tax Assistant, ASO and Inspector posts.",
+   "Rank your post preferences after reading job profiles, posting and promotion – a higher post is not always the best fit for you."
+  ]
+ },
+ "books": [
+  {
+   "subject": "Quantitative Aptitude / Mathematical Abilities",
+   "items": [
+    [
+     "Quantitative Aptitude for Competitive Examinations",
+     "R.S. Aggarwal (S. Chand)"
+    ],
+    [
+     "Fast Track Objective Arithmetic",
+     "Rajesh Verma (Arihant)"
+    ],
+    [
+     "Advance Maths",
+     "Rakesh Yadav (Rakesh Yadav Readers Publication)"
+    ],
+    [
+     "SSC Mathematics Chapterwise Solved Papers",
+     "Kiran Prakashan"
+    ],
+    [
+     "Advance Maths (Hindi)",
+     "Rakesh Yadav (Rakesh Yadav Readers Publication)"
+    ]
+   ]
+  },
+  {
+   "subject": "General Intelligence & Reasoning",
+   "items": [
+    [
+     "A Modern Approach to Verbal & Non-Verbal Reasoning",
+     "R.S. Aggarwal (S. Chand)"
+    ],
+    [
+     "A New Approach to Reasoning Verbal & Non-Verbal",
+     "B.S. Sijwalii & Indu Sijwali (Arihant)"
+    ],
+    [
+     "Analytical Reasoning",
+     "M.K. Pandey (BSC Publishing)"
+    ],
+    [
+     "SSC Reasoning Chapterwise Solved Papers",
+     "Kiran Prakashan"
+    ],
+    [
+     "A New Approach to Reasoning Verbal & Non-Verbal (Hindi)",
+     "B.S. Sijwalii & Indu Sijwali (Arihant)"
+    ]
+   ]
+  },
+  {
+   "subject": "English Comprehension / English Language",
+   "items": [
+    [
+     "Objective General English",
+     "S.P. Bakshi (Arihant)"
+    ],
+    [
+     "Plinth to Paramount (English for General Competitions)",
+     "Neetu Singh (KD Publications)"
+    ],
+    [
+     "High School English Grammar and Composition",
+     "Wren & Martin (S. Chand)"
+    ],
+    [
+     "Word Power Made Easy",
+     "Norman Lewis"
+    ],
+    [
+     "SSC English Chapterwise Solved Papers",
+     "Kiran Prakashan"
+    ]
+   ]
+  },
+  {
+   "subject": "General Awareness",
+   "items": [
+    [
+     "Lucent's General Knowledge",
+     "Lucent Publications"
+    ],
+    [
+     "Samanya Gyan (Hindi)",
+     "Lucent Publications"
+    ],
+    [
+     "General Knowledge",
+     "Manohar Pandey (Arihant)"
+    ],
+    [
+     "SSC General Awareness Chapterwise Solved Papers",
+     "Kiran Prakashan"
+    ],
+    [
+     "NCERT Science, History, Geography & Polity (Classes 6–10)",
+     "NCERT"
+    ]
+   ]
+  },
+  {
+   "subject": "Computer Knowledge Test",
+   "items": [
+    [
+     "Objective Computer Awareness",
+     "R. Pillai (Arihant)"
+    ],
+    [
+     "Lucent's Computer",
+     "Lucent Publications"
+    ],
+    [
+     "Lucent's Computer (Hindi)",
+     "Lucent Publications"
+    ]
+   ]
+  },
+  {
+   "subject": "Paper II – Statistics",
+   "items": [
+    [
+     "Fundamentals of Mathematical Statistics",
+     "S.C. Gupta & V.K. Kapoor (Sultan Chand)"
+    ],
+    [
+     "Fundamentals of Applied Statistics",
+     "S.C. Gupta & V.K. Kapoor (Sultan Chand)"
+    ],
+    [
+     "Fundamentals of Statistics",
+     "A.M. Goon, M.K. Gupta & B. Dasgupta (World Press)"
+    ]
+   ]
+  },
+  {
+   "subject": "Paper III – Finance & Economics",
+   "items": [
+    [
+     "Indian Economy",
+     "Ramesh Singh (McGraw Hill)"
+    ],
+    [
+     "Indian Economy",
+     "Nitin Singhania (McGraw Hill)"
+    ],
+    [
+     "Double Entry Book Keeping",
+     "T.S. Grewal (Sultan Chand)"
+    ],
+    [
+     "Indian Polity (CAG, Finance Commission chapters)",
+     "M. Laxmikanth (McGraw Hill)"
+    ],
+    [
+     "NCERT Accountancy (Classes 11–12) and Economics (Classes 11–12)",
+     "NCERT"
+    ]
+   ]
+  },
+  {
+   "subject": "Previous Year Papers",
+   "items": [
+    [
+     "SSC CGL Chapter-wise Solved Papers",
+     "Kiran Prakashan"
+    ],
+    [
+     "SSC CGL Chapter-wise Solved Papers (Hindi)",
+     "Kiran Prakashan"
+    ],
+    [
+     "SSC CGL Previous Year Solved Papers",
+     "Disha Experts (Disha Publication)"
+    ],
+    [
+     "SSC CGL Tier 1 Chapterwise Solved Papers",
+     "Youth Competition Times"
+    ]
+   ]
+  },
+  {
+   "subject": "Practice Sets / Mock Papers",
+   "items": [
+    [
+     "SSC CGL Tier 1 Practice Sets",
+     "Arihant"
+    ],
+    [
+     "SSC CGL Practice Sets",
+     "Disha Experts (Disha Publication)"
+    ],
+    [
+     "SSC CGL Practice Sets (Hindi)",
+     "Agrawal Examcart"
+    ]
+   ]
+  },
+  {
+   "subject": "Complete Guide",
+   "items": [
+    [
+     "The Comprehensive Guide to SSC CGL",
+     "Disha Experts (Disha Publication)"
+    ],
+    [
+     "SSC CGL Tier 1 Guide",
+     "Arihant"
+    ]
+   ]
+  }
+ ],
+ "notes": [],
+ "mock_exam_keys": [
+  "ssc-cgl-tier-1"
+ ],
+ "mock_topics": [
+  "Percentage",
+  "Profit & Loss",
+  "Simple Interest",
+  "Ratio & Proportion",
+  "Average",
+  "Time & Work",
+  "Speed Time Distance",
+  "Number System",
+  "Simplification",
+  "Algebra",
+  "Geometry",
+  "Mensuration",
+  "Trigonometry",
+  "Height & Distance",
+  "Statistics",
+  "Data Interpretation",
+  "Analogy",
+  "Classification",
+  "Number Series",
+  "Coding-Decoding",
+  "Blood Relation",
+  "Direction",
+  "Order & Ranking",
+  "English Grammar",
+  "English Vocabulary",
+  "Ancient History",
+  "Medieval History",
+  "Modern History",
+  "Art & Culture",
+  "Constitution & Panchayati Raj",
+  "Indian Geography",
+  "World Geography",
+  "Economy",
+  "Physics",
+  "Chemistry",
+  "Biology",
+  "Static GK",
+  "Current Affairs"
+ ],
+ "pyq_keywords": [
+  "SSC CGL",
+  "Combined Graduate Level"
+ ],
+ "job_search": "SSC CGL",
+ "faqs": [
+  [
+   "What is the qualification for SSC CGL?",
+   "A bachelor's degree in any subject from a recognised university. Only Junior Statistical Officer (60% in Class 12 Maths or Statistics in degree) and Statistical Investigator Grade-II (degree in Statistics, Maths, Economics, Computer Science and other listed subjects) need specific subjects."
+  ],
+  [
+   "What is the age limit for SSC CGL?",
+   "It depends on the post: 18–27, 18–30, 20–30 or 18–32 years as on 1 August of the exam year, with 5 years' relaxation for SC/ST, 3 years for OBC and 10 years for PwBD."
+  ],
+  [
+   "Are Tier 1 marks counted in the final merit?",
+   "No. Tier 1 is only for shortlisting. The final merit is made from Tier 2 – Sections I and II of Paper I, plus Paper II or Paper III for the JSO/SI Gr-II and AAO posts."
+  ],
+  [
+   "What is the negative marking in SSC CGL?",
+   "Tier 1: 0.50 mark per wrong answer (2 marks per question). Tier 2 Paper I: 1 mark per wrong answer (3 marks per question). Tier 2 Paper II and Paper III: 0.50 mark per wrong answer."
+  ],
+  [
+   "Is there an interview in SSC CGL?",
+   "No. There is no interview for any CGL post. Selection is on Tier 2 marks and your post preferences."
+  ],
+  [
+   "What is DEST in SSC CGL?",
+   "The Data Entry Speed Test is Section IV of Tier 2 Paper I – typing about 2000 key depressions in 15 minutes. It is qualifying, and higher standards apply for posts like Tax Assistant, ASO and Inspector."
+  ],
+  [
+   "Who has to write Paper II and Paper III?",
+   "Paper II (Statistics) only for candidates shortlisted for JSO and Statistical Investigator Grade-II; Paper III (Finance & Economics) only for those shortlisted for Assistant Audit Officer / Assistant Accounts Officer."
+  ],
+  [
+   "Are Employment Junction SSC CGL mock tests free?",
+   "Yes. All CGL Tier 1 full mocks, topic-wise tests, notes and syllabus pages on Employment Junction are free, with no login."
+  ]
+ ],
+ "sources": [
+  "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_cgl_2026.pdf",
+  "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Important%20Notice%202026_cgle_2026_12092026.pdf",
+  "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Tentative_vacancy_CGLE2026_24092026.pdf",
+  "https://ssc.gov.in"
+ ],
+ "last_checked": "2026-11-29",
+ "linked_notes": [
+  [
+   "rrb-ntpc",
+   "general-science"
+  ],
+  [
+   "ibps-po",
+   "computer-awareness"
+  ]
+ ],
+ "deep": {
+  "syllabus": {
+   "intro": [
+    "The CGL syllabus looks long, but most of it is one block that appears twice. The Maths, Reasoning, English and General Awareness topics of Tier 1 come back in Section I and Section II of Tier 2 Paper I, only with tougher questions, 3 marks each and a 1-mark penalty. So time spent on a Tier 1 topic also counts for the stage that decides your post.",
+    "Where the marks sit is very uneven. In Tier 2, Maths has 30 questions (90 marks) and English has 45 questions (135 marks), while General Awareness has just 25 questions (75 marks). For most posts the merit is out of 390 marks (Section I + Section II), so English and Maths together carry well over half of everything that decides your rank."
+   ],
+   "sections": [
+    {
+     "h": "Topic priority for CGL",
+     "points": [
+      "High: advance Maths (algebra, geometry, trigonometry, mensuration). In Tier 2 these make up a large share of the 30 Maths questions, and a 3-mark question you skip costs as much as a wrong answer gains you.",
+      "High: English comprehension and cloze. Tier 2 has three or more passages, so reading speed matters more than rare grammar rules.",
+      "High: arithmetic (percentage, ratio, profit and loss, interest, time and work). These are quick marks in Tier 1 and form the base for data questions in Tier 2.",
+      "Medium: reasoning. Sixty questions across both tiers, but most types repeat, so a month of practice usually covers them.",
+      "Medium: static GA. Low: current affairs older than 12 months, which bring few questions for the time they take."
+     ]
+    },
+    {
+     "h": "How the stages overlap",
+     "points": [
+      "Tier 1 and Tier 2 Paper I use the same Maths, Reasoning, English and GA lists, so there is no separate Tier 2 syllabus to learn for these four subjects.",
+      "Tier 2 Maths adds statistics and probability (mean, median, mode, standard deviation, simple probability), which Tier 1 does not list. Add these after Tier 1.",
+      "The Computer Knowledge Test (20 questions) is new in Tier 2. It is qualifying, but posts that need computer proficiency have a higher cut-off.",
+      "Paper II (Statistics) and Paper III (Finance and Economics) have their own graduation-level syllabus. Begin them only if you plan to give JSO, SI Gr-II or AAO a high preference.",
+      "Paper III Part B covers the CAG and Finance Commission, which also helps Paper I polity."
+     ]
+    },
+    {
+     "h": "Topics aspirants skip but should not",
+     "points": [
+      "Statistics in Tier 2 Maths: mean, median and standard deviation questions are short and score well, yet many skip them because they are not in Tier 1.",
+      "Computer Knowledge: every section of Paper I must be qualified, so a low CKT score can remove a candidate with high Maths and English marks.",
+      "Non-verbal reasoning (paper folding, embedded figures, mirror images): these are quick, fixed-method questions in both tiers.",
+      "Spellings and one-word substitution: seconds to answer, 3 marks each in Tier 2.",
+      "Typing for DEST: it is not in any book, but Tax Assistant, ASO (CSS/MEA/AFHQ), Inspector (CBIC) and similar posts need a higher DEST standard."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "Is the Tier 2 syllabus different from Tier 1 in SSC CGL?",
+     "For Maths, Reasoning, English and GA the topic lists are almost the same, but Tier 2 questions are harder and Maths adds statistics and probability. Tier 2 also adds the Computer Knowledge Test and DEST, and Paper II or III for JSO/SI Gr-II or AAO aspirants."
+    ],
+    [
+     "Which CGL subject should I study most?",
+     "English and Maths. In Tier 2 Paper I, English carries 135 marks and Maths 90 marks out of the 390 that count for most posts. Reasoning is easier to master and GA has only 25 questions, so they need less time."
+    ],
+    [
+     "Do I need to prepare Paper II or Paper III?",
+     "Only if you want JSO, Statistical Investigator Gr-II or AAO. These papers are taken only by candidates shortlisted for those posts, and their marks are added to Paper I Sections I and II for those posts alone."
+    ],
+    [
+     "Is computer knowledge really important in CGL?",
+     "Yes. The Computer Knowledge Test is qualifying, but you must clear it to be in the merit list, and a separate higher cut-off applies to posts where computer proficiency is prescribed. Basic MS Office, internet and security topics are usually enough."
+    ]
+   ]
+  },
+  "exam-pattern": {
+   "intro": [
+    "CGL has two computer based tiers and no interview. Tier 1 (100 questions, 200 marks, 60 minutes) is only a filter: its marks are not added to the final score. All final ranking comes from Tier 2, where Paper I is written by everyone, while Paper II and Paper III are only for those shortlisted for JSO/SI Gr-II and AAO posts.",
+    "The scoring method changes between tiers. Tier 1 gives 2 marks per question with a 0.50 deduction, a penalty of a quarter. Tier 2 Paper I gives 3 marks with a 1-mark deduction, a penalty of one-third. Guessing that might pay off in Tier 1 costs more in Tier 2, so the right attempt strategy differs between the two. Sectional timers apply in both tiers, so spare minutes in one section cannot be moved to another."
+   ],
+   "sections": [
+    {
+     "h": "How marks become the final merit",
+     "points": [
+      "Minimum qualifying marks are 30% for UR, 25% for OBC/EWS and 20% for others in Tier 1 and in each of Sections I, II and III of Paper I, as well as in Paper II and Paper III.",
+      "For most posts, merit is Section I plus Section II of Paper I (390 marks), provided you clear the CKT and DEST.",
+      "For JSO/SI Gr-II, merit adds Paper II (200 marks); for AAO/AAO (State cadre), it adds Paper III (200 marks).",
+      "Shifts are equalised using SSC's normalisation method (notice of 2 June 2025), so the normalised score, not your raw score, is used.",
+      "Ties are broken by Section I marks, then older date of birth, then alphabetical order. For AAO the Paper III marks are checked first, and for JSO the Paper II marks."
+     ]
+    },
+    {
+     "h": "Time management per section",
+     "points": [
+      "Tier 1: each section has a fixed 15 minutes. That is 36 seconds a question, so leave long geometry or passage questions for the end of the section.",
+      "Tier 2 Section I: 30 minutes for 30 Maths questions and 30 minutes for 30 Reasoning questions. Maths needs a hard limit of about 90 seconds per question.",
+      "Tier 2 Section II: 40 minutes for 45 English questions and 20 minutes for 25 GA questions. Read each passage once with the questions in mind; do not re-read the whole passage.",
+      "CKT: 15 minutes for 20 questions, which is ample. Use the spare time to double-check, because only qualifying matters.",
+      "DEST: 15 minutes for about 2000 key depressions. Accuracy, not speed, is measured, so slow down rather than make errors."
+     ]
+    },
+    {
+     "h": "Common format mistakes",
+     "points": [
+      "Carrying Tier 1 guessing habits into Tier 2: a blind guess among four options there loses marks on average (0.75 against 1 mark), unlike in Tier 1.",
+      "Treating Tier 1 marks as safe: they only shortlist you, so aiming for a huge Tier 1 score at the expense of Tier 2 preparation is a mistake.",
+      "Ignoring the sectional timer: unused time in one Tier 1 section cannot be carried to the next.",
+      "Typing errors in DEST: the allowed error limit is 20% for UR, 25% for OBC/EWS and 30% for others, and higher standards apply to some posts."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "How many marks decide the final CGL rank?",
+     "For most posts, 390 marks: Section I (180) plus Section II (210) of Tier 2 Paper I. JSO/SI Gr-II candidates add Paper II and AAO candidates add Paper III (200 marks each). Tier 1 marks are not counted."
+    ],
+    [
+     "What happens if two CGL candidates have the same Tier 2 score?",
+     "For general posts, the candidate with higher Section I marks (Maths plus Reasoning) ranks above. If still tied, the older candidate ranks higher, then alphabetical order. AAO and JSO ties look first at Paper III and Paper II marks."
+    ],
+    [
+     "Is negative marking the same in all CGL papers?",
+     "No. Tier 1 deducts 0.50 of a 2-mark question. Tier 2 Paper I deducts 1 mark of a 3-mark question. Paper II and Paper III deduct 0.50 per wrong answer. Plan your attempts separately for each paper."
+    ],
+    [
+     "Can I skip the DEST in CGL?",
+     "Only if the notice exempts you, as with some PwBD candidates for some posts. Everyone else must appear and qualify in DEST, and posts like Tax Assistant and ASO need a higher standard."
+    ]
+   ]
+  },
+  "eligibility": {
+   "intro": [
+    "CGL eligibility depends on the post more than on the exam. Any graduate can apply, but the age band, subject requirements and physical standards differ from post to post. One application covers all posts, so you may be eligible for some and not for others in the same cycle. Check each post's row in the notice table before you rank your preferences.",
+    "All conditions are counted on a fixed date in the notice; for the 2026 cycle this was 1 August 2026, for both age and qualification. There is no limit on the number of attempts for CGL – only the age limit for your category and post decides how many times you can sit the exam. Reserved category relaxation is added to the upper limit only."
+   ],
+   "sections": [
+    {
+     "h": "Age with a worked example (2026 notice)",
+     "points": [
+      "18–27 years: born between 02-08-1999 and 01-08-2008. Most Level 4 and 5 posts, such as Tax Assistant, Auditor and Accountant, use this band.",
+      "18–30 years: born between 02-08-1996 and 01-08-2008. 20–30 years (ASO in CSS/MEA/Railways/AFHQ, SI in CBI): born between 02-08-1996 and 01-08-2006. 18–32 years (JSO): born between 02-08-1994 and 01-08-2008.",
+      "Example: a UR candidate born on 15-07-1999 is too old for 18–27 posts in 2026, but is eligible for 18–30 and 20–30 posts.",
+      "The same candidate with an OBC certificate gets 3 extra years, so the 18–27 posts also become available to them.",
+      "Age is checked against the date of birth in your matriculation certificate, so the form must match it exactly."
+     ]
+    },
+    {
+     "h": "Post-specific conditions",
+     "points": [
+      "JSO: 60% in Class 12 Maths, or Statistics as a degree subject. SI Gr-II: a degree in one of the listed subjects, such as Statistics, Maths, Economics or Computer Science.",
+      "AAO (State cadre) also needs matric-level proficiency in that State's official or regional language.",
+      "Inspector (CBIC/CBN) and SI posts in CBI, NIA and NCB have physical and medical standards, which the department tests after selection.",
+      "If you fail those standards for a post you preferred, you are not considered for your next preference, so put these posts first only if you meet them.",
+      "BRO vacancies are open only to male candidates."
+     ]
+    },
+    {
+     "h": "Documents and common rejection reasons",
+     "points": [
+      "The photo is taken live through the application module. A cap, spectacles, a poorly lit face or a photo of an old photograph can lead to rejection, unless you used Aadhaar-based authentication.",
+      "The signature must be a JPEG of 10–20 KB, about 6 cm by 2 cm. A blurred or tiny signature can lead to rejection.",
+      "An application with unpaid fee shows as Incomplete and is summarily rejected. If you submit more than one application, all of them are cancelled.",
+      "At verification, bring your matric certificate, degree, any category/EWS/PwBD certificate in the format given in the notice, and an NOC if you are a government employee."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "Is the CGL age limit the same for all posts?",
+     "No. In the 2026 notice it was 18–27, 18–30, 20–30 or 18–32 years depending on the post, all as on 1 August 2026. A candidate can be overage for Tax Assistant but still eligible for Inspector or ASO in the same exam."
+    ],
+    [
+     "How many attempts are allowed in SSC CGL?",
+     "SSC sets no limit on attempts for CGL. You can appear every year as long as you are within the upper age limit of the post plus any relaxation for your category."
+    ],
+    [
+     "Can a final-year student apply for CGL?",
+     "Yes, if the degree result is declared and you hold the qualification by the cut-off date in the notice (1 August 2026 for the 2026 cycle). Proof is checked at document verification, and the claim fails without it."
+    ],
+    [
+     "Do I need a specific subject for JSO in CGL?",
+     "Yes. You need at least 60% in Mathematics in Class 12, or Statistics as one of your degree subjects. Without this you can still apply for the other CGL posts but not for JSO."
+    ]
+   ]
+  },
+  "preparation-strategy": {
+   "intro": [
+    "A CGL plan must cover two tests with different styles. Tier 1 rewards quick answers under 15-minute sectional timers. Tier 2 rewards accuracy on harder 3-mark questions with 1-mark negative marking. The gap between the two tiers is usually only two to three months, so begin Tier 2-level practice before Tier 1, not after. Typing for DEST and the CKT basics also need a place in the plan from the middle months.",
+    "Time should follow the marks. English (135 marks) and Maths (90 marks) decide the Tier 2 rank, so they should get about two-thirds of your study time. Reasoning reaches its ceiling within a few months, and GA, though only 25 Tier 2 questions, needs steady revision rather than long hours. Keep one evening hour each week only for revising your error notebook."
+   ],
+   "sections": [
+    {
+     "h": "Sample daily timetable",
+     "points": [
+      "Full-time (8–9 hours): 3 hours Maths (one hour of arithmetic, two of advance topics), 2 hours English (one passage, one cloze, grammar), 1 hour Reasoning, 1.5 hours GA, 30 minutes typing, and 1 hour of mock analysis.",
+      "Working (3–4 hours): on weekdays, 1.5 hours Maths, 1 hour English and 30 minutes GA, plus 15 minutes of typing in the evening. Keep weekends for one full mock and its analysis.",
+      "Working aspirants can study GA on the commute with a one-page notes sheet, keeping desk time for Maths and English.",
+      "Fit a 15-minute DEST typing session into every day from the third month onwards; it builds slowly."
+     ]
+    },
+    {
+     "h": "First attempt vs repeat attempt",
+     "points": [
+      "First attempt: finish the syllabus once by month four, then move to mocks. Do not wait to complete every advance Maths chapter before your first mock.",
+      "Repeat attempt: start with your last Tier 2 scorecard. Find the section where you lost the most marks to negative marking and fix that first.",
+      "Repeaters who missed the cut-off by a few marks usually gain most from English accuracy, because it has the most questions.",
+      "Repeaters who cleared Tier 2 but got a lower post should study the posts they want: check whether they need a higher CKT or DEST standard, or physical standards."
+     ]
+    },
+    {
+     "h": "Last 30 days and previous year papers",
+     "points": [
+      "Days 30–15: one full Tier 1 or Tier 2 mock every two days, with the day in between spent revising the topics that went wrong.",
+      "Days 15–5: revise formula sheets, vocabulary lists and GA notes; no new books. Take one CKT quiz a week.",
+      "Last 5 days: two short mocks only, early sleep, and an exam-centre route check.",
+      "Solve CGL papers from at least the last three cycles shift-wise. SSC often repeats Maths question types and GA themes across shifts.",
+      "SSC posts answer keys with question papers on ssc.gov.in for a limited time after each tier. Download your response sheet then, as it is the best record of your own mistakes."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "How many months do I need for SSC CGL?",
+     "Most aspirants need six to nine months to reach Tier 2 level. Graduates with strong school Maths and English may need less, while working candidates studying three to four hours a day often need a full year."
+    ],
+    [
+     "Should I prepare Tier 2 before Tier 1 in CGL?",
+     "Prepare both together. The topics are the same, and the gap between the tiers is usually short. Practise harder Tier 2-level questions from the middle of your plan, while keeping Tier 1 speed drills for the last two months before Tier 1."
+    ],
+    [
+     "How should a working professional prepare for CGL?",
+     "Give weekday time mainly to Maths and English, since they decide the Tier 2 rank. Use commute time for GA and vocabulary, and keep Sunday for one full mock with detailed analysis."
+    ],
+    [
+     "How should I use CGL previous year papers?",
+     "Solve them shift-wise with a timer, like a mock, after finishing the basic syllabus. Note which question types repeat across shifts, and keep your own response sheet from SSC to see where your mistakes cluster."
+    ]
+   ]
+  },
+  "books": {
+   "intro": [
+    "The CGL book list is short, but each book is more than CGL needs. Use them selectively: read the chapters that match the SSC syllabus and practise from SSC-level exercises, rather than reading every book from start to finish. Most reference books are written for many exams at once, so they cover topics, like logarithms or stocks, that CGL hardly ever asks about.",
+    "Your main resource is SSC's own previous papers. A chapter-wise solved collection of CGL papers shows how far each topic goes. If a chapter in a reference book goes deeper than anything SSC has asked, you can skim or skip that part. Keep the solved papers open beside the reference book, and mark in its index which chapters SSC has actually tested."
+   ],
+   "sections": [
+    {
+     "h": "How to use each book for CGL",
+     "points": [
+      "R.S. Aggarwal Quantitative Aptitude: use it for arithmetic chapters and basic exercises. Skip chapters such as stocks and shares or logarithms, which CGL rarely asks.",
+      "Rakesh Yadav Advance Maths: use it for algebra, geometry, trigonometry and mensuration, which matter most in Tier 2. Solve the SSC previous-paper questions inside each chapter.",
+      "S.P. Bakshi Objective English: focus on error spotting, sentence improvement, cloze and comprehension. Wren & Martin is a grammar reference, not something to read cover to cover.",
+      "Word Power Made Easy: work through the root-word chapters slowly. It builds the vocabulary that helps with synonyms, antonyms and one-word substitution in both tiers.",
+      "Lucent GK: read history, polity, geography and science; skip the long tables of world facts. Pair it with NCERT science for Classes 6–10."
+     ]
+    },
+    {
+     "h": "Reading order and what is enough",
+     "points": [
+      "Months 1–2: arithmetic from R.S. Aggarwal, Bakshi grammar chapters, reasoning from R.S. Aggarwal, and NCERT science.",
+      "Months 3–4: Rakesh Yadav Advance Maths, Lucent polity and history, Arihant computer awareness, and Word Power Made Easy alongside.",
+      "From month 5: Kiran chapter-wise solved papers become your main book, and the reference books are used only to fix weak areas.",
+      "Enough means you can solve the last three years of CGL questions in a chapter without looking at solutions, not that you have finished every exercise.",
+      "AAO aspirants: NCERT Accountancy and Economics for Classes 11–12, the Laxmikanth chapters on CAG and the Finance Commission, and Ramesh Singh for budget and banking. JSO aspirants: Gupta and Kapoor for the Paper II topics."
+     ]
+    },
+    {
+     "h": "Free official resources",
+     "points": [
+      "ssc.gov.in: the full notice with the Tier 1 and Tier 2 syllabus, the list of posts with their age and qualification rules, and answer keys after each tier.",
+      "NCERT textbooks (free on ncert.nic.in): Science for Classes 6–10, Social Science for Classes 6–10, and Accountancy and Economics for Classes 11–12 for Paper III.",
+      "Your own response sheet and the answer key, published for a limited window after each tier: save the PDF before the link closes.",
+      "PIB and the annual Union Budget summary: useful for the economy and scheme questions in Tier 2 GA and Paper III Part B."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "Is Rakesh Yadav enough for CGL advance Maths?",
+     "For most aspirants, yes, together with CGL previous papers. Solve the SSC-level questions in each chapter. Add more practice books only if your mock scores in geometry or trigonometry stay low."
+    ],
+    [
+     "Do I need to read Wren & Martin for CGL?",
+     "Not cover to cover. Use it to check grammar rules on articles, prepositions, tenses and subject-verb agreement when you get them wrong in a mock. S.P. Bakshi and your error notebook are more useful for practice."
+    ],
+    [
+     "Which free resources help most for CGL GA?",
+     "NCERT Science and Social Science for Classes 6–10, the GA questions from previous CGL papers, and PIB for government schemes. They cover most static and current questions without paid material."
+    ],
+    [
+     "Which books do I need for CGL Paper III?",
+     "Start with NCERT Accountancy and Economics for Classes 11–12. Add the Laxmikanth chapters on CAG and the Finance Commission, and Ramesh Singh for banking, budget and FRBM topics. Practise with the official syllabus beside you."
+    ]
+   ]
+  },
+  "mock-tests": {
+   "intro": [
+    "Mocks for CGL serve two different purposes. Tier 1 mocks train speed under four 15-minute timers. Tier 2 mocks train careful selection of 3-mark questions, where each wrong answer costs 1 mark. Do both types, and match the mock you take to the tier that is coming next. A good Tier 1 mock score does not show that you are ready for Tier 2.",
+    "Start full mocks once you have finished arithmetic, basic English grammar and most reasoning types, usually around month three. Before that, topic tests are more useful, because a full mock taken too early mostly shows gaps you already know about. Write down the date and score of every mock so you can see whether your scores are improving week by week."
+   ],
+   "sections": [
+    {
+     "h": "How many and when",
+     "points": [
+      "Months 3–4: two or three sectional tests a week, plus one full Tier 1 mock every week.",
+      "Last two months before Tier 1: three or four full Tier 1 mocks a week, for about 30 to 40 in total.",
+      "Between Tier 1 and Tier 2: two Tier 2 Paper I mocks a week, with the two sessions taken in one sitting, as in the real exam.",
+      "Take a CKT quiz and a 15-minute typing test each week in the Tier 2 phase."
+     ]
+    },
+    {
+     "h": "Section-wise analysis",
+     "points": [
+      "Maths: list wrong questions by chapter. If geometry or trigonometry errors repeat, go back to the chapter rather than doing more mocks.",
+      "English: separate errors into grammar, vocabulary and comprehension. Vocabulary errors need lists, while comprehension errors need daily reading.",
+      "Reasoning: note the time spent on each question. Questions that take more than a minute should be skipped on the first pass.",
+      "GA: track wrong answers by subject. One weak area, such as art and culture, often accounts for most of the lost marks.",
+      "Negative marks: add up the marks lost to wrong answers. In Tier 2, if this is more than about 15 marks, you are attempting too many uncertain questions."
+     ]
+    },
+    {
+     "h": "Attempt strategy and our free tests",
+     "points": [
+      "Tier 1: attempt the questions you are sure of, plus guesses where you can eliminate two options. With a 0.50 penalty on a 2-mark question, such guesses pay off on average.",
+      "Tier 2: answer a question only if you can rule out at least two options. With 3 marks for right and 1 for wrong, an answer with two options left gives about +1 mark on average.",
+      "Our free SSC CGL Tier 1 full mock follows the four-section, 100-question pattern. Take it with the timer and no breaks.",
+      "Use our free topic tests (percentage, geometry, trigonometry, English grammar, polity and others) to repair the weak chapters found in your analysis.",
+      "No login is needed, so keep your own sheet of scores and section-wise errors from each attempt."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "How many mock tests are enough for SSC CGL?",
+     "About 30–40 full Tier 1 mocks and 15–20 Tier 2 Paper I mocks are usually enough, if each one is properly analysed. Taking more mocks without analysis rarely raises the score."
+    ],
+    [
+     "Should I guess in CGL mocks?",
+     "In Tier 1, a guess after ruling out two options is worth taking. In Tier 2, where a wrong answer costs one-third of a question's marks, avoid blind guesses and answer only when at least two options are ruled out."
+    ],
+    [
+     "When should I start full-length CGL mocks?",
+     "Once arithmetic, basic grammar and most reasoning types are complete, usually two to three months into preparation. Before that, use topic and sectional tests, which show chapter gaps more clearly than a full 100-question paper."
+    ],
+    [
+     "Are the Employment Junction CGL mocks like the real exam?",
+     "Our CGL Tier 1 full mock uses the same four sections, 100 questions and 200 marks, with 0.50 negative marking. Take it in one sitting with the timer and no pauses, so the score you get is close to what you would score in the real Tier 1."
+    ]
+   ]
+  }
+ }
+}
