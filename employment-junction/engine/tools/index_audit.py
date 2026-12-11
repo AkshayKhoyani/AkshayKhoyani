@@ -130,8 +130,11 @@ def main():
     if "--submit-jobs" in ARGS:
         jobs = [u for u in urls if "/jobs/" in u and st.get(u, {}).get("verdict") != "PASS"][:180]
         for i in range(0, len(jobs), 50):
-            r = wp.req("POST", "/ej/v1/gia-submit", {"urls": jobs[i:i + 50]})
-            print("indexing api:", collections.Counter(v.get("code") for v in r.values()))
+            try:
+                r = wp.req("POST", "/ej/v1/gia-submit", {"urls": jobs[i:i + 50]})
+                print("indexing api:", collections.Counter(v.get("code") for v in r.values()))
+            except Exception as e:  # server reset/timeout: keep the saved report, try the next batch
+                print("indexing api batch failed:", repr(e)[:200])
 
 
 if __name__ == "__main__":
