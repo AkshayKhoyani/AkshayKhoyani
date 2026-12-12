@@ -1,0 +1,10 @@
+{"voice":"0EEL8EaMIofhe5vDHp11","model":"eleven_v4","voice_settings":{"stability":0.5,"similarity_boost":0.8},
+ "speed":1.15,"lead":0.08,"gap":0.12,"tail":1.5,"lines":[
+ {"who":"U","voice":"Ngq4F8VGOOQ3s3Cqw3o4","text":"[proud]| बीस_साल_में|20_saal_mein बारह_लाख_की|₹12_lakh_ki FD! अब_मैं|Ab_main tension_free!"},
+ {"who":"C","voice":"7b9mYhmnp0y2qSH1FnBL","text":"[curious]| अंकल,|Uncle, health_insurance है?|hai?"},
+ {"who":"U","voice":"Ngq4F8VGOOQ3s3Cqw3o4","text":"[laughs]| अरे,|Arre, मुझे_कुछ_नहीं_होता!|mujhe_kuch_nahi_hota!"},
+ {"who":"J","text":"[serious]| तीन_महीने_बाद...|3_mahine_baad... surgery. पाँच_लाख_का_बिल।|₹5_lakh_ka_bill."},
+ {"who":"U","voice":"Ngq4F8VGOOQ3s3Cqw3o4","text":"[worried]| मेरी_FD...|Meri_FD... तोड़नी_पड़ेगी?!|todni_padegi?!"},
+ {"who":"J","text":"[calm]| बारह_लाख_से_सीधा_सात_लाख।|₹12_lakh_se_seedha_₹7_lakh. साल_का_छोटा_सा_premium_होता,|Saal_ka_chhota_sa_premium_hota, तो_FD_बची_रहती।|toh_FD_bachi_rehti."},
+ {"who":"J","text":"Health_insurance लेते_वक़्त_तीन_चीज़ें_देखो:|lete_waqt_3_cheezein_dekho: cashless hospital_list, waiting_period, और|aur room_rent_limit."},
+ {"who":"C","voice":"7b9mYhmnp0y2qSH1FnBL","text":"[excited]| आपके_घर_में|Aapke_ghar_mein health_insurance है?|hai? हाँ_या_ना,|Haan_ya_na, comment_करो!|comment_karo!"}]}

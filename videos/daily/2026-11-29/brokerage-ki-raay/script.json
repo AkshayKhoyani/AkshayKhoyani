@@ -1,0 +1,16 @@
+{"voice":"7b9mYhmnp0y2qSH1FnBL","model":"eleven_v4","voice_settings":{"stability":0.5,"similarity_boost":0.8},
+ "speed":1.26,"lead":0.08,"gap":0.06,"tail":1.4,"lines":[
+ {"text":"[excited]| तीस_सेकंड,|30_second, बारह_शेयर!|12_shares! Brokerage ने|ne क्या_बोला?|kya_bola? Guess करो!|karo!","min":3.2},
+ {"text":"IndiGo... Buy!|BUY!"},
+ {"text":"Zydus... Neutral!|NEUTRAL!"},
+ {"text":"Tata_Steel... Buy!|BUY!"},
+ {"text":"हिंदुस्तान_ज़िंक...|Hindustan_Zinc... Neutral!|NEUTRAL!"},
+ {"text":"Eicher... Neutral!|NEUTRAL!"},
+ {"text":"Tata_Motors... Accumulate!|ACCUMULATE!"},
+ {"text":"Tata_Power... Buy!|BUY!"},
+ {"text":"M_and_M...|M&M... Buy!|BUY!"},
+ {"text":"Airtel... Buy!|BUY!"},
+ {"text":"B_E_L...|BEL... Buy!|BUY!"},
+ {"text":"Bank_of_Baroda... Neutral!|NEUTRAL!"},
+ {"text":"Reliance... Buy!|BUY!"},
+ {"text":"[excited]| सात|7 Buy, एक|1 Accumulate, चार|4 Neutral! आपके_कितने_सही?|Aapke_kitne_sahi? Comment करो!|karo!","min":3.6}]}

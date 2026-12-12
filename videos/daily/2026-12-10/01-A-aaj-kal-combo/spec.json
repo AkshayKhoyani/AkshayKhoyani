@@ -1,0 +1,23 @@
+{"seed": 40, "world": "floor",
+ "hook": [["NIFTY −244 📉"], ["FED NE RATE BADHAYA 🇺🇸", "#ffffff", "#0b2545"]],
+ "hookSub": "10 Dec ka hisaab + 11 Dec ka plan",
+ "stops": [
+  {"line": 1, "gate": ["PART 1", "10 DEC", "US FED +0.25% 🏦", "#f87171"], "prop": {"type": "exchange", "text": "FED"}, "label": "4.00–4.25%", "labelBg": "#b91c1c",
+   "hud": {"value": "−0.94%", "label": "Nifty 25,719", "color": "red"},
+   "callouts": [{"text": "Fed vote 12-0 · 9 Dec", "at": 0.35, "color": "blue"}, {"text": "Sensex ~−0.7% (500+ pt)", "at": 0.75, "color": "red"}]},
+  {"line": 2, "gate": ["SABSE NEECHE", "10 DEC", "NIFTY IT −1.9% 💻", "#f87171"], "prop": {"type": "exchange", "text": "IT"}, "label": "RELIANCE −3.5%", "labelBg": "#b91c1c",
+   "hud": {"value": "−1.9%", "label": "Nifty IT", "color": "red"},
+   "callouts": [{"text": "JSW Steel −3.2% · HCL −2.4 to −3%", "at": 0.6, "color": "red"}]},
+  {"line": 3, "gate": ["HARE", "10 DEC", "BEL +1.8% 🛡️", "#4ade80"], "prop": {"type": "exchange", "text": "BEL"}, "label": "M&M · MARUTI +1%", "labelBg": "#166534",
+   "hud": {"value": "+1.8%", "label": "BEL", "color": "green"}},
+  {"line": 4, "gate": ["PART 2", "11 DEC", "IPO KHULENGE 📝", "#f4cf6a"], "prop": {"type": "exchange", "text": "IPO"}, "label": "OYO + ATOMBERG", "labelBg": "#92400e",
+   "hud": {"value": "11–15 DEC", "label": "IPO window", "color": "gold"},
+   "callouts": [{"text": "OYO (Oravel Stays) ₹3,350 Cr", "at": 0.45, "color": "blue"}, {"text": "Atomberg ₹1,329.57 Cr", "at": 0.75, "color": "blue"}]},
+  {"line": 5, "gate": ["11 DEC", "AAKHRI DIN", "INCRED + VERITAS ⏳", "#f4cf6a"], "prop": {"type": "exchange", "text": "IPO"}, "label": "IPO CLOSE", "labelBg": "#92400e",
+   "hud": {"value": "11 DEC", "label": "aakhri din", "color": "gold"}},
+  {"line": 6, "gate": ["11 DEC", "RECORD DATE", "PATANJALI ₹1.25 💰", "#4ade80"], "prop": {"type": "exchange", "text": "RECORD"}, "label": "HINDWARE DEMERGER", "labelBg": "#166534",
+   "hud": {"value": "11 DEC", "label": "record date", "color": "green"}}
+ ],
+ "mascot": [{"line": 0, "mood": "shock"}, {"line": 1, "mood": "worried"}, {"line": 2, "mood": "worried"}, {"line": 3, "mood": "happy"}, {"line": 4, "mood": "point"}, {"line": 5, "mood": "point"}, {"line": 6, "mood": "point"}, {"line": 7, "mood": "thumbs", "to": 0.5}, {"line": 7, "mood": "wave", "at": 0.5}],
+ "cta": "Follow karo 🔔",
+ "endNote": "Data: US Fed, Yahoo, HDFC Sky, Chittorgarh, Kotak Neo (10 Dec 2026)\nNot investment advice."}

@@ -1,0 +1,16 @@
+{
+ "voice": "7b9mYhmnp0y2qSH1FnBL",
+ "model": "eleven_v4",
+ "voice_settings": {"stability": 0.5, "similarity_boost": 0.8},
+ "speed": 1.2, "lead": 0.1, "gap": 0.15, "tail": 0.6,
+ "lines": [
+  {"text": "[dramatic]| Fed ने|ne rate बढ़ाया,|badhaya, और|aur दस_दिसंबर_को|10_December_ko Nifty दो_सौ_चवालीस|244 point गिरा!|gira! ग्यारह_दिसंबर_को|11_December_ko क्या?|kya?", "min": 3.6},
+  {"text": "पार्ट_वन।|Part_1. अमेरिका_के|America_ke Fed ने|ne rate चौथाई_परसेंट|0.25% बढ़ाकर|badhakar चार_से_सवा_चार|4–4.25% किया।|kiya. Nifty पच्चीस_हज़ार_सात_सौ_उन्नीस।|25,719."},
+  {"text": "[concerned]| IT सबसे_ज़्यादा|sabse_zyada गिरा,|gira, लगभग_दो_परसेंट।|~2%. Reliance साढ़े_तीन_परसेंट,|3.5%, JSW_Steel तीन_परसेंट|3% नीचे।|neeche."},
+  {"text": "पर|Par BEL लगभग_दो_परसेंट|~2% ऊपर,|upar, M&M और|aur Maruti भी|bhi हरे।|hare."},
+  {"text": "[excited]| पार्ट_टू,|Part_2, ग्यारह_दिसंबर_का|11_December_ka प्लान।|plan. पहला:|Pehla: OYO और|aur Atomberg के|ke IPO खुलेंगे।|khulenge. OYO तैंतीस_सौ_पचास_करोड़_का।|₹3,350_crore_ka.", "min": 5.0},
+  {"text": "दूसरा:|Doosra: InCred और|aur Veritas_Finance IPO का|ka आखिरी_दिन।|aakhri_din."},
+  {"text": "तीसरा:|Teesra: Patanjali_Foods के|ke dividend की|ki record_date, और|aur Hindware के|ke demerger की|ki भी।|bhi."},
+  {"text": "Fed के_बाद|ke_baad market आगे?|aage? ऊपर_एक,|Upar_1, नीचे_दो|neeche_2 comment करो,|karo, और|aur Finance_Junction follow_करो!|follow_karo!", "min": 3.6}
+ ]
+}

@@ -1,0 +1,11 @@
+{"voice":"0EEL8EaMIofhe5vDHp11","model":"eleven_v4","voice_settings":{"stability":0.5,"similarity_boost":0.8},
+ "speed":1.15,"lead":0.08,"gap":0.14,"tail":1.6,"lines":[
+ {"who":"C","voice":"7b9mYhmnp0y2qSH1FnBL","text":"[excited]| देखो!|Dekho! मेरी_गुल्लक_में|Meri_gullak_mein तीन_हज़ार_छह_सौ_पचास_रुपये!|₹3,650!", "min":3.2},
+ {"who":"J","text":"[curious]| वाह_चिंटू!|Wah_Chintu! रोज़_दस_रुपये,|Roz_₹10, तीन_सौ_पैंसठ_दिन।|365_din. पर_एक_problem_है...|Par_ek_problem_hai..."},
+ {"who":"J","text":"[serious]| अक्टूबर_दो_हज़ार_छब्बीस_में|October_2026_mein महंगाई|mehngai छह_दशमलव_शून्य_नौ_परसेंट_थी।|6.09%_thi."},
+ {"who":"J","text":"मतलब|Matlab जो_सामान_सौ_रुपये_का,|jo_saamaan_₹100_ka, वो_साल_भर_में|wo_saal_bhar_mein लगभग_एक_सौ_छह_का।|lagbhag_₹106_ka."},
+ {"who":"C","voice":"7b9mYhmnp0y2qSH1FnBL","text":"[worried]| और_मेरी_गुल्लक?|Aur_meri_gullak? उसमें_तो_ब्याज|Usme_toh_byaaj ज़ीरो!|ZERO!"},
+ {"who":"J","text":"[calm]| गुल्लक_अच्छी_आदत_है,|Gullak_achhi_aadat_hai, पर_पैसा_वहाँ_सोता_है।|par_paisa_wahan_sota_hai."},
+ {"who":"J","text":"सरकारी|Sarkari Post_Office_RD पर|par अभी|abhi छह_दशमलव_सात_परसेंट_ब्याज_है,|6.7%_byaaj_hai, अक्टूबर_से_दिसंबर_दो_हज़ार_छब्बीस_तक।|Oct–Dec_2026_tak."},
+ {"who":"C","voice":"7b9mYhmnp0y2qSH1FnBL","text":"[excited]| आप_बचत_कहाँ_करते_हो?|Aap_bachat_kahan_karte_ho? Comment_करो!|Comment_karo!", "min":3.0}
+]}

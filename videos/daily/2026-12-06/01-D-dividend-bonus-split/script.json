@@ -1,0 +1,16 @@
+{
+ "voice": "7b9mYhmnp0y2qSH1FnBL",
+ "model": "eleven_v4",
+ "voice_settings": {"stability": 0.5, "similarity_boost": 0.8},
+ "speed": 1.2, "lead": 0.1, "gap": 0.15, "tail": 0.6,
+ "lines": [
+  {"text": "[excited]| अगले_हफ़्ते|Agle_hafte पाँच_कंपनियों_में|5_companies_mein बड़ा_action!|bada_action! एक_में|Ek_mein पाँच_पर_एक|5:1 bonus!", "min": 3.6},
+  {"text": "पहला,|Pehla, CKK_Retail_Mart. पाँच_पर_एक|5:1 bonus, record_date आठ_दिसंबर,|8_December, मंगलवार।|Mangalvaar."},
+  {"text": "दूसरा,|Doosra, Sukhjit_Starch. Buyback की|ki record_date भी|bhi आठ_दिसंबर।|8_December."},
+  {"text": "तीसरा,|Teesra, S_P_Apparels. Stock_split, दस_रुपये_से|₹10_se दो_रुपये|₹2 face_value. दस_दिसंबर,|10_December, गुरुवार।|Guruvaar."},
+  {"text": "चौथा,|Chautha, Patanjali_Foods. सवा_रुपये|₹1.25 का|ka interim dividend. ग्यारह_दिसंबर,|11_December, शुक्रवार।|Shukravaar."},
+  {"text": "पाँचवाँ,|Paanchva, Hindware_Home_Innovation. Demerger की|ki record_date, ग्यारह_दिसंबर।|11_December."},
+  {"text": "[serious]| याद_रखो:|Yaad_rakho: T_plus_one|T+1 की_वजह_से|ki_wajah_se ex_date और|aur record_date अक्सर|aksar एक_ही_दिन।|ek_hi_din. Bonus_और_split|Bonus_aur_split में|mein भाव|bhaav ratio से|se adjust होता_है,|hota_hai, value नहीं_बढ़ती।|nahi_badhti."},
+  {"text": "[curious]| कौन_सा_action|Kaun_sa_action सबसे_बड़ा?|sabse_bada? एक_से_पाँच|1_se_5 comment करो,|karo, और|aur Finance_Junction follow_करो!|follow_karo!", "min": 4.4}
+ ]
+}

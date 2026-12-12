@@ -1,0 +1,15 @@
+{
+ "voice": "7b9mYhmnp0y2qSH1FnBL",
+ "model": "eleven_v4",
+ "voice_settings": {"stability": 0.5, "similarity_boost": 0.8},
+ "speed": 1.2, "lead": 0.1, "gap": 0.15, "tail": 0.6,
+ "lines": [
+  {"text": "[excited]| अगले_हफ़्ते|Agle_hafte चार_बड़े_धमाके!|4_bade_dhamake! पहला|Pehla पंद्रह_दिसंबर_को,|15_December_ko, आपकी_जेब_से_जुड़ा।|aapki_jeb_se_juda.", "min": 3.6},
+ {"text": "[serious]| पहले|Pehle recap: Fed ने|ne rate बढ़ाया,|badhaya, फिर_भी|phir_bhi Nifty हफ़्ते_में|hafte_mein दो_सौ_तेईस|223 point ऊपर,|upar, पच्चीस_हज़ार_नौ_सौ_बाईस।|25,922."},
+  {"text": "धमाका_एक,|Dhamaka_1, पंद्रह_दिसंबर:|15_December: advance_tax की|ki तीसरी_किश्त।|teesri_kisht. पचहत्तर_परसेंट|75% tax तब_तक|tab_tak भरना।|bharna."},
+  {"text": "धमाका_दो:|Dhamaka_2: उसी_दिन|usi_din OYO और|aur Atomberg IPO का|ka आखिरी_दिन।|aakhri_din."},
+  {"text": "[serious]| धमाका_तीन,|Dhamaka_3, सत्रह_दिसंबर:|17_December: Bank_of_England का|ka फ़ैसला।|faisla."},
+  {"text": "धमाका_चार,|Dhamaka_4, अठारह_दिसंबर:|18_December: Bank_of_Japan का|ka फ़ैसला।|faisla."},
+  {"text": "[curious]| सबसे_बड़ा|Sabse_bada कौन?|kaun? एक,|1, दो,|2, तीन_या_चार?|3_ya_4? Comment करो,|karo, save करो,|karo, और|aur Finance_Junction follow_करो!|follow_karo!", "min": 4.4}
+ ]
+}

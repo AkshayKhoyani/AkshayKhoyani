@@ -1,0 +1,238 @@
+{
+ "seed": 37,
+ "hook": [
+  [
+   "₹18 LAKH CR = MOROCCO 🌍"
+  ],
+  [
+   "Sri Lanka se ~1.8x 😮",
+   "#ffffff",
+   "#0b2545"
+  ]
+ ],
+ "hookSub": "Market cap ≠ GDP · sirf andaza",
+ "stops": [
+  {
+   "line": 1,
+   "gate": [
+    "KITNI BADI",
+    "4 DEC",
+    "#1 RELIANCE 🏆",
+    "#f4cf6a"
+   ],
+   "prop": {
+    "type": "exchange",
+    "text": "RELIANCE"
+   },
+   "label": "#2 JIO (LISTING DAY)",
+   "labelBg": "#1e3a8a",
+   "hud": {
+    "value": "₹18.2L Cr",
+    "label": "mcap · 4 Dec",
+    "color": "gold"
+   },
+   "callouts": [
+    {
+     "text": "Jio IPO ₹30,188 Cr · India ka sabse bada",
+     "at": 0.55,
+     "color": "blue"
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "gate": [
+    "MUNAFA",
+    "FY26",
+    "₹95,754 CR 💰",
+    "#4ade80"
+   ],
+   "prop": {
+    "type": "gdp"
+   },
+   "label": "$10 BN+ PROFIT",
+   "labelBg": "#166534",
+   "hud": {
+    "value": "₹95,754Cr",
+    "label": "FY26 profit",
+    "color": "green"
+   },
+   "callouts": [
+    {
+     "text": "Q2 FY27: ₹29,550 Cr (record)",
+     "at": 0.6,
+     "color": "gold"
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "gate": [
+    "PAISA KAHAN SE",
+    "1/3",
+    "OIL-TO-CHEMICALS 🛢️",
+    "#f4cf6a"
+   ],
+   "prop": {
+    "type": "oil"
+   },
+   "label": "JAMNAGAR REFINERY",
+   "labelBg": "#92400e",
+   "hud": {
+    "value": "41%",
+    "label": "Q2 kamai (EBITDA)",
+    "color": "gold"
+   },
+   "callouts": [
+    {
+     "text": "Roz 14 lakh barrel",
+     "at": 0.6,
+     "color": "blue"
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "gate": [
+    "PAISA KAHAN SE",
+    "2/3",
+    "JIO 📱",
+    "#93c5fd"
+   ],
+   "prop": {
+    "type": "exchange",
+    "text": "JIO"
+   },
+   "label": "54.2 CRORE GRAHAK",
+   "labelBg": "#1e3a8a",
+   "hud": {
+    "value": "36%",
+    "label": "Q2 kamai (EBITDA)",
+    "color": "blue"
+   },
+   "callouts": [
+    {
+     "text": "Meta + Google bhi shareholder",
+     "at": 0.6,
+     "color": "gold"
+    }
+   ]
+  },
+  {
+   "line": 5,
+   "gate": [
+    "PAISA KAHAN SE",
+    "3/3",
+    "RETAIL 🛒",
+    "#4ade80"
+   ],
+   "prop": {
+    "type": "exchange",
+    "text": "RETAIL"
+   },
+   "label": "~20,000 STORES",
+   "labelBg": "#166534",
+   "hud": {
+    "value": "10%",
+    "label": "Q2 kamai (EBITDA)",
+    "color": "green"
+   },
+   "callouts": [
+    {
+     "text": "Oil & Gas 8% · Media ~4.5%",
+     "at": 0.6,
+     "color": "gold"
+    }
+   ]
+  },
+  {
+   "line": 6,
+   "gate": [
+    "AAGE",
+    "NEW ENERGY",
+    "SOLAR + BATTERY ☀️🔋",
+    "#4ade80"
+   ],
+   "prop": {
+    "type": "exchange",
+    "text": "NEW ENERGY"
+   },
+   "label": "JAMNAGAR GIGA FACTORIES",
+   "labelBg": "#166534",
+   "hud": {
+    "value": "FY28",
+    "label": "target",
+    "color": "green"
+   },
+   "callouts": [
+    {
+     "text": "Anil Ambani group (Reliance Power/Infra) alag hai",
+     "at": 0.62,
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "line": 7,
+   "gate": [
+    "AAPKE PORTFOLIO MEIN",
+    "KITNI?",
+    "0 · 1 · 2 · 3",
+    "#c084fc"
+   ],
+   "prop": {
+    "type": "exchange",
+    "text": "PORTFOLIO"
+   },
+   "label": "RELIANCE · JIO · JIO FINANCIAL",
+   "labelBg": "#581c87",
+   "hud": {
+    "value": "0/1/2/3",
+    "label": "comment karo 👇",
+    "color": "gold"
+   }
+  }
+ ],
+ "mascot": [
+  {
+   "line": 0,
+   "mood": "shock"
+  },
+  {
+   "line": 1,
+   "mood": "happy"
+  },
+  {
+   "line": 2,
+   "mood": "point"
+  },
+  {
+   "line": 3,
+   "mood": "point"
+  },
+  {
+   "line": 4,
+   "mood": "happy"
+  },
+  {
+   "line": 5,
+   "mood": "point"
+  },
+  {
+   "line": 6,
+   "mood": "think"
+  },
+  {
+   "line": 7,
+   "mood": "thumbs",
+   "to": 0.5
+  },
+  {
+   "line": 7,
+   "mood": "wave",
+   "at": 0.5
+  }
+ ],
+ "cta": "Follow karo 🔔",
+ "endNote": "Data: RIL results, IMF, Yahoo (4 Dec 2026)\nNot investment advice."
+}
