@@ -87,9 +87,20 @@ function yf_inv_gift( $o, $create = true ) {
 		$days   = max( 1, (int) yf_opt( 'inv_gift_days', 30 ) );
 		$base   = strtoupper( preg_replace( '/[^A-Za-z]/', '', remove_accents( (string) $o->get_billing_first_name() ) ) );
 		$base   = substr( $base ? $base : 'YASHI', 0, 10 );
-		$code   = $base . $amount;
-		while ( wc_get_coupon_id_by_code( $code ) ) {
-			$code = $base . $amount . strtoupper( wp_generate_password( 2, false, false ) );
+		// Same first name already used? Add surname letters: ZAHID100 -> ZAHIDK100 -> ZAHIDKH100 -> ZAHIDKHA100, then ZAHIDK100-2, -3 ...
+		$last  = strtoupper( preg_replace( '/[^A-Za-z]/', '', remove_accents( (string) $o->get_billing_last_name() ) ) );
+		$tries = array( $base . $amount );
+		for ( $i = 1; $i <= min( 3, strlen( $last ) ); $i++ ) {
+			$tries[] = $base . substr( $last, 0, $i ) . $amount;
+		}
+		$stem = $base . substr( $last, 0, 1 ) . $amount;
+		for ( $n = 2; $n < 1000; $n++ ) {
+			$tries[] = $stem . '-' . $n;
+		}
+		foreach ( $tries as $code ) {
+			if ( ! wc_get_coupon_id_by_code( $code ) ) {
+				break;
+			}
 		}
 		$email = strtolower( sanitize_email( $o->get_billing_email() ) );
 		$c     = new WC_Coupon();
