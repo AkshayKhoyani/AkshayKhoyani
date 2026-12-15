@@ -128,14 +128,33 @@ def main():
         inspect(todo, st)
     report(st, urls)
     if "--submit-jobs" in ARGS:
-        jobs = [u for u in urls if "/jobs/" in u and st.get(u, {}).get("verdict") != "PASS"][:180]
+        # Indexing API quota is 200/day and pages auto-submit when published, so never resend the
+        # same URL within 7 days and send at most 100 old URLs a day (newest sitemap entries first).
+        sent_p = os.path.join(os.path.dirname(os.path.abspath(__file__)), "GIA_SENT.json")
+        try:
+            sent = json.load(open(sent_p))
+        except Exception:
+            sent = {}
+        now = datetime.datetime.utcnow()
+        def recent(u):
+            t = sent.get(u)
+            return t and (now - datetime.datetime.strptime(t, "%Y-%m-%d %H:%M")).days < 7
+        jobs = [u for u in reversed(urls) if "/jobs/" in u and st.get(u, {}).get("verdict") != "PASS" and not recent(u)][:100]
+        print(f"indexing api: {len(jobs)} job URLs due (not sent in the last 7 days)")
         for i in range(0, len(jobs), 50):
             try:
                 r = wp.req("POST", "/ej/v1/gia-submit", {"urls": jobs[i:i + 50]})
-                print("indexing api:", collections.Counter(v.get("code") for v in r.values()))
+                codes = collections.Counter(v.get("code") for v in r.values())
+                print("indexing api:", codes)
+                for u, v in r.items():
+                    if v.get("code") == 200:
+                        sent[u] = now.strftime("%Y-%m-%d %H:%M")
+                json.dump(sent, open(sent_p, "w"), indent=0, sort_keys=True)
+                if codes.get(429):
+                    print("indexing api: daily quota used up, stopping")
+                    break
             except Exception as e:  # server reset/timeout: keep the saved report, try the next batch
                 print("indexing api batch failed:", repr(e)[:200])
-
 
 if __name__ == "__main__":
     main()
