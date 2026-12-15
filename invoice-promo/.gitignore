@@ -1,0 +1,4 @@
+# Customer invoices contain personal details: keep them out of git
+*.pdf
+invoice-colorful.html
+invoice-premium.html
