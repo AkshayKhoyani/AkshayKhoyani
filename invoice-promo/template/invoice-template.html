@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>TAX INVOICE YF/26-27/00002</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Marcellus&family=Mulish:wght@400;600;700;800&family=Noto+Sans:wght@400;600&family=Noto+Sans+Devanagari:wght@500;600&display=swap" rel="stylesheet">
+<style>
+@page{size:A4;margin:0}
+:root{--pri:#0B4A4E;--pri2:#14676B;--deep:#072F32;--ink:#152625;--muted:#55625F;--line:#EFE5D8;--line2:#E2D3BE;--bg:#FFFBF5;
+--pink:#A51C45;--acc:#8E1B36;--gold:#B0821F;--gold2:#E9C46A;--gg:linear-gradient(135deg,#F6DE94 0%,#D4A84B 50%,#A97A23 100%)}
+*{box-sizing:border-box}
+html,body{margin:0;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+body{font-family:'Mulish','Noto Sans','Noto Sans Devanagari',sans-serif;color:var(--ink);font-size:10.2px;line-height:1.45}
+.page{width:210mm;height:297mm;background:var(--bg);position:relative;overflow:hidden;display:flex;flex-direction:column}
+.wm{position:absolute;right:-80px;top:250px;width:430px;opacity:.04}
+.serif{font-family:'Fraunces',serif}
+.lbl{font-size:7.8px;font-weight:800;letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
+/* ---------- header ---------- */
+.hdr{position:relative;color:#fff;padding:20px 30px 18px;display:flex;justify-content:space-between;align-items:flex-start;
+ background:radial-gradient(90% 160% at 0% 0%,#17706F 0%,#0B4A4E 42%,#072F32 100%);overflow:hidden}
+.hdr .pat{position:absolute;inset:0;opacity:.07}
+.hdr:after{content:"";position:absolute;left:0;right:0;bottom:0;height:3px;background:var(--gg)}
+.brand{display:flex;gap:13px;align-items:center;position:relative}
+.brand .mark{width:66px;height:66px;border-radius:50%;padding:7px;background:rgba(255,255,255,.05);box-shadow:0 0 0 1px rgba(233,196,106,.55),0 0 0 4px rgba(233,196,106,.08)}
+.word b{display:block;font-family:'Marcellus',serif;font-weight:400;font-size:30px;letter-spacing:.22em;line-height:1}
+.word i{font-style:normal;font-size:8.2px;font-weight:800;letter-spacing:.62em;color:var(--gold2);display:flex;align-items:center;gap:6px;margin-top:6px}
+.word i:before,.word i:after{content:"";width:14px;height:1px;background:var(--gold2)}
+.addr{position:relative;margin-top:11px;font-size:9.3px;color:rgba(255,255,255,.8);line-height:1.55}
+.addr b{color:var(--gold2)}
+.meta{position:relative;text-align:right}
+.meta h1{margin:2px 0 9px;font-family:'Fraunces',serif;font-weight:500;font-size:22px;letter-spacing:.2em;color:var(--gold2)}
+.meta table{border-collapse:separate;border-spacing:0;overflow:hidden;font-size:9.6px;margin-left:auto;background:rgba(0,0,0,.14);border:1px solid rgba(233,196,106,.4);border-radius:10px}
+.meta td{padding:4px 12px;text-align:left}
+.meta td:first-child{color:rgba(255,255,255,.65)}
+.meta td:last-child{font-weight:700}
+.meta tr+tr td{border-top:1px solid rgba(255,255,255,.08)}
+/* ---------- body ---------- */
+.body{padding:16px 30px 14px;flex:1;display:flex;flex-direction:column;position:relative}
+.parties{display:grid;grid-template-columns:1.3fr 1fr;gap:11px}
+.pc{background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 14px;position:relative;overflow:hidden}
+.pc:before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:var(--pri)}
+.pc.pay:before{background:var(--pink)}
+.pc .nm{font-family:'Fraunces',serif;font-size:14px;color:var(--pri);font-weight:600;margin:3px 0 1px}
+.cod{display:inline-block;margin-top:6px;background:#FBE8EC;color:var(--pink);font-weight:800;font-size:8.2px;letter-spacing:.12em;padding:3px 9px;border-radius:20px}
+.items{width:100%;border-collapse:separate;border-spacing:0;margin-top:12px;background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.items th{background:var(--pri);color:#fff;font-weight:700;font-size:8.8px;letter-spacing:.05em;padding:8px 10px;text-align:right}
+.items th:nth-child(-n+2){text-align:left}
+.items td{padding:7px 10px;text-align:right;border-bottom:1px solid var(--line);vertical-align:middle}
+.items td:nth-child(-n+2){text-align:left}
+.prod{display:flex;align-items:center;gap:10px}
+.prod img{width:40px;height:53px;object-fit:cover;border-radius:6px;box-shadow:0 0 0 1px var(--line2)}
+.prod b{display:block;font-size:10.6px}
+.prod span{font-size:8.6px;color:var(--muted)}
+.items tr.tot td{background:#F7E6B5;border-top:1.5px solid #D4A84B;font-weight:800;color:#3B2A06;border-bottom:0;font-size:10.6px}
+.sum{display:grid;grid-template-columns:1.3fr 1fr;gap:11px;margin-top:10px}
+.words{background:#fff;border:1px solid var(--line);border-radius:12px;padding:9px 14px}
+.words .v{font-family:'Fraunces',serif;font-style:italic;font-size:11.5px;color:var(--pri);margin-top:2px}
+.pay2{border-radius:12px;overflow:hidden;border:1px solid var(--line)}
+.pay2 div{display:flex;justify-content:space-between;align-items:center;padding:5px 14px;background:#fff}
+.pay2 .adv b{color:#18794E}
+.pay2 .bal{background:linear-gradient(135deg,#A51C45,#7A1430);color:#fff;padding:8px 14px}
+.pay2 .bal span{font-weight:700;letter-spacing:.03em}
+.pay2 .bal b{font-size:15px;font-family:'Fraunces',serif;font-weight:600}
+.legal{margin-top:7px;font-size:8.3px;color:var(--muted)}
+.legal p{margin:1px 0}
+/* ---------- promo ---------- */
+.promo{margin-top:auto;padding-top:4px}
+.thx{text-align:center}
+.orn{display:flex;align-items:center;gap:10px;justify-content:center}
+.orn:before,.orn:after{content:"";height:1px;flex:1;background:linear-gradient(90deg,transparent,#D4A84B)}
+.orn:after{background:linear-gradient(90deg,#D4A84B,transparent)}
+.orn svg{width:22px;height:22px}
+.thx h2{margin:0;font-family:'Fraunces',serif;font-weight:500;font-size:21px;color:var(--pri)}
+.thx h2 em{color:var(--pink);font-weight:500}
+.thx p{margin:3px auto 0;max-width:560px;color:var(--muted)}
+.thx .hi{font-family:'Noto Sans Devanagari',sans-serif;color:var(--acc);font-weight:600;font-size:10.8px;margin-top:2px}
+.grid3{display:grid;grid-template-columns:1.08fr 1.08fr .84fr;gap:10px;margin-top:9px}
+.card{border-radius:12px;padding:10px 12px;background:#fff;border:1px solid var(--line);position:relative;overflow:hidden}
+.card h4{margin:0 0 5px}
+.ticket{background:linear-gradient(150deg,#0E5559,#072F32);color:#fff;text-align:center;border:0}
+.ticket:before,.ticket:after{content:"";position:absolute;top:58%;width:14px;height:14px;border-radius:50%;background:var(--bg)}
+.ticket:before{left:-7px}.ticket:after{right:-7px}
+.ticket .lbl{color:var(--gold2)}
+.ticket .off{font-family:'Fraunces',serif;font-size:27px;font-weight:500;color:var(--gold2);line-height:1.05;margin-top:2px}
+.ticket .code{display:inline-block;margin:5px 0 4px;padding:3px 13px;border:1.4px dashed var(--gold2);border-radius:6px;font-weight:800;letter-spacing:.24em;font-size:11.5px}
+.ticket .s{font-size:8.2px;color:rgba(255,255,255,.75)}
+.refer{background:linear-gradient(150deg,#A51C45,#6E1129);color:#fff;border:0}
+.refer .lbl{color:#F6D7A0}
+.refer h3{margin:2px 0 6px;font-family:'Fraunces',serif;font-weight:500;font-size:15px;line-height:1.2}
+.refer .pts{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:4px}
+.refer .pts div{background:rgba(255,255,255,.1);border:1px solid rgba(246,215,160,.35);border-radius:8px;padding:5px 6px;text-align:center;font-size:8.4px;line-height:1.3}
+.refer .pts b{display:block;font-family:'Fraunces',serif;font-size:14px;color:#F6D7A0;font-weight:500}
+.refer .s{font-size:8.2px;color:rgba(255,255,255,.8);margin-top:5px}
+.rev{text-align:center;background:#fff}
+.rev .stars{color:#D4A84B;font-size:12px;letter-spacing:2px;line-height:1}
+.rev .box{width:68px;height:68px;margin:4px auto 3px}
+.rev .t{font-size:8.6px;color:var(--muted);line-height:1.35}
+.rev .t b{color:var(--pri)}
+.grid2{display:grid;grid-template-columns:1.18fr 1fr;gap:10px;margin-top:10px}
+.edit{display:flex;padding:0;background:linear-gradient(135deg,#FBF0D6,#F3DDA8);border-color:#EAD39A}
+.edit img{width:96px;object-fit:cover;object-position:top}
+.edit .tx{padding:10px 12px;flex:1;display:flex;flex-direction:column}
+.edit h3{margin:2px 0 3px;font-family:'Fraunces',serif;font-weight:500;font-size:16px;color:var(--pri);line-height:1.15}
+.edit h3 em{color:var(--pink)}
+.edit p{margin:0;color:#5b4a26;font-size:8.8px}
+.edit .row{display:flex;align-items:flex-end;gap:8px;margin-top:auto}
+.edit .row .q{width:54px;height:54px;background:#fff;padding:3px;border-radius:6px;flex:none}
+.edit .row span{font-size:8.4px;color:#5b4a26;line-height:1.3}
+.edit .row b{color:var(--pri)}
+.look .thumbs{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.look .th{display:flex;gap:7px;align-items:center}
+.look .th img{width:40px;height:53px;object-fit:cover;border-radius:6px;box-shadow:0 0 0 1px var(--line2)}
+.look .th b{display:block;font-size:9px;line-height:1.25}
+.look .th span{font-size:8px;color:var(--muted)}
+.look .s{margin-top:6px;font-size:8.4px;color:var(--muted)}
+.look .s b{color:var(--pri)}
+.care{margin-top:10px;display:grid;grid-template-columns:auto repeat(4,1fr);gap:0;align-items:stretch;background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.care .h{background:var(--pri);color:var(--gold2);padding:7px 11px;display:flex;align-items:center;font-size:7.8px;font-weight:800;letter-spacing:.2em;line-height:1.3}
+.care div:not(.h){padding:6px 9px;font-size:8.4px;line-height:1.3;display:flex;gap:6px;align-items:center;border-left:1px solid var(--line)}
+.care i{font-style:normal;color:var(--gold);font-size:11px}
+.strip{display:grid;grid-template-columns:1.12fr 1fr;gap:10px;margin-top:8px}
+.strip>div{padding:7px 11px;border-radius:10px;font-size:8.6px;line-height:1.38}
+.strip .pol{display:flex;gap:9px;align-items:center}
+.strip .pol .q{width:48px;height:48px;flex:none;background:#fff;padding:3px;border-radius:6px}
+.strip .u{display:block;margin-top:2px;color:var(--pri);font-weight:700}
+.strip .b .u{color:var(--acc)}
+.hdr,.ftr{flex:none}
+.strip .a{background:#E7F1F0;border-left:3px solid var(--pri)}
+.strip .b{background:#FBE8EC;border-left:3px solid var(--pink)}
+.strip .a b{color:var(--pri)}.strip .b b{color:var(--acc)}
+/* ---------- footer ---------- */
+.ftr{background:var(--deep);color:rgba(255,255,255,.85);padding:9px 30px;display:flex;justify-content:space-between;align-items:center;font-size:9px;position:relative}
+.ftr:before{content:"";position:absolute;left:0;right:0;top:0;height:2px;background:var(--gg)}
+.ftr .so{display:flex;gap:16px;align-items:center}
+.ftr .so span{display:flex;gap:5px;align-items:center}
+.ftr svg{width:12px;height:12px;stroke:var(--gold2);fill:none;stroke-width:1.8}
+.ftr b{color:var(--gold2);letter-spacing:.05em;font-weight:700}
+</style></head><body><div class="page">
+<div class="wm">__LOGO_C__</div>
+<header class="hdr">
+ <svg class="pat" width="100%" height="100%"><defs><pattern id="pf" width="46" height="46" patternUnits="userSpaceOnUse" patternTransform="rotate(-18)"><path d="M23 6c7 6 8 14 0 24C15 20 16 12 23 6Z" fill="none" stroke="#E9C46A" stroke-width=".9"/><path d="M23 13c3 3 3.5 7 0 11-3.5-4-3-8 0-11Z" fill="#E9C46A"/><path d="M23 30v12" stroke="#E9C46A" stroke-width=".7"/></pattern></defs><rect width="100%" height="100%" fill="url(#pf)"/></svg>
+ <div>
+  <div class="brand"><div class="mark">__LOGO_A__</div><div class="word"><b>YASHI</b><i>FASHION</i></div></div>
+  <div class="addr">Plot No.1, 5th Floor, Aashirwad Embro Park-1,<br>Saniya Hemad, Surat, Gujarat - 395006<br><b>GSTIN:</b> 24FQDPS9308P1Z2 &nbsp;·&nbsp; State: 24-Gujarat</div>
+ </div>
+ <div class="meta"><h1>TAX INVOICE</h1>
+  <table><tr><td>Invoice no.</td><td>YF/26-27/00002</td></tr><tr><td>Date</td><td>15-12-2026</td></tr><tr><td>Order no.</td><td>#6447</td></tr><tr><td>Place of supply</td><td>27-Maharashtra</td></tr></table>
+ </div>
+</header>
+<main class="body">
+ <div class="parties">
+  <div class="pc"><div class="lbl">Bill / ship to</div><div class="nm">{{name}}</div>{{addr}}</div>
+  <div class="pc pay"><div class="lbl">Payment</div><div style="margin-top:3px">Cash on Delivery (₹99 advance paid online)</div><span class="cod">CASH ON DELIVERY</span></div>
+ </div>
+ <table class="items">
+  <tr><th style="width:24px">#</th><th>Item</th><th>HSN</th><th>Qty</th><th>Taxable value</th><th>GST %</th><th>IGST</th><th>Total ₹</th></tr>
+  <tr><td>1</td><td><div class="prod"><img src="__IMG_ITEM__"><div><b>Peach Net Sequin Stripe Handwork Saree</b></div></div></td><td>5407</td><td>1</td><td>3,599.14</td><td>5%</td><td>179.96</td><td>3,779.10</td></tr>
+  <tr class="tot"><td></td><td>Total</td><td></td><td></td><td>3,599.14</td><td></td><td>179.96</td><td>₹3,779.10</td></tr>
+ </table>
+ <div class="sum">
+  <div class="words"><div class="lbl">Amount in words</div><div class="v">Rupees Three Thousand Seven Hundred Seventy Nine only</div></div>
+  <div class="pay2"><div class="adv"><span>Advance received online</span><b>₹99.00</b></div><div class="bal"><span>Balance payable on delivery</span><b>₹3,680.10</b></div></div>
+ </div>
+ <div class="legal"><p>Prices include GST. Tax payable on reverse charge: No. Shipping and packing are included in the item values (composite supply).</p><p>This is a computer-generated document and does not need a signature.</p></div>
+
+ <section class="promo">
+  <div class="thx">
+   <div class="orn"><svg viewBox="0 0 24 24"><path d="M12 2c3 3 4 7 0 12C8 9 9 5 12 2Z" fill="#14676B"/><path d="M12 5.5c1.6 1.8 2 4 0 6.6-2-2.6-1.6-4.8 0-6.6Z" fill="#D4A84B"/><path d="M12 8c.7.8.8 1.8 0 2.9-.8-1.1-.7-2.1 0-2.9Z" fill="#1E5C9E"/><path d="M12 14v8" stroke="#B0821F" stroke-width="1.2"/></svg></div>
+   <h2>Thank you, <em>{{first}} ji</em>, for shopping with Yashi Fashion</h2>
+   <p>Handpicked and quality-checked in Surat, packed with care just for you. We hope it adds sparkle to your special moments.</p>
+   <div class="hi">आपका भरोसा ही हमारी सबसे बड़ी कमाई है — दिल से धन्यवाद!</div>
+  </div>
+  <div class="grid3">
+   <div class="card ticket"><div class="lbl">Your personal gift</div><div class="off">10% OFF</div><div class="code">{{coupon}}</div><div class="s">On your next order at yashifashion.in<br>Valid till {{valid}} · Only for you</div></div>
+   <div class="card refer"><div class="lbl">Refer &amp; earn</div><h3>Share the love with your friends</h3>
+    <div class="pts"><div><b>10% OFF</b>for your friend on their first order</div><div><b>₹149</b>credit for you when they shop</div></div>
+    <div class="s">Share your referral code <b>{{refcode}}</b> with friends &amp; family.</div></div>
+   <div class="card rev"><div class="lbl">Rate your saree</div><div class="stars" style="margin-top:4px">★★★★★</div><div class="box">__QR_REVIEW__</div><div class="t">Scan &amp; <b>write a review</b><br>It means the world to us</div></div>
+  </div>
+  <div class="grid2">
+   <div class="card edit"><img src="__IMG_LEH__"><div class="tx"><div class="lbl">New this season</div><h3>The <em>Wedding Edit</em> 2027</h3><p>Lehengas, sarees and festive sets for every function of the wedding season.</p>
+    <div class="row"><div class="q">__QR_EDIT__</div><span>Scan to explore<br><b>yashifashion.in</b></span></div></div></div>
+   <div class="card look"><div class="lbl" style="margin-bottom:6px">Loved this design? Also in</div>
+    <div class="thumbs"><div class="th"><img src="__IMG_BLACK__"><div><b>Black Net Sequin Stripe Saree</b><span>Handwork · Net</span></div></div><div class="th"><img src="__IMG_GREEN__"><div><b>Bottle Green Net Sequin Stripe Saree</b><span>Handwork · Net</span></div></div></div>
+    <div class="s">Plus beige, brown and more colours — search <b>“sequin stripe”</b> on yashifashion.in</div></div>
+  </div>
+  <div class="care"><div class="h">SAREE<br>CARE</div><div><i>✦</i>Dry clean only for sequin &amp; handwork</div><div><i>✦</i>Iron on reverse, low heat, never on sequins</div><div><i>✦</i>Store folded in soft cotton or muslin</div><div><i>✦</i>Spray perfume before draping, not on fabric</div></div>
+  <div class="strip">
+   <div class="a pol"><div class="q">__QR_POLICY__</div><div><b>Opening your parcel?</b> Record an unboxing video from the sealed parcel and check that the piece-code tag matches. Damaged, defective, wrong or missing item? Tell us within <b>7 days of delivery</b>. <span class="u">Scan for our Return &amp; Exchange Policy</span></div></div>
+   <div class="b pol"><div class="q">__QR_INSTA__</div><div><b>Need help or have a question?</b> DM us on Instagram <b>{{instagram}}</b> with your order no. <b>{{order}}</b> and photos. We are always happy to help. <span class="u">Scan to open our Instagram</span></div></div>
+  </div>
+ </section>
+</main>
+<footer class="ftr">
+ <div class="so">
+  <span><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/></svg><b>yashifashion.in</b></span>
+  <span><svg viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".6" fill="#E9C46A"/></svg><b>{{instagram}}</b></span>
+   </div>
+ <span>Made with love in Surat, Gujarat</span>
+</footer>
+</div></body></html>
