@@ -229,3 +229,56 @@ add_shortcode( 'ej_widget_demo', function () {
 	<?php
 	return ob_get_clean();
 } );
+
+/* ------------------------------------------------------------------ *
+ * 5. Agentic Resource Discovery (ARD) manifest at /.well-known/ard.json
+ *    (Lighthouse "Agentic Browsing" → ARD manifest audit)
+ * ------------------------------------------------------------------ */
+add_action( 'wp_loaded', function () {
+	$path = strtok( (string) ( $_SERVER['REQUEST_URI'] ?? '' ), '?' );
+	if ( '/.well-known/ard.json' !== $path ) { return; }
+	$h   = home_url( '/' );
+	$pub = 'employmentjunction.in';
+	$upd = gmdate( 'Y-m-d\TH:i:s\Z', (int) get_lastpostmodified( 'GMT' ) ? strtotime( get_lastpostmodified( 'GMT' ) . ' UTC' ) : time() );
+	$manifest = array(
+		'entries' => array(
+			array(
+				'identifier'            => "urn:air:$pub:latest-govt-jobs:feed",
+				'displayName'           => 'Latest Government Jobs (RSS feed)',
+				'type'                  => 'application/rss+xml',
+				'url'                   => $h . 'jobs/feed/',
+				'description'           => 'Newest Indian government job notifications with organisation, post, vacancies, last date and the official notification link.',
+				'representativeQueries' => array( 'latest government jobs in India', 'sarkari naukri notifications today', 'govt job last date this week' ),
+				'tags'                  => array( 'government-jobs', 'india', 'recruitment' ),
+				'updatedAt'             => $upd,
+			),
+			array(
+				'identifier'            => "urn:air:$pub:jobs-api:json",
+				'displayName'           => 'Government Jobs JSON API',
+				'type'                  => 'application/json',
+				'url'                   => $h . 'wp-json/wp/v2/ej_job',
+				'description'           => 'Read-only JSON list of job posts with structured fields (ej_org_name, ej_post_name, ej_vacancies, ej_last_date, ej_state_name, ej_apply_url).',
+				'representativeQueries' => array( 'government job vacancies by state', 'recruitment last date and apply link', 'number of vacancies in govt recruitment' ),
+				'tags'                  => array( 'api', 'government-jobs' ),
+				'updatedAt'             => $upd,
+			),
+			array(
+				'identifier'            => "urn:air:$pub:jobs-widget:script",
+				'displayName'           => 'Embeddable Latest Govt Jobs Widget',
+				'type'                  => 'application/javascript',
+				'url'                   => $h . '?ej_widget=js',
+				'description'           => 'Free script that renders an auto-updating list of the latest government jobs on any website.',
+				'representativeQueries' => array( 'free government jobs widget for website', 'embed latest sarkari jobs on blog' ),
+				'tags'                  => array( 'widget', 'embed' ),
+				'updatedAt'             => $upd,
+			),
+		),
+	);
+	status_header( 200 );
+	header( 'Content-Type: application/json; charset=utf-8' );
+	header( 'Cache-Control: public, max-age=86400' );
+	header( 'Access-Control-Allow-Origin: *' );
+	header( 'X-Robots-Tag: noindex' );
+	echo wp_json_encode( $manifest, JSON_UNESCAPED_SLASHES | JSON_PRETTY_PRINT );
+	exit;
+}, 0 );
