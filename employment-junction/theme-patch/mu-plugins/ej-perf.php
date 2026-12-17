@@ -80,6 +80,17 @@ function ej_perf_filter( $html ) {
 		$html
 	);
 
+	// 5d) Home cards render ~36vw on phones, ~47vw on tablets and 280px on desktop (measured),
+	//     so the old "40vw, 380px" hint made browsers pick the 640w file instead of 320w.
+	$html = str_replace( '(max-width:600px) 40vw, 380px"', '(max-width:600px) 36vw, (max-width:1023px) 47vw, 280px"', $html );
+
+	// 5e) Footer logo: shown at 133px, was a 300px file.
+	$html = preg_replace(
+		'#<img src="[^"]*employmentjunction-logo-optimized-300x122\.webp" alt="Employment Junction" loading="lazy" width="143" height="58">#',
+		'<img src="' . $up . 'ej-logo-148.webp" srcset="' . $up . 'ej-logo-148.webp 148w, ' . $up . 'ej-logo-296.webp 296w" sizes="133px" alt="Employment Junction" loading="lazy" decoding="async" width="143" height="58">',
+		$html
+	);
+
 	// 6b) Heading order: promo box h3 and quick-summary h4 sit right after the h1.
 	$html = preg_replace( '#(<div class="ejm-in">(?:(?!</div>).){0,600}?)<h3(?![^>]*aria-level)#s', '$1<h3 aria-level="2"', $html );
 	$html = preg_replace( '#(<div class="ejp-sum">(?:(?!</h4>).){0,400}?)<h4(?![^>]*aria-level)#s', '$1<h4 aria-level="2"', $html );
