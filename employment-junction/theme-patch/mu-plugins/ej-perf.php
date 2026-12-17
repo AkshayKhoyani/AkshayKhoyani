@@ -75,7 +75,7 @@ function ej_perf_filter( $html ) {
 		function ( $m ) {
 			static $n = 0;
 			if ( ++$n > 4 ) { return $m[0]; }
-			return str_replace( array( 'loading="lazy"', 'sizes="auto, ' ), array( 'loading="eager"', 'sizes="' ), $m[0] );
+			return str_replace( array( 'loading="lazy"', 'sizes="auto, ', 'fetchpriority="auto"' ), array( 'loading="eager"', 'sizes="', 'fetchpriority="high"' ), $m[0] );
 		},
 		$html
 	);
