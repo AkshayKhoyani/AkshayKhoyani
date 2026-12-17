@@ -8,7 +8,7 @@
 if ( ! defined( 'ABSPATH' ) ) { exit; }
 
 function ej_hsm_html() {
-	$c = get_transient( 'ej_hsm_v1' );
+	$c = get_transient( 'ej_hsm_v2' );
 	if ( false !== $c ) { return $c; }
 	$groups = array(
 		'ej_job'        => '💼 Latest Govt Jobs',
@@ -48,20 +48,22 @@ function ej_hsm_html() {
 	// pages: state / qualification hubs, private-jobs company pages, other pages
 	$pages = get_posts( array( 'post_type' => 'page', 'post_status' => 'publish', 'numberposts' => -1, 'orderby' => 'title', 'order' => 'ASC' ) );
 	$pj    = get_page_by_path( 'private-jobs' );
-	$hub = $comp = $other = '';
+	$hub = $other = '';
+	$comp = 0; // private company careers pages: not listed one by one (keeps the govt-jobs focus), linked via their hub
 	foreach ( $pages as $p ) {
-		if ( 'site-map' === $p->post_name ) { continue; }
+		if ( 'site-map' === $p->post_name || 'private-jobs' === $p->post_name ) { continue; }
 		$li = '<li><a href="' . esc_url( get_permalink( $p ) ) . '">' . esc_html( html_entity_decode( get_the_title( $p ), ENT_QUOTES, 'UTF-8' ) ) . '</a></li>';
-		if ( $pj && (int) $p->post_parent === (int) $pj->ID ) { $comp .= $li; }
+		if ( $pj && (int) $p->post_parent === (int) $pj->ID ) { $comp++; continue; }
 		elseif ( preg_match( '/govt-jobs|pass-govt|graduate-govt|private-jobs|competitive-exams|free-mock-test|current-affairs|employment-news/', $p->post_name ) ) { $hub .= $li; }
 		else { $other .= $li; }
 	}
 	$extra = '';
 	if ( $hub ) { $toc .= '<a href="#sm-hubs">📍 State, Qualification &amp; Category Pages</a>'; $extra .= '<h2 id="sm-hubs">📍 State, Qualification &amp; Category Pages</h2><ul>' . $hub . '</ul>'; }
-	if ( $comp ) { $toc .= '<a href="#sm-private">🏢 Private Company Jobs</a>'; $extra .= '<h2 id="sm-private">🏢 Private Company Jobs (Careers Pages)</h2><ul>' . $comp . '</ul>'; }
-	if ( $other ) { $extra .= '<h2 id="sm-other">ℹ️ Other Pages</h2><ul>' . $other . '</ul>'; }
-	$out .= '<p>Every page on Employment Junction in one place – updated automatically.</p><nav>' . $toc . '</nav>' . $extra . $body . '</div>';
-	set_transient( 'ej_hsm_v1', $out, 6 * HOUR_IN_SECONDS );
+	$tail = '';
+	if ( $other ) { $tail .= '<h2 id="sm-other">ℹ️ Other Pages</h2><ul>' . $other . '</ul>'; }
+	if ( $comp && $pj ) { $tail .= '<h2 id="sm-private">🏢 Private Company Jobs</h2><ul><li><a href="' . esc_url( get_permalink( $pj ) ) . '">Private company careers directory</a> (' . (int) $comp . ' companies)</li></ul>'; }
+	$out .= '<p>Every page on Employment Junction in one place – updated automatically.</p><nav>' . $toc . '</nav>' . $extra . $body . $tail . '</div>';
+	set_transient( 'ej_hsm_v2', $out, 6 * HOUR_IN_SECONDS );
 	return $out;
 }
 
@@ -71,5 +73,5 @@ add_filter( 'the_content', function ( $content ) {
 }, 5 );
 
 add_action( 'save_post', function ( $id, $post ) {
-	if ( 'publish' === $post->post_status ) { delete_transient( 'ej_hsm_v1' ); }
+	if ( 'publish' === $post->post_status ) { delete_transient( 'ej_hsm_v2' ); }
 }, 10, 2 );
