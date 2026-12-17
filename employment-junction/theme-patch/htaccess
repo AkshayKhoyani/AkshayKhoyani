@@ -78,6 +78,7 @@ Header append Cache-Control "public"
 	ExpiresByType text/css                      "access plus 1 year"
 	ExpiresByType text/javascript               "access plus 1 year"
 	ExpiresByType application/javascript        "access plus 1 year"
+	ExpiresByType application/x-javascript      "access plus 1 year"
 </IfModule>
 # Gzip compression
 <IfModule mod_deflate.c>
@@ -121,6 +122,14 @@ Header append Vary: Accept-Encoding
 
 
 # END WP Rocket
+# BEGIN EJ static JS cache (versioned files, Dec 2026)
+<IfModule mod_headers.c>
+<FilesMatch "\.js$">
+Header set Cache-Control "public, max-age=31536000"
+Header unset Expires
+</FilesMatch>
+</IfModule>
+# END EJ static JS cache
 # BEGIN LSCACHE
 # Server page cache (indexing audit Dec 2026). Pages are cached only when WordPress sends
 # X-LiteSpeed-Cache-Control: public (guests, see mu-plugin ej-index-fixes.php).
