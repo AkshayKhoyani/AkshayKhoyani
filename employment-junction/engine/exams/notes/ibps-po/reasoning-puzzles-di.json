@@ -1,0 +1,147 @@
+{
+ "id": "reasoning-puzzles-di",
+ "order": 20,
+ "title": "Reasoning Puzzles, Seating Arrangement & Data Interpretation for Bank Exams",
+ "intro": "Puzzles, seating arrangements and data interpretation carry the largest share of marks in the Reasoning and Quantitative Aptitude sections of IBPS PO, SBI PO, IBPS Clerk, SBI Clerk and RBI Assistant, both in prelims and mains. These notes give a step-by-step method for each question type along with calculation shortcuts. Read a method, then practise timed sets daily, because speed and accuracy come only from regular practice.",
+ "sections": [
+  {
+   "h": "Linear Seating Arrangement",
+   "points": [
+    "Draw a horizontal line with dots for each seat before reading the clues, and mark the direction the people face (north or south) clearly.",
+    "If people in a row face north, their right is your right as you look at the diagram; if they face south, their right is your left.",
+    "Start with definite clues such as 'A sits at an extreme end' or 'B sits third from the left', and keep clues with 'either-or' or negative statements for later.",
+    "When a clue allows two possibilities, draw two separate cases side by side and eliminate one using later clues.",
+    "In a row of n persons, the number of persons between two people sitting at positions p and q is |p − q| − 1.",
+    "If a person is k-th from the left in a row of n persons, he is (n − k + 1)-th from the right; for example, 7th from left in a row of 20 is 14th from right.",
+    "In double-row arrangements, people in one row usually face the people in the other row, so 'facing each other' links one position in each row.",
+    "After the arrangement is fixed, re-check every clue once before answering, because one misread clue can spoil the whole set."
+   ]
+  },
+  {
+   "h": "Circular and Square Seating Arrangement",
+   "points": [
+    "In a circle where everyone faces the centre, a person's right is the anticlockwise direction and his left is the clockwise direction.",
+    "When everyone faces outside the centre, the directions reverse: right becomes clockwise and left becomes anticlockwise.",
+    "In a circle of n persons, each person has exactly two immediate neighbours, and in a circle of even size every person has exactly one person sitting opposite him.",
+    "Fix the first person anywhere on the circle, since in a circle only relative positions matter.",
+    "When some face the centre and some face outside, mark each person's facing direction with an arrow and apply the right/left rule separately for each person.",
+    "In a square table with 8 persons, four usually sit at the corners and four at the middle of the sides, and puzzles often say who sits at corners and who faces the centre.",
+    "In a rectangular table, the people on the two shorter sides and the two longer sides must be counted carefully, so draw the exact number of seats per side.",
+    "A useful check is that the k-th person to the right of A is the (n − k)-th person to the left of A in a circle of n persons."
+   ]
+  },
+  {
+   "h": "Floor, Box and Scheduling Puzzles",
+   "points": [
+    "In floor puzzles the lowest floor is usually numbered 1 and the top floor is numbered n, unless the question says the ground floor is numbered 0.",
+    "Draw a vertical table with floor numbers in the first column and add columns for each extra variable such as name, colour or city.",
+    "'A lives above B' means any floor higher than B, while 'A lives immediately above B' means exactly one floor higher.",
+    "In box puzzles, boxes are stacked one above another, and clues like 'only two boxes between P and Q' fix a gap of three positions.",
+    "Scheduling puzzles arrange people or events by days of the week, months or years, so write the days or months in the correct order before placing anyone.",
+    "Months with 31 days are January, March, May, July, August, October and December, and puzzles sometimes use this to separate two possible months.",
+    "In any puzzle, prepare a grid of variables, fill the certain information first and use crosses to mark impossible combinations.",
+    "If a puzzle has more than two possible cases even after all clues, check whether the asked question has the same answer in every case before spending more time."
+   ]
+  },
+  {
+   "h": "Inequality (Direct and Coded)",
+   "points": [
+    "In a direct inequality such as A ≥ B > C, a conclusion can be drawn between two elements only if all signs between them point the same way.",
+    "If the signs are A ≥ B > C, the conclusion A > C is true, because a strict sign anywhere in the chain makes the final relation strict.",
+    "If opposite signs appear between two elements, such as A ≥ B ≤ C, no definite relation between A and C can be established.",
+    "If all signs in the chain are ≥, the result is ≥, and if any sign is >, the result is >; the same rule applies in the opposite direction with ≤ and <.",
+    "The 'either-or' case applies when two conclusions involve the same two elements, both are individually false and together they cover all possibilities, for example 'A > B' and 'A = B' when the statement only gives A ≥ B.",
+    "In coded inequality, symbols such as @, #, $ and % stand for >, <, =, ≥ or ≤, so first decode each symbol and write the plain statement before testing conclusions.",
+    "In a combined statement like P > Q = R ≥ S, the relation of P with S is P > S, and Q with S is Q ≥ S.",
+    "Always derive the relation using the shortest chain that connects the two elements and ignore unrelated elements."
+   ]
+  },
+  {
+   "h": "Syllogism Including Possibility Cases",
+   "points": [
+    "Draw Venn diagrams for each statement in the most basic way first and then check whether a conclusion follows in every possible diagram.",
+    "'All A are B' means circle A lies completely inside circle B, but it does not mean all B are A.",
+    "'Some A are B' means at least one A is B and allows the possibility that all A are B.",
+    "'No A is B' means the two circles do not touch, and then 'Some A are not B' is also definitely true.",
+    "From 'All A are B' and 'All B are C', the conclusion 'All A are C' follows definitely.",
+    "From 'All A are B' and 'Some B are C', 'Some A are C' does not follow definitely, but 'Some A are C is a possibility' is true.",
+    "From 'All A are B' and 'No B is C', 'No A is C' follows definitely, so 'Some A are C is a possibility' is false.",
+    "A possibility conclusion is true if at least one valid diagram satisfies it without violating any given statement.",
+    "Check the 'either-or' case in syllogism when two conclusions such as 'Some A are B' and 'No A is B' are both individually uncertain about the same two terms."
+   ]
+  },
+  {
+   "h": "Input–Output and Data Sufficiency",
+   "points": [
+    "In input–output, a machine rearranges words or numbers step by step, so compare the input with Step I and Step II to find the rule.",
+    "Common rules are arranging words in alphabetical or reverse order, arranging numbers in ascending or descending order, or alternately picking a word and a number.",
+    "Check whether the arranged element is placed at the left end or the right end in each step, and whether the remaining elements shift without changing their order.",
+    "For a set of n elements sorted one element per step, the maximum number of steps needed is usually n − 1, because the last element falls into place automatically.",
+    "In data sufficiency, decide only whether the data are enough to answer; you do not need to find the actual answer.",
+    "The standard options are: only statement I is sufficient, only statement II is sufficient, either statement alone is sufficient, both together are needed, or even both together are not sufficient.",
+    "Check statement I alone first, then statement II alone, and only if neither works check them together.",
+    "Do not carry information from one statement into the other while testing them individually, and do not use outside assumptions."
+   ]
+  },
+  {
+   "h": "Calculation Shortcuts for DI",
+   "points": [
+    "Learn common percentage–fraction equivalents: 50% = 1/2, 25% = 1/4, 20% = 1/5, 12.5% = 1/8, 6.25% = 1/16 and 40% = 2/5.",
+    "Some recurring ones are 33.33% = 1/3, 16.67% = 1/6, about 14.29% = 1/7, 11.11% = 1/9 and 9.09% = 1/11.",
+    "Multiples of 1/8 are useful: 37.5% = 3/8, 62.5% = 5/8 and 87.5% = 7/8, and 83.33% = 5/6.",
+    "Example: 37.5% of 640 = 3/8 × 640 = 240, which is faster than multiplying by 0.375.",
+    "Percentage change = (new value − old value) ÷ old value × 100, so a rise from 250 to 300 is 20%, but a fall from 300 to 250 is about 16.67%.",
+    "For two successive changes of a% and b%, the net change is a + b + ab/100 percent, so +20% followed by −20% gives a net change of −4%.",
+    "Two successive rises of 10% give a net rise of 10 + 10 + 1 = 21%, not 20%.",
+    "When options are far apart, round numbers to convenient values: 4987 ÷ 24.9 is close to 5000 ÷ 25 = 200 (the exact value is about 200.28).",
+    "For ratio comparison of fractions, cross-multiply instead of dividing, because the larger cross-product shows the larger fraction."
+   ]
+  },
+  {
+   "h": "Types of Data Interpretation",
+   "points": [
+    "Table DI presents data in rows and columns, so read the headings and units (thousands, lakhs, crores, percentages) before calculating.",
+    "Bar graph DI compares quantities with bars, and for stacked bars the total height is the sum of all segments.",
+    "Line graph DI shows trends over time, and the steepest rise or fall between two points shows the largest absolute change.",
+    "Pie chart DI shows parts of a whole either in percentages (total 100%) or in degrees (total 360°).",
+    "In a pie chart, 1% equals 3.6°, so a 25% share equals 90° and a 72° sector equals 20% of the total.",
+    "Example: if the total budget is ₹4,800 and a sector is 72°, its value is 4800 × 72/360 = ₹960.",
+    "Caselet DI gives data in a paragraph, so first convert the paragraph into a small table before answering the questions.",
+    "Mixed DI combines two forms, such as a pie chart of percentages with a table of ratios, so link them using a common total.",
+    "Average of values = sum ÷ number of values; for example, the average of 120, 150, 180, 210 and 240 is 900 ÷ 5 = 180."
+   ]
+  },
+  {
+   "h": "Exam Strategy for Puzzles and DI",
+   "points": [
+    "In prelims, first attempt the shorter puzzles and DI sets that you can solve fully, and leave lengthy sets for the end.",
+    "Spend the first minute of a puzzle reading all clues and choosing the best starting clue rather than writing immediately.",
+    "In DI, read all the questions of a set first, because one calculation can often answer two or three questions.",
+    "Use approximation when options are far apart, but calculate exactly when the options are close to each other.",
+    "Keep negative marking in mind and avoid guessing in sets you have not solved, while still attempting questions you are sure about.",
+    "Practise one set each of seating, floor, scheduling, inequality, syllogism and DI every day to build speed.",
+    "After each mock test, note the question types where you lost time and revise the method for those types."
+   ]
+  }
+ ],
+ "quick_revision": [
+  "Facing north in a row: their right = your right; facing south: reversed.",
+  "Facing the centre in a circle: right = anticlockwise, left = clockwise.",
+  "Facing outside the centre: right = clockwise, left = anticlockwise.",
+  "Position from right = n − (position from left) + 1.",
+  "Persons between positions p and q = |p − q| − 1.",
+  "k-th to the right in a circle of n = (n − k)-th to the left.",
+  "A ≥ B > C → A > C; A ≥ B ≤ C → no relation.",
+  "Either-or: same two terms, both conclusions false alone, together cover all cases.",
+  "All A are B + Some B are C → 'Some A are C' is only a possibility.",
+  "All A are B + No B is C → No A is C (definite).",
+  "Input–output with n elements sorted one per step: at most about n − 1 steps.",
+  "Data sufficiency: test I alone, II alone, then together.",
+  "12.5% = 1/8, 37.5% = 3/8, 62.5% = 5/8, 87.5% = 7/8.",
+  "16.67% = 1/6, 14.29% ≈ 1/7, 11.11% = 1/9, 9.09% = 1/11.",
+  "Successive change: a + b + ab/100; +20% then −20% = −4%.",
+  "Pie chart: 1% = 3.6°, 72° = 20%, 90° = 25%.",
+  "Percentage change is always measured on the old (base) value.",
+  "Compare fractions by cross-multiplication."
+ ]
+}

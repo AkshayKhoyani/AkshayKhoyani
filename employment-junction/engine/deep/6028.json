@@ -1,0 +1,100 @@
+{
+ "id": 6028,
+ "source_url": "https://tnpsc.gov.in/document/english/CTS%20-Non%20Interview-II%20English.pdf",
+ "org_full": "Tamil Nadu Public Service Commission (TNPSC)",
+ "org_about": "The Tamil Nadu Public Service Commission is the State recruiting body of the Government of Tamil Nadu. Its office is at TNPSC Road, V.O.C. Nagar, Park Town, Chennai - 600003. In this notification it recruits for Tamil Nadu state boards and corporations such as Tamil Nadu Power Distribution Corporation Limited, Tamil Nadu Water Supply and Drainage Board and Greater Chennai Corporation.",
+ "state": "Tamil Nadu",
+ "posting_area": "Tamil Nadu: Tamil Nadu Power Distribution Corporation Ltd, Tamil Nadu Water Supply and Drainage Board, Greater Chennai Corporation, TN Fisheries Development Corporation Ltd, TN Small Industries Development Corporation, TN Adi Dravidar Housing and Development Corporation Ltd, TN Cements Corporation Ltd (notice does not name individual duty stations)",
+ "advt_no": "Notification No. 14/2026, Advertisement No. 750",
+ "advt_date": "2026-12-04",
+ "posts_total": 1166,
+ "post_breakdown": [
+  {"post": "Assistant Accounts Officer (3740) - TN Power Distribution Corporation Ltd", "count": 3},
+  {"post": "Assistant Engineer (Civil) (3270) - TN Water Supply and Drainage Board", "count": 39},
+  {"post": "Assistant Engineer (Mechanical) (3275) - TN Water Supply and Drainage Board", "count": 10},
+  {"post": "Assistant Hydro Geologist (3857) - TN Water Supply and Drainage Board", "count": 5},
+  {"post": "Assistant Engineer (Civil) (3859) - Greater Chennai Corporation", "count": 96},
+  {"post": "Assistant Engineer (Electrical) (3861) - Greater Chennai Corporation", "count": 15},
+  {"post": "Assistant Engineer (Mechanical) (3860) - Greater Chennai Corporation", "count": 11},
+  {"post": "Assistant Engineer (Mechanical) (3268) - TN Power Distribution Corporation Ltd", "count": 206},
+  {"post": "Assistant Engineer (Civil) (3267) - TN Power Distribution Corporation Ltd", "count": 108},
+  {"post": "Assistant Engineer (Electrical) (3266) - TN Power Distribution Corporation Ltd", "count": 539},
+  {"post": "Deputy Manager (Fisheries) (3797) - TN Fisheries Development Corporation Ltd", "count": 11},
+  {"post": "Assistant Engineer (Electrical) (3855) - TN Small Industries Development Corporation", "count": 1},
+  {"post": "Assistant Engineer (Civil) (3273) - TN Adi Dravidar Housing and Development Corporation Ltd", "count": 26},
+  {"post": "Technical Executive (Mechanical) (3383) - TN Cements Corporation Ltd", "count": 3},
+  {"post": "Executive (P&A) (3604) - TN Cements Corporation Ltd", "count": 1},
+  {"post": "Tester Chemical (3849) - TN Power Distribution Corporation Ltd", "count": 92}
+ ],
+ "category_breakdown": null,
+ "pay": {"text": "AAO: Level 2 (Rs.56300-178000); TWAD Board and Greater Chennai Corporation posts: Level 20; TNPDCL AE (3266/3267/3268): Level 1 (Rs.39800-126500); Deputy Manager (Fisheries) and AE (Electrical) 3855: Level 17 (EPF); AE (Civil) 3273: Level 16 (EPF); TN Cements posts: Level 15 (EPF); Tester Chemical: Level 5 (Rs.21100-67100)", "level": "Employer-specific pay levels (Level 1, 2, 5 of TNPDCL; Level 15/16/17/20 of other bodies)", "basic_min": 21100, "basic_max": 178000, "scale_type": "other"},
+ "age": {"cutoff_date": "2026-07-01", "min": 21, "max": [
+   {"category": "Others - all 16 posts", "max": 35},
+   {"category": "BC(OBCM), BCM, MBC/DC - TNPDCL AE posts 3266/3267/3268", "max": 37},
+   {"category": "SC, SC(A), ST - TNPDCL AE posts 3266/3267/3268", "max": 40},
+   {"category": "SC, SC(A), ST, MBC/DC, BC(OBCM), BCM - other 13 posts (no maximum; must not have completed 60)", "max": 60}
+  ], "notes": "Limits are 'should not have completed'. PwBD: Others 45 (all posts except 3740/3604/3797/3855 where PwBD cannot apply); reserved TNPDCL AE: 47 (BC/BCM/MBC/DC), 50 (SC/SC(A)/ST). Ex-servicemen: Others 48, reserved TNPDCL AE 53. Destitute widow: 40 for TNPDCL AE posts (Others and reserved), no maximum for other posts. Age relaxation equal to apprenticeship period in TNEB/TANGEDCO/TANTRANSCO/TNPDCL for posts 3266/3267/3268. ESM concession not for ESM already recruited to any service."},
+ "domicile_rule": "Open to all, but communal reservation (SC/SC(A)/ST/BC/BCM/MBC/DC) and its age/fee concessions are only for persons belonging to Tamil Nadu; candidates of other states are treated as 'Others'. Adequate knowledge of Tamil is required (Annexure II paras 5-6; para 4.4).",
+ "education": "AE posts: B.E./B.Tech (or degree) in Civil / Mechanical / Electrical and Electronics Engineering as per post; AE (Electrical) 3855 also needs Electrical Inspectorate 'C' Certificate (can be obtained before declaration of probation). Tester Chemical: B.Sc. Chemistry. Assistant Hydro Geologist: B.Sc. with Geology as main subject. Assistant Accounts Officer: CA or Cost Accountant (CMA) final pass with a degree. Executive (P&A): MSW / MBA / M.A. Sociology / Master of Personnel Management and Industrial Relations. Deputy Manager (Fisheries): B.F.Sc.; M.Sc. Zoology/Marine Biology/Coastal Aquaculture/Mariculture/Special Zoology/Coastal Engineering/Oceanography only if no B.F.Sc. candidate is available. Qualification must be held on 04.12.2026 and obtained in the order SSLC + HSC/Diploma + UG + PG.",
+ "physical_standards": null,
+ "selection_stages": [
+  {"stage": "Written examination (Paper I OMR + Paper II CBT)", "details": "Single-stage written exam; Paper I Part A Tamil Eligibility Test qualifying (60/150); merit on Part B + Part C + Paper II = 450 marks"},
+  {"stage": "Onscreen certificate verification", "details": "Ratio 1:3 (General) / 1:2 (reserved categories)"},
+  {"stage": "Physical certificate verification and counselling", "details": "Posts with counselling: 1:3 (General) / 1:1.5 (reserved); posts without counselling: 1:1.2 for all categories"},
+  {"stage": "Final selection", "details": "Total marks in Part B, Part C and Paper II subject to rule of reservation; no interview"}
+ ],
+ "exam_pattern": [
+  {"part": "Paper I Part A - Tamil Eligibility Test (SSLC standard, qualifying)", "questions": 100, "marks": 150},
+  {"part": "Paper I Part B - General Studies (Degree standard)", "questions": 75, "marks": null},
+  {"part": "Paper I Part C - Aptitude and Mental Ability (SSLC standard)", "questions": 25, "marks": null},
+  {"part": "Paper I Part B + Part C combined", "questions": 100, "marks": 150},
+  {"part": "Paper II - Subject Paper (Degree/PG standard, CBT)", "questions": 200, "marks": 300}
+ ],
+ "exam_duration": "Paper I: 3 hours (OMR); Paper II: 3 hours (Computer Based Test)",
+ "negative_marking": "No negative marking for wrong answers is stated. In the OMR paper, option [E] must be darkened if the answer is not known; 0.5 mark is deducted for each question left blank, 0.5 mark for missing left thumb impression, and 2 marks for wrong register number on a non-personalised OMR sheet.",
+ "qualifying_marks": "Part A: 60 out of 150 (40%) for all. Total (Part B+C+Paper II, 450): 135 for SC/SC(A)/ST/MBC/DC/BC(OBCM)/BCM; 180 for Others.",
+ "fee": [
+  {"category": "One Time Registration (if not registered; valid 5 years)", "amount": "Rs.150"},
+  {"category": "Examination fee", "amount": "Rs.100 (plus Rs.100 for each additional subject paper)"},
+  {"category": "SC, SC(A), ST, PwBD, Destitute Widow", "amount": "Full exemption"},
+  {"category": "MBC/DC, BC(OBCM), BCM", "amount": "Three free chances"},
+  {"category": "Ex-servicemen", "amount": "Two free chances"}
+ ],
+ "key_dates": [
+  {"event": "Notification", "date": "2026-12-04"},
+  {"event": "Online application starts", "date": "2026-12-08"},
+  {"event": "Last date for online application (11:59 PM)", "date": "2027-01-06"},
+  {"event": "Application correction window", "date": "2027-01-10 to 2027-01-12"},
+  {"event": "Written examination", "date": "Will be announced later on www.tnpsc.gov.in"}
+ ],
+ "documents": ["SSLC/HSC mark sheet for date of birth (else Birth Certificate / Transfer Certificate / Degree mark sheet)", "Degree / PG / provisional certificate or consolidated mark sheet; Annexure V certificate from Head of Institution if result published but certificate not issued", "Proof of Tamil knowledge (SSLC/HSC/Degree mark sheet with Tamil, or Second Class Language Test pass)", "Community certificate", "Certificate of Disability in Annexure II format (PwBD)", "Destitute Widow certificate from RDO/Sub-Collector (not a plain widow certificate)", "Ex-servicemen discharge/bonafide certificate", "G.O. on equivalence of qualification if claiming equivalence", "Experience certificate in Annexure VI format for Assistant Hydro Geologist", "Aadhaar linked to OTR"],
+ "photo_signature": "Colour passport-size studio photo, white background, taken on or after the date of notification (04.12.2026), with name and date of photography printed at the bottom; 4.5 cm x 3.5 cm (170 x 130 px), 200 DPI, 20-50 KB, Photograph.jpg. Signature in blue/black ink inside a 6.0 x 2.0 cm box (230 x 75 px), 200 DPI, 10-20 KB, Signature.jpg. Selfies/mobile photos not allowed.",
+ "gotchas": [
+  "Part B, Part C and Paper II are evaluated only if you score at least 60/150 in the Part A Tamil Eligibility Test (para 6.2); PwBD candidates can claim exemption from Part A only in the online application.",
+  "You must appear in both Paper I and Paper II; missing either one means no selection even with qualifying marks (para 5.7.5).",
+  "For TNPDCL AE (3266/3267/3268), AAO (3740) and Tester Chemical (3849), Tamil knowledge must be held at the time of notification - the option to pass the Second Class Language Test within two years does not apply (para 4.4.3).",
+  "'Others' candidates with 5 or more years of Central/State/UT government service cannot apply even within the age limit (para 4.5.1).",
+  "The photograph must be taken on or after 04.12.2026 with name and date printed at the bottom; the fee-concession Yes/No choice cannot be edited after submission and a false free-chance claim brings a one-year debarment (Annexure I 3.3, 3.9.4-3.9.5).",
+  "In the OMR paper, leaving a question blank costs 0.5 mark - darken option [E] if you do not know the answer (Annexure IV 1.6.2.6, 1.11.3.2)."
+ ],
+ "page_errors": [
+  "Meta ej_salary_min/ej_salary_max (39800-126500) and ej_location 'Chennai' cover only TNPDCL AE posts / the Commission's office; the notice pay ranges from Level 5 (Rs.21100-67100, Tester Chemical) to Level 2 (Rs.56300-178000, AAO) and posts are in several state bodies across Tamil Nadu (notice page 3). Minor, structured-data only.",
+  "Page says the photo must be 'taken after 04.12.2026'; the notice says taken on or after the date of notification (Annexure I para 3.3, page 15). Minor wording."
+ ],
+ "evidence": [
+  {"fact": "Notification 14/2026, Advt 750, dated 04.12.2026; dates 08.12.2026 - 06.01.2027; correction 10-12.01.2027", "where": "notice page 1"},
+  {"fact": "16 posts, 1166 vacancies, pay levels", "where": "notice page 3"},
+  {"fact": "Age limits and concessions", "where": "notice pages 4-5"},
+  {"fact": "Qualifications", "where": "notice pages 5-7"},
+  {"fact": "Tamil knowledge rule and exceptions", "where": "notice page 8"},
+  {"fact": "5-year service bar; PwBD-ineligible posts", "where": "notice page 9"},
+  {"fact": "CV ratios, ranking and tie-break", "where": "notice page 10"},
+  {"fact": "Scheme of examination, qualifying marks", "where": "notice pages 11-12"},
+  {"fact": "Helpline 18004190958, office address", "where": "notice page 12"},
+  {"fact": "OTR Rs.150, photo/signature specs, 38 exam centres", "where": "notice pages 14-16"},
+  {"fact": "Fee Rs.100 + Rs.100 per extra subject; free-chance rules", "where": "notice page 17"},
+  {"fact": "ESM two free chances; SC/ST/PwBD/DW full exemption; BC/MBC three free chances", "where": "notice Annexure II pages 23, 24, 36, 39-40"},
+  {"fact": "Blank answer 0.5 mark deduction; option E", "where": "notice pages 63, 69"}
+ ],
+ "not_found": ["Category-wise (communal) vacancy distribution - notice says post-wise distribution will be announced later", "Exam date", "Physical standards (only Standard-III vision and fitness certificate at joining)", "In-hand salary"]
+}

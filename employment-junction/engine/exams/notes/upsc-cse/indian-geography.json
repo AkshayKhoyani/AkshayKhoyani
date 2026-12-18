@@ -1,0 +1,177 @@
+{
+ "id": "indian-geography",
+ "order": 50,
+ "title": "Indian & Physical Geography Notes for UPSC",
+ "intro": "Geography is asked in Prelims GS Paper 1 and in Mains GS Paper 1 every year, and it also helps you answer questions on environment, agriculture and disasters. These notes cover the NCERT-level physical geography and the geography of India that forms the core of most questions. Read each section with an atlas open, because a large share of UPSC geography questions test locations, rivers, passes and their relative positions.",
+ "sections": [
+  {
+   "h": "Interior of the Earth and Plate Tectonics",
+   "points": [
+    "The Earth is made of three main layers: the crust on the outside, the mantle in the middle and the core at the centre.",
+    "The Mohorovicic (Moho) discontinuity separates the crust from the mantle, and the Gutenberg discontinuity separates the mantle from the core.",
+    "Continental crust is thicker and made mostly of lighter rocks rich in silica and aluminium (SIAL), while oceanic crust is thinner and denser, rich in silica and magnesium (SIMA).",
+    "The asthenosphere is a weak, partly molten zone in the upper mantle and is the main source of magma that reaches the surface during volcanic eruptions.",
+    "The outer core is liquid and the inner core is solid, and both are made mainly of nickel and iron, which is why the core is called NIFE.",
+    "Knowledge of the interior comes mainly from seismic waves: P-waves pass through solids and liquids, but S-waves cannot pass through liquids, which proves that the outer core is liquid.",
+    "Alfred Wegener proposed the continental drift theory in 1912, saying that all continents were once joined in a supercontinent called Pangaea surrounded by an ocean called Panthalassa.",
+    "The theory of sea-floor spreading, supported by Harry Hess, showed that new oceanic crust forms at mid-oceanic ridges and older crust moves away from them.",
+    "Plate boundaries are of three types: divergent (plates move apart, as at the Mid-Atlantic Ridge), convergent (plates collide) and transform (plates slide past each other, as along the San Andreas Fault).",
+    "The Himalaya was formed by the collision of the Indian plate with the Eurasian plate, and this collision still causes earthquakes in the Himalayan region."
+   ]
+  },
+  {
+   "h": "Rocks and Landforms",
+   "points": [
+    "Endogenic forces come from inside the Earth and build relief through folding, faulting and volcanism, while exogenic forces such as running water, wind, glaciers and waves wear the land down.",
+    "Rocks are grouped as igneous (formed from cooled magma, such as granite and basalt), sedimentary (formed from deposited layers, such as sandstone and limestone) and metamorphic (changed by heat and pressure).",
+    "Common metamorphic changes are limestone to marble, shale to slate and sandstone to quartzite.",
+    "A river in its upper course cuts V-shaped valleys and gorges, and in its lower course forms meanders, ox-bow lakes, floodplains and deltas.",
+    "Glaciers carve U-shaped valleys and cirques and leave behind deposits of rock debris called moraines.",
+    "In deserts, wind forms crescent-shaped sand dunes called barchans and erodes rocks into mushroom-shaped forms.",
+    "Sea waves form cliffs, sea caves, arches and stacks along rocky coasts, and beaches and spits along gentle coasts.",
+    "In limestone (karst) areas, groundwater forms caves in which stalactites hang down from the roof and stalagmites rise up from the floor.",
+    "A rift valley forms when a block of land sinks between two parallel faults, and the Narmada and Tapi rivers flow through such rift valleys."
+   ]
+  },
+  {
+   "h": "Atmosphere and Climate Basics",
+   "points": [
+    "Nitrogen (about 78 percent) and oxygen (about 21 percent) together make up about 99 percent of dry air, with argon, carbon dioxide and other gases forming the rest.",
+    "The troposphere is the lowest layer of the atmosphere, where almost all weather occurs, and it is thicker at the equator than at the poles.",
+    "Temperature in the troposphere normally falls with height at about 6.5 degrees Celsius per kilometre, which is called the normal lapse rate.",
+    "The stratosphere lies above the troposphere and contains the ozone layer, which absorbs harmful ultraviolet radiation from the Sun.",
+    "Meteors burn up in the mesosphere, and the ionosphere within the thermosphere reflects radio waves back to the Earth.",
+    "The Coriolis force, caused by the Earth's rotation, deflects winds to the right in the Northern Hemisphere and to the left in the Southern Hemisphere.",
+    "The main planetary winds are the trade winds, the westerlies and the polar easterlies, which blow between the permanent pressure belts.",
+    "Tropical cyclones form over warm ocean waters and are called hurricanes in the Atlantic, typhoons in the western Pacific and cyclones in the Indian Ocean.",
+    "In the Northern Hemisphere, winds in a cyclone move anticlockwise around a low-pressure centre, while in the Southern Hemisphere they move clockwise.",
+    "Albedo is the share of incoming solar radiation reflected back by a surface, and it is high for snow and ice and low for forests and oceans."
+   ]
+  },
+  {
+   "h": "Physiography of India",
+   "points": [
+    "India's mainland lies entirely in the Northern Hemisphere, and the Tropic of Cancer divides the country into almost two equal halves.",
+    "The Tropic of Cancer passes through eight states: Gujarat, Rajasthan, Madhya Pradesh, Chhattisgarh, Jharkhand, West Bengal, Tripura and Mizoram.",
+    "The Himalaya has three parallel ranges: the Greater Himalaya or Himadri in the north, the Lesser Himalaya or Himachal in the middle and the Shiwaliks in the south.",
+    "The flat longitudinal valleys between the Lesser Himalaya and the Shiwaliks are called duns, such as Dehra Dun.",
+    "The Purvachal or eastern hills include the Patkai, Naga, Mizo (Lushai) hills and run along India's border with Myanmar.",
+    "The Northern Plains are divided into bhabar (pebble zone at the foothills), terai (marshy zone south of bhabar), bhangar (older alluvium) and khadar (newer alluvium renewed by floods).",
+    "The Peninsular Plateau is the oldest landmass of India and consists of the Central Highlands in the north and the Deccan Plateau in the south.",
+    "The Aravalli range is one of the oldest fold mountain ranges in the world, and the Thar Desert lies to its west.",
+    "The Western Ghats are continuous and higher, while the Eastern Ghats are broken by rivers flowing into the Bay of Bengal, and Anaimudi in Kerala is the highest peak of peninsular India.",
+    "The Andaman and Nicobar Islands in the Bay of Bengal are extensions of submarine mountains, while the Lakshadweep Islands in the Arabian Sea are of coral origin."
+   ]
+  },
+  {
+   "h": "Coasts and Islands",
+   "points": [
+    "The western coastal plain is narrow and is divided, from north to south, into the Konkan, Kannad and Malabar coasts.",
+    "The eastern coastal plain is wider and is divided into the Northern Circars in the north and the Coromandel Coast in the south.",
+    "The Malabar coast has backwaters and lagoons called kayals, which are important for tourism and inland water transport in Kerala.",
+    "Rivers flowing into the Bay of Bengal form large deltas on the east coast, while the west coast has fewer deltas.",
+    "Barren Island in the Andaman Sea is the only active volcano in India.",
+    "The Ten Degree Channel separates the Andaman group of islands from the Nicobar group.",
+    "The Nine Degree Channel separates Minicoy from the main Lakshadweep group, and the Eight Degree Channel separates Minicoy from the Maldives.",
+    "Indira Point on Great Nicobar Island is the southernmost point of Indian territory, while Kanyakumari is the southern tip of the mainland."
+   ]
+  },
+  {
+   "h": "Drainage Systems: Himalayan and Peninsular Rivers",
+   "points": [
+    "Himalayan rivers are perennial because they are fed by both melting snow and rainfall, while most peninsular rivers are seasonal and depend on rainfall.",
+    "Himalayan rivers are young, cut deep gorges, meander a lot in the plains and often change course, while peninsular rivers are older with broad, shallow valleys.",
+    "The Indus rises in Tibet near Lake Mansarovar, and its main tributaries are the Jhelum, Chenab, Ravi, Beas and Satluj; its waters are shared with Pakistan under the Indus Waters Treaty of 1960.",
+    "The Ganga is formed when the Bhagirathi (from the Gangotri glacier) and the Alaknanda meet at Devprayag, and the Yamuna joins it at Prayagraj.",
+    "The Brahmaputra is called the Tsangpo in Tibet and the Dihang when it enters Arunachal Pradesh, and Majuli in Assam is a large river island on it.",
+    "The Ganga and Brahmaputra together form the Sundarbans delta, the largest delta in the world.",
+    "The Western Ghats form the main water divide of peninsular India, so most large peninsular rivers such as the Mahanadi, Godavari, Krishna and Kaveri flow east into the Bay of Bengal.",
+    "The Godavari is the largest peninsular river and is often called the Dakshin Ganga; it rises near Nasik in Maharashtra.",
+    "The Narmada rises at Amarkantak and, like the Tapi, flows west through a rift valley into the Arabian Sea, forming estuaries rather than deltas.",
+    "The Kaveri rises in the Brahmagiri hills of Kodagu in Karnataka, and its basin is shared mainly by Karnataka and Tamil Nadu."
+   ]
+  },
+  {
+   "h": "Indian Monsoon",
+   "points": [
+    "The monsoon is a seasonal reversal of winds, caused mainly by the different rates of heating of land and sea and the northward shift of the Inter-Tropical Convergence Zone (ITCZ) in summer.",
+    "The south-west monsoon normally arrives on the Kerala coast around the first week of June and covers most of India by early July.",
+    "The south-west monsoon has two branches, the Arabian Sea branch and the Bay of Bengal branch, which later merge over the northern plains.",
+    "Mawsynram and Cherrapunji in the Khasi hills of Meghalaya receive some of the highest rainfall in the world because moist winds are trapped by the funnel-shaped hills.",
+    "Areas on the leeward (eastern) side of the Western Ghats, such as parts of interior Maharashtra and Karnataka, lie in a rain-shadow zone and receive less rain.",
+    "During the retreating monsoon in October and November, the Coromandel coast of Tamil Nadu receives much of its annual rainfall.",
+    "Western disturbances from the Mediterranean region bring winter rain to north-western India, which is very useful for the rabi crops.",
+    "Pre-monsoon showers are called mango showers in Kerala and Karnataka, and violent evening storms in West Bengal and Assam are called Kalbaisakhi or Nor'westers.",
+    "The loo is a hot, dry and dusty wind that blows over the northern plains during summer afternoons.",
+    "El Nino, the warming of the eastern Pacific Ocean, is usually associated with a weaker Indian monsoon, while a positive Indian Ocean Dipole generally supports better rainfall."
+   ]
+  },
+  {
+   "h": "Soils and Natural Vegetation",
+   "points": [
+    "Alluvial soil is the most widespread soil in India, covering the northern plains and the river deltas, and it is very fertile.",
+    "Black soil, also called regur, is formed from the Deccan lava rocks, holds moisture well, develops deep cracks in summer and is ideal for cotton.",
+    "Red soil gets its colour from iron oxides and looks yellow when it is hydrated, and it is found mainly in the eastern and southern parts of the Deccan.",
+    "Laterite soil forms under high temperature and heavy rainfall due to intense leaching, is poor in fertility and is used for making bricks and growing crops like cashew with proper care.",
+    "Arid soils of Rajasthan are sandy and saline, and the lower layers often contain kankar (calcium) deposits that restrict water infiltration.",
+    "Soil erosion by water creates gullies and ravines, as seen in the Chambal valley, and is controlled by contour ploughing, terrace farming, strip cropping and shelter belts.",
+    "Tropical evergreen forests grow in areas with more than 200 cm rainfall, such as the Western Ghats, north-east India and the Andaman and Nicobar Islands.",
+    "Tropical deciduous (monsoon) forests are the most widespread forests of India, and teak and sal are their most important trees.",
+    "Thorn forests with acacia, babul and cacti grow in dry areas with less than 70 cm rainfall, mainly in north-western India.",
+    "Mangrove forests grow in tidal coastal areas, and the Sundarbans, named after the sundari tree, are home to the Royal Bengal tiger."
+   ]
+  },
+  {
+   "h": "Agriculture, Cropping Seasons and Minerals",
+   "points": [
+    "Kharif crops are sown with the onset of the monsoon and harvested in September–October; examples are rice, maize, jowar, bajra, cotton, jute, groundnut and soybean.",
+    "Rabi crops are sown in winter from October to December and harvested in April–June; examples are wheat, barley, gram, mustard and peas.",
+    "Zaid crops such as watermelon, muskmelon, cucumber and fodder crops are grown in the short summer season between rabi and kharif.",
+    "Rice needs high temperature, high humidity and more than 100 cm rainfall, while wheat needs a cool growing season and bright sunshine at ripening.",
+    "Tea grows on well-drained hill slopes with heavy rainfall, as in Assam and the Darjeeling hills, and jute, called the golden fibre, grows mainly in the Ganga–Brahmaputra delta.",
+    "Shifting cultivation, in which forest land is cleared, farmed for a few years and then abandoned, is called jhum in north-east India.",
+    "Haematite and magnetite are the main iron ores, and the Odisha–Jharkhand belt and Bailadila in Chhattisgarh are major iron ore areas.",
+    "Most of India's coal is Gondwana coal found in the Damodar, Mahanadi and Godavari valleys, while lignite, a low-grade coal, is mined at Neyveli in Tamil Nadu.",
+    "Digboi in Assam is the oldest oil field of India, and Mumbai High is a major offshore oil field on the western continental shelf.",
+    "Uranium is mined at Jaduguda in Jharkhand, and thorium is obtained from the monazite sands of the Kerala coast."
+   ]
+  },
+  {
+   "h": "Map-Based Facts: Passes, Straits and Lakes",
+   "points": [
+    "Zoji La connects Srinagar with Leh, and Banihal pass in the Pir Panjal range connects Jammu with Srinagar.",
+    "Shipki La in Himachal Pradesh is where the Satluj enters India, and Nathu La in Sikkim is an old trade route to Tibet.",
+    "Bomdi La is a pass in Arunachal Pradesh, and Lipulekh in Uttarakhand lies on the route to Kailash Mansarovar.",
+    "The Palghat (Palakkad) gap between the Nilgiri and Anaimalai hills links Kerala with Tamil Nadu, while Thal ghat and Bhor ghat are passes in the northern Western Ghats.",
+    "The Palk Strait separates India from Sri Lanka, and the Gulf of Mannar lies to the south of Adam's Bridge (Ram Setu).",
+    "The Strait of Malacca lies between the Malay Peninsula and Sumatra, and the Strait of Hormuz links the Persian Gulf with the Gulf of Oman.",
+    "The Bab-el-Mandeb strait joins the Red Sea with the Gulf of Aden, and the Strait of Gibraltar joins the Atlantic Ocean with the Mediterranean Sea.",
+    "Wular Lake in Jammu and Kashmir is one of the largest freshwater lakes of India, and Sambhar Lake in Rajasthan is a large inland salt lake.",
+    "Chilika Lake in Odisha is the largest brackish-water lagoon of India, and Pulicat Lake lies on the border of Andhra Pradesh and Tamil Nadu.",
+    "Loktak Lake in Manipur is known for its floating vegetation mats called phumdis, on which the Keibul Lamjao National Park is located."
+   ]
+  }
+ ],
+ "quick_revision": [
+  "Moho discontinuity separates crust and mantle; Gutenberg separates mantle and core.",
+  "S-waves cannot pass through liquids, which shows the outer core is liquid.",
+  "Wegener proposed continental drift in 1912 with the supercontinent Pangaea.",
+  "The Himalaya formed by the collision of the Indian and Eurasian plates.",
+  "Stalactites hang from the roof; stalagmites rise from the floor.",
+  "The ozone layer lies in the stratosphere.",
+  "Coriolis force deflects winds to the right in the Northern Hemisphere.",
+  "Tropic of Cancer passes through eight Indian states.",
+  "Himalaya ranges from north to south: Himadri, Himachal, Shiwalik.",
+  "Anaimudi is the highest peak of peninsular India.",
+  "Barren Island is India's only active volcano.",
+  "Ten Degree Channel separates Andaman from Nicobar.",
+  "Narmada and Tapi flow west through rift valleys and form estuaries.",
+  "Godavari is the largest peninsular river, called Dakshin Ganga.",
+  "Black (regur) soil is best for cotton.",
+  "Western disturbances bring winter rain useful for rabi crops.",
+  "Tamil Nadu coast gets much of its rain from the retreating (north-east) monsoon.",
+  "Jhum is shifting cultivation in north-east India.",
+  "Chilika is India's largest brackish-water lagoon.",
+  "Keibul Lamjao National Park floats on the phumdis of Loktak Lake."
+ ]
+}

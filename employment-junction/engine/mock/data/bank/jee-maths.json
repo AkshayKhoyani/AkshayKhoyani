@@ -1,0 +1,2420 @@
+[
+ {
+  "q": "If n(A) = 40, n(B) = 26 and n(A ∩ B) = 10, then n(A ∪ B) equals:",
+  "o": [
+   "66",
+   "56",
+   "46",
+   "50"
+  ],
+  "a": 1,
+  "e": "n(A ∪ B) = n(A) + n(B) − n(A ∩ B) = 40 + 26 − 10 = 56.",
+  "topic": "Maths – Sets, Relations & Functions",
+  "level": "easy"
+ },
+ {
+  "q": "How many subsets does a set with 5 elements have?",
+  "o": [
+   "25",
+   "31",
+   "10",
+   "32"
+  ],
+  "a": 3,
+  "e": "A set with n elements has 2ⁿ subsets; 2⁵ = 32 (including ∅ and the set itself).",
+  "topic": "Maths – Sets, Relations & Functions",
+  "level": "easy"
+ },
+ {
+  "q": "If A has 3 elements and B has 2 elements, the number of relations from A to B is:",
+  "o": [
+   "8",
+   "6",
+   "32",
+   "64"
+  ],
+  "a": 3,
+  "e": "A × B has 3 × 2 = 6 elements and every subset of A × B is a relation, so there are 2⁶ = 64 relations.",
+  "topic": "Maths – Sets, Relations & Functions",
+  "level": "easy"
+ },
+ {
+  "q": "The number of reflexive relations on a set with 3 elements is:",
+  "o": [
+   "27",
+   "64",
+   "8",
+   "512"
+  ],
+  "a": 1,
+  "e": "All 3 diagonal pairs must be present; the other 9 − 3 = 6 pairs are free, giving 2⁶ = 64 reflexive relations.",
+  "topic": "Maths – Sets, Relations & Functions",
+  "level": "medium"
+ },
+ {
+  "q": "The number of symmetric relations on a set with 4 elements is:",
+  "o": [
+   "1024",
+   "4096",
+   "256",
+   "65536"
+  ],
+  "a": 0,
+  "e": "Choose freely the 4 diagonal pairs and the 6 unordered pairs {a, b} (a ≠ b): 2^(4+6) = 2¹⁰ = 1024.",
+  "topic": "Maths – Sets, Relations & Functions",
+  "level": "medium"
+ },
+ {
+  "q": "How many equivalence relations can be defined on the set {1, 2, 3}?",
+  "o": [
+   "6",
+   "3",
+   "5",
+   "8"
+  ],
+  "a": 2,
+  "e": "Equivalence relations correspond to partitions of {1, 2, 3}: {123}, {1}{23}, {2}{13}, {3}{12}, {1}{2}{3} – that is 5.",
+  "topic": "Maths – Sets, Relations & Functions",
+  "level": "medium"
+ },
+ {
+  "q": "If f(x) = 2x + 3 and g(x) = x², then (f∘g)(2) equals:",
+  "o": [
+   "7",
+   "19",
+   "11",
+   "49"
+  ],
+  "a": 2,
+  "e": "(f∘g)(2) = f(g(2)) = f(4) = 2(4) + 3 = 11. (Note (g∘f)(2) = g(7) = 49.)",
+  "topic": "Maths – Sets, Relations & Functions",
+  "level": "easy"
+ },
+ {
+  "q": "The range of f(x) = x² + 2x + 5, x ∈ ℝ, is:",
+  "o": [
+   "[5, ∞)",
+   "(4, ∞)",
+   "[4, ∞)",
+   "[2, ∞)"
+  ],
+  "a": 2,
+  "e": "f(x) = (x + 1)² + 4, which takes the minimum value 4 at x = −1 and is unbounded above, so the range is [4, ∞).",
+  "topic": "Maths – Sets, Relations & Functions",
+  "level": "medium"
+ },
+ {
+  "q": "If f(x) = (2x + 1)/(x − 3), x ≠ 3, then f⁻¹(x) is:",
+  "o": [
+   "(x − 3)/(2x + 1)",
+   "(3x − 1)/(x + 2)",
+   "(2x − 1)/(x + 3)",
+   "(3x + 1)/(x − 2)"
+  ],
+  "a": 3,
+  "e": "Put y = (2x + 1)/(x − 3): xy − 3y = 2x + 1 ⇒ x(y − 2) = 3y + 1 ⇒ x = (3y + 1)/(y − 2). So f⁻¹(x) = (3x + 1)/(x − 2).",
+  "topic": "Maths – Sets, Relations & Functions",
+  "level": "medium"
+ },
+ {
+  "q": "The number of one-one functions from a set with 3 elements to a set with 5 elements is:",
+  "o": [
+   "243",
+   "10",
+   "60",
+   "125"
+  ],
+  "a": 2,
+  "e": "One-one functions = ⁵P₃ = 5 × 4 × 3 = 60.",
+  "topic": "Maths – Sets, Relations & Functions",
+  "level": "medium"
+ },
+ {
+  "q": "The number of onto functions from a set with 4 elements onto a set with 3 elements is:",
+  "o": [
+   "81",
+   "36",
+   "64",
+   "24"
+  ],
+  "a": 1,
+  "e": "By inclusion–exclusion: 3⁴ − ³C₁·2⁴ + ³C₂·1⁴ = 81 − 48 + 3 = 36.",
+  "topic": "Maths – Sets, Relations & Functions",
+  "level": "hard"
+ },
+ {
+  "q": "If f(x) = (x − 1)/(x + 1), x ≠ −1, then f(f(x)) (where defined) equals:",
+  "o": [
+   "1/x",
+   "x",
+   "(x − 1)/(x + 1)",
+   "−1/x"
+  ],
+  "a": 3,
+  "e": "f(f(x)) = [(x − 1)/(x + 1) − 1]/[(x − 1)/(x + 1) + 1] = (−2)/(2x) = −1/x.",
+  "topic": "Maths – Sets, Relations & Functions",
+  "level": "medium"
+ },
+ {
+  "q": "If f(x) + 2f(1/x) = 3x for all x ≠ 0, then f(2) equals:",
+  "o": [
+   "−2",
+   "1",
+   "2",
+   "−1"
+  ],
+  "a": 3,
+  "e": "x = 2: f(2) + 2f(1/2) = 6; x = 1/2: f(1/2) + 2f(2) = 3/2. Eliminating f(1/2): f(2) + 3 − 4f(2) = 6 ⇒ f(2) = −1.",
+  "topic": "Maths – Sets, Relations & Functions",
+  "level": "hard"
+ },
+ {
+  "q": "In a universal set U with n(U) = 100, n(A) = 50, n(B) = 40 and n(A ∩ B) = 15. Then n(A′ ∩ B′) is:",
+  "o": [
+   "75",
+   "35",
+   "25",
+   "15"
+  ],
+  "a": 2,
+  "e": "A′ ∩ B′ = (A ∪ B)′; n(A ∪ B) = 50 + 40 − 15 = 75, so n(A′ ∩ B′) = 100 − 75 = 25.",
+  "topic": "Maths – Sets, Relations & Functions",
+  "level": "medium"
+ },
+ {
+  "q": "The number of bijections f : {1, 2, 3, 4} → {1, 2, 3, 4} such that f(i) ≠ i for every i is:",
+  "o": [
+   "9",
+   "8",
+   "11",
+   "24"
+  ],
+  "a": 0,
+  "e": "These are derangements of 4 objects: D₄ = 4!(1 − 1 + 1/2 − 1/6 + 1/24) = 24 − 24 + 12 − 4 + 1 = 9.",
+  "topic": "Maths – Sets, Relations & Functions",
+  "level": "hard"
+ },
+ {
+  "q": "The value of (1 + i)/(1 − i) is:",
+  "o": [
+   "1",
+   "−i",
+   "−1",
+   "i"
+  ],
+  "a": 3,
+  "e": "Multiply by (1 + i)/(1 + i): (1 + i)²/(1 − i²) = 2i/2 = i.",
+  "topic": "Maths – Complex Numbers & Quadratic Equations",
+  "level": "easy"
+ },
+ {
+  "q": "The modulus of 3 + 4i is:",
+  "o": [
+   "1",
+   "7",
+   "5",
+   "25"
+  ],
+  "a": 2,
+  "e": "|3 + 4i| = √(3² + 4²) = √25 = 5.",
+  "topic": "Maths – Complex Numbers & Quadratic Equations",
+  "level": "easy"
+ },
+ {
+  "q": "The value of i²⁰²⁶ is:",
+  "o": [
+   "1",
+   "−i",
+   "i",
+   "−1"
+  ],
+  "a": 3,
+  "e": "2026 = 4 × 506 + 2, so i²⁰²⁶ = i² = −1.",
+  "topic": "Maths – Complex Numbers & Quadratic Equations",
+  "level": "easy"
+ },
+ {
+  "q": "The principal argument of z = −1 + i√3 is:",
+  "o": [
+   "π/3",
+   "5π/6",
+   "2π/3",
+   "−π/3"
+  ],
+  "a": 2,
+  "e": "z lies in the second quadrant with tan α = √3/1, α = π/3, so arg z = π − π/3 = 2π/3.",
+  "topic": "Maths – Complex Numbers & Quadratic Equations",
+  "level": "medium"
+ },
+ {
+  "q": "The value of (1 + i)⁸ is:",
+  "o": [
+   "16",
+   "16i",
+   "−16",
+   "8"
+  ],
+  "a": 0,
+  "e": "(1 + i)² = 2i, so (1 + i)⁸ = (2i)⁴ = 16i⁴ = 16.",
+  "topic": "Maths – Complex Numbers & Quadratic Equations",
+  "level": "medium"
+ },
+ {
+  "q": "If α and β are the roots of x² − 5x + 6 = 0, then α² + β² equals:",
+  "o": [
+   "25",
+   "13",
+   "1",
+   "19"
+  ],
+  "a": 1,
+  "e": "α + β = 5, αβ = 6, so α² + β² = (α + β)² − 2αβ = 25 − 12 = 13.",
+  "topic": "Maths – Complex Numbers & Quadratic Equations",
+  "level": "easy"
+ },
+ {
+  "q": "If α and β are the roots of 2x² + 3x − 5 = 0, then 1/α + 1/β equals:",
+  "o": [
+   "3/5",
+   "5/3",
+   "−5/3",
+   "−3/5"
+  ],
+  "a": 0,
+  "e": "α + β = −3/2 and αβ = −5/2, so 1/α + 1/β = (α + β)/(αβ) = (−3/2)/(−5/2) = 3/5.",
+  "topic": "Maths – Complex Numbers & Quadratic Equations",
+  "level": "medium"
+ },
+ {
+  "q": "For k > 0, the quadratic x² + kx + 9 = 0 has equal roots when k equals:",
+  "o": [
+   "9",
+   "3",
+   "18",
+   "6"
+  ],
+  "a": 3,
+  "e": "Equal roots need discriminant k² − 4·9 = 0 ⇒ k² = 36 ⇒ k = 6 (k > 0).",
+  "topic": "Maths – Complex Numbers & Quadratic Equations",
+  "level": "easy"
+ },
+ {
+  "q": "If α and β are the roots of x² − 3x + 1 = 0, then α³ + β³ equals:",
+  "o": [
+   "27",
+   "18",
+   "24",
+   "9"
+  ],
+  "a": 1,
+  "e": "α³ + β³ = (α + β)³ − 3αβ(α + β) = 27 − 3(1)(3) = 18.",
+  "topic": "Maths – Complex Numbers & Quadratic Equations",
+  "level": "medium"
+ },
+ {
+  "q": "If ω is a non-real cube root of unity, then (1 + ω − ω²)(1 − ω + ω²) equals:",
+  "o": [
+   "1",
+   "−4",
+   "0",
+   "4"
+  ],
+  "a": 3,
+  "e": "Using 1 + ω + ω² = 0: 1 + ω − ω² = −2ω² and 1 − ω + ω² = −2ω, so the product is 4ω³ = 4.",
+  "topic": "Maths – Complex Numbers & Quadratic Equations",
+  "level": "medium"
+ },
+ {
+  "q": "The product of all real roots of |x|² − 3|x| + 2 = 0 is:",
+  "o": [
+   "4",
+   "2",
+   "−4",
+   "0"
+  ],
+  "a": 0,
+  "e": "Put |x| = t: t² − 3t + 2 = 0 ⇒ t = 1, 2 ⇒ x = ±1, ±2. Product = (1)(−1)(2)(−2) = 4.",
+  "topic": "Maths – Complex Numbers & Quadratic Equations",
+  "level": "medium"
+ },
+ {
+  "q": "Both roots of x² − 2ax + a² − 1 = 0 lie in the interval (−2, 4). The set of all real values of a is:",
+  "o": [
+   "(−1, 4)",
+   "(−1, 3)",
+   "(−3, 5)",
+   "(−2, 4)"
+  ],
+  "a": 1,
+  "e": "The roots are a − 1 and a + 1. Need a − 1 > −2 and a + 1 < 4, i.e. −1 < a < 3.",
+  "topic": "Maths – Complex Numbers & Quadratic Equations",
+  "level": "hard"
+ },
+ {
+  "q": "If |z − 3 − 4i| = 2, the minimum value of |z| is:",
+  "o": [
+   "3",
+   "2",
+   "5",
+   "7"
+  ],
+  "a": 0,
+  "e": "z lies on a circle with centre 3 + 4i (distance 5 from origin) and radius 2, so min |z| = 5 − 2 = 3.",
+  "topic": "Maths – Complex Numbers & Quadratic Equations",
+  "level": "hard"
+ },
+ {
+  "q": "The locus of z = x + iy satisfying |z − 1| = |z + 1| is:",
+  "o": [
+   "the imaginary axis (x = 0)",
+   "the line x = 1",
+   "the circle |z| = 1",
+   "the real axis (y = 0)"
+  ],
+  "a": 0,
+  "e": "|z − 1|² − |z + 1|² = (x − 1)² − (x + 1)² = −4x = 0 ⇒ x = 0, the imaginary axis (perpendicular bisector of 1 and −1).",
+  "topic": "Maths – Complex Numbers & Quadratic Equations",
+  "level": "medium"
+ },
+ {
+  "q": "The square roots of −5 + 12i are:",
+  "o": [
+   "±(2 − 3i)",
+   "±(2 + 3i)",
+   "±(3 − 2i)",
+   "±(3 + 2i)"
+  ],
+  "a": 1,
+  "e": "Let (a + ib)² = −5 + 12i: a² − b² = −5, ab = 6 ⇒ a = 2, b = 3 (or both negative). Check: (2 + 3i)² = 4 − 9 + 12i = −5 + 12i.",
+  "topic": "Maths – Complex Numbers & Quadratic Equations",
+  "level": "medium"
+ },
+ {
+  "q": "The 10th term of the AP 3, 7, 11, … is:",
+  "o": [
+   "40",
+   "43",
+   "35",
+   "39"
+  ],
+  "a": 3,
+  "e": "a₁₀ = a + 9d = 3 + 9(4) = 39.",
+  "topic": "Maths – Sequences & Series",
+  "level": "easy"
+ },
+ {
+  "q": "The sum of the first 20 terms of the AP 2, 5, 8, … is:",
+  "o": [
+   "590",
+   "580",
+   "620",
+   "610"
+  ],
+  "a": 3,
+  "e": "S₂₀ = (20/2)[2(2) + 19(3)] = 10 × 61 = 610.",
+  "topic": "Maths – Sequences & Series",
+  "level": "easy"
+ },
+ {
+  "q": "The sum to infinity of 1 + 1/3 + 1/9 + 1/27 + … is:",
+  "o": [
+   "2",
+   "4/3",
+   "3",
+   "3/2"
+  ],
+  "a": 3,
+  "e": "Infinite GP with a = 1, r = 1/3: S∞ = a/(1 − r) = 1/(2/3) = 3/2.",
+  "topic": "Maths – Sequences & Series",
+  "level": "easy"
+ },
+ {
+  "q": "Three numbers in GP have product 216. The middle number is:",
+  "o": [
+   "6",
+   "8",
+   "12",
+   "36"
+  ],
+  "a": 0,
+  "e": "Take the numbers a/r, a, ar; product a³ = 216 ⇒ a = 6.",
+  "topic": "Maths – Sequences & Series",
+  "level": "easy"
+ },
+ {
+  "q": "The value of 1² + 2² + 3² + … + 10² is:",
+  "o": [
+   "505",
+   "3025",
+   "355",
+   "385"
+  ],
+  "a": 3,
+  "e": "Σn² = n(n + 1)(2n + 1)/6 = 10 × 11 × 21/6 = 385.",
+  "topic": "Maths – Sequences & Series",
+  "level": "medium"
+ },
+ {
+  "q": "The value of 1³ + 2³ + … + 8³ is:",
+  "o": [
+   "1600",
+   "1024",
+   "1296",
+   "1225"
+  ],
+  "a": 2,
+  "e": "Σn³ = [n(n + 1)/2]² = (8 × 9/2)² = 36² = 1296.",
+  "topic": "Maths – Sequences & Series",
+  "level": "medium"
+ },
+ {
+  "q": "The arithmetic mean of two positive numbers is 10 and their geometric mean is 8. Their harmonic mean is:",
+  "o": [
+   "32/5",
+   "6",
+   "36/5",
+   "8"
+  ],
+  "a": 0,
+  "e": "For two numbers G² = A·H, so H = 64/10 = 32/5 = 6.4. (The numbers are 4 and 16: 2·64/20 = 6.4.)",
+  "topic": "Maths – Sequences & Series",
+  "level": "medium"
+ },
+ {
+  "q": "The value of 1·2 + 2·3 + 3·4 + … + 20·21 is:",
+  "o": [
+   "2870",
+   "3080",
+   "3300",
+   "1540"
+  ],
+  "a": 1,
+  "e": "Σn(n + 1) = n(n + 1)(n + 2)/3 = 20 × 21 × 22/3 = 3080.",
+  "topic": "Maths – Sequences & Series",
+  "level": "medium"
+ },
+ {
+  "q": "In a GP of positive terms the 3rd term is 12 and the 6th term is 96. The 8th term is:",
+  "o": [
+   "384",
+   "256",
+   "768",
+   "192"
+  ],
+  "a": 0,
+  "e": "ar² = 12, ar⁵ = 96 ⇒ r³ = 8, r = 2, a = 3. a₈ = ar⁷ = 3 × 128 = 384.",
+  "topic": "Maths – Sequences & Series",
+  "level": "medium"
+ },
+ {
+  "q": "How many terms are there in the AP 7, 11, 15, …, 207?",
+  "o": [
+   "52",
+   "49",
+   "50",
+   "51"
+  ],
+  "a": 3,
+  "e": "207 = 7 + (n − 1)4 ⇒ n − 1 = 50 ⇒ n = 51.",
+  "topic": "Maths – Sequences & Series",
+  "level": "easy"
+ },
+ {
+  "q": "The sum of n terms of 0.7 + 0.77 + 0.777 + … is:",
+  "o": [
+   "(7/81)(9n − 1 + 10⁻ⁿ)",
+   "(7/81)(10n − 1 + 10⁻ⁿ)",
+   "(7/81)(9n + 1 − 10⁻ⁿ)",
+   "(7/9)(n − 1 + 10⁻ⁿ)"
+  ],
+  "a": 0,
+  "e": "Each term is (7/9)(1 − 10⁻ᵏ), so Sₙ = (7/9)[n − (1/9)(1 − 10⁻ⁿ)] = (7/81)(9n − 1 + 10⁻ⁿ). Check n = 1: (7/81)(8.1) = 0.7.",
+  "topic": "Maths – Sequences & Series",
+  "level": "hard"
+ },
+ {
+  "q": "The sum 1/(1·2) + 1/(2·3) + 1/(3·4) + … up to 99 terms is:",
+  "o": [
+   "1",
+   "100/101",
+   "99/100",
+   "98/99"
+  ],
+  "a": 2,
+  "e": "1/(k(k + 1)) = 1/k − 1/(k + 1) telescopes to 1 − 1/100 = 99/100.",
+  "topic": "Maths – Sequences & Series",
+  "level": "medium"
+ },
+ {
+  "q": "The sum of all two-digit natural numbers divisible by 3 is:",
+  "o": [
+   "1683",
+   "1665",
+   "1584",
+   "1620"
+  ],
+  "a": 1,
+  "e": "They are 12, 15, …, 99: 30 terms, sum = (30/2)(12 + 99) = 1665.",
+  "topic": "Maths – Sequences & Series",
+  "level": "medium"
+ },
+ {
+  "q": "The sum to infinity of 1 + 2x + 3x² + 4x³ + … when x = 1/3 is:",
+  "o": [
+   "9/4",
+   "4/3",
+   "3/2",
+   "9/2"
+  ],
+  "a": 0,
+  "e": "Arithmetico-geometric series: S = 1/(1 − x)² for |x| < 1, so S = 1/(2/3)² = 9/4.",
+  "topic": "Maths – Sequences & Series",
+  "level": "hard"
+ },
+ {
+  "q": "The sum of the first n terms of an AP is 3n² + 5n. Its 15th term is:",
+  "o": [
+   "98",
+   "92",
+   "86",
+   "750"
+  ],
+  "a": 1,
+  "e": "a₁₅ = S₁₅ − S₁₄ = (675 + 75) − (588 + 70) = 750 − 658 = 92 (general term 6n + 2).",
+  "topic": "Maths – Sequences & Series",
+  "level": "hard"
+ },
+ {
+  "q": "The number of distinct arrangements of the letters of the word LEVEL is:",
+  "o": [
+   "30",
+   "60",
+   "120",
+   "20"
+  ],
+  "a": 0,
+  "e": "5 letters with L twice and E twice: 5!/(2!·2!) = 120/4 = 30.",
+  "topic": "Maths – Permutations, Combinations & Binomial Theorem",
+  "level": "easy"
+ },
+ {
+  "q": "The value of ¹⁰C₃ is:",
+  "o": [
+   "120",
+   "210",
+   "720",
+   "30"
+  ],
+  "a": 0,
+  "e": "¹⁰C₃ = (10 × 9 × 8)/(3 × 2 × 1) = 120.",
+  "topic": "Maths – Permutations, Combinations & Binomial Theorem",
+  "level": "easy"
+ },
+ {
+  "q": "In how many ways can a team of 3 boys and 2 girls be chosen from 6 boys and 4 girls?",
+  "o": [
+   "210",
+   "120",
+   "252",
+   "60"
+  ],
+  "a": 1,
+  "e": "⁶C₃ × ⁴C₂ = 20 × 6 = 120.",
+  "topic": "Maths – Permutations, Combinations & Binomial Theorem",
+  "level": "medium"
+ },
+ {
+  "q": "The number of diagonals of a polygon with 10 sides is:",
+  "o": [
+   "40",
+   "70",
+   "45",
+   "35"
+  ],
+  "a": 3,
+  "e": "Diagonals = ¹⁰C₂ − 10 = 45 − 10 = 35.",
+  "topic": "Maths – Permutations, Combinations & Binomial Theorem",
+  "level": "easy"
+ },
+ {
+  "q": "The coefficient of x³ in the expansion of (1 + x)⁸ is:",
+  "o": [
+   "336",
+   "56",
+   "28",
+   "70"
+  ],
+  "a": 1,
+  "e": "Coefficient = ⁸C₃ = 56.",
+  "topic": "Maths – Permutations, Combinations & Binomial Theorem",
+  "level": "easy"
+ },
+ {
+  "q": "The term independent of x in the expansion of (x + 1/x)¹⁰ is:",
+  "o": [
+   "210",
+   "252",
+   "120",
+   "462"
+  ],
+  "a": 1,
+  "e": "Tᵣ₊₁ = ¹⁰Cᵣ x^(10 − 2r); 10 − 2r = 0 ⇒ r = 5, term = ¹⁰C₅ = 252.",
+  "topic": "Maths – Permutations, Combinations & Binomial Theorem",
+  "level": "medium"
+ },
+ {
+  "q": "The term independent of x in the expansion of (x² − 1/x)⁹ is:",
+  "o": [
+   "126",
+   "84",
+   "−84",
+   "−126"
+  ],
+  "a": 1,
+  "e": "Tᵣ₊₁ = ⁹Cᵣ(−1)ʳ x^(18 − 3r); r = 6 gives ⁹C₆(+1) = 84.",
+  "topic": "Maths – Permutations, Combinations & Binomial Theorem",
+  "level": "medium"
+ },
+ {
+  "q": "The number of arrangements of the letters of the word MATHEMATICS is:",
+  "o": [
+   "39916800",
+   "2494800",
+   "4989600",
+   "9979200"
+  ],
+  "a": 2,
+  "e": "11 letters with M, A, T each repeated twice: 11!/(2!·2!·2!) = 39916800/8 = 4989600.",
+  "topic": "Maths – Permutations, Combinations & Binomial Theorem",
+  "level": "medium"
+ },
+ {
+  "q": "In how many ways can 5 persons be seated around a circular table?",
+  "o": [
+   "60",
+   "24",
+   "120",
+   "12"
+  ],
+  "a": 1,
+  "e": "Circular arrangements of n distinct objects = (n − 1)! = 4! = 24.",
+  "topic": "Maths – Permutations, Combinations & Binomial Theorem",
+  "level": "medium"
+ },
+ {
+  "q": "How many 4-digit numbers have all their digits distinct?",
+  "o": [
+   "4500",
+   "5040",
+   "3024",
+   "4536"
+  ],
+  "a": 3,
+  "e": "First digit: 9 choices (not 0), then 9, 8, 7: 9 × 9 × 8 × 7 = 4536.",
+  "topic": "Maths – Permutations, Combinations & Binomial Theorem",
+  "level": "medium"
+ },
+ {
+  "q": "The sum of all the coefficients in the expansion of (2x − 1)⁷ is:",
+  "o": [
+   "2187",
+   "128",
+   "1",
+   "−1"
+  ],
+  "a": 2,
+  "e": "Put x = 1: (2 − 1)⁷ = 1.",
+  "topic": "Maths – Permutations, Combinations & Binomial Theorem",
+  "level": "medium"
+ },
+ {
+  "q": "The number of non-negative integer solutions of x + y + z = 10 is:",
+  "o": [
+   "78",
+   "66",
+   "55",
+   "45"
+  ],
+  "a": 1,
+  "e": "Stars and bars: ⁽¹⁰⁺²⁾C₂ = ¹²C₂ = 66.",
+  "topic": "Maths – Permutations, Combinations & Binomial Theorem",
+  "level": "medium"
+ },
+ {
+  "q": "In how many arrangements of the letters of ARRANGE are the two R's not together?",
+  "o": [
+   "360",
+   "900",
+   "540",
+   "1260"
+  ],
+  "a": 1,
+  "e": "Total = 7!/(2!·2!) = 1260. With RR as one block: 6!/2! = 360. Required = 1260 − 360 = 900.",
+  "topic": "Maths – Permutations, Combinations & Binomial Theorem",
+  "level": "hard"
+ },
+ {
+  "q": "The coefficient of x⁴ in the expansion of (1 + x)⁵(1 − x)⁴ is:",
+  "o": [
+   "6",
+   "10",
+   "4",
+   "−6"
+  ],
+  "a": 0,
+  "e": "(1 + x)⁵(1 − x)⁴ = (1 + x)(1 − x²)⁴. x⁴ comes only from 1 × ⁴C₂(x²)² = 6x⁴, so the coefficient is 6.",
+  "topic": "Maths – Permutations, Combinations & Binomial Theorem",
+  "level": "hard"
+ },
+ {
+  "q": "If ⁿC₄ = ⁿC₆, then ⁿC₂ equals:",
+  "o": [
+   "90",
+   "45",
+   "10",
+   "15"
+  ],
+  "a": 1,
+  "e": "ⁿCᵣ = ⁿCₛ with r ≠ s ⇒ r + s = n, so n = 10 and ¹⁰C₂ = 45.",
+  "topic": "Maths – Permutations, Combinations & Binomial Theorem",
+  "level": "medium"
+ },
+ {
+  "q": "If A = [2 3; 1 4] (rows separated by ';'), then det A equals:",
+  "o": [
+   "−5",
+   "5",
+   "11",
+   "8"
+  ],
+  "a": 1,
+  "e": "det A = 2·4 − 3·1 = 8 − 3 = 5.",
+  "topic": "Maths – Matrices & Determinants",
+  "level": "easy"
+ },
+ {
+  "q": "The value of the determinant |1 2 3; 0 1 4; 5 6 0| (rows separated by ';') is:",
+  "o": [
+   "0",
+   "−1",
+   "5",
+   "1"
+  ],
+  "a": 3,
+  "e": "Expanding along R₁: 1(0 − 24) − 2(0 − 20) + 3(0 − 5) = −24 + 40 − 15 = 1.",
+  "topic": "Maths – Matrices & Determinants",
+  "level": "medium"
+ },
+ {
+  "q": "If A is a square matrix of order 3 with |A| = 4, then |2A| equals:",
+  "o": [
+   "16",
+   "64",
+   "8",
+   "32"
+  ],
+  "a": 3,
+  "e": "|kA| = kⁿ|A| for order n, so |2A| = 2³ × 4 = 32.",
+  "topic": "Maths – Matrices & Determinants",
+  "level": "medium"
+ },
+ {
+  "q": "If A is a square matrix of order 3 with |A| = 5, then |adj A| equals:",
+  "o": [
+   "25",
+   "125",
+   "10",
+   "5"
+  ],
+  "a": 0,
+  "e": "|adj A| = |A|ⁿ⁻¹ = 5² = 25.",
+  "topic": "Maths – Matrices & Determinants",
+  "level": "medium"
+ },
+ {
+  "q": "The inverse of the matrix [2 1; 5 3] (rows separated by ';') is:",
+  "o": [
+   "[3 −5; −1 2]",
+   "[3 −1; −5 2]",
+   "[−3 1; 5 −2]",
+   "[2 −1; −5 3]"
+  ],
+  "a": 1,
+  "e": "det = 6 − 5 = 1, so A⁻¹ = adj A = [3 −1; −5 2].",
+  "topic": "Maths – Matrices & Determinants",
+  "level": "medium"
+ },
+ {
+  "q": "If A = [1 2; 3 4] (rows separated by ';'), the trace of A² is:",
+  "o": [
+   "25",
+   "30",
+   "26",
+   "29"
+  ],
+  "a": 3,
+  "e": "A² = [7 10; 15 22], so tr(A²) = 7 + 22 = 29.",
+  "topic": "Maths – Matrices & Determinants",
+  "level": "medium"
+ },
+ {
+  "q": "The matrix [k 2; 3 6] (rows separated by ';') is singular when k equals:",
+  "o": [
+   "4",
+   "1",
+   "−1",
+   "9"
+  ],
+  "a": 1,
+  "e": "Singular ⇒ 6k − 6 = 0 ⇒ k = 1.",
+  "topic": "Maths – Matrices & Determinants",
+  "level": "easy"
+ },
+ {
+  "q": "If A = [1 1; 0 1] (rows separated by ';'), the entry in row 1, column 2 of A¹⁰ is:",
+  "o": [
+   "1024",
+   "1",
+   "11",
+   "10"
+  ],
+  "a": 3,
+  "e": "By induction Aⁿ = [1 n; 0 1], so A¹⁰ = [1 10; 0 1] and the entry is 10.",
+  "topic": "Maths – Matrices & Determinants",
+  "level": "medium"
+ },
+ {
+  "q": "If x + y + z = 6, x − y + z = 2 and 2x + y − z = 1, then x + 2y + 3z equals:",
+  "o": [
+   "10",
+   "12",
+   "16",
+   "14"
+  ],
+  "a": 3,
+  "e": "Subtracting the first two: 2y = 4 ⇒ y = 2; then x + z = 4 and 2x − z = −1 ⇒ x = 1, z = 3. So x + 2y + 3z = 1 + 4 + 9 = 14.",
+  "topic": "Maths – Matrices & Determinants",
+  "level": "medium"
+ },
+ {
+  "q": "How many 2 × 2 matrices with every entry 0 or 1 are singular?",
+  "o": [
+   "10",
+   "12",
+   "8",
+   "6"
+  ],
+  "a": 0,
+  "e": "There are 16 matrices. det = ad − bc = 1 needs ad = 1, bc = 0 (3 cases) and det = −1 needs bc = 1, ad = 0 (3 cases); so 16 − 6 = 10 are singular.",
+  "topic": "Maths – Matrices & Determinants",
+  "level": "hard"
+ },
+ {
+  "q": "The value of the determinant |0 a b; −a 0 c; −b −c 0| (rows separated by ';') is:",
+  "o": [
+   "abc",
+   "2abc",
+   "0",
+   "a² + b² + c²"
+  ],
+  "a": 2,
+  "e": "It is a skew-symmetric matrix of odd order: det A = det Aᵀ = det(−A) = −det A, so det A = 0.",
+  "topic": "Maths – Matrices & Determinants",
+  "level": "easy"
+ },
+ {
+  "q": "The value of the determinant |1 a a²; 1 b b²; 1 c c²| (rows separated by ';') is:",
+  "o": [
+   "(a + b)(b + c)(c + a)",
+   "(a − b)(b − c)(a − c)",
+   "abc(a − b)(b − c)(c − a)",
+   "(a − b)(b − c)(c − a)"
+  ],
+  "a": 3,
+  "e": "Apply R₂ → R₂ − R₁, R₃ → R₃ − R₁ and take out (b − a)(c − a): the result is (b − a)(c − a)(c − b) = (a − b)(b − c)(c − a).",
+  "topic": "Maths – Matrices & Determinants",
+  "level": "hard"
+ },
+ {
+  "q": "The system x + 2y = 3, 2x + ky = 5 has no solution when k equals:",
+  "o": [
+   "2",
+   "4",
+   "−4",
+   "1"
+  ],
+  "a": 1,
+  "e": "No solution needs det = k − 4 = 0, i.e. k = 4; then x + 2y = 3 and x + 2y = 5/2 are inconsistent.",
+  "topic": "Maths – Matrices & Determinants",
+  "level": "medium"
+ },
+ {
+  "q": "For A = [3 1; −1 2] (rows separated by ';'), A² − 5A + 7I = O. Hence A⁻¹ equals:",
+  "o": [
+   "(1/7)(5I − A)",
+   "(1/7)(5A − I)",
+   "(1/5)(7I − A)",
+   "(1/7)(A − 5I)"
+  ],
+  "a": 0,
+  "e": "Multiply A² − 5A + 7I = O by A⁻¹: A − 5I + 7A⁻¹ = O ⇒ A⁻¹ = (1/7)(5I − A) = (1/7)[2 −1; 1 3].",
+  "topic": "Maths – Matrices & Determinants",
+  "level": "hard"
+ },
+ {
+  "q": "If A is a 3 × 3 matrix with |A| = 2, then |adj(adj A)| equals:",
+  "o": [
+   "16",
+   "64",
+   "256",
+   "4"
+  ],
+  "a": 0,
+  "e": "|adj(adj A)| = |A|^((n − 1)²) = 2⁴ = 16 for n = 3.",
+  "topic": "Maths – Matrices & Determinants",
+  "level": "hard"
+ },
+ {
+  "q": "lim x→0 (sin 3x)/x equals:",
+  "o": [
+   "3",
+   "1",
+   "0",
+   "1/3"
+  ],
+  "a": 0,
+  "e": "(sin 3x)/x = 3·(sin 3x)/(3x) → 3 × 1 = 3.",
+  "topic": "Maths – Limits, Continuity & Differentiability",
+  "level": "easy"
+ },
+ {
+  "q": "lim x→2 (x² − 4)/(x − 2) equals:",
+  "o": [
+   "4",
+   "0",
+   "8",
+   "2"
+  ],
+  "a": 0,
+  "e": "(x² − 4)/(x − 2) = x + 2 for x ≠ 2, which tends to 4.",
+  "topic": "Maths – Limits, Continuity & Differentiability",
+  "level": "easy"
+ },
+ {
+  "q": "lim x→0 (e²ˣ − 1)/(3x) equals:",
+  "o": [
+   "2",
+   "1",
+   "3/2",
+   "2/3"
+  ],
+  "a": 3,
+  "e": "(e²ˣ − 1)/(3x) = (2/3)·(e²ˣ − 1)/(2x) → 2/3.",
+  "topic": "Maths – Limits, Continuity & Differentiability",
+  "level": "medium"
+ },
+ {
+  "q": "lim x→∞ (3x² + 2x)/(5x² − 1) equals:",
+  "o": [
+   "3/5",
+   "5/3",
+   "2",
+   "0"
+  ],
+  "a": 0,
+  "e": "Divide by x²: (3 + 2/x)/(5 − 1/x²) → 3/5.",
+  "topic": "Maths – Limits, Continuity & Differentiability",
+  "level": "easy"
+ },
+ {
+  "q": "lim x→0 (1 − cos x)/x² equals:",
+  "o": [
+   "1",
+   "1/2",
+   "0",
+   "2"
+  ],
+  "a": 1,
+  "e": "1 − cos x = 2 sin²(x/2), so the limit is 2 × (1/2)² = 1/2.",
+  "topic": "Maths – Limits, Continuity & Differentiability",
+  "level": "medium"
+ },
+ {
+  "q": "lim x→0 (1 + 2x)^(1/x) equals:",
+  "o": [
+   "e",
+   "e²",
+   "√e",
+   "1"
+  ],
+  "a": 1,
+  "e": "Form 1^∞: limit = e^(lim 2x/x) = e².",
+  "topic": "Maths – Limits, Continuity & Differentiability",
+  "level": "medium"
+ },
+ {
+  "q": "lim x→0 (tan x − sin x)/x³ equals:",
+  "o": [
+   "1/6",
+   "1/3",
+   "0",
+   "1/2"
+  ],
+  "a": 3,
+  "e": "tan x − sin x = tan x(1 − cos x) ≈ x·(x²/2), so the limit is 1/2.",
+  "topic": "Maths – Limits, Continuity & Differentiability",
+  "level": "hard"
+ },
+ {
+  "q": "lim x→∞ (√(x² + x) − x) equals:",
+  "o": [
+   "1",
+   "0",
+   "1/2",
+   "2"
+  ],
+  "a": 2,
+  "e": "Rationalise: x/(√(x² + x) + x) = 1/(√(1 + 1/x) + 1) → 1/2.",
+  "topic": "Maths – Limits, Continuity & Differentiability",
+  "level": "medium"
+ },
+ {
+  "q": "f(x) = (sin 2x)/x for x ≠ 0 and f(0) = k. For f to be continuous at x = 0, k must be:",
+  "o": [
+   "2",
+   "1",
+   "1/2",
+   "0"
+  ],
+  "a": 0,
+  "e": "k = lim x→0 (sin 2x)/x = 2.",
+  "topic": "Maths – Limits, Continuity & Differentiability",
+  "level": "easy"
+ },
+ {
+  "q": "The number of points at which f(x) = |x − 1| + |x − 2| is not differentiable is:",
+  "o": [
+   "3",
+   "0",
+   "2",
+   "1"
+  ],
+  "a": 2,
+  "e": "f is linear on each piece; at x = 1 the slope changes from −2 to 0 and at x = 2 from 0 to 2, so there are 2 such points.",
+  "topic": "Maths – Limits, Continuity & Differentiability",
+  "level": "medium"
+ },
+ {
+  "q": "The number of points in the open interval (0, 4) at which f(x) = [x] (greatest integer function) is discontinuous is:",
+  "o": [
+   "2",
+   "5",
+   "3",
+   "4"
+  ],
+  "a": 2,
+  "e": "[x] jumps at every integer; the integers in (0, 4) are 1, 2, 3 – three points.",
+  "topic": "Maths – Limits, Continuity & Differentiability",
+  "level": "medium"
+ },
+ {
+  "q": "f(x) = ax² + b for x ≤ 1 and f(x) = 4x − 1 for x > 1. If f is differentiable at x = 1, then b equals:",
+  "o": [
+   "1",
+   "−1",
+   "2",
+   "3"
+  ],
+  "a": 0,
+  "e": "Continuity: a + b = 3. Equal derivatives: 2a = 4 ⇒ a = 2, so b = 1.",
+  "topic": "Maths – Limits, Continuity & Differentiability",
+  "level": "hard"
+ },
+ {
+  "q": "lim x→0 (3ˣ − 2ˣ)/x equals:",
+  "o": [
+   "ln 6",
+   "ln(3/2)",
+   "ln(2/3)",
+   "1"
+  ],
+  "a": 1,
+  "e": "Split: (3ˣ − 1)/x − (2ˣ − 1)/x → ln 3 − ln 2 = ln(3/2).",
+  "topic": "Maths – Limits, Continuity & Differentiability",
+  "level": "medium"
+ },
+ {
+  "q": "lim x→0 (x − sin x)/x³ equals:",
+  "o": [
+   "0",
+   "1/2",
+   "1/6",
+   "1/3"
+  ],
+  "a": 2,
+  "e": "sin x = x − x³/6 + …, so x − sin x ≈ x³/6 and the limit is 1/6.",
+  "topic": "Maths – Limits, Continuity & Differentiability",
+  "level": "hard"
+ },
+ {
+  "q": "lim x→π/2 cos x/(x − π/2) equals:",
+  "o": [
+   "0",
+   "−1",
+   "π/2",
+   "1"
+  ],
+  "a": 1,
+  "e": "Put h = x − π/2: cos x = −sin h, so the limit is lim −(sin h)/h = −1.",
+  "topic": "Maths – Limits, Continuity & Differentiability",
+  "level": "medium"
+ },
+ {
+  "q": "The derivative of x²eˣ with respect to x is:",
+  "o": [
+   "(x² − 2x)eˣ",
+   "x²eˣ",
+   "2xeˣ",
+   "(x² + 2x)eˣ"
+  ],
+  "a": 3,
+  "e": "Product rule: 2x·eˣ + x²·eˣ = (x² + 2x)eˣ.",
+  "topic": "Maths – Differentiation & Applications",
+  "level": "easy"
+ },
+ {
+  "q": "If y = log(sin x), then dy/dx equals:",
+  "o": [
+   "tan x",
+   "−cot x",
+   "cot x",
+   "1/sin x"
+  ],
+  "a": 2,
+  "e": "Chain rule: (1/sin x)·cos x = cot x.",
+  "topic": "Maths – Differentiation & Applications",
+  "level": "easy"
+ },
+ {
+  "q": "If y = sin⁻¹x, the value of dy/dx at x = 1/2 is:",
+  "o": [
+   "√3/2",
+   "2/√3",
+   "1/2",
+   "2"
+  ],
+  "a": 1,
+  "e": "dy/dx = 1/√(1 − x²) = 1/√(3/4) = 2/√3.",
+  "topic": "Maths – Differentiation & Applications",
+  "level": "medium"
+ },
+ {
+  "q": "If x = at² and y = 2at, then dy/dx equals:",
+  "o": [
+   "1/(2t)",
+   "t",
+   "2t",
+   "1/t"
+  ],
+  "a": 3,
+  "e": "dy/dt = 2a, dx/dt = 2at, so dy/dx = 2a/(2at) = 1/t.",
+  "topic": "Maths – Differentiation & Applications",
+  "level": "medium"
+ },
+ {
+  "q": "If y = xˣ (x > 0), then dy/dx at x = 1 equals:",
+  "o": [
+   "1",
+   "e",
+   "0",
+   "2"
+  ],
+  "a": 0,
+  "e": "dy/dx = xˣ(1 + ln x); at x = 1 this is 1·(1 + 0) = 1.",
+  "topic": "Maths – Differentiation & Applications",
+  "level": "medium"
+ },
+ {
+  "q": "The slope of the tangent to y = x³ − 2x + 1 at the point (1, 0) is:",
+  "o": [
+   "3",
+   "−1",
+   "1",
+   "0"
+  ],
+  "a": 2,
+  "e": "dy/dx = 3x² − 2 = 3 − 2 = 1 at x = 1.",
+  "topic": "Maths – Differentiation & Applications",
+  "level": "easy"
+ },
+ {
+  "q": "The equation of the tangent to the curve y = x² at the point (2, 4) is:",
+  "o": [
+   "y = 4x + 4",
+   "y = −x/4 + 9/2",
+   "y = 4x − 4",
+   "y = 2x"
+  ],
+  "a": 2,
+  "e": "Slope = 2x = 4 at x = 2; y − 4 = 4(x − 2) ⇒ y = 4x − 4.",
+  "topic": "Maths – Differentiation & Applications",
+  "level": "medium"
+ },
+ {
+  "q": "The maximum value of f(x) = −x² + 4x + 1 is:",
+  "o": [
+   "2",
+   "4",
+   "1",
+   "5"
+  ],
+  "a": 3,
+  "e": "f′(x) = −2x + 4 = 0 ⇒ x = 2 (f″ = −2 < 0); f(2) = −4 + 8 + 1 = 5.",
+  "topic": "Maths – Differentiation & Applications",
+  "level": "easy"
+ },
+ {
+  "q": "The absolute maximum value of f(x) = x³ − 3x on [0, 2] is:",
+  "o": [
+   "4",
+   "−2",
+   "2",
+   "0"
+  ],
+  "a": 2,
+  "e": "f′ = 3x² − 3 = 0 ⇒ x = 1. f(0) = 0, f(1) = −2, f(2) = 2; maximum = 2.",
+  "topic": "Maths – Differentiation & Applications",
+  "level": "medium"
+ },
+ {
+  "q": "The function f(x) = x³ − 12x is strictly decreasing on the interval:",
+  "o": [
+   "(−∞, 2)",
+   "(0, 2)",
+   "(−2, 2)",
+   "(−∞, −2) ∪ (2, ∞)"
+  ],
+  "a": 2,
+  "e": "f′(x) = 3x² − 12 = 3(x − 2)(x + 2) < 0 exactly when −2 < x < 2.",
+  "topic": "Maths – Differentiation & Applications",
+  "level": "medium"
+ },
+ {
+  "q": "The radius of a circle increases at 2 cm/s. The rate of increase of its area when r = 5 cm is:",
+  "o": [
+   "25π cm²/s",
+   "10π cm²/s",
+   "20π cm²/s",
+   "40π cm²/s"
+  ],
+  "a": 2,
+  "e": "dA/dt = 2πr·dr/dt = 2π(5)(2) = 20π cm²/s.",
+  "topic": "Maths – Differentiation & Applications",
+  "level": "medium"
+ },
+ {
+  "q": "The value of c in Rolle's theorem for f(x) = x² − 4x + 3 on [1, 3] is:",
+  "o": [
+   "3",
+   "2",
+   "5/2",
+   "3/2"
+  ],
+  "a": 1,
+  "e": "f(1) = f(3) = 0; f′(c) = 2c − 4 = 0 ⇒ c = 2.",
+  "topic": "Maths – Differentiation & Applications",
+  "level": "easy"
+ },
+ {
+  "q": "The value of c in Lagrange's mean value theorem for f(x) = x² on [1, 4] is:",
+  "o": [
+   "3",
+   "2",
+   "5/2",
+   "5"
+  ],
+  "a": 2,
+  "e": "f′(c) = (f(4) − f(1))/(4 − 1) = 15/3 = 5 ⇒ 2c = 5 ⇒ c = 5/2.",
+  "topic": "Maths – Differentiation & Applications",
+  "level": "medium"
+ },
+ {
+  "q": "The maximum area of a rectangle with perimeter 40 cm is:",
+  "o": [
+   "100 cm²",
+   "400 cm²",
+   "50 cm²",
+   "96 cm²"
+  ],
+  "a": 0,
+  "e": "Sides x and 20 − x; A = x(20 − x), A′ = 20 − 2x = 0 ⇒ x = 10, A = 100 cm² (a square).",
+  "topic": "Maths – Differentiation & Applications",
+  "level": "medium"
+ },
+ {
+  "q": "If x = a cos t and y = a sin t, then d²y/dx² equals:",
+  "o": [
+   "−cosec²t",
+   "1/(a sin³t)",
+   "−1/(a sin³t)",
+   "−1/(a sin²t)"
+  ],
+  "a": 2,
+  "e": "dy/dx = (a cos t)/(−a sin t) = −cot t; d²y/dx² = (cosec²t)/(dx/dt) = cosec²t/(−a sin t) = −1/(a sin³t).",
+  "topic": "Maths – Differentiation & Applications",
+  "level": "hard"
+ },
+ {
+  "q": "The maximum value of (1/x)ˣ for x > 0 is:",
+  "o": [
+   "e^(1/e)",
+   "e",
+   "1",
+   "e^(−e)"
+  ],
+  "a": 0,
+  "e": "ln y = −x ln x; derivative −(ln x + 1) = 0 ⇒ x = 1/e (a maximum). y = (e)^(1/e) = e^(1/e).",
+  "topic": "Maths – Differentiation & Applications",
+  "level": "hard"
+ },
+ {
+  "q": "∫₀^π sin²x dx equals:",
+  "o": [
+   "0",
+   "π/4",
+   "π",
+   "π/2"
+  ],
+  "a": 3,
+  "e": "sin²x = (1 − cos 2x)/2, so the integral is (1/2)(π − 0) = π/2.",
+  "topic": "Maths – Integration & Differential Equations",
+  "level": "medium"
+ },
+ {
+  "q": "∫₀¹ x² dx equals:",
+  "o": [
+   "1/3",
+   "2/3",
+   "1",
+   "1/2"
+  ],
+  "a": 0,
+  "e": "[x³/3]₀¹ = 1/3.",
+  "topic": "Maths – Integration & Differential Equations",
+  "level": "easy"
+ },
+ {
+  "q": "∫₀¹ dx/(1 + x²) equals:",
+  "o": [
+   "π/4",
+   "ln 2",
+   "π/2",
+   "1"
+  ],
+  "a": 0,
+  "e": "[tan⁻¹x]₀¹ = π/4 − 0 = π/4.",
+  "topic": "Maths – Integration & Differential Equations",
+  "level": "easy"
+ },
+ {
+  "q": "∫₁^e ln x dx equals:",
+  "o": [
+   "0",
+   "1",
+   "e",
+   "e − 1"
+  ],
+  "a": 1,
+  "e": "By parts, ∫ln x dx = x ln x − x; [x ln x − x]₁^e = (e − e) − (0 − 1) = 1.",
+  "topic": "Maths – Integration & Differential Equations",
+  "level": "medium"
+ },
+ {
+  "q": "∫₀^(π/2) sin x/(sin x + cos x) dx equals:",
+  "o": [
+   "0",
+   "π/4",
+   "π/2",
+   "1"
+  ],
+  "a": 1,
+  "e": "Using ∫₀ᵃ f(x) dx = ∫₀ᵃ f(a − x) dx, I equals the same integral with cos x on top; adding, 2I = π/2, so I = π/4.",
+  "topic": "Maths – Integration & Differential Equations",
+  "level": "medium"
+ },
+ {
+  "q": "∫₋₁¹ x³ cos x dx equals:",
+  "o": [
+   "2",
+   "π",
+   "0",
+   "2 sin 1"
+  ],
+  "a": 2,
+  "e": "x³ cos x is an odd function, so its integral over [−1, 1] is 0.",
+  "topic": "Maths – Integration & Differential Equations",
+  "level": "medium"
+ },
+ {
+  "q": "∫₀² |x − 1| dx equals:",
+  "o": [
+   "0",
+   "2",
+   "1/2",
+   "1"
+  ],
+  "a": 3,
+  "e": "Split at x = 1: ∫₀¹(1 − x) dx + ∫₁²(x − 1) dx = 1/2 + 1/2 = 1.",
+  "topic": "Maths – Integration & Differential Equations",
+  "level": "medium"
+ },
+ {
+  "q": "The area of the region bounded by y = x² and y = x is:",
+  "o": [
+   "1/3 sq unit",
+   "1/6 sq unit",
+   "1/12 sq unit",
+   "1/2 sq unit"
+  ],
+  "a": 1,
+  "e": "The curves meet at x = 0, 1; area = ∫₀¹(x − x²) dx = 1/2 − 1/3 = 1/6.",
+  "topic": "Maths – Integration & Differential Equations",
+  "level": "medium"
+ },
+ {
+  "q": "The area enclosed by the ellipse x²/9 + y²/4 = 1 is:",
+  "o": [
+   "36π sq units",
+   "6π sq units",
+   "12π sq units",
+   "13π sq units"
+  ],
+  "a": 1,
+  "e": "Area = πab = π × 3 × 2 = 6π (equivalently 4∫₀³ (2/3)√(9 − x²) dx).",
+  "topic": "Maths – Integration & Differential Equations",
+  "level": "medium"
+ },
+ {
+  "q": "∫ x eˣ dx equals:",
+  "o": [
+   "(x + 1)eˣ + C",
+   "(x − 1)eˣ + C",
+   "x eˣ + C",
+   "(x²/2)eˣ + C"
+  ],
+  "a": 1,
+  "e": "By parts: x eˣ − ∫eˣ dx = (x − 1)eˣ + C.",
+  "topic": "Maths – Integration & Differential Equations",
+  "level": "easy"
+ },
+ {
+  "q": "The order and degree of the differential equation (d²y/dx²)³ + (dy/dx)⁴ + y = 0 are:",
+  "o": [
+   "order 2, degree 3",
+   "order 1, degree 4",
+   "order 3, degree 2",
+   "order 2, degree 4"
+  ],
+  "a": 0,
+  "e": "The highest derivative is d²y/dx² (order 2) and it appears with power 3 in a polynomial equation, so degree 3.",
+  "topic": "Maths – Integration & Differential Equations",
+  "level": "easy"
+ },
+ {
+  "q": "If dy/dx = y and y(0) = 2, then y(1) equals:",
+  "o": [
+   "e + 1",
+   "e²",
+   "2e",
+   "2"
+  ],
+  "a": 2,
+  "e": "Separating variables gives y = Ceˣ; y(0) = 2 ⇒ y = 2eˣ, so y(1) = 2e.",
+  "topic": "Maths – Integration & Differential Equations",
+  "level": "easy"
+ },
+ {
+  "q": "The integrating factor of dy/dx + y/x = x² (x > 0) is:",
+  "o": [
+   "x",
+   "eˣ",
+   "log x",
+   "1/x"
+  ],
+  "a": 0,
+  "e": "IF = e^(∫(1/x)dx) = e^(ln x) = x.",
+  "topic": "Maths – Integration & Differential Equations",
+  "level": "medium"
+ },
+ {
+  "q": "If x dy/dx + y = x³ and y(1) = 1, then y(2) equals:",
+  "o": [
+   "19/8",
+   "2",
+   "5/2",
+   "17/8"
+  ],
+  "a": 0,
+  "e": "The left side is d(xy)/dx, so xy = x⁴/4 + C; y(1) = 1 ⇒ C = 3/4. At x = 2: 2y = 4 + 3/4 ⇒ y = 19/8.",
+  "topic": "Maths – Integration & Differential Equations",
+  "level": "hard"
+ },
+ {
+  "q": "∫₀^(π/2) log(sin x) dx equals:",
+  "o": [
+   "−π log 2",
+   "(π/2) log 2",
+   "−(π/2) log 2",
+   "0"
+  ],
+  "a": 2,
+  "e": "With I = ∫log sin x = ∫log cos x, 2I = ∫₀^(π/2) log(sin 2x/2) dx = I − (π/2) log 2, so I = −(π/2) log 2.",
+  "topic": "Maths – Integration & Differential Equations",
+  "level": "hard"
+ },
+ {
+  "q": "∫₀¹ x(1 − x)⁹ dx equals:",
+  "o": [
+   "1/10",
+   "1/99",
+   "1/90",
+   "1/110"
+  ],
+  "a": 3,
+  "e": "Replace x by 1 − x: ∫₀¹(1 − x)x⁹ dx = 1/10 − 1/11 = 1/110.",
+  "topic": "Maths – Integration & Differential Equations",
+  "level": "medium"
+ },
+ {
+  "q": "The distance between the points (1, 2) and (4, 6) is:",
+  "o": [
+   "7",
+   "4",
+   "5",
+   "25"
+  ],
+  "a": 2,
+  "e": "d = √((4 − 1)² + (6 − 2)²) = √(9 + 16) = 5.",
+  "topic": "Maths – Coordinate Geometry",
+  "level": "easy"
+ },
+ {
+  "q": "The perpendicular distance of the point (3, 4) from the line 3x + 4y − 5 = 0 is:",
+  "o": [
+   "4",
+   "5",
+   "20",
+   "3"
+  ],
+  "a": 0,
+  "e": "d = |9 + 16 − 5|/√(9 + 16) = 20/5 = 4.",
+  "topic": "Maths – Coordinate Geometry",
+  "level": "easy"
+ },
+ {
+  "q": "The distance between the parallel lines 3x + 4y = 5 and 6x + 8y = 20 is:",
+  "o": [
+   "1",
+   "3",
+   "5/2",
+   "3/2"
+  ],
+  "a": 0,
+  "e": "Write the second line as 3x + 4y = 10; distance = |10 − 5|/√(3² + 4²) = 5/5 = 1.",
+  "topic": "Maths – Coordinate Geometry",
+  "level": "medium"
+ },
+ {
+  "q": "The radius of the circle x² + y² − 4x + 6y − 12 = 0 is:",
+  "o": [
+   "5",
+   "25",
+   "√13",
+   "√12"
+  ],
+  "a": 0,
+  "e": "Centre (2, −3); r = √(g² + f² − c) = √(4 + 9 + 12) = √25 = 5.",
+  "topic": "Maths – Coordinate Geometry",
+  "level": "easy"
+ },
+ {
+  "q": "The focus of the parabola y² = 12x is:",
+  "o": [
+   "(0, 3)",
+   "(3, 0)",
+   "(12, 0)",
+   "(−3, 0)"
+  ],
+  "a": 1,
+  "e": "Compare with y² = 4ax: 4a = 12 ⇒ a = 3, focus (a, 0) = (3, 0).",
+  "topic": "Maths – Coordinate Geometry",
+  "level": "easy"
+ },
+ {
+  "q": "The eccentricity of the ellipse x²/25 + y²/16 = 1 is:",
+  "o": [
+   "4/5",
+   "3/5",
+   "3/4",
+   "5/3"
+  ],
+  "a": 1,
+  "e": "e = √(1 − b²/a²) = √(1 − 16/25) = 3/5.",
+  "topic": "Maths – Coordinate Geometry",
+  "level": "medium"
+ },
+ {
+  "q": "The length of the latus rectum of the ellipse x²/25 + y²/9 = 1 is:",
+  "o": [
+   "6",
+   "50/3",
+   "10/3",
+   "18/5"
+  ],
+  "a": 3,
+  "e": "Latus rectum = 2b²/a = 2(9)/5 = 18/5.",
+  "topic": "Maths – Coordinate Geometry",
+  "level": "medium"
+ },
+ {
+  "q": "The eccentricity of the hyperbola x²/16 − y²/9 = 1 is:",
+  "o": [
+   "3/4",
+   "5/4",
+   "5/3",
+   "4/5"
+  ],
+  "a": 1,
+  "e": "e = √(1 + b²/a²) = √(1 + 9/16) = 5/4.",
+  "topic": "Maths – Coordinate Geometry",
+  "level": "medium"
+ },
+ {
+  "q": "The acute angle between the lines y = √3x + 1 and y = x/√3 is:",
+  "o": [
+   "π/4",
+   "π/2",
+   "π/3",
+   "π/6"
+  ],
+  "a": 3,
+  "e": "tan θ = |(√3 − 1/√3)/(1 + 1)| = (2/√3)/2 = 1/√3, so θ = π/6 (30°).",
+  "topic": "Maths – Coordinate Geometry",
+  "level": "medium"
+ },
+ {
+  "q": "The equation of the line through (1, 2) perpendicular to 2x + 3y = 5 is:",
+  "o": [
+   "3x + 2y − 7 = 0",
+   "2x + 3y − 8 = 0",
+   "3x − 2y + 1 = 0",
+   "3x − 2y − 1 = 0"
+  ],
+  "a": 2,
+  "e": "The given slope is −2/3, so the required slope is 3/2: y − 2 = (3/2)(x − 1) ⇒ 3x − 2y + 1 = 0.",
+  "topic": "Maths – Coordinate Geometry",
+  "level": "medium"
+ },
+ {
+  "q": "The area of the triangle with vertices (1, 2), (4, −3) and (−2, 5) is:",
+  "o": [
+   "3 sq units",
+   "6 sq units",
+   "9/2 sq units",
+   "12 sq units"
+  ],
+  "a": 0,
+  "e": "Area = (1/2)|1(−3 − 5) + 4(5 − 2) + (−2)(2 + 3)| = (1/2)|−8 + 12 − 10| = 3.",
+  "topic": "Maths – Coordinate Geometry",
+  "level": "medium"
+ },
+ {
+  "q": "The length of the tangent from the point (5, 1) to the circle x² + y² + 6x − 4y − 3 = 0 is:",
+  "o": [
+   "49",
+   "√7",
+   "7",
+   "5"
+  ],
+  "a": 2,
+  "e": "Length = √S₁ = √(25 + 1 + 30 − 4 − 3) = √49 = 7.",
+  "topic": "Maths – Coordinate Geometry",
+  "level": "medium"
+ },
+ {
+  "q": "For c > 0, the line y = x + c touches the circle x² + y² = 8 when c equals:",
+  "o": [
+   "2√2",
+   "4",
+   "2",
+   "8"
+  ],
+  "a": 1,
+  "e": "Tangency: c² = a²(1 + m²) = 8(1 + 1) = 16 ⇒ c = 4.",
+  "topic": "Maths – Coordinate Geometry",
+  "level": "hard"
+ },
+ {
+  "q": "The equation of the circle having (1, 2) and (5, 6) as the ends of a diameter is:",
+  "o": [
+   "x² + y² + 6x + 8y + 17 = 0",
+   "x² + y² − 6x − 8y + 17 = 0",
+   "x² + y² − 6x − 8y + 25 = 0",
+   "x² + y² − 6x − 8y − 17 = 0"
+  ],
+  "a": 1,
+  "e": "(x − 1)(x − 5) + (y − 2)(y − 6) = 0 ⇒ x² + y² − 6x − 8y + 17 = 0 (centre (3, 4), radius √8).",
+  "topic": "Maths – Coordinate Geometry",
+  "level": "medium"
+ },
+ {
+  "q": "The locus of a point equidistant from the point (1, 0) and the line x = −1 is:",
+  "o": [
+   "y² = 4x",
+   "y² = 2x",
+   "y² = −4x",
+   "x² = 4y"
+  ],
+  "a": 0,
+  "e": "(x − 1)² + y² = (x + 1)² ⇒ y² = 4x, a parabola with focus (1, 0) and directrix x = −1.",
+  "topic": "Maths – Coordinate Geometry",
+  "level": "medium"
+ },
+ {
+  "q": "A point P on the parabola y² = 8x is at a distance 10 from its focus. The x-coordinate of P is:",
+  "o": [
+   "10",
+   "12",
+   "6",
+   "8"
+  ],
+  "a": 3,
+  "e": "For y² = 4ax with a = 2, focal distance = x + a ⇒ x + 2 = 10 ⇒ x = 8 (then y = ±8).",
+  "topic": "Maths – Coordinate Geometry",
+  "level": "hard"
+ },
+ {
+  "q": "The centre of the circle passing through (0, 0), (4, 0) and (0, 6) is:",
+  "o": [
+   "(2, 6)",
+   "(4, 6)",
+   "(3, 2)",
+   "(2, 3)"
+  ],
+  "a": 3,
+  "e": "The triangle is right-angled at the origin, so the hypotenuse joining (4, 0) and (0, 6) is a diameter; centre = midpoint (2, 3).",
+  "topic": "Maths – Coordinate Geometry",
+  "level": "hard"
+ },
+ {
+  "q": "The magnitude of the vector 2î − 3ĵ + 6k̂ is:",
+  "o": [
+   "49",
+   "7",
+   "11",
+   "5"
+  ],
+  "a": 1,
+  "e": "|a| = √(4 + 9 + 36) = √49 = 7.",
+  "topic": "Maths – Vectors & 3D Geometry",
+  "level": "easy"
+ },
+ {
+  "q": "If a = î + 2ĵ + 3k̂ and b = 4î − ĵ + 2k̂, then a·b equals:",
+  "o": [
+   "0",
+   "4",
+   "12",
+   "8"
+  ],
+  "a": 3,
+  "e": "a·b = 1(4) + 2(−1) + 3(2) = 4 − 2 + 6 = 8.",
+  "topic": "Maths – Vectors & 3D Geometry",
+  "level": "easy"
+ },
+ {
+  "q": "If a = î + ĵ and b = ĵ + k̂, then a × b equals:",
+  "o": [
+   "−î + ĵ − k̂",
+   "î + ĵ + k̂",
+   "î − ĵ + k̂",
+   "î − ĵ − k̂"
+  ],
+  "a": 2,
+  "e": "a × b = î(1·1 − 0·1) − ĵ(1·1 − 0·0) + k̂(1·1 − 1·0) = î − ĵ + k̂.",
+  "topic": "Maths – Vectors & 3D Geometry",
+  "level": "medium"
+ },
+ {
+  "q": "The vectors 2î + λĵ + k̂ and î − 2ĵ + 3k̂ are perpendicular when λ equals:",
+  "o": [
+   "5/2",
+   "3/2",
+   "−5/2",
+   "2"
+  ],
+  "a": 0,
+  "e": "Dot product = 2 − 2λ + 3 = 0 ⇒ λ = 5/2.",
+  "topic": "Maths – Vectors & 3D Geometry",
+  "level": "easy"
+ },
+ {
+  "q": "The area of the parallelogram with adjacent sides a = 3î + ĵ + 4k̂ and b = î − ĵ + k̂ is:",
+  "o": [
+   "√42/2",
+   "√26",
+   "42",
+   "√42"
+  ],
+  "a": 3,
+  "e": "a × b = 5î + ĵ − 4k̂, so area = |a × b| = √(25 + 1 + 16) = √42.",
+  "topic": "Maths – Vectors & 3D Geometry",
+  "level": "medium"
+ },
+ {
+  "q": "The scalar projection of a = 2î + 3ĵ + 2k̂ on b = î + 2ĵ + k̂ is:",
+  "o": [
+   "10/√6",
+   "√6",
+   "5/3",
+   "10/√17"
+  ],
+  "a": 0,
+  "e": "Projection = a·b/|b| = (2 + 6 + 2)/√6 = 10/√6.",
+  "topic": "Maths – Vectors & 3D Geometry",
+  "level": "medium"
+ },
+ {
+  "q": "The volume of the parallelepiped with edges a = î + 2ĵ + 3k̂, b = ĵ + 2k̂ and c = 3î + k̂ is:",
+  "o": [
+   "2 cubic units",
+   "8 cubic units",
+   "12 cubic units",
+   "4 cubic units"
+  ],
+  "a": 3,
+  "e": "[a b c] = 1(1 − 0) − 2(0 − 6) + 3(0 − 3) = 1 + 12 − 9 = 4, so the volume is 4.",
+  "topic": "Maths – Vectors & 3D Geometry",
+  "level": "medium"
+ },
+ {
+  "q": "A line has direction ratios 2, −1, 2. If l, m, n are its direction cosines, then l + m + n equals:",
+  "o": [
+   "1",
+   "5/3",
+   "3",
+   "1/3"
+  ],
+  "a": 0,
+  "e": "√(4 + 1 + 4) = 3, so (l, m, n) = (2/3, −1/3, 2/3) and l + m + n = 1.",
+  "topic": "Maths – Vectors & 3D Geometry",
+  "level": "medium"
+ },
+ {
+  "q": "The distance between the points (1, 2, 3) and (4, 6, 15) is:",
+  "o": [
+   "15",
+   "13",
+   "12",
+   "17"
+  ],
+  "a": 1,
+  "e": "d = √(3² + 4² + 12²) = √169 = 13.",
+  "topic": "Maths – Vectors & 3D Geometry",
+  "level": "easy"
+ },
+ {
+  "q": "The angle between two lines with direction ratios 1, 1, 0 and 1, 0, 1 is:",
+  "o": [
+   "π/2",
+   "π/4",
+   "π/6",
+   "π/3"
+  ],
+  "a": 3,
+  "e": "cos θ = (1 + 0 + 0)/(√2·√2) = 1/2 ⇒ θ = π/3.",
+  "topic": "Maths – Vectors & 3D Geometry",
+  "level": "medium"
+ },
+ {
+  "q": "The distance of the point (2, 3, −5) from the plane x + 2y − 2z = 9 is:",
+  "o": [
+   "9",
+   "3",
+   "1",
+   "19/3"
+  ],
+  "a": 1,
+  "e": "d = |2 + 6 + 10 − 9|/√(1 + 4 + 4) = 9/3 = 3.",
+  "topic": "Maths – Vectors & 3D Geometry",
+  "level": "medium"
+ },
+ {
+  "q": "The equation of the plane through (1, 0, −2) with normal vector 2î − ĵ + k̂ is:",
+  "o": [
+   "2x − y + z + 4 = 0",
+   "2x − y + z = 4",
+   "2x − y + z = 0",
+   "x − 2z = 5"
+  ],
+  "a": 2,
+  "e": "2(x − 1) − (y − 0) + (z + 2) = 0 ⇒ 2x − y + z = 0.",
+  "topic": "Maths – Vectors & 3D Geometry",
+  "level": "medium"
+ },
+ {
+  "q": "The shortest distance between the lines r = (î + 2ĵ + k̂) + λ(î − ĵ + k̂) and r = (2î − ĵ − k̂) + μ(2î + ĵ + 2k̂) is:",
+  "o": [
+   "3√2",
+   "3/√2",
+   "9",
+   "√2"
+  ],
+  "a": 1,
+  "e": "b₁ × b₂ = −3î + 3k̂ (|b₁ × b₂| = 3√2); (a₂ − a₁)·(b₁ × b₂) = (1, −3, −2)·(−3, 0, 3) = −9. SD = 9/(3√2) = 3/√2.",
+  "topic": "Maths – Vectors & 3D Geometry",
+  "level": "hard"
+ },
+ {
+  "q": "If θ is the angle between the planes x + 2y + 2z = 5 and 2x − y + 2z = 1, then cos θ equals:",
+  "o": [
+   "5/9",
+   "4/9",
+   "1/3",
+   "2/9"
+  ],
+  "a": 1,
+  "e": "cos θ = |2 − 2 + 4|/(3 × 3) = 4/9.",
+  "topic": "Maths – Vectors & 3D Geometry",
+  "level": "medium"
+ },
+ {
+  "q": "The lines (x − 2)/1 = (y − 3)/2 = (z − 4)/3 and (x − 1)/2 = (y − k)/3 = (z − 5)/1 intersect. The value of k is:",
+  "o": [
+   "9/2",
+   "−9/5",
+   "3",
+   "9/5"
+  ],
+  "a": 3,
+  "e": "Non-parallel lines intersect iff coplanar: det[(−1, k − 3, 1); (1, 2, 3); (2, 3, 1)] = 7 + 5(k − 3) − 1 = 5k − 9 = 0 ⇒ k = 9/5.",
+  "topic": "Maths – Vectors & 3D Geometry",
+  "level": "hard"
+ },
+ {
+  "q": "The value of sin 75° is:",
+  "o": [
+   "(√6 − √2)/4",
+   "(√3 + 1)/2",
+   "√3/2",
+   "(√6 + √2)/4"
+  ],
+  "a": 3,
+  "e": "sin(45° + 30°) = sin45 cos30 + cos45 sin30 = (1/√2)(√3/2) + (1/√2)(1/2) = (√6 + √2)/4.",
+  "topic": "Maths – Trigonometry",
+  "level": "easy"
+ },
+ {
+  "q": "The value of sin²30° + cos²60° + tan²45° is:",
+  "o": [
+   "1",
+   "2",
+   "5/4",
+   "3/2"
+  ],
+  "a": 3,
+  "e": "1/4 + 1/4 + 1 = 3/2.",
+  "topic": "Maths – Trigonometry",
+  "level": "easy"
+ },
+ {
+  "q": "225° expressed in radians is:",
+  "o": [
+   "7π/4",
+   "5π/4",
+   "3π/4",
+   "5π/6"
+  ],
+  "a": 1,
+  "e": "225 × π/180 = 5π/4.",
+  "topic": "Maths – Trigonometry",
+  "level": "easy"
+ },
+ {
+  "q": "The value of tan 15° is:",
+  "o": [
+   "2 + √3",
+   "2 − √3",
+   "√3 − 1",
+   "1/√3"
+  ],
+  "a": 1,
+  "e": "tan(45° − 30°) = (1 − 1/√3)/(1 + 1/√3) = (√3 − 1)/(√3 + 1) = 2 − √3.",
+  "topic": "Maths – Trigonometry",
+  "level": "medium"
+ },
+ {
+  "q": "The maximum value of 3 sin x + 4 cos x is:",
+  "o": [
+   "7",
+   "5",
+   "1",
+   "25"
+  ],
+  "a": 1,
+  "e": "a sin x + b cos x has maximum √(a² + b²) = √(9 + 16) = 5.",
+  "topic": "Maths – Trigonometry",
+  "level": "medium"
+ },
+ {
+  "q": "The fundamental period of f(x) = |sin x| + |cos x| is:",
+  "o": [
+   "π/4",
+   "2π",
+   "π",
+   "π/2"
+  ],
+  "a": 3,
+  "e": "f(x + π/2) = |cos x| + |sin x| = f(x), and no smaller positive number works (e.g. f(0) = 1 but f(π/4) = √2).",
+  "topic": "Maths – Trigonometry",
+  "level": "hard"
+ },
+ {
+  "q": "If sin x = 1/3, then sin 3x equals:",
+  "o": [
+   "1",
+   "25/27",
+   "23/27",
+   "1/9"
+  ],
+  "a": 2,
+  "e": "sin 3x = 3 sin x − 4 sin³x = 1 − 4/27 = 23/27.",
+  "topic": "Maths – Trigonometry",
+  "level": "medium"
+ },
+ {
+  "q": "The number of solutions of sin 2x = sin x in [0, 2π] is:",
+  "o": [
+   "6",
+   "4",
+   "3",
+   "5"
+  ],
+  "a": 3,
+  "e": "sin x(2 cos x − 1) = 0 ⇒ sin x = 0 (x = 0, π, 2π) or cos x = 1/2 (x = π/3, 5π/3): 5 solutions.",
+  "topic": "Maths – Trigonometry",
+  "level": "hard"
+ },
+ {
+  "q": "The principal value of sin⁻¹(−1/2) is:",
+  "o": [
+   "−π/6",
+   "7π/6",
+   "π/6",
+   "−π/3"
+  ],
+  "a": 0,
+  "e": "The principal range of sin⁻¹ is [−π/2, π/2]; sin(−π/6) = −1/2.",
+  "topic": "Maths – Trigonometry",
+  "level": "easy"
+ },
+ {
+  "q": "The value of tan⁻¹1 + tan⁻¹2 + tan⁻¹3 is:",
+  "o": [
+   "π/2",
+   "π",
+   "3π/4",
+   "π/4"
+  ],
+  "a": 1,
+  "e": "tan⁻¹2 + tan⁻¹3 = π + tan⁻¹((2 + 3)/(1 − 6)) = π − π/4 = 3π/4; adding tan⁻¹1 = π/4 gives π.",
+  "topic": "Maths – Trigonometry",
+  "level": "medium"
+ },
+ {
+  "q": "The value of cos⁻¹(cos(7π/6)) is:",
+  "o": [
+   "7π/6",
+   "5π/6",
+   "π/6",
+   "−π/6"
+  ],
+  "a": 1,
+  "e": "cos(7π/6) = cos(5π/6) and 5π/6 lies in the principal range [0, π].",
+  "topic": "Maths – Trigonometry",
+  "level": "medium"
+ },
+ {
+  "q": "The general solution of tan x = √3 is (n ∈ ℤ):",
+  "o": [
+   "x = nπ + π/6",
+   "x = nπ − π/3",
+   "x = 2nπ + π/6",
+   "x = nπ + π/3"
+  ],
+  "a": 3,
+  "e": "tan x = tan(π/3) and tan has period π, so x = nπ + π/3.",
+  "topic": "Maths – Trigonometry",
+  "level": "medium"
+ },
+ {
+  "q": "In triangle ABC, a = 3, b = 4 and C = 60°. Then c equals:",
+  "o": [
+   "√13",
+   "5",
+   "√37",
+   "13"
+  ],
+  "a": 0,
+  "e": "c² = a² + b² − 2ab cos C = 9 + 16 − 12 = 13 ⇒ c = √13.",
+  "topic": "Maths – Trigonometry",
+  "level": "medium"
+ },
+ {
+  "q": "The value of cos 20° cos 40° cos 80° is:",
+  "o": [
+   "1/4",
+   "1/8",
+   "√3/8",
+   "1/16"
+  ],
+  "a": 1,
+  "e": "Multiply and divide by 2 sin 20° and use 2 sin θ cos θ = sin 2θ three times: sin 160°/(8 sin 20°) = 1/8.",
+  "topic": "Maths – Trigonometry",
+  "level": "hard"
+ },
+ {
+  "q": "If tan A = 1/2 and tan B = 1/3 (A, B acute), then A + B equals:",
+  "o": [
+   "π/2",
+   "π/4",
+   "π/6",
+   "π/3"
+  ],
+  "a": 1,
+  "e": "tan(A + B) = (1/2 + 1/3)/(1 − 1/6) = (5/6)/(5/6) = 1, so A + B = π/4.",
+  "topic": "Maths – Trigonometry",
+  "level": "medium"
+ },
+ {
+  "q": "If tan θ = 3/4 and θ is acute, then sin 2θ equals:",
+  "o": [
+   "12/25",
+   "7/25",
+   "24/25",
+   "3/5"
+  ],
+  "a": 2,
+  "e": "sin 2θ = 2 tan θ/(1 + tan²θ) = (3/2)/(25/16) = 24/25.",
+  "topic": "Maths – Trigonometry",
+  "level": "easy"
+ },
+ {
+  "q": "Two fair dice are thrown. The probability that the sum of the numbers is 7 is:",
+  "o": [
+   "1/12",
+   "5/36",
+   "1/6",
+   "7/36"
+  ],
+  "a": 2,
+  "e": "Favourable: (1,6), (2,5), (3,4), (4,3), (5,2), (6,1) = 6 of 36, so P = 1/6.",
+  "topic": "Maths – Probability & Statistics",
+  "level": "easy"
+ },
+ {
+  "q": "If P(A) = 0.5, P(B) = 0.4 and P(A ∩ B) = 0.2, then P(A ∪ B) equals:",
+  "o": [
+   "0.5",
+   "0.9",
+   "0.6",
+   "0.7"
+  ],
+  "a": 3,
+  "e": "P(A ∪ B) = 0.5 + 0.4 − 0.2 = 0.7.",
+  "topic": "Maths – Probability & Statistics",
+  "level": "easy"
+ },
+ {
+  "q": "If P(A) = 0.5, P(B) = 0.4 and P(A ∩ B) = 0.2, then P(A | B) equals:",
+  "o": [
+   "1/5",
+   "2/5",
+   "4/5",
+   "1/2"
+  ],
+  "a": 3,
+  "e": "P(A | B) = P(A ∩ B)/P(B) = 0.2/0.4 = 1/2.",
+  "topic": "Maths – Probability & Statistics",
+  "level": "medium"
+ },
+ {
+  "q": "A card is drawn from a well-shuffled pack of 52 cards. The probability that it is a king or a heart is:",
+  "o": [
+   "1/4",
+   "17/52",
+   "1/52",
+   "4/13"
+  ],
+  "a": 3,
+  "e": "P = 4/52 + 13/52 − 1/52 = 16/52 = 4/13.",
+  "topic": "Maths – Probability & Statistics",
+  "level": "medium"
+ },
+ {
+  "q": "Five fair coins are tossed. The probability of getting exactly 3 heads is:",
+  "o": [
+   "5/32",
+   "1/8",
+   "3/5",
+   "5/16"
+  ],
+  "a": 3,
+  "e": "P = ⁵C₃(1/2)⁵ = 10/32 = 5/16.",
+  "topic": "Maths – Probability & Statistics",
+  "level": "medium"
+ },
+ {
+  "q": "For a binomial distribution with n = 10 and p = 0.3, the variance is:",
+  "o": [
+   "0.21",
+   "2.1",
+   "7",
+   "3"
+  ],
+  "a": 1,
+  "e": "Variance = npq = 10 × 0.3 × 0.7 = 2.1 (mean = np = 3).",
+  "topic": "Maths – Probability & Statistics",
+  "level": "medium"
+ },
+ {
+  "q": "Bag I has 4 red and 6 black balls; Bag II has 7 red and 3 black balls. A bag is chosen at random and a ball drawn from it is red. The probability that it came from Bag I is:",
+  "o": [
+   "1/2",
+   "2/5",
+   "7/11",
+   "4/11"
+  ],
+  "a": 3,
+  "e": "Bayes: (1/2 × 4/10)/(1/2 × 4/10 + 1/2 × 7/10) = 0.2/0.55 = 4/11.",
+  "topic": "Maths – Probability & Statistics",
+  "level": "hard"
+ },
+ {
+  "q": "The variance of the first 10 natural numbers is:",
+  "o": [
+   "11/2",
+   "9",
+   "33/4",
+   "77/2"
+  ],
+  "a": 2,
+  "e": "Variance = (n² − 1)/12 = 99/12 = 33/4 = 8.25.",
+  "topic": "Maths – Probability & Statistics",
+  "level": "medium"
+ },
+ {
+  "q": "The mean deviation about the mean of 2, 4, 6, 8, 10 is:",
+  "o": [
+   "8",
+   "2",
+   "3",
+   "12/5"
+  ],
+  "a": 3,
+  "e": "Mean = 6; |deviations| = 4, 2, 0, 2, 4, total 12; MD = 12/5 = 2.4.",
+  "topic": "Maths – Probability & Statistics",
+  "level": "medium"
+ },
+ {
+  "q": "The standard deviation of the data 2, 4, 4, 4, 5, 5, 7, 9 is:",
+  "o": [
+   "2",
+   "√2",
+   "4",
+   "5/2"
+  ],
+  "a": 0,
+  "e": "Mean = 40/8 = 5; squared deviations sum to 9 + 1 + 1 + 1 + 0 + 0 + 4 + 16 = 32; variance = 4, SD = 2.",
+  "topic": "Maths – Probability & Statistics",
+  "level": "medium"
+ },
+ {
+  "q": "Two cards are drawn at random without replacement from a pack of 52 cards. The probability that both are aces is:",
+  "o": [
+   "1/169",
+   "1/221",
+   "3/221",
+   "1/13"
+  ],
+  "a": 1,
+  "e": "P = ⁴C₂/⁵²C₂ = 6/1326 = 1/221.",
+  "topic": "Maths – Probability & Statistics",
+  "level": "medium"
+ },
+ {
+  "q": "A and B are independent events with P(A) = 1/3 and P(B) = 1/4. The probability that neither occurs is:",
+  "o": [
+   "1/2",
+   "1/12",
+   "7/12",
+   "5/12"
+  ],
+  "a": 0,
+  "e": "P(A′ ∩ B′) = (2/3)(3/4) = 1/2.",
+  "topic": "Maths – Probability & Statistics",
+  "level": "medium"
+ },
+ {
+  "q": "A fair die is rolled and X is the number shown. E(X²) equals:",
+  "o": [
+   "7/2",
+   "35/12",
+   "49/4",
+   "91/6"
+  ],
+  "a": 3,
+  "e": "E(X²) = (1 + 4 + 9 + 16 + 25 + 36)/6 = 91/6. (Var X = 91/6 − 49/4 = 35/12.)",
+  "topic": "Maths – Probability & Statistics",
+  "level": "hard"
+ },
+ {
+  "q": "A fair die is thrown 4 times. The probability of getting at least one six is:",
+  "o": [
+   "2/3",
+   "671/1296",
+   "1/1296",
+   "625/1296"
+  ],
+  "a": 1,
+  "e": "P = 1 − (5/6)⁴ = 1 − 625/1296 = 671/1296.",
+  "topic": "Maths – Probability & Statistics",
+  "level": "hard"
+ },
+ {
+  "q": "The variance of a data set is 4. If every observation is multiplied by 3, the new variance is:",
+  "o": [
+   "12",
+   "7",
+   "36",
+   "4"
+  ],
+  "a": 2,
+  "e": "Var(aX) = a²·Var(X) = 9 × 4 = 36 (adding a constant would not change it).",
+  "topic": "Maths – Probability & Statistics",
+  "level": "easy"
+ },
+ {
+  "q": "A problem is given to three students whose chances of solving it are 1/2, 1/3 and 1/4. If they work independently, the probability that the problem is solved is:",
+  "o": [
+   "3/4",
+   "1/4",
+   "23/24",
+   "13/24"
+  ],
+  "a": 0,
+  "e": "P(not solved) = (1/2)(2/3)(3/4) = 1/4, so P(solved) = 1 − 1/4 = 3/4.",
+  "topic": "Maths – Probability & Statistics",
+  "level": "hard"
+ }
+]

@@ -1,0 +1,161 @@
+{
+  "id": "reasoning",
+  "order": 20,
+  "title": "Reasoning Tricks for SSC, Railway & Police",
+  "intro": "General Intelligence and Reasoning is often the highest-scoring section in SSC CGL, CHSL, MTS, GD and CPO, Railway NTPC, Group D and ALP, and state Police exams, because most questions follow a small number of fixed patterns. These notes explain each common question type, the method to solve it and the traps to avoid. Learn the method, then solve 20–30 practice questions of each type against the clock.",
+  "sections": [
+    {
+      "h": "Analogy and Classification",
+      "points": [
+        "In an analogy (A : B :: C : ?), first find the exact relation between the first pair and then apply the same relation to the second pair.",
+        "Common word relations are worker–tool (carpenter : saw), worker–product (author : book), animal–young one (dog : puppy), animal–home (bee : hive), country–capital, unit–quantity (ampere : current) and synonym or antonym pairs.",
+        "Number analogies are usually based on squares, cubes, multiplication or addition, for example 3 : 27 :: 4 : 64 because each number is paired with its cube.",
+        "Letter analogies usually depend on the position of letters in the alphabet (A = 1 to Z = 26) or on shifting each letter by a fixed number of places.",
+        "In classification (odd one out), three of the four options share a property and one does not; find the property shared by the three.",
+        "Typical properties for number classification are prime or composite, even or odd, perfect squares or cubes, and divisibility by a common number.",
+        "For word classification, look at category (all fruits, all metals), use, living or non-living, and parts of a whole.",
+        "If two different properties seem possible, choose the one that leaves exactly one option out; that is the answer the examiner intended."
+      ]
+    },
+    {
+      "h": "Number Series and Letter Series",
+      "points": [
+        "First check the differences between consecutive terms; if the differences do not form a pattern, check the second differences.",
+        "If the numbers grow quickly, look for multiplication or powers, for example 2, 6, 18, 54, 162 is a series in which each term is multiplied by 3.",
+        "Many series are built from n², n³, n² ± 1 or n(n + 1), for example 2, 6, 12, 20, 30 is 1×2, 2×3, 3×4, 4×5, 5×6, so the next term is 42.",
+        "If the pattern is not clear, check for two alternate series mixed together by looking at the 1st, 3rd, 5th terms and the 2nd, 4th, 6th terms separately.",
+        "Memorise alphabet positions in blocks using the word EJOTY: E = 5, J = 10, O = 15, T = 20, Y = 25.",
+        "The opposite (reverse) letter of any letter has position 27 minus its position, so A ↔ Z, B ↔ Y, M ↔ N and so on.",
+        "In letter series such as A, C, E, G, ?, convert letters to numbers (1, 3, 5, 7), find the pattern (+2) and convert back, giving I.",
+        "For wrong-number questions, test the pattern on most of the terms; the term that breaks a pattern followed by all the others is the wrong one."
+      ]
+    },
+    {
+      "h": "Coding–Decoding and Mathematical Operations",
+      "points": [
+        "In letter-shift coding, each letter moves forward or backward by a fixed number of places, for example CAT coded as DBU uses +1 for every letter.",
+        "The shift can also change from letter to letter (+1, +2, +3 …), so always compare each letter of the word with its code separately.",
+        "In opposite-letter coding, each letter is replaced by its reverse letter, for example DOG becomes WLT because D ↔ W, O ↔ L and G ↔ T.",
+        "In number coding, letters are often replaced by their alphabet positions, or by the sum or product of those positions.",
+        "In word–code matching (sentence coding), compare two sentences that share one word; the code common to both sentences belongs to the common word.",
+        "In mathematical operation questions, first replace the symbols or signs as given in the question and only then solve.",
+        "After replacing signs, always follow the BODMAS order: Brackets, Of (orders), Division, Multiplication, Addition, Subtraction.",
+        "When asked which two signs must be interchanged to make an equation correct, try each option one by one and evaluate it with BODMAS."
+      ]
+    },
+    {
+      "h": "Blood Relations",
+      "points": [
+        "Always draw a family tree: write males and females with different marks (for example + for male and − for female), use a horizontal line for a couple and a vertical line for parent and child.",
+        "Start from the last person mentioned in a sentence like 'A is the son of B's father's only daughter' and move backwards towards the first person.",
+        "Father's or mother's brother is an uncle, their sister is an aunt, and their children are cousins.",
+        "Father's father is the paternal grandfather, and mother's father is the maternal grandfather.",
+        "Brother's wife is a sister-in-law, wife's brother is a brother-in-law, and son's wife is a daughter-in-law.",
+        "The gender of a person cannot be decided from a name alone unless the question gives it; a word like 'son', 'mother' or 'husband' is needed.",
+        "In coded blood relations (such as A + B means A is the father of B), decode the symbols one at a time and add each relation to the tree.",
+        "If information is not enough to fix gender or relation, the correct option is often 'cannot be determined', so do not assume anything."
+      ]
+    },
+    {
+      "h": "Direction Sense and Order & Ranking",
+      "points": [
+        "Draw a small compass first with North at the top, East on the right, South at the bottom and West on the left; the four corner directions are NE, SE, SW and NW.",
+        "A right turn is a 90° clockwise turn and a left turn is a 90° anticlockwise turn from the direction the person is facing at that moment.",
+        "Use Pythagoras for the shortest distance, for example walking 3 km north and then 4 km east puts a person 5 km from the start, in the north-east direction.",
+        "In the morning the Sun is in the east, so shadows fall towards the west, and in the evening the Sun is in the west, so shadows fall towards the east.",
+        "In ranking, total number of persons = rank from top + rank from bottom − 1, for example a person who is 15th from the top and 21st from the bottom is in a row of 35.",
+        "Rank from bottom = total − rank from top + 1, and the same rule applies to left and right positions in a row.",
+        "The number of persons between two people in a row is (difference of their positions from the same end) − 1, when both positions are counted from the same end.",
+        "When two people interchange positions, use the person whose both old and new positions are known to find the total."
+      ]
+    },
+    {
+      "h": "Syllogism (Venn Diagram Method)",
+      "points": [
+        "Draw the statements as Venn diagrams: 'All A are B' puts circle A inside circle B, 'Some A are B' shows two overlapping circles and 'No A is B' shows two separate circles.",
+        "A conclusion follows only if it is true in every possible diagram that fits the statements, not just in the first one you draw.",
+        "'All A are B' and 'All B are C' give the definite conclusion 'All A are C'.",
+        "'All A are B' allows the conclusion 'Some B are A' and 'Some A are B', but not 'All B are A'.",
+        "'Some A are B' can be reversed as 'Some B are A', and 'No A is B' can be reversed as 'No B is A'.",
+        "Two particular statements (both beginning with 'Some') do not give any definite conclusion between the end terms.",
+        "A 'possibility' conclusion (such as 'Some A being C is a possibility') follows if at least one valid diagram shows it and it does not contradict any statement.",
+        "When two conclusions are such that exactly one of them must be true (for example 'Some A are C' and 'No A is C'), the answer is 'either I or II follows'."
+      ]
+    },
+    {
+      "h": "Seating Arrangement and Puzzles",
+      "points": [
+        "Read all the clues once, then start with the most definite clue, such as a fixed position, the end of a row or a person sitting opposite a named person.",
+        "In a straight row with everyone facing north, the left of a person is towards the west and the right is towards the east; if they face south, these are reversed.",
+        "In a circle with everyone facing the centre, moving to the left means moving clockwise and moving to the right means moving anticlockwise.",
+        "If people face away from the centre, left and right are reversed compared with facing the centre.",
+        "When a clue gives two possibilities, draw both cases side by side and remove the one that clashes with a later clue.",
+        "Store negative clues (such as 'P does not sit next to Q') separately and use them at the end to eliminate cases.",
+        "For floor, box or day-based puzzles, draw a table with the fixed positions (floors, days or months) as rows and fill in names and attributes as clues allow.",
+        "Do not spend too long on one puzzle in the exam; if the first clues do not fix any position, move on and return later."
+      ]
+    },
+    {
+      "h": "Calendar and Clock",
+      "points": [
+        "Odd days are the extra days beyond complete weeks; an ordinary year has 365 days = 52 weeks + 1 odd day and a leap year has 366 days = 52 weeks + 2 odd days.",
+        "A year is a leap year if it is divisible by 4, but a century year is a leap year only if it is divisible by 400, so 2000 was a leap year and 1900 was not.",
+        "Odd days in 100 years = 5, in 200 years = 3, in 300 years = 1 and in 400 years = 0, which is why the calendar pattern repeats every 400 years.",
+        "To find the day after n days, divide n by 7 and move forward by the remainder, for example 100 days after a Monday is a Wednesday because 100 leaves remainder 2.",
+        "Useful reference dates are 1 January 2001 (Monday) and 15 August 1947 (Friday).",
+        "An ordinary year's calendar repeats after 6 or 11 years depending on its position after the last leap year, and a leap year's calendar repeats after 28 years (within the same century).",
+        "Angle between the clock hands at H hours M minutes = |30H − 5.5M| degrees (subtract from 360° if it exceeds 180°), for example at 3:20 the angle is |90 − 110| = 20°.",
+        "The minute hand moves 6° per minute and the hour hand 0.5° per minute, so the minute hand gains 5.5° per minute over the hour hand.",
+        "The hands coincide 11 times in 12 hours (22 times a day), once every 720/11 = 65 5/11 minutes, for example between 3 and 4 o'clock they coincide at 16 4/11 minutes past 3.",
+        "The hands are at right angles 44 times a day and in opposite directions 22 times a day; for a mirror image of a clock, actual time = 12:00 − time shown, for example a mirror reading of 3:15 means the actual time is 8:45."
+      ]
+    },
+    {
+      "h": "Mirror Image, Water Image and Paper Folding",
+      "points": [
+        "A mirror placed on the right or left of an object reverses it from left to right, while the top and bottom stay the same.",
+        "A water image (mirror kept below the object) reverses it from top to bottom, while left and right stay the same.",
+        "Capital letters symmetric about a vertical line, such as A, H, I, M, O, T, U, V, W, X and Y, look the same in a vertical mirror.",
+        "Capital letters symmetric about a horizontal line, such as B, C, D, E, H, I, K, O and X, look the same in a water image.",
+        "For a mirror image of a word or number, reverse the order of the characters and also flip each character from left to right.",
+        "In paper folding and punching, each fold doubles the number of layers, so one hole punched through paper folded twice gives four holes after opening.",
+        "When unfolding, the holes appear as reflections of each other about every fold line, so open the folds one by one in the reverse order of folding.",
+        "For paper cutting questions, imagine the cut shape reflected across each fold line and eliminate options that are not symmetric about those lines."
+      ]
+    },
+    {
+      "h": "Statement–Conclusion and Logical Reasoning",
+      "points": [
+        "Treat the statement as true even if it seems wrong in real life, and judge the conclusion only on the basis of the statement given.",
+        "A conclusion follows only if it is directly supported by or logically implied by the statement, not if it merely seems reasonable.",
+        "Conclusions with extreme words such as 'only', 'all', 'always', 'never' or 'best' usually do not follow unless the statement itself is that strong.",
+        "An assumption is something the speaker takes for granted before making the statement, and it is usually unstated.",
+        "In a course of action question, an action follows if it is practical, legal and directly reduces the problem described in the statement.",
+        "In cause and effect questions, the cause must come before the effect in time and must be able to produce it.",
+        "For 'strong and weak argument' questions, a strong argument is directly related to the issue and gives a sound reason, while a weak one is vague, emotional or only partly related.",
+        "Use elimination: strike out clearly wrong conclusions first, which often leaves only one correct option."
+      ]
+    }
+  ],
+  "quick_revision": [
+    "EJOTY: E = 5, J = 10, O = 15, T = 20, Y = 25.",
+    "Opposite letter position = 27 − position (A ↔ Z, M ↔ N).",
+    "Check differences, then second differences, then alternate terms in a series.",
+    "Follow BODMAS after replacing symbols in mathematical operations.",
+    "Draw a family tree with gender marks for blood relations.",
+    "Right turn = clockwise 90°; left turn = anticlockwise 90°.",
+    "Morning shadow falls west; evening shadow falls east.",
+    "Total in row = rank from top + rank from bottom − 1.",
+    "All A are B + All B are C gives All A are C.",
+    "Two 'Some' statements give no definite conclusion.",
+    "Facing the centre of a circle: left = clockwise.",
+    "Ordinary year = 1 odd day; leap year = 2 odd days.",
+    "Century year is leap only if divisible by 400.",
+    "Odd days: 100 yrs = 5, 200 yrs = 3, 300 yrs = 1, 400 yrs = 0.",
+    "Clock angle = |30H − 5.5M|.",
+    "Hands coincide every 65 5/11 minutes, 22 times a day.",
+    "Mirror clock: actual time = 12:00 − mirror time.",
+    "Mirror flips left–right; water image flips top–bottom.",
+    "Treat the statement as true; judge only from it."
+  ]
+}
