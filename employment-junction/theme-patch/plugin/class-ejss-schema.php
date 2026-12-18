@@ -204,6 +204,46 @@ class EJSS_Schema {
 		return array( '@type' => 'BreadcrumbList', 'itemListElement' => $list );
 	}
 
+	/** Plain visible text of the post body (lower-case, single spaces). */
+	protected static function visible_text( $post ) {
+		$h = preg_replace( '#<(style|script)[^>]*>.*?</\\1>#si', ' ', (string) $post->post_content );
+		$t = html_entity_decode( wp_strip_all_tags( $h ), ENT_QUOTES, 'UTF-8' );
+		return strtolower( preg_replace( '/\s+/u', ' ', $t ) );
+	}
+
+	/** True if a Y-m-d date appears in the text in a common Indian format. */
+	protected static function date_visible( $ymd, $text ) {
+		$ts = strtotime( $ymd );
+		if ( ! $ts ) {
+			return false;
+		}
+		foreach ( array( 'j F Y', 'd F Y', 'd.m.Y', 'd/m/Y', 'd-m-Y', 'j M Y', 'd M Y', 'F j, Y' ) as $f ) {
+			if ( false !== strpos( $text, strtolower( gmdate( $f, $ts ) ) ) ) {
+				return true;
+			}
+		}
+		return false;
+	}
+
+	/** True if a rupee amount appears in the text (plain, 1,23,456 or 123,456). */
+	protected static function amount_visible( $n, $text ) {
+		$n = (int) $n;
+		if ( $n <= 0 ) {
+			return false;
+		}
+		$plain = (string) $n;
+		$intl  = number_format( $n );
+		$last3 = substr( $plain, -3 );
+		$rest  = substr( $plain, 0, -3 );
+		$ind   = '' === $rest ? $last3 : preg_replace( '/\B(?=(\d{2})+(?!\d))/', ',', $rest ) . ',' . $last3;
+		foreach ( array_unique( array( $plain, $intl, $ind ) ) as $v ) {
+			if ( preg_match( '/(?<![\d,])' . preg_quote( $v, '/' ) . '(?![\d,]*\d)/', $text ) ) {
+				return true;
+			}
+		}
+		return false;
+	}
+
 	/**
 	 * JobPosting — only returned if the five required fields are present.
 	 * Returns null otherwise so we never emit invalid markup.
@@ -221,6 +261,11 @@ class EJSS_Schema {
 
 		// Guard: required fields.
 		if ( ! $title || ! $description || ! $org || ! ( $location || $state ) ) {
+			return null;
+		}
+		// Expired vacancy: Google says remove JobPosting once the application window closes.
+		// The page falls back to Article; EJSS_Core_SEO noindexes it 12 days later unless updated.
+		if ( class_exists( 'EJSS_Core_SEO' ) && ( EJSS_Core_SEO::job_expired( $post ) || EJSS_Core_SEO::should_noindex( $post ) ) ) {
 			return null;
 		}
 
@@ -249,7 +294,10 @@ class EJSS_Schema {
 		if ( ! $valid_through ) {
 			$valid_through = get_post_meta( $post->ID, 'ej_last_date', true );
 		}
-		if ( $valid_through ) {
+		// Visible-match rule (Dec 2026, Search Central advice): markup must match what the
+		// reader sees. Only emit validThrough / baseSalary when the page text states them.
+		$visible = self::visible_text( $post );
+		if ( $valid_through && self::date_visible( $valid_through, $visible ) ) {
 			$schema['validThrough'] = $valid_through . 'T23:59:59+05:30';
 		}
 
@@ -265,7 +313,7 @@ class EJSS_Schema {
 
 		$smin = get_post_meta( $post->ID, 'ej_salary_min', true );
 		$smax = get_post_meta( $post->ID, 'ej_salary_max', true );
-		if ( $smin || $smax ) {
+		if ( ( $smin || $smax ) && self::amount_visible( $smin ? $smin : $smax, $visible ) && ( ! ( $smin && $smax ) || self::amount_visible( $smax, $visible ) ) ) {
 			$value = array( '@type' => 'QuantitativeValue', 'unitText' => 'MONTH' );
 			if ( $smin && $smax ) {
 				$value['minValue'] = (int) $smin;
