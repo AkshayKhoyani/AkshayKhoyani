@@ -29,6 +29,12 @@ add_action( 'parse_request', function () {
 			esc_html( wp_strip_all_tags( get_the_title( $p ) ) )
 		);
 	}
+	if ( ! $q->posts ) {
+		// No posts in the last 48h (posting paused): list the latest updates as plain URLs so the sitemap is never empty.
+		foreach ( get_posts( array( 'post_type' => array( 'ej_job', 'ej_result', 'ej_admit_card', 'ej_answer_key' ), 'post_status' => 'publish', 'numberposts' => 20 ) ) as $p ) {
+			printf( "<url><loc>%s</loc><lastmod>%s</lastmod></url>\n", esc_url( get_permalink( $p ) ), esc_html( get_post_modified_time( 'c', true, $p ) ) );
+		}
+	}
 	echo '</urlset>';
 	exit;
 }, 0 );

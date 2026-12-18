@@ -330,10 +330,26 @@ class EJSS_Schema {
 
 		$edu = get_post_meta( $post->ID, 'ej_eligibility', true );
 		if ( $edu ) {
-			$schema['educationRequirements'] = array(
-				'@type'             => 'EducationalOccupationalCredential',
-				'credentialCategory' => wp_strip_all_tags( $edu ),
-			);
+			// Google accepts only fixed credentialCategory values; map the lowest qualification mentioned.
+			$e   = strtolower( wp_strip_all_tags( $edu ) );
+			$cat = '';
+			if ( in_array( $e, array( 'high school', 'associate degree', 'bachelor degree', 'professional certificate', 'postgraduate degree', 'no requirements' ), true ) ) {
+				$cat = $e;
+			} elseif ( preg_match( '/\\b(8th|10th|12th|matric|metric|intermediate|inter\\b|high school|secondary|sslc|hsc|ssc|class\\s*(8|10|12)|literate)/', $e ) ) {
+				$cat = 'high school';
+			} elseif ( preg_match( '/\\b(iti|diploma|certificate|ncvt|scvt|polytechnic)\\b/', $e ) ) {
+				$cat = 'professional certificate';
+			} elseif ( preg_match( '/(post\\s*-?graduat|master|\\bm\\.?\\s?(sc|a|com|tech|e|ba|ca|phil)\\b|\\bmba\\b|\\bph\\.?d|\\bpg\\b)/', $e ) ) {
+				$cat = 'postgraduate degree';
+			} elseif ( preg_match( '/(graduat|bachelor|degree|\\bb\\.?\\s?(sc|a|com|tech|e|ed|ca|ba|pharm)\\b|\\bmbbs\\b|\\bllb\\b|engineering)/', $e ) ) {
+				$cat = 'bachelor degree';
+			}
+			if ( $cat ) {
+				$schema['educationRequirements'] = array(
+					'@type'              => 'EducationalOccupationalCredential',
+					'credentialCategory' => $cat,
+				);
+			}
 		}
 		$schema['applicantLocationRequirements'] = array( '@type' => 'Country', 'name' => 'India' );
 		$schema['directApply'] = false;

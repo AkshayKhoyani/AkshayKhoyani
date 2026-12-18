@@ -195,6 +195,27 @@ $ejh_last_update = $ejh_latest ? ejh_ago( $ejh_latest[0], $ejh_now ) : '';
 		</div>
 	</section>
 
+	<?php
+	$ejh_big = get_posts( array( 'post_type' => 'ej_job', 'post_status' => 'publish', 'post__in' => array( 6849, 6003, 1906, 5298, 2178, 6028, 7030, 5842 ), 'orderby' => 'post__in', 'numberposts' => 8 ) );
+	if ( $ejh_big ) : ?>
+	<section class="ejh-sec">
+		<div class="w">
+			<div class="ejh-h"><h2>🏛️ Badi Bhartiyan 2026 — Poori Jankari</h2><a href="<?php echo esc_url( get_post_type_archive_link( 'ej_job' ) ); ?>">All Jobs →</a></div>
+			<div class="ejh-dl">
+				<?php foreach ( $ejh_big as $p ) :
+					$vac = (int) get_post_meta( $p->ID, 'ej_vacancies', true );
+					$ld  = get_post_meta( $p->ID, 'ej_last_date', true );
+					?>
+					<a href="<?php echo esc_url( get_permalink( $p ) ); ?>">
+						<span class="d"><b><?php echo $vac ? esc_html( number_format_i18n( $vac ) ) : '★'; ?></b><small><?php echo $vac ? 'POSTS' : 'NEW'; ?></small></span>
+						<span class="t"><strong><?php echo esc_html( get_the_title( $p ) ); ?></strong><span>Eligibility, salary, selection process, exam pattern &amp; official links<?php echo $ld ? ' · 📅 Last Date: ' . esc_html( date_i18n( 'j M Y', strtotime( $ld ) ) ) : ''; ?></span></span>
+					</a>
+				<?php endforeach; ?>
+			</div>
+		</div>
+	</section>
+	<?php endif; ?>
+
 	<?php if ( $ejh_open ) : ?>
 	<section class="ejh-sec">
 		<div class="w">
