@@ -38,3 +38,11 @@ add_filter( 'the_content', function ( $html ) {
 
 	return $html;
 }, 30 );
+
+// Styles for the hand-checked "ej-deep" sections on major recruitment pages.
+add_action( 'wp_head', function () {
+	if ( ! is_singular( 'ej_job' ) ) {
+		return;
+	}
+	echo '<style id="ej-deep-css">.ej-deep-card{margin:14px 0 22px}.ej-deep-card img{display:block;width:100%;height:auto;border-radius:14px;box-shadow:0 6px 20px rgba(11,61,145,.12)}.ej-deep-card figcaption{font-size:13px;color:#64748b;margin-top:6px}.ej-steps{counter-reset:s;list-style:none;padding-left:0!important}.ej-steps li{position:relative;padding:10px 12px 10px 48px;margin:0 0 8px;border:1px solid #e2e8f0;border-radius:12px;background:#f8fafc}.ej-steps li:before{counter-increment:s;content:counter(s);position:absolute;left:12px;top:10px;width:26px;height:26px;border-radius:50%;background:#15803d;color:#fff;font-weight:800;font-size:14px;display:grid;place-items:center}</style>' . "\n";
+}, 20 );
