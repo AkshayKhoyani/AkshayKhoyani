@@ -13,3 +13,4 @@ videos/*/*.mp3
 videos/*/*.mp4
 videos/*/cues.json
 *.mp4
+__pycache__/
