@@ -1,0 +1,114 @@
+# autopost — डॉक्यूमेंट्री को YouTube, Facebook, Instagram पर अपने-आप पोस्ट करें
+
+एक कमांड से आपकी तैयार MP4 वीडियो:
+
+| प्लेटफ़ॉर्म | क्या अपलोड होता है | Schedule |
+|---|---|---|
+| **YouTube** | पूरी वीडियो (16:9) + thumbnail, title/description/tags | ✅ YouTube खुद तय समय पर पब्लिक करता है |
+| **Facebook Page** | पूरी वीडियो (या चाहें तो Reel वर्ज़न) | ✅ Facebook खुद तय समय पर पब्लिश करता है |
+| **Instagram** | 9:16 Reel (अपने-आप बनती है, धुंधले बैकग्राउंड के साथ) | ⚠️ API में schedule नहीं — स्क्रिप्ट तय समय तक इंतज़ार करके पोस्ट करती है (24 घंटे के अंदर) |
+
+बड़ी फ़ाइलें टुकड़ों (chunks) में जाती हैं, नेटवर्क गड़बड़ी पर अपने-आप दोबारा कोशिश होती है,
+और एक प्लेटफ़ॉर्म फ़ेल हो तो बाकी पर पोस्ट होती रहती है। आख़िर में सारे लिंक `build/results-*.json` में मिलते हैं।
+
+## 1. इंस्टॉल
+
+ज़रूरत: Python 3.10+ और [ffmpeg](https://ffmpeg.org/download.html)।
+
+```bash
+cd autopost
+```
+
+```bash
+pip install -r requirements.txt
+```
+
+## 2. Credentials (एक बार का काम)
+
+```bash
+cp .env.example .env
+```
+
+फिर `.env` में ये भरें:
+
+### YouTube
+1. [Google Cloud Console](https://console.cloud.google.com/) में नया project बनाएँ → **YouTube Data API v3** Enable करें।
+2. **OAuth consent screen** सेट करें (External), अपना Gmail "Test users" में डालें।
+3. **Credentials → Create OAuth client ID → Desktop app** → Client ID और Secret कॉपी करें।
+4. Refresh token पाने का आसान तरीका: [OAuth Playground](https://developers.google.com/oauthplayground/) →
+   ⚙️ में "Use your own OAuth credentials" चुनें → scope `https://www.googleapis.com/auth/youtube.upload`
+   और `https://www.googleapis.com/auth/youtube` → Authorize → "Exchange authorization code for tokens" → refresh token कॉपी करें।
+
+> ⚠️ जब तक Google आपके API project का audit नहीं करता, API से अपलोड हुई वीडियो **private** रहती हैं।
+> Audit के लिए: <https://support.google.com/youtube/contact/yt_api_form>।
+> Custom thumbnail के लिए चैनल का phone-verified होना ज़रूरी है।
+
+### Facebook + Instagram
+1. Instagram को **Business या Creator** account बनाएँ और अपने Facebook Page से जोड़ें।
+2. [developers.facebook.com](https://developers.facebook.com/apps) पर नया App (Business type) बनाएँ।
+3. [Graph API Explorer](https://developers.facebook.com/tools/explorer/) में ये permissions लेकर token बनाएँ:
+   `pages_show_list`, `pages_read_engagement`, `pages_manage_posts`, `publish_video`,
+   `instagram_basic`, `instagram_content_publish`, `business_management`।
+4. उस token को [long-lived](https://developers.facebook.com/docs/facebook-login/guides/access-long-lived) बनाएँ,
+   फिर `GET /me/accounts` से अपने Page का `id` और `access_token` लें → `FB_PAGE_ID`, `FB_PAGE_TOKEN`।
+5. `GET /{page-id}?fields=instagram_business_account` से `IG_USER_ID` लें।
+
+## 3. हर वीडियो के लिए `post.json`
+
+```bash
+cp post.example.json my-video.json
+```
+
+`video` का path इस JSON फ़ाइल के हिसाब से होता है। मुख्य फ़ील्ड:
+
+| फ़ील्ड | मतलब |
+|---|---|
+| `video` | MP4 फ़ाइल (ज़रूरी) |
+| `title`, `description` | सब जगह के लिए टेक्स्ट |
+| `tags` | YouTube tags |
+| `hashtags` | YouTube description, FB और IG caption के आख़िर में (IG पर 30 तक) |
+| `thumbnail` | YouTube thumbnail; खाली हो तो वीडियो से अपने-आप बनेगा |
+| `schedule` | `2026-12-25T18:00:00+05:30` — timezone ज़रूरी; हटा दें तो अभी पोस्ट |
+| `platforms` | सिर्फ़ जो प्लेटफ़ॉर्म लिखे हैं उन्हीं पर पोस्ट होगी |
+| `instagram.clip_start` / `clip_duration` | Reel किस सेकंड से और कितनी लंबी (अधिकतम 15 मिनट) |
+| `instagram.caption` / `youtube.title` आदि | किसी एक प्लेटफ़ॉर्म के लिए अलग टेक्स्ट |
+
+## 4. चलाएँ
+
+पहले बिना अपलोड के जाँचें (Reel और thumbnail `build/` में बन जाएँगे, उन्हें देख लें):
+
+```bash
+python -m autopost my-video.json --dry-run
+```
+
+असली पोस्ट:
+
+```bash
+python -m autopost my-video.json
+```
+
+सिर्फ़ कुछ प्लेटफ़ॉर्म पर:
+
+```bash
+python -m autopost my-video.json --platforms youtube,facebook
+```
+
+Instagram पर schedule होते हुए भी तुरंत पोस्ट करनी हो:
+
+```bash
+python -m autopost my-video.json --instagram-now
+```
+
+Exit code: `0` सब सफल, `1` कोई प्लेटफ़ॉर्म फ़ेल, `2` post.json/credentials की गलती, `3` ffmpeg की गलती।
+
+## Tests
+
+```bash
+pip install -r requirements-dev.txt
+```
+
+```bash
+python -m pytest -q
+```
+
+Tests नेटवर्क इस्तेमाल नहीं करते; ffmpeg वाले tests असली छोटी वीडियो बनाकर Reel की 1080×1920 साइज़ जाँचते हैं।
