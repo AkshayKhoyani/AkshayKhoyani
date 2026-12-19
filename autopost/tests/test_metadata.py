@@ -51,3 +51,14 @@ def test_caption_fits_instagram_limit_and_keeps_hashtags(post_file):
 def test_platform_caption_override(post_file):
     post = load_post(post_file(platforms={"instagram": {"caption": "छोटा कैप्शन"}}))
     assert social_caption(post, "instagram").startswith("छोटा कैप्शन")
+
+
+def test_short_kind_adds_shorts_tag(post_file):
+    post = load_post(post_file(kind="short", title="होर्मुज़ का सच"))
+    assert post.is_short and youtube_title(post) == "होर्मुज़ का सच #Shorts"
+    assert youtube_title(load_post(post_file(title="x"))) == "x"
+
+
+def test_bad_kind_rejected(post_file):
+    with pytest.raises(PostError, match="kind"):
+        load_post(post_file(kind="story"))

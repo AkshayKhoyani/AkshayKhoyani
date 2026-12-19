@@ -26,7 +26,8 @@ def test_youtube_schedule_forces_private():
     when = datetime(2026, 12, 25, 12, 30, tzinfo=timezone.utc)
     body = youtube.video_body("t", "d", [], privacy="public", publish_at=when)
     assert body["status"] == {"privacyStatus": "private", "publishAt": "2026-12-25T12:30:00Z",
-                              "selfDeclaredMadeForKids": False}
+                              "selfDeclaredMadeForKids": False, "containsSyntheticMedia": True}
+    assert youtube.video_body("t", "d", [], synthetic=False)["status"]["containsSyntheticMedia"] is False
 
 
 def test_youtube_token_error_is_readable():
@@ -96,3 +97,43 @@ def test_no_retry_on_4xx():
     calls = []
     resp = with_retries(lambda: calls.append(1) or FakeResponse(400), sleep=lambda _: None)
     assert resp.status_code == 400 and len(calls) == 1
+
+
+def test_youtube_proxy_mode_sends_basic_header_not_secret():
+    s = FakeSession([("POST", "oauth2", FakeResponse(200, {"access_token": "AT"}))])
+    assert youtube.access_token(s, "cid", "proxy-injected", "rt") == "AT"
+    call = s.calls[0]
+    assert "client_secret" not in call["data"] and call["headers"]["Authorization"].startswith("Basic ")
+
+
+def test_meta_token_goes_in_header_not_body(tmp_path):
+    video = tmp_path / "v.mp4"
+    video.write_bytes(b"01")
+    s = FakeSession([
+        ("POST", "/PAGE/videos", FakeResponse(200, {"upload_session_id": "S", "video_id": "V",
+                                                    "start_offset": "2", "end_offset": "2"})),
+        ("POST", "/PAGE/videos", FakeResponse(200, {"success": True})),
+    ])
+    facebook.upload(s, page_id="PAGE", token="T", version="v21.0", video=video, title="t", description="d")
+    for c in s.calls:
+        assert c["headers"] == {"Authorization": "Bearer T"}
+        assert "access_token" not in c["data"]
+
+
+def test_facebook_reel_flow_scheduled(tmp_path):
+    video = tmp_path / "r.mp4"
+    video.write_bytes(b"reel!")
+    s = FakeSession([
+        ("POST", "/PAGE/video_reels", FakeResponse(200, {"video_id": "R1", "upload_url": "x"})),
+        ("POST", "rupload.facebook.com/video-upload/v21.0/R1", FakeResponse(200, {"success": True})),
+        ("POST", "/PAGE/video_reels", FakeResponse(200, {"success": True})),
+        ("GET", "/R1", FakeResponse(200, {"status": {"video_status": "processing"}})),
+        ("GET", "/R1", FakeResponse(200, {"status": {"video_status": "upcoming"}})),
+    ])
+    when = datetime.now(timezone.utc) + timedelta(hours=2)
+    vid = facebook.upload_reel(s, page_id="PAGE", token="T", version="v21.0", video=video,
+                               description="cap", schedule=when, sleep=lambda _: None)
+    assert vid == "R1"
+    assert s.calls[1]["headers"] == {"Authorization": "OAuth T", "offset": "0", "file_size": "5"}
+    finish = s.calls[2]["data"]
+    assert finish["video_state"] == "SCHEDULED" and finish["scheduled_publish_time"] == str(int(when.timestamp()))

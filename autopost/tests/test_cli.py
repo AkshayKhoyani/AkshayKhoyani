@@ -98,3 +98,29 @@ def test_settings_reads_dotenv_and_env_wins(tmp_path):
     assert cfg.ig_token == "tok"
     assert cfg.missing_for("instagram") == [] and cfg.missing_for("youtube") == [
         "YOUTUBE_CLIENT_ID", "YOUTUBE_CLIENT_SECRET", "YOUTUBE_REFRESH_TOKEN"]
+
+
+def test_short_uses_vertical_video_directly_and_rejects_long_shorts(tmp_path):
+    import subprocess
+    from autopost import media
+    vert = tmp_path / "short.mp4"
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "lavfi", "-i",
+                    "testsrc=size=360x640:rate=30:duration=2", "-c:v", "libx264", "-pix_fmt", "yuv420p", str(vert)],
+                   check=True)
+    p = tmp_path / "post.json"
+    p.write_text(json.dumps({"video": vert.name, "title": "T", "kind": "short"}), encoding="utf-8")
+    post = load_post(p)
+    prep = cli.prepare_media(post, ["youtube", "facebook", "instagram"], tmp_path / "b")
+    assert prep.reel_video == post.video and prep.thumbnail is None
+
+    long = tmp_path / "long.mp4"
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "lavfi", "-i",
+                    "testsrc=size=360x640:rate=5:duration=181", "-c:v", "libx264", "-preset", "ultrafast",
+                    "-pix_fmt", "yuv420p", str(long)], check=True)
+    p.write_text(json.dumps({"video": long.name, "title": "T", "kind": "short"}), encoding="utf-8")
+    try:
+        cli.prepare_media(load_post(p), ["youtube"], tmp_path / "b")
+    except media.MediaError as exc:
+        assert "3 मिनट" in str(exc)
+    else:
+        raise AssertionError("3 मिनट से लंबा Short रुकना चाहिए था")

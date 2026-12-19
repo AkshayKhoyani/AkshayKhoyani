@@ -47,3 +47,16 @@ def with_retries(call: Callable[[], requests.Response], attempts: int = 4,
     if resp is not None:
         return resp
     raise UploadError(f"नेटवर्क गड़बड़ी: {last_exc}")
+
+
+PROXY_TOKEN = "proxy-injected"
+
+
+def is_proxy(value: str) -> bool:
+    """Cloud environment में token proxy अपने-आप जोड़ता है; script के पास असली token नहीं होता।"""
+    return value.strip().lower() == PROXY_TOKEN
+
+
+def bearer(token: str) -> dict[str, str]:
+    """Graph API को token header में भेजें (URL/body में नहीं) — proxy भी इसी header को बदलता है।"""
+    return {"Authorization": f"Bearer {token}"}

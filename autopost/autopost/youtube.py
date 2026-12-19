@@ -8,7 +8,7 @@ from typing import Any
 
 import requests
 
-from .http import UploadError, describe, with_retries
+from .http import UploadError, describe, is_proxy, with_retries
 
 TOKEN_URL = "https://oauth2.googleapis.com/token"
 UPLOAD_URL = "https://www.googleapis.com/upload/youtube/v3/videos"
@@ -17,10 +17,14 @@ CHUNK = 8 * 1024 * 1024  # 256 KiB का गुणज होना ज़रू
 
 
 def access_token(session: requests.Session, client_id: str, client_secret: str, refresh_token: str) -> str:
-    resp = session.post(TOKEN_URL, data={
-        "client_id": client_id, "client_secret": client_secret,
-        "refresh_token": refresh_token, "grant_type": "refresh_token",
-    }, timeout=30)
+    data = {"client_id": client_id, "refresh_token": refresh_token, "grant_type": "refresh_token"}
+    headers = {}
+    if is_proxy(client_secret):
+        # Cloud environment: client_id:secret proxy एक Basic header में जोड़ता है।
+        headers["Authorization"] = "Basic cHJveHk6cHJveHk="
+    else:
+        data["client_secret"] = client_secret
+    resp = session.post(TOKEN_URL, data=data, headers=headers, timeout=30)
     if resp.status_code != 200:
         raise UploadError(f"YouTube token नहीं मिला — {describe(resp)}")
     return resp.json()["access_token"]
@@ -28,14 +32,17 @@ def access_token(session: requests.Session, client_id: str, client_secret: str, 
 
 def video_body(title: str, description: str, tags: list[str], *, privacy: str = "public",
                category_id: str = "27", publish_at: datetime | None = None,
-               language: str | None = None, made_for_kids: bool = False) -> dict[str, Any]:
+               language: str | None = None, made_for_kids: bool = False,
+               synthetic: bool = True) -> dict[str, Any]:
     snippet: dict[str, Any] = {"title": title, "description": description, "categoryId": str(category_id)}
     if tags:
         snippet["tags"] = tags
     if language:
         snippet["defaultLanguage"] = language
         snippet["defaultAudioLanguage"] = language
-    status: dict[str, Any] = {"privacyStatus": privacy, "selfDeclaredMadeForKids": made_for_kids}
+    # containsSyntheticMedia = YouTube का "Altered or synthetic content" निशान (AI से बनी आवाज़/तस्वीरें)।
+    status: dict[str, Any] = {"privacyStatus": privacy, "selfDeclaredMadeForKids": made_for_kids,
+                              "containsSyntheticMedia": synthetic}
     if publish_at is not None:
         # तय समय पर पब्लिश के लिए वीडियो पहले private रहना चाहिए।
         status["privacyStatus"] = "private"

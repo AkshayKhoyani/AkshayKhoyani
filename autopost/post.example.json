@@ -1,9 +1,21 @@
 {
+  "kind": "full",
+  "ai_generated": true,
   "video": "documentary.mp4",
   "title": "गाँव की अनकही कहानी | Hindi Documentary",
   "description": "इस डॉक्यूमेंट्री में हम एक ऐसे गाँव की यात्रा करते हैं…\n\nपूरी कहानी देखें और अपनी राय कमेंट में बताएँ।",
-  "tags": ["hindi documentary", "documentary", "india", "village life"],
-  "hashtags": ["documentary", "hindidocumentary", "india", "storytelling"],
+  "tags": [
+    "hindi documentary",
+    "documentary",
+    "india",
+    "village life"
+  ],
+  "hashtags": [
+    "documentary",
+    "hindidocumentary",
+    "india",
+    "storytelling"
+  ],
   "thumbnail": null,
   "schedule": "2026-12-25T18:00:00+05:30",
   "platforms": {
@@ -18,7 +30,7 @@
     },
     "instagram": {
       "clip_start": 0,
-      "clip_duration": 60,
+      "clip_duration": null,
       "share_to_feed": true,
       "caption": null
     }

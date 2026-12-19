@@ -42,14 +42,31 @@ def log(msg: str) -> None:
     print(msg, flush=True)
 
 
+SHORTS_MAX_SECONDS = 180
+
+
 def prepare_media(post: Post, platforms: list[str], out_dir: Path) -> Prepared:
     prep = Prepared(main_video=post.video, thumbnail=post.thumbnail)
     stem = post.video.stem
+    if post.is_short:
+        info = media.probe(post.video)
+        if info.is_vertical:
+            prep.reel_video = post.video
+        else:
+            log("🎬 Short को 9:16 में बदला जा रहा है…")
+            ig = post.options("instagram")
+            prep.reel_video = media.make_reel(post.video, out_dir / f"{stem}-vertical.mp4",
+                                              start=ig.get("clip_start", 0), duration=ig.get("clip_duration"))
+        if "youtube" in platforms:
+            length = media.probe(prep.reel_video).duration
+            if length > SHORTS_MAX_SECONDS:
+                raise media.MediaError(f"YouTube Short 3 मिनट तक की होनी चाहिए, यह {length:.0f} सेकंड की है")
+        return prep
     if "instagram" in platforms or post.options("facebook").get("use_reel_version"):
         ig = post.options("instagram")
         log("🎬 Reel (9:16) वर्ज़न बन रहा है…")
         prep.reel_video = media.make_reel(post.video, out_dir / f"{stem}-reel.mp4",
-                                          start=ig.get("clip_start", 0), duration=ig.get("clip_duration", 60))
+                                          start=ig.get("clip_start", 0), duration=ig.get("clip_duration"))
     if "youtube" in platforms and prep.thumbnail is None:
         log("🖼️  Thumbnail बन रहा है…")
         prep.thumbnail = media.make_thumbnail(post.video, out_dir / f"{stem}-thumb.jpg")
@@ -62,11 +79,14 @@ def post_youtube(s: requests.Session, cfg: Settings, post: Post, prep: Prepared)
     body = youtube.video_body(youtube_title(post), youtube_description(post), youtube_tags(post),
                               privacy=opts.get("privacy", "public"), category_id=opts.get("category_id", "27"),
                               publish_at=post.schedule, language=opts.get("language"),
-                              made_for_kids=bool(opts.get("made_for_kids", False)))
-    log("⬆️  YouTube पर अपलोड हो रहा है…")
-    vid = youtube.upload(s, token, prep.main_video, body)
-    res = Result("youtube", True, url=f"https://youtu.be/{vid}", id=vid)
-    if prep.thumbnail:
+                              made_for_kids=bool(opts.get("made_for_kids", False)),
+                              synthetic=post.ai_generated)
+    video = prep.reel_video if post.is_short and prep.reel_video else prep.main_video
+    log("⬆️  YouTube " + ("Short" if post.is_short else "") + " अपलोड हो रहा है…")
+    vid = youtube.upload(s, token, video, body)
+    url = f"https://youtube.com/shorts/{vid}" if post.is_short else f"https://youtu.be/{vid}"
+    res = Result("youtube", True, url=url, id=vid)
+    if prep.thumbnail and not post.is_short:
         try:
             youtube.set_thumbnail(s, token, vid, prep.thumbnail)
         except UploadError as exc:
@@ -76,6 +96,12 @@ def post_youtube(s: requests.Session, cfg: Settings, post: Post, prep: Prepared)
 
 def post_facebook(s: requests.Session, cfg: Settings, post: Post, prep: Prepared) -> Result:
     opts = post.options("facebook")
+    if post.is_short:
+        log("⬆️  Facebook Reel अपलोड हो रही है…")
+        vid = facebook.upload_reel(s, page_id=cfg.fb_page_id, token=cfg.fb_page_token, version=cfg.graph_version,
+                                   video=prep.reel_video, description=social_caption(post, "facebook", limit=2200),
+                                   schedule=post.schedule)
+        return Result("facebook", True, url=f"https://www.facebook.com/reel/{vid}", id=vid)
     video = prep.reel_video if opts.get("use_reel_version") and prep.reel_video else prep.main_video
     log("⬆️  Facebook Page पर अपलोड हो रहा है…")
     vid = facebook.upload(s, page_id=cfg.fb_page_id, token=cfg.fb_page_token, version=cfg.graph_version,
@@ -120,7 +146,7 @@ HANDLERS = {"youtube": post_youtube, "facebook": post_facebook}
 
 
 def plan_text(post: Post, platforms: list[str], prep: Prepared | None) -> str:
-    lines = [f"वीडियो: {post.video}", f"Schedule: {post.schedule.isoformat() if post.schedule else 'अभी'}"]
+    lines = [f"प्रकार: {'Short/Reel' if post.is_short else 'पूरी डॉक्यूमेंट्री'}", f"वीडियो: {post.video}", f"Schedule: {post.schedule.isoformat() if post.schedule else 'अभी'}"]
     if prep:
         lines += [f"Reel: {prep.reel_video or '-'}", f"Thumbnail: {prep.thumbnail or '-'}"]
     for p in platforms:

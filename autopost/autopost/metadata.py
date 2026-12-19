@@ -31,6 +31,12 @@ class Post:
     thumbnail: Path | None = None
     schedule: datetime | None = None
     platforms: dict[str, dict[str, Any]] = field(default_factory=dict)
+    kind: str = "full"          # "full" = पूरी डॉक्यूमेंट्री, "short" = Shorts/Reel
+    ai_generated: bool = True   # YouTube पर "synthetic content" निशान
+
+    @property
+    def is_short(self) -> bool:
+        return self.kind == "short"
 
     def options(self, platform: str) -> dict[str, Any]:
         return self.platforms.get(platform, {}) or {}
@@ -82,7 +88,13 @@ def load_post(path: str | Path) -> Post:
     if unknown:
         raise PostError(f"अनजान प्लेटफ़ॉर्म: {', '.join(sorted(unknown))}")
 
+    kind = str(data.get("kind", "full")).strip().lower()
+    if kind not in ("full", "short"):
+        raise PostError(f"'kind' सिर्फ़ 'full' या 'short' हो सकता है, मिला: {kind!r}")
+
     return Post(
+        kind=kind,
+        ai_generated=bool(data.get("ai_generated", True)),
         video=video,
         title=str(data["title"]).strip(),
         description=str(data.get("description", "")).strip(),
@@ -102,8 +114,10 @@ def _truncate(text: str, limit: int) -> str:
 
 def youtube_title(post: Post) -> str:
     # YouTube API title/description में < और > स्वीकार नहीं करता।
-    title = post.options("youtube").get("title") or post.title
-    return _truncate(title.replace("<", "").replace(">", ""), YT_TITLE_MAX)
+    title = (post.options("youtube").get("title") or post.title).replace("<", "").replace(">", "")
+    if post.is_short and "#shorts" not in title.lower():
+        return _truncate(title, YT_TITLE_MAX - len(" #Shorts")) + " #Shorts"
+    return _truncate(title, YT_TITLE_MAX)
 
 
 def youtube_description(post: Post) -> str:

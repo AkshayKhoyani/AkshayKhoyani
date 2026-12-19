@@ -13,7 +13,7 @@ import requests
 
 from . import youtube
 from .config import Settings
-from .http import UploadError, describe
+from .http import UploadError, bearer, describe, is_proxy
 
 GRAPH = "https://graph.facebook.com"
 FB_NEEDED = {"pages_manage_posts", "pages_read_engagement", "publish_video"}
@@ -57,10 +57,12 @@ def _expiry(data: dict) -> str:
 
 
 def check_facebook(s: requests.Session, cfg: Settings) -> list[str]:
-    r = s.get(f"{GRAPH}/{cfg.graph_version}/{cfg.fb_page_id}",
-              params={"fields": "name", "access_token": cfg.fb_page_token}, timeout=30)
+    r = s.get(f"{GRAPH}/{cfg.graph_version}/{cfg.fb_page_id}", headers=bearer(cfg.fb_page_token),
+              params={"fields": "name"}, timeout=30)
     if r.status_code != 200:
         raise UploadError(f"Page नहीं पढ़ा गया — {describe(r)}")
+    if is_proxy(cfg.fb_page_token):
+        return [f"Page: {r.json().get('name')}", "Token: environment के proxy से (expiry की जाँच यहाँ से नहीं हो सकती)"]
     data = token_info(s, cfg, cfg.fb_page_token)
     lines = [f"Page: {r.json().get('name')}", f"Token type: {data.get('type')}", f"Token: {_expiry(data)}"]
     if data.get("type") != "PAGE":
@@ -73,16 +75,17 @@ def check_facebook(s: requests.Session, cfg: Settings) -> list[str]:
 
 def check_instagram(s: requests.Session, cfg: Settings) -> list[str]:
     v = cfg.graph_version
-    r = s.get(f"{GRAPH}/{v}/{cfg.ig_user_id}", params={"fields": "username", "access_token": cfg.ig_token}, timeout=30)
+    r = s.get(f"{GRAPH}/{v}/{cfg.ig_user_id}", headers=bearer(cfg.ig_token), params={"fields": "username"}, timeout=30)
     if r.status_code != 200:
         raise UploadError(f"Instagram account नहीं पढ़ा गया — {describe(r)}")
     lines = [f"Instagram: @{r.json().get('username')}"]
-    data = token_info(s, cfg, cfg.ig_token)
-    missing = IG_NEEDED - set(data.get("scopes", []))
+    missing = set()
+    if not is_proxy(cfg.ig_token):
+        missing = IG_NEEDED - set(token_info(s, cfg, cfg.ig_token).get("scopes", []))
     if missing:
         lines.append(f"⚠️  permissions कम हैं: {', '.join(sorted(missing))} — Prompt 3 का step 4-6 करें")
     lim = s.get(f"{GRAPH}/{v}/{cfg.ig_user_id}/content_publishing_limit",
-                params={"fields": "quota_usage,config", "access_token": cfg.ig_token}, timeout=30)
+                headers=bearer(cfg.ig_token), params={"fields": "quota_usage,config"}, timeout=30)
     if lim.status_code == 200 and lim.json().get("data"):
         d = lim.json()["data"][0]
         lines.append(f"आज की पोस्ट: {d.get('quota_usage', 0)}/{d.get('config', {}).get('quota_total', '?')}")

@@ -73,6 +73,8 @@ cp post.example.json my-video.json
 
 | फ़ील्ड | मतलब |
 |---|---|
+| `kind` | `full` = पूरी डॉक्यूमेंट्री, `short` = Shorts/Reel (YouTube Short + Facebook Reel + Instagram Reel); देखें `post.short.example.json` |
+| `ai_generated` | `true` हो तो YouTube पर "Altered or synthetic content" निशान लगता है (डिफ़ॉल्ट `true`) |
 | `video` | MP4 फ़ाइल (ज़रूरी) |
 | `title`, `description` | सब जगह के लिए टेक्स्ट |
 | `tags` | YouTube tags |
@@ -80,7 +82,7 @@ cp post.example.json my-video.json
 | `thumbnail` | YouTube thumbnail; खाली हो तो वीडियो से अपने-आप बनेगा |
 | `schedule` | `2026-12-25T18:00:00+05:30` — timezone ज़रूरी; हटा दें तो अभी पोस्ट |
 | `platforms` | सिर्फ़ जो प्लेटफ़ॉर्म लिखे हैं उन्हीं पर पोस्ट होगी |
-| `instagram.clip_start` / `clip_duration` | Reel किस सेकंड से और कितनी लंबी (अधिकतम 15 मिनट) |
+| `instagram.clip_start` / `clip_duration` | Reel किस सेकंड से और कितनी लंबी; खाली (`null`) = पूरी वीडियो, अधिकतम 15 मिनट |
 | `instagram.caption` / `youtube.title` आदि | किसी एक प्लेटफ़ॉर्म के लिए अलग टेक्स्ट |
 
 ## 4. चलाएँ
@@ -122,3 +124,17 @@ python -m pytest -q
 ```
 
 Tests नेटवर्क इस्तेमाल नहीं करते; ffmpeg वाले tests असली छोटी वीडियो बनाकर Reel की 1080×1920 साइज़ जाँचते हैं।
+
+## Cloud environment (proxy) में चलाना
+
+जहाँ tokens environment के network secrets में रखे हों, वहाँ script को असली token नहीं चाहिए।
+`.env` या environment variables में ये लिखें — proxy हर request में असली token जोड़ देता है:
+
+```
+FB_PAGE_TOKEN=proxy-injected
+YOUTUBE_CLIENT_SECRET=proxy-injected
+```
+
+- Meta: `graph.facebook.com`, `graph-video.facebook.com`, `rupload.facebook.com` — तीनों host के लिए Page token (Bearer)।
+- YouTube: `oauth2.googleapis.com` के लिए Basic credential (username = client ID, password = client secret)।
+  `YOUTUBE_CLIENT_ID` और `YOUTUBE_REFRESH_TOKEN` environment variables में रहते हैं।
