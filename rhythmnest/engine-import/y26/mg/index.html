@@ -1,0 +1,8 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>body{margin:0;background:#000}canvas{display:block}</style></head>
+<body><canvas id="c"></canvas>
+<script src="/y26/mg/words.js"></script><script src="/y26/clips/manifest.js"></script><script src="/y26/mg/geo.js"></script><script src="/y26/mg/engine.js"></script><script src="/y26/mg/vid.js"></script><script src="/y26/mg/timeline.js"></script>
+<script>
+(async()=>{ await document.fonts.load('800 40px "Noto Sans Devanagari"'); await document.fonts.load('900 40px "Inter Display"');
+ await loadImages(IMGS); buildTimeline(); autoCues(); CUES.sort((a,b)=>a.t-b.t); window.READY=true; })().catch(e=>{window.ERR=String(e.stack||e)});
+window.frame=async(t,q)=>{await prepVid(t);draw(t);return cv.toDataURL('image/jpeg',q||0.9);};
+</script></body></html>
