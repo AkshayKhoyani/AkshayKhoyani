@@ -55,6 +55,14 @@ cp .env.example .env
    फिर `GET /me/accounts` से अपने Page का `id` और `access_token` लें → `FB_PAGE_ID`, `FB_PAGE_TOKEN`।
 5. `GET /{page-id}?fields=instagram_business_account` से `IG_USER_ID` लें।
 
+### Credentials जाँचें (कुछ post नहीं होता)
+
+```bash
+python -m autopost.check
+```
+
+यह चैनल/Page/Instagram का नाम, token कब expire होगा, और कौन सी permission कम है — सब बता देता है।
+
 ## 3. हर वीडियो के लिए `post.json`
 
 ```bash
