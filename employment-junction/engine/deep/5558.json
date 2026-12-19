@@ -1,0 +1,84 @@
+{
+ "id": 5558,
+ "source_url": "https://www.du.ac.in/index.php?mact=News,cntnt01,detail,0&cntnt01articleid=19319&cntnt01returnid=219 (Vacancy, Qualification, Scheme of Examination and General Instructions PDFs under https://www.du.ac.in/uploads/new-web/01122026-FOT-*.pdf)",
+ "org_full": "University of Delhi - Faculty of Technology (FOT)",
+ "org_about": "The University of Delhi is the recruiting university; this advertisement is for its Faculty of Technology, which has three departments: Computer Engineering, Electrical Engineering, and Electronics & Communication Engineering. Disputes are subject to the jurisdiction of Delhi Courts only.",
+ "state": "Delhi",
+ "posting_area": "Faculty of Technology, University of Delhi (Departments of Computer Engineering, Electrical Engineering, Electronics & Communication Engineering)",
+ "advt_no": "R&P/327/2026",
+ "advt_date": "2026-12-01",
+ "posts_total": 25,
+ "post_breakdown": [
+  {"post": "Senior Technical Assistant (ND0601, ECE, Pay Level 6)", "count": 1},
+  {"post": "Technical Assistant (ND0501 Computer Engg 1, ND0502 Electrical Engg 2; Pay Level 5)", "count": 3},
+  {"post": "Laboratory Assistant (ND0401 Computer 2, ND0402 Electrical 1, ND0403 ECE 4; Pay Level 4)", "count": 7},
+  {"post": "Laboratory Attendant (ND0101 Computer 4, ND0102 Electrical 5, ND0103 ECE 5; Pay Level 1)", "count": 14}
+ ],
+ "category_breakdown": [
+  {"category": "UR", "count": 12},
+  {"category": "OBC", "count": 7},
+  {"category": "SC", "count": 3},
+  {"category": "ST", "count": 1},
+  {"category": "EWS", "count": 2},
+  {"category": "PwBD (LV) - horizontal, within Laboratory Attendant ND0103", "count": 1}
+ ],
+ "pay": {"text": "Pay Level - 06 (Senior Technical Assistant), Pay Level - 05 (Technical Assistant), Pay Level - 04 (Laboratory Assistant), Pay Level - 01 (Laboratory Attendant) as per VII CPC; admissible scale plus admissible allowances", "level": "Level-1 to Level-6 (7th CPC)", "basic_min": null, "basic_max": null, "scale_type": "central_7cpc"},
+ "age": {"cutoff_date": null, "min": null, "max": [{"category": "Senior Technical Assistant / Technical Assistant / Laboratory Assistant", "max": 35}, {"category": "Laboratory Attendant", "max": 30}], "notes": "Upper age determined as on the closing date of the advertisement (22.12.2026 or two weeks from Employment News publication, whichever is later). Relaxation for SC/ST/OBC (Central List)/PwD/Ex-servicemen per Central Govt orders adopted by the University; up to 5 years for 3+ years regular service in same/allied field in Govt/autonomous bodies/universities/PSUs; no upper age limit for departmental candidates; one-time exemption for those with at least one year contract/daily wage/ad hoc service directly under the University or its colleges."},
+ "domicile_rule": null,
+ "education": "Senior Technical Assistant: B.E./B.Tech in relevant/allied branch + 3 years experience in related field, OR 3-year State Board Diploma + 10 years industrial/laboratory experience. Technical Assistant: 3-year State Board Diploma + 5 years industrial/laboratory experience. Laboratory Assistant: 3-year State Board Diploma + 2 years experience, OR 10th + ITI in relevant trade + 5 years experience. Laboratory Attendant: 10th + ITI in relevant trade + 2 years industrial/laboratory experience. Qualification and experience as on the closing date.",
+ "physical_standards": null,
+ "selection_stages": [
+  {"stage": "Written Test (MCQ)", "details": "100 questions, 400 marks, 2 hours; merit list based on written test score only; cut-off is 50% of the average score of the top 5% candidates (5% relaxation for SC/ST, 10% for PwBD)"},
+  {"stage": "Skill Test", "details": "1 hour, 100 marks, qualifying only (need 50 marks); candidates shortlisted up to 30 times the advertised posts"},
+  {"stage": "Document verification", "details": "Multi-stage verification online/offline"}
+ ],
+ "exam_pattern": [
+  {"part": "Respective Engineering trade (Electrical / Electronics & Communication / Computer)", "questions": 70, "marks": 280},
+  {"part": "General Science", "questions": 10, "marks": 40},
+  {"part": "Reasoning ability", "questions": 10, "marks": 40},
+  {"part": "Mathematical ability", "questions": 10, "marks": 40}
+ ],
+ "exam_duration": "Written test 2 hours (20 minutes extra per hour for VH, cerebral palsy or similarly placed PwBD); skill test 1 hour",
+ "negative_marking": "Each question 4 marks; 1 mark deducted for each wrong answer",
+ "qualifying_marks": "Written test: 50% of the average score of the top 5% of candidates (top 2 if top 5% is fewer than 2); 5% relaxation for SC/ST and 10% for PwBD. Skill test: 50 out of 100 (qualifying).",
+ "fee": [
+  {"category": "General/Unreserved", "amount": "Rs. 1,000/-"},
+  {"category": "OBC (NCL), EWS, Female", "amount": "Rs. 800/-"},
+  {"category": "SC, ST, PwBD", "amount": "Rs. 600/-"}
+ ],
+ "key_dates": [
+  {"event": "Advertisement date", "date": "2026-12-01"},
+  {"event": "Posted on DU website", "date": "2026-12-08"},
+  {"event": "Last date for applications", "date": "22.12.2026 or within two weeks from publication in Employment News, whichever is later"}
+ ],
+ "documents": [
+  "Certificates as per eligibility conditions (qualification and experience)",
+  "Caste certificate: OBC-NCL in DoP&T format issued on or after 01.04.2026, digitally verifiable",
+  "EWS Income and Assets certificate issued between 01.04.2026 and the last date of application",
+  "Disability certificate (minimum 40%) uploaded with the application for PwBD",
+  "No Objection Certificate from employer for those in State/Central Govt/PSU employment",
+  "Documents for age relaxation (to be submitted again at test/skill test/document verification)"
+ ],
+ "photo_signature": null,
+ "gotchas": [
+  "Every post requires industrial/laboratory experience (2 to 10 years) in addition to the ITI/Diploma/B.Tech qualification.",
+  "OBC-NCL and EWS certificates must be issued on or after 01.04.2026; older certificates are not accepted.",
+  "Written test has negative marking of 1 mark per wrong answer (4 marks per correct answer).",
+  "Skill test is qualifying only (50/100); final merit is based on the written test score alone.",
+  "Government/PSU employees must submit an NOC from the employer; failure leads to cancellation.",
+  "All communication, including call letters, is sent only to the e-mail address given in the application."
+ ],
+ "page_errors": [
+  "Page 'Apply Online' link (ej_apply_url) points to DU news article id 19311, which is 'NIT-3308 - Engineering Department', not this advertisement; the official advertisement page is article id 19319 and its 'Online Application' link is https://dunt.uod.ac.in/ (DU advertisement page)."
+ ],
+ "evidence": [
+  {"fact": "25 posts, department-wise and category-wise table", "where": "Vacancy PDF pages 1-2"},
+  {"fact": "Last date 22.12.2026 or two weeks from Employment News", "where": "Vacancy PDF page 1"},
+  {"fact": "Qualifications and age limits 35/30", "where": "Qualification PDF pages 1-2"},
+  {"fact": "Exam 100 Q / 400 marks / 2 hrs, negative 1, skill test qualifying 50/100", "where": "Scheme of Examination PDF pages 1-2"},
+  {"fact": "Fee 1000/800/600, non-refundable", "where": "General Instructions PDF page 1"},
+  {"fact": "OBC/EWS certificate validity from 01.04.2026", "where": "General Instructions PDF pages 2-3"},
+  {"fact": "Online application link dunt.uod.ac.in", "where": "https://www.du.ac.in/index.php?mact=News,cntnt01,detail,0&cntnt01articleid=19319&cntnt01returnid=219"}
+ ],
+ "not_found": ["basic pay figures in rupees", "exam date", "photo/signature specifications", "domicile rule", "age cutoff as an exact date (depends on Employment News publication)"]
+}

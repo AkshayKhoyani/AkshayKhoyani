@@ -1,0 +1,127 @@
+{
+ "id": 5622,
+ "source_url": "https://www.oil-india.com/download-advertisement-document?detail=NlVTeg==",
+ "org_full": "Oil India Limited (OIL), Field Headquarters, Duliajan",
+ "org_about": "Oil India Limited engages these personnel purely on contractual basis for immediate engagement at its Field Headquarters, Duliajan, Assam.",
+ "state": "Assam",
+ "posting_area": "Field Headquarters, Duliajan, Assam",
+ "advt_no": "HRAQ/CONT-WP-B/26-321",
+ "advt_date": "2026-12-02",
+ "posts_total": 13,
+ "post_breakdown": [
+  {
+   "post": "Contractual Nurse",
+   "count": 9
+  },
+  {
+   "post": "Contractual Paramedical Dialysis Technician",
+   "count": 1
+  },
+  {
+   "post": "Contractual Paramedical Hospital Technician",
+   "count": 3
+  }
+ ],
+ "category_breakdown": [
+  {
+   "category": "UR",
+   "count": 8
+  },
+  {
+   "category": "SC",
+   "count": 1
+  },
+  {
+   "category": "ST",
+   "count": 1
+  },
+  {
+   "category": "OBC (NCL)",
+   "count": 3
+  },
+  {
+   "category": "EWS",
+   "count": 0
+  }
+ ],
+ "pay": {
+  "text": "Nurse: fixed emolument Rs 24,960.00 per month (attendance based) or Rs 960.00 per day; Technicians: Rs 21,450.00 per month or Rs 825.00 per day",
+  "level": "Contractual emolument",
+  "basic_min": 21450,
+  "basic_max": 24960,
+  "scale_type": "other"
+ },
+ "age": {
+  "cutoff_date": "2026-12-21",
+  "min": 18,
+  "max": [
+   {
+    "category": "General",
+    "max": 40
+   },
+   {
+    "category": "OBC-NCL",
+    "max": 43
+   },
+   {
+    "category": "SC/ST",
+    "max": 45
+   }
+  ],
+  "notes": "Age as on the date of registration for Walk-in for Personal Assessment(s); only 10th/recognised board certificate accepted as proof of date of birth."
+ },
+ "domicile_rule": "Only candidates domiciled in Assam and Arunachal Pradesh.",
+ "education": "Nurse: 10+2 and Diploma in GNM with 2 years post-qualification experience in a Government hospital or hospital of repute, or B.Sc Nursing with 1 year experience. Dialysis Technician: 10+2 Science and Diploma/Certificate in Dialysis from a Government institute with 2 years experience. Hospital Technician: 10+2 Science with Diploma (e.g. OT Technology) and post-qualification experience (see notice).",
+ "physical_standards": null,
+ "selection_stages": [
+  {
+   "stage": "Walk-in for Personal Assessment(s)",
+   "details": "21/12/2026 (Monday), registration 07:00 AM to 09:00 AM at Employee Welfare Office, Nehru Maidan, Oil India Limited, Duliajan"
+  }
+ ],
+ "exam_pattern": [],
+ "exam_duration": null,
+ "negative_marking": null,
+ "qualifying_marks": null,
+ "fee": [],
+ "key_dates": [
+  {
+   "event": "Advertisement date",
+   "date": "2026-12-02"
+  },
+  {
+   "event": "Walk-in registration 07:00-09:00 AM",
+   "date": "2026-12-21"
+  }
+ ],
+ "documents": [
+  "10th/recognised board certificate as proof of date of birth",
+  "Qualification and experience certificates (see notice)"
+ ],
+ "photo_signature": null,
+ "gotchas": [
+  "Only Assam and Arunachal Pradesh domicile candidates are eligible.",
+  "Registration at the venue is open only 07:00 AM to 09:00 AM on 21/12/2026.",
+  "Post-qualification full-time experience is mandatory for all posts.",
+  "Only a 10th/board certificate is accepted as date-of-birth proof."
+ ],
+ "page_errors": [],
+ "evidence": [
+  {
+   "fact": "Advt no/date, domicile, 13 posts, emoluments, age",
+   "where": "notice pages 1-2"
+  },
+  {
+   "fact": "Category-wise reservation table",
+   "where": "notice page 3"
+  },
+  {
+   "fact": "Walk-in 21/12/2026 07:00-09:00 AM, Nehru Maidan",
+   "where": "notice page 4"
+  }
+ ],
+ "not_found": [
+  "application fee",
+  "Notice only partially reviewed due to time limit (11 pages); core facts verified, detailed documents list not fully extracted"
+ ]
+}

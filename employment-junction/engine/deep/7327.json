@@ -1,0 +1,5 @@
+{
+ "id": 7327,
+ "skip": true,
+ "reason": "Not processed: coordinator imposed a 12-minute hard limit. D/pdfs/7327.txt is empty (scanned 4-page PDF). Page images were rendered at D/img/p7327-1..4.png but not read, so this id can be redone later by reading those images."
+}

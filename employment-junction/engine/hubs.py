@@ -269,6 +269,39 @@ def hi_date(d):
     return f"{d.day} {HI_MONTHS[d.month - 1]} {d.year}" if d else "आधिकारिक अधिसूचना देखें"
 
 
+def apply_mode(job):
+    """Application mode from the page's own 'Application Mode' line, else its title, else its text."""
+    c = re.sub(r"<!-- ej-hindi -->.*?<!-- /ej-hindi -->", "", (job.get("content") or {}).get("raw", ""), flags=re.S)
+    t = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", c)).lower()
+
+    def classify(x):
+        if re.search(r"walk[- ]?in", x):
+            return "walkin"
+        if re.search(r"offline|by post|speed post|registered post|courier|by hand", x):
+            return "offline"
+        if re.search(r"online", x):
+            return "online"
+        return ""
+    m = re.search(r"(?:application|apply) mode\s*:?\s*(.{0,50})", t)
+    if m:
+        v = m.group(1)
+        for key, pat in (("online", r"online"), ("walkin", r"walk[- ]?in"), ("email", r"(by )?e-?mail"),
+                         ("offline", r"offline|registered post|speed post|sealed|by post|by hand|in person")):
+            if re.match(pat, v):
+                return key
+    ttl = (job.get("title") or {}).get("raw", "").lower()
+    m = re.search(r"(apply online|apply offline|walk-?in)", ttl)
+    if m:
+        return classify(m.group(1))
+    if re.search(r"walk[- ]?in interview", t):
+        return "walkin"
+    if re.search(r"apply (offline|by post)|application (form )?(must|should) be sent|speed post|registered post", t):
+        return "offline"
+    if re.search(r"apply online|online application|register online", t):
+        return "online"
+    return ""
+
+
 def hindi_block(job):
     m = job["meta"]
     org, post = m.get("ej_org_name") or "", m.get("ej_post_name") or ""
@@ -277,13 +310,14 @@ def hindi_block(job):
     v = m.get("ej_vacancies") or 0
     s, l = date(m.get("ej_start_date")), date(m.get("ej_last_date"))
     rows = [("संस्था", org), ("पद का नाम", post or "विभिन्न पद"), ("कुल पद", f"{v:,}" if v else "विभिन्न"),
-            ("आवेदन शुरू", hi_date(s)), ("अंतिम तिथि", hi_date(l)), ("आवेदन का तरीका", "ऑनलाइन")]
+            ("आवेदन शुरू", hi_date(s)), ("अंतिम तिथि", hi_date(l)), ("आवेदन का तरीका", {"walkin": "वॉक-इन इंटरव्यू", "offline": "ऑफलाइन", "online": "ऑनलाइन", "email": "ईमेल से"}.get(apply_mode(job), "आधिकारिक अधिसूचना देखें"))]
     if m.get("ej_apply_url"):
         rows.append(("आवेदन लिंक", f'<a href="{html.escape(m["ej_apply_url"])}" target="_blank" rel="noopener nofollow">यहाँ क्लिक करें</a>'))
     trs = "".join(f"<tr><td {TH}><b>{k}</b></td><td {TH}>{val if k == 'आवेदन लिंक' else html.escape(val)}</td></tr>" for k, val in rows)
     para = (f"{html.escape(org)} ने {html.escape(post or 'विभिन्न पदों')} के " + (f"{v:,} " if v else "") +
             "पदों पर भर्ती का नोटिफिकेशन जारी किया है। " +
-            (f"ऑनलाइन आवेदन {hi_date(s)} से शुरू हैं और अंतिम तिथि {hi_date(l)} है। " if l else "") +
+            ((f"वॉक-इन इंटरव्यू की अंतिम तिथि {hi_date(l)} है। " if apply_mode(job) == "walkin" else
+              f"{ {'online': 'ऑनलाइन ', 'offline': 'ऑफलाइन ', 'email': 'ईमेल से '}.get(apply_mode(job), '')}आवेदन {hi_date(s)} से शुरू हैं और अंतिम तिथि {hi_date(l)} है। ") if l else "") +
             "योग्यता, आयु सीमा, आवेदन शुल्क और चयन प्रक्रिया की पूरी जानकारी ऊपर दी गई है। आवेदन करने से पहले आधिकारिक अधिसूचना ज़रूर पढ़ें।")
     return (f'<h2>हिंदी में संक्षिप्त जानकारी</h2><p>{para}</p>'
             f'<table style="width: 100%; border-collapse: collapse; font-size: 16px;"><tbody>{trs}</tbody></table>')

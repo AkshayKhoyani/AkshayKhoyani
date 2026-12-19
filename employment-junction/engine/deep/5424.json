@@ -1,0 +1,69 @@
+{
+ "id": 5424,
+ "source_url": "https://rrcer.org/Sports%20Notification%202026-27.pdf",
+ "org_full": "Railway Recruitment Cell, Eastern Railway (RRC/ER), Kolkata",
+ "org_about": "Railway Recruitment Cell of Eastern Railway, 11th Floor, N.K.G. Building, 14 Strand Road, Kolkata-700001, recruiting sportspersons against the sports quota (open advertisement) for posts in units of Eastern Railway.",
+ "state": "West Bengal",
+ "posting_area": "Any unit of Eastern Railway; Level-1 quota: ER HQ 10, Sealdah 5, Howrah 5, Asansol 5, Malda 5, Liluah Workshop 3, Kanchrapara Workshop 3, Jamalpur Workshop 3. Selected candidates must accept posting anywhere in Eastern Railway.",
+ "advt_no": "RRC/ER/Sports Quota/(Open Advertisement)/2026-27",
+ "advt_date": "2026-12-01",
+ "posts_total": 60,
+ "post_breakdown": [
+  {"post": "Category-1: Group C, Level-4/5 (GP 2400/2800) - Athletics W 2, Basketball W 1, Shooting M/W 2", "count": 5},
+  {"post": "Category-2: Group C, Level-2/3 (GP 1900/2000) - Archery M 1, Archery W 1, Athletics W 1, Basketball W 1, Badminton M 1, Badminton W 1, Chess M/W 1, Cricket W 1, Cycling W 1, Football M 2, Gymnastics W 1, Shooting M/W 1, Tennis M 1, Volleyball W 1, Waterpolo M 1", "count": 16},
+  {"post": "Category-3: Erstwhile Group D, Level-1 (GP 1800) - Archery M 1, Archery W 1, Athletics M 3, Athletics W 1, Badminton M 1, Basketball W 2, Cue Sports M/W 1, Cross Country M 1, Cross Country W 1, Cricket M 2, Cricket W 2, Cycling M 1, Cycling W 1, Football M 4, Gymnastics M 2, Gymnastics W 1, Swimming M 7, Swimming W 3, Tennis M 1, Volleyball W 1, Waterpolo M 2", "count": 39}
+ ],
+ "category_breakdown": [],
+ "pay": {"text": "PB-1 Rs 5200-20200 with GP Rs 2400/2800 (Level-4/5), Rs 1900/2000 (Level-2/3) and Rs 1800 (Level-1) of 7th CPC Pay Matrix", "level": "Level-1 to Level-5", "basic_min": null, "basic_max": null, "scale_type": "central_7cpc"},
+ "age": {"cutoff_date": "2027-01-01", "min": 18, "max": [{"category": "All", "max": 25}], "notes": "No age relaxation (upper or lower) permissible."},
+ "domicile_rule": "Indian nationals; no domicile restriction stated.",
+ "education": "Level-4/5: Graduation in any discipline from a Govt. recognised university/institution. Level-2/3: 12th (10+2) pass, OR 10th + Course Completed Act Apprenticeship, OR 10th + ITI / NAC (NCVT). Level-1: 10th pass OR ITI OR NAC (NCVT). No relaxation in educational qualification. Plus minimum sports norms for the level (and additional game-specific norms for cricket, athletics, badminton, tennis etc.), achieved in recognised championships on or after 01/04/2024.",
+ "physical_standards": null,
+ "selection_stages": [
+  {"stage": "Field trial", "details": "Game skill, physical fitness and coach's observation, 40 marks; 25 or more = FIT. Only FIT candidates go further. Trials are video-graphed."},
+  {"stage": "Assessment by Recruitment Committee", "details": "Recognised sports achievements 50 marks (minimum-norm holders get 39/34/29 for Level-4-5/2-3/1) and educational qualification 10 marks (6 for minimum qualification)."},
+  {"stage": "Final merit", "details": "Minimum qualifying marks: Level-4/5 70, Level-2/3 65, Level-1 60; ties go to the younger candidate."},
+  {"stage": "Document verification and medical examination", "details": "Medical examination at Railway Hospital in 1:1 ratio by merit; must be fit in prescribed medical standard. Dope test may be conducted."}
+ ],
+ "exam_pattern": [
+  {"part": "Field trial (game skill, fitness, coach's observation)", "questions": null, "marks": 40},
+  {"part": "Recognised sports achievements", "questions": null, "marks": 50},
+  {"part": "Educational qualification", "questions": null, "marks": 10}
+ ],
+ "exam_duration": null,
+ "negative_marking": null,
+ "qualifying_marks": "Trial: 25/40 to be FIT. Final: 70 (Level-4/5), 65 (Level-2/3), 60 (Level-1) out of 100.",
+ "fee": [
+  {"category": "UR / OBC / EWS (Male) - Rs 400 refunded after appearing in field trial", "amount": 500},
+  {"category": "SC / ST / Women / Minorities / Economically Backward Classes - fully refunded after appearing in trial and DV", "amount": 250}
+ ],
+ "key_dates": [
+  {"event": "Notification published on website", "date": "2026-12-01"},
+  {"event": "Online application opens (10:00 hrs)", "date": "2026-12-09"},
+  {"event": "Online application closes (18:00 hrs)", "date": "2027-01-08"},
+  {"event": "Age reckoning date", "date": "2027-01-01"}
+ ],
+ "documents": ["Valid photo ID (Aadhaar/PAN/Driving Licence/Voter ID)", "Educational qualification certificate", "Age proof (Matriculation/10th certificate or Govt. birth certificate)", "Sports achievement certificates (each uploaded separately)", "AIU-related university/college proof for inter-university certificates", "SC/ST certificate (Annexure I)", "OBC-NCL certificate (Annexure II) with self-declaration", "EBC income certificate (Annexure III)", "Minority declaration (Annexure IIIA)", "EWS certificate (Annexure IV)", "Ex-servicemen discharge certificate and PPO", "NOC and bonafide certificate from employer where applicable", "Certified English/Hindi translation of certificates in other languages"],
+ "photo_signature": "Colour passport photo, white background, not older than 3 months, 35mm x 45mm or 320 x 240 pixels, JPG/JPEG at 100 DPI, 20KB-50KB; keep 12 copies. Signature and left thumb impression in black ink on white paper within 50mm x 20mm box, JPG/JPEG 100 dpi, 10KB-40KB; signature in English or Hindi, not in capital or disjointed letters.",
+ "gotchas": [
+  "Only sports achievements in recognised championships on or after 01/04/2024 count, and the candidate must be an active sportsperson.",
+  "No community reservation and no relaxation in age or qualification for any category.",
+  "A separate online form and fee is needed for each category/level and each game; more than one application for the same discipline within one level gets rejected.",
+  "Certificates not uploaded with the online application may not be accepted at DV or trials.",
+  "Selected candidates must sign a 5-year service bond; Jr/Sr Clerks must pass typing test within 4 years.",
+  "Candidates qualifying for a higher level but applying for a lower level will be considered only for the level applied for."
+ ],
+ "page_errors": [],
+ "evidence": [
+  {"fact": "Notification no., dates 01/12/2026, 09/12/2026 10:00, 08/01/2027 18:00, trials Feb 2027 onwards", "where": "notice page 1"},
+  {"fact": "60 posts: 5 Level-4/5, 16 Level-2/3, 39 Level-1 and game-wise split", "where": "notice pages 1-3"},
+  {"fact": "Level-1 distribution by HQ/division/workshop; no reservation", "where": "notice page 3"},
+  {"fact": "Age 18-25 as on 01.01.2027, no relaxation", "where": "notice page 3"},
+  {"fact": "Educational qualifications", "where": "notice page 4"},
+  {"fact": "Sports norms and achievements on or after 01/04/2024", "where": "notice pages 4-7"},
+  {"fact": "Marks 50/40/10, FIT 25, minimum 70/65/60, 5-year bond", "where": "notice pages 9-10"},
+  {"fact": "Fee Rs 500 / Rs 250 and refunds", "where": "notice pages 10-11"},
+  {"fact": "Photo/signature specifications", "where": "notice pages 11-12"}
+ ],
+ "not_found": ["trial dates", "basic pay amounts", "category-wise vacancy split (no reservation)"]
+}

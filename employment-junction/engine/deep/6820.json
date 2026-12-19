@@ -1,0 +1,62 @@
+{
+ "id": 6820,
+ "source_url": "https://www.legalaffairs.gov.in/static/uploads/2026/12/90e485d908d2690ffc0a151de75ba32c.pdf",
+ "org_full": "Income Tax Appellate Tribunal (ITAT); circular issued by Department of Legal Affairs, Ministry of Law & Justice, Government of India",
+ "org_about": "The Income Tax Appellate Tribunal is an appellate authority established under Section 361 of the Income Tax Act, 2025 to hear appeals under that Act. Its headquarters is at Mumbai and its Benches are in various cities. Selections are handled by the Department of Legal Affairs, Ministry of Law & Justice, Kartavya Bhawan-2, New Delhi.",
+ "state": "All India",
+ "posting_area": "Any Bench of the ITAT in India; All India transfer liability",
+ "advt_no": "No. A-22011/2/2025-ADMIN-III/(E.155717) (Members); No. A-12011/2/2025-ADMIN-III (E.155717) (Vice President)",
+ "advt_date": "2026-11-27",
+ "posts_total": 21,
+ "post_breakdown": [
+  {"post": "Member (Judicial)", "count": 10},
+  {"post": "Member (Accountant)", "count": 11}
+ ],
+ "category_breakdown": [],
+ "pay": {"text": "Qualifications, eligibility, salary and other terms and conditions governed by the Tribunal Reforms Act, 2026 and the National Tribunals Commission and Qualification, Selection, and Conditions of Service of Chairperson and Members of Tribunals Rules, 2026", "level": null, "basic_min": null, "basic_max": null, "scale_type": "other"},
+ "age": {"cutoff_date": null, "min": null, "max": [], "notes": "The circular does not state an age limit; terms are governed by the Tribunal Reforms Act, 2026 and Rules, 2026."},
+ "domicile_rule": "No domicile condition stated; All India transfer liability.",
+ "education": "Member (Judicial): (i) District Judge and Additional District Judge for a combined 10 years; or (ii) advocate for 10 years with substantial experience in Income-tax litigation in ITAT, High Court or Supreme Court; or (iii) member of the Indian Legal Service in Grade I or above. Member (Accountant): (i) 10 years in practice of accountancy as a chartered accountant under the Chartered Accountants Act, 1949; or (ii) member of IRS (Income-tax Service Group 'A') who has held the post of Principal Commissioner of Income-tax or equivalent/higher and performed judicial, quasi-judicial or adjudicating functions for three years. (Rule 25(XV)(c) and (d))",
+ "physical_standards": null,
+ "selection_stages": [
+  {"stage": "Scrutiny and shortlisting by Search-cum-Selection Committee (SCSC)", "details": "Under Section 24(3)(a) of the Tribunal Reforms Act, 2026, due weightage to qualification and experience"},
+  {"stage": "Personal interaction", "details": "Final selection on overall evaluation based on qualification, experience and personal interaction"}
+ ],
+ "exam_pattern": [],
+ "exam_duration": null,
+ "negative_marking": null,
+ "qualifying_marks": null,
+ "fee": [],
+ "key_dates": [
+  {"event": "Vacancy circular dated", "date": "2026-11-27"},
+  {"event": "Last date for online application", "date": "2026-12-27"},
+  {"event": "Proper-channel applications from serving Members/Judicial Officers/Government servants who sent advance applications by the due date", "date": "Two weeks additional time after 2026-12-27"}
+ ],
+ "documents": [
+  "Bio-data in the proforma at Annexure-I",
+  "Certificate from employer/head of office/forwarding authority (Annexure-II)",
+  "Attested photocopies of up-to-date CR/APAR dossiers of at least five years (attested by a Group A officer), wherever applicable",
+  "Cadre clearance",
+  "Integrity certificate / vigilance and disciplinary clearance (Annexure-III)",
+  "Statement of major or minor penalties imposed during the last ten years"
+ ],
+ "photo_signature": null,
+ "gotchas": [
+  "Applications are accepted only online on limbs.gov.in/ITAT; no other mode is accepted.",
+  "Serving officers must apply through proper channel; two extra weeks are allowed for proper-channel copies only if an advance application was submitted by 27.12.2026.",
+  "Applications without the Annexures, or received after the due date, will not be entertained.",
+  "No TA/DA is paid for the interview/interaction.",
+  "The same PDF also contains a separate circular for 2 posts of Vice President, ITAT, open only to Members of the ITAT (Rule 25(XV)(b))."
+ ],
+ "page_errors": [],
+ "evidence": [
+  {"fact": "Member (Judicial) 10, Member (Accountant) 11", "where": "notice page 3, para 2"},
+  {"fact": "Circular No. A-22011/2/2025-ADMIN-III/(E.155717) dated 27 November 2026", "where": "notice page 3"},
+  {"fact": "Eligibility for Judicial and Accountant Members", "where": "notice pages 3-4, para 3"},
+  {"fact": "SCSC scrutiny, personal interaction", "where": "notice page 4, para 4"},
+  {"fact": "Online by 27.12.2026 at limbs.gov.in/ITAT; two weeks extra for proper channel", "where": "notice page 4, para 5"},
+  {"fact": "HQ Mumbai, All India transfer liability", "where": "notice page 3, para 1"},
+  {"fact": "Vice President 02 posts, only ITAT Members eligible", "where": "notice page 1"}
+ ],
+ "not_found": ["Pay amount", "Age limit", "Application fee", "Category-wise reservation", "Interaction dates"]
+}

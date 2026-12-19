@@ -1,0 +1,167 @@
+{
+ "id": 7344,
+ "source_url": "https://cdn.s3waas.gov.in/s3e96ed478dab8595a7dbda4cbcbee168f/uploads/2026/12/17969911365271.pdf",
+ "org_full": "Maharaja Suheldev Autonomous State Medical College & Maharshi Balark Hospital, Bahraich",
+ "org_about": "Maharaja Suheldev Autonomous State Medical College and its associated Maharshi Balark Hospital are a Uttar Pradesh government medical college and teaching hospital at Bahraich - 271801. The notice is issued by the Office of the Principal and copied to the Principal Secretary, Medical Education Department, Government of Uttar Pradesh, Lucknow.",
+ "state": "Uttar Pradesh",
+ "posting_area": "Maharaja Suheldev Autonomous State Medical College & Maharshi Balark Hospital, Bahraich",
+ "advt_no": "M.Su.Sva.Ra.Chi.Ma./Vigyapti/S.R./2026/3145 (Hindi original on notice)",
+ "advt_date": "2026-12-10",
+ "posts_total": 16,
+ "post_breakdown": [
+  {
+   "post": "Senior Resident - Emergency Medicine",
+   "count": 2
+  },
+  {
+   "post": "Senior Resident - Anatomy",
+   "count": 1
+  },
+  {
+   "post": "Senior Resident - General Medicine",
+   "count": 3
+  },
+  {
+   "post": "Senior Resident - General Surgery",
+   "count": 4
+  },
+  {
+   "post": "Senior Resident - Dermatology (Skin)",
+   "count": 1
+  },
+  {
+   "post": "Senior Resident - Forensic Medicine",
+   "count": 2
+  },
+  {
+   "post": "Senior Resident - Biochemistry",
+   "count": 2
+  },
+  {
+   "post": "Senior Resident - Radio-Diagnosis",
+   "count": 1
+  }
+ ],
+ "category_breakdown": [
+  {
+   "category": "General",
+   "count": 7
+  },
+  {
+   "category": "OBC",
+   "count": 6
+  },
+  {
+   "category": "SC",
+   "count": 2
+  },
+  {
+   "category": "EWS",
+   "count": 1
+  }
+ ],
+ "pay": {
+  "text": "Reservation and pay scale as per Uttar Pradesh Government rules (no amount stated)",
+  "level": null,
+  "basic_min": null,
+  "basic_max": null,
+  "scale_type": "other"
+ },
+ "age": {
+  "cutoff_date": null,
+  "min": null,
+  "max": [
+   {
+    "category": "All",
+    "max": 45
+   }
+  ],
+  "notes": "Age limit for Senior Resident is up to 45 years; no reckoning date stated."
+ },
+ "domicile_rule": "Not stated; reservation as per UP Government rules.",
+ "education": "Eligibility as per NMC norms; permanent registration with Medical Council of India / U.P. State Medical Council required.",
+ "physical_standards": null,
+ "selection_stages": [
+  {
+   "stage": "Walk-in interview",
+   "details": "If more than one candidate, selection on merit based on marks obtained in the interview; posts filled on first-come-first-serve basis"
+  }
+ ],
+ "exam_pattern": [],
+ "exam_duration": null,
+ "negative_marking": null,
+ "qualifying_marks": null,
+ "fee": [
+  {
+   "category": "All",
+   "amount": "Rs. 1,000 by Demand Draft in favour of 'Principal, ASMC and Associated Teaching Hospitals Bahraich'"
+  }
+ ],
+ "key_dates": [
+  {
+   "event": "Notice date",
+   "date": "2026-12-10"
+  },
+  {
+   "event": "Walk-in interviews begin (every Tuesday and Friday thereafter, 10:00 AM - 02:00 PM)",
+   "date": "2026-12-15"
+  },
+  {
+   "event": "No applications accepted after reporting time",
+   "date": "12:00 noon on each interview day"
+  },
+  {
+   "event": "Notice validity",
+   "date": "89 days from notice date"
+  }
+ ],
+ "documents": [
+  "One set of self-attested photocopies of all original certificates",
+  "Two photographs",
+  "Relevant records",
+  "Demand Draft of Rs. 1,000"
+ ],
+ "photo_signature": "Two photographs (no specifications given)",
+ "gotchas": [
+  "Applications are not accepted after 12:00 noon reporting time even though interviews run till 2 PM.",
+  "Interviews only on Tuesdays and Fridays from 15.12.2026; posts are filled first-come-first-serve and the notice is valid only 89 days.",
+  "A candidate who appeared before the NMC (inspection) at any other medical college in session 2024-25 is not eligible.",
+  "Permanent registration with MCI / UP State Medical Council is mandatory.",
+  "Appointments are purely temporary (contractual); no TA/DA."
+ ],
+ "page_errors": [
+  "Page has an 'Apply Online' button although selection is by walk-in interview only (notice page 1)."
+ ],
+ "evidence": [
+  {
+   "fact": "Letter no. .../2026/3145 dated 10/12/2026",
+   "where": "notice page 1"
+  },
+  {
+   "fact": "Department and category table, total 7/6/2/1",
+   "where": "notice page 1"
+  },
+  {
+   "fact": "Walk-in from 15/12/2026 every Tue & Fri, 10:00-02:00",
+   "where": "notice page 1"
+  },
+  {
+   "fact": "Conditions 1-13 (NMC norms, registration, age 45, first-come-first-serve, 12 noon cut-off)",
+   "where": "notice page 1"
+  },
+  {
+   "fact": "Valid 89 days; fee Rs.1,000 DD",
+   "where": "notice page 2, clauses 14-15"
+  },
+  {
+   "fact": "Contractual basis",
+   "where": "notice page 3"
+  }
+ ],
+ "not_found": [
+  "Pay amount",
+  "Age reckoning date",
+  "Contract tenure",
+  "Specialty qualification (only 'as per NMC norms')"
+ ]
+}

@@ -1,0 +1,81 @@
+{
+ "id": 6136,
+ "source_url": "https://cecri.res.in/Portals/0/announcements/Notification_%20APP_11_2026.pdf",
+ "org_full": "CSIR - Central Electrochemical Research Institute (CSIR-CECRI), Karaikudi",
+ "org_about": "CSIR-CECRI is a premier institute working under the aegis of the Council of Scientific and Industrial Research (CSIR), an autonomous body under the Department of Scientific & Industrial Research (DSIR), Ministry of Science & Technology, Government of India. It is located at Karaikudi - 630 003, Tamil Nadu.",
+ "state": "Tamil Nadu",
+ "posting_area": "CSIR-CECRI, Karaikudi (apprenticeship training at the institute)",
+ "advt_no": "APP-11/2026 (No. 07-18(02)/2010-R&C)",
+ "advt_date": "2026-12-04",
+ "posts_total": 25,
+ "post_breakdown": [
+  {"post": "Fitter (ITI)", "count": 3},
+  {"post": "Machinist (ITI)", "count": 1},
+  {"post": "Electrician (ITI)", "count": 3},
+  {"post": "Wireman (ITI)", "count": 2},
+  {"post": "Electronics Mechanic (ITI)", "count": 2},
+  {"post": "Ref. & A/c Mechanic (ITI)", "count": 3},
+  {"post": "Draughtsman (Civil) (ITI)", "count": 1},
+  {"post": "Turner (ITI)", "count": 1},
+  {"post": "Plumber (ITI)", "count": 1},
+  {"post": "Carpenter (ITI)", "count": 1},
+  {"post": "Welder (ITI)", "count": 2},
+  {"post": "PASAA (ITI)", "count": 1},
+  {"post": "Glass Former and Processor (8th pass)", "count": 1},
+  {"post": "Technician (Diploma) - Civil Engineering", "count": 1},
+  {"post": "Technician (Diploma) - Mechanical Engineering", "count": 1},
+  {"post": "Technician (Diploma) - Electrical & Electronics Engineering", "count": 1}
+ ],
+ "category_breakdown": [],
+ "pay": {"text": "Rs 11,040/- pm (Fitter, Machinist, Electrician, Wireman, Electronics Mechanic, Ref. & A/c Mechanic, Draughtsman (Civil), Turner, Plumber, Carpenter); Rs 10,560/- pm (Welder, PASAA); Rs 6,800/- pm (Glass Former and Processor); Rs 10,900/- pm* (Diploma) - *50% paid by the Establishment monthly and 50% (Rs 5,450/-) by Government through DBT as per BOPT Letter No. BT/AA/Revised Stipend/2026/78 dated 14.05.2026", "level": "Apprenticeship stipend", "basic_min": 6800, "basic_max": 11040, "scale_type": "stipend"},
+ "age": {"cutoff_date": "2026-12-21", "min": 14, "max": [{"category": "Technician (Diploma) apprentices", "max": 24}], "notes": "Trade (ITI): minimum 14, no upper limit. Technician (Diploma): 18 to 24. Age relaxation as per Govt rules for reserved categories; Ex-Servicemen upper age relaxed up to additional 10 years to the extent of service rendered in Defence Forces."},
+ "domicile_rule": null,
+ "education": "Trade (ITI): ITI pass in the particular trade of NCVT pattern designated by DGE&T, and registered as Trade Apprentice on the NAPS portal before the walk-in. Glass Former and Processor: passed 8th standard from a recognised school. Technician (Diploma): full-time Diploma in Engineering/Technology in the relevant discipline (Civil / Mechanical / Electrical & Electronics) from a State Council or Board of Technical Education, passed in 2022, 2023, 2024, 2025 or 2026.",
+ "physical_standards": null,
+ "selection_stages": [
+  {"stage": "Walk-in interview", "details": "21.12.2026 (Monday) at 9.00 AM at CSIR-CECRI Karaikudi, offline only; reporting 8.45 AM, no entry after 10.30 AM"},
+  {"stage": "Shortlisting (if many candidates)", "details": "Selection Committee may adopt its own criteria to shortlist in proportion to vacancies"},
+  {"stage": "Document verification", "details": "Original documents verified at the time of walk-in interview"}
+ ],
+ "exam_pattern": [],
+ "exam_duration": null,
+ "negative_marking": null,
+ "qualifying_marks": null,
+ "fee": [],
+ "key_dates": [
+  {"event": "Notification date", "date": "2026-12-04"},
+  {"event": "Walk-in interview (reporting 08.45 AM, entry closes 10.30 AM)", "date": "2026-12-21"}
+ ],
+ "documents": [
+  "Duly filled-in application form (downloaded from the opportunities page of the CECRI website) with NAPS/NATS Enrolment Number",
+  "All original certificates and one set of self-attested photocopies (qualifications, DOB, etc.)",
+  "Caste certificate for SC/ST/OBC (Non-Creamy Layer)/EWS in Government of India format, as applicable",
+  "One recent passport-size photograph",
+  "Certificate from the Principal stating date of publication of result, if the mark sheet does not mention it",
+  "Birth/SSLC certificate, community and experience certificates (verified at walk-in)"
+ ],
+ "photo_signature": "One recent passport-size photograph (no specs given)",
+ "gotchas": [
+  "You must register on NAPS (ITI) or NATS (Diploma) before the walk-in and write the Enrolment Number on the application form; NATS enrolment needs at least one day for verification.",
+  "No entry to the venue after 10.30 AM on 21.12.2026; interview is strictly offline.",
+  "Not eligible if you have already done or are doing apprenticeship in the same qualification, or have one year or more of work experience after the qualification.",
+  "Diploma must be full-time and passed in 2022-2026; sandwich, private, part-time, distance or short-term courses are not accepted.",
+  "Name entered on the apprenticeship portal must match Aadhaar/PAN/ID and cannot be edited later; it appears on the National Apprenticeship Certificate.",
+  "If the result date is not printed on the mark sheet, bring a Principal's certificate stating the result publication date."
+ ],
+ "page_errors": [
+  "Page says ITI qualification is 'ITI (NCVT/SCVT)'; notice says pass in the trade 'of NCVT pattern designated by D.G.E.&T' and does not mention SCVT (notice page 3).",
+  "Page says 'Download the application form from the notification'; notice says download it from the opportunities page of the CECRI official website (notice page 2, point 3(i)).",
+  "Page says other conditions such as earlier apprenticeship are 'not confirmed from the official notice yet'; the notice explicitly bars candidates who did or are doing apprenticeship in the same qualification or have 1+ year work experience after qualifying (notice page 3, point 5(iv))."
+ ],
+ "evidence": [
+  {"fact": "25 seats: 22 trade incl. Glass Former, 3 Diploma", "where": "notice page 1"},
+  {"fact": "Stipends 11,040 / 10,560 / 6,800 / 10,900", "where": "notice page 1"},
+  {"fact": "Walk-in 21.12.2026 9.00 AM, reporting 8.45 AM, no entry after 10.30 AM", "where": "notice page 2"},
+  {"fact": "Age: ITI min 14 no limit; Diploma 18-24 as on 21.12.2026", "where": "notice page 2"},
+  {"fact": "Diploma passed 2022-2026; not-eligible conditions", "where": "notice page 3"},
+  {"fact": "Accommodation in campus if available, license fee levied", "where": "notice page 3"},
+  {"fact": "Contact 04565-241219/218, cecrirecruit@gmail.com", "where": "notice page 4"}
+ ],
+ "not_found": ["application fee", "category-wise seat breakdown", "domicile requirement", "photo/signature specifications"]
+}
