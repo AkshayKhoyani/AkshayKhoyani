@@ -34,14 +34,16 @@ cp .env.example .env
 ### YouTube
 1. [Google Cloud Console](https://console.cloud.google.com/) में नया project बनाएँ → **YouTube Data API v3** Enable करें।
 2. **OAuth consent screen** सेट करें (External), अपना Gmail "Test users" में डालें।
-3. **Credentials → Create OAuth client ID → Desktop app** → Client ID और Secret कॉपी करें।
+3. **Credentials → Create OAuth client ID → Web application** बनाएँ। "Authorized redirect URIs" में
+   `https://developers.google.com/oauthplayground` डालें → Client ID और Secret कॉपी करें।
+   OAuth consent screen को **In production** पर publish करें — "Testing" में refresh token 7 दिन में expire हो जाता है।
 4. Refresh token पाने का आसान तरीका: [OAuth Playground](https://developers.google.com/oauthplayground/) →
    ⚙️ में "Use your own OAuth credentials" चुनें → scope `https://www.googleapis.com/auth/youtube.upload`
    और `https://www.googleapis.com/auth/youtube` → Authorize → "Exchange authorization code for tokens" → refresh token कॉपी करें।
 
 > ⚠️ जब तक Google आपके API project का audit नहीं करता, API से अपलोड हुई वीडियो **private** रहती हैं।
 > Audit के लिए: <https://support.google.com/youtube/contact/yt_api_form>।
-> Custom thumbnail के लिए चैनल का phone-verified होना ज़रूरी है।
+> 15 मिनट से लंबी वीडियो और custom thumbnail के लिए चैनल का phone-verified होना ज़रूरी है: <https://www.youtube.com/verify>।
 
 ### Facebook + Instagram
 1. Instagram को **Business या Creator** account बनाएँ और अपने Facebook Page से जोड़ें।
