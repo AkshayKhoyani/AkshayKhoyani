@@ -1,0 +1,92 @@
+{
+ "state": "Haryana",
+ "overview": [
+  "Haryana's Group C and Group D jobs are built around the Common Eligibility Test (CET), conducted by the Haryana Staff Selection Commission (HSSC). For Group C posts, you clear CET first and then HSSC shortlists CET-qualified candidates for the main exam of each post. For Group D, the CET score itself is used in the selection. Before CET, you register your profile on the state's one-time registration portal, which stores your details and certificates.",
+  "Officer posts such as HCS (Executive Branch), allied services, assistant professors and medical officers go to the Haryana Public Service Commission (HPSC) in Panchkula. HSSC also recruits Haryana Police constables and SIs, so there is no separate police board.",
+  "Haryana shares its High Court with Punjab: the Punjab and Haryana High Court at Chandigarh is involved in Haryana Civil Service (Judicial Branch) recruitment and also hires court staff. Power utilities (UHBVN, DHBVN, HVPNL) and the health department's NHM wing hire separately for technical and contract posts."
+ ],
+ "bodies": [
+  {
+   "name": "Haryana Staff Selection Commission",
+   "short": "HSSC",
+   "site": "https://www.hssc.gov.in",
+   "recruits": "CET for Group C and D, clerks, patwaris, police constable and SI, and other Group C posts"
+  },
+  {
+   "name": "Haryana Public Service Commission",
+   "short": "HPSC",
+   "site": "https://hpsc.gov.in",
+   "recruits": "HCS and allied services, assistant professors, medical officers, engineering officers"
+  },
+  {
+   "name": "Haryana One Time Registration portal",
+   "short": "OTR",
+   "site": "https://onetimeregn.haryana.gov.in",
+   "recruits": "Profile registration and document upload used for CET and HSSC applications"
+  },
+  {
+   "name": "Punjab and Haryana High Court",
+   "short": "PHHC",
+   "site": "https://www.phhc.gov.in",
+   "recruits": "Judicial service recruitment, High Court and district court staff"
+  },
+  {
+   "name": "Haryana Police",
+   "short": "Haryana Police",
+   "site": "https://haryanapolice.gov.in",
+   "recruits": "Notifies police posts; exams are conducted by HSSC"
+  }
+ ],
+ "local_rules": [
+  "Most Group C notices ask for Hindi or Sanskrit as a subject at matric level or higher; this is a common Haryana eligibility condition.",
+  "Reservation for SC, BC-A, BC-B, EWS and ex-servicemen is given only to Haryana domicile candidates with Haryana-issued certificates.",
+  "Candidates must clear CET to be eligible for HSSC Group C posts covered by it; check the CET validity period and qualifying percentage in the official CET notice.",
+  "Haryana has a separate quota for descendants of ex-servicemen and dependants of freedom fighters in some posts; certificates must be in the format given in the notice."
+ ],
+ "prep_tips": [
+  "Haryana GK carries a large share in HSSC papers: the battles of Panipat and Kurukshetra, Rakhigarhi, Haryana districts and their formation dates, folk dances like Phag and Ghoomar, and famous sports persons from the state.",
+  "CET papers combine general awareness, reasoning, maths, English and Hindi with a large Haryana GK section; old CET papers show the pattern clearly.",
+  "For HCS, the mains has an English and a Hindi language paper plus GS papers with Haryana-related questions.",
+  "Police aspirants should train for the physical screening test (race) early, as it is held separately from the written exam."
+ ],
+ "faq": [
+  [
+   "What is Haryana CET?",
+   "CET is a common test for Group C and Group D jobs run by HSSC. Group C main exams are open only to CET-qualified candidates, and Group D selection is linked to CET marks."
+  ],
+  [
+   "Does HSSC recruit Haryana Police?",
+   "Yes. Haryana Police constable and Sub-Inspector exams are conducted by HSSC, not by a separate police board."
+  ],
+  [
+   "Can someone from another state apply for HSSC jobs?",
+   "Yes, but they compete in the General category. Reservation for BC, SC and EWS is only for Haryana domicile candidates."
+  ]
+ ],
+ "verified_sites": [
+  {
+   "url": "https://www.hssc.gov.in",
+   "http_status": 200
+  },
+  {
+   "url": "https://hpsc.gov.in",
+   "http_status": 0,
+   "note": "no response from our server (site blocks datacenter IPs); official domain confirmed by web search / official references"
+  },
+  {
+   "url": "https://onetimeregn.haryana.gov.in",
+   "http_status": 0,
+   "note": "no response from our server (site blocks datacenter IPs); official domain confirmed by web search / official references"
+  },
+  {
+   "url": "https://www.phhc.gov.in",
+   "http_status": 0,
+   "note": "no response from our server (site blocks datacenter IPs); official domain confirmed by web search / official references"
+  },
+  {
+   "url": "https://haryanapolice.gov.in",
+   "http_status": 0,
+   "note": "no response from our server (site blocks datacenter IPs); official domain confirmed by web search / official references"
+  }
+ ]
+}

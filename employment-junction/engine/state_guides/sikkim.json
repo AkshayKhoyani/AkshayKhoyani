@@ -1,0 +1,81 @@
+{
+ "state": "Sikkim",
+ "overview": [
+  "The Sikkim Public Service Commission (SPSC) recruits for the Sikkim State Civil Service, police service, and other gazetted and many non-gazetted posts; its advertisements, online applications and results appear on its own website and on the spsc.sikkim.gov.in pages. Teacher eligibility is tested separately through the Sikkim TET.",
+  "Sikkim Police recruits constables, drivers and other ranks through its own notices, and the High Court of Sikkim in Gangtok hires court staff. Departments also advertise contract and ad hoc posts on the state portal sikkim.gov.in.",
+  "Sikkim's local rules are strict. Almost every state notice requires either a Sikkim Subject Certificate or a Certificate of Identification (COI), and some posts also ask for a valid Local Employment Card. Without one of these documents, a candidate from outside Sikkim usually cannot apply for state posts. Nepali is the most widely used language, and Sikkim has several official languages, including Lepcha and Bhutia. Getting these certificates in order well before a notice appears saves a lot of trouble at the verification stage."
+ ],
+ "bodies": [
+  {
+   "name": "Sikkim Public Service Commission",
+   "short": "SPSC",
+   "site": "https://spscskm.gov.in",
+   "recruits": "State Civil Service, gazetted and many non-gazetted posts; online forms on spsc.sikkim.gov.in"
+  },
+  {
+   "name": "Government of Sikkim portal",
+   "short": "sikkim.gov.in",
+   "site": "https://sikkim.gov.in",
+   "recruits": "Department employment notices, SPSC page and forms"
+  },
+  {
+   "name": "Sikkim Police",
+   "short": "Sikkim Police",
+   "site": "https://sikkimpolice.nic.in",
+   "recruits": "Constables, drivers and other police ranks"
+  },
+  {
+   "name": "High Court of Sikkim",
+   "short": "HC Sikkim",
+   "site": "https://hcs.gov.in",
+   "recruits": "High Court and subordinate court staff"
+  }
+ ],
+ "local_rules": [
+  "Most state notices require either a Sikkim Subject Certificate or a Certificate of Identification (COI) issued by the competent authority.",
+  "Some recruitments, such as judicial service posts, also ask for a valid Local Employment Card; this requirement has been challenged in court but continues to appear in notices.",
+  "Already employed candidates usually need a No Objection Certificate from their Head of Department.",
+  "Teacher posts generally require a pass in the Sikkim Teacher Eligibility Test (STET)."
+ ],
+ "prep_tips": [
+  "Study Sikkim history: the Namgyal (Chogyal) dynasty, the 1975 merger with India as the 22nd state, and Article 371F.",
+  "Prepare culture and geography: Lepcha, Bhutia and Nepali communities, Losar, Losoong and Pang Lhabsol festivals, Kangchenjunga national park (UNESCO site), the Teesta river and Nathu La.",
+  "Know Sikkim's development topics: fully organic farming state status, and its official languages list.",
+  "SPSC exams often include general English and general knowledge with a state section; read the syllabus in each SPSC advertisement."
+ ],
+ "faq": [
+  [
+   "Can someone from outside Sikkim apply for SPSC jobs?",
+   "Usually not. Most notices require a Sikkim Subject Certificate or a Certificate of Identification (COI), which only eligible residents can obtain."
+  ],
+  [
+   "What is a COI in Sikkim?",
+   "The Certificate of Identification is issued to people whose names, or whose family members' names, are recorded in the old Sikkim Subject Register. It is needed for permanent state government jobs and many services."
+  ],
+  [
+   "Where are SPSC forms filled?",
+   "Online through the commission's pages on spsc.sikkim.gov.in, where advertisements and notifications are also posted."
+  ]
+ ],
+ "verified_sites": [
+  {
+   "url": "https://spscskm.gov.in",
+   "http_status": null,
+   "note": "curl reset; domain printed on SPSC's own advertisements (confirmed via search)"
+  },
+  {
+   "url": "https://sikkim.gov.in",
+   "http_status": 200
+  },
+  {
+   "url": "https://sikkimpolice.nic.in",
+   "http_status": null,
+   "note": "curl reset; cited as official site in multiple notices; verify"
+  },
+  {
+   "url": "https://hcs.gov.in",
+   "http_status": null,
+   "note": "curl reset; domain hosts High Court of Sikkim notification PDFs (seen in search)"
+  }
+ ]
+}

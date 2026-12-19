@@ -1,0 +1,112 @@
+{
+ "state": "Bihar",
+ "overview": [
+  "Bihar has more recruiting bodies than most states, and knowing which one handles your post saves a lot of confusion. BPSC in Patna conducts the Combined Competitive Exam for officers (SDM, DSP, revenue officer) and, since 2023, the large school teacher recruitment drives (TRE). BSSC fills clerk-level and other Group C posts through its matric, inter-level and graduate-level combined exams.",
+  "Police jobs are divided between two boards. The Central Selection Board of Constable (CSBC) recruits constables, drivers, fireman and jail warders, while the Bihar Police Subordinate Service Commission (BPSSC) recruits Sub-Inspectors, Sergeants and Assistant Superintendents of Jail. Technical posts such as junior engineers, health department specialists and food safety officers go through the Bihar Technical Service Commission (BTSC).",
+  "The Patna High Court recruits for itself and for civil courts across districts. Contract jobs in health (CHO, ANM, staff nurse) come from the State Health Society Bihar. A key Bihar feature is the 35% reservation for women in state government jobs, which applies to women who are permanent residents of Bihar."
+ ],
+ "bodies": [
+  {
+   "name": "Bihar Public Service Commission",
+   "short": "BPSC",
+   "site": "https://bpsc.bihar.gov.in",
+   "recruits": "Combined Competitive Exam (officer posts), school teacher recruitment (TRE), lecturers and specialist posts"
+  },
+  {
+   "name": "Bihar Staff Selection Commission",
+   "short": "BSSC",
+   "site": "https://bssc.bihar.gov.in",
+   "recruits": "Group C posts through matric, inter-level and graduate-level combined exams"
+  },
+  {
+   "name": "Central Selection Board of Constable",
+   "short": "CSBC",
+   "site": "https://csbc.bihar.gov.in",
+   "recruits": "Bihar Police constable, driver constable, fireman, jail warder"
+  },
+  {
+   "name": "Bihar Police Subordinate Service Commission",
+   "short": "BPSSC",
+   "site": "https://bpssc.bihar.gov.in",
+   "recruits": "Police Sub-Inspector, Sergeant, Assistant Superintendent of Jail"
+  },
+  {
+   "name": "Bihar Technical Service Commission",
+   "short": "BTSC",
+   "site": "https://btsc.bihar.gov.in",
+   "recruits": "Junior engineers, specialist medical officers, food safety officers and other technical posts"
+  },
+  {
+   "name": "Patna High Court",
+   "short": "PHC",
+   "site": "https://patnahighcourt.gov.in",
+   "recruits": "High Court staff and district/civil court clerks, stenographers, peons"
+  },
+  {
+   "name": "State Health Society Bihar",
+   "short": "SHSB",
+   "site": "https://statehealthsocietybihar.org",
+   "recruits": "Contract CHOs, staff nurses, ANMs and programme staff under NHM"
+  }
+ ],
+ "local_rules": [
+  "Women who are permanent residents of Bihar get 35% horizontal reservation in direct recruitment to state government posts; women from other states apply without this benefit.",
+  "Caste reservation (SC, ST, EBC, BC, EWS) is given only to Bihar residents. Note that Bihar splits backward classes into EBC (Annexure-1) and BC (Annexure-2), which other states do not do.",
+  "Many BSSC and BPSC forms ask for the Bihar residence certificate and caste certificate issued through the RTPS portal; keep them in the latest format before the closing date.",
+  "Some posts give extra relaxation in age limits to Bihar candidates; outsiders get the general upper age limit only."
+ ],
+ "prep_tips": [
+  "Bihar GK is heavy: Magadh and Maurya history, Nalanda and Vikramshila, the Champaran Satyagraha, rivers like Kosi and Gandak, and the state's recent schemes.",
+  "BPSC CCE mains has a qualifying General Hindi paper. Practise essay and précis writing in Hindi even if you plan to answer GS in English.",
+  "For CSBC constable, the written test is objective and at matric level, but the physical test (running, high jump, shot put) decides many results, so train early.",
+  "BSSC inter-level papers mix general studies, maths and mental ability; old BSSC papers show which topics repeat."
+ ],
+ "faq": [
+  [
+   "Who recruits Bihar Police SI and who recruits constables?",
+   "Sub-Inspectors are recruited by BPSSC, while constables are recruited by CSBC. Both are separate boards with their own websites."
+  ],
+  [
+   "Does Bihar give reservation to women from other states?",
+   "No. The 35% women's reservation in Bihar state jobs is meant for women who are permanent residents of Bihar."
+  ],
+  [
+   "Which body conducts Bihar teacher recruitment now?",
+   "School teacher recruitment (TRE) for government schools has been conducted by BPSC in recent years. Always confirm the conducting body in the education department's notice."
+  ]
+ ],
+ "verified_sites": [
+  {
+   "url": "https://bpsc.bihar.gov.in",
+   "http_status": 200
+  },
+  {
+   "url": "https://bssc.bihar.gov.in",
+   "http_status": 0,
+   "note": "no response from our server (site blocks datacenter IPs); official domain confirmed by web search / official references"
+  },
+  {
+   "url": "https://csbc.bihar.gov.in",
+   "http_status": 200
+  },
+  {
+   "url": "https://bpssc.bihar.gov.in",
+   "http_status": 0,
+   "note": "no response from our server (site blocks datacenter IPs); official domain confirmed by web search / official references"
+  },
+  {
+   "url": "https://btsc.bihar.gov.in",
+   "http_status": 200
+  },
+  {
+   "url": "https://patnahighcourt.gov.in",
+   "http_status": 0,
+   "note": "no response from our server (site blocks datacenter IPs); official domain confirmed by web search / official references"
+  },
+  {
+   "url": "https://statehealthsocietybihar.org",
+   "http_status": 0,
+   "note": "no response from our server (site blocks datacenter IPs); official domain confirmed by web search / official references"
+  }
+ ]
+}

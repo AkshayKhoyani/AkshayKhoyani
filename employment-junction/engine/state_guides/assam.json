@@ -1,0 +1,107 @@
+{
+ "state": "Assam",
+ "overview": [
+  "Assam splits its recruitment by the level of the post. The Assam Public Service Commission (APSC) handles officer-level posts, including the Combined Competitive Examination for the Assam Civil Service and allied services, plus engineering, lecturer and medical posts. Since 2022 most Grade III and Grade IV posts in state departments have been filled through the Assam Direct Recruitment Examination (ADRE), run by the State Level Recruitment Commission (SLRC); its notices are published on assam.gov.in and some results have been released on the SEBA portal.",
+  "Police, fire service and jail posts are recruited separately by the State Level Police Recruitment Board (SLPRB). The Gauhati High Court recruits its own staff and those of district courts in Assam, and the health department and the National Health Mission (NHM) Assam hire doctors, nurses and contract staff.",
+  "Two features stand out. First, the small family rule: under the 2019 small family norms rules, people with more than two children are generally not eligible for direct recruitment, with relaxations announced for some communities. Second, knowledge of the official language of the state (Assamese, or Bodo or Bengali in the areas where they are official) is commonly asked for in recruitment rules."
+ ],
+ "bodies": [
+  {
+   "name": "Assam Public Service Commission",
+   "short": "APSC",
+   "site": "https://apsc.nic.in",
+   "recruits": "Assam Civil Service and allied gazetted posts, engineers, lecturers, medical officers; online forms at apscrecruitment.in"
+  },
+  {
+   "name": "State Level Recruitment Commission for Class III and Class IV posts",
+   "short": "SLRC (ADRE)",
+   "site": "https://assam.gov.in",
+   "recruits": "Grade III and Grade IV posts in state departments through the common ADRE exam"
+  },
+  {
+   "name": "Board of Secondary Education, Assam (now part of ASSEB)",
+   "short": "SEBA",
+   "site": "https://sebaonline.org",
+   "recruits": "Has hosted ADRE results and notices for SLRC"
+  },
+  {
+   "name": "State Level Police Recruitment Board, Assam",
+   "short": "SLPRB",
+   "site": "https://slprbassam.in",
+   "recruits": "Assam Police constables, SI, Fire & Emergency Services and Prison staff"
+  },
+  {
+   "name": "Gauhati High Court",
+   "short": "GHC",
+   "site": "https://ghconline.gov.in",
+   "recruits": "High Court staff and district judiciary staff in Assam"
+  },
+  {
+   "name": "National Health Mission, Assam",
+   "short": "NHM Assam",
+   "site": "https://nhm.assam.gov.in",
+   "recruits": "Contract posts for doctors, nurses, ANMs, programme managers"
+  }
+ ],
+ "local_rules": [
+  "Small family norm: under the Assam Public Services (Application of Small Family Norms in Direct Recruitment) Rules, 2019, candidates with more than two children are generally not eligible for direct recruitment; the state has announced relaxation (up to three children) for ST, tea garden and some other communities, so check the notice.",
+  "A person who married in violation of the Prohibition of Child Marriage Act, 2006 is barred from appointment to state government service.",
+  "Most state recruitment rules ask for knowledge of Assamese or the other official language of the area (for example Bodo in BTR districts, Bengali in Barak Valley); some exams include a qualifying language paper.",
+  "Upper age limit relaxations for SC/ST/OBC/MOBC and PwBD follow state government rules and are printed in each notice."
+ ],
+ "prep_tips": [
+  "Study Assam-specific GK in depth: Ahom kingdom and the Battle of Saraighat, the Assam Accord (1985), the Bodoland Territorial Region, Sixth Schedule councils, and rivers like the Brahmaputra and Barak.",
+  "Know Assam's culture and people: Bihu festivals, Sattriya dance, Majuli and the satras, Sankardev and Madhavdev, tea tribes, and major national parks (Kaziranga, Manas).",
+  "ADRE papers cover English, general studies and Assam GK with an Assamese/regional language section in many versions; practise reading questions in both English and Assamese.",
+  "For APSC CCE, prepare the Assam portions of history, economy and polity separately, since state questions carry real weight in prelims and mains."
+ ],
+ "faq": [
+  [
+   "What is ADRE in Assam?",
+   "ADRE means Assam Direct Recruitment Examination. It is a single written test conducted by the State Level Recruitment Commission to fill Grade III and Grade IV posts across many state departments, so you do not need to apply to each department separately."
+  ],
+  [
+   "Can I get an Assam government job if I have three children?",
+   "Usually no. Assam's small family rules make people with more than two children ineligible for direct recruitment. Relaxation has been announced for some groups such as ST and tea garden communities, so read the eligibility part of the notice carefully."
+  ],
+  [
+   "Is Assamese compulsory for Assam government jobs?",
+   "Most recruitment rules require knowledge of Assamese or another official language of the area such as Bodo or Bengali. The exact requirement differs from post to post and is written in the notification."
+  ]
+ ],
+ "verified_sites": [
+  {
+   "url": "https://apsc.nic.in",
+   "http_status": null,
+   "note": "curl from datacenter IP was reset/blocked; official domain confirmed via web search of the body's own notices/PDFs"
+  },
+  {
+   "url": "https://assam.gov.in",
+   "http_status": null,
+   "note": "curl from datacenter IP was reset/blocked; official domain confirmed via web search of the body's own notices/PDFs"
+  },
+  {
+   "url": "https://slprbassam.in",
+   "http_status": null,
+   "note": "curl from datacenter IP was reset/blocked; official domain confirmed via web search of the body's own notices/PDFs"
+  },
+  {
+   "url": "https://ghconline.gov.in",
+   "http_status": null,
+   "note": "curl blocked; well-known official Gauhati High Court domain"
+  },
+  {
+   "url": "https://nhm.assam.gov.in",
+   "http_status": null,
+   "note": "curl blocked; nhm.assam.gov.in hosts official NHM Assam PDFs (seen in search)"
+  },
+  {
+   "url": "https://sebaonline.org",
+   "http_status": 200
+  },
+  {
+   "url": "https://apscrecruitment.in",
+   "http_status": 200
+  }
+ ]
+}

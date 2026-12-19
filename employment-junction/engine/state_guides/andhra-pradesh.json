@@ -1,0 +1,81 @@
+{
+ "state": "Andhra Pradesh",
+ "overview": [
+  "Andhra Pradesh fills its officer and clerical posts mainly through the Andhra Pradesh Public Service Commission (APPSC), which conducts Group-I and Group-II services exams, departmental tests and recruitment for lecturers and technical posts. Before applying for any APPSC post, a candidate creates a One Time Profile Registration (OTPR) on the commission's portal.",
+  "Police posts are handled by the State Level Police Recruitment Board (SLPRB), based in Mangalagiri, which recruits constables, sub-inspectors, jail warders and fire staff. Government school teachers are selected through the District Selection Committee (DSC) process run by the School Education Department, and AP TET is a key eligibility step. The High Court of Andhra Pradesh recruits staff for itself and for district courts.",
+  "What makes AP different is the local cadre system under Article 371-D of the Constitution. Most district, zonal and many state-level posts reserve a large share of seats for local candidates, decided mainly by where you studied during school years. So your study certificates from Class 4 to Class 10 matter as much as your degree."
+ ],
+ "bodies": [
+  {
+   "name": "Andhra Pradesh Public Service Commission",
+   "short": "APPSC",
+   "site": "https://psc.ap.gov.in",
+   "recruits": "Group-I and Group-II services, lecturers, technical and departmental posts"
+  },
+  {
+   "name": "AP State Level Police Recruitment Board",
+   "short": "APSLPRB",
+   "site": "https://slprb.ap.gov.in",
+   "recruits": "Police constables, SIs, jail warders, fire service staff"
+  },
+  {
+   "name": "School Education Department, AP (DSC)",
+   "short": "AP DSC",
+   "site": "https://apdsc.apcfss.in",
+   "recruits": "School assistants, SGTs and other government school teachers"
+  },
+  {
+   "name": "High Court of Andhra Pradesh",
+   "short": "APHC",
+   "site": "https://aphc.gov.in",
+   "recruits": "High Court and district court staff"
+  }
+ ],
+ "local_rules": [
+  "Under the Presidential Order made under Article 371-D, a large share of posts in local cadres is reserved for local candidates; local status mostly depends on the place of study for four consecutive years up to Class 10.",
+  "APPSC requires a One Time Profile Registration (OTPR) before you can apply for any of its notifications.",
+  "Reservation for BC, SC, ST and EWS is given only to candidates recognised in Andhra Pradesh and holding certificates from AP authorities.",
+  "Teacher recruitment through DSC usually gives weightage to AP TET marks, so a good TET score matters."
+ ],
+ "prep_tips": [
+  "Study AP history: the Satavahanas and Amaravati, the Vijayanagara period under Krishnadevaraya, and Potti Sriramulu's fast that led to Andhra State in 1953.",
+  "Know the AP Reorganisation Act 2014 and the issues that came after bifurcation, a regular topic in Group-II.",
+  "Learn rivers and projects: Godavari, Krishna, Polavaram, Srisailam, and the coastal and Rayalaseema regions.",
+  "Revise AP economy and welfare schemes, which APPSC papers often cover."
+ ],
+ "faq": [
+  [
+   "What is OTPR in APPSC?",
+   "It is the One Time Profile Registration on the APPSC portal. You fill your personal and education details once and then use the OTPR ID to apply for each notification."
+  ],
+  [
+   "How is a local candidate decided in AP?",
+   "Mostly by where you studied for four consecutive years up to Class 10, as defined in the Presidential Order. Check the local candidate rules printed in each notice."
+  ],
+  [
+   "Who recruits AP police constables?",
+   "The State Level Police Recruitment Board (SLPRB), through a preliminary test, physical tests and a final written exam."
+  ]
+ ],
+ "verified_sites": [
+  {
+   "url": "https://psc.ap.gov.in",
+   "http_status": 0,
+   "note": "blocked for datacenter IPs (connection reset); official domain confirmed via web search; APPSC also uses portal-psc.ap.gov.in"
+  },
+  {
+   "url": "https://slprb.ap.gov.in",
+   "http_status": 0,
+   "note": "blocked for datacenter IPs (connection reset); official domain confirmed via web search"
+  },
+  {
+   "url": "https://apdsc.apcfss.in",
+   "http_status": 403,
+   "note": "site responds but blocks automated requests; not independently confirmed by search"
+  },
+  {
+   "url": "https://aphc.gov.in",
+   "http_status": 200
+  }
+ ]
+}

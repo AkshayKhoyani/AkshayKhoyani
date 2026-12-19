@@ -73,8 +73,14 @@ def block(j, img_url=None):
             o.append('<p>The notice states exact birth-date windows. Find your category below:</p>')
             o.append('<table class="ejp-t"><tr><th>Category / course</th><th>Born on or after</th><th>Born on or before</th></tr>')
             for w in win:
-                f = dmy(datetime.date.fromisoformat(w.get('from') or w['born_not_earlier_than']))
-                t = dmy(datetime.date.fromisoformat(w.get('to') or w['born_not_later_than']))
+                def _d(*ks):
+                    v = next((w[k] for k in ks if w.get(k)), None)
+                    try:
+                        return dmy(datetime.date.fromisoformat(v)) if v else '—'
+                    except ValueError:
+                        return e(v)
+                f = _d('from', 'born_not_earlier_than', 'born_not_before')
+                t = _d('to', 'born_not_later_than', 'born_not_after')
                 o.append(f'<tr><td>{e(w.get("category") or w.get("course"))}</td><td>{f}</td><td>{t}</td></tr>')
             o.append('</table>')
         else:

@@ -1,0 +1,81 @@
+{
+ "state": "Arunachal Pradesh",
+ "overview": [
+  "In Arunachal Pradesh, officer posts such as the Arunachal Pradesh Civil Service (APCS), APPS and allied services, as well as many Group A and Group B posts, are filled by the Arunachal Pradesh Public Service Commission (APPSC). Candidates register once through the APPSC's One Time Registration on appsc.gov.in before applying.",
+  "Most Group C and many non-gazetted Group B posts, such as clerks, assistants, stenographers and multi-tasking staff, are now recruited through the Arunachal Pradesh Staff Selection Board (APSSB), which runs combined exams for multiple departments. The State Police (arunpol.nic.in) publishes constable and IRBn notices, and recent constable drives have also been run through APSSB.",
+  "The biggest local factor is reservation for Arunachal Pradesh Scheduled Tribes (APST). The APPSC itself states it follows an 80:20 ratio, with 80% of posts reserved for APST candidates and 20% open. This makes the APST certificate the key document for most applicants. Contract hiring for health programmes and district-level posts is advertised by districts and departments separately."
+ ],
+ "bodies": [
+  {
+   "name": "Arunachal Pradesh Public Service Commission",
+   "short": "APPSC",
+   "site": "https://appsc.gov.in",
+   "recruits": "APCS/APPS and allied services, Group A and B gazetted posts, PGT and lecturer posts"
+  },
+  {
+   "name": "Arunachal Pradesh Staff Selection Board",
+   "short": "APSSB",
+   "site": "https://apssb.nic.in",
+   "recruits": "Group C and non-gazetted Group B posts through combined exams; some police constable drives"
+  },
+  {
+   "name": "Arunachal Pradesh Police",
+   "short": "AP Police",
+   "site": "https://arunpol.nic.in",
+   "recruits": "Constables (GD, IRBn, driver, band), SI and police notices"
+  },
+  {
+   "name": "Gauhati High Court, Itanagar Permanent Bench",
+   "short": "GHC Itanagar",
+   "site": "https://ghconline.gov.in",
+   "recruits": "Court staff for the Itanagar bench and district courts"
+  }
+ ],
+ "local_rules": [
+  "APPSC follows an 80:20 reservation ratio: 80% of posts for Arunachal Pradesh Scheduled Tribe (APST) candidates and 20% for open competition (as stated in the APPSC FAQ); the split can vary for some posts.",
+  "An APST certificate issued by the competent authority in Arunachal Pradesh is needed to claim the reserved seats; a Permanent Resident Certificate (PRC) is asked for in several recruitments.",
+  "APPSC requires One Time Registration (OTR) on its portal before you can apply for any advertised post.",
+  "Non-residents need an Inner Line Permit to enter the state, which matters for anyone travelling to appear in exams or interviews held inside Arunachal."
+ ],
+ "prep_tips": [
+  "Prepare Arunachal GK: its 26 major tribes (Adi, Nyishi, Apatani, Monpa, Mishmi and others), festivals like Losar, Solung, Nyokum and Dree, and the Tawang monastery.",
+  "Know the state's history and geography: NEFA and the 1987 statehood, the McMahon Line, the Siang, Subansiri and Kameng rivers, and Namdapha national park.",
+  "APSSB combined exams test general English, general studies and Arunachal-specific GK; practise past APSSB papers because the board repeats its question style.",
+  "For APPSC CCE, prepare Arunachal polity topics such as the role of the Governor under Article 371H and the panchayat system in the state."
+ ],
+ "faq": [
+  [
+   "What is the 80:20 rule in APPSC recruitment?",
+   "APPSC states that it reserves 80% of posts for Arunachal Pradesh Scheduled Tribe candidates and keeps 20% open for all. Non-APST candidates compete only for the open share, so read the category break-up in each advertisement."
+  ],
+  [
+   "Which body recruits clerks and assistants in Arunachal Pradesh?",
+   "Most Group C posts such as LDC, UDC, junior assistant and MTS are filled through the Arunachal Pradesh Staff Selection Board (APSSB) using combined exams."
+  ],
+  [
+   "Do I need registration before applying to APPSC?",
+   "Yes. You first complete One Time Registration on the APPSC portal and then use that login to apply for individual advertisements."
+  ]
+ ],
+ "verified_sites": [
+  {
+   "url": "https://appsc.gov.in",
+   "http_status": null,
+   "note": "curl reset from datacenter; appsc.gov.in hosts the Commission's own FAQ and advertisements (confirmed via search)"
+  },
+  {
+   "url": "https://apssb.nic.in",
+   "http_status": 200
+  },
+  {
+   "url": "https://arunpol.nic.in",
+   "http_status": null,
+   "note": "curl reset; confirmed as the Arunachal Pradesh Police site via search"
+  },
+  {
+   "url": "https://ghconline.gov.in",
+   "http_status": null,
+   "note": "curl blocked; official Gauhati High Court domain"
+  }
+ ]
+}

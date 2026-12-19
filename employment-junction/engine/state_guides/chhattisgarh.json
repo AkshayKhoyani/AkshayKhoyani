@@ -1,0 +1,92 @@
+{
+ "state": "Chhattisgarh",
+ "overview": [
+  "In Chhattisgarh, officer-level posts go through the Chhattisgarh Public Service Commission (CGPSC), whose State Service Examination fills posts such as Deputy Collector, DSP and many Class II officer posts. CGPSC also recruits assistant professors, medical officers and engineers.",
+  "A large share of Group C jobs, however, depends on CG Vyapam, the Chhattisgarh Professional Examination Board in Raipur. Vyapam conducts written exams for posts like patwari, teachers, ADEO, hostel superintendents and technical staff on behalf of many departments, and it also runs entrance tests such as PET and Pre B.Ed and the CG TET. Many aspirants deal with Vyapam far more often than with CGPSC.",
+  "Chhattisgarh Police issues its own constable recruitment notices, usually with a physical test stage. The High Court at Bilaspur hires court staff, and the Health and Family Welfare Department, along with NHM, recruits medical and paramedical staff, often on contract at district level. Domicile matters here: reservation and some age relaxations are linked to being a native resident of Chhattisgarh, and Chhattisgarh GK carries real weight in most papers."
+ ],
+ "bodies": [
+  {
+   "name": "Chhattisgarh Public Service Commission",
+   "short": "CGPSC",
+   "site": "https://psc.cg.gov.in",
+   "recruits": "State Service Exam (Deputy Collector, DSP etc.), assistant professors, medical officers, engineers"
+  },
+  {
+   "name": "Chhattisgarh Professional Examination Board (CG Vyapam)",
+   "short": "CG Vyapam",
+   "site": "https://vyapam.cgstate.gov.in",
+   "recruits": "Written exams for Group C posts (patwari, teachers, technical posts), CG TET and entrance tests"
+  },
+  {
+   "name": "Chhattisgarh Police",
+   "short": "CG Police",
+   "site": "https://cgpolice.gov.in",
+   "recruits": "Constable and other police recruitment notices"
+  },
+  {
+   "name": "High Court of Chhattisgarh",
+   "short": "HC Bilaspur",
+   "site": "https://highcourt.cg.gov.in",
+   "recruits": "High Court and district court staff"
+  },
+  {
+   "name": "Department of Health & Family Welfare, Chhattisgarh",
+   "short": "CG Health",
+   "site": "https://cghealth.nic.in",
+   "recruits": "Medical officers, nurses, paramedical and NHM contract posts"
+  }
+ ],
+ "local_rules": [
+  "Reservation benefits for SC, ST, OBC and women are generally available only to native (mool niwasi) residents of Chhattisgarh.",
+  "Many Chhattisgarh notifications allow a higher upper age limit for state residents than for outside candidates; check the age table in each notice.",
+  "For government teacher posts, passing CG TET (or a valid CTET where the notice accepts it) is normally required.",
+  "CG Vyapam takes a separate online application for each exam, so keep your documents ready for every form."
+ ],
+ "prep_tips": [
+  "Cover Chhattisgarh history: the Kalachuri rule from Ratanpur, the Maratha period, and the 1910 Bhumkal rebellion in Bastar led by Gunda Dhur.",
+  "Learn state geography: Mahanadi, Indravati and Hasdeo rivers, Chitrakote falls, the Dandakaranya region and the main mineral areas.",
+  "CGPSC papers include Chhattisgarhi language and literature; practise basic Chhattisgarhi words, proverbs and well-known writers.",
+  "Revise tribal culture (Gond, Baiga, Halba), folk forms like Panthi and Raut Nacha, and the Bastar Dussehra."
+ ],
+ "faq": [
+  [
+   "Is CG Vyapam the same as CGPSC?",
+   "No. CGPSC recruits mostly officer and gazetted posts, while CG Vyapam conducts written exams for many Group C posts and entrance tests on behalf of departments."
+  ],
+  [
+   "Do I need a Chhattisgarh domicile to apply?",
+   "Not always for posts open to all, but without it you cannot claim state reservation and may not get the state's age relaxation."
+  ],
+  [
+   "Does CGPSC test Chhattisgarhi?",
+   "Yes, Chhattisgarh GK and Chhattisgarhi language topics are part of the CGPSC State Service Exam syllabus."
+  ]
+ ],
+ "verified_sites": [
+  {
+   "url": "https://psc.cg.gov.in",
+   "http_status": 0,
+   "note": "blocked for datacenter IPs (connection reset); official domain confirmed via web search"
+  },
+  {
+   "url": "https://vyapam.cgstate.gov.in",
+   "http_status": 0,
+   "note": "blocked for datacenter IPs (connection reset); official domain confirmed via web search"
+  },
+  {
+   "url": "https://cgpolice.gov.in",
+   "http_status": 0,
+   "note": "blocked for datacenter IPs (connection reset); official domain confirmed via web search (not independently confirmed by search)"
+  },
+  {
+   "url": "https://highcourt.cg.gov.in",
+   "http_status": 0,
+   "note": "server sends an incomplete TLS certificate chain; official domain confirmed via web search"
+  },
+  {
+   "url": "https://cghealth.nic.in",
+   "http_status": 200
+  }
+ ]
+}

@@ -1,0 +1,92 @@
+{
+ "state": "Jammu and Kashmir",
+ "overview": [
+  "Jammu and Kashmir has been a Union Territory since 31 October 2019, but its recruitment is still run by its own bodies. The J&K Public Service Commission (JKPSC) conducts the J&K Combined Competitive Examination for the J&K Administrative, Police and Accounts services, and recruits lecturers, medical officers and other gazetted posts. JKPSC asks candidates to create a one-time user ID before applying.",
+  "Most non-gazetted jobs go through the J&K Services Selection Board (JKSSB). It covers posts like junior assistant, naib tehsildar, accounts assistant, teachers and Class IV, and in recent years it has also conducted written exams for police constables and sub-inspectors. The J&K Police website carries force-related notices. The High Court of J&K and Ladakh recruits court staff, and NHM J&K hires contract health workers.",
+  "The domicile rule is the key point. Since 2020, posts under the UT government are generally open only to holders of a J&K domicile certificate. J&K also has special reservation categories such as Residents of Backward Areas (RBA), Actual Line of Control and International Border (ALC/IB), and Pahari-speaking people."
+ ],
+ "bodies": [
+  {
+   "name": "Jammu and Kashmir Public Service Commission",
+   "short": "JKPSC",
+   "site": "https://jkpsc.nic.in",
+   "recruits": "J&K Combined Competitive Exam (JKAS etc.), lecturers, medical officers"
+  },
+  {
+   "name": "Jammu and Kashmir Services Selection Board",
+   "short": "JKSSB",
+   "site": "https://jkssb.nic.in",
+   "recruits": "Non-gazetted posts: junior assistant, naib tehsildar, teachers, Class IV, police constable exams"
+  },
+  {
+   "name": "Jammu and Kashmir Police",
+   "short": "JK Police",
+   "site": "https://jkpolice.gov.in",
+   "recruits": "Police recruitment notices and force-related information"
+  },
+  {
+   "name": "High Court of Jammu & Kashmir and Ladakh",
+   "short": "JKHC",
+   "site": "https://jkhighcourt.nic.in",
+   "recruits": "High Court and subordinate court staff"
+  },
+  {
+   "name": "National Health Mission, J&K",
+   "short": "NHM J&K",
+   "site": "https://jknhm.com",
+   "recruits": "Contract doctors, nurses and other health staff"
+  }
+ ],
+ "local_rules": [
+  "Since 2020, posts under the J&K government are generally reserved for holders of a J&K domicile certificate issued under the domicile rules.",
+  "Reservation categories include RBA (Resident of Backward Area), ALC/IB (Actual Line of Control and International Border), and Pahari-speaking people, along with SC, ST, OBC and EWS; each needs a certificate from a competent J&K authority.",
+  "JKPSC requires a one-time registration (user ID and password) before you fill any online application.",
+  "JKSSB accepts applications only through its own website; it states that no other mode is accepted."
+ ],
+ "prep_tips": [
+  "Study J&K history: Kalhana's Rajatarangini, the Dogra rule after the Treaty of Amritsar in 1846, and the Instrument of Accession in 1947.",
+  "Know recent changes: the J&K Reorganisation Act 2019 and the UT set-up from 31 October 2019.",
+  "Learn geography: Jhelum, Chenab and Tawi rivers, Dal and Wular lakes, and passes like Banihal and Zojila.",
+  "Revise culture: Lal Ded and Sheikh Noor-ud-Din (Nund Rishi), Kashmiri, Dogri and other languages, and festivals of the region."
+ ],
+ "faq": [
+  [
+   "Do I need a domicile certificate for J&K government jobs?",
+   "Yes, for posts under the UT government a J&K domicile certificate is generally required."
+  ],
+  [
+   "Who conducts police constable exams in J&K?",
+   "In recent years JKSSB has conducted the written exams for J&K Police constables and sub-inspectors. Check each notice for the conducting body."
+  ],
+  [
+   "What is the RBA category?",
+   "RBA means Resident of Backward Area. People living in notified backward areas can claim this reservation with a valid RBA certificate."
+  ]
+ ],
+ "verified_sites": [
+  {
+   "url": "https://jkpsc.nic.in",
+   "http_status": 0,
+   "note": "blocked for datacenter IPs (connection reset); official domain confirmed via web search"
+  },
+  {
+   "url": "https://jkssb.nic.in",
+   "http_status": 0,
+   "note": "server sends an incomplete TLS certificate chain; official domain confirmed via web search"
+  },
+  {
+   "url": "https://jkpolice.gov.in",
+   "http_status": 0,
+   "note": "blocked for datacenter IPs (connection reset); official domain confirmed via web search (not independently confirmed by search)"
+  },
+  {
+   "url": "https://jkhighcourt.nic.in",
+   "http_status": 200
+  },
+  {
+   "url": "https://jknhm.com",
+   "http_status": 200,
+   "note": "page title confirms National Health Mission, Government of J&K"
+  }
+ ]
+}

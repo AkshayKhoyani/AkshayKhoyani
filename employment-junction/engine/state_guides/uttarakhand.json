@@ -1,0 +1,79 @@
+{
+ "state": "Uttarakhand",
+ "overview": [
+  "Uttarakhand has two main commissions, one in Haridwar and one in Dehradun. The Uttarakhand Public Service Commission (UKPSC) at Haridwar recruits officers through the Combined State Civil/Upper Subordinate Services exam (PCS), as well as lecturers, Review Officers, civil judges and forest officers. The Uttarakhand Subordinate Service Selection Commission (UKSSSC) at Dehradun handles Group C posts such as patwari, lekhpal, VDO, forest guard, junior assistant and police constable.",
+  "Medical posts have their own board. The Uttarakhand Medical Service Selection Board (UKMSSB) fills medical officer, nursing officer, pharmacist and other health posts. The High Court of Uttarakhand at Nainital recruits for itself and district courts.",
+  "Two things are distinctive. First, the state has a strict anti-cheating law, passed in 2023, with heavy penalties for paper leaks and unfair means. Second, Uttarakhand gives horizontal reservation to domicile women and to the families of people who took part in the statehood movement, so domicile documents matter a lot here."
+ ],
+ "bodies": [
+  {
+   "name": "Uttarakhand Public Service Commission",
+   "short": "UKPSC",
+   "site": "https://ukpsc.net.in",
+   "recruits": "PCS, lecturers, Review Officers, civil judges, forest and engineering services"
+  },
+  {
+   "name": "Uttarakhand Subordinate Service Selection Commission",
+   "short": "UKSSSC",
+   "site": "https://sssc.uk.gov.in",
+   "recruits": "Patwari, lekhpal, VDO, forest guard, police constable and other Group C posts"
+  },
+  {
+   "name": "Uttarakhand Medical Service Selection Board",
+   "short": "UKMSSB",
+   "site": "https://ukmssb.org",
+   "recruits": "Medical officers, nursing officers, pharmacists and health staff"
+  },
+  {
+   "name": "High Court of Uttarakhand",
+   "short": "HCU",
+   "site": "https://highcourtofuttarakhand.gov.in",
+   "recruits": "High Court and district court staff"
+  }
+ ],
+ "local_rules": [
+  "Women with Uttarakhand domicile get 30% horizontal reservation in state government jobs under a state law passed in 2022.",
+  "The state gives 10% horizontal reservation to recognised statehood agitators (Rajya Andolankari) and their dependants in government jobs.",
+  "Reservation for SC, ST, OBC and EWS applies only to Uttarakhand domicile holders; others apply in the General category.",
+  "The Uttarakhand Competitive Examination (Measures for Control and Prevention of Unfair Means) Act, 2023 bars those caught cheating from exams and provides prison terms for leaks."
+ ],
+ "prep_tips": [
+  "Uttarakhand GK is central: the Chand and Katyuri dynasties, the Chipko movement, Char Dham, glaciers like Gangotri and Pindari, and the statehood movement of the 1990s.",
+  "Know the state's districts, its two divisions (Garhwal and Kumaon), and folk culture such as Jagar, Chholiya dance and the Harela festival.",
+  "UKSSSC papers usually include general Hindi, so revise Hindi grammar and vocabulary.",
+  "For UKPSC PCS, read the state's economy, environment and disaster management topics, since the hills face landslides and floods often."
+ ],
+ "faq": [
+  [
+   "Who recruits Uttarakhand Police constables?",
+   "Police constable recruitment in Uttarakhand has been conducted by UKSSSC in recent years, with the physical test managed by the police department."
+  ],
+  [
+   "Do women from other states get the 30% women's quota in Uttarakhand?",
+   "No. The 30% horizontal reservation is for women who hold Uttarakhand domicile."
+  ],
+  [
+   "Which body handles nursing and medical officer jobs?",
+   "The Uttarakhand Medical Service Selection Board (UKMSSB) handles most health department posts, not UKPSC or UKSSSC."
+  ]
+ ],
+ "verified_sites": [
+  {
+   "url": "https://ukpsc.net.in",
+   "http_status": 200,
+   "note": "page title: Uttarakhand Public Service Commission (main site psc.uk.gov.in blocked from our server)"
+  },
+  {
+   "url": "https://sssc.uk.gov.in",
+   "http_status": 200
+  },
+  {
+   "url": "https://ukmssb.org",
+   "http_status": 200
+  },
+  {
+   "url": "https://highcourtofuttarakhand.gov.in",
+   "http_status": 200
+  }
+ ]
+}

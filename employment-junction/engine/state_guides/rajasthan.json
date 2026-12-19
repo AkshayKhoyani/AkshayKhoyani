@@ -1,0 +1,101 @@
+{
+ "state": "Rajasthan",
+ "overview": [
+  "In Rajasthan almost every government job form starts at one place: the SSO portal. Your SSO ID is the login for the state recruitment portal, so creating it and keeping your profile updated is step one for every aspirant.",
+  "The Rajasthan Public Service Commission (RPSC) in Ajmer handles RAS and allied services, school lecturers, senior teachers, assistant professors and other officer-level posts. The Rajasthan Staff Selection Board (RSSB, formerly RSMSSB) in Jaipur covers Group C jobs such as patwari, VDO, LDC, junior engineer, lab assistant and third-grade teacher. For most of these Group C posts, RSSB first runs the Common Eligibility Test (CET) at senior secondary and graduate levels, and you must clear the CET qualifying mark to sit the main exam of a post.",
+  "Police constable recruitment is run by the Rajasthan Police itself, while SI posts go through RPSC. The Rajasthan High Court in Jodhpur conducts recruitment for court staff and district courts. Medical and health contract posts come through the Department of Medical, Health and Family Welfare and NHM Rajasthan."
+ ],
+ "bodies": [
+  {
+   "name": "Rajasthan Public Service Commission",
+   "short": "RPSC",
+   "site": "https://rpsc.rajasthan.gov.in",
+   "recruits": "RAS/RTS, school lecturer, senior teacher, assistant professor, police SI and other officer posts"
+  },
+  {
+   "name": "Rajasthan Staff Selection Board",
+   "short": "RSSB",
+   "site": "https://rssb.rajasthan.gov.in",
+   "recruits": "CET and Group C posts such as patwari, VDO, LDC, JEN, third-grade teacher"
+  },
+  {
+   "name": "Rajasthan Police",
+   "short": "Raj Police",
+   "site": "https://police.rajasthan.gov.in",
+   "recruits": "Police constable, driver and band constable"
+  },
+  {
+   "name": "Rajasthan High Court",
+   "short": "HCRAJ",
+   "site": "https://hcraj.nic.in",
+   "recruits": "High Court and district court clerks, stenographers, system assistants"
+  },
+  {
+   "name": "Rajasthan Single Sign-On",
+   "short": "SSO",
+   "site": "https://sso.rajasthan.gov.in",
+   "recruits": "Login used to apply for RPSC and RSSB recruitments"
+  },
+  {
+   "name": "Rajasthan Recruitment Portal",
+   "short": "Recruitment Portal",
+   "site": "https://recruitment.rajasthan.gov.in",
+   "recruits": "Central listing of state department recruitments and online forms"
+  }
+ ],
+ "local_rules": [
+  "Many RPSC and RSSB notices ask for working knowledge of Hindi in Devanagari script and knowledge of Rajasthani culture, which is why these topics appear in almost every paper.",
+  "Reservation for SC, ST, OBC, MBC and EWS is given only to bonafide residents of Rajasthan; candidates from other states apply as General. Note that Rajasthan has a separate MBC category.",
+  "Women get horizontal reservation in state direct recruitment (30% under state rules), with sub-quotas for widows and divorced women.",
+  "For CET-linked posts, only candidates who meet the CET qualifying mark can apply for the post-wise main exam; check the CET score validity printed by RSSB."
+ ],
+ "prep_tips": [
+  "Rajasthan GK decides many results: Rajput dynasties, forts (Chittorgarh, Kumbhalgarh), folk deities (Pabuji, Tejaji), folk dances like Ghoomar and Kalbelia, and the Aravalli and Thar geography.",
+  "Practise Rajasthani language and literature basics: well-known poets, dialects such as Marwari, Mewari and Dhundhari, and famous fairs like Pushkar.",
+  "The CET syllabus mixes Rajasthan GK, general science, maths, reasoning and Hindi/English; good CET marks help because main exam shortlisting starts from it.",
+  "For RAS, read the state budget, economic review and current schemes, since the mains includes Rajasthan economy topics."
+ ],
+ "faq": [
+  [
+   "What is Rajasthan CET?",
+   "CET is a Common Eligibility Test run by RSSB at senior secondary and graduate levels. Many Group C posts now accept applications only from candidates who cleared CET."
+  ],
+  [
+   "Do I need an SSO ID to apply for RPSC exams?",
+   "Yes. RPSC and RSSB forms are filled through the recruitment portal after logging in with your Rajasthan SSO ID."
+  ],
+  [
+   "Can women from other states get the women's quota in Rajasthan?",
+   "Generally no. Reservation benefits, including the women's horizontal quota, are meant for Rajasthan residents; others are treated as General."
+  ]
+ ],
+ "verified_sites": [
+  {
+   "url": "https://rpsc.rajasthan.gov.in",
+   "http_status": 0,
+   "note": "no response from our server (site blocks datacenter IPs); official domain confirmed by web search / official references"
+  },
+  {
+   "url": "https://rssb.rajasthan.gov.in",
+   "http_status": 0,
+   "note": "no response from our server (site blocks datacenter IPs); official domain confirmed by web search / official references"
+  },
+  {
+   "url": "https://police.rajasthan.gov.in",
+   "http_status": 0,
+   "note": "no response from our server (site blocks datacenter IPs); official domain confirmed by web search / official references"
+  },
+  {
+   "url": "https://hcraj.nic.in",
+   "http_status": 200
+  },
+  {
+   "url": "https://sso.rajasthan.gov.in",
+   "http_status": 200
+  },
+  {
+   "url": "https://recruitment.rajasthan.gov.in",
+   "http_status": 200
+  }
+ ]
+}

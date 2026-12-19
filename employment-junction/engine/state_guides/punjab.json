@@ -1,0 +1,92 @@
+{
+ "state": "Punjab",
+ "overview": [
+  "In Punjab the one condition that affects almost everyone is Punjabi. Under the state's civil service rules, direct recruitment needs a pass in Punjabi at matriculation level or an equivalent, and many recruitments also hold a separate qualifying Punjabi paper. Candidates from outside Punjab should check this first.",
+  "Officer posts such as PCS (Executive), DSP, tehsildar and lecturers are filled by the Punjab Public Service Commission (PPSC) in Patiala. Group B and Group C posts like clerks, patwaris, excise inspectors, junior engineers and Group D posts are handled by the Punjab Subordinate Services Selection Board (PSSSB) in Mohali.",
+  "Punjab Police runs its own recruitment for constables and SIs in the district and armed cadres. Government school teachers are recruited through the education department's recruitment board. The Punjab and Haryana High Court at Chandigarh holds the PCS (Judicial) exam process and hires court staff, and PSPCL and PSTCL, the state power companies, recruit engineers, linemen and clerks on their own."
+ ],
+ "bodies": [
+  {
+   "name": "Punjab Public Service Commission",
+   "short": "PPSC",
+   "site": "https://ppsc.gov.in",
+   "recruits": "PCS (Executive), DSP, tehsildar, lecturers, medical and engineering officers"
+  },
+  {
+   "name": "Punjab Subordinate Services Selection Board",
+   "short": "PSSSB",
+   "site": "https://sssb.punjab.gov.in",
+   "recruits": "Clerks, patwaris, excise inspectors, JEs, Group D and other subordinate posts"
+  },
+  {
+   "name": "Punjab Police",
+   "short": "Punjab Police",
+   "site": "https://www.punjabpolice.gov.in",
+   "recruits": "Constable and Sub-Inspector in district and armed police cadres"
+  },
+  {
+   "name": "Punjab and Haryana High Court",
+   "short": "PHHC",
+   "site": "https://www.phhc.gov.in",
+   "recruits": "PCS (Judicial), High Court and district court staff"
+  },
+  {
+   "name": "Punjab State Power Corporation Ltd",
+   "short": "PSPCL",
+   "site": "https://www.pspcl.in",
+   "recruits": "Assistant engineers, linemen, clerks and other utility posts"
+  }
+ ],
+ "local_rules": [
+  "A pass in Punjabi at matric level (or an equivalent) is required for direct recruitment to most state posts under Rule 17 of the Punjab Civil Services (General and Common Conditions of Service) Rules, 1994.",
+  "Women get 33% reservation in direct recruitment to Punjab government posts under the state's 2020 women's reservation rules.",
+  "Reservation for SC, BC and EWS, and for ex-servicemen and sportspersons, is given only to Punjab residents with state-issued certificates.",
+  "Several PSSSB notices for clerical posts include a qualifying Punjabi language test along with a typing test."
+ ],
+ "prep_tips": [
+  "Punjab history is tested heavily: the Sikh Gurus, Maharaja Ranjit Singh, the Anglo-Sikh wars, Jallianwala Bagh and the Ghadar movement.",
+  "Prepare Punjabi grammar and Gurmukhi comprehension, because PSSSB and PPSC papers often have a qualifying Punjabi section.",
+  "Know Punjab's geography: its rivers (Sutlej, Beas, Ravi), the Doaba, Majha and Malwa regions, and agricultural topics like the Green Revolution.",
+  "Punjab Police constable exams include a physical test and a written paper with sections on Punjab culture and digital literacy, so practise both."
+ ],
+ "faq": [
+  [
+   "Is Punjabi compulsory for Punjab government jobs?",
+   "For most direct recruitment, yes. You need Punjabi at matric level or an equivalent qualification, and some posts also hold a separate Punjabi test."
+  ],
+  [
+   "Which body recruits Punjab patwaris and clerks?",
+   "These posts are filled by the Punjab Subordinate Services Selection Board (PSSSB), sssb.punjab.gov.in."
+  ],
+  [
+   "Do women get reservation in Punjab jobs?",
+   "Yes. Punjab rules reserve 33% of direct recruitment posts for women, applied across categories."
+  ]
+ ],
+ "verified_sites": [
+  {
+   "url": "https://ppsc.gov.in",
+   "http_status": 0,
+   "note": "no response from our server (site blocks datacenter IPs); official domain confirmed by web search / official references"
+  },
+  {
+   "url": "https://sssb.punjab.gov.in",
+   "http_status": 0,
+   "note": "no response from our server (site blocks datacenter IPs); official domain confirmed by web search / official references"
+  },
+  {
+   "url": "https://www.punjabpolice.gov.in",
+   "http_status": 0,
+   "note": "no response from our server (site blocks datacenter IPs); official domain confirmed by web search / official references"
+  },
+  {
+   "url": "https://www.phhc.gov.in",
+   "http_status": 0,
+   "note": "no response from our server (site blocks datacenter IPs); official domain confirmed by web search / official references"
+  },
+  {
+   "url": "https://www.pspcl.in",
+   "http_status": 200
+  }
+ ]
+}
