@@ -1,0 +1,72 @@
+{
+ "id": 6880,
+ "source_url": "https://bel-india.in/wp-content/uploads/2026/12/CS-FTE-Web-Advt-Final.pdf",
+ "org_full": "Bharat Electronics Limited (BEL), Military Communication SBU, Bengaluru Complex",
+ "org_about": "Bharat Electronics Limited is a Navaratna professional electronics company, a Government of India enterprise under the Ministry of Defence. This recruitment is for its Military Communication Strategic Business Unit (SBU) of the Bengaluru Complex.",
+ "state": "All India",
+ "posting_area": "IND01: Mumbai, Vizag, Karwar, Kochi, Porbandar, Paradeep, Jammu & Kashmir/Ladakh, Chennai, Guwahati, Goa, Delhi, Rajasthan, Lucknow; PBL01: Port Blair; LKS01: Lakshadweep. Selected candidates can be posted anywhere in India at Management's discretion.",
+ "advt_no": "383/HR/MIL.COM.&NWCS",
+ "advt_date": "2026-12-09",
+ "posts_total": 33,
+ "post_breakdown": [
+  {"post": "Sr. Asst. Engineer (FT) E-I - IND01 (written test Bengaluru/Delhi/Mumbai/Kolkata, interview Bengaluru)", "count": 27},
+  {"post": "Sr. Asst. Engineer (FT) E-I - PBL01 (Port Blair)", "count": 4},
+  {"post": "Sr. Asst. Engineer (FT) E-I - LKS01 (Lakshadweep)", "count": 2}
+ ],
+ "category_breakdown": [
+  {"category": "UR", "count": 16},
+  {"category": "EWS", "count": 3},
+  {"category": "OBC (NCL)", "count": 8},
+  {"category": "SC", "count": 4},
+  {"category": "ST", "count": 2}
+ ],
+ "pay": {"text": "Pay scale of 30,000-3%-1,20,000 and Approx. CTC is Rs.10 Lakhs approximately; plus DA, HRA, Conveyance Allowance, Perquisites @35% of annual basic pay, PRP, medical reimbursement, Group Insurance, PF, Pension, Gratuity (if applicable)", "level": "E-I Grade (Fixed Tenure)", "basic_min": 30000, "basic_max": 120000, "scale_type": "other"},
+ "age": {"cutoff_date": "2026-12-01", "min": null, "max": [
+   {"category": "UR", "max": 28},
+   {"category": "OBC (NCL)", "max": 31},
+   {"category": "SC/ST", "max": 33}
+ ], "notes": "PwBD (min 40%) get 10 years in addition to category relaxation. Ex-Servicemen as per Government guidelines. Matriculation/Higher Secondary certificate is the only accepted proof of age (birth certificate if DOB not on it)."},
+ "domicile_rule": "Only Indian nationals; no domicile condition. Internal BEL candidates are not eligible.",
+ "education": "BE/B.Tech in Electronics & Communication (Electronics, Telecommunication, Electronics & Communication, Electronics & Telecommunication, Communication) from AICTE-approved college or recognised university, minimum 55% for GEN/EWS/OBC-NCL and pass class for SC/ST/PwBD. Experience as on 01.12.2026: minimum one year relevant post-qualification experience in electronics hardware/software testing, troubleshooting, test instruments, installation & commissioning, servicing, software porting/programming and testing of PCBs and units.",
+ "physical_standards": null,
+ "selection_stages": [
+  {"stage": "Scrutiny/shortlisting of applications", "details": "Eligible candidates called for written test"},
+  {"stage": "Written Test", "details": "85 marks; minimum 35% (General/OBC/EWS), 30% (SC/ST/PwBD)"},
+  {"stage": "Interview", "details": "15 marks; shortlisted 1:5 category-wise on written test score; same minimum qualifying percentages applied separately"}
+ ],
+ "exam_pattern": [{"part": "Written Test", "questions": null, "marks": 85}, {"part": "Interview", "questions": null, "marks": 15}],
+ "exam_duration": null,
+ "negative_marking": null,
+ "qualifying_marks": "35% for General/OBC/EWS and 30% for SC/ST/PwBD in both written test and interview separately",
+ "fee": [
+  {"category": "GEN/OBC(NCL)/EWS", "amount": "Rs. 400 + 18% GST i.e. Rs.472/- (SBI Collect, non-refundable)"},
+  {"category": "SC/ST/PwBD/Ex-servicemen", "amount": "Exempted"}
+ ],
+ "key_dates": [
+  {"event": "Advertisement date", "date": "2026-12-09"},
+  {"event": "Online registration starts", "date": "2026-12-09"},
+  {"event": "Last date for online registration & submission", "date": "2026-12-29"},
+  {"event": "Age and experience cut-off date", "date": "2026-12-01"}
+ ],
+ "documents": ["SSLC/Matriculation certificate (proof of age)", "PUC/12th/Diploma marks card", "Degree marks cards of all semesters/years", "Provisional/Final degree certificate", "CGPA-to-percentage conversion certificate (if applicable)", "Experience certificates with joining/appointment and relieving letters (or first and last pay slip and employee ID for current job)", "Category/EWS/PwBD certificate in prescribed format (OBC issued on or after 01.12.2025; EWS for 2025-2026)", "NOC (Govt/PSU employees)", "SBI fee payment receipt", "Write-up of roles and responsibilities/experience"],
+ "photo_signature": "Printout of submitted application with 2 recent passport-size colour photographs to be carried to selection centre",
+ "gotchas": [
+  "A write-up of roles and responsibilities/experience must be uploaded; missing enclosures lead to disqualification even after fee payment.",
+  "Experience is counted from the month after the final exam of the qualifying degree, up to 01.12.2026.",
+  "OBC (NCL) certificate must be issued on or after 01.12.2025 in the Central Govt format; income certificate is not accepted as OBC certificate.",
+  "Govt/PSU employees who cannot produce NOC at interview will not be considered.",
+  "No travel reimbursement for the written test; III AC/AC Chair Car fare only for outstation candidates called for interview.",
+  "Internal BEL candidates cannot apply; category cannot be changed after submission."
+ ],
+ "page_errors": [],
+ "evidence": [
+  {"fact": "Advt 383/HR/MIL.COM.&NWCS dated 09.12.2026; FT 5 yrs extendable 2", "where": "notice page 1"},
+  {"fact": "Posts IND01 27, PBL01 4, LKS01 2; UR16 EWS3 OBC8 SC4 ST2", "where": "notice page 1"},
+  {"fact": "Age UR 28 as on 01.12.2026 and relaxations", "where": "notice pages 1-2"},
+  {"fact": "Qualification 55%/pass class", "where": "notice page 2"},
+  {"fact": "Written 85 + interview 15; qualifying 35%/30%; pay & CTC", "where": "notice page 3"},
+  {"fact": "Dates 09.12.2026-29.12.2026; fee Rs.472", "where": "notice pages 3-4"},
+  {"fact": "Documents and general instructions", "where": "notice pages 4-6"}
+ ],
+ "not_found": ["written test date", "exam syllabus/questions/duration", "negative marking", "PwBD/ESM vacancy counts"]
+}

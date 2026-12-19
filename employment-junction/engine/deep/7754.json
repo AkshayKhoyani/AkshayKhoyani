@@ -1,0 +1,78 @@
+{
+ "id": 7754,
+ "source_url": "https://rlbcau.ac.in/wp-content/uploads/2026/11/Advt_09_26.pdf",
+ "org_full": "Rani Lakshmi Bai Central Agricultural University (RLBCAU), Jhansi",
+ "org_about": "Central agricultural university at Jhansi-Gwalior Road, Jhansi-284003, established under the Rani Lakshmi Bai Central Agricultural University Act, 2014.",
+ "state": "Uttar Pradesh",
+ "posting_area": "Jhansi; appointees may be posted/transferred to any institution within the jurisdiction of RLBCAU",
+ "advt_no": "RLBCAU/09/2026",
+ "advt_date": "2026-11-17",
+ "posts_total": 82,
+ "post_breakdown": [
+  {"post": "Comptroller (Direct/Deputation/Contract), Level 14", "count": 1},
+  {"post": "Professor, Level 14", "count": 33},
+  {"post": "Associate Professor, Academic Level 13A", "count": 27},
+  {"post": "Assistant Professor, Academic Level 10", "count": 21}
+ ],
+ "category_breakdown": [
+  {"category": "UR", "count": 31},
+  {"category": "OBC", "count": 20},
+  {"category": "SC", "count": 14},
+  {"category": "ST", "count": 7},
+  {"category": "EWS", "count": 10}
+ ],
+ "pay": {"text": "7th CPC Pay Matrix: Comptroller Level 14; Professor Level 14; Associate Professor Academic Pay Level 13A; Assistant Professor Academic Pay Level 10", "level": "14 / 13A / 10 (Academic)", "basic_min": null, "basic_max": null, "scale_type": "central_7cpc"},
+ "age": {"cutoff_date": "2026-12-24", "min": null, "max": [
+   {"category": "Comptroller (preferably below)", "max": 57},
+   {"category": "Professor (preferably below)", "max": 57},
+   {"category": "Associate Professor (preferably below)", "max": 47},
+   {"category": "Assistant Professor (preferably below)", "max": 40}
+  ], "notes": "Age as on last date of advertisement. Limits are 'preferably below'. Relaxation for SC/ST/OBC/PwBD as per GoI/UGC rules; Board of Management may relax age/experience for women, university employees and certain government/autonomous body employees (Section 10). Comptroller tenure 3 years, superannuation 62."},
+ "domicile_rule": "Must be a citizen of India; all-India advertisement, no domicile requirement stated.",
+ "education": "Comptroller: Master's with 55% + 15 yrs as Asst Prof (AGP Rs 7000+) or 8 yrs in AGP Rs 8000+ with educational administration experience, or comparable research-establishment experience, or 15 yrs administrative experience incl. 8 yrs as Deputy Comptroller/equivalent; desirable MBA (Finance)/M.Com/CA/ICWA. Professor: Doctorate in relevant subject, 10 yrs experience (8 yrs in PB-3 + 2 yrs as Assoc Prof/Sr Scientist in PB-4), minimum 10 publications. Associate Professor: Doctorate + 8 yrs experience in PB-3 + published work. Assistant Professor: Master's with 60% + NET (ICAR-ASRB/UGC-CSIR), or Doctorate with 2 papers in journals with NAAS rating above 4.0. Veterinary disciplines additionally need recognised veterinary qualification with State VC/VCI registration, B.V.Sc. & A.H. with 55% and Master's in relevant veterinary discipline (55%; 60% for Assistant Professor).",
+ "physical_standards": null,
+ "selection_stages": [
+  {"stage": "Screening", "details": "Score-card based screening; minimum 60% in screening needed for interview call (except Comptroller); shortlisting ratio normally 1:3 to 1:20 per post."},
+  {"stage": "Interview / presentation / seminar", "details": "Weightage score card : interview = 70:30 for Professor and Associate Professor and above; 80:20 for Assistant Professor. Call letters by e-mail only."},
+  {"stage": "Document and police verification", "details": "Originals at interview; appointment provisional subject to certificate and police verification."}
+ ],
+ "exam_pattern": [],
+ "exam_duration": null,
+ "negative_marking": null,
+ "qualifying_marks": "Minimum 60% marks in screening score card for interview call (except Comptroller)",
+ "fee": [
+  {"category": "General / OBC / EWS", "amount": 1000},
+  {"category": "SC / ST / PwBD", "amount": 500},
+  {"category": "Women", "amount": 0},
+  {"category": "Comptroller applicants", "amount": 0}
+ ],
+ "key_dates": [
+  {"event": "Advertisement date", "date": "2026-11-17"},
+  {"event": "Online application opens (10:00 AM)", "date": "2026-11-18"},
+  {"event": "Online application closes (5:00 PM)", "date": "2026-12-24"},
+  {"event": "Last date for signed printout with documents to reach university", "date": "2026-12-31"}
+ ],
+ "documents": ["Signed printout of online application with all enclosures", "NOC / forwarding through proper channel for in-service candidates", "SC/ST/OBC(NCL)/EWS/PwBD certificate in GoI format (OBC-NCL and EWS issued on or after 01.04.2026)", "Disability certificate (40% or more) for PwBD", "AIU equivalence certificate for foreign degrees", "Form-16 for experience in non-government organisations", "Score card claims with proof", "Original documents at interview"],
+ "photo_signature": null,
+ "gotchas": [
+  "Online form alone is not enough: the signed hard copy with all enclosures must reach the Registrar, RLBCAU, Gwalior Road, Jhansi-284003 by Indian Post by 31.12.2026; envelope must say 'Application for the post ... Post Code ...'.",
+  "A separate application with separate fee is needed for each post code; reserved-category candidates wanting unreserved posts too must submit separate forms.",
+  "OBC-NCL and EWS certificates must be issued on or after 01.04.2026 and in GoI format, otherwise the application is rejected.",
+  "In-service candidates' NOC/forwarding received after the online closing date will not be considered.",
+  "A minimum 60% screening score is needed for interview call (except Comptroller); online score calculation is only indicative.",
+  "Several Associate/Assistant Professor posts are backlog (*) or re-advertised (#), and some are reserved for PwBD."
+ ],
+ "page_errors": [],
+ "evidence": [
+  {"fact": "Advt no. and date 17.11.2026", "where": "notice page 1"},
+  {"fact": "Online 18.11.2026 10 AM to 24.12.2026 5 PM; hard copy by 31.12.2026", "where": "notice page 1, Important Dates"},
+  {"fact": "Comptroller 1 UR Level 14", "where": "notice page 1"},
+  {"fact": "Professor total UR14 OBC9 SC5 ST2 EWS3 = 33", "where": "notice pages 1-2"},
+  {"fact": "Associate Professor total UR10 OBC6 SC5 ST2 EWS4 = 27, Level 13A", "where": "notice pages 2-3"},
+  {"fact": "Assistant Professor total UR6 OBC5 SC4 ST3 EWS3 = 21, Level 10 A", "where": "notice pages 3-4"},
+  {"fact": "Age preferably below 57/57/47/40", "where": "notice pages 5-7"},
+  {"fact": "Fee Rs 1000, Rs 500 SC/ST/PwBD, women exempt, no fee for Comptroller", "where": "notice page 8, General Instruction 6"},
+  {"fact": "Screening 60%, ratio 1:3-1:20, weightage 70:30 / 80:20", "where": "notice page 9, General Instructions 17-18"}
+ ],
+ "not_found": ["basic pay amounts", "exam pattern (no written exam stated)", "interview dates", "photo/signature specifications", "number of PwBD posts as a total"]
+}

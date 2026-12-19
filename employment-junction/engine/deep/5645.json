@@ -1,0 +1,222 @@
+{
+ "id": 5645,
+ "source_url": "https://ipa.org.in/upload/media/media-2026112810443561743639.pdf (linked from https://ipa.org.in/recruitment-view/87/je-civil-20-posts-je-mechanical-08-posts)",
+ "org_full": "Andaman Lakshadweep Harbour Works (ALHW), Ministry of Ports, Shipping and Waterways; recruitment drive by Indian Ports Association (IPA)",
+ "org_about": "Andaman Lakshadweep Harbour Works (ALHW) is a subordinate department under the Ministry of Ports, Shipping and Waterways, Government of India, headquartered in Sri Vijaya Puram, Andaman and Nicobar Islands. Set up in October 1965, it plans and builds ports and harbour structures in the Andaman and Nicobar Islands and Lakshadweep and is fully funded by the Central Government. The Indian Ports Association is conducting this recruitment on its behalf.",
+ "state": "Andaman and Nicobar Islands",
+ "posting_area": "Island service liability: various islands/field locations in the Andaman & Nicobar Islands and Lakshadweep Islands.",
+ "advt_no": "2026/ALHW/01",
+ "advt_date": "2026-11-27",
+ "posts_total": 28,
+ "post_breakdown": [
+  {
+   "post": "Junior Engineer (Civil)",
+   "count": 20
+  },
+  {
+   "post": "Junior Engineer (Mechanical)",
+   "count": 8
+  }
+ ],
+ "category_breakdown": [
+  {
+   "category": "UR",
+   "count": 11
+  },
+  {
+   "category": "OBC",
+   "count": 7
+  },
+  {
+   "category": "SC",
+   "count": 4
+  },
+  {
+   "category": "ST",
+   "count": 3
+  },
+  {
+   "category": "EWS",
+   "count": 3
+  },
+  {
+   "category": "PwBD (horizontal, JE Civil only; HH or Locomotor OA/OL/BL)",
+   "count": 1
+  }
+ ],
+ "pay": {
+  "text": "Pay Level 6 (Rs 35,400 – 1,12,400) (General Central Service, Group 'B', Non-Gazetted, Non-Ministerial) under the 7th Central Pay Commission",
+  "level": "Level-6",
+  "basic_min": 35400,
+  "basic_max": 112400,
+  "scale_type": "central_7cpc"
+ },
+ "age": {
+  "cutoff_date": null,
+  "min": null,
+  "max": [
+   {
+    "category": "UR/EWS",
+    "max": 30
+   },
+   {
+    "category": "OBC (NCL)",
+    "max": 33
+   },
+   {
+    "category": "SC/ST",
+    "max": 35
+   },
+   {
+    "category": "PwBD UR",
+    "max": 40
+   },
+   {
+    "category": "PwBD OBC",
+    "max": 43
+   },
+   {
+    "category": "PwBD SC/ST",
+    "max": 45
+   }
+  ],
+  "notes": "Maximum 30 years as on the last date of filing application (closing date 07.01.2027, tentative). SC/ST/OBC applying against UR posts get no relaxation. Government servants: up to 5 years as per Central Government orders."
+ },
+ "domicile_rule": "Only citizens of India; no domicile restriction.",
+ "education": "JE (Civil): Diploma in Civil Engineering; JE (Mechanical): Diploma in Mechanical Engineering, from a recognised institution. B.E./B.Tech or M.E./M.Tech in the same core discipline also eligible, without extra weightage. Qualification must be held as of the closing date.",
+ "physical_standards": null,
+ "selection_stages": [
+  {
+   "stage": "Computer Based Test",
+   "details": "100 objective questions, 100 marks, 120 minutes; selection on overall CBT performance; minimum 60% in Technical Specialization plus overall 40% UR, 35% OBC/EWS, 30% SC/ST/PwBD."
+  },
+  {
+   "stage": "Document verification",
+   "details": "Original documents verified before joining."
+  },
+  {
+   "stage": "Medical examination",
+   "details": "Selected candidates must undergo medical examination."
+  }
+ ],
+ "exam_pattern": [
+  {
+   "part": "Technical Specialization",
+   "questions": 50,
+   "marks": 50
+  },
+  {
+   "part": "Test of Reasoning",
+   "questions": 15,
+   "marks": 15
+  },
+  {
+   "part": "Quantitative Aptitude",
+   "questions": 15,
+   "marks": 15
+  },
+  {
+   "part": "General Awareness",
+   "questions": 10,
+   "marks": 10
+  },
+  {
+   "part": "English Language",
+   "questions": 10,
+   "marks": 10
+  }
+ ],
+ "exam_duration": "120 minutes",
+ "negative_marking": "1/4 of the marks allotted to the question for each wrong answer",
+ "qualifying_marks": "Minimum 60% in Technical Specialization; overall 40% (UR), 35% (OBC/EWS), 30% (SC/ST and PwBD)",
+ "fee": [
+  {
+   "category": "UR",
+   "amount": "Rs. 400"
+  },
+  {
+   "category": "OBC/EWS",
+   "amount": "Rs. 300"
+  },
+  {
+   "category": "SC/ST/Women/PwBD",
+   "amount": "No fee"
+  }
+ ],
+ "key_dates": [
+  {
+   "event": "Advertisement date",
+   "date": "2026-11-27"
+  },
+  {
+   "event": "Online registration & fee payment start",
+   "date": "2026-12-07 (tentative)"
+  },
+  {
+   "event": "Online registration & fee payment close",
+   "date": "2027-01-07 (tentative)"
+  },
+  {
+   "event": "Online exam dates",
+   "date": "To be intimated around 21 days before the exam"
+  }
+ ],
+ "documents": [
+  "Document Verification Letter",
+  "System-generated printout of online application and e-receipt",
+  "Proof of DOB (birth certificate or SSLC/Std X certificate)",
+  "Photo identity proof",
+  "Educational mark sheets and certificates",
+  "SC/ST/OBC caste certificate with caste validity certificate",
+  "NOC for government/PSU employees",
+  "Experience certificates as applicable",
+  "PwBD certificate as per RPwD Rules 2017",
+  "EWS Income & Assets certificate valid on closing date"
+ ],
+ "photo_signature": null,
+ "gotchas": [
+  "Island service liability: posting anywhere across Andaman & Nicobar and Lakshadweep islands (p1).",
+  "Minimum 60% in the Technical Specialization section is mandatory, besides overall cut-off (p4).",
+  "No PwBD reservation in JE (Mechanical); OL/HH candidates compete against UR vacancies (p1-2).",
+  "OBC certificate must carry non-creamy-layer clause valid on registration date and appointment; caste must match the Central list letter-for-letter (p7).",
+  "Name at registration must exactly match the photo ID; learner's licence not accepted (p5-6).",
+  "No changes to application details (incl. exam centre) after submission (p7)."
+ ],
+ "page_errors": [],
+ "evidence": [
+  {
+   "fact": "Advt 2026/ALHW/01 dated 27.11.2026, 28 posts, category table, pay Level 6",
+   "where": "notice p1"
+  },
+  {
+   "fact": "Dates 07.12.2026-07.01.2027 tentative; qualifications",
+   "where": "notice p2"
+  },
+  {
+   "fact": "Age 30, relaxations",
+   "where": "notice p2-3"
+  },
+  {
+   "fact": "CBT pattern, negative marking, qualifying marks",
+   "where": "notice p4"
+  },
+  {
+   "fact": "Fee 400/300/nil",
+   "where": "notice p4"
+  },
+  {
+   "fact": "Exam centres",
+   "where": "notice p5"
+  },
+  {
+   "fact": "Documents for DV",
+   "where": "notice p6"
+  }
+ ],
+ "not_found": [
+  "Exam date",
+  "Photo/signature specifications",
+  "Minimum age",
+  "Exact crucial date for age (only 'last date of filing application')"
+ ]
+}

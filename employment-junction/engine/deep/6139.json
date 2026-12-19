@@ -1,0 +1,72 @@
+{
+ "id": 6139,
+ "source_url": "https://cdn.s3waas.gov.in/s343ec517d68b6edd3015b3edc9a11367b/uploads/2026/12/17963009378009.pdf",
+ "org_full": "District Health & Family Welfare Samiti, Purulia (Office of the Chief Medical Officer of Health, Purulia)",
+ "org_about": "The District Health & Family Welfare Samiti, Purulia recruits contractual staff under the National Health Mission, XV-FC Health Grant and National AYUSH Mission. It works under the Department of Health & Family Welfare, Government of West Bengal, from the Office of the Chief Medical Officer of Health at Zilla Swasthya Bhawan Campus, Ranchi Road, Purulia.",
+ "state": "West Bengal",
+ "posting_area": "Any health facility/institution/unit under the administrative control of the District AYUSH Samity/District Health & Family Welfare Samiti, Purulia; no claim for a particular place",
+ "advt_no": "CMOH/Samiti/1105",
+ "advt_date": "2026-12-03",
+ "posts_total": 52,
+ "post_breakdown": [
+  {"post": "Staff Nurse (XV-FC)", "count": 1},
+  {"post": "Medical Officer (NUHM)", "count": 2},
+  {"post": "Medical Officer (XV-FC)", "count": 2},
+  {"post": "Community Health Assistant (Urban) NUHM", "count": 2},
+  {"post": "Group-D AYUSH", "count": 2},
+  {"post": "Yoga Professional (Male)", "count": 18},
+  {"post": "Yoga Professional (Female)", "count": 25}
+ ],
+ "category_breakdown": [
+  {"category": "UR", "count": 20},
+  {"category": "SC", "count": 16},
+  {"category": "EWS", "count": 10},
+  {"category": "OBC", "count": 3},
+  {"category": "UR-PwBD", "count": 2},
+  {"category": "ST", "count": 1}
+ ],
+ "pay": {"text": "Consolidated remuneration per month: Staff Nurse Rs.25,000/-; Medical Officer Rs.60,000/-; Community Health Assistant Rs.13,000/-; Group-D AYUSH Rs.8,000/-; Yoga Professional (Male) Rs.8,000/- for 32 sessions @ Rs.250/-; Yoga Professional (Female) Rs.5,000/- for 20 sessions @ Rs.250/-", "level": "consolidated contractual remuneration", "basic_min": 5000, "basic_max": 60000, "scale_type": "other"},
+ "age": {"cutoff_date": "2026-04-01", "min": null, "max": [{"category": "Staff Nurse", "max": 40}, {"category": "Medical Officer", "max": 40}, {"category": "Community Health Assistant (min 21)", "max": 40}, {"category": "Group-D AYUSH (retired State Govt employees)", "max": 62}, {"category": "Yoga Professional Male/Female (min 21)", "max": 40}], "notes": "Minimum 21 years for CHA and Yoga Professional posts. Age relaxation for reserved categories as per Government of West Bengal rules."},
+ "domicile_rule": "Applicants must be permanent residents of West Bengal with adequate knowledge of the local language; CHA applicants must also be permanent residents of the district for which they apply.",
+ "education": "Staff Nurse: GNM (INC) or B.Sc Nursing, registered under WBNC. Medical Officer: MBBS from MCI-recognised institute with 1-year compulsory internship, registered with West Bengal Medical Council. CHA: ANM (INC-recognised) or GNM with WBNC registration, proficient in Bengali. Group-D AYUSH: retired State Govt employees. Yoga Professional: Secondary/Madhyamik with Certificate/Diploma in Yoga affiliated to WBCYN and registered with WBCYN.",
+ "physical_standards": null,
+ "selection_stages": [
+  {"stage": "Staff Nurse", "details": "As per marks obtained in the GNM examination"},
+  {"stage": "Medical Officer", "details": "Total 100: Academics (MBBS) 85 marks + Interview 15 marks"},
+  {"stage": "Community Health Assistant", "details": "As per marks obtained in the ANM/GNM examination"},
+  {"stage": "Group-D AYUSH", "details": "Interview - 10"},
+  {"stage": "Yoga Professional", "details": "Total 50: Class X 15 (proportionate), Yoga certificate/diploma 15, Demonstration 10, Interview 10"},
+  {"stage": "Document verification", "details": "In person with all originals and self-attested copies; conducted by District Level Selection Committee, Purulia"}
+ ],
+ "exam_pattern": null,
+ "exam_duration": null,
+ "negative_marking": null,
+ "qualifying_marks": null,
+ "fee": null,
+ "key_dates": [
+  {"event": "Notification date", "date": "2026-12-03"},
+  {"event": "Online application opens (10:00 hrs)", "date": "2026-12-08"},
+  {"event": "Last date of online registration", "date": "2026-12-22"},
+  {"event": "Last date of online application", "date": "2026-12-23"}
+ ],
+ "documents": ["Online-generated application form signed by the candidate", "Madhyamik (or equivalent) admit card/certificate as age proof", "One recent passport-size photograph pasted on the form", "All relevant mark sheets and pass certificates", "Valid EWS certificate (if applicable)", "Voter ID/Aadhaar/other valid address proof", "Experience certificates with salary slips for the last three months of each claimed period", "Caste certificate issued by Government of West Bengal competent authority (if applicable)", "Group-D AYUSH: retirement PPO documents (Annexure-A), experience certificate from last employer, ID proof, two passport-size colour photographs, 2 sets of self-attested copies", "DGPA/CGPA conversion formula where applicable"],
+ "photo_signature": null,
+ "gotchas": [
+  "Registration closes on 22.12.2026, one day before the 23.12.2026 application deadline (page 1).",
+  "Only permanent residents of West Bengal may apply; CHA also requires permanent residence of the district applied for (pages 1-2).",
+  "Only one online application per post; duplicates for the same post cancel all applications for that post (page 4).",
+  "Experience certificates must state duration, post, nature of work and employer's dated signature, or they are treated as invalid (page 4).",
+  "Where DGPA/CGPA is awarded, the conversion formula must be attached (page 4).",
+  "Group-D AYUSH is only for retired State Govt employees, and Yoga Professional candidates must be registered with WBCYN (page 3)."
+ ],
+ "page_errors": [],
+ "evidence": [
+  {"fact": "Memo CMOH/Samiti/1105 dated 03/12/2026", "where": "notice page 1"},
+  {"fact": "Online 08.12.2026 to 23.12.2026; registration till 22.12.2026; WB permanent residents only", "where": "notice page 1"},
+  {"fact": "Staff Nurse 1 (EWS-1), Rs.25,000", "where": "notice page 1"},
+  {"fact": "MO posts Rs.60,000, 85+15 marks; CHA Rs.13,000", "where": "notice page 2"},
+  {"fact": "Group-D AYUSH, Yoga Professional posts, pay, marks", "where": "notice page 3"},
+  {"fact": "One application per post; posting anywhere; documents list", "where": "notice page 4"}
+ ],
+ "not_found": ["application fee", "exam/interview dates", "photo/signature upload specifications"]
+}

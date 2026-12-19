@@ -1,0 +1,269 @@
+{
+ "id": 5883,
+ "source_url": "https://nml.res.in/sites/default/files/Gr%20II%20Advertisement%20Bilingual_0.pdf (Advt. No. 01/2026); notice No.2-NML(196)/2026-E.I dated 11.12.2026: https://nml.res.in/sites/default/files/Notice%20for%20Advt%20No%20012026_0.pdf",
+ "org_full": "CSIR-National Metallurgical Laboratory (CSIR-NML), Jamshedpur",
+ "org_about": "CSIR-NML is a constituent laboratory of the Council of Scientific & Industrial Research (CSIR), an autonomous body under the Ministry of Science & Technology, Government of India. It is an R&D organisation dedicated to metallurgical and materials engineering research, located at Burmamines, Jamshedpur, Jharkhand-831007.",
+ "state": "Jharkhand",
+ "posting_area": "Normal place of posting is CSIR-NML, Jamshedpur; appointees can be posted to NML units at Digha (West Bengal) and Chennai (2 posts each earmarked under T-04) or any CSIR lab/centre in India (English p.5/25).",
+ "advt_no": "01/2026",
+ "advt_date": "2026-11-27",
+ "posts_total": 28,
+ "post_breakdown": [
+  {
+   "post": "Technician (1)/Group II (1) - T-01 Fitter",
+   "count": 3
+  },
+  {
+   "post": "Technician (1)/Group II (1) - T-02 Turner",
+   "count": 3
+  },
+  {
+   "post": "Technician (1)/Group II (1) - T-03 Electrician",
+   "count": 3
+  },
+  {
+   "post": "Technician (1)/Group II (1) - T-04 Laboratory Assistant (Chemical Plant)",
+   "count": 7
+  },
+  {
+   "post": "Technician (1)/Group II (1) - T-05 Foundryman",
+   "count": 1
+  },
+  {
+   "post": "Technician (1)/Group II (1) - T-06 Welder",
+   "count": 1
+  },
+  {
+   "post": "Technician (1)/Group II (1) - T-07 Draughtsman (Civil)",
+   "count": 2
+  },
+  {
+   "post": "Technician (1)/Group II (1) - T-08 Computer Operator & Programming Assistant (COPA)",
+   "count": 3
+  },
+  {
+   "post": "Technician (1)/Group II (1) - T-09 Computer Hardware & Networking Maintenance",
+   "count": 1
+  },
+  {
+   "post": "Technician (1)/Group II (1) - T-10 Driver cum Mechanic (LMV)",
+   "count": 1
+  },
+  {
+   "post": "Technician (1)/Group II (1) - T-11 Hospital House Keeping",
+   "count": 2
+  },
+  {
+   "post": "Technician (1)/Group II (1) - T-12 Plumber",
+   "count": 1
+  }
+ ],
+ "category_breakdown": [
+  {
+   "category": "UR",
+   "count": 14
+  },
+  {
+   "category": "EWS",
+   "count": 5
+  },
+  {
+   "category": "OBC (NCL)",
+   "count": 1
+  },
+  {
+   "category": "SC",
+   "count": 1
+  },
+  {
+   "category": "ST",
+   "count": 7
+  },
+  {
+   "category": "PwBD (within above: 1 in T-04 Locomotor, 1 in T-08 B/LV)",
+   "count": 2
+  },
+  {
+   "category": "Ex-Servicemen (within above)",
+   "count": 3
+  }
+ ],
+ "pay": {
+  "text": "Pay Level-2 (Rs. 19,900-63,200); Total Emoluments Rs.37,000/- PM [approximately] on minimum of scale incl. HRA, TA as admissible in Jamshedpur",
+  "level": "Level-2",
+  "basic_min": 19900,
+  "basic_max": 63200,
+  "scale_type": "central_7cpc"
+ },
+ "age": {
+  "cutoff_date": "2027-01-08",
+  "min": 18,
+  "max": [
+   {
+    "category": "UR/EWS",
+    "max": 28
+   },
+   {
+    "category": "OBC (NCL) (reserved posts)",
+    "max": 31
+   },
+   {
+    "category": "SC/ST (reserved posts)",
+    "max": 33
+   },
+   {
+    "category": "PwBD",
+    "max": 38
+   },
+   {
+    "category": "PwBD OBC (NCL)",
+    "max": 41
+   },
+   {
+    "category": "PwBD SC/ST",
+    "max": 43
+   },
+   {
+    "category": "Widows/divorced/judicially separated women (not remarried)",
+    "max": 35
+   },
+   {
+    "category": "Widows/divorced/judicially separated women SC/ST (reserved posts)",
+    "max": 40
+   }
+  ],
+  "notes": "18-28 years as on last date of online application. CSIR/Govt/Autonomous/PSU employees up to 5 years; Ex-servicemen 3 years after deduction of military service."
+ },
+ "domicile_rule": "Indian citizens; no domicile restriction.",
+ "education": "SSC/10th with science subjects and minimum 55% marks AND (ITI or National/State Trade Certificate in the trade, OR 2 years full-time apprentice trainee experience in the trade, OR 3 years work experience in the trade in a Ministry/Department/PSU/Autonomous Body under GoI/State/UT).",
+ "physical_standards": null,
+ "selection_stages": [
+  {
+   "stage": "Screening",
+   "details": "Screening Committee short-lists candidates for trade test."
+  },
+  {
+   "stage": "Trade Test",
+   "details": "Qualifying in nature."
+  },
+  {
+   "stage": "Written examination",
+   "details": "OMR or CBT, 150 questions, 2 h 30 min; Paper-II & III evaluated only for those clearing Paper-I threshold; merit on Paper-II + Paper-III."
+  },
+  {
+   "stage": "Document verification & medical fitness",
+   "details": "As prescribed."
+  }
+ ],
+ "exam_pattern": [
+  {
+   "part": "Paper-I Mental Ability Test (1 hour, no negative marks)",
+   "questions": 50,
+   "marks": 100
+  },
+  {
+   "part": "Paper-II General Awareness (30 min with English)",
+   "questions": 25,
+   "marks": 75
+  },
+  {
+   "part": "Paper-II English Language",
+   "questions": 25,
+   "marks": 75
+  },
+  {
+   "part": "Paper-III Concerned Subject (1 hour)",
+   "questions": 50,
+   "marks": 150
+  }
+ ],
+ "exam_duration": "2 hours 30 minutes in total",
+ "negative_marking": "None in Paper-I; one mark per wrong answer in Paper-II and Paper-III",
+ "qualifying_marks": "Trade test qualifying; minimum threshold in Paper-I fixed by Selection Committee",
+ "fee": [
+  {
+   "category": "General/OBC/EWS",
+   "amount": "Rs. 500 via SBI Collect"
+  },
+  {
+   "category": "SC/ST/PwBD/Women/CSIR employees/ESM eligible for reservation",
+   "amount": "Exempted"
+  }
+ ],
+ "key_dates": [
+  {
+   "event": "Advertisement date",
+   "date": "2026-11-27"
+  },
+  {
+   "event": "Online application opens",
+   "date": "2026-12-15 10:00 AM"
+  },
+  {
+   "event": "Last date online application",
+   "date": "2027-01-08 05:00 PM"
+  },
+  {
+   "event": "Trade test / written exam",
+   "date": "To be announced on nml.res.in"
+  }
+ ],
+ "documents": [
+  "SSC/10th certificate and mark sheet",
+  "ITI / apprentice / 3-year experience certificate in the trade",
+  "Fee payment receipt",
+  "Other educational certificates",
+  "Equivalence order (if claiming equivalent qualification)",
+  "SC/ST/OBC(NCL)/EWS certificate",
+  "PwBD certificate",
+  "ESM undertaking (Annexure-VIII), serving defence certificate (Annexure-VII), discharge certificate/PPO",
+  "Age relaxation certificates",
+  "NOC from employer if employed",
+  "Name change documents if applicable"
+ ],
+ "photo_signature": "Recent (not older than three months) passport size colour photo, without cap/goggles, both ears visible, max 50 KB; signature in black ink on white paper, max 30 KB, not in block letters; documents as PDF max 3 MB each.",
+ "gotchas": [
+  "Applications filled in the trial run before 15.12.2026 were deleted; such candidates must apply afresh (notice 11.12.2026).",
+  "One application per post code; separate application and fee for each post code; two applications against the same post code may cancel candidature (English p.9/25).",
+  "10th must be with science subjects and at least 55% marks.",
+  "Age relaxation for SC/ST/OBC only for posts reserved for those categories.",
+  "DOB must match Matriculation certificate; no later change (English p.5/25).",
+  "Employed candidates need NOC with vigilance clearance (English p.10/25)."
+ ],
+ "page_errors": [],
+ "evidence": [
+  {
+   "fact": "Advt 01/2026 dated 27.11.2026, 28 posts, pay, emoluments Rs 37,000",
+   "where": "English p.1/25 (PDF p.31)"
+  },
+  {
+   "fact": "Trade-wise vacancies and qualifications",
+   "where": "English p.1-3/25"
+  },
+  {
+   "fact": "Exam scheme",
+   "where": "English p.3-4/25"
+  },
+  {
+   "fact": "Posting Jamshedpur/Digha/Chennai, probation 2 years",
+   "where": "English p.5-6/25"
+  },
+  {
+   "fact": "Age 18-28 and relaxations",
+   "where": "English p.6-7/25"
+  },
+  {
+   "fact": "Cut-off date, how to apply, fee, photo/sign",
+   "where": "English p.9-10/25"
+  },
+  {
+   "fact": "Trial-run applications deleted",
+   "where": "Notice 2-NML(196)/2026-E.I dated 11.12.2026"
+  }
+ ],
+ "not_found": [
+  "Exam/trade test dates",
+  "Exam centres",
+  "Paper-I threshold marks"
+ ]
+}

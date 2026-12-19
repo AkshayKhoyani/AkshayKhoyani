@@ -1,0 +1,154 @@
+{
+ "id": 6882,
+ "source_url": "https://cdn.s3waas.gov.in/s3efe937780e95574250dabe07151bdc23/uploads/2026/12/17969079752135.pdf (sambhal.nic.in; Hindi PDF read from page images)",
+ "org_full": "Office of the Chief Medical Officer, District Sambhal (National Health Mission, Uttar Pradesh)",
+ "org_about": "The Chief Medical Officer (CMO), Sambhal heads the district health administration of Sambhal district, Uttar Pradesh, with the office at Bahjoi. These contractual Medical Officer posts are under the National Health Mission and are filled with the approval of the District Magistrate (Chairman, District Health Society).",
+ "state": "Uttar Pradesh",
+ "posting_area": "Sambhal district: CHC Chandausi and Bahjoi (Female MO); Sambhal city (NUHM); urban Health & Wellness Centres in Sambhal (5), Bahjoi (1), Chandausi (1) (PM-ABHIM) and Sambhal (15th FC); CHC Asmoli and Sambhal (NCD); District Combined/Joint Hospital Sambhal (SNCU, Telemedicine, Blood Bank, EMO).",
+ "advt_no": "CMO/Walk-in-Interview/Advt./2026-27/345 (सी0एम0ओ0/वाक-इन-इण्टरव्यू/विज्ञप्ति/2026-27/345)",
+ "advt_date": "2026-12-09",
+ "posts_total": 26,
+ "post_breakdown": [
+  {
+   "post": "Female Medical Officer - Maternal Health",
+   "count": 2
+  },
+  {
+   "post": "Medical Officer - National Urban Health Mission",
+   "count": 4
+  },
+  {
+   "post": "Medical Officer - PM-ABHIM NUHM U-AAM",
+   "count": 7
+  },
+  {
+   "post": "Medical Officer - 15th FC NUHM U-AAM",
+   "count": 1
+  },
+  {
+   "post": "Medical Officer - NCD (NPCDCS CHC Clinic)",
+   "count": 2
+  },
+  {
+   "post": "Medical Officer - SNCU DCH Sambhal",
+   "count": 2
+  },
+  {
+   "post": "Medical Officer - Telemedicine",
+   "count": 1
+  },
+  {
+   "post": "Medical Officer - Blood Bank DCH Sambhal",
+   "count": 1
+  },
+  {
+   "post": "Emergency Medical Officer (EMO) - District Health Strengthening Programme",
+   "count": 6
+  }
+ ],
+ "category_breakdown": [
+  {
+   "category": "UR",
+   "count": 6
+  },
+  {
+   "category": "OBC",
+   "count": 6
+  },
+  {
+   "category": "SC",
+   "count": 14
+  }
+ ],
+ "pay": {
+  "text": "Rs 100000.00 per month (Female MO, NCD, SNCU, Telemedicine, Blood Bank, EMO); Rs 80000.00 basic and 20,000 PBI per month (NUHM, PM-ABHIM U-AAM, 15th FC U-AAM)",
+  "level": "Fixed monthly honorarium (contract)",
+  "basic_min": 80000,
+  "basic_max": 100000,
+  "scale_type": "other"
+ },
+ "age": {
+  "cutoff_date": "2026-12-09",
+  "min": null,
+  "max": [
+   {
+    "category": "All",
+    "max": 65
+   }
+  ],
+  "notes": "Age should not be more than 65 years on the date of publication of the advertisement."
+ },
+ "domicile_rule": "Not stated; reservation per UP Government reservation policy.",
+ "education": "MBBS and registration with MCI (form asks UP Medical Council registration number). NCD: MD Medicine/MBBS with MCI registration and 1 year experience in a hospital. Blood Bank: MCI-recognised MBBS (DCP preferable), preference for PG diploma/degree in Pathology/Transfusion Medicine, one year blood bank experience. EMO: MBBS under IMC Act 1956, registered in State/Indian Medical Register, minimum 1 year experience in emergency ward of a 100-bedded hospital.",
+ "physical_standards": null,
+ "selection_stages": [
+  {
+   "stage": "Walk-in interview",
+   "details": "07.01.2027, 10:30 AM to 03:00 PM, Collectorate meeting hall, Bahjoi; candidates attend with originals and self-attested copies."
+  }
+ ],
+ "exam_pattern": [],
+ "exam_duration": null,
+ "negative_marking": null,
+ "qualifying_marks": null,
+ "fee": [],
+ "key_dates": [
+  {
+   "event": "Notice date",
+   "date": "2026-12-09"
+  },
+  {
+   "event": "Application window",
+   "date": "2026-12-10 to 2026-12-28 (05:00 PM)"
+  },
+  {
+   "event": "Walk-in interview",
+   "date": "2027-01-07, 10:30 AM - 03:00 PM"
+  }
+ ],
+ "documents": [
+  "Application in prescribed format with recent passport size photo pasted at top right",
+  "Educational and technical qualification mark sheets and certificates",
+  "Experience certificate",
+  "Caste certificate",
+  "Residence certificate",
+  "Aadhaar card",
+  "PAN card",
+  "Medical registration certificate",
+  "Originals and self-attested photocopies"
+ ],
+ "photo_signature": "Recent passport size photo pasted on top right of application; signed application. No size specs.",
+ "gotchas": [
+  "Write the post name and programme name at the very top of the application (direction 2).",
+  "Application must reach the CMO office, Bahjoi by 5 PM on 28.12.2026 via speed post/courier/by hand (direction 1).",
+  "Contract valid for one financial year only, extendable after GoI approval; no claim to permanence (directions 4-5).",
+  "EMO needs at least 1 year emergency ward experience in a 100-bedded hospital; NCD and Blood Bank posts need 1 year experience.",
+  "Services can be ended with one month's notice or one month's pay (direction 9).",
+  "No TA for interview (direction 6)."
+ ],
+ "page_errors": [],
+ "evidence": [
+  {
+   "fact": "Letter no. 345 dated 09.12.2026; walk-in on 07.01.2027",
+   "where": "notice p1"
+  },
+  {
+   "fact": "Post-wise vacancies, categories, qualifications, honorarium",
+   "where": "notice p1-2"
+  },
+  {
+   "fact": "Directions 1-11: dates, documents, age 65, contract terms, venue",
+   "where": "notice p2 (repeated p3)"
+  },
+  {
+   "fact": "Application format",
+   "where": "notice p4"
+  }
+ ],
+ "not_found": [
+  "Application fee",
+  "Minimum age",
+  "Selection marks/criteria",
+  "Photo size specs"
+ ]
+}

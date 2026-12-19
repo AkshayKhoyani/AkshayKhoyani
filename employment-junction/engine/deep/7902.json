@@ -1,0 +1,89 @@
+{
+ "id": 7902,
+ "source_url": "https://cbri.res.in/wp-content/uploads/2026/12/Technician-advt.-F.pdf",
+ "org_full": "CSIR-Central Building Research Institute (CSIR-CBRI), Roorkee",
+ "org_about": "The Central Building Research Institute, Roorkee (Uttarakhand) is a constituent unit of the Council of Scientific and Industrial Research (CSIR), New Delhi. It carries out applied and basic research in building science and technology, covering shelter planning, building materials, structures and foundations, and disaster mitigation.",
+ "state": "All India",
+ "posting_area": "CSIR-CBRI, Roorkee; services are liable for transfer anywhere in India, including between CBRI headquarters and its extension centres",
+ "advt_no": "CSIR-CBRI-04/2026",
+ "advt_date": null,
+ "posts_total": 49,
+ "post_breakdown": [
+  {"post": "TECH-2601 Draughtsman (Civil/Architecture)", "count": 9},
+  {"post": "TECH-2602 Mason", "count": 6},
+  {"post": "TECH-2603 Electrician", "count": 3},
+  {"post": "TECH-2604 Instrumentation", "count": 5},
+  {"post": "TECH-2605 Machinist", "count": 1},
+  {"post": "TECH-2606 Laboratory Assistant Chemical Plant (LACP)", "count": 2},
+  {"post": "TECH-2607 Welder", "count": 1},
+  {"post": "TECH-2608 Fitter", "count": 1},
+  {"post": "TECH-2609 COPA", "count": 10},
+  {"post": "TECH-2610 Carpenter", "count": 1},
+  {"post": "TECH-2611 Digital Photographer/Videographer", "count": 2},
+  {"post": "TECH-2612 Horticulture", "count": 1},
+  {"post": "TECH-2613 Library & Information Science", "count": 1},
+  {"post": "TECH-2614 Catering and Hospitality Assistant", "count": 2},
+  {"post": "TECH-2615 Medical Lab Technician (MLT)", "count": 2},
+  {"post": "TECH-2616 Staff Nurse (Nursing)", "count": 1},
+  {"post": "TECH-2617 Plumber (Plumbing)", "count": 1}
+ ],
+ "category_breakdown": [
+  {"category": "UR", "count": 25},
+  {"category": "OBC (NCL)", "count": 8},
+  {"category": "SC", "count": 9},
+  {"category": "ST", "count": 2},
+  {"category": "EWS", "count": 5},
+  {"category": "PwBD (horizontal, within total: 2 PwBD-A, 2 PwBD-B; 2 backlog)", "count": 4},
+  {"category": "ESM (horizontal, within total)", "count": 13}
+ ],
+ "pay": {"text": "Group-C, Pay Matrix Level-2, Rs.19900-63200/-; pay and allowances such as HRA and TA at Central Government rates", "level": "Level-2", "basic_min": 19900, "basic_max": 63200, "scale_type": "central_7cpc"},
+ "age": {"cutoff_date": "2027-01-14", "min": 18, "max": [{"category": "UR/EWS", "max": 28}, {"category": "OBC (NCL)", "max": 31}, {"category": "SC/ST", "max": 33}, {"category": "PwBD (UR)", "max": 38}, {"category": "Widows/Divorced/Judicially separated women not remarried", "max": 35}, {"category": "Widows/Divorced/Judicially separated women not remarried (SC/ST)", "max": 40}], "notes": "Crucial date is the closing date of online application. ESM: 3 years after deducting military service. Govt/CSIR employees with 3 years regular service: 5 years. SC/ST/OBC applying against UR vacancies get no relaxation. Only SSC/10th certificate accepted as DOB proof."},
+ "domicile_rule": "Open to Indian citizens from any state; reservation as per Central Government lists.",
+ "education": "SSC/10th or equivalent with Science subjects and minimum 55% marks, AND ITI / National or State Trade Certificate in the trade, OR 2 years full-time apprentice training in the trade from a recognised institution, OR 3 years work experience in the trade in a Ministry/Department/PSU/Autonomous Body of GoI/State/UT. Experience counts only after acquiring the minimum qualification.",
+ "physical_standards": null,
+ "selection_stages": [
+  {"stage": "Screening", "details": "Applications screened by a Screening Committee using its own criteria"},
+  {"stage": "Trade Test", "details": "Qualifying in nature; minimum threshold fixed by Selection Committee"},
+  {"stage": "Competitive written examination", "details": "Paper-I, II, III; Paper-II and III evaluated only for those meeting Paper-I threshold; final merit only on Paper-II and Paper-III marks"}
+ ],
+ "exam_pattern": [
+  {"part": "Paper-I Mental Ability Test (1 hour, no negative marking)", "questions": 50, "marks": 100},
+  {"part": "Paper-II General Awareness (1 negative mark per wrong answer)", "questions": 25, "marks": 75},
+  {"part": "Paper-II English Language (1 negative mark per wrong answer)", "questions": 25, "marks": 75},
+  {"part": "Paper-III Concerned Subject (1 hour, 1 negative mark per wrong answer)", "questions": 50, "marks": 150}
+ ],
+ "exam_duration": "2 hours 30 minutes total (Paper-I 1 hour, Paper-II 30 minutes, Paper-III 1 hour); OMR or CBT objective MCQ; Hindi and English medium except English Language",
+ "negative_marking": "None in Paper-I; one mark deducted per wrong answer in Paper-II and Paper-III (3 marks per correct answer)",
+ "qualifying_marks": "Minimum threshold marks for Trade Test and Papers I-III to be fixed by the Selection Committee",
+ "fee": [
+  {"category": "General/OBC/EWS", "amount": "Rs.500 (SBI Collect, separate fee per post code)"},
+  {"category": "Women/SC/ST/PwBD/Ex-Servicemen", "amount": "Nil (subject to uploading relevant document)"}
+ ],
+ "key_dates": [
+  {"event": "Online registration / application starts", "date": "2026-12-15 (05:30 PM)"},
+  {"event": "Last date for online application and fee payment", "date": "2027-01-14 (05:30 PM)"},
+  {"event": "Trade test / written exam", "date": "to be notified on CBRI website"}
+ ],
+ "documents": ["SBI Collect e-receipt / transaction reference (if fee applicable)", "Latest passport-size colour photograph", "Signature", "SSC/10th marksheet/certificate or School Leaving Certificate showing date of birth", "Birth certificate if DOB not on SSC certificate", "Gazette notification/affidavit for name change (if applicable)", "Educational certificates and marksheets", "ITI / National or State Trade Certificate & marksheet / Apprentice certificate", "CGPA-to-percentage conversion formula (if applicable)", "Equivalence order (if applicable)", "Experience certificates (if any)", "SC/ST/OBC(NCL)/EWS/PwBD/ESM certificate in GoI format", "OBC Non-Creamy Layer declaration form", "NOC from employer for serving regular employees"],
+ "photo_signature": "Latest passport-size scanned colour photograph (not selfie) with plain background; clearly visible signature",
+ "gotchas": [
+  "10th must be with Science subjects and at least 55% marks, in addition to ITI/apprenticeship/experience (page 2).",
+  "A separate online application and separate Rs.500 SBI Collect fee are needed for each post code (pages 12-14).",
+  "SC/ST/OBC candidates applying against UR vacancies get no age relaxation (page 8).",
+  "EWS Income & Asset certificate must be valid for FY 2026-27 (based on FY 2025-26 income); certificates issued after the closing date are not accepted (page 8).",
+  "Serving regular government/PSU employees must upload an NOC with the online application, or it is treated as incomplete (page 15).",
+  "Paper-I is only a threshold paper; final merit uses only Paper-II and Paper-III, which carry negative marking (pages 10-11)."
+ ],
+ "page_errors": [],
+ "evidence": [
+  {"fact": "49 posts, UR-25 OBC-8 SC-9 ST-2 EWS-5, Level-2 Rs.19900-63200, age 28", "where": "notice page 1"},
+  {"fact": "Dates 15/12/2026 to 14/01/2027 05:30 PM", "where": "notice page 1 and page 14"},
+  {"fact": "PwBD 4 posts (2 backlog), ESM 13 posts", "where": "notice page 1"},
+  {"fact": "Trade-wise posts and 10th Science 55% + ITI qualification", "where": "notice pages 2-5"},
+  {"fact": "Fee Rs.500, exemptions, SBI Collect", "where": "notice page 7 and page 14"},
+  {"fact": "Age relaxation table", "where": "notice pages 7-8"},
+  {"fact": "Mode of selection and exam pattern", "where": "notice pages 10-11"},
+  {"fact": "Documents to upload", "where": "notice page 16"}
+ ],
+ "not_found": ["advertisement issue date", "exam / trade test dates", "trade test syllabus (to be notified later)", "photo/signature file size specs"]
+}

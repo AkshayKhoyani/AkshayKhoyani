@@ -1,0 +1,5 @@
+{
+ "id": 6048,
+ "skip": true,
+ "reason": "No D/pdfs/6048.txt. The official notice is hosted only on rect.crpf.gov.in, which resets every connection from this environment (curl and WebFetch both fail, 503/connection reset). crpf.mha.gov.in loads but does not host this advertisement (same path returns 404; its Job-Seeker/Recruitment pages only link to rect.crpf.gov.in). Only aggregator copies were found, and they are not allowed as a source."
+}
