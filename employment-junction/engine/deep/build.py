@@ -133,6 +133,9 @@ def block(j, img_url=None):
         if extra:
             o.append('<p>' + ' · '.join(e(x) for x in extra) + '</p>')
     ps = j.get('physical_standards') or []
+    if isinstance(ps, str):
+        o.append('<h3>Physical / medical standards</h3><p>' + e(ps) + '</p>')
+        ps = []
     if ps:
         o.append('<h3>Physical standards</h3><table class="ejp-t"><tr><th>Group</th><th>Height</th><th>Chest</th><th>Running</th></tr>'
                  + ''.join(f'<tr><td>{e(x.get("group"))}</td><td>{e(x.get("height_cm") or "—")}</td><td>{e(x.get("chest_cm") or "—")}</td><td>{e(x.get("run") or "—")}</td></tr>' for x in ps) + '</table>')
