@@ -19,6 +19,8 @@ import sys
 API = "https://employmentjunction.in/wp-json/wp/v2"
 SITE = "https://employmentjunction.in"
 DRY = "--dry" in sys.argv
+STATES_ONLY = "--states-only" in sys.argv  # rebuild only the state hub pages
+GUIDES = os.path.join(os.path.dirname(os.path.abspath(__file__)), "state_guides")
 ONLY = set(int(x) for x in sys.argv[sys.argv.index("--only-ids") + 1].split(",")) if "--only-ids" in sys.argv else None
 TODAY = datetime.date.today()
 TYPES = {"ej_job": "Job", "ej_admit_card": "Admit Card", "ej_result": "Result", "ej_answer_key": "Answer Key",
@@ -161,7 +163,67 @@ def job_rows(items):
     return '<table style="width: 100%; border-collapse: collapse; font-size: 16px;"><tbody>' + "".join(rows) + "</tbody></table>"
 
 
-def hub_content(intro, items, closed_note, faq):
+QLABEL = {"10th-pass-govt-jobs": "10th pass", "12th-pass-govt-jobs": "12th pass", "iti-govt-jobs": "ITI", "diploma-govt-jobs": "Diploma",
+          "graduate-govt-jobs": "Graduate", "post-graduate-govt-jobs": "Post Graduate"}
+
+
+def snapshot(st, items):
+    """Data-driven summary of this state's open jobs (different for every state, rebuilt on every run)."""
+    open_ = [j for j in items if (date(j["meta"].get("ej_last_date")) or TODAY) >= TODAY]
+    if not open_:
+        return ""
+    where = "all-India / central" if st == "Central" else st
+    orgs = {}
+    for j in open_:
+        o = (j["meta"].get("ej_org_name") or "").strip() or title_of(j).split(" Recruitment")[0]
+        orgs[o] = orgs.get(o, 0) + (j["meta"].get("ej_vacancies") or 0)
+    top = sorted(orgs.items(), key=lambda x: -x[1])[:5]
+    qc = {}
+    for j in open_:
+        for q in quals(j):
+            qc[q] = qc.get(q, 0) + 1
+    soon = [j for j in open_ if date(j["meta"].get("ej_last_date")) and (date(j["meta"]["ej_last_date"]) - TODAY).days <= 10]
+    big = max(open_, key=lambda j: j["meta"].get("ej_vacancies") or 0)
+    out = [f"<h2>{html.escape(where.title() if st == 'Central' else st)} Govt Jobs at a Glance ({TODAY.strftime('%B %Y')})</h2><ul>"]
+    out.append(f"<li><strong>{len(open_)}</strong> recruitments are open right now"
+               + (f"; the biggest is <a href=\"{big['link']}\">{html.escape(title_of(big).split(' – ')[0])}</a> with "
+                  f"{big['meta'].get('ej_vacancies'):,} posts" if big["meta"].get("ej_vacancies") else "") + ".</li>")
+    if top:
+        out.append("<li>Recruiting the most posts: " + ", ".join(f"{html.escape(o)}" + (f" ({v:,})" if v else "") for o, v in top) + ".</li>")
+    if qc:
+        out.append("<li>Open jobs by minimum qualification: " + ", ".join(f"{QLABEL[q]} – {n}" for q, n in sorted(qc.items(), key=lambda x: -x[1])) + ".</li>")
+    out.append(f"<li>Closing in the next 10 days: <strong>{len(soon)}</strong>"
+               + (" – " + ", ".join(f'<a href="{j["link"]}">{html.escape(title_of(j).split(" – ")[0])}</a> ({fmt(date(j["meta"]["ej_last_date"]))})' for j in soon[:4]) if soon else "") + ".</li></ul>")
+    return "".join(out)
+
+
+def guide_html(st):
+    f = os.path.join(GUIDES, ("central" if st == "Central" else slugify(st)) + ".json")
+    if not os.path.exists(f):
+        return "", []
+    g = json.load(open(f))
+    name = "Central Government" if st == "Central" else st
+    out = [f"<h2>How Government Recruitment Works in {html.escape(name)}</h2>"]
+    out += [f"<p>{html.escape(p)}</p>" for p in g.get("overview", [])]
+    if g.get("bodies"):
+        out.append(f"<h3>Main Recruiting Bodies{'' if st == 'Central' else ' in ' + html.escape(st)}</h3>")
+        out.append('<table style="width: 100%; border-collapse: collapse; font-size: 15px;"><tbody>' + HEAD
+                   + f"<th {TH}>Body</th><th {TH}>Recruits for</th><th {TH}>Official website</th></tr>")
+        for i, b in enumerate(g["bodies"]):
+            bg = ' style="background: #f6f6f6;"' if i % 2 else ""
+            host = re.sub(r"^https?://(www\.)?", "", b["site"]).rstrip("/")
+            out.append(f'<tr{bg}><td {TH}><strong>{html.escape(b.get("short") or "")}</strong> – {html.escape(b["name"])}</td>'
+                       f'<td {TH}>{html.escape(b.get("recruits", ""))}</td><td {TH}><a href="{html.escape(b["site"])}" target="_blank" rel="noopener nofollow">{html.escape(host)}</a></td></tr>')
+        out.append("</tbody></table>")
+    if g.get("local_rules"):
+        out.append(f"<h3>Eligibility Points Specific to {html.escape(name)} Recruitments</h3>")
+        out.append("<ul>" + "".join(f"<li>{html.escape(x)}</li>" for x in g["local_rules"]) + "</ul>")
+    if g.get("prep_tips"):
+        out.append(f"<h3>Preparation Tips for {html.escape(name)} Exams</h3><ul>" + "".join(f"<li>{html.escape(x)}</li>" for x in g["prep_tips"]) + "</ul>")
+    return "\n".join(out), [(q, html.escape(a)) for q, a in g.get("faq", [])]
+
+
+def hub_content(intro, items, closed_note, faq, extra=""):
     open_ = sorted([j for j in items if (date(j["meta"].get("ej_last_date")) or TODAY) >= TODAY],
                    key=lambda j: date(j["meta"].get("ej_last_date")) or datetime.date.max)
     closed = sorted([j for j in items if j not in open_], key=lambda j: j["date"], reverse=True)[:20]
@@ -171,6 +233,8 @@ def hub_content(intro, items, closed_note, faq):
     out += [f"<p>{p}</p>" for p in intro]
     out.append("<h2>Apply Now – Open Recruitments</h2>")
     out.append(job_rows(open_) if open_ else "<p>No open recruitment right now. New notifications are added here as soon as they are released.</p>")
+    if extra:
+        out.append(extra)
     if closed:
         out.append("<h2>Recently Closed</h2><p>" + closed_note + "</p>" + job_rows(closed))
     out.append("<h2>Frequently Asked Questions</h2>")
@@ -268,7 +332,7 @@ def main():
 
     # 1. qualification hubs
     hub_links = []
-    for slug, title, label, _ in ([] if ONLY else QUAL):
+    for slug, title, label, _ in ([] if ONLY or STATES_ONLY else QUAL):
         items = [j for j in jobs if slug in quals(j)]
         intro = [f"Here is the complete, daily-updated list of <strong>government jobs for {label}</strong> candidates in 2026 – central and state "
                  "recruitments from railways, SSC, banks, police, PSUs and state commissions.",
@@ -296,12 +360,16 @@ def main():
                  "Click any recruitment to see eligibility, age limit, category-wise fee and relaxation, important dates, selection process and the official links."]
         faq = [(f"How many {name.replace(' 2026', '')} are open right now?", "See the table above – it lists every open recruitment with its last date."),
                ("Where do I apply?", "Each job page has the official apply-online link and notification PDF link.")]
-        content, n = hub_content(intro, items, "Closed recruitments are kept for admit card and result updates.", faq)
+        ghtml, gfaq = guide_html(st)
+        content, n = hub_content(intro, items, "Closed recruitments are kept for admit card and result updates.", gfaq + faq,
+                                 extra=snapshot(st, items) + ghtml)
         desc = f"{name}: {n} open recruitments with posts, last date, eligibility, fee and apply links. Updated daily by Employment Junction."
         link = upsert_page(slug, name, content, f"{name} – Latest Sarkari Naukri Notifications", desc[:160], pages_by_slug)
         if link:
             hub_links.append((name, link))
 
+    if STATES_ONLY:
+        return
     # mock test hub page
     if MOCK and not ONLY:
         import subprocess as _sp  # v2 hub: exam-wise / PYQ / topic-wise / state GK tabs (engine/mock/hub_v2.py)

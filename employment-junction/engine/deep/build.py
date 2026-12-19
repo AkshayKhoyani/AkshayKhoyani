@@ -71,10 +71,11 @@ def block(j, img_url=None):
         o.append('<h2>🎂 Age limit and your date of birth</h2>')
         if win:
             o.append('<p>The notice states exact birth-date windows. Find your category below:</p>')
-            o.append('<table class="ejp-t"><tr><th>Category</th><th>Born on or after</th><th>Born on or before</th></tr>')
+            o.append('<table class="ejp-t"><tr><th>Category / course</th><th>Born on or after</th><th>Born on or before</th></tr>')
             for w in win:
-                f = dmy(datetime.date.fromisoformat(w['from'])); t = dmy(datetime.date.fromisoformat(w['to']))
-                o.append(f'<tr><td>{e(w["category"])}</td><td>{f}</td><td>{t}</td></tr>')
+                f = dmy(datetime.date.fromisoformat(w.get('from') or w['born_not_earlier_than']))
+                t = dmy(datetime.date.fromisoformat(w.get('to') or w['born_not_later_than']))
+                o.append(f'<tr><td>{e(w.get("category") or w.get("course"))}</td><td>{f}</td><td>{t}</td></tr>')
             o.append('</table>')
         else:
             try:
@@ -142,7 +143,7 @@ def block(j, img_url=None):
 
     src = j.get('source_url')
     if src:
-        o.append(f'<p class="ejp-note">✅ Checked against the <a href="{e(src)}" target="_blank" rel="noopener">official notification</a> on 18 December 2026. If the recruiting body issues a corrigendum, that will apply.</p>')
+        o.append(f'<p class="ejp-note">✅ Checked against the <a href="{e(src)}" target="_blank" rel="noopener">official notification</a> on {datetime.date.today().strftime("%d %B %Y").lstrip("0")}. If the recruiting body issues a corrigendum, that will apply.</p>')
     o.append('</div>')
     o.append('<!-- /ej-deep -->')
     return '\n'.join(o)
