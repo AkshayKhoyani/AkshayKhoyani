@@ -135,6 +135,9 @@ FB_PAGE_TOKEN=proxy-injected
 YOUTUBE_CLIENT_SECRET=proxy-injected
 ```
 
-- Meta: `graph.facebook.com`, `graph-video.facebook.com`, `rupload.facebook.com` — तीनों host के लिए Page token (Bearer)।
+- Meta: `graph.facebook.com` पर Page token (Bearer) होना चाहिए। पूरी वीडियो, Instagram container और publish, सब इसी host से जाते हैं (2026-12-19 को लाइव जाँचा)।
+  Facebook Reels और Instagram की फ़ाइल `rupload.facebook.com` पर जाती है। इस host को भी वही token चाहिए, `OAuth <token>` रूप में।
+  यह token अभी उस host पर सेव नहीं है, इसलिए FB Reel और IG Reel फ़िलहाल फ़ेल होंगे।
+  Instagram, FB की `source` (fbcdn) वाली URL से वीडियो नहीं लेता (error 2207076), यह भी जाँच लिया गया है।
 - YouTube: `oauth2.googleapis.com` के लिए Basic credential (username = client ID, password = client secret)।
   `YOUTUBE_CLIENT_ID` और `YOUTUBE_REFRESH_TOKEN` environment variables में रहते हैं।

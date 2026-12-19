@@ -11,7 +11,9 @@ import requests
 
 from .http import UploadError, bearer, describe, with_retries
 
-VIDEO_HOST = "https://graph-video.facebook.com"
+# graph.facebook.com पर भी chunked upload चलता है (2026-12-19 को लाइव जाँचा)।
+# इससे token सिर्फ़ एक host (graph.facebook.com) पर चाहिए।
+VIDEO_HOST = "https://graph.facebook.com"
 GRAPH_HOST = "https://graph.facebook.com"
 RUPLOAD_HOST = "https://rupload.facebook.com"
 MIN_SCHEDULE_AHEAD = timedelta(minutes=10)
