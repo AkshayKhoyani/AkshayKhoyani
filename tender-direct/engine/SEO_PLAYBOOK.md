@@ -50,7 +50,8 @@ Copy `specs/_example.json`, drop `_example` and `_note`, and fill every field fr
 - `tender_id`, `deadline`, `links`, `official_source_url`
 - `intro` (2 paragraphs)
 - `sections`
-- `faq` (4–8 pairs)
+- `faq` (4–8 pairs; 6–8 for new pages)
+- `documents_read` (new pages): `[{title, url, pages}]` for every official document read in full
 - `hindi_summary` (Devanagari)
 - `seo` {title ≤ 65 chars, description ≤ 160 chars, keyword}
 
@@ -110,6 +111,32 @@ Writing rules:
 - **Sentences:** short. Explain jargon once (EMD, ePBG, two-packet bid).
 - **FAQ:** answer the real questions people ask: last date, EMD, eligibility, where to bid, pre-bid meeting, documents.
 - **Hindi summary:** 4–6 sentences in Devanagari covering org, work, Tender ID, last date, EMD/value and eligibility.
+
+## Depth standard (owner decision, 20 Dec 2026) — every new page
+
+The owner wants each page to explain the tender so well that a small contractor can decide and apply from it alone. Write it the way Employment Junction writes a job post after reading the whole notification. `spec.check_depth` enforces the minimums when `td.py` creates a new page.
+
+1. **Read the complete official document(s) first:** every page of the NIT / bid document, ATC, BoQ, specs and corrigenda. List them in `documents_read`: `[{"title": "GeM Bid Document", "url": "https://…", "pages": 23}]`. The page prints this as "How this page was written".
+2. **Minimums** (all from the document; nothing invented):
+   - 1,200+ words of content
+   - 2 intro paragraphs
+   - 6+ `sections`
+   - 4+ `eligibility` points, 5+ `documents_required`, 5+ `how_to_bid` steps
+   - 6–8 FAQs
+3. **Sections to write whenever the document has the information.** Use clear H2s and tables:
+   - **Scope of Work / Items:** every item, quantity, unit, delivery location and consignee, as a table.
+   - **Technical Specifications:** the key specs and standards (IS/BIS, make, model, grade) in simple words.
+   - **Eligibility explained:** turnover, experience, past orders, OEM / authorisation, MSE / startup exemptions. Say what each one means for the bidder.
+   - **EMD, ePBG and Fees:** amounts, exemptions and validity, and how to pay.
+   - **Delivery / Completion Period and Payment Terms**
+   - **Evaluation Method:** L1 / QCBS / technical then financial, reverse auction, two-packet bid.
+   - **Penalty / Liquidated Damages, Warranty, Inspection and Testing**
+   - **Special Conditions / ATC:** buyer-added terms, in plain words.
+   - **Who should bid:** the kind of firm or supplier this suits.
+   - **Common mistakes to avoid:** taken from this document's conditions.
+4. **Unique writing:** your own explanation in simple English. Explain jargon once. Never paste long blocks from the PDF. Quote short clauses only where the exact wording matters.
+5. **Hindi summary:** 6–8 Devanagari sentences covering what, who, Tender ID, last date, EMD / value, key eligibility and where to apply.
+6. If the document does not state something, write "see official tender document". Never guess to reach the word count.
 
 ## Hubs
 

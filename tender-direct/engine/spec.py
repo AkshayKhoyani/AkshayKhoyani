@@ -93,6 +93,39 @@ def validate(s):
         raise SpecError("slug must be lowercase ascii words joined by '-'")
 
 
+# Depth standard (owner decision, 20 Dec 2026): every NEW page is written after reading the whole
+# tender document, Employment Junction style. td.py enforces this when it creates a post; updates of
+# older pages are not blocked.
+DEPTH_MIN_WORDS = 1200
+DEPTH_MIN_SECTIONS = 6
+DEPTH_MIN_LIST = {"eligibility": 4, "documents_required": 5, "how_to_bid": 5}
+
+
+def content_words(s):
+    parts = [s.get("intro"), s.get("sections"), s.get("eligibility"), s.get("documents_required"),
+             s.get("how_to_bid"), s.get("faq")]
+    return len(re.findall(r"[A-Za-z0-9\u20b9]+", json.dumps(parts, ensure_ascii=False)))
+
+
+def check_depth(s):
+    """Raise SpecError unless the spec shows the full document was read and the page is long enough."""
+    docs = s.get("documents_read") or []
+    if not docs or not all(isinstance(d, dict) and d.get("url") and d.get("pages") for d in docs):
+        raise SpecError("documents_read missing: list every official document read in full as "
+                        "{title, url, pages} (pages = total pages you read)")
+    if len(s["sections"]) < DEPTH_MIN_SECTIONS:
+        raise SpecError(f"depth: need at least {DEPTH_MIN_SECTIONS} sections from the document, got {len(s['sections'])}")
+    for k, n in DEPTH_MIN_LIST.items():
+        if len(s.get(k) or []) < n:
+            raise SpecError(f"depth: {k} needs at least {n} points taken from the document")
+    if len(s["intro"]) < 2:
+        raise SpecError("depth: intro needs 2 paragraphs")
+    w = content_words(s)
+    if w < DEPTH_MIN_WORDS:
+        raise SpecError(f"depth: page has {w} words, new pages need at least {DEPTH_MIN_WORDS} "
+                        "(read the full document and explain it)")
+
+
 def normalise(s):
     s = dict(s)
     s["deadline_date"], s["deadline_time"] = parse_deadline(s["deadline"])

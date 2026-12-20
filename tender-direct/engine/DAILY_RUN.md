@@ -2,7 +2,20 @@
 
 Goal: every run adds fresh, accurate tender pages from issuer sources and keeps existing pages current. Target: **20–30 new or updated tender pages per run**, quality first.
 
-## Combined mode — CURRENT (owner decision, 1 Dec 2026): ONE run, 2 times a day
+## Full-document mode — CURRENT (owner decision, 20 Dec 2026)
+
+The owner restarted posting on 20 Dec 2026: post a lot ("दबा के"), but **every page must be written only after reading the whole tender document, the way Employment Junction pages are written from the full notification.** This overrides the page targets below.
+
+- **Schedule:** the one combined task now runs **3 times a day** (about 08:50, 13:50 and 18:50 IST). This is the owner's maximum: never more than 3 runs a day.
+- **Target per run: 30–40 new pages**, every one at the depth standard in `SEO_PLAYBOOK.md` ("Depth standard"). Depth wins over count: if time runs short, publish fewer, never thinner.
+- **Read the full document:**
+  1. Download every official PDF of the tender: bid document / NIT / RFP, ATC (GeM "additional terms"), BoQ, technical specification, corrigenda. For GeM use `relay.fetch` on the bid PDF and on every document linked inside it.
+  2. Check each file starts with `%PDF`, then extract all pages: `pdftotext -layout file.pdf -` (fallback: `pip install pypdf` and read every page).
+  3. Read every page. For a scanned PDF with no text, read the page images; skip the tender only if it is unreadable.
+  4. Record each document in the spec's `documents_read` as `{"title", "url", "pages"}`.
+- `td.py` refuses to create a new page without `documents_read`, 6+ sections, 1,200+ words and the minimum eligibility / documents / how-to-bid points. Fix the spec; never pad it with filler.
+
+## Combined mode (owner decision, 1 Dec 2026): ONE run, 2 times a day — superseded on 20 Dec by full-document mode above
 
 The owner said the hourly runs used too many credits. **Only one scheduled task now runs, twice a day (about 10:50 and 17:50 IST). Never more than 3 runs a day.** The ten slice tasks below are disabled; keep their rules only as reference.
 

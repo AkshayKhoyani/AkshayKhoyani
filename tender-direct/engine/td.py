@@ -189,6 +189,11 @@ def render(s):
     out.append(f"<h2>❓ Frequently Asked Questions</h2>")
     out += [f"<h3>{e(q)}</h3><p>{e(a)}</p>" for q, a in s["faq"]]
     out.append(f'<h2>🇮🇳 Hindi Summary (हिंदी सारांश)</h2><div class="tdp-hi"><p>{e(s["hindi_summary"])}</p></div>')
+    if s.get("documents_read"):
+        docs = "; ".join(f'{e(d.get("title") or "Official document")} ({int(d["pages"])} pages)' for d in s["documents_read"]
+                         if d.get("pages"))
+        out.append(f'<p class="tdp-note"><strong>How this page was written:</strong> written after reading the complete official '
+                   f'document(s) – {docs} – and explained in simple words. Check every figure in the official document before bidding.</p>')
     out.append('<p class="tdp-note"><strong>Disclaimer:</strong> Tender Direct is an independent information portal and is not affiliated with '
                'the issuing organisation. Details are taken from the official tender notice; always verify them in the official tender '
                'document and submit your bid only on the official portal. We never charge money for any tender.</p>')
@@ -298,6 +303,8 @@ def main():
     out_dir = os.path.join(HERE, "out")
     os.makedirs(out_dir, exist_ok=True)
     target = a.update or find_existing(s["tender_id"], s["org_name"])
+    if not target:
+        specmod.check_depth(s)
     content = render(s)
     open(os.path.join(out_dir, s["slug"] + ".html"), "w").write(content)
     media_id = None

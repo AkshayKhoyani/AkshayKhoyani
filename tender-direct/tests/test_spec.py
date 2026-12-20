@@ -78,3 +78,31 @@ def test_example_spec_never_publishes(tmp_path):
 def test_slug_devanagari():
     s = spec.slugify("नगर निगम Tender 2026 – Road Work")
     assert s and s.isascii() and s == "tender-2026-road-work"
+
+
+def _deep(**over):
+    d = json.loads(json.dumps(BASE))
+    d["intro"] = ["word " * 160, "word " * 160]
+    d["sections"] = [{"h": f"S{i}", "p": ["word " * 160]} for i in range(6)]
+    d["eligibility"] = ["e"] * 4
+    d["documents_required"] = ["d"] * 5
+    d["how_to_bid"] = ["h"] * 5
+    d["documents_read"] = [{"title": "Bid document", "url": "https://bidplus.gem.gov.in/x", "pages": 18}]
+    d.update(over)
+    return d
+
+
+def test_depth_ok():
+    spec.check_depth(_deep())
+
+
+@pytest.mark.parametrize("over,msg", [
+    ({"documents_read": []}, "documents_read"),
+    ({"documents_read": [{"url": "https://x.gov.in/a.pdf"}]}, "documents_read"),
+    ({"sections": [{"h": "S", "p": ["word " * 900]}]}, "sections"),
+    ({"how_to_bid": ["h"]}, "how_to_bid"),
+    ({"sections": [{"h": f"S{i}", "p": ["w"]} for i in range(6)], "intro": ["a", "b"]}, "words"),
+])
+def test_depth_rejects(over, msg):
+    with pytest.raises(spec.SpecError, match=msg):
+        spec.check_depth(_deep(**over))
