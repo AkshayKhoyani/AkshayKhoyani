@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+  html,body{margin:0;padding:0;background:transparent;overflow:hidden}
+  .night{background:radial-gradient(ellipse at 50% 38%,#2a1d66 0%,#140f3a 45%,#08061a 100%)}
+  .wm{font-family:'Cinzel';font-weight:800;letter-spacing:.08em;
+      background:linear-gradient(180deg,#fff1c9 0%,#f4c25b 45%,#d8862f 100%);
+      -webkit-background-clip:text;background-clip:text;color:transparent;
+      filter:drop-shadow(0 0 18px rgba(244,194,91,.35))}
+  .hi{font-family:'Yatra One';color:#ffe9b8}
+  .sub{font-family:'Noto Sans Devanagari','Inter';color:#d9d2ff;font-weight:500}
+  .chip{font-family:'Noto Sans Devanagari','Inter';font-weight:600;color:#ffe9b8;
+        border:2px solid rgba(244,194,91,.55);border-radius:999px;background:rgba(10,8,32,.45)}
+</style></head>
+<body>
+<div id="root"></div>
+<script>
+const W=+new URLSearchParams(location.search).get('w'), H=+new URLSearchParams(location.search).get('h');
+const A=new URLSearchParams(location.search).get('a');
+function rnd(s){return ()=>{s=(s*9301+49297)%233280;return s/233280}}
+function mark(id){
+  const r=rnd(7); let strands='';
+  for(let i=0;i<11;i++){
+    const a=(r()-.5)*16, d=46+r()*26, x=62+r()*14, y=2+r()*10, w=3.2+r()*3, o=.55+r()*.45;
+    strands+=`<path d="M ${-x} ${y} Q 0 ${y+d} ${x} ${y}" transform="rotate(${a})" fill="none" stroke="url(#${id}g)" stroke-width="${w}" stroke-linecap="round" opacity="${o}"/>`;
+  }
+  for(let i=0;i<5;i++){ // crossing twigs
+    const x1=-58+r()*16, x2=42+r()*16, y1=16+r()*16, y2=y1+(r()-.5)*10;
+    strands+=`<path d="M ${x1} ${y1} Q ${(x1+x2)/2} ${Math.max(y1,y2)+10} ${x2} ${y2}" fill="none" stroke="#f9d98a" stroke-width="1.6" opacity=".55" stroke-linecap="round"/>`;
+  }
+  const arc=(R,a0,a1,o)=>{const p=a=>[R*Math.cos(a*Math.PI/180),-18+R*Math.sin(a*Math.PI/180)];const [x0,y0]=p(a0),[x1,y1]=p(a1);
+     return `<path d="M ${x0} ${y0} A ${R} ${R} 0 0 1 ${x1} ${y1}" fill="none" stroke="url(#${id}g)" stroke-width="5" stroke-linecap="round" opacity="${o}"/>`};
+  const star=(x,y,s,o)=>`<path d="M ${x} ${y-s} Q ${x} ${y} ${x+s} ${y} Q ${x} ${y} ${x} ${y+s} Q ${x} ${y} ${x-s} ${y} Q ${x} ${y} ${x} ${y-s}Z" fill="#fff4dc" opacity="${o}"/>`;
+  return `<svg viewBox="-100 -100 200 200" xmlns="http://www.w3.org/2000/svg" width="100%" height="100%">
+  <defs>
+    <linearGradient id="${id}g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffe7a8"/><stop offset=".5" stop-color="#f4c25b"/><stop offset="1" stop-color="#c9752a"/></linearGradient>
+    <radialGradient id="${id}e" cx=".42" cy=".35" r=".7"><stop offset="0" stop-color="#fffaf0"/><stop offset=".55" stop-color="#ffe3a0"/><stop offset="1" stop-color="#f0a845"/></radialGradient>
+    <radialGradient id="${id}h" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ffd27a" stop-opacity=".55"/><stop offset="1" stop-color="#7b5cff" stop-opacity="0"/></radialGradient>
+  </defs>
+  <circle cx="0" cy="-14" r="80" fill="url(#${id}h)"/>
+  ${arc(50,-150,-112,.9)}${arc(50,-68,-30,.9)}${arc(64,-146,-118,.55)}${arc(64,-62,-34,.55)}
+  <ellipse cx="0" cy="-16" rx="29" ry="37" fill="url(#${id}e)"/>
+  <path d="M -8 -30 L -8 -2 L 15 -16 Z" fill="#1b1348" stroke="#1b1348" stroke-width="3" stroke-linejoin="round"/>
+  ${strands}
+  ${star(-72,-62,6,.9)}${star(76,-48,4.5,.8)}${star(58,-82,3,.7)}${star(-52,-86,3.2,.6)}
+  </svg>`;
+}
+function stars(n,seed){const r=rnd(seed);let s='';for(let i=0;i<n;i++){const z=r();s+=`<circle cx="${r()*100}%" cy="${r()*100}%" r="${z<.9?0.8+r():1.8+r()*1.4}" fill="#fff" opacity="${.25+r()*.6}"/>`}
+  return `<svg style="position:absolute;inset:0" width="100%" height="100%">${s}</svg>`}
+function waves(seed){let s='';for(let k=0;k<5;k++){let d='';for(let x=0;x<=100;x+=2){const y=78+k*3.2+Math.sin(x/7+k+seed)*2.4*Math.sin(x/31+k);d+=(x?'L':'M')+x+' '+y+' '}
+  s+=`<path d="${d}" fill="none" stroke="#f4c25b" stroke-opacity="${.10+k*.04}" stroke-width=".25" vector-effect="non-scaling-stroke" style="stroke-width:2px"/>`}
+  return `<svg style="position:absolute;inset:0" width="100%" height="100%" viewBox="0 0 100 100" preserveAspectRatio="none">${s}</svg>`}
+const chips=['रहस्य कहानियाँ','डॉक्यूमेंट्री','धार्मिक कथाएँ','बच्चों की कहानियाँ','भजन और गीत'];
+const root=document.getElementById('root');
+root.style.cssText=`width:${W}px;height:${H}px;position:relative;overflow:hidden`;
+if(A==='mark'){root.innerHTML=mark('m');}
+else if(A==='profile'){root.className='night';
+  root.innerHTML=stars(60,3)+`<div style="position:absolute;left:6%;top:9%;width:88%;height:88%">${mark('p')}</div>`;}
+else if(A==='cover'){root.className='night';const u=H/100;
+  root.innerHTML=stars(220,11)+waves(1)+`
+  <div style="position:absolute;left:50%;top:50%;transform:translate(-50%,-56%);display:flex;align-items:center;gap:${3*u}px">
+    <div style="width:${46*u}px;height:${46*u}px">${mark('c')}</div>
+    <div>
+      <div class="wm" style="font-size:${15*u}px;line-height:1">RHYTHMNEST</div>
+      <div class="hi" style="font-size:${7.6*u}px;margin-top:${2.2*u}px">हर कहानी की अपनी धुन</div>
+    </div>
+  </div>
+  <div style="position:absolute;left:0;right:0;bottom:${11*u}px;display:flex;justify-content:center;gap:${1.6*u}px">
+   ${chips.map(c=>`<span class="chip" style="font-size:${3.5*u}px;padding:${.9*u}px ${2.6*u}px">${c}</span>`).join('')}
+  </div>`;}
+else if(A==='yt'){root.className='night';const u=H/100; // safe area 1546x423 centered
+  root.innerHTML=stars(400,21)+waves(2)+`
+  <div style="position:absolute;left:50%;top:50%;transform:translate(-50%,-62%);display:flex;align-items:center;gap:${2*u}px">
+    <div style="width:${22*u}px;height:${22*u}px">${mark('y')}</div>
+    <div><div class="wm" style="font-size:${8.2*u}px;line-height:1">RHYTHMNEST</div>
+    <div class="hi" style="font-size:${4.1*u}px;margin-top:${1.2*u}px">हर कहानी की अपनी धुन</div></div>
+  </div>
+  <div style="position:absolute;left:0;right:0;top:${57*u}px;display:flex;justify-content:center;gap:${1*u}px">
+   ${chips.map(c=>`<span class="chip" style="font-size:${1.9*u}px;padding:${.5*u}px ${1.5*u}px">${c}</span>`).join('')}
+  </div>`;}
+else if(A==='post'){root.className='night';const u=H/100;
+  root.innerHTML=stars(160,31)+waves(3)+`
+  <div style="position:absolute;left:22%;top:9%;width:56%;height:56%">${mark('q')}</div>
+  <div class="wm" style="position:absolute;left:0;right:0;top:${63*u}px;text-align:center;font-size:${9.5*u}px">RHYTHMNEST</div>
+  <div class="hi" style="position:absolute;left:0;right:0;top:${75*u}px;text-align:center;font-size:${5*u}px">हर कहानी की अपनी धुन</div>
+  <div class="sub" style="position:absolute;left:0;right:0;top:${84*u}px;text-align:center;font-size:${3*u}px">रहस्य • डॉक्यूमेंट्री • धार्मिक कथाएँ • बच्चों की कहानियाँ • भजन</div>`;}
+document.fonts.ready.then(()=>{document.body.dataset.ready=1});
+</script></body></html>
