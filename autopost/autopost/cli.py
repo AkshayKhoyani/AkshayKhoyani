@@ -13,6 +13,7 @@ from typing import Any, Callable
 import requests
 
 from . import facebook, instagram, media, youtube
+from .http import is_proxy
 from .config import Settings
 from .http import UploadError
 from .metadata import (PLATFORMS, Post, PostError, load_post, social_caption,
@@ -96,6 +97,15 @@ def post_youtube(s: requests.Session, cfg: Settings, post: Post, prep: Prepared)
 
 def post_facebook(s: requests.Session, cfg: Settings, post: Post, prep: Prepared) -> Result:
     opts = post.options("facebook")
+    if post.is_short and (opts.get("as_video") or is_proxy(cfg.fb_page_token)):
+        # rupload.facebook.com को असली token चाहिए (OAuth prefix)। proxy mode में Short को
+        # सामान्य Page वीडियो की तरह graph.facebook.com से भेजते हैं (vertical रहती है)।
+        log("⬆️  Facebook पर Short (वीडियो के रूप में) अपलोड हो रहा है…")
+        vid = facebook.upload(s, page_id=cfg.fb_page_id, token=cfg.fb_page_token, version=cfg.graph_version,
+                              video=prep.reel_video, title=opts.get("title") or post.title,
+                              description=social_caption(post, "facebook", limit=2200), schedule=post.schedule)
+        url = facebook.permalink(s, token=cfg.fb_page_token, version=cfg.graph_version, video_id=vid)
+        return Result("facebook", True, url=url, id=vid)
     if post.is_short:
         log("⬆️  Facebook Reel अपलोड हो रही है…")
         vid = facebook.upload_reel(s, page_id=cfg.fb_page_id, token=cfg.fb_page_token, version=cfg.graph_version,
@@ -127,8 +137,10 @@ def post_instagram(s: requests.Session, cfg: Settings, post: Post, prep: Prepare
     cid, uri = instagram.create_container(s, ig_user_id=cfg.ig_user_id, token=cfg.ig_token,
                                           version=cfg.graph_version, caption=social_caption(post, "instagram"),
                                           share_to_feed=bool(opts.get("share_to_feed", True)),
-                                          cover_offset_ms=opts.get("cover_offset_ms"))
-    instagram.upload_file(s, uri=uri, token=cfg.ig_token, video=prep.reel_video)
+                                          cover_offset_ms=opts.get("cover_offset_ms"),
+                                          video_url=opts.get("video_url"))
+    if not opts.get("video_url"):
+        instagram.upload_file(s, uri=uri, token=cfg.ig_token, video=prep.reel_video)
     log("⏳ Instagram वीडियो प्रोसेस कर रहा है…")
     instagram.wait_until_ready(s, container_id=cid, token=cfg.ig_token, version=cfg.graph_version)
     if wait_for and wait_for.total_seconds() > 0:

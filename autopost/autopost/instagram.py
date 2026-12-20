@@ -14,16 +14,23 @@ GRAPH_HOST = "https://graph.facebook.com"
 
 
 def create_container(session: requests.Session, *, ig_user_id: str, token: str, version: str,
-                     caption: str, share_to_feed: bool = True, cover_offset_ms: int | None = None) -> tuple[str, str]:
-    data: dict[str, Any] = {"media_type": "REELS", "upload_type": "resumable",
-                            "caption": caption, "share_to_feed": "true" if share_to_feed else "false"}
+                     caption: str, share_to_feed: bool = True, cover_offset_ms: int | None = None,
+                     video_url: str | None = None) -> tuple[str, str]:
+    """video_url हो तो Instagram खुद उस public URL से वीडियो लेता है (जैसे Drive का download लिंक);
+    तब rupload की ज़रूरत नहीं और लौटने वाला uri खाली होता है।"""
+    data: dict[str, Any] = {"media_type": "REELS", "caption": caption,
+                            "share_to_feed": "true" if share_to_feed else "false"}
+    if video_url:
+        data["video_url"] = video_url
+    else:
+        data["upload_type"] = "resumable"
     if cover_offset_ms is not None:
         data["thumb_offset"] = str(int(cover_offset_ms))
     resp = with_retries(lambda: session.post(f"{GRAPH_HOST}/{version}/{ig_user_id}/media", headers=bearer(token), data=data, timeout=60))
     if resp.status_code != 200:
         raise UploadError(f"Instagram container नहीं बना — {describe(resp)}")
     body = resp.json()
-    return body["id"], body["uri"]
+    return body["id"], body.get("uri", "")
 
 
 def upload_file(session: requests.Session, *, uri: str, token: str, video: Path) -> None:
