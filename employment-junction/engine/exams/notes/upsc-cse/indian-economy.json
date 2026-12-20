@@ -1,0 +1,176 @@
+{
+ "id": "indian-economy",
+ "order": 60,
+ "title": "Indian Economy Notes for UPSC",
+ "intro": "Economy is a high-scoring part of Prelims GS Paper 1 and a full section of Mains GS Paper 3, and UPSC mostly tests whether you understand concepts well enough to apply them to news. These notes explain the core terms of national income, inflation, banking, budgeting, taxation and the external sector in simple language. Figures such as policy rates, growth rates and deficits change every year, so learn the concept here and check the latest numbers from the Economic Survey, the Union Budget and RBI releases.",
+ "sections": [
+  {
+   "h": "National Income Concepts",
+   "points": [
+    "Gross Domestic Product (GDP) is the market value of all final goods and services produced within the domestic territory of a country in a given period, usually a year.",
+    "Gross National Product (GNP) is GDP plus net factor income from abroad, so it measures the income earned by a country's normal residents wherever they work.",
+    "Net National Product (NNP) is GNP minus depreciation, which is the wear and tear of capital goods during the year.",
+    "NNP at factor cost is called national income, and factor cost equals market price minus indirect taxes plus subsidies.",
+    "Nominal GDP is measured at current-year prices, while real GDP is measured at the constant prices of a base year so that the effect of price changes is removed.",
+    "The GDP deflator is the ratio of nominal GDP to real GDP multiplied by 100, and it is a broad measure of the price level in the economy.",
+    "Gross Value Added (GVA) is the value of output minus intermediate consumption, and GDP equals GVA plus product taxes minus product subsidies.",
+    "National income can be measured by three methods: the production (value added) method, the income method and the expenditure method.",
+    "In India, national income estimates are released by the National Statistics Office (NSO) under the Ministry of Statistics and Programme Implementation, and the base year is revised from time to time.",
+    "Per capita income is national income divided by the population, and it is a rough indicator of the average standard of living."
+   ]
+  },
+  {
+   "h": "Inflation",
+   "points": [
+    "Inflation is a sustained rise in the general price level of goods and services, which reduces the purchasing power of money.",
+    "Demand-pull inflation occurs when total demand grows faster than supply, while cost-push inflation occurs when the costs of production, such as wages or fuel, rise.",
+    "Deflation is a fall in the general price level, while disinflation is a fall in the rate of inflation, which means prices are still rising but more slowly.",
+    "Stagflation is a situation of high inflation together with slow growth and high unemployment, and hyperinflation is an extremely rapid and out-of-control rise in prices.",
+    "Headline inflation includes all items in the index, while core inflation excludes volatile items such as food and fuel to show the underlying trend.",
+    "The Wholesale Price Index (WPI) measures prices at the wholesale level, does not cover services, and is released by the Office of the Economic Adviser in the Ministry of Commerce and Industry.",
+    "The Consumer Price Index (CPI) measures retail prices paid by consumers, including services, and the all-India CPI is compiled by the National Statistics Office.",
+    "Under the flexible inflation targeting framework, the RBI uses CPI (Combined) inflation as its main target, and the target and tolerance band are notified by the Central Government for a period of five years.",
+    "Moderate inflation tends to hurt people with fixed incomes and savers, while it tends to benefit borrowers because the real value of their debt falls.",
+    "The Phillips curve describes a short-run inverse relationship between inflation and unemployment."
+   ]
+  },
+  {
+   "h": "Money, Banking and Monetary Policy",
+   "points": [
+    "The Reserve Bank of India was set up on 1 April 1935 under the RBI Act, 1934, and it was nationalised in 1949; its headquarters is in Mumbai.",
+    "The RBI issues currency notes, acts as banker to the government, acts as the banker's bank and lender of last resort, regulates banks and manages foreign exchange under FEMA, 1999.",
+    "One-rupee notes and all coins are issued by the Government of India, while other currency notes are issued by the RBI.",
+    "The Monetary Policy Committee (MPC), created through a 2016 amendment to the RBI Act, has six members, three from the RBI including the Governor and three appointed by the Central Government, and the Governor has a casting vote in case of a tie.",
+    "The repo rate is the rate at which the RBI lends short-term funds to banks against government securities, and raising it makes borrowing costlier and helps control inflation.",
+    "The reverse repo rate is the rate at which the RBI absorbs surplus funds from banks, and the Standing Deposit Facility (SDF) now acts as the floor for absorbing liquidity without collateral.",
+    "The Cash Reserve Ratio (CRR) is the share of a bank's net demand and time liabilities that must be kept as cash with the RBI, on which banks earn no interest.",
+    "The Statutory Liquidity Ratio (SLR) is the share of net demand and time liabilities that banks must keep with themselves in liquid assets such as cash, gold and approved government securities.",
+    "Open Market Operations (OMO) are the buying and selling of government securities by the RBI: buying injects money into the system and selling absorbs money from it.",
+    "The Marginal Standing Facility (MSF) lets banks borrow overnight from the RBI at a rate above the repo rate in an emergency, while the bank rate is the rate at which the RBI buys or rediscounts bills of exchange and other commercial papers."
+   ]
+  },
+  {
+   "h": "Public Finance and the Budget",
+   "points": [
+    "The word budget is not used in the Constitution; Article 112 calls it the Annual Financial Statement, which the government must present to Parliament every financial year.",
+    "Revenue receipts, such as taxes and dividends, neither create liabilities nor reduce assets, while capital receipts, such as borrowings and disinvestment proceeds, do one of these.",
+    "Revenue expenditure, such as salaries, interest and subsidies, does not create assets, while capital expenditure, such as building roads or buying machinery, creates assets or reduces liabilities.",
+    "Fiscal deficit is total expenditure minus revenue receipts and non-debt capital receipts, and it equals the total borrowing needed by the government.",
+    "Revenue deficit is revenue expenditure minus revenue receipts, and it shows that the government is borrowing to meet its day-to-day expenses.",
+    "Primary deficit is fiscal deficit minus interest payments, and it shows the borrowing needed for current needs excluding payments on past debt.",
+    "Effective revenue deficit is revenue deficit minus grants given for the creation of capital assets.",
+    "The Fiscal Responsibility and Budget Management (FRBM) Act, 2003 aims to bring discipline into government finances by setting targets to reduce deficits and debt.",
+    "All government revenues and loans go into the Consolidated Fund of India (Article 266), the Contingency Fund of India (Article 267) meets unforeseen expenses, and the Public Account holds money the government handles as a banker, such as provident funds.",
+    "A vote on account allows the government to withdraw money for a limited period until the full budget is passed by Parliament."
+   ]
+  },
+  {
+   "h": "Taxation and GST",
+   "points": [
+    "A direct tax, such as income tax or corporation tax, is paid by the person on whom it is imposed, so its burden cannot be shifted to others.",
+    "An indirect tax, such as GST or customs duty, is collected from sellers but its burden is passed on to consumers through higher prices.",
+    "A progressive tax takes a higher share of income from richer people, a proportional tax takes the same share from all, and a regressive tax takes a higher share from poorer people.",
+    "The Goods and Services Tax (GST) was introduced by the Constitution (101st Amendment) Act, 2016 and came into force on 1 July 2017.",
+    "GST is a destination-based tax, which means the tax revenue goes to the state where the goods or services are consumed.",
+    "On sales within a state, the Centre levies CGST and the state levies SGST, while on inter-state sales the Centre levies IGST and shares it with the states.",
+    "The GST Council under Article 279A is chaired by the Union Finance Minister and includes the finance ministers of the states, and it recommends rates and rules.",
+    "Alcohol for human consumption is outside GST, and petroleum products will come under GST only from a date recommended by the GST Council.",
+    "Cesses and surcharges levied by the Centre are not part of the divisible pool, so they are not shared with the states.",
+    "The Finance Commission, set up under Article 280 every five years, recommends how the divisible pool of central taxes is shared between the Centre and the states."
+   ]
+  },
+  {
+   "h": "External Sector",
+   "points": [
+    "The Balance of Payments (BoP) is a systematic record of all economic transactions between the residents of a country and the rest of the world during a period.",
+    "The current account records trade in goods (merchandise), trade in services, income flows and transfers such as remittances from Indians working abroad.",
+    "The capital account records flows such as foreign direct investment, foreign portfolio investment, external commercial borrowings and external loans.",
+    "A current account deficit means a country is paying more for imports of goods and services and other current payments than it is earning, and it must be financed by capital inflows or by using reserves.",
+    "Foreign direct investment brings long-term ownership and control, while foreign portfolio investment is usually short-term investment in shares and bonds; in India, an investment of 10 percent or more of a listed company's equity is generally treated as FDI.",
+    "Under a fixed exchange rate the government sets the value of the currency, under a floating rate the market decides it, and India follows a managed float in which the RBI intervenes to limit sharp swings.",
+    "Depreciation is a fall in the value of a currency due to market forces, while devaluation is a deliberate reduction of its value by the government under a fixed system.",
+    "A weaker rupee makes Indian exports cheaper for foreigners and imports costlier for Indians.",
+    "The 1991 balance of payments crisis led to the liberalisation, privatisation and globalisation (LPG) reforms, and the rupee was made fully convertible on the current account in 1994.",
+    "The rupee is only partially convertible on the capital account, which means there are still limits on moving capital in and out of the country."
+   ]
+  },
+  {
+   "h": "Poverty, Inequality and Unemployment",
+   "points": [
+    "Absolute poverty means a person cannot meet basic needs as defined by a poverty line, while relative poverty compares a person's income with others in society.",
+    "Major expert groups on measuring poverty in India include the Lakdawala, Tendulkar and Rangarajan committees.",
+    "The Multidimensional Poverty Index looks beyond income at health, education and standard of living, and the global index is prepared by UNDP and the Oxford Poverty and Human Development Initiative.",
+    "Disguised unemployment exists when more people work on a job than needed, so removing some of them does not reduce output, which is common in Indian agriculture.",
+    "Seasonal unemployment occurs during parts of the year when there is no work, as in farming, while structural unemployment arises from a mismatch between workers' skills and available jobs.",
+    "Frictional unemployment is the short gap when people move between jobs, and cyclical unemployment rises during economic slowdowns.",
+    "The Periodic Labour Force Survey (PLFS) conducted by the National Statistics Office is the main source of employment and unemployment data in India.",
+    "The Mahatma Gandhi National Rural Employment Guarantee Act, 2005 guarantees at least 100 days of wage employment in a financial year to every rural household whose adult members volunteer for unskilled manual work.",
+    "The Gini coefficient measures income inequality, with 0 meaning perfect equality and 1 meaning perfect inequality, and it is derived from the Lorenz curve."
+   ]
+  },
+  {
+   "h": "Agricultural Economics: MSP, Procurement and PDS",
+   "points": [
+    "The Minimum Support Price (MSP) is the price at which the government is ready to buy a crop from farmers, so that they are protected from a sharp fall in market prices.",
+    "MSP is announced by the Central Government on the recommendation of the Commission for Agricultural Costs and Prices (CACP).",
+    "For sugarcane, the Centre fixes a Fair and Remunerative Price (FRP) instead of an MSP, which sugar mills must pay to farmers.",
+    "The Food Corporation of India, set up under the Food Corporations Act, 1964, procures foodgrains, maintains buffer stocks and supplies grain for the Public Distribution System.",
+    "The Public Distribution System (PDS) supplies foodgrains and other essentials at subsidised prices through fair price shops, and the Targeted PDS was introduced in 1997 to focus on poor households.",
+    "The National Food Security Act, 2013 covers up to 75 percent of the rural population and up to 50 percent of the urban population for subsidised foodgrains.",
+    "Under the NFSA, priority households get 5 kg of foodgrains per person per month, while Antyodaya Anna Yojana households get 35 kg per household per month.",
+    "Under WTO rules, farm subsidies are grouped into boxes: amber box subsidies distort trade and are limited, while green box subsidies cause little or no distortion and are allowed.",
+    "The electronic National Agriculture Market (e-NAM) is an online trading platform that links agricultural markets so that farmers can find buyers beyond their local mandi."
+   ]
+  },
+  {
+   "h": "From Planning Commission to NITI Aayog",
+   "points": [
+    "The Planning Commission was set up in March 1950 by a resolution of the Union Cabinet, so it was neither a constitutional nor a statutory body, and the Prime Minister was its chairman.",
+    "The National Development Council was set up in 1952 to involve the states in approving the Five-Year Plans.",
+    "The First Five-Year Plan (1951–56) focused on agriculture and irrigation and was based on the Harrod–Domar model.",
+    "The Second Five-Year Plan (1956–61) was based on the Mahalanobis model and focused on rapid industrialisation, especially heavy industries.",
+    "Annual plans were followed from 1966 to 1969, a period often called the plan holiday, after war and drought disrupted planning.",
+    "The Twelfth Five-Year Plan (2012–17) was the last Five-Year Plan in India.",
+    "NITI Aayog (National Institution for Transforming India) replaced the Planning Commission on 1 January 2015, and the Prime Minister is its chairperson.",
+    "NITI Aayog works as a policy think tank and promotes cooperative federalism, and its Governing Council includes the Chief Ministers of all states and union territories with legislatures and the Lieutenant Governors of other union territories.",
+    "Unlike the Planning Commission, NITI Aayog does not have the power to allocate funds to ministries or states."
+   ]
+  },
+  {
+   "h": "International Economic Organisations",
+   "points": [
+    "The International Monetary Fund (IMF) and the World Bank were created at the Bretton Woods Conference in 1944, and both are headquartered in Washington, D.C.",
+    "The IMF works for global monetary stability, gives short-term help to countries facing balance of payments problems and publishes the World Economic Outlook.",
+    "Special Drawing Rights (SDR) are an international reserve asset created by the IMF, valued on a basket of major currencies: the US dollar, euro, Chinese renminbi, Japanese yen and British pound.",
+    "The World Bank Group includes the IBRD, the International Development Association (IDA), the International Finance Corporation (IFC), MIGA and ICSID, and it focuses on long-term development finance.",
+    "The World Trade Organization (WTO) came into existence on 1 January 1995 under the Marrakesh Agreement and replaced the General Agreement on Tariffs and Trade (GATT) of 1947.",
+    "The WTO is headquartered in Geneva, its highest decision-making body is the Ministerial Conference, and decisions are generally taken by consensus.",
+    "The WTO covers trade in goods, trade in services (GATS) and intellectual property (TRIPS), and it has a system for settling trade disputes between members.",
+    "The Asian Development Bank was set up in 1966 and is headquartered in Manila, while the New Development Bank set up by the BRICS countries is headquartered in Shanghai.",
+    "The Human Development Index, which combines life expectancy, education and per capita income, is published by the United Nations Development Programme (UNDP)."
+   ]
+  }
+ ],
+ "quick_revision": [
+  "GNP = GDP + net factor income from abroad.",
+  "NNP = GNP – depreciation; NNP at factor cost = national income.",
+  "Real GDP uses base-year prices; nominal GDP uses current prices.",
+  "GDP deflator = (nominal GDP / real GDP) × 100.",
+  "Disinflation is a fall in the rate of inflation, not in prices.",
+  "WPI does not cover services; CPI does.",
+  "RBI was set up on 1 April 1935 and nationalised in 1949.",
+  "The MPC has six members and the RBI Governor has the casting vote.",
+  "Repo: RBI lends to banks; CRR is kept with RBI; SLR is kept by banks themselves.",
+  "Fiscal deficit = total expenditure – (revenue receipts + non-debt capital receipts).",
+  "Primary deficit = fiscal deficit – interest payments.",
+  "Article 112 calls the budget the Annual Financial Statement.",
+  "GST came into force on 1 July 2017 through the 101st Amendment.",
+  "The GST Council is under Article 279A and chaired by the Union Finance Minister.",
+  "Current account convertibility of the rupee came in 1994.",
+  "MGNREGA guarantees 100 days of wage employment per rural household per year.",
+  "MSP is announced on the recommendation of the CACP.",
+  "NITI Aayog replaced the Planning Commission on 1 January 2015.",
+  "WTO began on 1 January 1995 and is headquartered in Geneva.",
+  "IMF and World Bank came from the Bretton Woods Conference of 1944."
+ ]
+}

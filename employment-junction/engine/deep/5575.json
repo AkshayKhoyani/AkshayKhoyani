@@ -1,0 +1,68 @@
+{
+ "id": 5575,
+ "source_url": "https://www.upsc.gov.in/uploads/2026/09/Notif-NDANA-I-27-Engl-02122027.pdf",
+ "org_full": "Union Public Service Commission",
+ "org_about": "The Union Public Service Commission (UPSC) conducts the National Defence Academy and Naval Academy Examination for the Ministry of Defence. Candidates who clear the written test are assessed by the Services Selection Boards for admission to the NDA, Khadakwasla (Pune) and the Indian Naval Academy, Ezhimala.",
+ "state": "All India",
+ "posting_area": "Training at National Defence Academy, Khadakwasla, Pune (3 years) or Indian Naval Academy, Ezhimala (10+2 Cadet Entry, 4-year B.Tech); later commission in Army, Navy or Air Force",
+ "advt_no": "Examination Notice No. 3/2027 NDA-I (F.No.7/2/2026-E.1(B))",
+ "advt_date": "2026-12-02",
+ "posts_total": 394,
+ "post_breakdown": [
+  {"post": "NDA - Army (Male 198, Female 10)", "count": 208},
+  {"post": "NDA - Navy, all Executive branch (Male 37, Female 5)", "count": 42},
+  {"post": "NDA - Air Force Flying (Male 90, Female 2)", "count": 92},
+  {"post": "NDA - Air Force Ground Duties (Tech) (Male 16, Female 2)", "count": 18},
+  {"post": "NDA - Air Force Ground Duties (Non-Tech) (Male 8, Female 2)", "count": 10},
+  {"post": "Naval Academy 10+2 Cadet Entry Scheme, Executive Branch (Male 21, Female 3)", "count": 24}
+ ],
+ "category_breakdown": [{"category": "Male", "count": 370}, {"category": "Female", "count": 24}],
+ "pay": {"text": "Fixed stipend Rs 56,100 p.m. (starting pay in Level 10) to cadets during training in service academies i.e. training period at IMA; Lt. - Level 10 (56,100-1,77,500)", "level": "Level 10 on commission", "basic_min": 56100, "basic_max": 177500, "scale_type": "central_7cpc"},
+ "age": {"cutoff_date": null, "min": null, "max": [], "notes": "Only unmarried male/female candidates born not earlier than 1 July 2008 and not later than 1 July 2011. No relaxation stated. Must not marry until full training is complete. DOB accepted only as in Matriculation/Secondary certificate.",
+  "dob_windows": [{"course": "All wings (NDA 159th Course and 121st INAC)", "born_not_earlier_than": "2008-07-01", "born_not_later_than": "2011-07-01"}]},
+ "domicile_rule": "All India; unmarried Indian citizen, subject of Nepal, or specified persons of Indian origin (eligibility certificate needed except Gorkha subjects of Nepal).",
+ "education": "Army Wing of NDA: 12th Class pass (10+2 pattern) or equivalent. Air Force and Naval Wings of NDA and 10+2 Cadet Entry Scheme at INA: 12th Class pass with Physics, Chemistry and Mathematics. Candidates appearing in 12th may apply; those who cannot produce certificates at SSB must send self-attested copies by 24 December 2027.",
+ "physical_standards": null,
+ "selection_stages": [
+  {"stage": "Written examination", "details": "Mathematics 300 + General Ability Test 600 = 900 marks, objective type; Commission fixes qualifying marks"},
+  {"stage": "SSB Test/Interview", "details": "900 marks; intelligence and personality test; Air Force candidates also take CPSS/PABT"},
+  {"stage": "Medical examination and final merit", "details": "Separate merit lists for men and women (gender-pure selection)"}
+ ],
+ "exam_pattern": [
+  {"part": "Paper I - Mathematics (Code 01), 2.5 hours", "questions": null, "marks": 300},
+  {"part": "Paper II - General Ability Test (Code 02), 2.5 hours: Part A English 200 + Part B General Knowledge 400", "questions": null, "marks": 600},
+  {"part": "SSB Test/Interview", "questions": null, "marks": 900}
+ ],
+ "exam_duration": "2.5 hours per paper",
+ "negative_marking": "One third (0.33) of marks assigned to a question deducted for each wrong answer",
+ "qualifying_marks": "Fixed by the Commission at its discretion; no figures given",
+ "fee": [{"category": "General/OBC/EWS (male)", "amount": "Rs 100"}, {"category": "Female candidates", "amount": "Nil"}, {"category": "SC/ST", "amount": "Nil"}, {"category": "Wards of serving/ex JCOs/NCOs/ORs studying in Military School/Sainik School (with Principal's certificate)", "amount": "Nil"}],
+ "key_dates": [{"event": "Notification", "date": "2026-12-02"}, {"event": "Last date for online application", "date": "2026-12-22 (06:00 PM)"}, {"event": "Examination", "date": "2027-04-11"}, {"event": "e-Admit card", "date": "Last working day of the week preceding the exam"}, {"event": "Course commencement (159th NDA / 121st INAC)", "date": "2028-01-01"}, {"event": "Deadline to send 10+2 certificate copies (if not produced at SSB)", "date": "2027-12-24"}],
+ "documents": ["Photo ID card details (Aadhaar recommended)", "Photograph upload and live photo capture", "Signature upload", "Matriculation certificate (DOB) and 10+2 certificate in original at SSB", "Fee exemption certificate from Principal (Military/Sainik School wards)"],
+ "photo_signature": "Upload photograph plus live photograph capture in CAF; signature upload as per portal instructions",
+ "gotchas": [
+  "Air Force and Navy wings and the Naval Academy need Physics, Chemistry and Mathematics in Class 12 - not just Physics and Maths.",
+  "Fee exemption for wards of JCOs/NCOs/ORs applies only if they study in a Military School or Sainik School, with the Principal's certificate.",
+  "Fee can be paid only by net banking, card or UPI; no cash mode.",
+  "No correction is allowed after submission; preferences cannot be added or changed later.",
+  "Candidates must not marry until training is complete; marrying during training means discharge and refund of expenditure.",
+  "OBC/EWS candidates get no fee exemption."
+ ],
+ "page_errors": [
+  "Page says Physics & Maths are required for Navy, Air Force and Naval Academy; notice requires 12th with Physics, Chemistry and Mathematics (notice p.8).",
+  "Page says fee can be paid in cash at any SBI branch (pay-in-slip); notice allows only net banking, Visa/Master/RuPay card or UPI (notice p.9).",
+  "Page lists a 'Correction Window after the last date'; notice says no correction in any field is allowed after submission and closure of the window (notice p.5-6, p.8).",
+  "Page says admit card about 2-3 weeks before the exam; notice says e-Admit Card on the last working day of the preceding week (notice p.3).",
+  "Page says wards of JCOs/NCOs/ORs are exempt from fee generally; notice limits this to those studying in Military Schools/Sainik Schools (notice p.10)."
+ ],
+ "evidence": [
+  {"fact": "Notice 3/2027 NDA-I, 02.12.2026, last date 22.12.2026, exam 11.04.2027", "where": "notice p.1"},
+  {"fact": "Vacancy table 370 male + 24 female = 394", "where": "notice p.5"},
+  {"fact": "DOB 01.07.2008-01.07.2011", "where": "notice p.7"},
+  {"fact": "PCM for AF/Navy/NA", "where": "notice p.8"},
+  {"fact": "Fee Rs 100 and exemptions", "where": "notice p.9-10"},
+  {"fact": "Scheme 300+600, SSB 900, 2.5 hours", "where": "notice p.19"},
+  {"fact": "Stipend Rs 56,100", "where": "notice p.37"}
+ ],
+ "not_found": ["Number of questions per paper (not stated in scheme table)", "SSB duration", "Qualifying marks figures"]
+}

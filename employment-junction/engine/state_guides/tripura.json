@@ -1,0 +1,92 @@
+{
+ "state": "Tripura",
+ "overview": [
+  "Tripura uses several separate boards. The Tripura Public Service Commission (TPSC) recruits for the Tripura Civil Service, Tripura Police Service and other gazetted posts, and also handles some Group C technical and non-gazetted posts. Teachers are recruited by the Teachers' Recruitment Board, Tripura (TRBT), which also conducts the Tripura TET.",
+  "For common Group C and Group D posts like LDC and multi-tasking staff, the state formed the Joint Recruitment Board, Tripura (JRBT), which works with the Directorate of Employment Services and Manpower Planning. Tripura Police hires constables and battalion staff, and the High Court of Tripura recruits its own staff.",
+  "A Permanent Resident of Tripura (PRTC) certificate is a common requirement, for example in TRBT's TET notices. Bengali and Kokborok are both official languages, which is useful to know for state GK. Because the three boards run on separate calendars, a candidate aiming at both teaching and clerical jobs has to track TRBT, JRBT and TPSC notices separately rather than expecting one combined exam."
+ ],
+ "bodies": [
+  {
+   "name": "Tripura Public Service Commission",
+   "short": "TPSC",
+   "site": "https://tpsc.tripura.gov.in",
+   "recruits": "TCS/TPS and gazetted posts, some Group C technical posts"
+  },
+  {
+   "name": "Teachers' Recruitment Board, Tripura",
+   "short": "TRBT",
+   "site": "https://trb.tripura.gov.in",
+   "recruits": "School teachers and Tripura TET"
+  },
+  {
+   "name": "Directorate of Employment Services & Manpower Planning (JRBT)",
+   "short": "JRBT",
+   "site": "https://employment.tripura.gov.in",
+   "recruits": "Group C and Group D posts through the Joint Recruitment Board"
+  },
+  {
+   "name": "Tripura Police",
+   "short": "Tripura Police",
+   "site": "https://police.tripura.gov.in",
+   "recruits": "Constables, battalion and other police posts"
+  },
+  {
+   "name": "High Court of Tripura",
+   "short": "HC Tripura",
+   "site": "https://thc.nic.in",
+   "recruits": "High Court and district court staff"
+  }
+ ],
+ "local_rules": [
+  "Many state recruitments, including TRBT's TET, accept only candidates holding a Permanent Resident of Tripura Certificate (PRTC).",
+  "Teacher posts require passing the Tripura TET (T-TET) conducted by TRBT, or an equivalent accepted test as stated in the notice.",
+  "Reservation for ST, SC and OBC follows Tripura state rules; ST candidates use certificates issued in Tripura.",
+  "JRBT Group C and D exams are usually conducted through a common test and notified via the employment department."
+ ],
+ "prep_tips": [
+  "Study Tripura history: the Manikya dynasty, merger with India in 1949, statehood in 1972, and the TTAADC (tribal autonomous district council).",
+  "Know culture and geography: Kokborok language, Ujjayanta Palace, Neermahal, Unakoti rock carvings, Kharchi Puja and Garia Puja, and the Gumti river.",
+  "For TRBT teacher exams, prepare child development and pedagogy along with your subject, in the T-TET format.",
+  "For JRBT, practise general English, Bengali/Kokborok basics if asked, arithmetic and Tripura GK."
+ ],
+ "faq": [
+  [
+   "Who recruits teachers in Tripura?",
+   "The Teachers' Recruitment Board, Tripura (TRBT) recruits school teachers and conducts the Tripura TET."
+  ],
+  [
+   "What is JRBT?",
+   "The Joint Recruitment Board, Tripura holds common exams for Group C and Group D posts in state departments. Notices come through the employment services directorate."
+  ],
+  [
+   "Is PRTC required for Tripura jobs?",
+   "Many recruitments ask for a Permanent Resident of Tripura Certificate. Check the eligibility section of the notice."
+  ]
+ ],
+ "verified_sites": [
+  {
+   "url": "https://tpsc.tripura.gov.in",
+   "http_status": null,
+   "note": "curl reset; domain hosts TPSC advertisements (seen in search)"
+  },
+  {
+   "url": "https://trb.tripura.gov.in",
+   "http_status": null,
+   "note": "curl reset; named as TRBT site in state notices"
+  },
+  {
+   "url": "https://employment.tripura.gov.in",
+   "http_status": null,
+   "note": "curl reset; hosts JRBT prospectus PDFs"
+  },
+  {
+   "url": "https://police.tripura.gov.in",
+   "http_status": null,
+   "note": "curl reset; hosts constable recruitment pages (seen in search)"
+  },
+  {
+   "url": "https://thc.nic.in",
+   "http_status": 200
+  }
+ ]
+}

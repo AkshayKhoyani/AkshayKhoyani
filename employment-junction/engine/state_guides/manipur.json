@@ -1,0 +1,80 @@
+{
+ "state": "Manipur",
+ "overview": [
+  "Manipur's gazetted and senior posts, including the Manipur Civil Services Combined Competitive Examination (for MCS, MPS and allied services), are filled by the Manipur Public Service Commission (MPSC) in Imphal. The same commission also handles many non-gazetted Group B and Group C selections that departments send to it, such as assistants and technical staff.",
+  "The High Court of Manipur, set up in 2013, recruits its own staff and staff for the district judiciary. Manipur Police recruitment for constables, riflemen in the Manipur Rifles and IRB, and sub-inspectors is notified by the police department. Health posts come through the Directorate of Health Services and the National Health Mission, often on contract.",
+  "Manipur is a state where hill and valley areas have different administrative setups, and recruitment notices often show separate reservation for Scheduled Tribes and for the valley's OBC and SC communities. Manipuri (Meiteilon), the official language, appears in some recruitment rules, and the state script Meetei Mayek is now taught in schools."
+ ],
+ "bodies": [
+  {
+   "name": "Manipur Public Service Commission",
+   "short": "MPSC",
+   "site": "https://mpscmanipur.gov.in",
+   "recruits": "MCS/MPS combined exam, gazetted Group A/B posts and many Group C posts referred by departments"
+  },
+  {
+   "name": "High Court of Manipur",
+   "short": "HC Manipur",
+   "site": "https://hcmimphal.nic.in",
+   "recruits": "High Court staff and district court staff"
+  },
+  {
+   "name": "Manipur Police",
+   "short": "Manipur Police",
+   "site": "https://manipurpolice.gov.in",
+   "recruits": "Constables, Manipur Rifles/IRB riflemen, sub-inspectors"
+  },
+  {
+   "name": "National Health Mission, Manipur",
+   "short": "NHM Manipur",
+   "site": "https://nrhmmanipur.org",
+   "recruits": "Contract health staff under NHM; Directorate of Health Services notices also appear on manipurhealthdirectorate.mn.gov.in"
+  }
+ ],
+ "local_rules": [
+  "Reservation for ST, SC and OBC follows state rules; ST candidates must hold an ST certificate issued in Manipur to claim the reserved share.",
+  "A Permanent Resident Certificate of Manipur is commonly asked for in state recruitments, especially for reserved categories.",
+  "Some posts require knowledge of Manipuri; check the 'desirable/essential' qualification line in each recruitment rule.",
+  "The state enforces the Inner Line Permit system since 2019, so outsiders need an ILP to travel to exam centres inside Manipur."
+ ],
+ "prep_tips": [
+  "Cover Manipur history: the kingdom of Kangleipak, the Anglo-Manipur War of 1891, the merger with India in 1949 and statehood in 1972.",
+  "Know culture and geography: Loktak Lake and the phumdis, Keibul Lamjao National Park and the sangai deer, Manipuri dance, Lai Haraoba, Yaoshang and Kut festivals.",
+  "For MPSC's combined exam, prepare the state economy (handloom, agriculture in the valley, Look/Act East policy and the Moreh border trade route).",
+  "Read the MPSC syllabus PDF on its website; English qualifying papers are common, and state GK questions often come from Manipur's districts and hill councils."
+ ],
+ "faq": [
+  [
+   "Who conducts the Manipur Civil Services exam?",
+   "The Manipur Public Service Commission conducts the combined competitive examination for Manipur Civil Service, Manipur Police Service and allied posts."
+  ],
+  [
+   "Is a Permanent Resident Certificate needed?",
+   "Many Manipur recruitments ask for a PRC of Manipur, particularly when you claim reserved seats. The requirement is printed in each advertisement."
+  ],
+  [
+   "Where are High Court of Manipur jobs posted?",
+   "On the High Court of Manipur website (hcmimphal.nic.in), which lists staff recruitment for the High Court and district courts."
+  ]
+ ],
+ "verified_sites": [
+  {
+   "url": "https://mpscmanipur.gov.in",
+   "http_status": 200
+  },
+  {
+   "url": "https://hcmimphal.nic.in",
+   "http_status": 200
+  },
+  {
+   "url": "https://manipurpolice.gov.in",
+   "http_status": null,
+   "note": "curl reset; manipurpolice.gov.in hosts police recruitment-rule notices (confirmed via search)"
+  },
+  {
+   "url": "https://nrhmmanipur.org",
+   "http_status": null,
+   "note": "curl not tried; named as official NHM Manipur website in its own Tele MANAS notification (search)"
+  }
+ ]
+}

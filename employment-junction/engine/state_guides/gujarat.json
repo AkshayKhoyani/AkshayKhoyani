@@ -1,0 +1,92 @@
+{
+ "state": "Gujarat",
+ "overview": [
+  "Gujarat's recruitment is unusually centralised online. Almost every state job, whether from GPSC, the subordinate board, the panchayat board or the police, is applied for on one portal called OJAS (Online Job Application System). Once you know OJAS, you know where to look for most Gujarat notices.",
+  "Officer jobs are classed as Class 1 and Class 2 and are filled by the Gujarat Public Service Commission (GPSC) in Gandhinagar; the combined civil services exam covers posts such as deputy collector, DySP and mamlatdar. Class 3 posts in state departments, like junior clerk, senior clerk and office assistant, go to the Gujarat Subordinate Service Selection Board (GSSSB). Class 3 posts in district and taluka panchayats, such as talati-cum-mantri, gram sevak and multipurpose health worker, are filled by the Gujarat Panchayat Service Selection Board (GPSSB).",
+  "Police jobs, including Lokrakshak (LRD) and PSI, are run by the police recruitment board under the Home Department, with forms usually on OJAS. The Gujarat High Court recruits its own staff and district court staff on its own site."
+ ],
+ "bodies": [
+  {
+   "name": "Gujarat Public Service Commission",
+   "short": "GPSC",
+   "site": "https://gpsc.gujarat.gov.in",
+   "recruits": "Class 1 and Class 2 posts through the civil services exam, medical, engineering and lecturer posts"
+  },
+  {
+   "name": "Gujarat Subordinate Service Selection Board",
+   "short": "GSSSB",
+   "site": "https://gsssb.gujarat.gov.in",
+   "recruits": "Class 3 posts in state departments such as clerks, office assistants, surveyors"
+  },
+  {
+   "name": "Gujarat Panchayat Service Selection Board",
+   "short": "GPSSB",
+   "site": "https://gpssb.gujarat.gov.in",
+   "recruits": "Panchayat Class 3 posts such as talati-cum-mantri, gram sevak, health worker"
+  },
+  {
+   "name": "Online Job Application System",
+   "short": "OJAS",
+   "site": "https://ojas.gujarat.gov.in",
+   "recruits": "Common online application portal for GPSC, GSSSB, GPSSB, police and other Gujarat recruitments"
+  },
+  {
+   "name": "Gujarat High Court",
+   "short": "GHC",
+   "site": "https://gujarathighcourt.nic.in",
+   "recruits": "Civil judges, High Court and district court staff"
+  }
+ ],
+ "local_rules": [
+  "Adequate knowledge of Gujarati, Hindi or both is a standard condition in Gujarat recruitment rules, and many papers include a Gujarati language section.",
+  "Basic computer knowledge is required for most Class 3 posts; candidates usually must hold the CCC certificate or equivalent before appointment or within the time set in the rules.",
+  "Reservation for SC, ST, SEBC and EWS is given only to candidates who are original residents of Gujarat and hold Gujarat-issued certificates.",
+  "Women get horizontal reservation in Gujarat state jobs (33% under state rules)."
+ ],
+ "prep_tips": [
+  "Gujarat GK is essential: the Indus sites at Lothal and Dholavira, the Solanki and Gaekwad rulers, Gandhi's Sabarmati and Dandi, the Rann of Kutch, Gir forest and festivals like Navratri garba.",
+  "Gujarati grammar and literature (well-known poets like Narsinh Mehta) appear in GSSSB and GPSSB papers, so revise them like a separate subject.",
+  "GPSC prelims has a section on Gujarat's geography, culture and economy, and the mains has Gujarati and English language papers.",
+  "For LRD and PSI, prepare for the physical running test alongside the written paper, which includes reasoning, maths, constitution and current affairs."
+ ],
+ "faq": [
+  [
+   "What is OJAS?",
+   "OJAS (ojas.gujarat.gov.in) is the Gujarat government's common online application portal. Most GPSC, GSSSB, GPSSB and police forms are filled there."
+  ],
+  [
+   "Which board recruits talati in Gujarat?",
+   "Talati-cum-mantri posts belong to panchayats, so they are filled by the Gujarat Panchayat Service Selection Board (GPSSB)."
+  ],
+  [
+   "Is a CCC certificate needed for Gujarat clerk jobs?",
+   "For most Class 3 posts the rules require basic computer knowledge proven by CCC or an equivalent certificate. The notice will say whether you need it at the time of applying or later during service."
+  ]
+ ],
+ "verified_sites": [
+  {
+   "url": "https://gpsc.gujarat.gov.in",
+   "http_status": 0,
+   "note": "no response from our server (site blocks datacenter IPs); official domain confirmed by web search / official references"
+  },
+  {
+   "url": "https://gsssb.gujarat.gov.in",
+   "http_status": 0,
+   "note": "no response from our server (site blocks datacenter IPs); official domain confirmed by web search / official references"
+  },
+  {
+   "url": "https://gpssb.gujarat.gov.in",
+   "http_status": 0,
+   "note": "no response from our server (site blocks datacenter IPs); official domain confirmed by web search / official references"
+  },
+  {
+   "url": "https://ojas.gujarat.gov.in",
+   "http_status": 0,
+   "note": "no response from our server (site blocks datacenter IPs); official domain confirmed by web search / official references"
+  },
+  {
+   "url": "https://gujarathighcourt.nic.in",
+   "http_status": 200
+  }
+ ]
+}

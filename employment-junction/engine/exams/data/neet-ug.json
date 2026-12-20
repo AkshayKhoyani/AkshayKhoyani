@@ -1,0 +1,1238 @@
+{
+ "slug": "neet-ug",
+ "name": "National Eligibility cum Entrance Test (Undergraduate) – NEET UG",
+ "short": "NEET UG",
+ "group": "Entrance Exams",
+ "order": 10,
+ "body": "National Testing Agency (NTA), Ministry of Education",
+ "website": "https://neet.nta.nic.in",
+ "tagline": "India's single entrance test for MBBS, BDS and AYUSH courses – free guide to the NEET UG pattern, NMC syllabus, eligibility, counselling and preparation.",
+ "about": [
+  "NEET (UG) is the national entrance test for admission to undergraduate medical courses in India – MBBS, BDS, BAMS, BSMS, BUMS and BHMS. It is conducted by the National Testing Agency (NTA) on behalf of the National Medical Commission (NMC) and the Ministry of Health & Family Welfare, and every medical college in the country – government, private, deemed, AIIMS and JIPMER – admits students on the basis of the NEET rank.",
+  "It is a single-day, single-shift, pen-and-paper (OMR) test of 3 hours with 180 compulsory multiple-choice questions from Physics, Chemistry and Biology (Botany & Zoology) for 720 marks. A correct answer gets +4 and a wrong answer −1. The NEET score is also used for B.Sc. Nursing (including Military Nursing Service), BVSc & AH (15% VCI quota) and some other allied courses.",
+  "Close to 20 lakh students appear every year (about 20 lakh in 2026), which makes NEET one of the largest exams in the world. Biology carries half the marks, and almost every question is based on NCERT class 11 and 12 textbooks – so a deep, line-by-line command of NCERT plus a lot of timed practice is the surest route to a good rank."
+ ],
+ "posts": [
+  "MBBS (Bachelor of Medicine and Bachelor of Surgery)",
+  "BDS (Bachelor of Dental Surgery)",
+  "BAMS (Ayurveda)",
+  "BUMS (Unani)",
+  "BSMS (Siddha)",
+  "BHMS (Homoeopathy)",
+  "B.Sc. Nursing – Military Nursing Service (MNS) and other nursing programmes that use the NEET score",
+  "BVSc & AH – 15% All India quota of the Veterinary Council of India",
+  "Seats at AIIMS, JIPMER, central universities, deemed universities, state government and private colleges"
+ ],
+ "calendar": [
+  [
+   "Information bulletin & online application",
+   "usually February – March (for 2026: 8 February to 8 March 2026)"
+  ],
+  [
+   "Correction window",
+   "usually a few days after the application closes"
+  ],
+  [
+   "Exam city slip & admit card",
+   "usually 1–2 weeks before the exam"
+  ],
+  [
+   "Exam",
+   "usually the first Sunday of May, 2:00 PM to 5:00 PM (2026 exam was scheduled for 3 May 2026; NTA later held a re-examination on 21 June 2026)"
+  ],
+  [
+   "Provisional answer key & OMR display",
+   "usually 2–4 weeks after the exam"
+  ],
+  [
+   "Result (All India Rank)",
+   "usually June (the 2026 result was declared on 16 July 2026 after the re-examination)"
+  ],
+  [
+   "Counselling (MCC, AACCC and state authorities)",
+   "usually July onwards, in several rounds"
+  ]
+ ],
+ "eligibility": {
+  "Minimum age": "You must complete 17 years on or before 31 December of the year of the exam (for NEET 2026: born on or before 31.12.2009).",
+  "Upper age limit": "No upper age limit (as per the NMC letter quoted in the NEET 2026 bulletin).",
+  "Qualification": "Class 12 (or equivalent) with Physics, Chemistry, Biology/Biotechnology and English, including practical tests. Students appearing in Class 12 can apply, but must pass before the first round of counselling. As per the NMC public notice of 22.11.2023, these subjects may also be studied as additional subjects after Class 12 from a recognised board.",
+  "Minimum marks in Class 12": "The NEET 2025 bulletin required a pass in Physics, Chemistry, Biology/Biotechnology and English individually and at least 50% aggregate in PCB for General / EWS, and 40% for SC, ST, OBC-NCL (with relaxation for PwBD as per NMC rules). The NEET 2026 bulletin does not repeat this table – check the latest bulletin and your counselling authority's rules.",
+  "Qualifying percentile in NEET": "50th percentile for General / EWS, 40th percentile for SC, ST and OBC-NCL, 45th percentile for PwBD (General / EWS) and 40th percentile for PwBD (SC / ST / OBC-NCL). The government may lower it if enough candidates do not qualify.",
+  "Number of attempts": "No limit on attempts is laid down in the bulletin; since there is no upper age limit, you can appear as many times as you wish.",
+  "Nationality": "Indian citizens, NRIs, OCI/PIO card holders and foreign nationals can apply, subject to the rules of the State, institution and Government of India. Indians/OCIs who want to study medicine abroad must also qualify NEET."
+ },
+ "stages": [
+  {
+   "name": "NEET (UG) Written Test",
+   "nature": "Pen-and-paper (OMR) test, single day and single shift, 180 compulsory MCQs with four options; +4 for a correct answer, −1 for a wrong answer, 0 for unanswered; available in 13 mediums",
+   "papers": [
+    {
+     "paper": "Physics",
+     "questions": 45,
+     "marks": 180,
+     "duration": "3 hours (whole paper, 2:00–5:00 PM)",
+     "negative": "−1 per wrong answer",
+     "note": "All questions compulsory"
+    },
+    {
+     "paper": "Chemistry",
+     "questions": 45,
+     "marks": 180,
+     "negative": "−1 per wrong answer",
+     "note": "All questions compulsory"
+    },
+    {
+     "paper": "Biology (Botany & Zoology)",
+     "questions": 90,
+     "marks": 360,
+     "negative": "−1 per wrong answer",
+     "note": "Usually split equally between Botany and Zoology"
+    },
+    {
+     "paper": "Total",
+     "questions": 180,
+     "marks": 720,
+     "duration": "180 minutes",
+     "negative": "−1 per wrong answer",
+     "note": "No optional questions in the 2026 pattern (the old 200-question format with choice is no longer used). PwD/PwBD candidates with a writing limitation get 1 extra hour."
+    }
+   ]
+  },
+  {
+   "name": "Counselling and Seat Allotment",
+   "nature": "Not an exam – seats are filled on the basis of the NEET All India Rank. MCC (DGHS) runs counselling for the 15% All India Quota of government colleges and for AIIMS, JIPMER, central institutions, central/deemed universities and ESIC; State/UT authorities run counselling for the 85% state quota and private college seats; AACCC runs All India Quota counselling for AYUSH courses",
+   "papers": []
+  }
+ ],
+ "syllabus": [
+  {
+   "paper": "Physics (NMC-notified NEET UG syllabus)",
+   "units": [
+    {
+     "title": "Unit 1: Physics and Measurement (Class 11)",
+     "topics": [
+      "SI units, fundamental and derived units",
+      "Least count, significant figures and errors in measurement",
+      "Dimensions and dimensional analysis"
+     ]
+    },
+    {
+     "title": "Unit 2: Kinematics (Class 11)",
+     "topics": [
+      "Frame of reference, motion in a straight line, position–time and velocity–time graphs",
+      "Uniformly accelerated motion and its equations",
+      "Scalars and vectors, vector addition, resolution, scalar and vector products",
+      "Relative velocity, motion in a plane, projectile motion, uniform circular motion"
+     ]
+    },
+    {
+     "title": "Unit 3: Laws of Motion (Class 11)",
+     "topics": [
+      "Newton's three laws, momentum and impulse",
+      "Conservation of linear momentum, equilibrium of concurrent forces",
+      "Static, kinetic and rolling friction",
+      "Centripetal force – level and banked roads"
+     ]
+    },
+    {
+     "title": "Unit 4: Work, Energy and Power (Class 11)",
+     "topics": [
+      "Work by constant and variable force, work–energy theorem, power",
+      "Potential energy of a spring, conservative and non-conservative forces",
+      "Motion in a vertical circle; elastic and inelastic collisions in one and two dimensions"
+     ]
+    },
+    {
+     "title": "Unit 5: Rotational Motion (Class 11)",
+     "topics": [
+      "Centre of mass of two-particle systems and rigid bodies",
+      "Torque, angular momentum and its conservation",
+      "Moment of inertia, radius of gyration, parallel and perpendicular axes theorems",
+      "Equilibrium of rigid bodies and equations of rotational motion"
+     ]
+    },
+    {
+     "title": "Unit 6: Gravitation (Class 11)",
+     "topics": [
+      "Universal law of gravitation, variation of g with height and depth",
+      "Kepler's laws, gravitational potential and potential energy",
+      "Escape velocity, orbital velocity, time period and energy of satellites"
+     ]
+    },
+    {
+     "title": "Unit 7: Properties of Solids and Liquids (Class 11)",
+     "topics": [
+      "Stress–strain, Hooke's law, Young's, bulk and rigidity moduli",
+      "Pascal's law, viscosity, Stokes' law, terminal velocity, Bernoulli's principle",
+      "Surface tension, angle of contact, capillary rise",
+      "Thermal expansion, specific heat, calorimetry, latent heat; conduction, convection and radiation"
+     ]
+    },
+    {
+     "title": "Unit 8: Thermodynamics (Class 11)",
+     "topics": [
+      "Zeroth law and temperature",
+      "Heat, work and internal energy; first law; isothermal and adiabatic processes",
+      "Second law; reversible and irreversible processes"
+     ]
+    },
+    {
+     "title": "Unit 9: Kinetic Theory of Gases (Class 11)",
+     "topics": [
+      "Equation of state of a perfect gas, kinetic interpretation of pressure and temperature",
+      "RMS speed, degrees of freedom, law of equipartition and specific heats",
+      "Mean free path and Avogadro's number"
+     ]
+    },
+    {
+     "title": "Unit 10: Oscillations and Waves (Class 11)",
+     "topics": [
+      "Periodic motion and SHM, energy in SHM, spring and simple pendulum",
+      "Longitudinal and transverse waves, speed of a travelling wave",
+      "Superposition, reflection, standing waves in strings and organ pipes, beats"
+     ]
+    },
+    {
+     "title": "Unit 11: Electrostatics (Class 12)",
+     "topics": [
+      "Coulomb's law, superposition, electric field and field lines, dipole",
+      "Electric flux and Gauss's law with applications",
+      "Electric potential, equipotential surfaces, potential energy of charges and dipoles",
+      "Conductors, dielectrics, capacitors in series and parallel, energy stored"
+     ]
+    },
+    {
+     "title": "Unit 12: Current Electricity (Class 12)",
+     "topics": [
+      "Drift velocity, mobility, Ohm's law, resistivity and its temperature dependence",
+      "Series and parallel resistors, EMF and internal resistance, cells in series/parallel",
+      "Kirchhoff's laws, Wheatstone bridge and metre bridge"
+     ]
+    },
+    {
+     "title": "Unit 13: Magnetic Effects of Current and Magnetism (Class 12)",
+     "topics": [
+      "Biot–Savart law and Ampere's law – loop, straight wire, solenoid",
+      "Force on moving charges and current-carrying conductors; definition of ampere",
+      "Torque on a current loop, moving coil galvanometer, conversion to ammeter and voltmeter",
+      "Bar magnet, magnetic dipole, para-, dia- and ferromagnetism"
+     ]
+    },
+    {
+     "title": "Unit 14: Electromagnetic Induction and Alternating Currents (Class 12)",
+     "topics": [
+      "Faraday's and Lenz's laws, eddy currents, self and mutual inductance",
+      "Peak and RMS values, reactance, impedance, LCR circuit and resonance",
+      "Power in AC circuits, wattless current, AC generator and transformer"
+     ]
+    },
+    {
+     "title": "Unit 15: Electromagnetic Waves (Class 12)",
+     "topics": [
+      "Displacement current, characteristics of EM waves",
+      "Electromagnetic spectrum and applications"
+     ]
+    },
+    {
+     "title": "Unit 16: Optics (Class 12)",
+     "topics": [
+      "Reflection, spherical mirrors, refraction, lens formula, lens maker's formula, TIR",
+      "Power of lens, combination of lenses, prism, microscope and telescope",
+      "Wave optics: Huygens' principle, interference and YDSE, single-slit diffraction, polarisation and Brewster's law"
+     ]
+    },
+    {
+     "title": "Unit 17: Dual Nature of Matter and Radiation (Class 12)",
+     "topics": [
+      "Photoelectric effect and Einstein's equation",
+      "Matter waves and de Broglie relation"
+     ]
+    },
+    {
+     "title": "Unit 18: Atoms and Nuclei (Class 12)",
+     "topics": [
+      "Alpha-scattering, Rutherford and Bohr models, hydrogen spectrum",
+      "Nuclear size and composition, mass defect, binding energy per nucleon",
+      "Nuclear fission and fusion"
+     ]
+    },
+    {
+     "title": "Unit 19: Electronic Devices (Class 12)",
+     "topics": [
+      "Semiconductors, p-n junction diode, rectifier",
+      "LED, photodiode, solar cell, Zener diode as a voltage regulator",
+      "Logic gates – OR, AND, NOT, NAND, NOR"
+     ]
+    },
+    {
+     "title": "Unit 20: Experimental Skills (Class 11 & 12)",
+     "topics": [
+      "Vernier callipers, screw gauge, simple pendulum, metre scale",
+      "Young's modulus, surface tension, viscosity, resonance tube, specific heat",
+      "Metre bridge, Ohm's law, galvanometer figure of merit, focal length of mirrors and lenses",
+      "Prism deviation, refractive index with travelling microscope, diode and Zener characteristics"
+     ]
+    }
+   ]
+  },
+  {
+   "paper": "Chemistry (NMC-notified NEET UG syllabus)",
+   "units": [
+    {
+     "title": "Unit 1: Some Basic Concepts in Chemistry (Class 11)",
+     "topics": [
+      "Laws of chemical combination, atomic and molecular masses",
+      "Mole concept, molar mass, percentage composition, empirical and molecular formulae",
+      "Stoichiometry"
+     ]
+    },
+    {
+     "title": "Unit 2: Atomic Structure (Class 11)",
+     "topics": [
+      "Bohr model and hydrogen spectrum",
+      "Dual nature, de Broglie relation, Heisenberg's uncertainty principle",
+      "Quantum numbers, shapes of s, p, d orbitals",
+      "Aufbau, Pauli and Hund's rules; electronic configuration"
+     ]
+    },
+    {
+     "title": "Unit 3: Chemical Bonding and Molecular Structure (Class 11)",
+     "topics": [
+      "Ionic bonding and lattice enthalpy",
+      "Electronegativity, Fajan's rule, dipole moment, VSEPR shapes",
+      "Valence bond theory, hybridisation (s, p, d), resonance",
+      "Molecular orbital theory, bond order; metallic and hydrogen bonding"
+     ]
+    },
+    {
+     "title": "Unit 4: Chemical Thermodynamics (Class 11)",
+     "topics": [
+      "System, surroundings, state functions",
+      "First law, enthalpy, heat capacity, Hess's law, enthalpies of various processes",
+      "Second law, entropy, Gibbs energy and spontaneity, ΔG° and equilibrium constant"
+     ]
+    },
+    {
+     "title": "Unit 5: Solutions (Class 12)",
+     "topics": [
+      "Concentration terms – molarity, molality, mole fraction",
+      "Raoult's law, ideal and non-ideal solutions",
+      "Colligative properties, abnormal molar mass and van't Hoff factor"
+     ]
+    },
+    {
+     "title": "Unit 6: Equilibrium (Class 11)",
+     "topics": [
+      "Physical equilibria and Henry's law",
+      "Law of chemical equilibrium, Kp and Kc, Le Chatelier's principle",
+      "Ionic equilibrium – acids and bases, pH, common ion effect, hydrolysis, solubility product, buffers"
+     ]
+    },
+    {
+     "title": "Unit 7: Redox Reactions and Electrochemistry (Class 11 & 12)",
+     "topics": [
+      "Oxidation number and balancing redox reactions",
+      "Conductance, molar conductivity, Kohlrausch's law",
+      "Galvanic and electrolytic cells, electrode potential, Nernst equation, cell potential and Gibbs energy",
+      "Dry cell, lead accumulator, fuel cells"
+     ]
+    },
+    {
+     "title": "Unit 8: Chemical Kinetics (Class 12)",
+     "topics": [
+      "Rate of reaction and factors affecting it",
+      "Order and molecularity, rate law, zero- and first-order reactions and half-life",
+      "Arrhenius equation, activation energy, collision theory"
+     ]
+    },
+    {
+     "title": "Unit 9: Classification of Elements and Periodicity (Class 11)",
+     "topics": [
+      "Modern periodic law and the periodic table",
+      "Trends in atomic/ionic radii, ionisation enthalpy, electron gain enthalpy, valence and oxidation states"
+     ]
+    },
+    {
+     "title": "Unit 10: p-Block Elements (Class 11 & 12)",
+     "topics": [
+      "Groups 13 to 18 – electronic configuration and trends in properties",
+      "Unique behaviour of the first element of each group"
+     ]
+    },
+    {
+     "title": "Unit 11: d- and f-Block Elements (Class 12)",
+     "topics": [
+      "First-row transition elements – trends, colour, magnetism, catalysis, complexes, alloys",
+      "Preparation, properties and uses of K2Cr2O7 and KMnO4",
+      "Lanthanoids (lanthanoid contraction) and actinoids"
+     ]
+    },
+    {
+     "title": "Unit 12: Coordination Compounds (Class 12)",
+     "topics": [
+      "Werner's theory, ligands, coordination number, denticity, chelation",
+      "IUPAC nomenclature and isomerism",
+      "Valence bond approach, crystal field theory, colour and magnetism",
+      "Importance in qualitative analysis, metallurgy and biology"
+     ]
+    },
+    {
+     "title": "Unit 13: Purification and Characterisation of Organic Compounds (Class 11)",
+     "topics": [
+      "Crystallisation, sublimation, distillation, extraction, chromatography",
+      "Detection and estimation of N, S, P and halogens",
+      "Empirical and molecular formula calculations"
+     ]
+    },
+    {
+     "title": "Unit 14: Some Basic Principles of Organic Chemistry (Class 11)",
+     "topics": [
+      "Hybridisation, functional groups, homologous series, isomerism",
+      "IUPAC nomenclature",
+      "Bond fission, carbocations, carbanions, free radicals, electrophiles and nucleophiles",
+      "Inductive, electromeric, resonance and hyperconjugation effects; types of organic reactions"
+     ]
+    },
+    {
+     "title": "Unit 15: Hydrocarbons (Class 11)",
+     "topics": [
+      "Alkanes – conformations, halogenation mechanism",
+      "Alkenes – geometrical isomerism, electrophilic addition, Markovnikov and peroxide effect, ozonolysis",
+      "Alkynes – acidic character and addition reactions",
+      "Benzene – aromaticity, electrophilic substitution, Friedel–Crafts reactions, directive influence"
+     ]
+    },
+    {
+     "title": "Unit 16: Organic Compounds Containing Halogens (Class 12)",
+     "topics": [
+      "Preparation, properties and substitution mechanisms",
+      "Uses and environmental effects of chloroform, iodoform, freons and DDT"
+     ]
+    },
+    {
+     "title": "Unit 17: Organic Compounds Containing Oxygen (Class 12)",
+     "topics": [
+      "Alcohols, phenols and ethers – identification, dehydration, acidity of phenol, Reimer–Tiemann",
+      "Aldehydes and ketones – nucleophilic addition, Grignard, Clemmensen and Wolff–Kishner, aldol, Cannizzaro, haloform",
+      "Carboxylic acids – acidic strength"
+     ]
+    },
+    {
+     "title": "Unit 18: Organic Compounds Containing Nitrogen (Class 12)",
+     "topics": [
+      "Amines – classification, basic character, identification of 1°, 2°, 3° amines",
+      "Diazonium salts in synthesis"
+     ]
+    },
+    {
+     "title": "Unit 19: Biomolecules (Class 12)",
+     "topics": [
+      "Carbohydrates – glucose, fructose, sucrose, lactose, maltose",
+      "Amino acids, peptide bond, protein structure, denaturation, enzymes",
+      "Vitamins, nucleic acids (DNA, RNA) and hormones"
+     ]
+    },
+    {
+     "title": "Unit 20: Principles Related to Practical Chemistry (Class 11 & 12)",
+     "topics": [
+      "Detection of extra elements and functional groups",
+      "Preparation of Mohr's salt, potash alum, acetanilide, p-nitroacetanilide, aniline yellow, iodoform",
+      "Titrations (oxalic acid / Mohr's salt vs KMnO4) and qualitative salt analysis",
+      "Enthalpy experiments, sols and kinetics of iodide–H2O2 reaction"
+     ]
+    }
+   ]
+  },
+  {
+   "paper": "Biology – Botany & Zoology (NMC-notified NEET UG syllabus)",
+   "units": [
+    {
+     "title": "Unit 1: Diversity in Living World (Class 11)",
+     "topics": [
+      "What is living, biodiversity, taxonomy and systematics, binomial nomenclature",
+      "Five-kingdom classification – Monera, Protista, Fungi; lichens, viruses and viroids",
+      "Plant kingdom – algae, bryophytes, pteridophytes, gymnosperms",
+      "Animal kingdom – non-chordates up to phyla and chordates up to classes"
+     ]
+    },
+    {
+     "title": "Unit 2: Structural Organisation in Animals and Plants (Class 11)",
+     "topics": [
+      "Morphology and anatomy of root, stem, leaf, inflorescence, flower, fruit and seed",
+      "Plant families – Malvaceae, Cruciferae, Leguminosae, Compositae, Gramineae",
+      "Animal tissues; morphology, anatomy and organ systems of the frog (brief)"
+     ]
+    },
+    {
+     "title": "Unit 3: Cell Structure and Function (Class 11)",
+     "topics": [
+      "Cell theory, prokaryotic and eukaryotic cells, cell organelles",
+      "Biomolecules – proteins, carbohydrates, lipids, nucleic acids; enzymes",
+      "Cell cycle, mitosis and meiosis"
+     ]
+    },
+    {
+     "title": "Unit 4: Plant Physiology (Class 11)",
+     "topics": [
+      "Photosynthesis – light reactions, photophosphorylation, chemiosmosis, C3 and C4 pathways, photorespiration",
+      "Respiration – glycolysis, fermentation, TCA cycle, ETS, ATP yield, respiratory quotient",
+      "Plant growth and development, growth regulators – auxin, gibberellin, cytokinin, ethylene, ABA"
+     ]
+    },
+    {
+     "title": "Unit 5: Human Physiology (Class 11)",
+     "topics": [
+      "Breathing and exchange of gases; respiratory disorders",
+      "Body fluids and circulation – blood, heart, cardiac cycle, ECG; circulatory disorders",
+      "Excretion – nephron, urine formation, regulation of kidney function, dialysis",
+      "Locomotion and movement – muscle contraction, skeleton, joints and disorders",
+      "Neural control and coordination; chemical coordination – endocrine glands, hormones and disorders"
+     ]
+    },
+    {
+     "title": "Unit 6: Reproduction (Class 12)",
+     "topics": [
+      "Sexual reproduction in flowering plants – gametophytes, pollination, double fertilisation, apomixis, polyembryony",
+      "Human reproduction – gametogenesis, menstrual cycle, fertilisation, implantation, pregnancy, parturition, lactation",
+      "Reproductive health – contraception, MTP, STDs, infertility and ART (IVF, ZIFT, GIFT)"
+     ]
+    },
+    {
+     "title": "Unit 7: Genetics and Evolution (Class 12)",
+     "topics": [
+      "Mendelian inheritance and deviations, chromosome theory, linkage, sex determination, sex-linked and chromosomal disorders",
+      "Molecular basis of inheritance – DNA structure and replication, transcription, genetic code, translation, lac operon, Human Genome Project, DNA fingerprinting",
+      "Evolution – origin of life, evidences, Darwin, Hardy–Weinberg principle, adaptive radiation, human evolution"
+     ]
+    },
+    {
+     "title": "Unit 8: Biology and Human Welfare (Class 12)",
+     "topics": [
+      "Human diseases (malaria, filariasis, typhoid, dengue and others), immunity and vaccines",
+      "Cancer, HIV/AIDS, drug, alcohol and tobacco abuse",
+      "Microbes in household, industry, sewage treatment, energy, biocontrol and biofertilisers"
+     ]
+    },
+    {
+     "title": "Unit 9: Biotechnology and its Applications (Class 12)",
+     "topics": [
+      "Principles and process of recombinant DNA technology",
+      "Applications in health and agriculture – insulin, vaccines, gene therapy, Bt crops, transgenic animals",
+      "Biosafety, biopiracy and patents"
+     ]
+    },
+    {
+     "title": "Unit 10: Ecology and Environment (Class 12)",
+     "topics": [
+      "Organisms and population interactions, population attributes",
+      "Ecosystem – productivity, decomposition, energy flow, ecological pyramids",
+      "Biodiversity – patterns, importance, loss and conservation, hotspots, Red Data Book, biosphere reserves, sacred groves"
+     ]
+    }
+   ]
+  }
+ ],
+ "strategy": {
+  "intro": "NEET rewards accuracy more than speed: 180 questions in 180 minutes with −1 for every mistake. Most toppers prepare over two years (Class 11 + 12) or one focused drop year. The plan below fits a 12-month cycle – start NCERT early, practise MCQs every single day, and keep the last two months only for revision and full mock tests on OMR sheets.",
+  "phases": [
+   {
+    "title": "Months 1–4: NCERT foundation (Class 11)",
+    "tasks": [
+     "Read Class 11 NCERT Biology line by line, underline facts, diagrams, tables and examples",
+     "Build Physics concepts chapter-wise (kinematics to waves) and solve basic numericals daily",
+     "Finish Class 11 physical and organic chemistry basics (mole concept, GOC, equilibrium)",
+     "Solve 50–100 MCQs every day from the chapters you finish"
+    ]
+   },
+   {
+    "title": "Months 5–8: Class 12 syllabus + MCQ practice",
+    "tasks": [
+     "Cover Class 12 NCERT Biology – genetics, reproduction, biotechnology and ecology are high-yield",
+     "Physics: electrostatics, current, magnetism, optics and modern physics with formula sheets",
+     "Chemistry: coordination compounds, p/d-block from NCERT, named organic reactions",
+     "Attempt one chapter-wise test every week and keep an error notebook"
+    ]
+   },
+   {
+    "title": "Months 9–10: Previous year papers & weak areas",
+    "tasks": [
+     "Solve at least the last 10 years' NEET papers in 3-hour sittings",
+     "Re-read NCERT Biology and inorganic chemistry for the chapters where you lose marks",
+     "Revise all Physics formulae and derivation results every week"
+    ]
+   },
+   {
+    "title": "Months 11–12: Full mocks and revision",
+    "tasks": [
+     "Take 2–3 full-length mocks a week at 2:00–5:00 PM, the real exam time, on OMR sheets",
+     "Analyse every mock – silly mistakes, guesses, time lost",
+     "Do a final NCERT Biology reading (all three revisions done by now)",
+     "Sleep and eat on schedule; no new books in the last month"
+    ]
+   }
+  ],
+  "tips": [
+   "NCERT is the NEET syllabus in practice – most Biology questions and much of Chemistry come straight from NCERT lines, tables and diagrams.",
+   "Biology is 360 of 720 marks; aim for 330+ in Biology before chasing difficult Physics problems.",
+   "With −1 for a wrong answer, attempt a question only when you can eliminate at least two options.",
+   "Practise on OMR sheets – bubbling 180 answers takes time and mistakes in bubbling cost real marks.",
+   "Follow the order Biology → Chemistry → Physics in the exam (or your own tested order) and keep 10 minutes for review.",
+   "Keep one error notebook for all three subjects and read it every Sunday."
+  ]
+ },
+ "books": [
+  {
+   "subject": "Foundation (all subjects)",
+   "items": [
+    [
+     "Physics, Chemistry and Biology textbooks for Classes 11 and 12",
+     "NCERT"
+    ],
+    [
+     "NCERT Exemplar Problems – Physics, Chemistry, Biology",
+     "NCERT"
+    ]
+   ]
+  },
+  {
+   "subject": "Physics",
+   "items": [
+    [
+     "Concepts of Physics (Vol. 1 & 2)",
+     "H.C. Verma (Bharati Bhawan)"
+    ],
+    [
+     "Objective Physics for NEET (Vol. 1 & 2)",
+     "D.C. Pandey (Arihant)"
+    ],
+    [
+     "Objective NCERT at your Fingertips – Physics",
+     "MTG Editorial Board (MTG Learning Media)"
+    ],
+    [
+     "Pradeep's Fundamental Physics (Class 11 & 12)",
+     "K.L. Gomber & K.L. Gogia (Pradeep Publications)"
+    ],
+    [
+     "Fundamentals of Physics",
+     "Halliday, Resnick & Walker (Wiley)"
+    ]
+   ]
+  },
+  {
+   "subject": "Physical Chemistry",
+   "items": [
+    [
+     "Physical Chemistry",
+     "O.P. Tandon (G.R. Bathla Publications)"
+    ],
+    [
+     "Numerical Chemistry",
+     "P. Bahadur (Sri Balaji Publications)"
+    ],
+    [
+     "Problems in Physical Chemistry for NEET",
+     "N. Awasthi (Sri Balaji Publications)"
+    ]
+   ]
+  },
+  {
+   "subject": "Organic Chemistry",
+   "items": [
+    [
+     "Elementary Problems in Organic Chemistry for NEET",
+     "M.S. Chouhan (Sri Balaji Publications)"
+    ],
+    [
+     "Organic Chemistry",
+     "O.P. Tandon (G.R. Bathla Publications)"
+    ],
+    [
+     "Organic Chemistry",
+     "Morrison, Boyd & Bhattacharjee (Pearson)"
+    ]
+   ]
+  },
+  {
+   "subject": "Inorganic Chemistry",
+   "items": [
+    [
+     "Concise Inorganic Chemistry",
+     "J.D. Lee (Wiley)"
+    ],
+    [
+     "Inorganic Chemistry",
+     "O.P. Tandon (G.R. Bathla Publications)"
+    ],
+    [
+     "Problems in Inorganic Chemistry",
+     "V.K. Jaiswal (Sri Balaji Publications)"
+    ]
+   ]
+  },
+  {
+   "subject": "Chemistry (all branches)",
+   "items": [
+    [
+     "Objective NCERT at your Fingertips – Chemistry",
+     "MTG Editorial Board (MTG Learning Media)"
+    ],
+    [
+     "Modern's ABC of Chemistry (Class 11 & 12)",
+     "S.P. Jauhar (Modern Publishers)"
+    ]
+   ]
+  },
+  {
+   "subject": "Biology (Botany & Zoology)",
+   "items": [
+    [
+     "Trueman's Elementary Biology (Vol. 1 & 2)",
+     "K.N. Bhatia & M.P. Tyagi (Trueman Book Company)"
+    ],
+    [
+     "Objective NCERT at your Fingertips – Biology",
+     "MTG Editorial Board (MTG Learning Media)"
+    ],
+    [
+     "Dinesh Objective Biology for NEET",
+     "Dinesh Publications (S. Dinesh & Co.)"
+    ],
+    [
+     "Errorless Biology for NEET",
+     "Universal Book Depot"
+    ],
+    [
+     "Pradeep's A Text Book of Biology (Class 11 & 12)",
+     "P.S. Dhami (Pradeep Publications)"
+    ]
+   ]
+  },
+  {
+   "subject": "Previous Year Papers",
+   "items": [
+    [
+     "NEET Chapterwise Topicwise Solved Papers – Physics, Chemistry, Biology",
+     "Arihant Experts (Arihant)"
+    ],
+    [
+     "NEET Chapter-wise & Topic-wise Solved Papers – Physics, Chemistry, Biology",
+     "Disha Experts (Disha Publication)"
+    ],
+    [
+     "NEET Chapterwise Topicwise Solutions – Physics, Chemistry, Biology",
+     "MTG Editorial Board (MTG Learning Media)"
+    ],
+    [
+     "NEET UG Question Bank – Chapterwise & Topicwise Solved Papers",
+     "Oswaal Editorial Board (Oswaal Books)"
+    ]
+   ]
+  },
+  {
+   "subject": "Practice Sets / Mock Papers",
+   "items": [
+    [
+     "NEET Explorer",
+     "MTG Editorial Board (MTG Learning Media)"
+    ],
+    [
+     "NEET UG Mock Test Papers",
+     "Oswaal Editorial Board (Oswaal Books)"
+    ],
+    [
+     "40 Days Crash Course for NEET – Physics, Chemistry, Biology",
+     "Arihant Experts (Arihant)"
+    ]
+   ]
+  },
+  {
+   "subject": "Complete Guide",
+   "items": [
+    [
+     "Complete NEET Guide – Physics, Chemistry, Biology",
+     "MTG Editorial Board (MTG Learning Media)"
+    ],
+    [
+     "Go To Objective NEET – Physics, Chemistry, Biology",
+     "Disha Experts (Disha Publication)"
+    ]
+   ]
+  }
+ ],
+ "notes": [],
+ "mock_exam_keys": [
+  "neet-ug"
+ ],
+ "mock_topics": [
+  "Physics – Units & Measurement",
+  "Physics – Kinematics",
+  "Physics – Laws of Motion",
+  "Physics – Work, Energy & Power",
+  "Physics – Rotational Motion",
+  "Physics – Gravitation",
+  "Physics – Properties of Matter",
+  "Physics – Thermodynamics & Kinetic Theory",
+  "Physics – Oscillations & Waves",
+  "Physics – Electrostatics",
+  "Physics – Current Electricity",
+  "Physics – Magnetism & EMI",
+  "Physics – AC & EM Waves",
+  "Physics – Optics",
+  "Physics – Modern Physics",
+  "Physics – Semiconductors",
+  "Chemistry – Basic Concepts & Mole Concept",
+  "Chemistry – Atomic Structure",
+  "Chemistry – Periodic Table & Chemical Bonding",
+  "Chemistry – Thermodynamics & Equilibrium",
+  "Chemistry – Redox & Electrochemistry",
+  "Chemistry – Solutions & Chemical Kinetics",
+  "Chemistry – s, p, d & f Block Elements",
+  "Chemistry – Coordination Compounds",
+  "Chemistry – GOC & Hydrocarbons",
+  "Chemistry – Haloalkanes, Alcohols & Ethers",
+  "Chemistry – Aldehydes, Ketones, Acids & Amines",
+  "Chemistry – Biomolecules",
+  "Biology – Diversity of Living World",
+  "Biology – Structural Organisation",
+  "Biology – Cell Biology",
+  "Biology – Plant Physiology",
+  "Biology – Human Physiology",
+  "Biology – Reproduction",
+  "Biology – Genetics & Evolution",
+  "Biology – Biology & Human Welfare",
+  "Biology – Biotechnology",
+  "Biology – Ecology"
+ ],
+ "pyq_keywords": [],
+ "job_search": "NEET",
+ "faqs": [
+  [
+   "How many questions are there in NEET UG?",
+   "180 compulsory MCQs – 45 Physics, 45 Chemistry and 90 Biology (Botany & Zoology) – for 720 marks in 3 hours, as per the NEET (UG) 2026 bulletin. There are no optional questions."
+  ],
+  [
+   "Is there negative marking in NEET?",
+   "Yes. Each correct answer gets +4 and each wrong answer −1. Unanswered questions get 0."
+  ],
+  [
+   "What is the age limit for NEET UG?",
+   "You must be at least 17 years old by 31 December of the exam year. There is no upper age limit."
+  ],
+  [
+   "How many attempts are allowed in NEET?",
+   "The bulletin does not fix any limit on attempts, and there is no upper age limit, so you can appear as many times as you want."
+  ],
+  [
+   "What is the qualifying percentile for NEET?",
+   "50th percentile for General/EWS, 40th percentile for SC/ST/OBC-NCL, and 45th percentile for PwBD (General/EWS). Qualifying only makes you eligible for counselling – the actual seat depends on your rank."
+  ],
+  [
+   "Is NEET conducted online or offline?",
+   "Offline – it is a pen-and-paper test on an OMR sheet, held on a single day in a single shift (2:00–5:00 PM)."
+  ],
+  [
+   "Who conducts NEET counselling?",
+   "MCC (DGHS) for the 15% All India Quota and central institutions such as AIIMS, JIPMER, central and deemed universities; state counselling authorities for the 85% state quota and private seats; AACCC for All India Quota AYUSH seats."
+  ],
+  [
+   "Are the Employment Junction NEET resources free?",
+   "Yes – the syllabus, pattern, strategy and other NEET pages on Employment Junction are completely free, with no login."
+  ]
+ ],
+ "sources": [
+  "https://neet.nta.nic.in/",
+  "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2026/02/202602231394640855.pdf",
+  "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2026/01/20260102588210790.pdf",
+  "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2025/02/2025020754.pdf",
+  "https://cdnbbsr.s3waas.gov.in/s37bc1ec1d9c3426357e69acd5bf320061/uploads/2026/07/20260716477215762.pdf",
+  "https://mcc.nic.in/UGCounselling/"
+ ],
+ "last_checked": "2026-11-29",
+ "linked_notes": [
+  [
+   "jee-main",
+   "physics-formulas"
+  ],
+  [
+   "jee-main",
+   "chemistry-key-facts"
+  ]
+ ],
+ "deep": {
+  "syllabus": {
+   "intro": [
+    "NEET (UG) follows the syllabus notified by the National Medical Commission, which is built on NCERT Class 11 and 12. Biology carries 90 of the 180 questions, usually about 45 from Botany and 45 from Zoology, so it alone decides half of the 720 marks. Physics and Chemistry have 45 questions each. Within Biology, a handful of units such as genetics, human physiology and ecology give a large share of the questions every year.",
+    "The NMC syllabus in use since the 2024 exam is shorter in Biology than older NEET syllabi. The units on this page no longer list chapters such as Transport in Plants, Mineral Nutrition, Digestion and Absorption, Strategies for Enhancement in Food Production and Environmental Issues, while Physics and Chemistry now include experimental skills and practical chemistry units. Use the latest NMC list, not old guide books, to decide what to study."
+   ],
+   "sections": [
+    {
+     "h": "High-priority units",
+     "points": [
+      "Biology: genetics and molecular basis of inheritance, human physiology (all six chapters), reproduction in plants and humans, ecology and biodiversity, cell structure and cell cycle, and biotechnology.",
+      "Chemistry: organic chemistry from GOC to amines, coordination compounds, p-block and d-block from NCERT, chemical bonding, and equilibrium and electrochemistry numericals.",
+      "Physics: electrostatics, current electricity, ray and wave optics, modern physics (dual nature, atoms, nuclei), semiconductors, and laws of motion and rotation.",
+      "These units together usually supply well over half the paper, so they deserve the earliest and most repeated revision."
+     ]
+    },
+    {
+     "h": "Medium and low priority",
+     "points": [
+      "Medium: plant kingdom and animal kingdom classification, morphology and anatomy of flowering plants, photosynthesis and respiration, thermodynamics, kinetics, solutions, gravitation, SHM and waves.",
+      "Medium: Physics experimental skills and Chemistry practical units, which are short, newly added and often asked in direct form.",
+      "Low but scoring: biomolecules in Chemistry, EM waves, units and dimensions, and the frog anatomy section in structural organisation.",
+      "No unit is truly skippable, because Biology questions often come from a single NCERT line, table or diagram label."
+     ]
+    },
+    {
+     "h": "How the syllabus overlaps with boards and JEE",
+     "points": [
+      "NEET Biology and Chemistry overlap closely with CBSE Class 11 and 12, so board study supports NEET directly.",
+      "NEET Physics and Chemistry units match JEE Main's unit list in many places, but NEET questions are less calculation-heavy and more direct.",
+      "Class 11 chapters (plant and animal kingdom, human physiology, mechanics, GOC) carry roughly as many questions as Class 12 ones; do not treat Class 11 as finished.",
+      "Since the NCERT textbooks were rationalised, some lines in older guide books are no longer in the syllabus; always map your study to the NMC unit list."
+     ]
+    },
+    {
+     "h": "Topics students usually skip and should not",
+     "points": [
+      "Plant families (Malvaceae, Cruciferae, Leguminosae, Compositae, Gramineae) and floral formulae, which give direct questions.",
+      "NCERT examples, tables and diagram labels in Biology, the source of many statement-based questions.",
+      "Practical chemistry: salt analysis, titrations and preparation of compounds like Mohr's salt and potash alum.",
+      "Physics experiments such as the screw gauge, Vernier callipers and metre bridge, now explicitly in the syllabus."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "Which subject carries the most marks in NEET UG?",
+     "Biology. It has 90 of the 180 questions and 360 of 720 marks, usually split about equally between Botany and Zoology. Physics and Chemistry have 45 questions and 180 marks each."
+    ],
+    [
+     "Was the NEET syllabus reduced?",
+     "Yes. The NMC syllabus used since 2024 is shorter in Biology; chapters such as Transport in Plants, Mineral Nutrition, Digestion and Absorption and Environmental Issues are not in the current list. Physics and Chemistry added experimental and practical units."
+    ],
+    [
+     "Is NEET UG fully based on NCERT?",
+     "The syllabus is notified by the NMC and is based on NCERT Class 11 and 12. In practice most Biology questions and a large share of Chemistry questions come from NCERT lines, tables and diagrams, while Physics needs extra numerical practice."
+    ],
+    [
+     "Which Class 11 chapters are most important for NEET?",
+     "Human physiology, cell structure and cell cycle, plant and animal kingdom, and plant physiology in Biology; GOC, chemical bonding and equilibrium in Chemistry; and laws of motion, rotation and thermodynamics in Physics."
+    ]
+   ]
+  },
+  "exam-pattern": {
+   "intro": [
+    "NEET (UG) is a single-shift, pen-and-paper exam from 2:00 PM to 5:00 PM with 180 compulsory multiple-choice questions for 720 marks: 45 each in Physics and Chemistry and 90 in Biology. Each correct answer gets +4 and each wrong answer −1. Answers are marked on an OMR sheet, and the bulletin closes entry to the centre at 1:30 PM, so late arrival means no exam.",
+    "Since everyone writes the same paper at the same time, there is no normalisation. The NEET score directly decides the All India Rank. Candidates must also reach the qualifying percentile (50th for General and EWS, 40th for SC, ST and OBC-NCL, 45th for PwBD General and EWS) to be eligible for counselling. Ties are broken by a fixed order of subject marks and accuracy."
+   ],
+   "sections": [
+    {
+     "h": "What each subject tests",
+     "points": [
+      "Biology: recall and understanding of NCERT, often as statement-based, assertion-reason or match-the-column questions.",
+      "Chemistry: inorganic and organic facts from NCERT plus short physical chemistry numericals.",
+      "Physics: formula application and concept questions, usually the most time-consuming section for medical aspirants.",
+      "All 180 questions are compulsory; there are no optional questions in the current pattern."
+     ]
+    },
+    {
+     "h": "Tie-breaking and merit",
+     "points": [
+      "Equal scores are resolved first by higher marks in Biology, then Chemistry, then Physics.",
+      "If still tied, the candidate with the lower ratio of incorrect to correct answers overall ranks higher, then the same ratio in Biology, Chemistry and Physics in turn.",
+      "If all these are exhausted, the 2026 bulletin says the tie will be settled by a random process under an independent expert committee.",
+      "Separate merit lists are used by MCC for the 15 percent All India Quota and central institutions, and by states for their quota seats."
+     ]
+    },
+    {
+     "h": "Time management in 180 minutes",
+     "points": [
+      "A common order is Biology (about 60 minutes), Chemistry (about 45 minutes), then Physics (about 60 minutes), leaving 15 minutes for OMR checking.",
+      "Read every option in statement-based Biology questions; one word such as 'all' or 'only' often changes the answer.",
+      "In Physics, do one round of direct questions first and come back to long numericals.",
+      "Fill the OMR after every 30–45 questions rather than at the end."
+     ]
+    },
+    {
+     "h": "Common mistakes in this format",
+     "points": [
+      "Wrong bubbling: marking the answer of question 41 in row 42 after skipping one. Check the question number each time you skip.",
+      "Guessing blindly. With −1 per wrong answer, four random guesses on average give 0 marks for the risk taken.",
+      "Overwriting or partial darkening on the OMR, which the machine may not read correctly.",
+      "Reaching the centre late; the gates close at 1:30 PM as per the bulletin."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "How are ties broken in NEET UG?",
+     "By higher marks in Biology, then Chemistry, then Physics. Then by a lower ratio of incorrect to correct answers overall, and then subject-wise in Biology, Chemistry and Physics. If still tied, the 2026 bulletin says a random process overseen by an independent expert committee is used."
+    ],
+    [
+     "Is NEET UG normalised?",
+     "No. NEET is a single-shift, pen-and-paper exam with one question paper set for everyone, so raw marks out of 720 are used directly to prepare the All India Rank and the qualifying percentile."
+    ],
+    [
+     "What is the qualifying percentile for NEET?",
+     "50th percentile for General and EWS, 40th for SC, ST and OBC-NCL, 45th for PwBD General and EWS, and 40th for PwBD SC, ST and OBC-NCL. The government can lower it if enough candidates do not qualify."
+    ],
+    [
+     "What time do the NEET gates close?",
+     "As per the 2026 bulletin, the last entry to the examination centre is 1:30 PM for the 2:00 PM exam. Candidates arriving after 1:30 PM are not allowed to enter, so plan to reach well before that."
+    ]
+   ]
+  },
+  "eligibility": {
+   "intro": [
+    "NEET (UG) has a minimum age but no upper age limit and no limit on attempts. For NEET 2026, you had to be born on or before 31 December 2009, because the rule is that you must complete 17 years on or before 31 December of the exam year. The Class 12 subjects must include Physics, Chemistry, Biology or Biotechnology, and English, with practicals.",
+    "Writing NEET and getting a seat are two different checks. NTA lets you appear while still in Class 12, but the counselling authority checks your Class 12 result, PCB percentage, category and domicile before allotment. The NEET 2025 bulletin asked for 50 percent in PCB for General and EWS and 40 percent for SC, ST and OBC-NCL; check the current rules of your counselling authority."
+   ],
+   "sections": [
+    {
+     "h": "Age calculation with an example",
+     "points": [
+      "The cut-off is 31 December of the exam year. For NEET 2026, a candidate born on 31 December 2009 is eligible, while one born on 1 January 2010 is not.",
+      "There is no upper age limit, as stated in the NEET 2026 bulletin, so older candidates and repeaters can appear.",
+      "There is no limit on the number of attempts.",
+      "The date of birth in the Class 10 certificate is used to verify age."
+     ]
+    },
+    {
+     "h": "Course-wise and quota-wise differences",
+     "points": [
+      "MBBS and BDS: NEET qualification at the required percentile plus Class 12 PCB marks as per NMC and DCI rules.",
+      "BAMS, BUMS, BSMS and BHMS: All India Quota counselling by AACCC with their own percentile and marks rules.",
+      "B.Sc. Nursing in the Military Nursing Service and BVSc & AH (15 percent VCI quota) also use NEET scores, with their own eligibility conditions.",
+      "State quota (85 percent in government colleges) usually needs state domicile; the All India Quota does not."
+     ]
+    },
+    {
+     "h": "Documents checked at counselling",
+     "points": [
+      "NEET admit card and score card, Class 10 certificate for date of birth, and Class 10 and 12 mark sheets.",
+      "Category certificate (SC, ST, OBC-NCL in the central format for AIQ, EWS for the current year), checked by the counselling authority.",
+      "For PwBD, a permanent UDID card, plus a medical assessment at a designated centre during counselling to claim the PwBD category for medical admission.",
+      "Domicile certificate and other state-specific documents for state quota seats."
+     ]
+    },
+    {
+     "h": "Common reasons for application problems",
+     "points": [
+      "Uploading a photograph different from the one you carry on exam day; the bulletin advises keeping 6–8 identical passport photographs.",
+      "Aadhaar details (name, date of birth, photo) not matching other documents; the bulletin advises updating Aadhaar first.",
+      "Wrong category: state-list OBC candidates choosing OBC-NCL in the central sense.",
+      "Mismatches between the name in the form and in Class 10 records, which delay counselling verification."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "What is the minimum age for NEET UG 2026?",
+     "You must complete 17 years on or before 31 December 2026, which means you must be born on or before 31 December 2009. There is no upper age limit as per the NEET 2026 bulletin."
+    ],
+    [
+     "Is there a limit on NEET attempts?",
+     "No. The bulletin does not limit attempts, and there is no upper age limit. Candidates can appear every year as long as they meet the minimum age and qualification conditions."
+    ],
+    [
+     "Can I write NEET while appearing in Class 12?",
+     "Yes. Students appearing in Class 12 can apply, but they must pass with the required subjects and marks before the first round of counselling. The counselling authority verifies the result before allotting a seat."
+    ],
+    [
+     "Is domicile needed for NEET?",
+     "Not for writing NEET or for All India Quota seats. Domicile matters for state quota seats, which make up most government college seats, and each state sets its own domicile rules in its counselling notice."
+    ]
+   ]
+  },
+  "preparation-strategy": {
+   "intro": [
+    "NEET is won on accuracy across 180 questions and on depth in NCERT Biology. A student scoring 340 or more in Biology needs far fewer marks from Physics than one with a weak Biology base. So the plan below starts and ends with NCERT Biology, builds Chemistry around NCERT and short numericals, and gives Physics daily problem practice because it is the slowest section for most aspirants.",
+    "NTA publishes the question paper and answer key after each exam, and NEET papers from earlier years are widely available. The best use of them is to learn how NCERT lines are converted into statement-based and assertion-reason questions. Since the syllabus was revised in 2024, check that each old question belongs to a chapter still in the NMC list before practising it."
+   ],
+   "sections": [
+    {
+     "h": "Sample daily timetable",
+     "points": [
+      "Dropper or full-time (9–10 hours): 3 hours Biology (NCERT reading plus 100 MCQs), 2.5 hours Physics, 2.5 hours Chemistry, 1 hour revision of the error notebook.",
+      "Class 12 student (5 hours after school): 2 hours Biology, 1.5 hours Physics, 1.5 hours Chemistry, with board topics chosen to match NEET chapters.",
+      "Weekly: one full 180-question test on an OMR sheet at 2:00–5:00 PM, the real exam timing.",
+      "Daily: 20 minutes on diagrams and tables from NCERT Biology."
+     ]
+    },
+    {
+     "h": "First attempt vs repeat attempt",
+     "points": [
+      "First attempt: finish NCERT Biology at least three times before the exam; this matters more than any extra book.",
+      "First attempt: do not leave Class 11 for the end, since about half the paper comes from it.",
+      "Repeat attempt: compare subject-wise marks from your last score card. Many repeaters lose most in Physics and Chemistry, not Biology.",
+      "Repeat attempt: change your practice method, not just the books; use timed sections and error analysis from the first month."
+     ]
+    },
+    {
+     "h": "Last 30 days plan",
+     "points": [
+      "Days 30–16: a full mock every second day; on other days, one full NCERT Biology reading cycle and Physics formula revision.",
+      "Days 15–6: a full mock every day at 2:00 PM, followed by 2 hours of analysis; finish the last NCERT Biology reading.",
+      "Days 5–1: only revision of the error notebook, inorganic tables and Physics formulas. Download the admit card and check the centre.",
+      "Plan to reach the centre well before 1:30 PM, when entry closes."
+     ]
+    },
+    {
+     "h": "How to use previous NEET papers",
+     "points": [
+      "Solve the last ten years' papers in 3-hour sittings, removing questions from chapters no longer in the syllabus.",
+      "For Biology errors, find the exact NCERT line behind each question and underline it in your book.",
+      "Track how many Physics questions were direct formula questions; most papers have many, and these should become sure marks.",
+      "Use official NTA answer keys for checking, not memory-based keys."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "How many times should I read NCERT Biology for NEET?",
+     "At least three full readings before the exam, plus targeted re-reading of chapters where you make errors. Many top scorers read it five or more times, because questions often come from single lines, tables and diagram labels."
+    ],
+    [
+     "How should a NEET repeater plan the year?",
+     "Start with your last score card. Find the subject that lost most marks, give it extra daily time, and take timed sectional tests from the first month. Keep NCERT Biology revision going throughout so it does not slip."
+    ],
+    [
+     "Which subject should I attempt first in NEET?",
+     "Many students start with Biology because it is fastest and builds confidence, then Chemistry, then Physics. Test your order in mocks and keep the one that gives your best score."
+    ],
+    [
+     "How many hours a day are needed for NEET?",
+     "Droppers usually study 9–10 hours a day. Class 12 students can manage with 5–6 hours after school if they align board topics with NEET chapters and practise MCQs every day."
+    ]
+   ]
+  },
+  "books": {
+   "intro": [
+    "For NEET, NCERT Class 11 and 12 textbooks are the most important books, especially for Biology, where many questions follow the book's lines. The listed reference books support practice: H.C. Verma and D.C. Pandey for Physics, O.P. Tandon and P. Bahadur for physical chemistry, M.S. Chauhan and J.D. Lee for organic and inorganic chemistry, and Trueman and MTG's NCERT at your Fingertips for Biology.",
+    "Free official resources go a long way for NEET. NCERT textbooks and exemplar problems are free on the NCERT website, the NMC syllabus is printed in the NEET bulletin, and NTA publishes question papers with answer keys after each exam on neet.nta.nic.in. Buy extra books only to fill the gaps that NCERT reading and past papers have clearly shown you."
+   ],
+   "sections": [
+    {
+     "h": "How to use each listed book",
+     "points": [
+      "NCERT Biology: read line by line, including summaries, tables, diagrams and boxed examples; this is the core of 360 marks.",
+      "Trueman's Elementary Biology: use only for topics where NCERT is brief and you need more explanation; do not read it cover to cover.",
+      "MTG NCERT at your Fingertips: use for chapter-wise MCQs after each NCERT reading.",
+      "H.C. Verma: concepts and basic problems; D.C. Pandey: NEET-level MCQs chapter by chapter.",
+      "O.P. Tandon and P. Bahadur for physical chemistry numericals; M.S. Chauhan for organic problem practice; J.D. Lee only for difficult inorganic topics."
+     ]
+    },
+    {
+     "h": "Reading order",
+     "points": [
+      "NCERT chapter, then NCERT exemplar for that chapter.",
+      "Then one MCQ book per subject for the same chapter.",
+      "Then previous NEET questions of that chapter.",
+      "After the syllabus is covered, full papers and mocks."
+     ]
+    },
+    {
+     "h": "What is enough",
+     "points": [
+      "NCERT Biology plus one MCQ book is enough for Biology for most students.",
+      "For Chemistry, NCERT for inorganic and organic plus one numerical book for physical chemistry is enough.",
+      "For Physics, one concept book and one MCQ book with past papers is enough; NEET Physics rarely needs JEE Advanced level books.",
+      "If you have to choose between another book and another NCERT reading, choose NCERT."
+     ]
+    },
+    {
+     "h": "Free official resources",
+     "points": [
+      "neet.nta.nic.in: the information bulletin with the NMC syllabus, public notices, provisional and final answer keys, and the OMR display after the exam.",
+      "NCERT textbooks for Classes 11 and 12 in Physics, Chemistry and Biology, free on the NCERT website, plus the exemplar problems.",
+      "The CBSE lab manuals for Class 11 and 12, useful for the new experimental skills and practical chemistry units.",
+      "mcc.nic.in for previous years' AIQ seat allotment results, useful to set a realistic target score."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "Is NCERT enough for NEET Biology?",
+     "For most of the paper, yes. Most Biology questions are based on NCERT lines, tables and diagrams. Add one MCQ book for practice and previous NEET papers, and use reference books only for topics where NCERT feels too brief."
+    ],
+    [
+     "Should I read Trueman's Biology for NEET?",
+     "Only selectively. Trueman's gives extra explanation, but the exam is NCERT-focused. Use it for difficult topics like genetics or plant physiology if NCERT is not clear enough, not as a replacement for NCERT."
+    ],
+    [
+     "Which Physics book is best for NEET?",
+     "H.C. Verma for concepts and D.C. Pandey for NEET-level MCQs, along with NCERT and NEET previous papers. Very advanced books like Irodov are not needed, since NEET Physics questions are mostly direct formula and concept applications."
+    ],
+    [
+     "Where can I get official NEET previous papers?",
+     "NTA publishes question papers and answer keys after each exam on neet.nta.nic.in. Use them to practise in 3-hour sittings on an OMR sheet and to check which NCERT lines are turned into questions."
+    ]
+   ]
+  },
+  "mock-tests": {
+   "intro": [
+    "NEET mocks should feel like exam day: 180 questions, 3 hours, a pen-and-paper OMR sheet, and the 2:00 PM to 5:00 PM slot. Accuracy is the key measure, because every wrong answer costs 1 mark and a large number of students score within a few marks of each other. Mocks show which subject is costing you most and whether your bubbling is fast and accurate.",
+    "This page lists our free NEET full mock and topic tests across Physics (from units and measurement to semiconductors), Chemistry (from mole concept to biomolecules) and Biology (from diversity of living world to ecology). Use the topic tests after finishing each chapter, and take the full mock in the final months, printed and answered on a separate OMR sheet whenever possible."
+   ],
+   "sections": [
+    {
+     "h": "When to start and how many",
+     "points": [
+      "Start chapter-wise topic tests from the first month of preparation.",
+      "Start full 180-question mocks about five months before the exam, once NCERT has been covered once.",
+      "Take 30–40 full mocks in total, including the last ten years' NEET papers.",
+      "In the last month, take a full mock every day or every second day at 2:00 PM."
+     ]
+    },
+    {
+     "h": "How to analyse a NEET mock",
+     "points": [
+      "Record attempts, correct and wrong answers separately for Physics, Chemistry, Botany and Zoology.",
+      "Mark each wrong Biology answer as forgot NCERT line, misread statement, or never studied.",
+      "Count silly mistakes such as wrong bubbling and calculation slips; these are the cheapest marks to recover.",
+      "Compare time spent per subject with your plan, especially Physics."
+     ]
+    },
+    {
+     "h": "Attempt strategy for this pattern",
+     "points": [
+      "Attempt every Biology question you can narrow to two options; Biology accuracy is usually highest.",
+      "In Physics and Chemistry, guess only after removing two options.",
+      "Aim for 95 percent accuracy in Biology and 85 percent or more in Physics and Chemistry.",
+      "Keep the last 10–15 minutes for checking that each bubble matches the right question number."
+     ]
+    },
+    {
+     "h": "Using our free tests",
+     "points": [
+      "Take the free NEET full mock in one 3-hour sitting at 2:00 PM, with a printed OMR sheet if you can.",
+      "Use Biology topic tests such as Genetics & Evolution, Human Physiology and Ecology after each NCERT reading.",
+      "Use Physics topic tests such as Electrostatics and Modern Physics to build speed in your slowest subject.",
+      "All tests are free with no login, so repeat weak topics after a week."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "How many NEET mock tests should I take?",
+     "About 30–40 full mocks including the last ten years' NEET papers is enough for most students, with careful analysis after each one. Chapter-wise topic tests during the year are in addition to these full-length tests."
+    ],
+    [
+     "Should I practise NEET mocks on OMR sheets?",
+     "Yes. NEET is a pen-and-paper OMR exam. Bubbling 180 answers takes time and causes mistakes, so practise with a printed OMR sheet in at least the last 15 full mocks before the exam."
+    ],
+    [
+     "What accuracy is good in NEET mocks?",
+     "Aim for about 95 percent in Biology and 85–90 percent in Physics and Chemistry. With −1 for each wrong answer, accuracy affects your score as much as the number of questions attempted."
+    ],
+    [
+     "Are the NEET mocks on this page free?",
+     "Yes. The NEET full mock and all the topic tests listed on this page are free with no login needed. Use them along with NTA's previous NEET papers for complete practice."
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,218 @@
+{
+ "id": 7619,
+ "source_url": "https://www.nhpcindia.com/assests/pzi_public/job/details_1797243920_8498.pdf",
+ "org_full": "NHPC Limited (Navratna enterprise under the Ministry of Power, Government of India), NHPC Office Complex, Sector-33, Faridabad, Haryana-121003",
+ "org_about": "NHPC is the biggest hydropower company in India; it has commissioned 24 hydro projects, 06 solar power projects and 01 wind power project with installed capacity of 9583 MW including JVs/subsidiaries.",
+ "state": "Haryana",
+ "posting_area": "NHPC Corporate Office, Sector-33, Faridabad, Haryana (training location)",
+ "advt_no": "NH/Rectt./06/2026",
+ "advt_date": null,
+ "posts_total": 136,
+ "post_breakdown": [
+  {
+   "post": "Graduate (Civil)",
+   "count": 10
+  },
+  {
+   "post": "Graduate (Electrical)",
+   "count": 6
+  },
+  {
+   "post": "Graduate (Mechanical)",
+   "count": 6
+  },
+  {
+   "post": "Graduate (E&C)",
+   "count": 2
+  },
+  {
+   "post": "Graduate (Computer Science)",
+   "count": 10
+  },
+  {
+   "post": "HR Executive",
+   "count": 15
+  },
+  {
+   "post": "Finance Executive",
+   "count": 10
+  },
+  {
+   "post": "CSR Executive",
+   "count": 3
+  },
+  {
+   "post": "Law Executive",
+   "count": 5
+  },
+  {
+   "post": "PR Executive",
+   "count": 1
+  },
+  {
+   "post": "Rajbhasha Assistant",
+   "count": 4
+  },
+  {
+   "post": "Nursing Assistant",
+   "count": 1
+  },
+  {
+   "post": "Physiotherapy Assistant",
+   "count": 1
+  },
+  {
+   "post": "Library Executive",
+   "count": 1
+  },
+  {
+   "post": "Diploma (Nursing/GNM)",
+   "count": 1
+  },
+  {
+   "post": "Diploma (Pharmacy)",
+   "count": 1
+  },
+  {
+   "post": "Library Assistant (Diploma)",
+   "count": 2
+  },
+  {
+   "post": "ITI Computer Operator (COPA)",
+   "count": 25
+  },
+  {
+   "post": "ITI Draughtsman (Civil)",
+   "count": 15
+  },
+  {
+   "post": "ITI Draughtsman (Mechanical)",
+   "count": 10
+  },
+  {
+   "post": "ITI Stenographer",
+   "count": 5
+  },
+  {
+   "post": "ITI Machinist",
+   "count": 2
+  },
+  {
+   "post": "TOTAL Graduate (A)",
+   "count": 75
+  },
+  {
+   "post": "TOTAL Diploma (B)",
+   "count": 4
+  },
+  {
+   "post": "TOTAL ITI (C)",
+   "count": 57
+  }
+ ],
+ "category_breakdown": [],
+ "pay": {
+  "text": "Monthly stipend (inclusive of Govt DBT under NATS where applicable): Graduate apprentices Rs 15,000/-; Diploma apprentices Rs 13,500/-; ITI apprentices Rs 12,000/-. Rs 2,500/- per month extra if shared accommodation is not provided.",
+  "level": null,
+  "basic_min": 12000,
+  "basic_max": 15000,
+  "scale_type": "apprentice stipend"
+ },
+ "age": {
+  "cutoff_date": null,
+  "min": 18,
+  "max": [
+   {
+    "category": "All",
+    "max": 30
+   }
+  ],
+  "notes": "Relaxation to reserved categories as per Govt guidelines. Applicant must be 18 years or above at the time of application. No cut-off date stated."
+ },
+ "domicile_rule": "Indian citizens only. Preference in merit: first to candidates of the concerned district of the State where the unit is located, then to candidates of that State, then other States/UTs.",
+ "education": "Graduate (Civil/Electrical/Mechanical/E&C/CS): B.E./B.Tech./B.Sc.(Engg.) in the respective branch (CS: Computer Science Engg./IT). HR Executive: MBA/PGDM (HR/PM&IR/HRM/MSW). Finance Executive: B.Com. CSR Executive: Bachelor degree with Social Work/Rural Development/CSR or equivalent. Law Executive: LLB (min 3-year professional course) or 5-year integrated LLB. PR Executive: Bachelor degree with Mass Communication/Journalism. Rajbhasha Assistant: M.A. (Hindi) with proficient English, or M.A. (English) with proficient Hindi. Nursing Assistant: B.Sc Nursing. Physiotherapy Assistant: BPT. Library Executive: B.Lib.I.Sc after graduation. Diploma trades: Diploma in Nursing/GNM, Pharmacy, Library Science. ITI trades: ITI in COPA, Draughtsman (Civil), Draughtsman (Mechanical), Stenographer & Secretarial Assistant (Hindi), Machinist. Graduate/Diploma holders who passed more than 5 years before the last date are not eligible.",
+ "physical_standards": "Medical fitness certificate as per Apprentices Act 1961; physical fitness as per Schedule-II of Apprentices Rules, 1992.",
+ "selection_stages": [
+  {
+   "stage": "Merit list (no interview)",
+   "details": "Graduate: 20% Class 10 + 20% Class 12/Diploma (higher if both) + 60% Engineering/Graduation/PG (whichever applicable) in relevant subject; Diploma: 30% Class 10 + 70% Diploma; ITI: 30% Class 10 + 70% ITI (total 100)"
+  },
+  {
+   "stage": "Contract on NATS/NAPS portal",
+   "details": "Selected list on nhpcindia.com; accept offer by email and sign contract on apprenticeshipindia / NATS portal"
+  }
+ ],
+ "exam_pattern": [],
+ "exam_duration": null,
+ "negative_marking": null,
+ "qualifying_marks": null,
+ "fee": [],
+ "key_dates": [
+  {
+   "event": "Online application starts (11:00 AM)",
+   "date": "2026-12-15"
+  },
+  {
+   "event": "Online application ends (05:00 PM)",
+   "date": "2027-01-05"
+  }
+ ],
+ "documents": [
+  "Copy of completed NATS/NAPS registration/enrolment form",
+  "Educational certificates and mark sheets",
+  "Proof of age (Matriculation certificate)",
+  "SC/ST/latest OBC(NCL) certificate in Govt of India format (if applicable)",
+  "Recent colour passport-size photograph and signature",
+  "Aadhaar card",
+  "Percentage conversion letter / specialization letter from institute if not on mark sheet"
+ ],
+ "photo_signature": "Recent colour passport-sized photograph and signature to be uploaded; no size specifications given.",
+ "gotchas": [
+  "Must first register on NAPS (ITI trades) or NATS (Graduate/Diploma trades) and then apply on nhpcindia.com with the enrolment number (p3-4).",
+  "Candidates awaiting results or who have already undergone apprenticeship training are not eligible (p4).",
+  "Graduate/Diploma apprentices who passed the qualifying exam more than 5 years before the last date of application are not eligible (p4).",
+  "No interview; selection purely on weighted academic marks, with preference to local district, then state candidates (p3).",
+  "Stipend includes the NATS DBT share; an Aadhaar-seeded DBT-enabled bank account is required (p3).",
+  "Training is for 1 year with no claim to extension or employment in NHPC (p5-6)."
+ ],
+ "page_errors": [
+  "Graduate merit weightage given as '60% to Graduation/Engineering/PG Diploma'; notice says 60% to 'Engineering / Graduation / PG (whichever is applicable) in relevant subject' (notice p3)"
+ ],
+ "evidence": [
+  {
+   "fact": "Training slots, total 136",
+   "where": "p1-p2 Section A"
+  },
+  {
+   "fact": "Qualification and stipend",
+   "where": "p2-p3 Section B"
+  },
+  {
+   "fact": "Merit weightage, no interview, preference",
+   "where": "p3 Section C"
+  },
+  {
+   "fact": "Application process, documents",
+   "where": "p3-p4 Section D"
+  },
+  {
+   "fact": "Eligibility exclusions, age 18-30",
+   "where": "p4 Section E.1-2"
+  },
+  {
+   "fact": "Accommodation Rs 2500, leave",
+   "where": "p5"
+  },
+  {
+   "fact": "Dates 15.12.2026 11 AM to 05.01.2027 5 PM",
+   "where": "p6 Important Dates"
+  }
+ ],
+ "not_found": [
+  "Application fee (not mentioned)",
+  "Category-wise slot distribution",
+  "Age cut-off date",
+  "Advertisement date",
+  "Photo/signature size specifications"
+ ]
+}

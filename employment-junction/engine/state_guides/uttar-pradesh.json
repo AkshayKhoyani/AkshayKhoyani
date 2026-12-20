@@ -1,0 +1,101 @@
+{
+ "state": "Uttar Pradesh",
+ "overview": [
+  "Uttar Pradesh splits its recruitment between several commissions, each based in Lucknow or Prayagraj. UPPSC in Prayagraj picks officers such as SDM, DSP, BDO, lecturers in government degree colleges, and the PCS-J judges. UPSSSC in Lucknow fills Group C jobs like Lekhpal, VDO, junior assistant, forest guard and stenographer.",
+  "The step that sets UP apart is the PET (Preliminary Eligibility Test) run by UPSSSC. Most Group C posts are filled through a two-stage process: you first take PET, and only candidates with a valid PET score can apply for the main exam of a specific post. Shortlisting for the main exam is based on PET marks.",
+  "Police jobs (constable, SI, jail warder, fireman) go through the UP Police Recruitment and Promotion Board (UPPRPB). Teacher hiring for aided secondary schools and higher-education posts now comes under the UP Education Service Selection Commission (UPESSC), set up by a 2023 Act. The Allahabad High Court recruits its own staff and staff for district courts, and the National Health Mission UP hires contract doctors, nurses and CHOs on a separate portal."
+ ],
+ "bodies": [
+  {
+   "name": "Uttar Pradesh Public Service Commission",
+   "short": "UPPSC",
+   "site": "https://uppsc.up.nic.in",
+   "recruits": "PCS (SDM, DSP etc.), PCS-J, RO/ARO, lecturer and other Group A/B posts"
+  },
+  {
+   "name": "Uttar Pradesh Subordinate Services Selection Commission",
+   "short": "UPSSSC",
+   "site": "https://upsssc.gov.in",
+   "recruits": "PET and Group C posts such as Lekhpal, VDO, junior assistant, forest guard"
+  },
+  {
+   "name": "UP Police Recruitment and Promotion Board",
+   "short": "UPPRPB",
+   "site": "https://uppbpb.gov.in",
+   "recruits": "Police constable, SI, jail warder, fireman, radio operator"
+  },
+  {
+   "name": "UP Education Service Selection Commission",
+   "short": "UPESSC",
+   "site": "https://upessc.up.gov.in",
+   "recruits": "Teachers and lecturers for aided schools, assistant professors, and TET-type exams"
+  },
+  {
+   "name": "Allahabad High Court",
+   "short": "AHC",
+   "site": "https://www.allahabadhighcourt.in",
+   "recruits": "High Court and district court staff such as clerks, stenographers, drivers"
+  },
+  {
+   "name": "National Health Mission, Uttar Pradesh",
+   "short": "NHM UP",
+   "site": "https://upnrhm.gov.in",
+   "recruits": "Contract CHOs, staff nurses, ANMs and medical officers"
+  }
+ ],
+ "local_rules": [
+  "For most Group C posts under UPSSSC you need a valid PET score card; the PET result itself is not a job and is valid for a fixed period printed on the score card.",
+  "Reservation for SC, ST, OBC, EWS and the horizontal quota for women applies only to UP domicile candidates. Others can apply but are treated as General.",
+  "Women of UP domicile get horizontal reservation in state jobs (20% under state rules), and UP police notices also apply it.",
+  "Many UPSSSC posts ask for CCC (computer) certificate or a typing test for clerical roles; check the post-wise qualification in the notice."
+ ],
+ "prep_tips": [
+  "UP GK is asked in almost every state exam: rivers of UP, the 1857 revolt centres (Meerut, Kanpur, Lucknow, Jhansi), districts and divisions, and state schemes.",
+  "Hindi grammar (sandhi, samas, muhavare) carries real weight in PET, Lekhpal and UP Police papers, so treat it like a full subject.",
+  "PET has a fixed pattern covering Indian history, geography, economy, elementary maths, reasoning, graph/table reading and current affairs; previous PET papers are the best guide.",
+  "For UPPSC PCS, the mains has two dedicated UP-specific GS papers, so build notes on UP economy, culture and administration early."
+ ],
+ "faq": [
+  [
+   "What is UPSSSC PET and do I need it?",
+   "PET is a common screening test for Group C jobs in UP. If a UPSSSC notice says shortlisting will be on PET marks, you cannot apply without a valid PET score."
+  ],
+  [
+   "Can a candidate from another state apply for UP jobs?",
+   "Yes, for most posts. But reservation benefits, including the women's quota, apply only to UP domicile candidates, so outsiders compete in the General category."
+  ],
+  [
+   "Who recruits UP Police constables?",
+   "The UP Police Recruitment and Promotion Board (UPPRPB), Lucknow. It runs the written exam, document check and physical test on uppbpb.gov.in."
+  ]
+ ],
+ "verified_sites": [
+  {
+   "url": "https://uppsc.up.nic.in",
+   "http_status": 200
+  },
+  {
+   "url": "https://upsssc.gov.in",
+   "http_status": 0,
+   "note": "no response from our server (site blocks datacenter IPs); official domain confirmed by web search / official references"
+  },
+  {
+   "url": "https://uppbpb.gov.in",
+   "http_status": 200
+  },
+  {
+   "url": "https://upessc.up.gov.in",
+   "http_status": 0,
+   "note": "no response from our server (site blocks datacenter IPs); official domain confirmed by web search / official references"
+  },
+  {
+   "url": "https://www.allahabadhighcourt.in",
+   "http_status": 200
+  },
+  {
+   "url": "https://upnrhm.gov.in",
+   "http_status": 200,
+   "note": "redirects to nhm.up.gov.in"
+  }
+ ]
+}

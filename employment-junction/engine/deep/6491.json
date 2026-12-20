@@ -1,0 +1,65 @@
+{
+ "id": 6491,
+ "source_url": "https://jkssb.nic.in/Pdf/Advt_notification_10OF2026_21102026.pdf",
+ "org_full": "Jammu and Kashmir Services Selection Board (JKSSB), Government of Jammu and Kashmir",
+ "org_about": "The Jammu and Kashmir Services Selection Board is the Government of the Union Territory of Jammu and Kashmir body that conducts direct recruitment to posts indented by UT departments. It has offices at Muthi, Akhnoor Road, Jammu and ZamZam Complex, Rambagh, Srinagar. This advertisement fills posts indented by the Public Works (R&B) Department, J&K.",
+ "state": "Jammu and Kashmir",
+ "posting_area": "UT cadre post in the Public Works (R&B) Department, Jammu & Kashmir",
+ "advt_no": "Advertisement Notification No. 10 of 2026 (Item No. 265)",
+ "advt_date": "2026-10-21",
+ "posts_total": 127,
+ "post_breakdown": [{"post": "Junior Engineer (Mechanical), Public Works (R&B) Department, UT cadre", "count": 127}],
+ "category_breakdown": [
+  {"category": "OM", "count": 51}, {"category": "SC", "count": 10}, {"category": "ST-1", "count": 13}, {"category": "ST-2", "count": 13},
+  {"category": "OBC", "count": 10}, {"category": "ALC/IB", "count": 5}, {"category": "RBA", "count": 13}, {"category": "EWS", "count": 12}
+ ],
+ "pay": {"text": "Level-6 (35400-112400)", "level": "Level-6", "basic_min": 35400, "basic_max": 112400, "scale_type": "state_matrix"},
+ "age": {"cutoff_date": "2026-01-01", "min": null,
+  "max": [{"category": "OM", "max": 40}, {"category": "SC", "max": 43}, {"category": "ST-1", "max": 43}, {"category": "ST-2", "max": 43}, {"category": "RBA", "max": 43}, {"category": "ALC/IB", "max": 43}, {"category": "EWS", "max": 43}, {"category": "OBC", "max": 43}, {"category": "Physically Challenged Person", "max": 42}],
+  "notes": "No numeric minimum age is stated; all candidates must not be born after 01.01.2008. Ex-Servicemen may deduct their armed forces service from actual age; eligible if resultant age does not exceed the maximum by more than 3 years.",
+  "dob_windows": [
+   {"category": "OM", "born_not_before": "1986-01-01", "born_not_after": "2008-01-01"},
+   {"category": "SC/ST-1/ST-2/RBA/ALC-IB/EWS/OBC", "born_not_before": "1983-01-01", "born_not_after": "2008-01-01"},
+   {"category": "Physically Challenged Person", "born_not_before": "1984-01-01", "born_not_after": "2008-01-01"},
+   {"category": "Ex-Servicemen", "born_not_before": null, "born_not_after": "2008-01-01"}
+  ]},
+ "domicile_rule": "Only domiciles of the UT of Jammu & Kashmir holding a valid Domicile Certificate in the prescribed format issued on or before the cut-off date (last date of online application) may apply.",
+ "education": "3 years Diploma in Mechanical Engineering from a Government recognised institute / Indian University Degree in Mechanical Engineering or AMIE Section (A&B) India. Qualification must be held on or before the cut-off date; any other qualification is ineligible.",
+ "physical_standards": null,
+ "selection_stages": [
+  {"stage": "Written/OMR examination", "details": "Objective multiple-choice questions in English only; selection on merit in the written/OMR examination only"},
+  {"stage": "Document Verification", "details": "Original documents valid as on cut-off date; absence means non-consideration"}
+ ],
+ "exam_pattern": null,
+ "exam_duration": null,
+ "negative_marking": "One-fourth of the marks assigned to the question for each wrong answer",
+ "qualifying_marks": null,
+ "fee": [{"category": "General / others", "amount": "Rs. 600"}, {"category": "SC, ST-1, ST-2, EWS, PwBD", "amount": "Rs. 500"}],
+ "key_dates": [
+  {"event": "Advertisement notification", "date": "2026-10-21"},
+  {"event": "Online application start (as per original notice)", "date": "2026-11-16"},
+  {"event": "Last date / cut-off date (as per original notice)", "date": "2026-12-15"},
+  {"event": "Exam date and centre", "date": "To be notified separately on jkssb.nic.in"}
+ ],
+ "documents": ["Domicile Certificate valid up to cut-off date", "Qualification certificates in original", "Category certificate in prescribed format valid on cut-off date", "Birth certificate", "Form-XIV certificate (Ex-Servicemen) and affidavit before 1st Class Judicial Magistrate on not having availed ESM reservation", "Bonafide Certificate from Controller/Registrar for degrees from universities outside J&K (other than Central Universities)", "Printout of online application form", "Two recent colour photographs (not older than 6 months, with date) and original photo ID", "Annexure-B and Annexure-C for scribe (PwBD)"],
+ "photo_signature": "Live photograph; signature 10 KB to 20 KB; category certificate and qualification certificates in PDF, max 200 KB each.",
+ "gotchas": [
+  "Category certificate valid as on the cut-off date must be uploaded with the online form; no later opportunity to upload is given.",
+  "Name, DOB, father's and mother's name must be written strictly as in the Matriculation certificate.",
+  "Fee is non-refundable and cannot be adjusted against any other exam; refund of excess payment only via the official grievance e-mail.",
+  "If more than one application is submitted for the same item number, only the latest is considered; appearing more than once leads to cancellation and debarment.",
+  "Degree holders from universities outside J&K (other than Central Universities) need a Bonafide Certificate in the Board's format at DV.",
+  "PwBD candidates must arrange their own scribe (a lower qualification than the candidate) and may get 20 minutes per hour compensatory time with Annexure-B/C."
+ ],
+ "page_errors": [],
+ "evidence": [
+  {"fact": "Advt No. 10 of 2026 dated 21.10.2026, 127 posts, original dates 16.11.2026-15.12.2026", "where": "notice page 1"},
+  {"fact": "Domicile rule", "where": "notice page 2"},
+  {"fact": "Age table and DOB windows", "where": "notice pages 2-3"},
+  {"fact": "Fee Rs. 600 / Rs. 500", "where": "notice pages 5, 12"},
+  {"fact": "MCQ in English, 1/4 negative marking", "where": "notice page 5"},
+  {"fact": "Photo/signature specs, one application per item", "where": "notice pages 10-11"},
+  {"fact": "Category-wise break-up, pay Level-6, qualification, merit in written exam only", "where": "notice page 14 (Annexure-A)"}
+ ],
+ "not_found": ["Corrigendum of 19.11.2026 (revised dates 23.11.2026-22.12.2026 and equivalent Aeronautical/Automobile/Production qualifications claimed on the page) could not be fetched from jkssb.nic.in, so the page's revised dates were not checked", "Number of questions, marks and duration", "Syllabus (to be notified separately)", "ESM/PwBD post-wise numbers", "Numeric minimum age"]
+}

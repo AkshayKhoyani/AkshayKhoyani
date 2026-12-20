@@ -1,0 +1,54 @@
+{
+ "id": 6162,
+ "source_url": "https://webdocuploader.hpseb.in/uploader/download2.php?link=/portal/whatsnew/Advertisement_Apprenticeship2026.pdf",
+ "org_full": "Himachal Pradesh State Electricity Board Limited (HPSEBL)",
+ "org_about": "HPSEBL is a Government of Himachal Pradesh undertaking that runs the state's electricity board. The notice is issued from its training wing at Shimla (171004). These apprenticeship seats are under the Himachal Pradesh Power Sector Development Program (HPPSDP) aided by the World Bank.",
+ "state": "Himachal Pradesh",
+ "posting_area": "HPSEBL locations in Himachal Pradesh as per Annexure-A: Shimla 29, Solan 7, Nahan 5, Bhabanagar 2, Kangra 7, Dalhousie 6, Dehra 9, Hamirpur 13, Una 5, Bilaspur 5, Mandi 8, Kullu 8, Palampur 4, Tissa 1, Chamba 1; candidates give up to 3 location preferences.",
+ "advt_no": "04-12/2026-2027",
+ "advt_date": "2026-12-05",
+ "posts_total": 110,
+ "post_breakdown": [
+  {"post": "Electrical", "count": 31}, {"post": "Civil", "count": 20}, {"post": "Human Resource", "count": 6}, {"post": "Finance & Accounts", "count": 13},
+  {"post": "Law", "count": 13}, {"post": "Information Technology", "count": 20}, {"post": "Management Studies", "count": 4}, {"post": "Social Science", "count": 1}, {"post": "Hydro Engineering", "count": 2}
+ ],
+ "category_breakdown": null,
+ "pay": {"text": "Stipend: Rs. 12,300/- per month. No accommodation, HRA, conveyance, medical or other benefits.", "level": "stipend", "basic_min": 12300, "basic_max": 12300, "scale_type": "stipend"},
+ "age": {"cutoff_date": "2026-09-30", "min": 18, "max": [{"category": "General", "max": 30}, {"category": "SC/ST/OBC (Non-Creamy Layer)/PWD", "max": 35}], "notes": "Relaxation of 5 years for SC/ST/OBC (NCL)/PWDs. Age and qualification judged as on 30.09.2026."},
+ "domicile_rule": "Only female candidates are eligible. Preference to the extent of 80% of vacancy shall be given to bonafide residents of Himachal Pradesh.",
+ "education": "Electrical: B.E/B.Tech in Electrical or Electrical & Electronics Engg. Civil: B.E/B.Tech Civil. HR: Graduate in HR/Personnel or Graduate with MBA (HR/Personnel). Finance & Accounts: CA/ICWA/M.Com/MBA Finance. Law: Graduate in Law. IT: B.E/B.Tech/B.Sc/M.Sc in Computer Science or IT/BCA/MCA. Management Studies: BBA/BMS/B.Com or Graduate with M.Com/MBA. Social Science: Graduate in Social Work/Sociology/Physiology/Rural Development/Social Science/Public Administration or Graduate with PG in these. Hydro: Graduate in Hydro Engg. or B.E/B.Tech Mechanical. Desirable: knowledge of customs, manners and dialects of Himachal Pradesh. No distance/part-time/correspondence qualifications; result-awaited candidates cannot apply.",
+ "physical_standards": null,
+ "selection_stages": [
+  {"stage": "Merit list (screening of documents)", "details": "Matriculation 20% + 10+2 or Diploma (higher) 20% + essential qualification 60% = 100; tie: older first, then higher matric marks"},
+  {"stage": "Document verification", "details": "Shortlisted in 1:4 ratio per seat; originals required"},
+  {"stage": "Medical fitness", "details": "Medical fitness certificate before joining"}
+ ],
+ "exam_pattern": null,
+ "exam_duration": null,
+ "negative_marking": null,
+ "qualifying_marks": null,
+ "fee": null,
+ "key_dates": [
+  {"event": "Issue date", "date": "2026-12-05"},
+  {"event": "Closing date (online at apprenticeship.hpseb.in)", "date": "2026-12-31"},
+  {"event": "Eligibility (age & qualification) reckoning date", "date": "2026-09-30"}
+ ],
+ "documents": ["All original testimonials/certificates at verification", "Medical fitness certificate before joining", "CGPA-to-percentage conversion as per university norms"],
+ "photo_signature": null,
+ "gotchas": [
+  "Apply for ANY ONE trade/discipline only; applying for more than one leads to summary rejection.",
+  "Candidates who already did apprenticeship or have one year or more job experience after the qualification are ineligible.",
+  "Qualifications through distance, part-time or correspondence mode are not considered; result-awaited candidates must not apply.",
+  "Where CGPA/grades are awarded, the equivalent percentage must be entered as per university norms.",
+  "Name must be written as per the Matriculation certificate; email and mobile must stay valid for at least one year.",
+  "Training is one year with no extension and HPSEBL has no obligation to give regular employment."
+ ],
+ "page_errors": [],
+ "evidence": [
+  {"fact": "Advt no., issue/closing date, female only, discipline seats & qualifications", "where": "notice page 1"},
+  {"fact": "Age, stipend, 80% preference to HP residents, merit weightage", "where": "notice page 2"},
+  {"fact": "1:4 DV ratio, medical fitness, online portal", "where": "notice page 3"},
+  {"fact": "Location-wise seats", "where": "notice page 4 (Annexure-A)"}
+ ],
+ "not_found": ["Application fee", "Category-wise reservation of seats", "Photo/signature specifications", "Date of merit list"]
+}

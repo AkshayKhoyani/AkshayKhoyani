@@ -1,0 +1,85 @@
+{
+ "id": 6589,
+ "source_url": "https://apsrtc.ap.gov.in/Tenders/ITI%20Apprenti-NLR281226.pdf",
+ "org_full": "Andhra Pradesh State Road Transport Corporation (APSRTC) - Zonal Staff Training College, Kakutur, Nellore",
+ "org_about": "Andhra Pradesh State Road Transport Corporation (APSRTC) is the state road transport corporation of Andhra Pradesh. This press note was issued by its Zonal Staff Training College at Kakutur, Venkatachalam Mandal, SPSR Nellore District, which handles ITI apprenticeship intake for the Nellore zone districts.",
+ "state": "Andhra Pradesh",
+ "posting_area": "APSRTC establishments in SPSR Nellore, Prakasam, Markapuram, Tirupati and Chittoor districts (candidate chooses the district establishment on the apprenticeship portal)",
+ "advt_no": "E1/20(1)/2026-ZSTC-NLR",
+ "advt_date": "2026-12-04",
+ "posts_total": 301,
+ "post_breakdown": [
+  {"post": "Diesel Mechanic", "count": 206},
+  {"post": "Motor Mechanic", "count": 12},
+  {"post": "Electrician", "count": 50},
+  {"post": "Welder", "count": 6},
+  {"post": "Painter", "count": 4},
+  {"post": "Machinist", "count": 1},
+  {"post": "Fitter", "count": 19},
+  {"post": "Draughtsman (Civil)", "count": 3}
+ ],
+ "category_breakdown": [
+  {"category": "District: SPSR Nellore", "count": 93},
+  {"category": "District: Prakasam", "count": 30},
+  {"category": "District: Markapuram", "count": 40},
+  {"category": "District: Tirupati", "count": 95},
+  {"category": "District: Chittoor", "count": 43}
+ ],
+ "pay": {"text": null, "level": "apprenticeship (stipend not stated in notice)", "basic_min": null, "basic_max": null, "scale_type": "stipend"},
+ "age": {"cutoff_date": null, "min": null, "max": [], "notes": "The press note does not state any age limit."},
+ "domicile_rule": "Only candidates who passed ITI from ITIs located within the newly formed SPSR Nellore, Prakasam, Markapuram, Tirupati and Chittoor districts are eligible.",
+ "education": "ITI pass in the listed trade (NCVT certificate to be submitted).",
+ "physical_standards": null,
+ "selection_stages": [
+  {"stage": "Online application on apprenticeship portal", "details": "Register at www.apprenticeshipindia.gov.in, log in and apply to the chosen APSRTC district establishment between 04.12.2026 and 28.12.2026"},
+  {"stage": "Certificate copies by post", "details": "Filled RESUME with certificate copies to reach Principal, ZSTC Kakutur by 31.12.2026"},
+  {"stage": "Certificate verification / interview", "details": "At Zonal Staff Training College, APSRTC, Kakutur, Nellore with original certificates and one set of photocopies; date to be announced through newspapers"}
+ ],
+ "exam_pattern": [],
+ "exam_duration": null,
+ "negative_marking": null,
+ "qualifying_marks": null,
+ "fee": [{"category": "All candidates attending verification", "amount": "Rs.100 + GST Rs.18"}],
+ "key_dates": [
+  {"event": "Press note date / online application start", "date": "2026-12-04"},
+  {"event": "Last date for online application", "date": "2026-12-28"},
+  {"event": "Certificate copies with RESUME to reach ZSTC Kakutur", "date": "2026-12-31"},
+  {"event": "Certificate verification", "date": "to be announced in newspapers"}
+ ],
+ "documents": [
+  "Online application profile of the candidate",
+  "Apprenticeship Registration Number (ARN) from www.apprenticeshipindia.gov.in",
+  "Proof of online application",
+  "S.S.C. marks list",
+  "I.T.I. consolidated marks memo",
+  "NCVT certificate",
+  "Caste certificate SC/ST/BC (temporary caste certificate issued within six months if no permanent certificate)",
+  "Disability certificate, if applicable",
+  "Certificate for children of ex-servicemen, if applicable",
+  "NCC and Sports certificates, if any",
+  "Aadhaar card",
+  "Filled RESUME format (enclosed with the notice / downloadable from www.apsrtc.ap.gov.in)"
+ ],
+ "photo_signature": null,
+ "gotchas": [
+  "Only ITI pass-outs from ITIs in SPSR Nellore, Prakasam, Markapuram, Tirupati and Chittoor districts are eligible.",
+  "Applications made after 28.12.2026 will not be considered under any circumstances, and applications by any mode other than online are not accepted.",
+  "Aadhaar must be entered correctly with e-KYC in the online application and its details must match the certificates.",
+  "Certificate copies plus the filled RESUME must be sent by post to reach ZSTC Kakutur by 31.12.2026 - online registration alone is not enough.",
+  "Rs.100 + Rs.18 GST is payable at the time of verification; verification date is announced only through newspapers.",
+  "Candidate must select the specific APSRTC district establishment (e.g. APSRTC SPSR NELLORE DISTRICT) on the portal."
+ ],
+ "page_errors": [],
+ "evidence": [
+  {"fact": "No. E1/20(1)/2026-ZSTC-NLR dated 04.12.2026", "where": "notice page 1"},
+  {"fact": "District/trade table totalling 301 (93+30+40+95+43)", "where": "notice page 1"},
+  {"fact": "Last date 28.12.2026 on apprenticeshipindia.gov.in", "where": "notice page 1"},
+  {"fact": "Establishment names per district", "where": "notice page 2"},
+  {"fact": "Fee Rs.100 + GST Rs.18 at verification", "where": "notice page 2"},
+  {"fact": "Certificates to reach by 31.12.2026; document list", "where": "notice pages 2-3"},
+  {"fact": "Postal address ZSTC Kakutur PIN 524320", "where": "notice page 3"},
+  {"fact": "Helpline 9154291408, 10:30 to 17:00", "where": "notice page 3"},
+  {"fact": "Signed by M. Ravikanth, Principal, ZSTC Kakutur", "where": "notice page 4"}
+ ],
+ "not_found": ["age limit", "stipend amount", "apprenticeship period", "category-wise reservation", "fee exemptions", "verification date"]
+}

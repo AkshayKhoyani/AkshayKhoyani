@@ -1,0 +1,1222 @@
+{
+ "slug": "mppsc-sse",
+ "name": "MPPSC State Service Examination (Madhya Pradesh PCS)",
+ "short": "MPPSC SSE",
+ "group": "UPSC & State PSC",
+ "order": 60,
+ "body": "Madhya Pradesh Public Service Commission (MPPSC), Indore",
+ "website": "https://mppsc.mp.gov.in",
+ "tagline": "Madhya Pradesh's top state civil services exam – free guide to the new 2027 pattern, full syllabus, strategy, PYQs and mock tests.",
+ "about": [
+  "The State Service Examination (SSE) is conducted by the Madhya Pradesh Public Service Commission (MPPSC), Indore, to fill Class I and Class II posts of the Madhya Pradesh government – such as Deputy Collector, Deputy Superintendent of Police, Commercial Tax and Excise officers, Naib Tahsildar and Janpad Panchayat CEO. The same Preliminary exam is also used for the State Forest Service (Assistant Conservator of Forest and Forest Ranger).",
+  "MPPSC has notified a revised exam plan and syllabus for the State Service Examination 2027 (notice dated 26 November 2026). Under it the Prelims has two 300-mark objective papers with negative marking, the Mains has six descriptive papers worth 1500 marks, and the interview carries 185 marks. The final merit is decided by Mains + Interview (1685 marks); Prelims is only a screening test.",
+  "The exam has a strong Madhya Pradesh focus – MP history, geography, economy, tribes, folk culture and current events appear in every stage, and two Mains papers (General Hindi and Hindi Essay & Drafting) are written only in Hindi. From 2027 MPPSC also plans to hold the State Service exam more than once a year, so always follow the latest advertisement on mppsc.mp.gov.in."
+ ],
+ "posts": [
+  "Deputy Collector",
+  "Deputy Superintendent of Police (DSP)",
+  "Commercial Tax Officer / Assistant Commissioner (Commercial Tax)",
+  "District Excise Officer / Assistant District Excise Officer",
+  "Chief Executive Officer, Janpad Panchayat",
+  "Naib Tahsildar",
+  "Assistant Director and other officers in various state departments",
+  "Assistant Conservator of Forest and Forest Ranger (through the common State Forest Service Prelims)",
+  "Other Class I and Class II posts advertised in the notification"
+ ],
+ "calendar": [
+  [
+   "Advertisement & online application",
+   "as per the MPPSC exam calendar – check the latest advertisement"
+  ],
+  [
+   "Preliminary Examination",
+   "for the 2027 cycle MPPSC's tentative calendar lists the first Prelims in late January 2027, with a second (special) cycle later in the year"
+  ],
+  [
+   "Main Examination",
+   "usually a few months after the Prelims result"
+  ],
+  [
+   "Interview",
+   "after the Mains result"
+  ],
+  [
+   "Final selection list",
+   "after the interviews – based on Mains + Interview marks"
+  ]
+ ],
+ "eligibility": {
+  "Qualification": "A bachelor's degree from a recognised university (or equivalent). Some posts may ask for a specific degree – see the advertisement. Final-year students should check the notification rules about when the degree must be completed.",
+  "Age limit": "Minimum 21 years. The upper age limit and relaxations (for Madhya Pradesh domiciles, SC/ST/OBC/EWS, women, government employees, PwD etc.) are fixed by the MP government and given in each advertisement – check the latest notification.",
+  "Domicile and reservation": "Candidates from any state can apply, but reservation and age relaxations are available only to bona fide residents of Madhya Pradesh.",
+  "Language": "Two Mains papers (General Hindi & Grammar, and Hindi Essay & Draft Writing) must be answered in Hindi, so a good command of Hindi is necessary.",
+  "Nationality": "Citizen of India."
+ },
+ "stages": [
+  {
+   "name": "Preliminary Examination (State Service and State Forest Service)",
+   "nature": "Objective (MCQ, OMR based) – screening only; marks are not counted in the final merit. Candidates called for Mains: up to 20 times the category-wise vacancies.",
+   "papers": [
+    {
+     "paper": "Paper I – General Studies",
+     "questions": 100,
+     "marks": 300,
+     "duration": "2 hours",
+     "negative": "1 mark deducted for each wrong answer (score = 3R − W)",
+     "note": "3 marks per correct answer; Hindi and English. Merit for Mains is prepared from this paper (State Service)."
+    },
+    {
+     "paper": "Paper II – General Aptitude Test",
+     "questions": 100,
+     "marks": 300,
+     "duration": "2 hours",
+     "negative": "1 mark deducted for each wrong answer (score = 3R − W)",
+     "note": "Qualifying for State Service – marks not added to the Prelims merit. For the State Forest Service, marks of both papers are added."
+    }
+   ]
+  },
+  {
+   "name": "Main Examination",
+   "nature": "Descriptive (written) – 6 compulsory papers, 1500 marks. Minimum 40% in each paper for unreserved candidates and 30% for SC/ST/OBC/EWS/PwD.",
+   "papers": [
+    {
+     "paper": "General Studies Paper I (Part A History + Part B Geography)",
+     "marks": 300,
+     "duration": "3 hours per part (150 marks each)",
+     "note": "Hindi or English"
+    },
+    {
+     "paper": "General Studies Paper II (Part A Constitution, Governance & Political-Administrative Structure + Part B Sociology)",
+     "marks": 300,
+     "duration": "3 hours per part (150 marks each)",
+     "note": "Hindi or English"
+    },
+    {
+     "paper": "General Studies Paper III (Part A Economics + Part B Science, Technology & Public Health)",
+     "marks": 300,
+     "duration": "3 hours per part (150 marks each)",
+     "note": "Hindi or English"
+    },
+    {
+     "paper": "General Studies Paper IV (Part A Philosophy, Psychology, Public Administration & Case Study + Part B Entrepreneurship, Management, Personality Development & Case Study)",
+     "marks": 300,
+     "duration": "3 hours per part (150 marks each)",
+     "note": "Each part includes one 18-mark case study"
+    },
+    {
+     "paper": "Paper V – General Hindi and Grammar",
+     "marks": 200,
+     "duration": "2 hours",
+     "note": "Hindi only; graduation level"
+    },
+    {
+     "paper": "Paper VI – Hindi Essay and Draft Writing",
+     "marks": 100,
+     "duration": "2 hours 30 minutes",
+     "note": "Hindi only"
+    }
+   ]
+  },
+  {
+   "name": "Interview",
+   "nature": "185 marks – about 3 times the advertised posts are called (category-wise). Final merit = Mains (1500) + Interview (185) = 1685 marks.",
+   "papers": []
+  }
+ ],
+ "syllabus": [
+  {
+   "paper": "Prelims – Paper I: General Studies (300 marks)",
+   "units": [
+    {
+     "title": "History of India",
+     "topics": [
+      "Ancient Indian knowledge tradition – Vedas, Upanishads, Aranyakas, Brahmanas, the six darshanas, Smritis",
+      "Ideas such as Sabha-Samiti, republics (gana), varnashrama, purushartha, sanskaras, panch mahayagya, karma, Bodhisattva and Tirthankar",
+      "Main features, events, administration, society and economy of ancient and medieval India",
+      "Cultural heritage – art forms, literature, festivals and events",
+      "Social and religious reform movements of the 19th and 20th centuries",
+      "Freedom struggle and Indian National Movement",
+      "Integration and reorganisation of India after Independence"
+     ]
+    },
+    {
+     "title": "History, Culture and Literature of Madhya Pradesh",
+     "topics": [
+      "Major events and dynasties of MP",
+      "MP's role in the freedom movement",
+      "Major arts and sculpture, festivals, folk music, folk arts and folk literature",
+      "Major tribes and dialects",
+      "Important writers of MP and their works",
+      "Religious, cultural and archaeological tourist places; World Heritage sites in MP",
+      "Important tribal personalities of MP"
+     ]
+    },
+    {
+     "title": "Geography of India",
+     "topics": [
+      "Mountains, plateaus, rivers and lakes",
+      "Climate phenomena – El Niño, La Niña, Southern Oscillation, western disturbances, effects of climate change",
+      "Forests, minerals and water resources",
+      "Major crops, food security, Green Revolution and the second Green Revolution",
+      "Conventional and non-conventional energy",
+      "Natural hazards, disasters and major cyclones in India",
+      "Population growth, distribution, density and rural–urban migration"
+     ]
+    },
+    {
+     "title": "Geography of Madhya Pradesh",
+     "topics": [
+      "Forests and forest produce, rivers, hills and plateaus",
+      "Seasons, temperature and rainfall",
+      "Soils and major minerals",
+      "Major crops, water resources, irrigation and irrigation projects",
+      "Energy sources and major industries",
+      "Population growth, distribution, density and urbanisation"
+     ]
+    },
+    {
+     "title": "Constitutional System of India and Madhya Pradesh",
+     "topics": [
+      "Constituent Assembly and constitutional amendments",
+      "Union executive, President and Parliament",
+      "Supreme Court and the judicial system",
+      "Fundamental Rights, Fundamental Duties and Directive Principles",
+      "National and state constitutional and statutory bodies",
+      "MP's Governor, Cabinet, Legislative Assembly and High Court",
+      "Three-tier Panchayati Raj, civil administration and good governance in MP"
+     ]
+    },
+    {
+     "title": "Economy of India and Madhya Pradesh",
+     "topics": [
+      "MP's place in the Indian economy; human resource development (education, health, skills) in MP",
+      "Progress of MP on the Sustainable Development Goals",
+      "Agriculture, industry, MSME and infrastructure in MP; Atmanirbhar MP and One District One Product",
+      "Intellectual Property Rights in MP",
+      "Recent trends in agriculture, industry and services in India",
+      "RBI, commercial banks, SEBI and NBFCs",
+      "Foreign trade policy, G-20, SAARC and ASEAN"
+     ]
+    },
+    {
+     "title": "Science, Environment and Health",
+     "topics": [
+      "Basics of the main branches of science",
+      "Important Indian scientific institutions and their achievements",
+      "Satellites, space technology and India's space achievements",
+      "Human body, nutrition, nutrients and malnutrition",
+      "Genetic diseases – sickle cell anaemia: cause, effect, diagnosis and programmes",
+      "Health policies, communicable diseases, prevention and health indicators",
+      "Sustainable development and SDGs; environment, biodiversity and ecosystems; pollution and disaster management"
+     ]
+    },
+    {
+     "title": "International, National and Madhya Pradesh Current Events",
+     "topics": [
+      "International current events",
+      "National current events",
+      "Current events of Madhya Pradesh"
+     ]
+    },
+    {
+     "title": "Information and Communication Technology",
+     "topics": [
+      "Basic computer knowledge",
+      "Electronics and ICT",
+      "Robotics, artificial intelligence and cyber security",
+      "E-governance",
+      "Internet and social networking platforms"
+     ]
+    },
+    {
+     "title": "Tribes of Madhya Pradesh – Heritage, Folk Culture and Folk Literature",
+     "topics": [
+      "Geographical distribution of tribes and constitutional provisions for tribes",
+      "Major tribes, Particularly Vulnerable Tribal Groups (PVTGs) and tribal welfare schemes",
+      "Tribal customs, traditions, arts, festivals, dialects and literature",
+      "Tribal contribution to the freedom struggle; tribal personalities, institutes, museums and publications",
+      "Folk culture and folk literature of MP"
+     ]
+    }
+   ]
+  },
+  {
+   "paper": "Prelims – Paper II: General Aptitude Test (300 marks, qualifying)",
+   "units": [
+    {
+     "title": "Comprehension",
+     "topics": [
+      "Reading passages and answering questions"
+     ]
+    },
+    {
+     "title": "Communication skill",
+     "topics": []
+    },
+    {
+     "title": "Logical reasoning and analytical ability",
+     "topics": []
+    },
+    {
+     "title": "Decision making and problem solving",
+     "topics": []
+    },
+    {
+     "title": "General mental ability",
+     "topics": []
+    },
+    {
+     "title": "Basic numeracy (generally Class X level)",
+     "topics": [
+      "Numbers and their relations, orders of magnitude",
+      "Data interpretation – charts, graphs, tables, data sufficiency"
+     ]
+    },
+    {
+     "title": "Hindi language comprehension (generally Class X level)",
+     "topics": [
+      "Hindi passages only – no English translation is given for this part"
+     ]
+    }
+   ]
+  },
+  {
+   "paper": "Mains – General Studies Paper I (History + Geography)",
+   "units": [
+    {
+     "title": "Part A – History",
+     "topics": [
+      "Indian history from the Harappan civilisation to the 10th century; 11th–18th century; Sultanate and Mughal rulers and medieval culture",
+      "Prehistoric and protohistoric MP; major dynasties of MP",
+      "Impact of British rule, Indian reactions to colonial rule, freedom movement in MP",
+      "India's emergence as a republic; Indian cultural heritage; World Heritage sites and tourism in MP",
+      "Major princely states of MP; struggles of MP's tribal heroes"
+     ]
+    },
+    {
+     "title": "Part B – Geography",
+     "topics": [
+      "Physical features and climate of India",
+      "Agriculture and water resources of India",
+      "Natural resources and industries of India",
+      "Disasters and disaster-management techniques",
+      "Geography of Madhya Pradesh"
+     ]
+    },
+    {
+     "title": "Question format (each part, 150 marks)",
+     "topics": [
+      "15 very short answers × 2 marks (about 20 words)",
+      "10 short answers × 7 marks (about 60 words)",
+      "5 long answers × 10 marks (about 200 words)"
+     ]
+    }
+   ]
+  },
+  {
+   "paper": "Mains – General Studies Paper II (Polity & Governance + Sociology)",
+   "units": [
+    {
+     "title": "Part A – Constitution, Governance, Political and Administrative Structure",
+     "topics": [
+      "Constitution of India, its concepts, federalism, judiciary, Lok Adalat and PIL",
+      "Election Commission, CAG, UPSC, MPPSC and NITI Aayog; caste, religion, class, language and gender in Indian politics",
+      "Features of democracy; community-based organisations, NGOs and SHGs; role of media; Indian political thinkers",
+      "Reorganisation of states (1956) and MP; Governor, Chief Minister, State Legislature, High Court; accountability and rights commissions",
+      "Administration of MP, local self-government, political scene, women in politics and current issues of MP"
+     ]
+    },
+    {
+     "title": "Part B – Sociology",
+     "topics": [
+      "Basic concepts of sociology",
+      "Diversity and challenges of Indian society",
+      "Rural and urban sociology",
+      "Industrialisation, globalisation, social development and population",
+      "Human resource development and social welfare schemes"
+     ]
+    }
+   ]
+  },
+  {
+   "paper": "Mains – General Studies Paper III (Economics + Science, Technology & Public Health)",
+   "units": [
+    {
+     "title": "Part A – Economics",
+     "topics": [
+      "Fundamentals of the Indian economy",
+      "Taxation and the policy landscape",
+      "Overview of the Madhya Pradesh economy",
+      "Social and economic development in MP",
+      "Statistics, data analysis and probability"
+     ]
+    },
+    {
+     "title": "Part B – Science, Technology and Public Health",
+     "topics": [
+      "General science",
+      "Computer science and mathematical science",
+      "AYUSH, One Nation One Health, Ayurveda, Yoga, Naturopathy and the sixteen sanskaras",
+      "National health programmes, Swachh Bharat Mission, Ayushman Bharat, biomarkers and primary health care",
+      "Environment protection, solid waste management, water security and conservation"
+     ]
+    }
+   ]
+  },
+  {
+   "paper": "Mains – General Studies Paper IV (Philosophy, Psychology, Administration + Entrepreneurship & Management)",
+   "units": [
+    {
+     "title": "Part A – Philosophy, Psychology, Public Administration and Case Study",
+     "topics": [
+      "Indian Shaddarshan, philosophers, thinkers and social reformers",
+      "Nation building and moral concepts",
+      "Human behaviour and psychotherapy",
+      "Moral values in public administration",
+      "Case study based on Part A"
+     ]
+    },
+    {
+     "title": "Part B – Entrepreneurship, Management, Personality Development and Case Study",
+     "topics": [
+      "Concept and development of entrepreneurship",
+      "Business organisations and management",
+      "Administration and management",
+      "Overall personality development",
+      "Case study based on Part B"
+     ]
+    },
+    {
+     "title": "Question format (each part, 150 marks)",
+     "topics": [
+      "16 very short answers × 2 marks",
+      "8 short answers × 7 marks",
+      "4 long answers × 11 marks",
+      "1 case study × 18 marks"
+     ]
+    }
+   ]
+  },
+  {
+   "paper": "Mains – Paper V: General Hindi and Grammar (200 marks, Hindi only)",
+   "units": [
+    {
+     "title": "Sections of the paper",
+     "topics": [
+      "Short-answer questions from the whole syllabus (25 × 3 marks)",
+      "Ras (parts and types) and chhand – doha, soratha, chaupai",
+      "Translation Hindi ↔ English and meanings of standard administrative terms",
+      "Sandhi, samas, muhavare and lokoktiyan",
+      "Basic grammar – punctuation, shabd-shakti, antonyms, one-word substitution, tatsam–tadbhav, synonyms, word pairs, spelling correction, sentence structure, word meanings",
+      "Bhav pallavan (expansion of given lines)",
+      "Major dialects of MP – Malvi, Nimadi, Bagheli and Bundeli",
+      "Unseen passage"
+     ]
+    }
+   ]
+  },
+  {
+   "paper": "Mains – Paper VI: Hindi Essay and Draft Writing (100 marks, Hindi only)",
+   "units": [
+    {
+     "title": "Sections of the paper",
+     "topics": [
+      "Main essay of about 1000 words (50 marks) on themes such as Indian knowledge tradition, Viksit Bharat 2047, Atmanirbhar Bharat, environment, science, NEP 2020, artificial intelligence, good governance, tribal development",
+      "Second essay of about 500 words on a current problem and its solution (20 marks)",
+      "Draft writing – official/semi-official letters, circulars, orders, endorsements, reminders, advertisements (15 marks)",
+      "Report, notification, memorandum and note writing (15 marks)"
+     ]
+    }
+   ]
+  }
+ ],
+ "strategy": {
+  "intro": "MPPSC rewards candidates who combine standard national-level GS with deep Madhya Pradesh knowledge and strong Hindi writing. With the 2027 scheme bringing negative marking in Prelims (−1 for every wrong answer) and more answer-writing in Mains, plan for about 10–12 months and practise both MCQs and written answers from the start.",
+  "phases": [
+   {
+    "title": "Months 1–2: Foundation",
+    "tasks": [
+     "Read the 2027 exam plan and syllabus PDF from mppsc.mp.gov.in and keep it as your checklist",
+     "Finish NCERT History, Geography, Polity, Economy and Science (classes 6–12) with short notes",
+     "Start a daily current-affairs routine covering national news and MP news (state budget, schemes, appointments)",
+     "Solve recent MPPSC Prelims papers once to understand the level"
+    ]
+   },
+   {
+    "title": "Months 3–5: Madhya Pradesh special + standard books",
+    "tasks": [
+     "Cover MP history, dynasties, geography, economy, tribes, folk arts, dialects and writers in detail",
+     "Read one standard book per GS subject (Polity, Modern History, Economy, Geography, Environment)",
+     "Prepare ICT, health, sickle cell, nutrition and space topics that the new syllabus mentions by name",
+     "Take topic-wise MCQ tests and practise elimination – with −1 per wrong answer, blind guessing is costly"
+    ]
+   },
+   {
+    "title": "Months 6–8: Mains answer writing",
+    "tasks": [
+     "Write short (20/60 words) and long (200 words) answers daily on each GS part",
+     "Prepare Paper IV theory – Indian philosophy, psychology, public administration, entrepreneurship, management – and solve case studies",
+     "Practise General Hindi grammar, translation, MP dialects, essays and official drafting every week",
+     "Revise economics and statistics/probability for GS III"
+    ]
+   },
+   {
+    "title": "Months 9–10: Prelims revision",
+    "tasks": [
+     "Revise notes 2–3 times, especially MP facts and the last 12 months of current affairs",
+     "Attempt full-length mocks for both papers; GAT is qualifying but needs 40% (30% for reserved) to clear",
+     "Practise Hindi passages for the Hindi comprehension part of Paper II"
+    ]
+   },
+   {
+    "title": "After Prelims: Mains and Interview",
+    "tasks": [
+     "Join a full-length Mains test routine immediately",
+     "Write complete papers in the given time to build speed for 150-mark parts",
+     "After Mains, prepare for the 185-mark interview – your district, MP issues, your graduation subject and current affairs"
+    ]
+   }
+  ],
+  "tips": [
+   "Madhya Pradesh topics appear in almost every Prelims unit and every Mains paper – keep a separate MP notebook.",
+   "Negative marking is now 1 mark for every wrong 3-mark question; attempt a question only when you can eliminate at least two options.",
+   "Do not ignore the qualifying cut-offs – 40% (30% for reserved categories) is needed in each Prelims and each Mains paper.",
+   "General Hindi (200) and Hindi Essay (100) are 300 of the 1500 Mains marks; practise them regularly even if your GS papers are in English.",
+   "Follow the word limits (20/60/200 words) strictly – MPPSC asks candidates to stay within them.",
+   "Read the MP Economic Survey and state budget highlights every year; they feed both Prelims and GS III."
+  ]
+ },
+ "books": [
+  {
+   "subject": "Foundation",
+   "items": [
+    [
+     "NCERT History, Geography, Polity, Economics & Science (Classes 6–12)",
+     "NCERT"
+    ]
+   ]
+  },
+  {
+   "subject": "Madhya Pradesh GK (History, Culture, Geography, Economy, Tribes)",
+   "items": [
+    [
+     "Madhya Pradesh Samanya Gyan (Hindi)",
+     "Arihant Experts (Arihant)"
+    ],
+    [
+     "Madhya Pradesh Ek Parichay (Hindi)",
+     "McGraw Hill"
+    ],
+    [
+     "Madhya Pradesh Vastunishth Samanya Gyan 5000+ MCQs (Hindi)",
+     "Ajay Sharma (Arihant)"
+    ],
+    [
+     "Know Your State Madhya Pradesh",
+     "Arihant Experts (Arihant)"
+    ],
+    [
+     "Madhya Pradesh Economic Survey & State Budget (latest)",
+     "Government of Madhya Pradesh"
+    ]
+   ]
+  },
+  {
+   "subject": "History of India",
+   "items": [
+    [
+     "A Brief History of Modern India",
+     "Rajiv Ahir (Spectrum)"
+    ],
+    [
+     "Adhunik Bharat ka Itihas (Hindi)",
+     "Rajiv Ahir (Spectrum)"
+    ],
+    [
+     "India's Struggle for Independence",
+     "Bipan Chandra (Penguin)"
+    ],
+    [
+     "India's Ancient Past",
+     "R.S. Sharma (Oxford University Press)"
+    ],
+    [
+     "History of Medieval India",
+     "Satish Chandra (Orient BlackSwan)"
+    ]
+   ]
+  },
+  {
+   "subject": "Art & Culture",
+   "items": [
+    [
+     "Indian Art and Culture",
+     "Nitin Singhania (McGraw Hill)"
+    ],
+    [
+     "Bharatiya Kala evam Sanskriti (Hindi)",
+     "Nitin Singhania (McGraw Hill)"
+    ]
+   ]
+  },
+  {
+   "subject": "Geography of India",
+   "items": [
+    [
+     "Certificate Physical and Human Geography",
+     "G.C. Leong (Oxford)"
+    ],
+    [
+     "Geography of India",
+     "Majid Husain (McGraw Hill)"
+    ],
+    [
+     "Bharat ka Bhugol (Hindi)",
+     "Majid Husain (McGraw Hill)"
+    ],
+    [
+     "School Atlas",
+     "Oxford"
+    ]
+   ]
+  },
+  {
+   "subject": "Constitutional System & Governance",
+   "items": [
+    [
+     "Indian Polity",
+     "M. Laxmikanth (McGraw Hill)"
+    ],
+    [
+     "Bharat Ki Rajvyavastha (Hindi)",
+     "M. Laxmikanth (McGraw Hill)"
+    ],
+    [
+     "Governance in India",
+     "M. Laxmikanth (McGraw Hill)"
+    ]
+   ]
+  },
+  {
+   "subject": "Economy",
+   "items": [
+    [
+     "Indian Economy",
+     "Ramesh Singh (McGraw Hill)"
+    ],
+    [
+     "Bhartiya Arthvyavastha (Hindi)",
+     "Ramesh Singh (McGraw Hill)"
+    ]
+   ]
+  },
+  {
+   "subject": "Science, Environment, Health & ICT",
+   "items": [
+    [
+     "Samanya Vigyan (Hindi)",
+     "Lucent Publications"
+    ],
+    [
+     "Science and Technology",
+     "Ravi P. Agrahari (McGraw Hill)"
+    ],
+    [
+     "Environment",
+     "Shankar IAS Academy"
+    ],
+    [
+     "Paryavaran (Hindi)",
+     "Shankar IAS Academy"
+    ]
+   ]
+  },
+  {
+   "subject": "General Studies (All-in-one)",
+   "items": [
+    [
+     "Samanya Gyan (Hindi)",
+     "Lucent Publications"
+    ]
+   ]
+  },
+  {
+   "subject": "Mains – Sociology, Philosophy, Psychology & Public Administration",
+   "items": [
+    [
+     "Indian Society",
+     "Ram Ahuja (Rawat Publications)"
+    ],
+    [
+     "Social Problems in India",
+     "Ram Ahuja (Rawat Publications)"
+    ],
+    [
+     "Lok Prashasan (Hindi)",
+     "B.L. Fadia & Kuldeep Fadia (Sahitya Bhawan)"
+    ],
+    [
+     "Lexicon for Ethics, Integrity & Aptitude",
+     "Chronicle"
+    ],
+    [
+     "Ethics, Integrity and Aptitude",
+     "G. Subba Rao & P.N. Roy Chowdhury (Access Publishing)"
+    ]
+   ]
+  },
+  {
+   "subject": "General Aptitude Test (Paper II)",
+   "items": [
+    [
+     "Quantitative Aptitude for Competitive Examinations",
+     "R.S. Aggarwal (S. Chand)"
+    ],
+    [
+     "A Modern Approach to Verbal & Non-Verbal Reasoning",
+     "R.S. Aggarwal (S. Chand)"
+    ],
+    [
+     "Analytical Reasoning",
+     "M.K. Pandey (BSC Publishing)"
+    ],
+    [
+     "MPPSC 15 Practice Sets & Solved Papers – Paper II General Aptitude Test (Hindi)",
+     "Arihant Experts (Arihant)"
+    ]
+   ]
+  },
+  {
+   "subject": "General Hindi, Essay & Draft Writing (Mains)",
+   "items": [
+    [
+     "Adhunik Hindi Vyakaran aur Rachna (Hindi)",
+     "Vasudev Nandan Prasad (Bharati Bhawan)"
+    ],
+    [
+     "Samanya Hindi (Hindi)",
+     "Lucent Publications"
+    ],
+    [
+     "Hindi Vyakaran (Hindi)",
+     "Kamta Prasad Guru"
+    ],
+    [
+     "Nibandh Drishti (Hindi)",
+     "Drishti Publications"
+    ]
+   ]
+  },
+  {
+   "subject": "Previous Year Papers",
+   "items": [
+    [
+     "MPPSC Pre Exam Samanya Adhyayan & Aptitude Test Chapterwise Solved Papers (Hindi)",
+     "Arihant Experts (Arihant)"
+    ],
+    [
+     "MPPSC State Service Pre Exam General Studies & Aptitude Test Chapterwise Solved Papers",
+     "Arihant Experts (Arihant)"
+    ],
+    [
+     "MPPSC Mains Exam Solved Papers (Hindi)",
+     "Arihant Experts (Arihant)"
+    ],
+    [
+     "MPPSC Mains Previous Year Solved Papers (Year-wise)",
+     "Disha Experts (Disha Publication)"
+    ]
+   ]
+  },
+  {
+   "subject": "Practice Sets / Mock Papers",
+   "items": [
+    [
+     "MPPSC 15 Practice Sets & Solved Papers – Paper I General Studies (Hindi)",
+     "Arihant Experts (Arihant)"
+    ]
+   ]
+  }
+ ],
+ "notes": [],
+ "mock_exam_keys": [
+  "upsc-cse-prelims-gs-1"
+ ],
+ "mock_topics": [
+  "Madhya Pradesh GK",
+  "Constitution & Panchayati Raj",
+  "Ancient History",
+  "Medieval History",
+  "Modern History",
+  "Art & Culture",
+  "Indian Geography",
+  "Economy",
+  "Environment",
+  "Physics",
+  "Chemistry",
+  "Biology",
+  "Current Affairs",
+  "Static GK",
+  "Data Interpretation",
+  "Number System",
+  "Percentage",
+  "Coding-Decoding",
+  "Blood Relation",
+  "Direction"
+ ],
+ "pyq_keywords": [
+  "MPPSC"
+ ],
+ "job_search": "MPPSC",
+ "faqs": [
+  [
+   "What is the new MPPSC State Service exam pattern for 2027?",
+   "As per MPPSC's notice dated 26 November 2026, Prelims has two objective papers (General Studies and General Aptitude Test) of 100 questions and 300 marks each with negative marking. Mains has six descriptive papers of 1500 marks, and the interview carries 185 marks – 1685 marks in total for the final merit."
+  ],
+  [
+   "Is there negative marking in MPPSC Prelims?",
+   "Yes, under the 2027 scheme. Each correct answer gets 3 marks and 1 mark is deducted for each wrong answer (score = 3R − W)."
+  ],
+  [
+   "Is MPPSC Prelims Paper II (GAT) qualifying?",
+   "Yes, for the State Service it is qualifying – its marks are not added to the Prelims merit, but you must score the minimum qualifying percentage. For the State Forest Service, marks of both papers are added."
+  ],
+  [
+   "What are the minimum qualifying marks in MPPSC?",
+   "40% in each paper for unreserved candidates (including unreserved women) and 30% for SC, ST, OBC, EWS and PwD candidates – in both Prelims papers and every Mains paper."
+  ],
+  [
+   "Can I write MPPSC Mains in English?",
+   "General Studies Papers I–IV can be written in Hindi or English. Paper V (General Hindi and Grammar) and Paper VI (Hindi Essay and Draft Writing) must be written in Hindi."
+  ],
+  [
+   "Can candidates from other states apply for MPPSC?",
+   "Yes. However, reservation and age relaxation benefits are given only to bona fide residents of Madhya Pradesh. Check the age limit for your category in the latest advertisement."
+  ],
+  [
+   "Are Prelims marks counted in the final MPPSC merit?",
+   "No. Prelims is only a screening test. The final selection list is based on Mains (1500) + Interview (185) marks."
+  ],
+  [
+   "Are Employment Junction MPPSC mock tests free?",
+   "Yes – all syllabus pages, notes, previous year papers and mock tests, including Madhya Pradesh GK tests, are 100% free with no login."
+  ]
+ ],
+ "sources": [
+  "https://mppsc.mp.gov.in",
+  "https://mppsc.mp.gov.in/uploads/files/Exam_Plan_and_Syllabus_State_Service_Examination_2027_Dated_26_11_2026.pdf"
+ ],
+ "last_checked": "2026-11-29",
+ "official_verified": false,
+ "linked_notes": [
+  [
+   "upsc-cse",
+   "indian-polity"
+  ],
+  [
+   "upsc-cse",
+   "modern-history"
+  ],
+  [
+   "upsc-cse",
+   "ancient-medieval-history"
+  ],
+  [
+   "upsc-cse",
+   "art-culture"
+  ],
+  [
+   "upsc-cse",
+   "indian-geography"
+  ],
+  [
+   "upsc-cse",
+   "indian-economy"
+  ],
+  [
+   "upsc-cse",
+   "environment-ecology"
+  ],
+  [
+   "upsc-cse",
+   "science-technology"
+  ]
+ ],
+ "deep": {
+  "syllabus": {
+   "intro": [
+    "The MPPSC State Service syllabus changed for the 2027 exam (notice dated 26 November 2026). Prelims Paper I now has named units on the Indian knowledge tradition, tribes of Madhya Pradesh, ICT and public health topics such as sickle cell anaemia, and the Mains General Studies papers are split into two parts of 150 marks each. Study from the new syllabus PDF, not from older guides built on the previous scheme.",
+    "Madhya Pradesh is present in nearly every unit – its dynasties, freedom struggle, geography, economy, tribes, dialects and writers. This page ranks the units by weight for both stages, shows where Prelims and Mains overlap, and lists the new or unusual areas that candidates tend to skip. Because the scheme is new, treat the official syllabus as the final word whenever a book or coaching note differs."
+   ],
+   "sections": [
+    {
+     "h": "High-priority units",
+     "points": [
+      "History, culture and literature of MP and the tribes of MP (heritage, PVTGs, folk culture, dialects) are separate Prelims units and also part of GS I and GS II in Mains.",
+      "Geography of India and MP – rivers, plateaus, forests, minerals, crops, irrigation projects – is in Prelims and in GS I Part B.",
+      "Constitutional system of India and MP, including MP's Governor, Assembly, High Court and three-tier Panchayati Raj, feeds Prelims and GS II Part A.",
+      "Economy of India and MP – SDGs, MSME, One District One Product, banking, trade – is in Prelims and GS III Part A.",
+      "Current events of MP, India and the world are a full Prelims unit and support every Mains paper."
+     ]
+    },
+    {
+     "h": "Medium and lower priority",
+     "points": [
+      "Medium: science, environment and health – the named topics such as nutrition, sickle cell anaemia, health policies and space achievements.",
+      "Medium: ICT – computers, AI, robotics, cyber security and e-governance – now a separate Prelims unit.",
+      "Medium: sociology (GS II Part B) and statistics and probability (GS III Part A).",
+      "Lower: general mental ability in GAT beyond Class X numeracy, since GAT is only qualifying for State Service."
+     ]
+    },
+    {
+     "h": "How the stages overlap",
+     "points": [
+      "Almost every Prelims Paper I unit has a matching Mains part, so one set of notes can serve both stages.",
+      "The Indian knowledge tradition in Prelims links to Indian philosophy in GS IV Part A and AYUSH and sanskaras in GS III Part B.",
+      "Tribes and folk culture of MP from Prelims are used in GS I history, GS II sociology and Hindi essays.",
+      "GAT's Hindi comprehension helps with Paper V (General Hindi), which is written in Hindi only."
+     ]
+    },
+    {
+     "h": "Units candidates skip but should not",
+     "points": [
+      "Entrepreneurship, management and personality development (GS IV Part B) – a full 150-mark part with its own 18-mark case study.",
+      "Psychology and psychotherapy basics in GS IV Part A.",
+      "MP dialects – Malvi, Nimadi, Bagheli and Bundeli – and ras and chhand in Paper V.",
+      "Official drafting – letters, circulars, orders, notifications and memoranda – in Paper VI."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "What changed in the MPPSC syllabus for 2027?",
+     "As per MPPSC's notice of 26 November 2026, Prelims papers became 300 marks each with negative marking, and new named units such as tribes of MP and ICT were added. Mains GS papers now have two 150-mark parts, and the interview carries 185 marks."
+    ],
+    [
+     "Which units matter most for MPPSC Prelims?",
+     "MP history and culture, tribes of MP, geography of India and MP, the constitutional system, economy of India and MP, and current events are the core. Science, health and ICT follow. Use the 2027 syllabus PDF to check each unit."
+    ],
+    [
+     "Is management part of the MPPSC Mains syllabus?",
+     "Yes. GS IV Part B covers entrepreneurship, business organisation and management, administration and management, and personality development, with a case study. It is worth 150 marks, so it cannot be skipped."
+    ],
+    [
+     "Are old MPPSC guides still useful for 2027?",
+     "Partly. Content on MP history, geography and polity is still useful, but the structure, marks and several units are new. Match every guide chapter with the 2027 syllabus PDF from mppsc.mp.gov.in before you rely on it."
+    ]
+   ]
+  },
+  "exam-pattern": {
+   "intro": [
+    "Under the 2027 scheme, MPPSC Prelims has two papers of 100 questions and 300 marks each: General Studies, and the General Aptitude Test (GAT). Each correct answer gets 3 marks and each wrong answer loses 1. For State Service, Mains shortlisting is based on Paper I, while GAT is only qualifying; for the State Forest Service, both papers are added.",
+    "Mains has six descriptive papers worth 1500 marks: four GS papers of 300 marks (each in two 150-mark parts), General Hindi and Grammar (200) and Hindi Essay and Draft Writing (100). The interview carries 185 marks, so the final merit is out of 1685. Every Prelims and Mains paper needs at least 40% (30% for SC, ST, OBC, EWS and PwD)."
+   ],
+   "sections": [
+    {
+     "h": "What each paper tests",
+     "points": [
+      "Prelims Paper I (2 hours): India and MP history, geography, polity, economy, science and health, ICT, tribes and current events.",
+      "GAT (2 hours): comprehension, communication, reasoning, decision making, Class X numeracy and Hindi passages without English translation.",
+      "GS I to GS IV: each 150-mark part mixes very short, short and long answers – for example, GS I parts use about 20-, 60- and 200-word answers, and GS IV parts add an 18-mark case study.",
+      "Paper V tests Hindi grammar, translation, administrative terms and MP dialects; Paper VI tests a 1000-word essay, a 500-word essay and official drafting."
+     ]
+    },
+    {
+     "h": "How marks become the final merit",
+     "points": [
+      "Up to 20 times the category-wise vacancies are called to Mains, based on Paper I (State Service).",
+      "All six Mains papers (1500 marks) count, including the two Hindi papers worth 300 marks together.",
+      "About 3 times the posts are called to the 185-mark interview; final merit = Mains + interview = 1685.",
+      "Failing the 40% (30% reserved) minimum in any single paper removes you from the merit list."
+     ]
+    },
+    {
+     "h": "Negative-marking maths and time",
+     "points": [
+      "With +3 and −1, a guess between two options has an expected gain of +1 mark, while a blind guess among four has an expected gain of zero.",
+      "So attempt when you can remove even one option, and avoid pure blind guesses that add risk without expected gain.",
+      "Each Prelims paper gives 72 seconds per question; keep 10 minutes to check the OMR.",
+      "In a 150-mark GS part, a 2-mark answer should take about 2 minutes and a 10- or 11-mark answer about 12 minutes."
+     ]
+    },
+    {
+     "h": "Common mistakes in this format",
+     "points": [
+      "Treating GAT as easy; under the new scheme it still needs 40% (30% reserved) with negative marking.",
+      "Writing beyond the 20/60/200-word limits and running out of time in the second half of a part.",
+      "Writing GS in English and neglecting Hindi practice, though Papers V and VI carry 300 marks.",
+      "Skipping the case studies, which carry 18 marks each in GS IV."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "What is the MPPSC Prelims marking scheme from 2027?",
+     "Each paper has 100 questions for 300 marks. A correct answer gets 3 marks and 1 mark is deducted for each wrong answer (score = 3R − W). Unattempted questions get zero."
+    ],
+    [
+     "Is GAT counted in MPPSC State Service merit?",
+     "No. For the State Service, GAT is qualifying and its marks are not added to the Prelims merit. You still need the minimum marks in it. For the State Forest Service, marks of both papers are added."
+    ],
+    [
+     "How are MPPSC Mains GS papers structured?",
+     "Each GS paper has 300 marks in two parts of 150 marks, each part written in 3 hours. Parts have very short, short and long answers with word limits, and GS IV parts also have an 18-mark case study."
+    ],
+    [
+     "What is the MPPSC final merit total?",
+     "Mains carries 1500 marks and the interview 185, so the final merit is out of 1685 under the 2027 scheme. Prelims is only for screening and its marks are never added to the final total."
+    ]
+   ]
+  },
+  "eligibility": {
+   "intro": [
+    "MPPSC State Service eligibility needs a bachelor's degree and a minimum age of 21, with the upper age limit and relaxations fixed by the Madhya Pradesh government and printed in each advertisement. Reservation and age relaxation are given only to bona fide residents of MP, so other-state candidates should read the general category limit carefully before applying. The upper limits can change between cycles, so never rely on an old advertisement.",
+    "Because the same Prelims also feeds the State Forest Service of Madhya Pradesh, some posts have extra degree and physical requirements. Two Mains papers must be written in Hindi, which is effectively a language requirement for every candidate. This page explains post-wise differences, a worked age example, the documents MPPSC checks, and the common reasons forms get rejected at scrutiny or verification."
+   ],
+   "sections": [
+    {
+     "h": "Post-wise differences",
+     "points": [
+      "State Service posts such as Deputy Collector, Naib Tahsildar and Janpad Panchayat CEO need any graduate degree unless the advertisement says otherwise.",
+      "State Forest Service posts (Assistant Conservator of Forest and Forest Ranger) need a degree in the subjects listed in their advertisement and have physical standards and tests.",
+      "DSP and other uniformed posts have height, chest and eyesight standards given in the advertisement.",
+      "MP domiciles get category reservation and higher age limits; others compete in the unreserved category."
+     ]
+    },
+    {
+     "h": "How age is calculated – worked example",
+     "points": [
+      "Rule: age is counted on the date fixed in the advertisement – often 1 January of the stated year.",
+      "Example: if the date is 1 January 2027, a candidate born on 15 March 2005 is 21 years 9 months old and meets the minimum age.",
+      "A candidate born on 15 March 2006 is only 20 on 1 January 2027 and cannot apply for that cycle.",
+      "For the upper limit, use the maximum for your category in the advertisement and check your age on the same date.",
+      "Relaxations for MP domiciles, reserved categories, women and government employees are applied only as listed."
+     ]
+    },
+    {
+     "h": "Documents checked",
+     "points": [
+      "Degree and marksheets showing that the qualification was completed by the required date.",
+      "High school certificate for date of birth.",
+      "MP domicile (mool niwas) certificate and caste certificate from MP's competent authority; OBC non-creamy layer and EWS certificates where claimed.",
+      "PwD, ex-servicemen and government-employee certificates, if relaxation is claimed."
+     ]
+    },
+    {
+     "h": "Common reasons for rejection",
+     "points": [
+      "Other-state candidates claiming reservation or domicile age relaxation.",
+      "Caste or EWS certificates issued by another state or outside the allowed validity.",
+      "Mismatch of name or date of birth between the form and the high school certificate.",
+      "Applying for forest posts without the required degree subjects."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "What is the minimum age for MPPSC State Service?",
+     "The minimum age is 21 years on the date fixed in the advertisement. The upper age limit and relaxations depend on domicile and category and are given in each advertisement, so check the latest one on mppsc.mp.gov.in."
+    ],
+    [
+     "Can candidates from other states apply for MPPSC?",
+     "Yes. Any Indian citizen with a graduate degree who meets the age limit can apply. Reservation and age relaxation are only for bona fide residents of MP, so other-state candidates apply in the unreserved category."
+    ],
+    [
+     "Do I need to know Hindi for MPPSC?",
+     "Yes, in practice. Paper V (General Hindi and Grammar) and Paper VI (Hindi Essay and Draft Writing) must be written in Hindi and carry 300 Mains marks together. GAT also has Hindi passages without English translation."
+    ],
+    [
+     "Are there separate rules for State Forest Service?",
+     "Yes. ACF and Forest Ranger posts use the same Prelims but need degrees in specified subjects and have physical standards. For forest posts, both Prelims papers are counted. Read the separate forest advertisement for full details."
+    ]
+   ]
+  },
+  "preparation-strategy": {
+   "intro": [
+    "The 2027 MPPSC scheme changes how you should prepare. Prelims now has −1 for each wrong 3-mark answer, so accuracy matters more than before. Mains has eight GS parts of 150 marks with strict word limits, plus 300 marks of Hindi papers. A plan that only reads books, without daily MCQ practice and answer writing, will not work for this pattern.",
+    "The timetables below divide each day between national GS, MP-specific units, Hindi and writing. They also show what repeaters from the old pattern should change, how to use the last 30 days before Prelims, and how to use MPPSC previous papers when the scheme has just changed. Adjust the hours to your situation, but keep MCQs, writing and Hindi in every week."
+   ],
+   "sections": [
+    {
+     "h": "Sample daily timetable",
+     "points": [
+      "Full-time (8–9 hours): 2 hours national GS, 1.5 hours MP history, geography, tribes and economy, 1 hour news, 1.5 hours answer writing (two parts' short answers), 1 hour MCQs, 1 hour Hindi grammar or essay.",
+      "Working aspirant (4–5 hours): 45 minutes of news in the morning; in the evening 1.5 hours GS or MP topics, 45 minutes MCQs and 45 minutes answer writing.",
+      "Weekend: one Hindi essay with one official draft, one GAT practice set and one GS test.",
+      "Revise your MP notebook every week."
+     ]
+    },
+    {
+     "h": "First attempt vs repeat attempt",
+     "points": [
+      "First attempt: build MP basics from official sources and standard books; start short answers in the third month.",
+      "Repeaters from the old scheme: add the new units (ICT, tribes, health topics, entrepreneurship and management) and practise with negative marking.",
+      "Failed Mains: check which GS part was weakest and practise its exact word limits.",
+      "Reached interview: keep writing and prepare MP issues and your district for the 185-mark interview."
+     ]
+    },
+    {
+     "h": "Last 30 days before Prelims",
+     "points": [
+      "Days 1–10: revise MP units and polity; one full mock of both papers every two days.",
+      "Days 11–20: revise geography, economy, science, health and ICT, and 12 months of MP and national news.",
+      "Days 21–27: timed mocks with 3R − W scoring; note how many blind guesses you made.",
+      "Days 28–30: short notes, Hindi passages and rest."
+     ]
+    },
+    {
+     "h": "Using MPPSC previous papers",
+     "points": [
+      "Old Prelims papers still show the MP facts MPPSC likes – dynasties, tribes, rivers, schemes – so classify them by unit.",
+      "Score old papers with the new 3R − W rule to practise careful attempts.",
+      "Use old Mains questions for content, but rewrite answers in the new word limits of each part.",
+      "Read the 2027 syllabus PDF along with old papers to see what is new and has no previous questions yet."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "How should I change my MPPSC strategy for 2027?",
+     "Practise MCQs with the new −1 negative marking, cover the new syllabus units, and write answers in the word limits given for each 150-mark GS part, such as 20/60/200 words in GS I. Also give regular time to the two Hindi papers, which carry 300 marks."
+    ],
+    [
+     "How long does MPPSC preparation take?",
+     "Most first-time candidates need about 10–12 months for Prelims and Mains together. Working aspirants may need longer. Since MPPSC plans more than one State Service exam a year from 2027, follow the latest calendar."
+    ],
+    [
+     "Are old MPPSC previous papers useful now?",
+     "Yes, for content. MP history, geography, tribes and polity questions still repeat in style. But score them with the new 3R − W rule and match them to the new syllabus, since the pattern changed."
+    ],
+    [
+     "Can I write MPPSC Mains in English?",
+     "GS Papers I to IV can be written in Hindi or English. Papers V and VI must be written in Hindi. Many English-medium candidates still lose marks by not practising Hindi writing early."
+    ]
+   ]
+  },
+  "books": {
+   "intro": [
+    "For MPPSC, standard books such as Laxmikanth, Spectrum, Singhania, Leong, Ramesh Singh and Shankar IAS cover the national units. The Madhya Pradesh part – history, tribes, folk culture, geography, economy and schemes – is best built from official state publications, the MP Economic Survey and the state budget, since private guides often carry outdated data. Keep one MP notebook and update it every year.",
+    "The two Hindi papers need a grammar book and regular writing, and GAT needs R.S. Aggarwal-type practice. This page explains which parts of each book matter for the 2027 syllabus, the order of reading, what is enough, and the free official resources to use. A short, fixed list revised several times is the safest approach to a newly changed syllabus."
+   ],
+   "sections": [
+    {
+     "h": "How to use each book for MPPSC",
+     "points": [
+      "NCERTs: read History, Geography, Polity, Economics fully; for Science, cover nutrition, human body, diseases and environment chapters linked to the health units.",
+      "Laxmikanth: Constitution, Union executive, Parliament, judiciary, constitutional bodies and Panchayati Raj; add MP's institutions from state sources.",
+      "Nitin Singhania: art forms, literature, festivals and heritage sites for Indian cultural heritage; add MP's World Heritage sites and folk arts.",
+      "Ramesh Singh: banking, RBI, SEBI, NBFCs, trade and taxation for Prelims economy and GS III Part A.",
+      "Vasudev Nandan Prasad: sandhi, samas, muhavare, lokoktiyan, synonyms and spelling for Paper V."
+     ]
+    },
+    {
+     "h": "Reading order",
+     "points": [
+      "Months 1–2: NCERTs and the 2027 syllabus, with MP history and geography basics.",
+      "Months 3–4: Laxmikanth, Spectrum, Leong and Singhania, plus MP tribes and folk culture.",
+      "Months 5–6: Ramesh Singh with the MP Economic Survey and budget, and Shankar IAS.",
+      "From month 3: daily Hindi grammar and weekly GAT practice from R.S. Aggarwal."
+     ]
+    },
+    {
+     "h": "What is enough",
+     "points": [
+      "One standard book per subject plus official MP data, revised three times, is enough.",
+      "For Mains-only parts such as psychology, entrepreneurship and management, short notes for each syllabus line are enough.",
+      "For ICT and health units, NCERT basics plus current developments are enough.",
+      "For Hindi drafting, learning the formats of letters, orders, circulars and notifications and writing them weekly is enough."
+     ]
+    },
+    {
+     "h": "Free official resources",
+     "points": [
+      "mppsc.mp.gov.in: the 2027 exam plan and syllabus PDF, previous papers, answer keys and notices.",
+      "Government of MP: Economic Survey and budget documents.",
+      "MP government department websites for schemes, including tribal welfare programmes.",
+      "NCERT e-books on the official NCERT portal."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "Which book is best for MP GK?",
+     "There is no official MP GK book. Build MP notes from official sources – the MP Economic Survey, budget documents and department websites – along with one standard MP GK book. Update figures every year, as guides often carry old data."
+    ],
+    [
+     "Which books cover tribes of MP?",
+     "Use official MP tribal welfare department material, state publications and one MP GK book for tribes, PVTGs, festivals, arts and tribal personalities. Prelims now has a separate unit on tribes of MP, so cover it fully."
+    ],
+    [
+     "Do I need books for entrepreneurship and management?",
+     "Short notes covering each line of GS IV Part B are enough – entrepreneurship, business organisation, management principles and personality development. Practise the case study format along with the theory."
+    ],
+    [
+     "Where can I get MPPSC previous papers?",
+     "MPPSC publishes papers and answer keys on mppsc.mp.gov.in. Employment Junction also lists MPPSC previous year papers for free with no login. Score them with the new 3R − W rule for practice."
+    ]
+   ]
+  },
+  "mock-tests": {
+   "intro": [
+    "MPPSC mocks need to change with the 2027 scheme. Prelims is now 3 marks per correct answer and −1 per wrong answer in both papers, with a 40% minimum (30% reserved) in each. A candidate who guesses freely can lose the qualifying mark in GAT or the cut-off in Paper I. Mocks are the place to learn how many questions to attempt, and the old habit of attempting everything must be dropped.",
+    "Employment Junction offers free topic-wise tests in MP GK, polity, history, geography, economy, environment, science, current affairs and GAT topics such as data interpretation, number system, percentage, coding-decoding, blood relation and direction problems, plus a full-length General Studies mock. Use them as described below, score yourself with the 3R − W rule, and record your section-wise accuracy after every test."
+   ],
+   "sections": [
+    {
+     "h": "When to start and how many",
+     "points": [
+      "Start topic-wise tests in the third month, after each subject is complete.",
+      "Start full-length mocks of both Prelims papers 3–4 months before the exam; 20–25 sets are enough.",
+      "In the last month, take a full mock every two days and analyse it the next day.",
+      "For Mains, write at least 4–5 full tests for each GS part and the two Hindi papers."
+     ]
+    },
+    {
+     "h": "Section-wise analysis",
+     "points": [
+      "Split Paper I into MP units (history, geography, tribes, economy, current events) and national units.",
+      "For GAT, track numeracy, reasoning and Hindi comprehension separately.",
+      "Note how many wrong answers came from blind guesses; with −1 each, they cancel your correct answers.",
+      "Rewrite the facts behind every wrong answer into your MP or subject notes."
+     ]
+    },
+    {
+     "h": "Attempt strategy for the 3R − W pattern",
+     "points": [
+      "Attempt every question where you can remove at least one option; avoid pure blind guesses.",
+      "In GAT, secure the 40% (30% reserved) mark first with easy questions, then take harder ones.",
+      "In Paper I, answer MP questions you know first, since they are often quick.",
+      "Fill the OMR in batches and keep 10 minutes for checking."
+     ]
+    },
+    {
+     "h": "Using our free tests",
+     "points": [
+      "Start with the MP GK test to see your state-level gaps.",
+      "Use GAT topic tests (number system, percentage, data interpretation, reasoning) weekly.",
+      "Use the full-length GS mock for timing practice and score it as 3R − W.",
+      "Repeat each test after two weeks; they are free and need no login."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "How many mock tests are needed for MPPSC Prelims?",
+     "About 20–25 full sets of both papers, plus topic-wise tests, are enough for most candidates. Score every mock with the 3R − W rule and track how many blind guesses you made in each section."
+    ],
+    [
+     "Should I attempt all questions in MPPSC Prelims?",
+     "No. With −1 for a wrong 3-mark answer, a pure blind guess has zero expected gain. Attempt questions where you can remove at least one option, and leave the rest blank."
+    ],
+    [
+     "Are Employment Junction MPPSC tests free?",
+     "Yes. All topic-wise tests, including MP GK and GAT topics, and the full-length GS mock are free with no login. You can repeat them as often as you like on any device."
+    ],
+    [
+     "When should I start MPPSC Mains test series?",
+     "Write a few full GS parts and Hindi papers before Prelims, then start a regular Mains test routine right after Prelims. Practise the word limits of each part and the case studies in GS IV."
+    ]
+   ]
+  }
+ }
+}

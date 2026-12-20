@@ -1,0 +1,174 @@
+{
+  "id": "quantitative-aptitude",
+  "order": 10,
+  "title": "Quantitative Aptitude Formulas & Shortcuts for SSC, Railway & Police",
+  "intro": "These notes collect the formulas and short methods that come up again and again in the maths section of SSC CGL, CHSL, MTS, GD and CPO, Railway (NTPC, Group D, ALP) and state Police constable and SI exams. Each point gives a rule with a small worked example, so learn the formula, redo the example yourself, and then practise timed questions on that topic. Use the quick revision list on the day before the exam.",
+  "sections": [
+    {
+      "h": "Number System, Divisibility, HCF and LCM",
+      "points": [
+        "Natural numbers start from 1, whole numbers start from 0, and integers include negative numbers, zero and positive numbers; 1 is neither prime nor composite and 2 is the only even prime.",
+        "Divisibility by 3 or 9: the sum of the digits must be divisible by 3 or 9, for example 4572 has digit sum 18, so it is divisible by both 3 and 9.",
+        "Divisibility by 4 or 8: the number formed by the last two digits must be divisible by 4, and the number formed by the last three digits must be divisible by 8, for example 123456 is divisible by 8 because 456 = 8 × 57.",
+        "Divisibility by 11: the difference between the sum of digits at odd places and the sum at even places must be 0 or a multiple of 11, for example 2728 gives (2 + 2) − (7 + 8) = −11, so 2728 is divisible by 11.",
+        "Since 1001 = 7 × 11 × 13, any six-digit number of the form abcabc (such as 345345) is always divisible by 7, 11, 13 and 1001.",
+        "If N = aᵖ × bᵠ × cʳ (prime factorisation), the number of factors of N is (p + 1)(q + 1)(r + 1), for example 360 = 2³ × 3² × 5 has 4 × 3 × 2 = 24 factors.",
+        "For two numbers, HCF × LCM = product of the numbers, for example HCF(12, 18) = 6 and LCM = 36, and 6 × 36 = 12 × 18 = 216.",
+        "For fractions, HCF = HCF of numerators ÷ LCM of denominators, and LCM = LCM of numerators ÷ HCF of denominators.",
+        "The greatest number that divides a, b and c leaving the same remainder is the HCF of their differences, for example for 43, 91 and 183 it is HCF(48, 92, 140) = 4; the smallest number that leaves remainder r when divided by x, y and z is LCM(x, y, z) + r, for example 24 + 5 = 29 for divisors 6, 8 and 12.",
+        "Unit digits of powers repeat in cycles of at most 4, so divide the power by 4 and use the remainder, for example 7⁹⁵ has remainder 3, so its unit digit equals that of 7³ = 343, which is 3; also Σn = n(n + 1)/2, Σn² = n(n + 1)(2n + 1)/6 and Σn³ = [n(n + 1)/2]²."
+      ]
+    },
+    {
+      "h": "Percentage, Profit, Loss and Discount",
+      "points": [
+        "Learn fraction–percentage equivalents by heart: 1/2 = 50%, 1/3 = 33⅓%, 1/4 = 25%, 1/5 = 20%, 1/6 = 16⅔%, 1/7 ≈ 14.28%, 1/8 = 12.5%, 1/9 = 11.11%, 1/11 = 9.09%.",
+        "Two successive changes of a% and b% give a net change of a + b + ab/100 per cent (use minus sign for a decrease), for example +20% then −10% gives 20 − 10 − 2 = +8%.",
+        "If the price of an item rises by r%, consumption must fall by r/(100 + r) × 100% to keep spending the same, for example a 25% rise needs a 25/125 × 100 = 20% cut.",
+        "Population or value growing at r% per year becomes P(1 + r/100)ⁿ after n years, for example 10000 at 10% for 2 years becomes 12100.",
+        "Profit % = (SP − CP)/CP × 100 and Loss % = (CP − SP)/CP × 100, always calculated on cost price, for example CP 400 and SP 500 gives a 25% profit.",
+        "Discount is always calculated on the marked price (MP), and SP = MP × (1 − discount/100), for example MP 1000 with successive discounts of 20% and 10% gives SP = 720, which equals a single discount of 20 + 10 − 2 = 28%.",
+        "If a shopkeeper marks goods x% above cost and gives a y% discount, profit % = x − y − xy/100, for example 40% markup and 10% discount gives 40 − 10 − 4 = 26% profit.",
+        "When two articles are sold at the same SP, one at x% profit and the other at x% loss, there is always a net loss of x²/100 per cent, for example x = 10 gives a 1% loss.",
+        "A dishonest dealer who gives 900 g instead of 1 kg at cost price gains (error/true value given) × 100 = 100/900 × 100 = 11.11%."
+      ]
+    },
+    {
+      "h": "Simple Interest and Compound Interest",
+      "points": [
+        "Simple Interest SI = P × R × T/100, for example 5000 at 8% per annum for 3 years gives SI = 1200 and amount 6200.",
+        "Under SI, if a sum becomes n times in T years, the rate is R = (n − 1) × 100/T, for example a sum that doubles in 5 years is at 20% per annum.",
+        "Compound amount A = P(1 + R/100)ᵀ and CI = A − P, for example 10000 at 10% for 2 years gives A = 12100 and CI = 2100.",
+        "For 2 years, CI − SI = P(R/100)², for example 10000 at 10% gives a difference of 100.",
+        "For 3 years, CI − SI = P × R² × (300 + R)/100³, for example 10000 at 10% gives a difference of 310.",
+        "For half-yearly compounding, halve the rate and double the number of periods, for example 8000 at 10% per annum compounded half-yearly for 1 year gives 8000 × 1.05² = 8820.",
+        "For quarterly compounding, use rate R/4 and 4T periods.",
+        "Under CI, if a sum becomes 2 times in n years, it becomes 4 times in 2n years and 8 times in 3n years.",
+        "In CI, the interest of each year is R% more than the interest of the previous year, so successive years' interests form a geometric progression with ratio (1 + R/100)."
+      ]
+    },
+    {
+      "h": "Ratio, Proportion, Partnership, Mixture, Average and Ages",
+      "points": [
+        "To combine ratios, make the common term equal, for example a : b = 2 : 3 and b : c = 4 : 5 gives a : b : c = 8 : 12 : 15.",
+        "The mean proportional of a and b is √(ab), the third proportional of a and b is b²/a, and the fourth proportional of a, b, c is bc/a, for example the mean proportional of 4 and 9 is 6 and the third proportional of 4 and 6 is 9.",
+        "In partnership, profit is shared in the ratio of capital × time, for example A investing 5000 for 12 months and B investing 6000 for 8 months share profit in the ratio 60000 : 48000 = 5 : 4.",
+        "Rule of alligation: if items costing c₁ (cheaper) and c₂ (dearer) are mixed to get mean price m, the ratio of quantities is (c₂ − m) : (m − c₁), for example rice at 40 and 60 mixed to sell at a mean of 52 needs the ratio 8 : 12 = 2 : 3.",
+        "Replacement formula: if x litres are taken out of a vessel holding V litres of pure liquid and replaced with water n times, the pure liquid left = V(1 − x/V)ⁿ, for example 40 L milk with 4 L replaced twice leaves 32.4 L milk.",
+        "Average = sum of observations ÷ number of observations, and the average of consecutive numbers (or any arithmetic progression) is (first + last)/2.",
+        "If the average of 5 numbers is 20 and it becomes 18 after one number is removed, the removed number is 5 × 20 − 4 × 18 = 28.",
+        "When equal distances are covered at speeds x and y, the average speed is 2xy/(x + y), not (x + y)/2, for example 40 km/h and 60 km/h give 48 km/h.",
+        "For age questions, assume present ages as multiples of one variable, for example if ages are in the ratio 3 : 4 now and 4 : 5 after 5 years, then (3x + 5)/(4x + 5) = 4/5 gives x = 5 and ages 15 and 20.",
+        "The difference between two people's ages never changes with time, which is a quick check for any age answer."
+      ]
+    },
+    {
+      "h": "Time and Work, Pipes and Cisterns",
+      "points": [
+        "If A finishes a work in a days, A's one-day work is 1/a; working together, A and B take ab/(a + b) days, for example 10 and 15 days give 6 days together.",
+        "The LCM method is fastest: take total work = LCM of the days, find each person's daily units, and divide, for example with 10 and 15 days take 30 units, A does 3 and B does 2 per day, so together 30/5 = 6 days.",
+        "Man-days rule: M₁ × D₁ × H₁/W₁ = M₂ × D₂ × H₂/W₂, for example 10 men doing a job in 12 days means 15 men need 10 × 12/15 = 8 days.",
+        "If A is k times as efficient as B, A takes 1/k of B's time to do the same work.",
+        "Wages for a joint job are divided in the ratio of work done, which equals the ratio of efficiencies when all work for the same number of days.",
+        "Pipes and cisterns follow the same logic, with an emptying pipe (outlet) treated as negative work, for example a pipe filling in 20 hours and another emptying in 30 hours together fill the tank in 1/(1/20 − 1/30) = 60 hours.",
+        "If two pipes fill a tank in x and y hours, together they take xy/(x + y) hours, for example 12 and 24 hours give 8 hours.",
+        "When workers join or leave midway, add up the work done in each phase separately until the total equals 1 (or the LCM units)."
+      ]
+    },
+    {
+      "h": "Speed, Time and Distance, Trains and Boats",
+      "points": [
+        "Distance = Speed × Time; to convert km/h to m/s multiply by 5/18 and to convert m/s to km/h multiply by 18/5, for example 72 km/h = 20 m/s.",
+        "If speed is constant, distance is proportional to time; if distance is constant, speed and time are inversely proportional.",
+        "A train crossing a pole, a person or a signal post covers its own length, and a train crossing a platform or bridge covers its own length plus the platform length, for example a 200 m train at 72 km/h crosses a pole in 10 s and a 300 m platform in 25 s.",
+        "Relative speed is the sum of speeds when bodies move in opposite directions and the difference when they move in the same direction.",
+        "Two trains of lengths 150 m and 100 m running towards each other at 54 km/h and 36 km/h have a relative speed of 90 km/h = 25 m/s, so they cross in 250/25 = 10 seconds.",
+        "In boats and streams, downstream speed = boat speed + stream speed and upstream speed = boat speed − stream speed.",
+        "Boat speed in still water = (downstream + upstream)/2 and stream speed = (downstream − upstream)/2, for example downstream 15 km/h and upstream 9 km/h give boat 12 km/h and stream 3 km/h.",
+        "If two people start at the same time from points A and B towards each other and after meeting take a and b hours to reach their destinations, then (speed of first) : (speed of second) = √b : √a.",
+        "In a race, 'A beats B by x metres' means that when A reaches the finish line, B is x metres behind."
+      ]
+    },
+    {
+      "h": "Mensuration (2D and 3D)",
+      "points": [
+        "Area of a triangle = ½ × base × height, and by Heron's formula √[s(s − a)(s − b)(s − c)] with s = (a + b + c)/2, for example sides 13, 14 and 15 give area 84.",
+        "An equilateral triangle of side a has area (√3/4)a², height (√3/2)a, and its inradius and circumradius are a/(2√3) and a/√3.",
+        "Rectangle: area = l × b, perimeter = 2(l + b), diagonal = √(l² + b²); square: area = a², diagonal = a√2.",
+        "Rhombus area = ½ × d₁ × d₂ and side = ½√(d₁² + d₂²), for example diagonals 10 and 24 give area 120 and side 13; trapezium area = ½ × (sum of parallel sides) × height.",
+        "Circle: area = πr² and circumference = 2πr, for example r = 7 with π = 22/7 gives area 154 and circumference 44; sector area = (θ/360) × πr² and arc length = (θ/360) × 2πr.",
+        "Cube of side a: volume a³, total surface area 6a², diagonal a√3; cuboid: volume lbh, total surface area 2(lb + bh + hl), diagonal √(l² + b² + h²), for example 3 × 4 × 12 has diagonal 13.",
+        "Cylinder: volume πr²h, curved surface area 2πrh, total surface area 2πr(r + h), for example r = 7 and h = 10 give volume 1540 and CSA 440.",
+        "Cone: volume ⅓πr²h, slant height l = √(r² + h²), curved surface area πrl, total surface area πr(l + r).",
+        "Sphere: volume (4/3)πr³ and surface area 4πr², for example r = 21 gives volume 38808 and surface area 5544; hemisphere: volume (2/3)πr³, CSA 2πr², TSA 3πr².",
+        "When a solid is melted and recast into other shapes, the volume stays the same, so number of new pieces = volume of original ÷ volume of one piece."
+      ]
+    },
+    {
+      "h": "Algebra Identities",
+      "points": [
+        "(a + b)² = a² + 2ab + b², (a − b)² = a² − 2ab + b², and a² − b² = (a + b)(a − b).",
+        "a² + b² = (a + b)² − 2ab, for example if a + b = 7 and ab = 12, then a² + b² = 49 − 24 = 25.",
+        "(a + b)³ = a³ + b³ + 3ab(a + b) and (a − b)³ = a³ − b³ − 3ab(a − b).",
+        "a³ + b³ = (a + b)(a² − ab + b²) and a³ − b³ = (a − b)(a² + ab + b²).",
+        "(a + b + c)² = a² + b² + c² + 2(ab + bc + ca).",
+        "a³ + b³ + c³ − 3abc = (a + b + c)(a² + b² + c² − ab − bc − ca), so if a + b + c = 0 then a³ + b³ + c³ = 3abc, for example 1, 2 and −3 give 1 + 8 − 27 = −18 = 3 × 1 × 2 × (−3).",
+        "If x + 1/x = k, then x² + 1/x² = k² − 2 and x³ + 1/x³ = k³ − 3k, for example k = 3 gives 7 and 18.",
+        "For ax² + bx + c = 0, the roots are [−b ± √(b² − 4ac)]/2a, their sum is −b/a and their product is c/a, for example x² − 5x + 6 = 0 has roots 2 and 3.",
+        "The discriminant D = b² − 4ac decides the roots: D > 0 gives two real unequal roots, D = 0 gives equal roots and D < 0 gives no real roots."
+      ]
+    },
+    {
+      "h": "Geometry: Triangles, Circles and Polygons",
+      "points": [
+        "The sum of angles of a triangle is 180°, and an exterior angle equals the sum of the two interior opposite angles.",
+        "Pythagoras theorem: in a right triangle, (hypotenuse)² = (base)² + (perpendicular)²; common triplets are (3, 4, 5), (5, 12, 13), (8, 15, 17) and (7, 24, 25).",
+        "The centroid (meeting point of medians) divides each median in the ratio 2 : 1 from the vertex; the incentre is the meeting point of angle bisectors and the circumcentre is the meeting point of perpendicular bisectors of the sides.",
+        "In a right triangle, the circumcentre is the mid-point of the hypotenuse, so the circumradius is half the hypotenuse.",
+        "Similar triangles have equal corresponding angles, and the ratio of their areas equals the square of the ratio of their corresponding sides.",
+        "The angle subtended by an arc at the centre is twice the angle it subtends at any point on the remaining part of the circle, and the angle in a semicircle is 90°.",
+        "A tangent is perpendicular to the radius at the point of contact, and the two tangents drawn from an outside point to a circle are equal in length.",
+        "Opposite angles of a cyclic quadrilateral add up to 180°.",
+        "For a polygon with n sides, the sum of interior angles is (n − 2) × 180°, each interior angle of a regular polygon is (n − 2) × 180°/n (120° for a hexagon), each exterior angle is 360°/n, and the number of diagonals is n(n − 3)/2 (20 for an octagon).",
+        "If each exterior angle of a regular polygon is 24°, the polygon has 360/24 = 15 sides."
+      ]
+    },
+    {
+      "h": "Trigonometry and Data Interpretation Tips",
+      "points": [
+        "Standard values: sin 0° = 0, sin 30° = 1/2, sin 45° = 1/√2, sin 60° = √3/2, sin 90° = 1, and cos values run in the reverse order (cos 0° = 1, cos 90° = 0).",
+        "tan 30° = 1/√3, tan 45° = 1, tan 60° = √3, and tan 90° is not defined.",
+        "Basic identities: sin²θ + cos²θ = 1, 1 + tan²θ = sec²θ and 1 + cot²θ = cosec²θ.",
+        "Complementary angles: sin(90° − θ) = cos θ, tan(90° − θ) = cot θ and sec(90° − θ) = cosec θ, so for example sin 40°/cos 50° = 1.",
+        "The maximum value of a sin θ + b cos θ is √(a² + b²) and the minimum is −√(a² + b²), for example 3 sin θ + 4 cos θ lies between −5 and 5.",
+        "In heights and distances, tan θ = height/horizontal distance; at an angle of elevation of 45° the height equals the distance, and at 30° and 60° use the ratio 1 : √3.",
+        "In data interpretation, read the units, the scale and the base year of the table or graph before calculating anything.",
+        "Percentage growth = (new − old)/old × 100, for example a rise from 120 to 150 is a 25% growth; do not confuse percentage change with the absolute change.",
+        "Use approximation in DI: round figures to convenient numbers and compare fractions by cross-multiplication when the options are far apart, and calculate exactly only when the options are close.",
+        "Keep √2 ≈ 1.414 and √3 ≈ 1.732 handy for mensuration, geometry and trigonometry questions."
+      ]
+    }
+  ],
+  "quick_revision": [
+    "1 is neither prime nor composite; 2 is the only even prime.",
+    "Number of factors of aᵖbᵠcʳ = (p + 1)(q + 1)(r + 1).",
+    "HCF × LCM = product of two numbers.",
+    "Successive change a% and b%: net = a + b + ab/100.",
+    "Profit and loss are on CP; discount is on MP.",
+    "Same SP, x% gain and x% loss: net loss x²/100 %.",
+    "SI = PRT/100; A = P(1 + R/100)ᵀ for CI.",
+    "CI − SI for 2 years = P(R/100)².",
+    "Partnership profit ratio = capital × time.",
+    "Alligation: (dearer − mean) : (mean − cheaper).",
+    "Average speed for equal distances = 2xy/(x + y).",
+    "Together A and B finish work in ab/(a + b) days.",
+    "km/h × 5/18 = m/s.",
+    "Boat speed = (down + up)/2; stream speed = (down − up)/2.",
+    "Sphere: V = (4/3)πr³, SA = 4πr²; cone: V = ⅓πr²h.",
+    "If a + b + c = 0, then a³ + b³ + c³ = 3abc.",
+    "x + 1/x = k gives x² + 1/x² = k² − 2.",
+    "Centroid divides each median in 2 : 1.",
+    "Sum of interior angles of an n-gon = (n − 2) × 180°.",
+    "sin²θ + cos²θ = 1; sec²θ − tan²θ = 1."
+  ]
+}

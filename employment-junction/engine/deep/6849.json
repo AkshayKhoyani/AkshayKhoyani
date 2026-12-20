@@ -1,0 +1,324 @@
+{
+ "id": 6849,
+ "source_url": "https://uppbpb.gov.in/FilesUploaded/Notice/Notice_Constable_2026eb1b9005-fc79-4111-bc25-4b935dc60727.pdf",
+ "org_full": "Uttar Pradesh Police Recruitment and Promotion Board (UPPRPB), Lucknow",
+ "org_about": "Uttar Pradesh Police Recruitment and Promotion Board (UPPRPB) is the Uttar Pradesh Government board that conducts recruitment for the UP Police; it runs this recruitment on requisitions received from Police Headquarters / the Director General of Police. Its office is at Tulsi Ganga Complex, 19-C, Vidhan Sabha Marg, Lucknow-226001, and its website is uppbpb.gov.in. The notice header gives phone 0522-2235752, 2235750 and CUG 9454404786; the Board's seal printed on page 1 carries the motto 'Dakshata - Pardarshita - Vishwasniyata' (efficiency, transparency, reliability).",
+ "state": "Uttar Pradesh",
+ "posting_area": "Uttar Pradesh Police - Constable Civil Police (men/women) or Constable UP Special Security Force (men); the notice names no district-level posting.",
+ "advt_no": "PRPB-B (Constable Cadre)-18/2026",
+ "advt_date": "2026-12-10",
+ "posts_total": 2954,
+ "post_breakdown": [
+  {
+   "post": "Constable Civil Police (Male/Female)",
+   "count": 2060
+  },
+  {
+   "post": "Constable Special Security Force (Male only)",
+   "count": 894
+  }
+ ],
+ "category_breakdown": [
+  {
+   "category": "Civil Police - Unreserved",
+   "count": 825
+  },
+  {
+   "category": "Civil Police - SC",
+   "count": 432
+  },
+  {
+   "category": "Civil Police - ST",
+   "count": 41
+  },
+  {
+   "category": "Civil Police - OBC",
+   "count": 556
+  },
+  {
+   "category": "Civil Police - EWS",
+   "count": 206
+  },
+  {
+   "category": "SSF - Unreserved",
+   "count": 360
+  },
+  {
+   "category": "SSF - SC",
+   "count": 187
+  },
+  {
+   "category": "SSF - ST",
+   "count": 17
+  },
+  {
+   "category": "SSF - OBC",
+   "count": 241
+  },
+  {
+   "category": "SSF - EWS",
+   "count": 89
+  }
+ ],
+ "pay": {
+  "text": "Pay Band 5200-20200, Grade Pay 2000; in new pay scale Pay Matrix Rs 21700 to 69100, Pay Level-3",
+  "level": "Pay Level-3",
+  "basic_min": 21700,
+  "basic_max": 69100,
+  "scale_type": "state_matrix"
+ },
+ "age": {
+  "cutoff_date": "2026-07-01",
+  "min": 18,
+  "max": [
+   {
+    "category": "Male General/EWS",
+    "max": 22
+   },
+   {
+    "category": "Female General/EWS",
+    "max": 25
+   },
+   {
+    "category": "Male SC/ST/OBC/UP State Govt employee (UP domicile)",
+    "max": 27
+   },
+   {
+    "category": "Female SC/ST/OBC/UP State Govt employee (UP domicile)",
+    "max": 30
+   }
+  ],
+  "notes": "UP ex-servicemen: age minus army service must not reach 25 (men) / 28 (women) on 01.07.2026. Only one relaxation is allowed even if you qualify under several categories (OBC + UP govt servant = 5 years only).",
+  "dob_windows": [
+   {
+    "category": "Men – General / EWS",
+    "from": "2004-07-02",
+    "to": "2008-07-01"
+   },
+   {
+    "category": "Women – General / EWS",
+    "from": "2001-07-02",
+    "to": "2008-07-01"
+   },
+   {
+    "category": "Men – SC / ST / OBC / UP State Govt employee (UP domicile)",
+    "from": "1999-07-02",
+    "to": "2008-07-01"
+   },
+   {
+    "category": "Women – SC / ST / OBC / UP State Govt employee (UP domicile)",
+    "from": "1996-07-02",
+    "to": "2008-07-01"
+   }
+  ]
+ },
+ "domicile_rule": "Vertical and horizontal reservation only for domiciles of Uttar Pradesh; candidates from other states compete as Unreserved. For seats reserved for women, women from any state/UT are considered (Karmik order 39 Rit-Ka-2/2019 dated 26-06-2019), subject to the final decision in Special Appeal (D) No. 475/2019 filed by the UP Government against the High Court order of 16-01-2019. A UP domicile certificate is required to claim reservation; the address on a caste certificate is not accepted as domicile proof.",
+ "education": "Intermediate (Class 12) from a board established by law in India, or equivalent recognised by the Government; must be held at the time of applying (appeared/appearing candidates not eligible). Preferential (tie-break only, no marks): NIELIT/DOEACC 'O' Level, minimum 2 years in Territorial Army, or NCC 'B' certificate - only one counted.",
+ "physical_standards": [
+  {
+   "group": "Male Gen/OBC/SC",
+   "height_cm": "168",
+   "chest_cm": "79 unexpanded / 84 expanded (min 5 cm expansion)",
+   "run": "4.8 km in 25 minutes"
+  },
+  {
+   "group": "Male ST",
+   "height_cm": "160",
+   "chest_cm": "77 unexpanded / 82 expanded (min 5 cm expansion)",
+   "run": "4.8 km in 25 minutes"
+  },
+  {
+   "group": "Female Gen/OBC/SC",
+   "height_cm": "152",
+   "chest_cm": "N/A (min weight 40 kg)",
+   "run": "2.4 km in 14 minutes"
+  },
+  {
+   "group": "Female ST",
+   "height_cm": "147",
+   "chest_cm": "N/A (min weight 40 kg)",
+   "run": "2.4 km in 14 minutes"
+  }
+ ],
+ "selection_stages": [
+  {
+   "stage": "Written examination",
+   "details": "Offline OMR, objective, 300 marks, 2 hours; merit stage. Minimum: UR 30%, EWS 25%, OBC 25%, SC/ST 20%."
+  },
+  {
+   "stage": "Document verification and Physical Standard Test (PST)",
+   "details": "Qualifying; number called decided by Board on merit vs vacancies."
+  },
+  {
+   "stage": "Physical Efficiency Test (PET)",
+   "details": "Qualifying run: men 4.8 km in 25 min, women 2.4 km in 14 min."
+  },
+  {
+   "stage": "Final selection list",
+   "details": "Category-wise on written marks and post preference; no waiting list; subject to medical examination and character verification by appointing authority."
+  }
+ ],
+ "exam_pattern": [
+  {
+   "part": "General Knowledge",
+   "questions": null,
+   "marks": null
+  },
+  {
+   "part": "General Hindi",
+   "questions": null,
+   "marks": null
+  },
+  {
+   "part": "Numerical and Mental Ability",
+   "questions": null,
+   "marks": null
+  },
+  {
+   "part": "Mental Aptitude, IQ and Reasoning Ability",
+   "questions": null,
+   "marks": null
+  },
+  {
+   "part": "Total",
+   "questions": 150,
+   "marks": 300
+  }
+ ],
+ "exam_duration": "2 hours",
+ "negative_marking": null,
+ "qualifying_marks": "Unreserved 30%, EWS 25%, OBC 25%, SC/ST 20% of 300 marks",
+ "fee": [
+  {
+   "category": "General/EWS/OBC",
+   "amount": "Rs 500"
+  },
+  {
+   "category": "SC/ST",
+   "amount": "Rs 400"
+  }
+ ],
+ "key_dates": [
+  {
+   "event": "Notice date",
+   "date": "2026-12-10"
+  },
+  {
+   "event": "Online application",
+   "date": "2026-12-11 to 2027-01-10"
+  },
+  {
+   "event": "Fee payment",
+   "date": "2026-12-11 to 2027-01-10"
+  },
+  {
+   "event": "Adjustment of fee already deposited",
+   "date": "2026-12-11 to 2027-01-13"
+  },
+  {
+   "event": "Written exam, DV/PST, PET dates",
+   "date": "to be announced on uppbpb.gov.in"
+  },
+  {
+   "event": "Helpline 1800 9110 005 working (10 AM-7 PM)",
+   "date": "until last date of application"
+  }
+ ],
+ "documents": [
+  "Class 12 marksheet/certificate",
+  "SC/ST caste certificate (Prarup-1, UP format) issued by last date",
+  "OBC caste certificate (Prarup-2, UP format) for FY 2026-27, issued 01.04.2026 to last date",
+  "EWS income and asset certificate (Prarup-3) valid for FY 2026-27, issued 01.04.2026 to last date",
+  "Dependant of freedom fighter certificate (Prarup-4)",
+  "Ex-serviceman unit discharge certificate",
+  "Home Guard certificate of 3+ years continuous service (District Commandant Home Guards)",
+  "UP State employee certificate (Prarup-5)",
+  "UP domicile certificate",
+  "Preferential qualification certificate (O Level / Territorial Army / NCC B), if any",
+  "No Objection Certificate for candidates in government service"
+ ],
+ "photo_signature": "Photo: real-time (live) photo taken via web camera/device during the form; no cap, face not covered (mask, hair, cloth, shadow, jewellery), no glare on spectacles, not blurred, no uniform (form rejected if in uniform); declaration needed if live photo does not match Aadhaar photo. Signature: black ink on white paper inside 50mm x 20mm box, running letters (not block), JPG/JPEG, 50mm x 20mm or 140 x 60 pixels, 30 KB to 50 KB.",
+ "gotchas": [
+  "Post preference is compulsory and cannot be changed after submission; women can only opt for Civil Police, SSF is men only (paras 2.4, 5.9).",
+  "OBC and EWS certificates must be for FY 2026-27 - issued on or after 01.04.2026 and by the last date; Central-Government-format certificates are not accepted (para 4.2, 4.4 note 5 and 8).",
+  "Appeared/appearing Class 12 students cannot apply; all certificates must be dated on or before the last date and uploaded with the form - no certificate accepted later or by any other mode (paras 2.7, 4.4(14), 5.12).",
+  "Real-time photo must not show any uniform, and no uniform may be worn at any stage including the written exam (para 5.7).",
+  "No later PET date for any reason, including pregnancy, judicial custody or unavoidable circumstances; height/chest measured in earlier recruitments or by any government/private body are not accepted (paras 3.2, 3.3).",
+  "Leaving the exam hall with the original OMR copy cancels candidature automatically (para 3.1 note 2)."
+ ],
+ "page_errors": [],
+ "evidence": [
+  {
+   "fact": "Advt no. PRPB-B (Constable Cadre)-18/2026 dated 10 Dec 2026",
+   "where": "notice page 1"
+  },
+  {
+   "fact": "Pay Level-3, Rs 21700-69100 (PB 5200-20200, GP 2000)",
+   "where": "notice page 1, para 1.1"
+  },
+  {
+   "fact": "Civil Police 2060 (825/432/41/556/206); SSF 894 (360/187/17/241/89), SSF men only",
+   "where": "notice page 1, para 1.2"
+  },
+  {
+   "fact": "Dates 11-12-2026 to 10-01-2027; fee adjustment till 13-01-2027",
+   "where": "notice page 2, para 2"
+  },
+  {
+   "fact": "Fee Rs 500 Gen/EWS/OBC, Rs 400 SC/ST",
+   "where": "notice page 2, para 2.5"
+  },
+  {
+   "fact": "12th pass, appearing not eligible",
+   "where": "notice page 3, para 2.7"
+  },
+  {
+   "fact": "Age 18-22 men / 18-25 women on 01.07.2026, birth-date table",
+   "where": "notice pages 4-5, paras 2.9-2.10"
+  },
+  {
+   "fact": "Written exam 300 marks, 2 hours, 150 Q x 2 marks, OMR, minimum % by category",
+   "where": "notice pages 6-7, para 3.1"
+  },
+  {
+   "fact": "Normalisation per notice PRPB-1(155)/2023 dated 18.12.2023; cancelled-question formula (Pawan Kumar Agrahari case)",
+   "where": "notice page 7, para 3.1(vi)-(viii)"
+  },
+  {
+   "fact": "PST heights/chest/weight",
+   "where": "notice pages 9-10, para 3.2"
+  },
+  {
+   "fact": "PET 4.8 km/25 min men, 2.4 km/14 min women",
+   "where": "notice page 10, para 3.3"
+  },
+  {
+   "fact": "No waiting list; tie-break order",
+   "where": "notice page 12, para 3.4"
+  },
+  {
+   "fact": "Horizontal reservation: freedom fighter dependants 2%, ex-servicemen 5%, Home Guards 5%, women 20%",
+   "where": "notice pages 14-15, para 4.1"
+  },
+  {
+   "fact": "Signature 30-50 KB, 140x60 px",
+   "where": "notice pages 22-23, para 5.8"
+  },
+  {
+   "fact": "Helpline 18009110005, 10 AM-7 PM; signed by Satyarth Anirudh Pankaj, Additional Secretary (Recruitment)/Exam Controller",
+   "where": "notice page 26, paras 7-8"
+  },
+  {
+   "fact": "Syllabus topics (GK, Hindi, Numerical, Reasoning)",
+   "where": "notice pages 27-28, Appendix-1"
+  }
+ ],
+ "not_found": [
+  "Section-wise number of questions/marks (notice gives only total 150 Q / 300 marks)",
+  "Negative marking (not mentioned)",
+  "Exam, PST and PET dates",
+  "Posting district / zone",
+  "Number of candidates called for PST per vacancy",
+  "Photo file size/dimensions (live photo is taken by the portal)"
+ ]
+}

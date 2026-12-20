@@ -1,0 +1,87 @@
+{
+ "id": 2178,
+ "source_url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/AEDO-Advt-No.-16-2026_BPSC-20261126-d39c5b.pdf",
+ "org_full": "Bihar Public Service Commission (BPSC)",
+ "org_about": "The Bihar Public Service Commission is the recruiting commission of the Government of Bihar, located at 15, Nehru Path (Bailey Road), Patna-800001. This advertisement fills Assistant Education Development Officer posts in the Education Department, Bihar.",
+ "state": "Bihar",
+ "posting_area": "Education Department, Government of Bihar (notice does not name districts or duty stations)",
+ "advt_no": "16/2026 (cancels Advt 87/2025 dated 22.08.2025)",
+ "advt_date": "2026-11-26",
+ "posts_total": 935,
+ "post_breakdown": [{"post": "Assistant Education Development Officer (Sahayak Shiksha Vikas Padadhikari)", "count": 935}],
+ "category_breakdown": [
+  {"category": "Unreserved (of which women 131)", "count": 374},
+  {"category": "EWS (of which women 33)", "count": 93},
+  {"category": "SC (of which women 53)", "count": 150},
+  {"category": "ST (of which women 04)", "count": 10},
+  {"category": "EBC (of which women 59)", "count": 168},
+  {"category": "BC (of which women 39)", "count": 112},
+  {"category": "Backward Class Women (BCL)", "count": 28},
+  {"category": "Total women under 35% horizontal reservation", "count": 319},
+  {"category": "Grandchildren of freedom fighters with Central pension (2% horizontal)", "count": 19},
+  {"category": "PwBD - Visually impaired (VI)", "count": 10},
+  {"category": "PwBD - Deaf and dumb (DD)", "count": 9},
+  {"category": "PwBD - Orthopaedic/locomotor (OH)", "count": 9},
+  {"category": "PwBD - Mental illness/Multiple disability (MD)", "count": 9}
+ ],
+ "pay": {"text": "Initial Pay Level-5, basic pay Rs.29200/- and variable in light of pay revisions by the State Government from time to time", "level": "Level-5", "basic_min": 29200, "basic_max": null, "scale_type": "state_matrix"},
+ "age": {"cutoff_date": "2025-08-01", "min": 21, "max": [
+   {"category": "Unreserved (male)", "max": 37},
+   {"category": "BC/EBC (male and female) and Unreserved female", "max": 40},
+   {"category": "SC/ST (male and female)", "max": 42}
+  ], "notes": "Minimum age 21 counted on 01.08.2026; maximum age counted on 01.08.2025. PwBD: 10 years over the maximum. Ex-servicemen: 3 years plus period of defence service, provided actual age on date of application is not above 57. Regularly appointed Bihar Govt servants: 5 years relaxation, only while they have not used up a maximum of 5 attempts in BPSC exams counted from 12.12.2022."},
+ "domicile_rule": "Any Indian citizen can apply. Reservation (SC/ST/EBC/BC/EWS), the 35% women reservation and the reduced 32% qualifying marks for women/PwBD are available only to Bihar domicile (mool niwasi) candidates; others compete as unreserved.",
+ "education": "Graduation or equivalent from a recognised university.",
+ "physical_standards": null,
+ "selection_stages": [
+  {"stage": "Preliminary examination (screening)", "details": "General Studies, objective, 150 marks, 2 hours; candidates equal to 10 times the vacancies called to Mains category-wise, all tied at cut-off included; may be held in phases with equipercentile equating"},
+  {"stage": "Fresh application for Main examination", "details": "Successful prelims candidates must apply again separately for Mains; mismatch between the two applications can debar from Mains"},
+  {"stage": "Main examination", "details": "Three objective papers of 100 marks / 2 hours each; General Language qualifying (minimum 30% in both languages); merit on General Studies + General Aptitude"},
+  {"stage": "Document verification", "details": "Originals of all claimed certificates; one final chance of max one week to correct incomplete/defective certificates"},
+  {"stage": "Merit list", "details": "On Mains marks; tie-break: General Studies marks, then age (older first), then name order in Devanagari alphabet; no re-evaluation"}
+ ],
+ "exam_pattern": [
+  {"part": "Prelims - General Studies", "questions": null, "marks": 150},
+  {"part": "Mains Paper 1 - General Language (Part 1 General English 30 marks + Part 2 General Hindi 70 marks), qualifying", "questions": 100, "marks": 100},
+  {"part": "Mains Paper 2 - General Studies", "questions": 100, "marks": 100},
+  {"part": "Mains Paper 3 - General Aptitude", "questions": 100, "marks": 100}
+ ],
+ "exam_duration": "Prelims 2 hours; each Mains paper 2 hours",
+ "negative_marking": "1/3 mark for each wrong answer in prelims and mains. Five options A-E; option E must be chosen to skip a question; a question with none of A-E marked is treated as unanswered and also loses 1/3 mark.",
+ "qualifying_marks": "Prelims and Mains: General 40%, BC 36.5%, EBC 34%, SC/ST/Women/PwBD 32% (32% for women and PwBD only for Bihar domicile). Mains General Language: minimum 30% in both languages.",
+ "fee": [
+  {"category": "All candidates", "amount": "Rs.100 plus bank charges"},
+  {"category": "Candidates not entering Aadhaar number as ID", "amount": "Additional Rs.200 biometric fee"}
+ ],
+ "key_dates": [
+  {"event": "Advertisement date", "date": "2026-11-26"},
+  {"event": "Fee payment and online application start", "date": "2026-12-01"},
+  {"event": "Last date of fee payment", "date": "2026-12-30"},
+  {"event": "Last date of online application", "date": "2026-12-31"},
+  {"event": "Cut-off date for issue of all claimed certificates", "date": "2026-12-31"},
+  {"event": "Exam date", "date": "Not stated in advertisement"}
+ ],
+ "documents": ["Matriculation certificate (proof of date of birth)", "Graduation certificate and mark sheet", "Non-creamy-layer certificate for BC/EBC (women: in father's name and address)", "Caste and permanent residence certificate for SC/ST (women: in father's name and address)", "Permanent residence certificate in father's name for Bihar unreserved women", "EWS income and asset certificate in Bihar prescribed format (valid one year from issue)", "Freedom fighter grandchild certificate signed by DM of home district or authorised officer", "Disability certificate in prescribed format; Form VI for multiple disability; certificate and affidavit for scribe", "Certificate for Bihar Govt servant age relaxation", "Ex-servicemen certificate", "No Objection Certificate if employed under Central/State Government", "Photo identity card as claimed in application", "4 recent passport-size photographs", "Copy of the online application filled for Mains"],
+ "photo_signature": "Live photo captured through web camera during profile creation; one English and one Hindi signature, each not more than 20 KB, width 150-220 pixels, height 250-320 pixels.",
+ "gotchas": [
+  "Minimum age is counted on 01.08.2026 but maximum age on 01.08.2025 (notice page 1, para 4).",
+  "Leaving a question with no option marked costs 1/3 mark just like a wrong answer - choose option E to skip (page 2, para 5.I(iii)).",
+  "Prelims-qualified candidates must apply again separately for the Mains; differing information between the two applications can bar you from Mains (page 2, para 5).",
+  "All claimed certificates must be issued on or before 31.12.2026; married women's caste/residence/non-creamy-layer certificates must be in the father's name and address (pages 3-5).",
+  "Fee must be paid by 30.12.2026, a day before the application deadline of 31.12.2026; no refund after cancelling payment or application (pages 6, 8).",
+  "Candidates who registered on the old portal must complete OTR afresh on bpsconline.bihar.gov.in; only one OTR per person, and name, parents' names, PAN, DL, Aadhaar, mobile, email and DOB cannot be changed after OTR (page 7)."
+ ],
+ "page_errors": [],
+ "evidence": [
+  {"fact": "Advt 16/2026 dated 26.11.2026, 935 posts, cancels 87/2025", "where": "notice page 1"},
+  {"fact": "Category table, women 319, freedom fighter 19, PwBD 10/9/9/9", "where": "notice page 1"},
+  {"fact": "Pay Level-5, basic Rs.29200; graduation; age limits", "where": "notice page 1"},
+  {"fact": "PwBD 10 years, ESM 3 years + service (max 57)", "where": "notice page 2"},
+  {"fact": "Prelims 150 marks 2 hours, 1/3 negative, option E", "where": "notice page 2"},
+  {"fact": "Mains pattern, qualifying %, tie-break, no re-evaluation", "where": "notice page 3"},
+  {"fact": "Fee Rs.100, Rs.200 biometric fee, dates 01.12.2026-31.12.2026, payment by 30.12.2026", "where": "notice page 6"},
+  {"fact": "OTR and DigiLocker rules", "where": "notice page 7"},
+  {"fact": "Signature 20 KB, 150-220 x 250-320 px, webcam photo", "where": "notice page 8"}
+ ],
+ "not_found": ["Exam date", "District-wise posting / vacancy distribution", "Number of questions in prelims", "Pay maximum / in-hand salary", "Fee exemption for any category (notice says every candidate pays Rs.100)"]
+}

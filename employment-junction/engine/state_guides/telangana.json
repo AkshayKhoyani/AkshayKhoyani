@@ -1,0 +1,91 @@
+{
+ "state": "Telangana",
+ "overview": [
+  "Telangana's main recruiting commission is the Telangana Public Service Commission (TGPSC, earlier called TSPSC). It runs the Group-I, Group-II, Group-III and Group-IV services exams and recruits engineers, lecturers and other officers. Candidates first complete a One Time Registration (OTR) on the TGPSC site.",
+  "Several specialised boards handle other jobs. The Telangana State Level Police Recruitment Board (TGPRB) recruits police constables, sub-inspectors and staff for fire, prisons, excise and transport. The Medical Health Services Recruitment Board (MHSRB) fills doctor, staff nurse and paramedical posts. The Telangana Residential Educational Institutions Recruitment Board (TREI-RB) selects teachers and staff for the state's gurukul residential schools and colleges, with its own OTR. The High Court for the State of Telangana hires court staff.",
+  "Local reservation is very strong in Telangana. Under the Presidential Order of 2018, about 95 percent of posts in district, zonal and multi-zonal cadres are kept for local candidates, so where you studied matters a lot. Group exams also include a paper on the Telangana movement and state formation, which you will not find in other states."
+ ],
+ "bodies": [
+  {
+   "name": "Telangana Public Service Commission",
+   "short": "TGPSC",
+   "site": "https://www.tgpsc.gov.in",
+   "recruits": "Group-I to Group-IV services, engineers, lecturers and other posts"
+  },
+  {
+   "name": "Telangana State Level Police Recruitment Board",
+   "short": "TGPRB",
+   "site": "https://www.tgprb.in",
+   "recruits": "Police constables, SIs, fire, prisons, excise and transport posts"
+  },
+  {
+   "name": "Medical Health Services Recruitment Board",
+   "short": "MHSRB",
+   "site": "https://mhsrb.telangana.gov.in",
+   "recruits": "Assistant surgeons, staff nurses, lab technicians and other health posts"
+  },
+  {
+   "name": "Telangana Residential Educational Institutions Recruitment Board",
+   "short": "TREI-RB",
+   "site": "https://treirb.telangana.gov.in",
+   "recruits": "Teachers, lecturers and staff in residential (gurukul) institutions"
+  },
+  {
+   "name": "High Court for the State of Telangana",
+   "short": "TSHC",
+   "site": "https://tshc.gov.in",
+   "recruits": "High Court and district court staff"
+  }
+ ],
+ "local_rules": [
+  "Under the Presidential Order 2018, about 95 percent of posts in district, zonal and multi-zonal cadres are reserved for local candidates of that area.",
+  "Local status mainly depends on where you studied for at least four consecutive years up to Class 7, as defined in the order.",
+  "TGPSC and TREI-RB each need a One Time Registration before you can apply.",
+  "BC, SC, ST and EWS reservation applies only with certificates issued by Telangana authorities."
+ ],
+ "prep_tips": [
+  "Prepare the Telangana movement in detail: the 1969 agitation, the later statehood movement, and state formation on 2 June 2014.",
+  "Study Hyderabad State under the Asaf Jahi Nizams and the Telangana armed struggle of 1946 to 1951.",
+  "Learn the Kakatiya dynasty, Warangal fort and Ramappa temple (a UNESCO site), and festivals Bathukamma and Bonalu.",
+  "Revise Godavari and Krishna river projects, including Kaleshwaram, and major Telangana welfare schemes."
+ ],
+ "faq": [
+  [
+   "Is TSPSC the same as TGPSC?",
+   "Yes. The commission's short name changed from TSPSC to TGPSC, and the website moved to tgpsc.gov.in."
+  ],
+  [
+   "Can a candidate from Andhra Pradesh apply for Telangana jobs?",
+   "They can apply for posts open to all, but about 95 percent of local cadre posts are reserved for Telangana locals, so open seats are limited."
+  ],
+  [
+   "Who recruits gurukul school teachers?",
+   "TREI-RB recruits teachers and staff for the residential educational institutions societies in Telangana."
+  ]
+ ],
+ "verified_sites": [
+  {
+   "url": "https://www.tgpsc.gov.in",
+   "http_status": 200
+  },
+  {
+   "url": "https://www.tgprb.in",
+   "http_status": 200,
+   "note": "old domain tslprb.in redirects here"
+  },
+  {
+   "url": "https://mhsrb.telangana.gov.in",
+   "http_status": 200
+  },
+  {
+   "url": "https://treirb.telangana.gov.in",
+   "http_status": 0,
+   "note": "blocked for datacenter IPs (connection reset); official domain confirmed via web search"
+  },
+  {
+   "url": "https://tshc.gov.in",
+   "http_status": 0,
+   "note": "blocked for datacenter IPs (connection reset); official domain confirmed via web search (not independently confirmed by search)"
+  }
+ ]
+}

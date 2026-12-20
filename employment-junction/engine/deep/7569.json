@@ -1,0 +1,57 @@
+{
+ "id": 7569,
+ "source_url": "https://bankofmaharashtra.bank.in/writereaddata/documentlibrary/fab52346-67ac-440d-9e30-d841432bd9bd.pdf",
+ "org_full": "Bank of Maharashtra",
+ "org_about": "Bank of Maharashtra is a Public Sector Bank that describes itself as expanding its national footprint. Its Human Resource Management Department and Corporate Office are at 'Montclaire', 134/1, Baner-Pashan Link Road, Pashan, Pune 411021.",
+ "state": "All India",
+ "posting_area": "Anywhere in India (PAN India) as Branch Manager / Officer as per Bank's requirement",
+ "advt_no": "AX1/HRM/Generalist Officer/Phase II/2026-27",
+ "advt_date": "2026-12-15",
+ "posts_total": 500,
+ "post_breakdown": [{"post": "Generalist Officer, Scale II (Permanent) - Project 2026-27", "count": 500}],
+ "category_breakdown": [{"category": "SC", "count": 75}, {"category": "ST", "count": 37}, {"category": "OBC", "count": 135}, {"category": "EWS", "count": 50}, {"category": "UR", "count": 203}, {"category": "PwBD-OC (horizontal)", "count": 5}, {"category": "PwBD-VI (horizontal)", "count": 5}, {"category": "PwBD-HI (horizontal)", "count": 5}, {"category": "PwBD-ID & MD (horizontal)", "count": 5}],
+ "pay": {"text": "Scale of Pay: Scale II Rs. 64820 - 2340/1 - 67160 - 2680/10 - 93960; plus D.A, H.R.A / Lease rental, C.C.A, Medical and other allowances & perquisites as per rules; allowances may vary with place of posting", "level": "Scale II", "basic_min": 64820, "basic_max": 93960, "scale_type": "other"},
+ "age": {"cutoff_date": "2026-10-31", "min": 22, "max": [{"category": "UR/EWS", "max": 35}, {"category": "OBC (NCL)", "max": 38}, {"category": "SC/ST", "max": 40}, {"category": "PwBD (GEN/EWS)", "max": 45}, {"category": "PwBD (OBC)", "max": 48}, {"category": "PwBD (SC/ST)", "max": 50}, {"category": "Ex-Servicemen/ECOs/SSCOs (5 yrs service)", "max": 40}, {"category": "1984 riot affected", "max": 40}], "notes": "Minimum 22, maximum 35; relaxation SC/ST 5, OBC-NCL 3, PwBD 10/13/15, ESM/ECO/SSCO 5, 1984 riots 5 years. Creamy-layer OBC get no age relaxation."},
+ "domicile_rule": "No domicile restriction; Indian citizen or subject of Nepal/Bhutan, Tibetan refugee (pre-1962) or specified persons of Indian origin with eligibility certificate.",
+ "education": "Essential: Bachelor's degree / Integrated Dual Degree in any discipline from a GoI-recognised University/Institute OR Chartered Accountant. Desirable: CMA/CFA/ICWA. Experience: 3 years post-qualification work experience as an officer in a Scheduled Public Sector Bank or Scheduled Private Sector Bank; credit or Branch Head/In-charge experience preferable. Only full-time permanent experience counts; contractual experience not eligible. Must be proficient in computers.",
+ "physical_standards": null,
+ "selection_stages": [
+  {"stage": "Online Written Examination", "details": "150 questions, 150 marks, 2 hours; converted to 75% weight"},
+  {"stage": "Screening of application/documents", "details": "Bank checks eligibility of those who qualify the written test"},
+  {"stage": "Interview", "details": "100 marks, ~1:3 ratio; converted to 25% weight; final merit on combined score (75:25)"}
+ ],
+ "exam_pattern": [
+  {"part": "English Language (20 min)", "questions": 20, "marks": null},
+  {"part": "Quantitative Aptitude (20 min)", "questions": 20, "marks": null},
+  {"part": "Reasoning Ability (20 min)", "questions": 20, "marks": null},
+  {"part": "Professional Knowledge - Banking & Management (60 min)", "questions": 90, "marks": null},
+  {"part": "Total", "questions": 150, "marks": 150}
+ ],
+ "exam_duration": "2 hours, with separate timings for each section",
+ "negative_marking": "One fourth (0.25) of the marks assigned to a question deducted for each wrong answer; no penalty for blank",
+ "qualifying_marks": "Minimum cut-off in written exam and interview: 50% for UR/EWS, 45% for SC/ST/OBC/PwBD (bank may reduce)",
+ "fee": [{"category": "UR/EWS/OBC", "amount": "Rs 1000 + GST 180 = Rs 1180"}, {"category": "SC/ST/PwBD", "amount": "Rs 100 + GST 18 = Rs 118"}],
+ "key_dates": [{"event": "Notification date", "date": "2026-12-15"}, {"event": "Online application and fee payment start", "date": "2026-12-16"}, {"event": "Last date of online application / fee", "date": "2026-12-31"}, {"event": "Eligibility cut-off date", "date": "2026-10-31"}, {"event": "Written examination / interview", "date": "Will be informed separately"}],
+ "documents": ["Resume in brief (PDF)", "Identity and address proof", "Proof of date of birth (birth certificate or Class X certificate)", "Class 10, 12, diploma (if any), graduation, PG and professional semester/year-wise marksheets and degree certificates", "Detailed experience certificate (employer address/contact, exact tenure, positions, duties)", "Caste / EWS Income & Asset certificate (FY 2025-26, valid 2026-27); OBC NCL certificate issued after 01.04.2026", "PwBD certificate; scribe details if used", "Ex-serviceman service/discharge book and PPO", "1984 riot-affected certificate from District Magistrate (if claiming)", "Interview call letter and printout of online application"],
+ "photo_signature": "Photo 200x230 px preferred, 20-50 KB, colour, light background, plus live photo capture; signature 140x60 px, 10-20 KB, black ink, not in capitals; left thumb impression 240x240 px at 200 DPI, 20-50 KB; handwritten English declaration 800x400 px at 200 DPI, 50-100 KB, not in capitals; documents PDF A4 up to 500 KB",
+ "gotchas": [
+  "Contractual experience does not count - only full-time permanent officer experience after the qualifying degree.",
+  "Any gap in service revealed later leads to cancellation of candidature.",
+  "Handwritten declaration must be in your own handwriting, in English and not in capital letters, otherwise the application is invalid.",
+  "OBC NCL certificate must be issued after 01.04.2026 and valid on the interview date.",
+  "A service bond of Rs 3.00 lakh for a minimum 2 years of service must be executed; probation is 6 months.",
+  "Category cannot be changed after registration; graduation percentage must be stated to two decimals (fractions ignored)."
+ ],
+ "page_errors": [],
+ "evidence": [
+  {"fact": "500 posts: SC 75 ST 37 OBC 135 EWS 50 UR 203; PwBD 5 each", "where": "notice p.1"},
+  {"fact": "Age 22-35, cut-off 31.10.2026", "where": "notice p.1-2, p.4"},
+  {"fact": "Pay scale 64820-93960", "where": "notice p.5"},
+  {"fact": "Probation 6 months, bond Rs 3 lakh / 2 years", "where": "notice p.5"},
+  {"fact": "Exam pattern, 0.25 negative marking", "where": "notice p.6"},
+  {"fact": "Fee 1180 / 118", "where": "notice p.12"},
+  {"fact": "Application 16.12.2026 to 31.12.2026", "where": "notice p.1, p.13"},
+  {"fact": "Photo/signature specs", "where": "notice p.15-16"}
+ ],
+ "not_found": ["Exam date", "Sectional marks split (only total 150 given)", "Sectional cut-offs"]
+}

@@ -1,0 +1,131 @@
+{
+ "state": "Central",
+ "overview": [
+  "Central government jobs are not tied to one state. They are filled through a handful of national bodies, and each one covers a clear slice of posts. UPSC picks officers for the IAS, IPS, IFS and other Group A and Group B services, plus engineering, medical, forest and defence-officer entries such as NDA and CDS. SSC handles the large non-gazetted cadres: clerks, assistants, inspectors, MTS, stenographers, Delhi Police and CAPF constables, and GD constables.",
+  "Railways run their own system. The Railway Recruitment Boards (RRBs) hold NTPC, ALP, JE, technician, and paramedical exams, while the Railway Recruitment Cells (RRCs) fill Level-1 posts and apprentice seats zone by zone. Banking has three separate doors: IBPS for public sector banks and regional rural banks, SBI for its own POs and clerks, and RBI for its officers and assistants.",
+  "For defence, the Army, Navy and Air Force each run their own Agniveer intake on their own portals, and officer entries come through UPSC or service selection boards. Central teaching jobs in Kendriya Vidyalayas and Navodaya Vidyalayas are filled by KVS and NVS, and central PSUs like ONGC, NTPC or BHEL usually hire engineers through GATE scores. One rule runs through all of this: reservation follows the central list, so your OBC certificate must be in the central format, not the state one."
+ ],
+ "bodies": [
+  {
+   "name": "Union Public Service Commission",
+   "short": "UPSC",
+   "site": "https://upsc.gov.in",
+   "recruits": "Civil Services (IAS, IPS, IFS etc.), Engineering Services, CMS, NDA, CDS, CAPF Assistant Commandant and Group A/B posts"
+  },
+  {
+   "name": "Staff Selection Commission",
+   "short": "SSC",
+   "site": "https://ssc.gov.in",
+   "recruits": "CGL, CHSL, MTS, GD Constable, CPO (SI), JE, Stenographer and Delhi Police exams"
+  },
+  {
+   "name": "Railway Recruitment Boards",
+   "short": "RRB",
+   "site": "https://www.rrbcdg.gov.in",
+   "recruits": "NTPC, ALP, Technician, JE, paramedical and ministerial posts in Indian Railways (each RRB has its own regional site; Chandigarh shown)"
+  },
+  {
+   "name": "Institute of Banking Personnel Selection",
+   "short": "IBPS",
+   "site": "https://www.ibps.in",
+   "recruits": "PO, Clerk and Specialist Officer posts in public sector banks; Officer and Office Assistant posts in Regional Rural Banks"
+  },
+  {
+   "name": "Reserve Bank of India (recruitment portal)",
+   "short": "RBI",
+   "site": "https://opportunities.rbi.org.in",
+   "recruits": "Grade B officers, Assistants, Office Attendants and specialist posts in RBI"
+  },
+  {
+   "name": "Indian Army recruitment",
+   "short": "Join Indian Army",
+   "site": "https://joinindianarmy.nic.in",
+   "recruits": "Agniveer intake through rallies and online CEE, and officer entries"
+  },
+  {
+   "name": "Kendriya Vidyalaya Sangathan",
+   "short": "KVS",
+   "site": "https://kvsangathan.nic.in",
+   "recruits": "PGT, TGT, PRT, principal and non-teaching posts in Kendriya Vidyalayas"
+  },
+  {
+   "name": "Navodaya Vidyalaya Samiti",
+   "short": "NVS",
+   "site": "https://navodaya.gov.in",
+   "recruits": "Teaching and non-teaching staff for Jawahar Navodaya Vidyalayas"
+  }
+ ],
+ "local_rules": [
+  "Reservation in central jobs follows the central list. An OBC candidate needs a non-creamy-layer certificate in the Government of India format; a state-format OBC certificate is often not accepted.",
+  "There is no domicile condition for most central posts, but SSC GD Constable and some CAPF posts allot vacancies state-wise, so you compete against candidates from your own state or UT.",
+  "UPSC asks for one-time registration (OTR) on upsconline.gov.in before you fill any exam form, and SSC uses its own one-time registration on ssc.gov.in. Your details flow into every later application.",
+  "Age relaxation for SC/ST, OBC, ex-servicemen and PwBD is set centrally and is printed in each notice; Agniveer and CAPF entries also have fixed physical standards."
+ ],
+ "prep_tips": [
+  "SSC CGL and CHSL papers are heavy on quantitative aptitude, English grammar and reasoning. Static GK for SSC leans on Indian polity, history and science basics.",
+  "For RRB NTPC and Group D, general science up to class 10 and current affairs on railways and national schemes appear often.",
+  "UPSC prelims GS-1 covers environment, economy, polity and history in depth; the CSAT paper is qualifying at 33%, so do not ignore it.",
+  "Bank exams (IBPS, SBI, RBI) need speed: practise data interpretation sets and reading comprehension under time limits, and follow banking awareness news."
+ ],
+ "faq": [
+  [
+   "Can I apply for central jobs from any state?",
+   "Yes. Central posts are open to Indian citizens from every state. Some exams like SSC GD Constable give vacancies state-wise, so you are placed in your home state's merit list."
+  ],
+  [
+   "Is my state OBC certificate valid for SSC or railway jobs?",
+   "Only if your caste is also on the central OBC list and the certificate is in the central government format. Get a central-format non-creamy-layer certificate before you apply."
+  ],
+  [
+   "Who conducts the Agniveer exam?",
+   "Each service runs its own. The Army uses joinindianarmy.nic.in, the Navy uses joinindiannavy.gov.in, and the Air Force uses agnipathvayu.cdac.in. SSC is not involved."
+  ]
+ ],
+ "verified_sites": [
+  {
+   "url": "https://upsc.gov.in",
+   "http_status": 200
+  },
+  {
+   "url": "https://upsconline.gov.in",
+   "http_status": 200
+  },
+  {
+   "url": "https://ssc.gov.in",
+   "http_status": 0,
+   "note": "no response from our server (site blocks datacenter IPs); official domain confirmed by web search / official references"
+  },
+  {
+   "url": "https://www.rrbcdg.gov.in",
+   "http_status": 0,
+   "note": "no response from our server (site blocks datacenter IPs); official domain confirmed by web search / official references"
+  },
+  {
+   "url": "https://www.ibps.in",
+   "http_status": 200
+  },
+  {
+   "url": "https://opportunities.rbi.org.in",
+   "http_status": 200
+  },
+  {
+   "url": "https://joinindianarmy.nic.in",
+   "http_status": 0,
+   "note": "no response from our server (site blocks datacenter IPs); official domain confirmed by web search / official references"
+  },
+  {
+   "url": "https://kvsangathan.nic.in",
+   "http_status": 200,
+   "note": "redirects to kvs.gov.in"
+  },
+  {
+   "url": "https://navodaya.gov.in",
+   "http_status": 0,
+   "note": "no response from our server (site blocks datacenter IPs); official domain confirmed by web search / official references"
+  },
+  {
+   "url": "https://www.aiimsexams.ac.in",
+   "http_status": 200
+  }
+ ]
+}

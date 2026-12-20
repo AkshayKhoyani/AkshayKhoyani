@@ -1,0 +1,2654 @@
+[
+ {
+  "q": "The dimensional formula of Planck's constant is:",
+  "o": [
+   "[ML²T⁻¹]",
+   "[ML²T⁻²]",
+   "[MLT⁻¹]",
+   "[ML²T⁻³]"
+  ],
+  "a": 0,
+  "e": "From E = hν, h = E/ν = [ML²T⁻²]/[T⁻¹] = [ML²T⁻¹], the same as angular momentum.",
+  "topic": "Physics – Units & Measurement",
+  "level": "easy"
+ },
+ {
+  "q": "Which pair of physical quantities has the same dimensions?",
+  "o": [
+   "Force and impulse",
+   "Work and torque",
+   "Momentum and energy",
+   "Power and pressure"
+  ],
+  "a": 1,
+  "e": "Work (force × displacement) and torque (force × perpendicular distance) both have dimensions [ML²T⁻²].",
+  "topic": "Physics – Units & Measurement",
+  "level": "easy"
+ },
+ {
+  "q": "The dimensional formula of the universal gravitational constant G is:",
+  "o": [
+   "[ML³T⁻²]",
+   "[M⁻¹L²T⁻²]",
+   "[M⁻¹L³T⁻²]",
+   "[M⁻²L³T⁻²]"
+  ],
+  "a": 2,
+  "e": "G = Fr²/(m₁m₂) = [MLT⁻²][L²]/[M²] = [M⁻¹L³T⁻²].",
+  "topic": "Physics – Units & Measurement",
+  "level": "medium"
+ },
+ {
+  "q": "The number of significant figures in 0.007020 is:",
+  "o": [
+   "3",
+   "6",
+   "7",
+   "4"
+  ],
+  "a": 3,
+  "e": "Leading zeros are not significant; the digits 7, 0, 2 and the trailing 0 after the decimal point are significant, giving 4.",
+  "topic": "Physics – Units & Measurement",
+  "level": "medium"
+ },
+ {
+  "q": "Which of the following is NOT a base (fundamental) SI unit?",
+  "o": [
+   "Newton",
+   "Kelvin",
+   "Candela",
+   "Mole"
+  ],
+  "a": 0,
+  "e": "The newton is a derived unit (kg·m/s²); kelvin, candela and mole are among the seven SI base units.",
+  "topic": "Physics – Units & Measurement",
+  "level": "easy"
+ },
+ {
+  "q": "Which of the following quantities is dimensionless?",
+  "o": [
+   "Stress",
+   "Strain",
+   "Surface tension",
+   "Impulse"
+  ],
+  "a": 1,
+  "e": "Strain is a ratio of two lengths (change in length / original length), so it has no dimensions.",
+  "topic": "Physics – Units & Measurement",
+  "level": "medium"
+ },
+ {
+  "q": "Which of the following is a dimensionally correct relation (v = speed, u = initial speed, a = acceleration, s = displacement, t = time)?",
+  "o": [
+   "v = u + as",
+   "s = ut + at",
+   "v² = u² + 2as",
+   "v² = u + 2at"
+  ],
+  "a": 2,
+  "e": "Each term of v² = u² + 2as has dimensions [L²T⁻²]; the other relations add terms of different dimensions.",
+  "topic": "Physics – Units & Measurement",
+  "level": "hard"
+ },
+ {
+  "q": "In a vernier calliper, 1 main scale division is 1 mm and 10 vernier divisions coincide with 9 main scale divisions. Its least count is:",
+  "o": [
+   "0.01 mm",
+   "0.9 mm",
+   "1.0 mm",
+   "0.1 mm"
+  ],
+  "a": 3,
+  "e": "Least count = 1 MSD − 1 VSD = 1 mm − 0.9 mm = 0.1 mm.",
+  "topic": "Physics – Units & Measurement",
+  "level": "medium"
+ },
+ {
+  "q": "A screw gauge has a pitch of 0.5 mm and 50 divisions on its circular scale. Its least count is:",
+  "o": [
+   "0.01 mm",
+   "0.05 mm",
+   "0.1 mm",
+   "0.025 mm"
+  ],
+  "a": 0,
+  "e": "Least count = pitch / number of circular divisions = 0.5 mm / 50 = 0.01 mm.",
+  "topic": "Physics – Units & Measurement",
+  "level": "easy"
+ },
+ {
+  "q": "In the relation g = 4π²L/T², the length L is measured with 1% error and the time period T with 2% error. The maximum percentage error in g is:",
+  "o": [
+   "3%",
+   "5%",
+   "1%",
+   "4%"
+  ],
+  "a": 1,
+  "e": "Δg/g = ΔL/L + 2ΔT/T = 1% + 2 × 2% = 5%.",
+  "topic": "Physics – Units & Measurement",
+  "level": "medium"
+ },
+ {
+  "q": "The kinetic energy of a body is K = p²/2m. If momentum p is measured with 3% error and mass m with 1% error, the maximum percentage error in K is:",
+  "o": [
+   "5%",
+   "4%",
+   "7%",
+   "9%"
+  ],
+  "a": 2,
+  "e": "ΔK/K = 2Δp/p + Δm/m = 2 × 3% + 1% = 7%.",
+  "topic": "Physics – Units & Measurement",
+  "level": "medium"
+ },
+ {
+  "q": "If the units of mass, length and time are all doubled, the unit of energy becomes how many times the original?",
+  "o": [
+   "4 times",
+   "8 times",
+   "0.5 times",
+   "2 times"
+  ],
+  "a": 3,
+  "e": "Energy has dimensions [ML²T⁻²], so the new unit = 2 × 2² / 2² = 2 times the old unit.",
+  "topic": "Physics – Units & Measurement",
+  "level": "hard"
+ },
+ {
+  "q": "1 joule expressed in CGS units is:",
+  "o": [
+   "10⁷ erg",
+   "10⁵ erg",
+   "10³ erg",
+   "10⁻⁷ erg"
+  ],
+  "a": 0,
+  "e": "1 J = 1 kg·m²/s² = (10³ g)(10² cm)²/s² = 10⁷ g·cm²/s² = 10⁷ erg.",
+  "topic": "Physics – Units & Measurement",
+  "level": "easy"
+ },
+ {
+  "q": "Successive measurements of the time period of a pendulum give 2.63 s, 2.56 s, 2.42 s, 2.71 s and 2.80 s. The mean absolute error (rounded to two decimals) is:",
+  "o": [
+   "0.21 s",
+   "0.11 s",
+   "0.05 s",
+   "0.38 s"
+  ],
+  "a": 1,
+  "e": "Mean = 2.624 s; absolute deviations 0.006, 0.064, 0.204, 0.086, 0.176 s sum to 0.536 s, so mean absolute error = 0.536/5 ≈ 0.11 s.",
+  "topic": "Physics – Units & Measurement",
+  "level": "hard"
+ },
+ {
+  "q": "A car starts from rest with a uniform acceleration of 2 m/s². The distance covered in 5 s is:",
+  "o": [
+   "50 m",
+   "10 m",
+   "25 m",
+   "12.5 m"
+  ],
+  "a": 2,
+  "e": "s = ut + ½at² = 0 + ½ × 2 × 5² = 25 m.",
+  "topic": "Physics – Kinematics",
+  "level": "easy"
+ },
+ {
+  "q": "A ball is thrown vertically upward with a speed of 19.6 m/s. The maximum height reached is (g = 9.8 m/s²):",
+  "o": [
+   "39.2 m",
+   "9.8 m",
+   "29.4 m",
+   "19.6 m"
+  ],
+  "a": 3,
+  "e": "H = u²/2g = (19.6)²/(2 × 9.8) = 384.16/19.6 = 19.6 m.",
+  "topic": "Physics – Kinematics",
+  "level": "medium"
+ },
+ {
+  "q": "A body starts from rest with uniform acceleration 4 m/s². The distance travelled by it in the 3rd second is:",
+  "o": [
+   "10 m",
+   "18 m",
+   "6 m",
+   "12 m"
+  ],
+  "a": 0,
+  "e": "sₙ = u + (a/2)(2n − 1) = 0 + 2 × 5 = 10 m.",
+  "topic": "Physics – Kinematics",
+  "level": "medium"
+ },
+ {
+  "q": "A projectile is fired at 20 m/s at 30° above the horizontal. Its horizontal range is (take g = 10 m/s²):",
+  "o": [
+   "40.0 m",
+   "34.6 m",
+   "20.0 m",
+   "17.3 m"
+  ],
+  "a": 1,
+  "e": "R = u² sin 2θ / g = 400 × sin 60° / 10 = 400 × 0.866/10 ≈ 34.6 m.",
+  "topic": "Physics – Kinematics",
+  "level": "medium"
+ },
+ {
+  "q": "A stone is thrown vertically upward with 49 m/s. After how much time does it return to the thrower's hand? (g = 9.8 m/s²)",
+  "o": [
+   "5 s",
+   "20 s",
+   "10 s",
+   "4.9 s"
+  ],
+  "a": 2,
+  "e": "Time of flight = 2u/g = 2 × 49/9.8 = 10 s.",
+  "topic": "Physics – Kinematics",
+  "level": "easy"
+ },
+ {
+  "q": "A boat can move at 5 m/s in still water. A river 100 m wide flows at 3 m/s. If the boat crosses along the shortest path (straight across), the time taken is:",
+  "o": [
+   "20 s",
+   "33.3 s",
+   "12.5 s",
+   "25 s"
+  ],
+  "a": 3,
+  "e": "For the shortest path, the boat heads upstream so the resultant velocity is straight across: √(5² − 3²) = 4 m/s; t = 100/4 = 25 s.",
+  "topic": "Physics – Kinematics",
+  "level": "hard"
+ },
+ {
+  "q": "Two projectiles are thrown with the same speed at 30° and 60° to the horizontal. The ratio of their maximum heights (30° : 60°) is:",
+  "o": [
+   "1 : 3",
+   "1 : √3",
+   "3 : 1",
+   "1 : 2"
+  ],
+  "a": 0,
+  "e": "H ∝ sin²θ, so H₁/H₂ = sin²30°/sin²60° = (1/4)/(3/4) = 1/3, i.e. 1 : 3.",
+  "topic": "Physics – Kinematics",
+  "level": "hard"
+ },
+ {
+  "q": "The slope of a velocity–time graph gives:",
+  "o": [
+   "Displacement",
+   "Acceleration",
+   "Speed",
+   "Distance travelled"
+  ],
+  "a": 1,
+  "e": "Slope of v–t graph = Δv/Δt = acceleration.",
+  "topic": "Physics – Kinematics",
+  "level": "easy"
+ },
+ {
+  "q": "The area under an acceleration–time graph over an interval represents:",
+  "o": [
+   "Displacement",
+   "Change in acceleration",
+   "Change in velocity",
+   "Distance travelled"
+  ],
+  "a": 2,
+  "e": "Area = ∫a dt = Δv, the change in velocity over that interval.",
+  "topic": "Physics – Kinematics",
+  "level": "medium"
+ },
+ {
+  "q": "At the highest point of the path of a projectile (no air resistance), its velocity and acceleration are:",
+  "o": [
+   "Parallel to each other",
+   "Antiparallel to each other",
+   "Both zero",
+   "Perpendicular to each other"
+  ],
+  "a": 3,
+  "e": "At the top, velocity is purely horizontal (u cos θ) while acceleration g points vertically down, so they are perpendicular.",
+  "topic": "Physics – Kinematics",
+  "level": "medium"
+ },
+ {
+  "q": "For a body starting from rest with uniform acceleration, the position–time graph is a:",
+  "o": [
+   "Parabola",
+   "Straight line through the origin",
+   "Straight line parallel to the time axis",
+   "Hyperbola"
+  ],
+  "a": 0,
+  "e": "x = ½at² is quadratic in t, so the x–t graph is a parabola.",
+  "topic": "Physics – Kinematics",
+  "level": "easy"
+ },
+ {
+  "q": "For a particle in uniform circular motion, which quantity remains constant?",
+  "o": [
+   "Velocity",
+   "Speed",
+   "Acceleration vector",
+   "Linear momentum"
+  ],
+  "a": 1,
+  "e": "Speed is constant, but the direction of velocity (and hence momentum) and of centripetal acceleration keep changing.",
+  "topic": "Physics – Kinematics",
+  "level": "medium"
+ },
+ {
+  "q": "Two projectiles are launched with the same speed at angles θ and (90° − θ) with the horizontal. They have equal:",
+  "o": [
+   "Maximum heights",
+   "Times of flight",
+   "Horizontal ranges",
+   "Vertical components of velocity"
+  ],
+  "a": 2,
+  "e": "R = u² sin 2θ/g and sin 2θ = sin(180° − 2θ), so complementary angles give the same range.",
+  "topic": "Physics – Kinematics",
+  "level": "medium"
+ },
+ {
+  "q": "A force of 20 N acts on a body of mass 5 kg. Its acceleration is:",
+  "o": [
+   "100 m/s²",
+   "0.25 m/s²",
+   "15 m/s²",
+   "4 m/s²"
+  ],
+  "a": 3,
+  "e": "a = F/m = 20/5 = 4 m/s².",
+  "topic": "Physics – Laws of Motion",
+  "level": "easy"
+ },
+ {
+  "q": "A 60 kg person stands on a weighing machine in a lift accelerating upward at 2 m/s². The reading (apparent weight) is (g = 9.8 m/s²):",
+  "o": [
+   "708 N",
+   "468 N",
+   "588 N",
+   "120 N"
+  ],
+  "a": 0,
+  "e": "N = m(g + a) = 60 × (9.8 + 2) = 708 N.",
+  "topic": "Physics – Laws of Motion",
+  "level": "medium"
+ },
+ {
+  "q": "A 0.15 kg ball moving at 20 m/s is hit back along the same line with the same speed. The magnitude of impulse given to it is:",
+  "o": [
+   "3 N·s",
+   "6 N·s",
+   "0 N·s",
+   "1.5 N·s"
+  ],
+  "a": 1,
+  "e": "Impulse = Δp = m(v − u) = 0.15 × (20 − (−20)) = 6 N·s.",
+  "topic": "Physics – Laws of Motion",
+  "level": "medium"
+ },
+ {
+  "q": "A block sliding at 10 m/s on a horizontal surface with coefficient of kinetic friction 0.2 comes to rest after travelling (g = 9.8 m/s²):",
+  "o": [
+   "51.0 m",
+   "12.8 m",
+   "25.5 m",
+   "5.1 m"
+  ],
+  "a": 2,
+  "e": "Retardation = μg = 1.96 m/s²; s = v²/2a = 100/3.92 ≈ 25.5 m.",
+  "topic": "Physics – Laws of Motion",
+  "level": "medium"
+ },
+ {
+  "q": "Two masses of 3 kg and 5 kg hang from the ends of a light string passing over a frictionless pulley. The acceleration of the system is (g = 9.8 m/s²):",
+  "o": [
+   "4.9 m/s²",
+   "1.96 m/s²",
+   "9.8 m/s²",
+   "2.45 m/s²"
+  ],
+  "a": 3,
+  "e": "a = (m₂ − m₁)g/(m₁ + m₂) = 2 × 9.8/8 = 2.45 m/s².",
+  "topic": "Physics – Laws of Motion",
+  "level": "hard"
+ },
+ {
+  "q": "A curved road of radius 40 m is to be banked so that a car moving at 20 m/s needs no friction. The banking angle is (g = 10 m/s²):",
+  "o": [
+   "45°",
+   "30°",
+   "60°",
+   "37°"
+  ],
+  "a": 0,
+  "e": "tan θ = v²/(rg) = 400/(40 × 10) = 1, so θ = 45°.",
+  "topic": "Physics – Laws of Motion",
+  "level": "hard"
+ },
+ {
+  "q": "A 4 kg gun fires a 50 g bullet with a speed of 400 m/s. The recoil speed of the gun is:",
+  "o": [
+   "0.5 m/s",
+   "5 m/s",
+   "50 m/s",
+   "8 m/s"
+  ],
+  "a": 1,
+  "e": "Momentum conservation: 4V = 0.05 × 400, so V = 20/4 = 5 m/s.",
+  "topic": "Physics – Laws of Motion",
+  "level": "medium"
+ },
+ {
+  "q": "According to Newton's third law, action and reaction forces:",
+  "o": [
+   "Act on the same body",
+   "Cancel each other on the same body",
+   "Act on different bodies",
+   "Are unequal in magnitude"
+  ],
+  "a": 2,
+  "e": "Action and reaction are equal and opposite but act on two different bodies, so they never cancel each other.",
+  "topic": "Physics – Laws of Motion",
+  "level": "easy"
+ },
+ {
+  "q": "The inertia of a body is measured by its:",
+  "o": [
+   "Velocity",
+   "Weight",
+   "Volume",
+   "Mass"
+  ],
+  "a": 3,
+  "e": "Mass is the quantitative measure of inertia (resistance to change in state of motion).",
+  "topic": "Physics – Laws of Motion",
+  "level": "easy"
+ },
+ {
+  "q": "The coefficient of friction between two surfaces mainly depends on the:",
+  "o": [
+   "Nature of the surfaces in contact",
+   "Area of contact",
+   "Speed of the body",
+   "Shape of the body"
+  ],
+  "a": 0,
+  "e": "μ depends on the nature of the surfaces in contact and is, to a good approximation, independent of the area of contact.",
+  "topic": "Physics – Laws of Motion",
+  "level": "medium"
+ },
+ {
+  "q": "The working of a rocket is based on the principle of:",
+  "o": [
+   "Conservation of energy only",
+   "Conservation of linear momentum",
+   "Newton's first law",
+   "Conservation of mass"
+  ],
+  "a": 1,
+  "e": "Gases are ejected backward with momentum, and the rocket gains equal forward momentum (conservation of linear momentum).",
+  "topic": "Physics – Laws of Motion",
+  "level": "easy"
+ },
+ {
+  "q": "A person standing in a lift whose cable breaks (lift falls freely) will feel an apparent weight of:",
+  "o": [
+   "Equal to true weight",
+   "Twice the true weight",
+   "Zero",
+   "Half the true weight"
+  ],
+  "a": 2,
+  "e": "In free fall a = g, so N = m(g − a) = 0; the person feels weightless.",
+  "topic": "Physics – Laws of Motion",
+  "level": "medium"
+ },
+ {
+  "q": "When a body is at rest on a rough horizontal table and a small horizontal force is applied but it does not move, the static friction:",
+  "o": [
+   "Equals the limiting friction μsN",
+   "Is zero",
+   "Is greater than the applied force",
+   "Equals the applied force"
+  ],
+  "a": 3,
+  "e": "Static friction is self-adjusting: below the limiting value it exactly balances the applied force.",
+  "topic": "Physics – Laws of Motion",
+  "level": "hard"
+ },
+ {
+  "q": "A force of 10 N displaces a body by 5 m at an angle of 60° to the force. The work done is:",
+  "o": [
+   "25 J",
+   "50 J",
+   "43.3 J",
+   "12.5 J"
+  ],
+  "a": 0,
+  "e": "W = Fs cos θ = 10 × 5 × cos 60° = 25 J.",
+  "topic": "Physics – Work, Energy & Power",
+  "level": "easy"
+ },
+ {
+  "q": "The kinetic energy of a 2 kg body moving at 3 m/s is:",
+  "o": [
+   "18 J",
+   "9 J",
+   "6 J",
+   "3 J"
+  ],
+  "a": 1,
+  "e": "K = ½mv² = ½ × 2 × 9 = 9 J.",
+  "topic": "Physics – Work, Energy & Power",
+  "level": "easy"
+ },
+ {
+  "q": "If the linear momentum of a body is doubled, its kinetic energy becomes:",
+  "o": [
+   "2 times",
+   "8 times",
+   "4 times",
+   "16 times"
+  ],
+  "a": 2,
+  "e": "K = p²/2m, so doubling p makes K four times.",
+  "topic": "Physics – Work, Energy & Power",
+  "level": "medium"
+ },
+ {
+  "q": "A pump lifts 600 kg of water to a height of 20 m in 1 minute. The power of the pump is (g = 9.8 m/s²):",
+  "o": [
+   "3920 W",
+   "980 W",
+   "117600 W",
+   "1960 W"
+  ],
+  "a": 3,
+  "e": "P = mgh/t = 600 × 9.8 × 20 / 60 = 1960 W.",
+  "topic": "Physics – Work, Energy & Power",
+  "level": "medium"
+ },
+ {
+  "q": "A spring of spring constant 200 N/m is compressed by 0.1 m. The elastic potential energy stored is:",
+  "o": [
+   "1 J",
+   "2 J",
+   "10 J",
+   "20 J"
+  ],
+  "a": 0,
+  "e": "U = ½kx² = ½ × 200 × 0.01 = 1 J.",
+  "topic": "Physics – Work, Energy & Power",
+  "level": "easy"
+ },
+ {
+  "q": "A body is dropped from a height of 10 m. Its speed just before hitting the ground is (g = 9.8 m/s²):",
+  "o": [
+   "9.9 m/s",
+   "14 m/s",
+   "19.6 m/s",
+   "7 m/s"
+  ],
+  "a": 1,
+  "e": "v = √(2gh) = √(2 × 9.8 × 10) = √196 = 14 m/s.",
+  "topic": "Physics – Work, Energy & Power",
+  "level": "medium"
+ },
+ {
+  "q": "A 2 kg ball moving at 3 m/s makes a head-on elastic collision with a 1 kg ball at rest. The velocity of the 1 kg ball after collision is:",
+  "o": [
+   "2 m/s",
+   "6 m/s",
+   "4 m/s",
+   "3 m/s"
+  ],
+  "a": 2,
+  "e": "v₂ = 2m₁u₁/(m₁ + m₂) = 2 × 2 × 3/3 = 4 m/s.",
+  "topic": "Physics – Work, Energy & Power",
+  "level": "hard"
+ },
+ {
+  "q": "1 kilowatt-hour (kWh) is equal to:",
+  "o": [
+   "3.6 × 10³ J",
+   "3.6 × 10⁵ J",
+   "1 × 10⁶ J",
+   "3.6 × 10⁶ J"
+  ],
+  "a": 3,
+  "e": "1 kWh = 1000 W × 3600 s = 3.6 × 10⁶ J.",
+  "topic": "Physics – Work, Energy & Power",
+  "level": "medium"
+ },
+ {
+  "q": "The work done by the centripetal force on a body in uniform circular motion is:",
+  "o": [
+   "Zero",
+   "Positive",
+   "Negative",
+   "Equal to its kinetic energy"
+  ],
+  "a": 0,
+  "e": "The centripetal force is always perpendicular to the displacement, so W = Fs cos 90° = 0.",
+  "topic": "Physics – Work, Energy & Power",
+  "level": "easy"
+ },
+ {
+  "q": "In a perfectly inelastic collision between two bodies:",
+  "o": [
+   "Both momentum and kinetic energy are conserved",
+   "Linear momentum is conserved but kinetic energy is not",
+   "Kinetic energy is conserved but momentum is not",
+   "Neither momentum nor total energy is conserved"
+  ],
+  "a": 1,
+  "e": "Momentum is conserved in every collision; in a perfectly inelastic one the bodies stick together and kinetic energy is lost.",
+  "topic": "Physics – Work, Energy & Power",
+  "level": "medium"
+ },
+ {
+  "q": "According to the work–energy theorem, the work done by the net force on a body equals the change in its:",
+  "o": [
+   "Potential energy",
+   "Momentum",
+   "Kinetic energy",
+   "Total mechanical energy only when friction acts"
+  ],
+  "a": 2,
+  "e": "W_net = ΔK = K_final − K_initial.",
+  "topic": "Physics – Work, Energy & Power",
+  "level": "medium"
+ },
+ {
+  "q": "Which of the following is a non-conservative force?",
+  "o": [
+   "Gravitational force",
+   "Electrostatic force",
+   "Spring force",
+   "Kinetic friction"
+  ],
+  "a": 3,
+  "e": "Work done by friction depends on the path and is not zero over a closed path, so friction is non-conservative.",
+  "topic": "Physics – Work, Energy & Power",
+  "level": "medium"
+ },
+ {
+  "q": "For a conservative force, the work done in moving a body around any closed path is:",
+  "o": [
+   "Zero",
+   "Always positive",
+   "Always negative",
+   "Equal to the force times the path length"
+  ],
+  "a": 0,
+  "e": "Work by a conservative force depends only on end points; for a closed path the end points coincide, so W = 0.",
+  "topic": "Physics – Work, Energy & Power",
+  "level": "hard"
+ },
+ {
+  "q": "The moment of inertia of a solid sphere of mass 2 kg and radius 0.1 m about its diameter is:",
+  "o": [
+   "0.02 kg·m²",
+   "0.008 kg·m²",
+   "0.0133 kg·m²",
+   "0.004 kg·m²"
+  ],
+  "a": 1,
+  "e": "I = (2/5)MR² = 0.4 × 2 × 0.01 = 0.008 kg·m².",
+  "topic": "Physics – Rotational Motion",
+  "level": "medium"
+ },
+ {
+  "q": "A force of 10 N acts perpendicular to a spanner at 0.5 m from the axis. The torque is:",
+  "o": [
+   "20 N·m",
+   "10.5 N·m",
+   "5 N·m",
+   "2.5 N·m"
+  ],
+  "a": 2,
+  "e": "τ = rF sin 90° = 0.5 × 10 = 5 N·m.",
+  "topic": "Physics – Rotational Motion",
+  "level": "easy"
+ },
+ {
+  "q": "A skater spinning at 2 rad/s with moment of inertia 5 kg·m² pulls in her arms, reducing it to 2 kg·m². Her new angular speed is:",
+  "o": [
+   "0.8 rad/s",
+   "10 rad/s",
+   "3.5 rad/s",
+   "5 rad/s"
+  ],
+  "a": 3,
+  "e": "Angular momentum is conserved: I₁ω₁ = I₂ω₂, so ω₂ = 5 × 2/2 = 5 rad/s.",
+  "topic": "Physics – Rotational Motion",
+  "level": "medium"
+ },
+ {
+  "q": "For a uniform disc rolling without slipping, the rotational kinetic energy is what percentage of its total kinetic energy?",
+  "o": [
+   "33.3%",
+   "50%",
+   "28.6%",
+   "66.7%"
+  ],
+  "a": 0,
+  "e": "K_rot = ½(½MR²)ω² = ¼Mv², K_trans = ½Mv²; fraction = (1/4)/(3/4) = 1/3 ≈ 33.3%.",
+  "topic": "Physics – Rotational Motion",
+  "level": "hard"
+ },
+ {
+  "q": "A solid sphere rolls down (without slipping) an incline of 30°. Its acceleration is (g = 9.8 m/s²):",
+  "o": [
+   "4.9 m/s²",
+   "3.5 m/s²",
+   "2.45 m/s²",
+   "3.27 m/s²"
+  ],
+  "a": 1,
+  "e": "a = g sin θ/(1 + k²/R²) = 4.9/(1 + 2/5) = 4.9/1.4 = 3.5 m/s².",
+  "topic": "Physics – Rotational Motion",
+  "level": "hard"
+ },
+ {
+  "q": "A wheel starts from rest with angular acceleration 3 rad/s². The angle turned in 4 s is:",
+  "o": [
+   "48 rad",
+   "12 rad",
+   "24 rad",
+   "6 rad"
+  ],
+  "a": 2,
+  "e": "θ = ½αt² = ½ × 3 × 16 = 24 rad.",
+  "topic": "Physics – Rotational Motion",
+  "level": "easy"
+ },
+ {
+  "q": "A ring and a disc have the same mass and radius. The ratio of their moments of inertia about the axis through the centre perpendicular to their planes (ring : disc) is:",
+  "o": [
+   "1 : 2",
+   "1 : 1",
+   "4 : 1",
+   "2 : 1"
+  ],
+  "a": 3,
+  "e": "I_ring = MR², I_disc = ½MR², so the ratio is 1 : ½ = 2 : 1.",
+  "topic": "Physics – Rotational Motion",
+  "level": "medium"
+ },
+ {
+  "q": "The moment of inertia of a body depends on:",
+  "o": [
+   "Its mass and the distribution of mass about the axis",
+   "Only its mass",
+   "Its angular velocity",
+   "The torque applied on it"
+  ],
+  "a": 0,
+  "e": "I = Σmr² depends on the mass and how it is distributed relative to the chosen axis.",
+  "topic": "Physics – Rotational Motion",
+  "level": "easy"
+ },
+ {
+  "q": "The moment of inertia of a thin uniform rod of mass M and length L about an axis through one end, perpendicular to its length, is:",
+  "o": [
+   "ML²/12",
+   "ML²/3",
+   "ML²/2",
+   "ML²"
+  ],
+  "a": 1,
+  "e": "By the parallel axis theorem: I = ML²/12 + M(L/2)² = ML²/3.",
+  "topic": "Physics – Rotational Motion",
+  "level": "medium"
+ },
+ {
+  "q": "The angular momentum of a system of particles is conserved when:",
+  "o": [
+   "The net external force on it is zero",
+   "Its kinetic energy is constant",
+   "The net external torque on it is zero",
+   "Its moment of inertia is constant"
+  ],
+  "a": 2,
+  "e": "dL/dt = τ_ext, so L is constant when the net external torque is zero.",
+  "topic": "Physics – Rotational Motion",
+  "level": "medium"
+ },
+ {
+  "q": "A shell moving along a parabolic path explodes in mid-air into fragments. Neglecting air resistance, the centre of mass of the fragments:",
+  "o": [
+   "Falls vertically down",
+   "Moves along a straight line",
+   "Comes to rest instantly",
+   "Continues along the original parabolic path"
+  ],
+  "a": 3,
+  "e": "The explosion forces are internal; only gravity acts externally, so the centre of mass keeps moving along the same parabola.",
+  "topic": "Physics – Rotational Motion",
+  "level": "medium"
+ },
+ {
+  "q": "A solid sphere, a disc, a ring and a hollow sphere of equal mass and radius are released together from the top of an incline and roll without slipping. Which reaches the bottom first?",
+  "o": [
+   "Solid sphere",
+   "Disc",
+   "Ring",
+   "Hollow sphere"
+  ],
+  "a": 0,
+  "e": "a = g sin θ/(1 + k²/R²); k²/R² is smallest (2/5) for the solid sphere, so it has the largest acceleration.",
+  "topic": "Physics – Rotational Motion",
+  "level": "hard"
+ },
+ {
+  "q": "The escape velocity from Earth is 11.2 km/s. For a planet of the same density but twice the radius, the escape velocity is:",
+  "o": [
+   "11.2 km/s",
+   "22.4 km/s",
+   "15.8 km/s",
+   "5.6 km/s"
+  ],
+  "a": 1,
+  "e": "vₑ = √(2GM/R) and M ∝ ρR³, so vₑ ∝ R√ρ; doubling R doubles vₑ to 22.4 km/s.",
+  "topic": "Physics – Gravitation",
+  "level": "medium"
+ },
+ {
+  "q": "The acceleration due to gravity at a height equal to the Earth's radius above the surface is (g = 9.8 m/s² at the surface):",
+  "o": [
+   "4.9 m/s²",
+   "9.8 m/s²",
+   "2.45 m/s²",
+   "1.09 m/s²"
+  ],
+  "a": 2,
+  "e": "g_h = g R²/(R + h)² = g/4 = 9.8/4 = 2.45 m/s².",
+  "topic": "Physics – Gravitation",
+  "level": "medium"
+ },
+ {
+  "q": "The acceleration due to gravity at a depth R/2 below the Earth's surface (R = Earth's radius, g = 9.8 m/s²) is:",
+  "o": [
+   "2.45 m/s²",
+   "7.35 m/s²",
+   "9.8 m/s²",
+   "4.9 m/s²"
+  ],
+  "a": 3,
+  "e": "g_d = g(1 − d/R) = 9.8 × (1 − 1/2) = 4.9 m/s².",
+  "topic": "Physics – Gravitation",
+  "level": "medium"
+ },
+ {
+  "q": "The orbital speed of a satellite orbiting very close to the Earth's surface is about (g = 9.8 m/s², R = 6.4 × 10⁶ m):",
+  "o": [
+   "7.9 km/s",
+   "11.2 km/s",
+   "3.96 km/s",
+   "5.6 km/s"
+  ],
+  "a": 0,
+  "e": "v₀ = √(gR) = √(9.8 × 6.4 × 10⁶) ≈ 7920 m/s ≈ 7.9 km/s.",
+  "topic": "Physics – Gravitation",
+  "level": "hard"
+ },
+ {
+  "q": "A planet revolves around the Sun in a circular orbit of radius 4 times that of the Earth. Its period of revolution is:",
+  "o": [
+   "4 years",
+   "8 years",
+   "16 years",
+   "2 years"
+  ],
+  "a": 1,
+  "e": "Kepler's third law: T² ∝ r³, so T = 1 × 4^(3/2) = 8 years.",
+  "topic": "Physics – Gravitation",
+  "level": "hard"
+ },
+ {
+  "q": "An astronaut has a mass of 60 kg. Taking g on the Moon as one-sixth of that on Earth (g = 9.8 m/s²), her weight on the Moon is:",
+  "o": [
+   "588 N",
+   "10 N",
+   "98 N",
+   "360 N"
+  ],
+  "a": 2,
+  "e": "W = m × g/6 = 60 × 9.8/6 = 98 N; her mass stays 60 kg.",
+  "topic": "Physics – Gravitation",
+  "level": "easy"
+ },
+ {
+  "q": "The gravitational force between two 10 kg spheres whose centres are 0.5 m apart is (G = 6.67 × 10⁻¹¹ N·m²/kg²):",
+  "o": [
+   "6.67 × 10⁻⁹ N",
+   "1.33 × 10⁻⁸ N",
+   "2.67 × 10⁻⁷ N",
+   "2.67 × 10⁻⁸ N"
+  ],
+  "a": 3,
+  "e": "F = Gm₁m₂/r² = 6.67 × 10⁻¹¹ × 100/0.25 = 2.67 × 10⁻⁸ N.",
+  "topic": "Physics – Gravitation",
+  "level": "medium"
+ },
+ {
+  "q": "The value of acceleration due to gravity on the Earth's surface is maximum at the:",
+  "o": [
+   "Poles",
+   "Equator",
+   "Tropic of Cancer",
+   "Same everywhere"
+  ],
+  "a": 0,
+  "e": "The polar radius is smaller and there is no rotational (centrifugal) reduction at the poles, so g is maximum there.",
+  "topic": "Physics – Gravitation",
+  "level": "easy"
+ },
+ {
+  "q": "A geostationary satellite has a time period of:",
+  "o": [
+   "12 hours",
+   "24 hours",
+   "1 hour",
+   "84 minutes"
+  ],
+  "a": 1,
+  "e": "It revolves in the equatorial plane from west to east with the same period as Earth's rotation, 24 hours.",
+  "topic": "Physics – Gravitation",
+  "level": "medium"
+ },
+ {
+  "q": "The escape velocity of a body from the Earth's surface:",
+  "o": [
+   "Is proportional to the mass of the body",
+   "Depends on the direction of projection",
+   "Is independent of the mass of the body",
+   "Is inversely proportional to the mass of the body"
+  ],
+  "a": 2,
+  "e": "vₑ = √(2GM/R) contains only the Earth's mass and radius, not the mass of the projected body.",
+  "topic": "Physics – Gravitation",
+  "level": "medium"
+ },
+ {
+  "q": "For a satellite in a circular orbit, the total mechanical energy E and kinetic energy K are related as:",
+  "o": [
+   "E = K",
+   "E = 2K",
+   "E = −2K",
+   "E = −K"
+  ],
+  "a": 3,
+  "e": "K = GMm/2r and U = −GMm/r, so E = K + U = −GMm/2r = −K.",
+  "topic": "Physics – Gravitation",
+  "level": "medium"
+ },
+ {
+  "q": "Kepler's law of areas (equal areas in equal times) is a consequence of the conservation of:",
+  "o": [
+   "Angular momentum",
+   "Linear momentum",
+   "Kinetic energy",
+   "Mass"
+  ],
+  "a": 0,
+  "e": "Gravity is a central force with zero torque about the Sun, so angular momentum is conserved, giving constant areal velocity.",
+  "topic": "Physics – Gravitation",
+  "level": "hard"
+ },
+ {
+  "q": "A steel wire of length 2 m and cross-sectional area 1 mm² is loaded with 10 kg. If Y = 2 × 10¹¹ N/m², the extension is (g = 9.8 m/s²):",
+  "o": [
+   "0.49 mm",
+   "0.98 mm",
+   "1.96 mm",
+   "9.8 mm"
+  ],
+  "a": 1,
+  "e": "ΔL = FL/(AY) = (98 × 2)/(10⁻⁶ × 2 × 10¹¹) = 9.8 × 10⁻⁴ m = 0.98 mm.",
+  "topic": "Physics – Properties of Matter",
+  "level": "medium"
+ },
+ {
+  "q": "The pressure due to water alone at a depth of 10 m (ρ = 1000 kg/m³, g = 9.8 m/s²) is:",
+  "o": [
+   "9.8 × 10³ Pa",
+   "4.9 × 10⁴ Pa",
+   "9.8 × 10⁴ Pa",
+   "1.96 × 10⁵ Pa"
+  ],
+  "a": 2,
+  "e": "P = hρg = 10 × 1000 × 9.8 = 9.8 × 10⁴ Pa.",
+  "topic": "Physics – Properties of Matter",
+  "level": "easy"
+ },
+ {
+  "q": "In a hydraulic lift, the small piston has area 10 cm² and the large piston 500 cm². A force of 100 N on the small piston can support a load of:",
+  "o": [
+   "2 N",
+   "500 N",
+   "50000 N",
+   "5000 N"
+  ],
+  "a": 3,
+  "e": "Pascal's law: F₂ = F₁ × A₂/A₁ = 100 × 500/10 = 5000 N.",
+  "topic": "Physics – Properties of Matter",
+  "level": "easy"
+ },
+ {
+  "q": "A small spherical drop falling through air has a terminal velocity of 2 cm/s. The terminal velocity of a drop of the same liquid with twice the radius is:",
+  "o": [
+   "8 cm/s",
+   "4 cm/s",
+   "16 cm/s",
+   "2.8 cm/s"
+  ],
+  "a": 0,
+  "e": "From Stokes' law, v_t = 2r²(ρ − σ)g/9η ∝ r², so doubling r gives 4 × 2 = 8 cm/s.",
+  "topic": "Physics – Properties of Matter",
+  "level": "hard"
+ },
+ {
+  "q": "The excess pressure inside a soap bubble of radius 1 cm (surface tension 0.03 N/m) is:",
+  "o": [
+   "6 Pa",
+   "12 Pa",
+   "3 Pa",
+   "24 Pa"
+  ],
+  "a": 1,
+  "e": "A soap bubble has two surfaces, so ΔP = 4T/r = 4 × 0.03/0.01 = 12 Pa.",
+  "topic": "Physics – Properties of Matter",
+  "level": "hard"
+ },
+ {
+  "q": "Water flows at 2 m/s through a pipe of radius 2 cm, which narrows to radius 1 cm. The speed in the narrow part is:",
+  "o": [
+   "4 m/s",
+   "1 m/s",
+   "8 m/s",
+   "16 m/s"
+  ],
+  "a": 2,
+  "e": "Continuity: A₁v₁ = A₂v₂ ⇒ v₂ = v₁(r₁/r₂)² = 2 × 4 = 8 m/s.",
+  "topic": "Physics – Properties of Matter",
+  "level": "medium"
+ },
+ {
+  "q": "Water (surface tension 0.07 N/m, angle of contact 0°) rises in a capillary tube of radius 0.5 mm. The height of rise is (g = 9.8 m/s²):",
+  "o": [
+   "1.43 cm",
+   "5.71 cm",
+   "0.29 cm",
+   "2.86 cm"
+  ],
+  "a": 3,
+  "e": "h = 2T cos θ/(rρg) = 0.14/(5 × 10⁻⁴ × 1000 × 9.8) ≈ 0.0286 m ≈ 2.86 cm.",
+  "topic": "Physics – Properties of Matter",
+  "level": "hard"
+ },
+ {
+  "q": "Bernoulli's theorem for a flowing ideal fluid is based on the conservation of:",
+  "o": [
+   "Energy",
+   "Mass",
+   "Linear momentum",
+   "Angular momentum"
+  ],
+  "a": 0,
+  "e": "Bernoulli's equation P + ½ρv² + ρgh = constant expresses conservation of energy per unit volume.",
+  "topic": "Physics – Properties of Matter",
+  "level": "easy"
+ },
+ {
+  "q": "The surface tension of a liquid generally:",
+  "o": [
+   "Increases with increase in temperature",
+   "Decreases with increase in temperature",
+   "Does not depend on temperature",
+   "Becomes infinite at the boiling point"
+  ],
+  "a": 1,
+  "e": "As temperature rises, intermolecular forces weaken and surface tension decreases.",
+  "topic": "Physics – Properties of Matter",
+  "level": "medium"
+ },
+ {
+  "q": "When temperature increases, the viscosity of:",
+  "o": [
+   "Both liquids and gases increases",
+   "Both liquids and gases decreases",
+   "Liquids decreases and gases increases",
+   "Liquids increases and gases decreases"
+  ],
+  "a": 2,
+  "e": "Liquid viscosity falls with temperature, while gas viscosity rises because molecular momentum transfer increases.",
+  "topic": "Physics – Properties of Matter",
+  "level": "medium"
+ },
+ {
+  "q": "Steel is considered more elastic than rubber because:",
+  "o": [
+   "Steel has a smaller Young's modulus",
+   "Rubber cannot be deformed",
+   "Steel has a lower density",
+   "Steel has a larger Young's modulus"
+  ],
+  "a": 3,
+  "e": "For the same stress, steel shows much smaller strain, i.e. a larger Young's modulus, so it is more elastic.",
+  "topic": "Physics – Properties of Matter",
+  "level": "medium"
+ },
+ {
+  "q": "According to Stokes' law, the viscous drag on a small sphere of radius r moving with speed v through a fluid of viscosity η is:",
+  "o": [
+   "6πηrv",
+   "4πηrv",
+   "6πηr²v",
+   "3πηrv²"
+  ],
+  "a": 0,
+  "e": "Stokes' law gives F = 6πηrv for a small sphere in streamline flow.",
+  "topic": "Physics – Properties of Matter",
+  "level": "easy"
+ },
+ {
+  "q": "The efficiency of a Carnot engine working between 527 °C and 127 °C is:",
+  "o": [
+   "75.9%",
+   "50%",
+   "25%",
+   "40%"
+  ],
+  "a": 1,
+  "e": "η = 1 − T₂/T₁ = 1 − 400 K/800 K = 0.5 = 50% (temperatures must be in kelvin).",
+  "topic": "Physics – Thermodynamics & Kinetic Theory",
+  "level": "medium"
+ },
+ {
+  "q": "500 J of heat is supplied to a gas, and the gas does 200 J of work. The increase in its internal energy is:",
+  "o": [
+   "700 J",
+   "200 J",
+   "300 J",
+   "500 J"
+  ],
+  "a": 2,
+  "e": "First law: ΔU = Q − W = 500 − 200 = 300 J.",
+  "topic": "Physics – Thermodynamics & Kinetic Theory",
+  "level": "easy"
+ },
+ {
+  "q": "The rms speed of oxygen molecules (M = 32 g/mol) at 27 °C is about (R = 8.314 J/mol·K):",
+  "o": [
+   "395 m/s",
+   "446 m/s",
+   "279 m/s",
+   "484 m/s"
+  ],
+  "a": 3,
+  "e": "v_rms = √(3RT/M) = √(3 × 8.314 × 300/0.032) ≈ 483.6 m/s ≈ 484 m/s.",
+  "topic": "Physics – Thermodynamics & Kinetic Theory",
+  "level": "medium"
+ },
+ {
+  "q": "At what temperature will the rms speed of a gas be double its value at 27 °C?",
+  "o": [
+   "927 °C",
+   "54 °C",
+   "108 °C",
+   "1200 °C"
+  ],
+  "a": 0,
+  "e": "v_rms ∝ √T, so T must become 4 × 300 K = 1200 K = 927 °C.",
+  "topic": "Physics – Thermodynamics & Kinetic Theory",
+  "level": "hard"
+ },
+ {
+  "q": "A gas expands at a constant pressure of 1 × 10⁵ Pa from 1 L to 3 L. The work done by the gas is:",
+  "o": [
+   "300 J",
+   "200 J",
+   "100 J",
+   "2 × 10⁵ J"
+  ],
+  "a": 1,
+  "e": "W = PΔV = 10⁵ × (3 − 1) × 10⁻³ m³ = 200 J.",
+  "topic": "Physics – Thermodynamics & Kinetic Theory",
+  "level": "medium"
+ },
+ {
+  "q": "A Carnot refrigerator keeps its inside at −3 °C while the room is at 27 °C. Its coefficient of performance is:",
+  "o": [
+   "10",
+   "0.1",
+   "9",
+   "8"
+  ],
+  "a": 2,
+  "e": "COP = T₂/(T₁ − T₂) = 270/(300 − 270) = 9.",
+  "topic": "Physics – Thermodynamics & Kinetic Theory",
+  "level": "hard"
+ },
+ {
+  "q": "The heat required to raise the temperature of 2 kg of water by 10 °C (specific heat 4200 J/kg·K) is:",
+  "o": [
+   "42 kJ",
+   "8.4 kJ",
+   "168 kJ",
+   "84 kJ"
+  ],
+  "a": 3,
+  "e": "Q = mcΔT = 2 × 4200 × 10 = 84 000 J = 84 kJ.",
+  "topic": "Physics – Thermodynamics & Kinetic Theory",
+  "level": "easy"
+ },
+ {
+  "q": "In an isothermal process of an ideal gas, the change in internal energy is:",
+  "o": [
+   "Zero",
+   "Equal to the heat supplied",
+   "Equal to the work done",
+   "Always negative"
+  ],
+  "a": 0,
+  "e": "Internal energy of an ideal gas depends only on temperature; with T constant, ΔU = 0.",
+  "topic": "Physics – Thermodynamics & Kinetic Theory",
+  "level": "easy"
+ },
+ {
+  "q": "In an adiabatic process:",
+  "o": [
+   "Temperature remains constant",
+   "No heat is exchanged with the surroundings",
+   "Pressure remains constant",
+   "Volume remains constant"
+  ],
+  "a": 1,
+  "e": "Adiabatic means Q = 0; the gas obeys PV^γ = constant and its temperature changes.",
+  "topic": "Physics – Thermodynamics & Kinetic Theory",
+  "level": "medium"
+ },
+ {
+  "q": "For one mole of an ideal gas, the difference Cp − Cv equals:",
+  "o": [
+   "R/2",
+   "2R",
+   "R",
+   "3R/2"
+  ],
+  "a": 2,
+  "e": "Mayer's relation: Cp − Cv = R for an ideal gas (molar specific heats).",
+  "topic": "Physics – Thermodynamics & Kinetic Theory",
+  "level": "medium"
+ },
+ {
+  "q": "The ratio of specific heats γ = Cp/Cv for a monatomic ideal gas is:",
+  "o": [
+   "7/5",
+   "4/3",
+   "9/7",
+   "5/3"
+  ],
+  "a": 3,
+  "e": "For a monatomic gas Cv = 3R/2 and Cp = 5R/2, so γ = 5/3.",
+  "topic": "Physics – Thermodynamics & Kinetic Theory",
+  "level": "medium"
+ },
+ {
+  "q": "According to kinetic theory, the average kinetic energy of a molecule of an ideal gas depends only on its:",
+  "o": [
+   "Absolute temperature",
+   "Pressure",
+   "Volume",
+   "Molar mass"
+  ],
+  "a": 0,
+  "e": "Average translational KE per molecule = (3/2)k_BT, which depends only on the absolute temperature.",
+  "topic": "Physics – Thermodynamics & Kinetic Theory",
+  "level": "hard"
+ },
+ {
+  "q": "The Kelvin–Planck statement of the second law of thermodynamics implies that:",
+  "o": [
+   "Energy can be created in a heat engine",
+   "No heat engine can convert all the heat absorbed into work in a cycle",
+   "Heat flows spontaneously from cold to hot bodies",
+   "Every engine has an efficiency of 100%"
+  ],
+  "a": 1,
+  "e": "Kelvin–Planck: no cyclic process can have the sole result of absorbing heat and converting it completely into work.",
+  "topic": "Physics – Thermodynamics & Kinetic Theory",
+  "level": "medium"
+ },
+ {
+  "q": "The time period of a simple pendulum of length 1 m is (g = 9.8 m/s²):",
+  "o": [
+   "1.0 s",
+   "3.1 s",
+   "2.0 s",
+   "6.3 s"
+  ],
+  "a": 2,
+  "e": "T = 2π√(L/g) = 2π√(1/9.8) ≈ 2.007 s ≈ 2.0 s.",
+  "topic": "Physics – Oscillations & Waves",
+  "level": "easy"
+ },
+ {
+  "q": "A mass of 0.5 kg attached to a spring of constant 200 N/m oscillates. Its time period is:",
+  "o": [
+   "0.05 s",
+   "0.628 s",
+   "0.157 s",
+   "0.314 s"
+  ],
+  "a": 3,
+  "e": "T = 2π√(m/k) = 2π√(0.0025) = 2π × 0.05 ≈ 0.314 s.",
+  "topic": "Physics – Oscillations & Waves",
+  "level": "medium"
+ },
+ {
+  "q": "A particle executes SHM with amplitude 0.1 m and angular frequency 10 rad/s. Its maximum acceleration is:",
+  "o": [
+   "10 m/s²",
+   "1 m/s²",
+   "100 m/s²",
+   "0.1 m/s²"
+  ],
+  "a": 0,
+  "e": "a_max = ω²A = 100 × 0.1 = 10 m/s².",
+  "topic": "Physics – Oscillations & Waves",
+  "level": "medium"
+ },
+ {
+  "q": "A sound wave has frequency 500 Hz and wavelength 0.68 m. Its speed is:",
+  "o": [
+   "735 m/s",
+   "340 m/s",
+   "170 m/s",
+   "680 m/s"
+  ],
+  "a": 1,
+  "e": "v = fλ = 500 × 0.68 = 340 m/s.",
+  "topic": "Physics – Oscillations & Waves",
+  "level": "easy"
+ },
+ {
+  "q": "The fundamental frequency of a pipe closed at one end of length 0.85 m (speed of sound 340 m/s) is:",
+  "o": [
+   "200 Hz",
+   "50 Hz",
+   "100 Hz",
+   "400 Hz"
+  ],
+  "a": 2,
+  "e": "For a closed pipe, f₁ = v/4L = 340/(4 × 0.85) = 100 Hz.",
+  "topic": "Physics – Oscillations & Waves",
+  "level": "medium"
+ },
+ {
+  "q": "A source emitting 500 Hz moves at 34 m/s towards a stationary observer. If the speed of sound is 340 m/s, the frequency heard is:",
+  "o": [
+   "600.0 Hz",
+   "454.5 Hz",
+   "450.0 Hz",
+   "555.6 Hz"
+  ],
+  "a": 3,
+  "e": "f′ = f v/(v − vₛ) = 500 × 340/306 ≈ 555.6 Hz.",
+  "topic": "Physics – Oscillations & Waves",
+  "level": "hard"
+ },
+ {
+  "q": "A string of length 0.5 m fixed at both ends carries transverse waves at 200 m/s. Its fundamental frequency is:",
+  "o": [
+   "200 Hz",
+   "400 Hz",
+   "100 Hz",
+   "50 Hz"
+  ],
+  "a": 0,
+  "e": "f₁ = v/2L = 200/(2 × 0.5) = 200 Hz.",
+  "topic": "Physics – Oscillations & Waves",
+  "level": "medium"
+ },
+ {
+  "q": "The tension in a stretched string is made four times. Its fundamental frequency becomes:",
+  "o": [
+   "4 times",
+   "2 times",
+   "16 times",
+   "0.5 times"
+  ],
+  "a": 1,
+  "e": "f = (1/2L)√(T/μ) ∝ √T, so f becomes √4 = 2 times.",
+  "topic": "Physics – Oscillations & Waves",
+  "level": "hard"
+ },
+ {
+  "q": "In simple harmonic motion, the acceleration of the particle is:",
+  "o": [
+   "Constant in magnitude",
+   "Proportional to velocity",
+   "Proportional to displacement and directed towards the mean position",
+   "Directed away from the mean position"
+  ],
+  "a": 2,
+  "e": "SHM is defined by a = −ω²x: acceleration ∝ displacement and opposite to it.",
+  "topic": "Physics – Oscillations & Waves",
+  "level": "easy"
+ },
+ {
+  "q": "Sound waves travelling through air are:",
+  "o": [
+   "Transverse",
+   "Electromagnetic",
+   "Both transverse and longitudinal",
+   "Longitudinal"
+  ],
+  "a": 3,
+  "e": "In air, particles vibrate along the direction of propagation, forming compressions and rarefactions.",
+  "topic": "Physics – Oscillations & Waves",
+  "level": "easy"
+ },
+ {
+  "q": "For a particle in SHM, at the mean position:",
+  "o": [
+   "Kinetic energy is maximum and potential energy is minimum",
+   "Kinetic energy is zero",
+   "Potential energy is maximum",
+   "Acceleration is maximum"
+  ],
+  "a": 0,
+  "e": "At x = 0 the speed is maximum (KE max) and PE = ½kx² = 0; acceleration is zero.",
+  "topic": "Physics – Oscillations & Waves",
+  "level": "medium"
+ },
+ {
+  "q": "The speed of sound in an ideal gas is proportional to:",
+  "o": [
+   "T",
+   "√T, where T is absolute temperature",
+   "1/T",
+   "T²"
+  ],
+  "a": 1,
+  "e": "v = √(γRT/M), so v ∝ √T.",
+  "topic": "Physics – Oscillations & Waves",
+  "level": "medium"
+ },
+ {
+  "q": "A pipe closed at one end can produce:",
+  "o": [
+   "Only even harmonics",
+   "All harmonics",
+   "Only odd harmonics",
+   "Only the fundamental"
+  ],
+  "a": 2,
+  "e": "A closed pipe has a node at the closed end and an antinode at the open end, so f = (2n − 1)v/4L: only odd harmonics.",
+  "topic": "Physics – Oscillations & Waves",
+  "level": "hard"
+ },
+ {
+  "q": "Two point charges of 1 μC each are 1 m apart in air. The force between them is (1/4πε₀ = 9 × 10⁹ N·m²/C²):",
+  "o": [
+   "9 × 10⁻⁶ N",
+   "9 × 10⁻⁹ N",
+   "9 × 10³ N",
+   "9 × 10⁻³ N"
+  ],
+  "a": 3,
+  "e": "F = kq₁q₂/r² = 9 × 10⁹ × 10⁻¹² / 1 = 9 × 10⁻³ N.",
+  "topic": "Physics – Electrostatics",
+  "level": "easy"
+ },
+ {
+  "q": "The electric field at a distance of 0.3 m from a point charge of 2 nC is (1/4πε₀ = 9 × 10⁹ N·m²/C²):",
+  "o": [
+   "200 N/C",
+   "60 N/C",
+   "600 N/C",
+   "20 N/C"
+  ],
+  "a": 0,
+  "e": "E = kq/r² = 9 × 10⁹ × 2 × 10⁻⁹/0.09 = 18/0.09 = 200 N/C.",
+  "topic": "Physics – Electrostatics",
+  "level": "medium"
+ },
+ {
+  "q": "A parallel-plate air capacitor has plate area 0.02 m² and separation 1 mm. Its capacitance is (ε₀ = 8.854 × 10⁻¹² F/m):",
+  "o": [
+   "17.7 pF",
+   "177 pF",
+   "1770 pF",
+   "88.5 pF"
+  ],
+  "a": 1,
+  "e": "C = ε₀A/d = 8.854 × 10⁻¹² × 0.02/10⁻³ ≈ 1.77 × 10⁻¹⁰ F = 177 pF.",
+  "topic": "Physics – Electrostatics",
+  "level": "medium"
+ },
+ {
+  "q": "The energy stored in a 10 μF capacitor charged to 100 V is:",
+  "o": [
+   "0.1 J",
+   "0.5 J",
+   "0.05 J",
+   "0.005 J"
+  ],
+  "a": 2,
+  "e": "U = ½CV² = ½ × 10⁻⁵ × 10⁴ = 0.05 J.",
+  "topic": "Physics – Electrostatics",
+  "level": "easy"
+ },
+ {
+  "q": "Capacitors of 6 μF and 3 μF are connected in series, and this combination is connected in parallel with a 1 μF capacitor. The equivalent capacitance is:",
+  "o": [
+   "10 μF",
+   "1.5 μF",
+   "4 μF",
+   "3 μF"
+  ],
+  "a": 3,
+  "e": "Series: 6 × 3/(6 + 3) = 2 μF; in parallel with 1 μF: 2 + 1 = 3 μF.",
+  "topic": "Physics – Electrostatics",
+  "level": "hard"
+ },
+ {
+  "q": "The work done in moving a charge of 2 μC from a point at 10 V to a point at 60 V is:",
+  "o": [
+   "1 × 10⁻⁴ J",
+   "1.2 × 10⁻⁴ J",
+   "2 × 10⁻⁵ J",
+   "2.5 × 10⁻⁵ J"
+  ],
+  "a": 0,
+  "e": "W = qΔV = 2 × 10⁻⁶ × 50 = 1 × 10⁻⁴ J.",
+  "topic": "Physics – Electrostatics",
+  "level": "medium"
+ },
+ {
+  "q": "A closed surface encloses a net charge of 8.854 μC. The total electric flux through the surface is (ε₀ = 8.854 × 10⁻¹² C²/N·m²):",
+  "o": [
+   "1 × 10³ N·m²/C",
+   "1 × 10⁶ N·m²/C",
+   "1 × 10⁹ N·m²/C",
+   "1 × 10⁻⁶ N·m²/C"
+  ],
+  "a": 1,
+  "e": "Gauss's law: Φ = q/ε₀ = 8.854 × 10⁻⁶/8.854 × 10⁻¹² = 10⁶ N·m²/C.",
+  "topic": "Physics – Electrostatics",
+  "level": "hard"
+ },
+ {
+  "q": "In electrostatic equilibrium, the electric field inside a charged conductor is:",
+  "o": [
+   "Maximum at the centre",
+   "Uniform and non-zero",
+   "Zero",
+   "Equal to the field just outside"
+  ],
+  "a": 2,
+  "e": "Free charges in a conductor rearrange until the field inside is zero; excess charge resides on the surface.",
+  "topic": "Physics – Electrostatics",
+  "level": "easy"
+ },
+ {
+  "q": "Electric field lines are always ______ to equipotential surfaces.",
+  "o": [
+   "Parallel",
+   "Inclined at 45°",
+   "Tangential",
+   "Perpendicular"
+  ],
+  "a": 3,
+  "e": "No work is done moving a charge along an equipotential, so the field has no component along it and must be normal to it.",
+  "topic": "Physics – Electrostatics",
+  "level": "medium"
+ },
+ {
+  "q": "A parallel-plate capacitor is charged and disconnected from the battery. A dielectric slab of constant K is then inserted to fill the gap. Its potential difference:",
+  "o": [
+   "Decreases to V/K",
+   "Increases to KV",
+   "Remains the same",
+   "Becomes zero"
+  ],
+  "a": 0,
+  "e": "Charge Q stays fixed and C becomes KC, so V = Q/C falls to V/K.",
+  "topic": "Physics – Electrostatics",
+  "level": "medium"
+ },
+ {
+  "q": "An electric dipole is placed in a uniform electric field. It experiences:",
+  "o": [
+   "A net force but no torque",
+   "Zero net force, but possibly a torque",
+   "Both a net force and a torque always",
+   "Neither force nor torque in any orientation"
+  ],
+  "a": 1,
+  "e": "Forces qE and −qE cancel in a uniform field, but they form a couple with torque p × E unless p is parallel to E.",
+  "topic": "Physics – Electrostatics",
+  "level": "medium"
+ },
+ {
+  "q": "For a short electric dipole, the field at a large distance r on the axial line compared to that at the same distance on the equatorial line is:",
+  "o": [
+   "Half",
+   "Equal",
+   "Twice",
+   "Four times"
+  ],
+  "a": 2,
+  "e": "E_axial = 2kp/r³ and E_equatorial = kp/r³, so the axial field is twice as large.",
+  "topic": "Physics – Electrostatics",
+  "level": "hard"
+ },
+ {
+  "q": "A potential difference of 12 V is applied across a 4 Ω resistor. The current is:",
+  "o": [
+   "48 A",
+   "0.33 A",
+   "16 A",
+   "3 A"
+  ],
+  "a": 3,
+  "e": "Ohm's law: I = V/R = 12/4 = 3 A.",
+  "topic": "Physics – Current Electricity",
+  "level": "easy"
+ },
+ {
+  "q": "Resistors of 2 Ω, 3 Ω and 6 Ω are connected in parallel. The equivalent resistance is:",
+  "o": [
+   "1 Ω",
+   "11 Ω",
+   "0.5 Ω",
+   "2 Ω"
+  ],
+  "a": 0,
+  "e": "1/R = 1/2 + 1/3 + 1/6 = 1, so R = 1 Ω.",
+  "topic": "Physics – Current Electricity",
+  "level": "easy"
+ },
+ {
+  "q": "A wire of resistance 5 Ω is uniformly stretched to twice its original length. Its new resistance is:",
+  "o": [
+   "10 Ω",
+   "20 Ω",
+   "2.5 Ω",
+   "40 Ω"
+  ],
+  "a": 1,
+  "e": "Volume is constant, so doubling length halves area; R = ρL/A becomes 2 × 2 = 4 times, i.e. 20 Ω.",
+  "topic": "Physics – Current Electricity",
+  "level": "medium"
+ },
+ {
+  "q": "A cell of emf 2 V and internal resistance 0.5 Ω is connected to an external resistance of 3.5 Ω. The terminal voltage is:",
+  "o": [
+   "2.0 V",
+   "0.25 V",
+   "1.75 V",
+   "1.5 V"
+  ],
+  "a": 2,
+  "e": "I = ε/(R + r) = 2/4 = 0.5 A; V = IR = 0.5 × 3.5 = 1.75 V.",
+  "topic": "Physics – Current Electricity",
+  "level": "medium"
+ },
+ {
+  "q": "In a metre bridge, an unknown resistance X is in the left gap and 30 Ω in the right gap. The null point is at 40 cm from the left end. The value of X is:",
+  "o": [
+   "45 Ω",
+   "12 Ω",
+   "30 Ω",
+   "20 Ω"
+  ],
+  "a": 3,
+  "e": "X/30 = l/(100 − l) = 40/60, so X = 20 Ω.",
+  "topic": "Physics – Current Electricity",
+  "level": "hard"
+ },
+ {
+  "q": "The resistance of the filament of a bulb rated 100 W, 220 V is:",
+  "o": [
+   "484 Ω",
+   "2.2 Ω",
+   "22000 Ω",
+   "242 Ω"
+  ],
+  "a": 0,
+  "e": "R = V²/P = 220²/100 = 48400/100 = 484 Ω.",
+  "topic": "Physics – Current Electricity",
+  "level": "medium"
+ },
+ {
+  "q": "A copper wire of cross-section 1 mm² carries 1.5 A. If the free-electron density is 8.5 × 10²⁸ m⁻³ (e = 1.6 × 10⁻¹⁹ C), the drift speed is about:",
+  "o": [
+   "1.1 × 10⁻² m/s",
+   "1.1 × 10⁻⁴ m/s",
+   "1.1 × 10⁻⁶ m/s",
+   "9.1 × 10⁻³ m/s"
+  ],
+  "a": 1,
+  "e": "v_d = I/(neA) = 1.5/(8.5 × 10²⁸ × 1.6 × 10⁻¹⁹ × 10⁻⁶) ≈ 1.1 × 10⁻⁴ m/s.",
+  "topic": "Physics – Current Electricity",
+  "level": "hard"
+ },
+ {
+  "q": "Kirchhoff's junction (first) rule is based on the conservation of:",
+  "o": [
+   "Energy",
+   "Momentum",
+   "Charge",
+   "Mass"
+  ],
+  "a": 2,
+  "e": "The total current entering a junction equals the total current leaving it, as charge cannot accumulate there.",
+  "topic": "Physics – Current Electricity",
+  "level": "easy"
+ },
+ {
+  "q": "Kirchhoff's loop (second) rule is based on the conservation of:",
+  "o": [
+   "Charge",
+   "Linear momentum",
+   "Angular momentum",
+   "Energy"
+  ],
+  "a": 3,
+  "e": "The algebraic sum of potential changes around a closed loop is zero, expressing conservation of energy.",
+  "topic": "Physics – Current Electricity",
+  "level": "medium"
+ },
+ {
+  "q": "The resistivity of a metallic conductor:",
+  "o": [
+   "Increases with increase in temperature",
+   "Decreases with increase in temperature",
+   "Is independent of temperature",
+   "Depends on its length"
+  ],
+  "a": 0,
+  "e": "In metals, ρ = ρ₀[1 + α(T − T₀)] with positive α, because collisions of electrons increase with temperature.",
+  "topic": "Physics – Current Electricity",
+  "level": "medium"
+ },
+ {
+  "q": "A potentiometer is preferred over a voltmeter for measuring the emf of a cell because:",
+  "o": [
+   "It has a very low resistance",
+   "It draws no current from the cell at the balance point",
+   "It is cheaper",
+   "It measures current directly"
+  ],
+  "a": 1,
+  "e": "At null deflection no current flows through the cell, so the measured value is the true emf.",
+  "topic": "Physics – Current Electricity",
+  "level": "medium"
+ },
+ {
+  "q": "The resistivity of a material depends on:",
+  "o": [
+   "Its length",
+   "Its area of cross-section",
+   "The nature of the material and its temperature",
+   "Both length and area of cross-section"
+  ],
+  "a": 2,
+  "e": "Resistivity is a property of the material (and temperature); resistance, not resistivity, depends on dimensions.",
+  "topic": "Physics – Current Electricity",
+  "level": "hard"
+ },
+ {
+  "q": "A proton (charge 1.6 × 10⁻¹⁹ C) moves at 10⁶ m/s perpendicular to a magnetic field of 0.5 T. The magnetic force on it is:",
+  "o": [
+   "1.6 × 10⁻¹³ N",
+   "3.2 × 10⁻¹⁴ N",
+   "8 × 10⁻¹⁵ N",
+   "8 × 10⁻¹⁴ N"
+  ],
+  "a": 3,
+  "e": "F = qvB sin 90° = 1.6 × 10⁻¹⁹ × 10⁶ × 0.5 = 8 × 10⁻¹⁴ N.",
+  "topic": "Physics – Magnetism & EMI",
+  "level": "medium"
+ },
+ {
+  "q": "The magnetic field at the centre of a circular loop of radius 0.1 m carrying 5 A is (μ₀ = 4π × 10⁻⁷ T·m/A):",
+  "o": [
+   "3.14 × 10⁻⁵ T",
+   "6.28 × 10⁻⁵ T",
+   "1.0 × 10⁻⁵ T",
+   "1.57 × 10⁻⁵ T"
+  ],
+  "a": 0,
+  "e": "B = μ₀I/2R = 4π × 10⁻⁷ × 5/0.2 = π × 10⁻⁵ ≈ 3.14 × 10⁻⁵ T.",
+  "topic": "Physics – Magnetism & EMI",
+  "level": "medium"
+ },
+ {
+  "q": "The magnetic field at 5 cm from a long straight wire carrying 10 A is (μ₀ = 4π × 10⁻⁷ T·m/A):",
+  "o": [
+   "2 × 10⁻⁵ T",
+   "4 × 10⁻⁵ T",
+   "8 × 10⁻⁵ T",
+   "1.26 × 10⁻⁴ T"
+  ],
+  "a": 1,
+  "e": "B = μ₀I/(2πr) = 2 × 10⁻⁷ × 10/0.05 = 4 × 10⁻⁵ T.",
+  "topic": "Physics – Magnetism & EMI",
+  "level": "easy"
+ },
+ {
+  "q": "A long solenoid has 1000 turns per metre and carries 2 A. The magnetic field inside it is (μ₀ = 4π × 10⁻⁷ T·m/A):",
+  "o": [
+   "1.26 × 10⁻³ T",
+   "5.03 × 10⁻³ T",
+   "2.51 × 10⁻³ T",
+   "2.51 × 10⁻⁵ T"
+  ],
+  "a": 2,
+  "e": "B = μ₀nI = 4π × 10⁻⁷ × 1000 × 2 ≈ 2.51 × 10⁻³ T.",
+  "topic": "Physics – Magnetism & EMI",
+  "level": "medium"
+ },
+ {
+  "q": "A proton (m = 1.67 × 10⁻²⁷ kg, q = 1.6 × 10⁻¹⁹ C) enters perpendicularly into a 0.1 T magnetic field at 10⁶ m/s. The radius of its circular path is about:",
+  "o": [
+   "0.052 m",
+   "1.04 m",
+   "0.0104 m",
+   "0.104 m"
+  ],
+  "a": 3,
+  "e": "r = mv/(qB) = 1.67 × 10⁻²¹/(1.6 × 10⁻²⁰) ≈ 0.104 m.",
+  "topic": "Physics – Magnetism & EMI",
+  "level": "hard"
+ },
+ {
+  "q": "The magnetic flux through each turn of a 10-turn coil falls from 0.5 Wb to 0.1 Wb in 0.2 s. The average induced emf is:",
+  "o": [
+   "20 V",
+   "2 V",
+   "30 V",
+   "0.8 V"
+  ],
+  "a": 0,
+  "e": "|ε| = N ΔΦ/Δt = 10 × 0.4/0.2 = 20 V.",
+  "topic": "Physics – Magnetism & EMI",
+  "level": "medium"
+ },
+ {
+  "q": "A rod of length 0.5 m moves at 10 m/s perpendicular to a uniform magnetic field of 0.4 T. The motional emf across its ends is:",
+  "o": [
+   "20 V",
+   "2 V",
+   "0.2 V",
+   "12.5 V"
+  ],
+  "a": 1,
+  "e": "ε = Blv = 0.4 × 0.5 × 10 = 2 V.",
+  "topic": "Physics – Magnetism & EMI",
+  "level": "easy"
+ },
+ {
+  "q": "The energy stored in an inductor of 2 H carrying a current of 3 A is:",
+  "o": [
+   "6 J",
+   "18 J",
+   "9 J",
+   "3 J"
+  ],
+  "a": 2,
+  "e": "U = ½LI² = ½ × 2 × 9 = 9 J.",
+  "topic": "Physics – Magnetism & EMI",
+  "level": "medium"
+ },
+ {
+  "q": "Lenz's law is a consequence of the law of conservation of:",
+  "o": [
+   "Charge",
+   "Momentum",
+   "Mass",
+   "Energy"
+  ],
+  "a": 3,
+  "e": "The induced current opposes the change producing it, so work must be done to induce it, consistent with energy conservation.",
+  "topic": "Physics – Magnetism & EMI",
+  "level": "easy"
+ },
+ {
+  "q": "The work done by the magnetic force on a moving charged particle is:",
+  "o": [
+   "Zero",
+   "Positive",
+   "Negative",
+   "Equal to qvB"
+  ],
+  "a": 0,
+  "e": "F = q(v × B) is always perpendicular to velocity, so it changes direction but not speed and does no work.",
+  "topic": "Physics – Magnetism & EMI",
+  "level": "medium"
+ },
+ {
+  "q": "Which of the following is a diamagnetic substance?",
+  "o": [
+   "Aluminium",
+   "Bismuth",
+   "Iron",
+   "Nickel"
+  ],
+  "a": 1,
+  "e": "Bismuth has small negative susceptibility (diamagnetic); aluminium is paramagnetic, iron and nickel are ferromagnetic.",
+  "topic": "Physics – Magnetism & EMI",
+  "level": "medium"
+ },
+ {
+  "q": "Two long parallel wires carry currents in the same direction. They:",
+  "o": [
+   "Repel each other",
+   "Exert no force on each other",
+   "Attract each other",
+   "Rotate to become perpendicular"
+  ],
+  "a": 2,
+  "e": "Parallel currents in the same direction attract; antiparallel currents repel.",
+  "topic": "Physics – Magnetism & EMI",
+  "level": "medium"
+ },
+ {
+  "q": "A moving-coil galvanometer is converted into an ammeter by connecting:",
+  "o": [
+   "A high resistance in series",
+   "A low resistance in series",
+   "A high resistance in parallel",
+   "A low resistance (shunt) in parallel"
+  ],
+  "a": 3,
+  "e": "A small shunt in parallel bypasses most of the current, giving a low-resistance ammeter; a series high resistance makes a voltmeter.",
+  "topic": "Physics – Magnetism & EMI",
+  "level": "hard"
+ },
+ {
+  "q": "An alternating voltage has a peak value of 311 V. Its rms value is about:",
+  "o": [
+   "220 V",
+   "311 V",
+   "440 V",
+   "155 V"
+  ],
+  "a": 0,
+  "e": "V_rms = V₀/√2 = 311/1.414 ≈ 220 V.",
+  "topic": "Physics – AC & EM Waves",
+  "level": "easy"
+ },
+ {
+  "q": "The inductive reactance of a 0.1 H inductor at 50 Hz is:",
+  "o": [
+   "5 Ω",
+   "31.4 Ω",
+   "314 Ω",
+   "15.7 Ω"
+  ],
+  "a": 1,
+  "e": "X_L = 2πfL = 2π × 50 × 0.1 ≈ 31.4 Ω.",
+  "topic": "Physics – AC & EM Waves",
+  "level": "medium"
+ },
+ {
+  "q": "The capacitive reactance of a 100 μF capacitor at 50 Hz is about:",
+  "o": [
+   "3.18 Ω",
+   "318 Ω",
+   "31.8 Ω",
+   "63.7 Ω"
+  ],
+  "a": 2,
+  "e": "X_C = 1/(2πfC) = 1/(2π × 50 × 10⁻⁴) ≈ 31.8 Ω.",
+  "topic": "Physics – AC & EM Waves",
+  "level": "medium"
+ },
+ {
+  "q": "The resonant frequency of a series LCR circuit with L = 0.1 H and C = 10 μF is about:",
+  "o": [
+   "1000 Hz",
+   "318 Hz",
+   "79.6 Hz",
+   "159 Hz"
+  ],
+  "a": 3,
+  "e": "f₀ = 1/(2π√(LC)) = 1/(2π√(10⁻⁶)) = 1000/(2π) ≈ 159 Hz.",
+  "topic": "Physics – AC & EM Waves",
+  "level": "hard"
+ },
+ {
+  "q": "In a series LCR circuit, R = 30 Ω, X_L = 80 Ω and X_C = 40 Ω. The power factor of the circuit is:",
+  "o": [
+   "0.6",
+   "0.8",
+   "0.75",
+   "0.5"
+  ],
+  "a": 0,
+  "e": "Z = √(30² + 40²) = 50 Ω; power factor cos φ = R/Z = 30/50 = 0.6.",
+  "topic": "Physics – AC & EM Waves",
+  "level": "hard"
+ },
+ {
+  "q": "An ideal transformer has 200 turns in the primary and 1000 turns in the secondary. If the input is 220 V AC, the output voltage is:",
+  "o": [
+   "44 V",
+   "1100 V",
+   "2200 V",
+   "550 V"
+  ],
+  "a": 1,
+  "e": "Vₛ/Vₚ = Nₛ/Nₚ ⇒ Vₛ = 220 × 1000/200 = 1100 V.",
+  "topic": "Physics – AC & EM Waves",
+  "level": "easy"
+ },
+ {
+  "q": "The wavelength of an electromagnetic wave of frequency 100 MHz in vacuum is:",
+  "o": [
+   "0.3 m",
+   "30 m",
+   "3 m",
+   "300 m"
+  ],
+  "a": 2,
+  "e": "λ = c/f = 3 × 10⁸/10⁸ = 3 m.",
+  "topic": "Physics – AC & EM Waves",
+  "level": "medium"
+ },
+ {
+  "q": "Electromagnetic waves are:",
+  "o": [
+   "Longitudinal",
+   "Both transverse and longitudinal",
+   "Mechanical",
+   "Transverse"
+  ],
+  "a": 3,
+  "e": "In an EM wave, the electric and magnetic fields oscillate perpendicular to each other and to the direction of propagation.",
+  "topic": "Physics – AC & EM Waves",
+  "level": "easy"
+ },
+ {
+  "q": "Which of the following is arranged in order of increasing wavelength?",
+  "o": [
+   "γ-rays, X-rays, ultraviolet, infrared",
+   "X-rays, γ-rays, infrared, ultraviolet",
+   "Infrared, ultraviolet, X-rays, γ-rays",
+   "Ultraviolet, γ-rays, infrared, X-rays"
+  ],
+  "a": 0,
+  "e": "γ-rays have the shortest wavelength, followed by X-rays, ultraviolet, visible and then infrared.",
+  "topic": "Physics – AC & EM Waves",
+  "level": "medium"
+ },
+ {
+  "q": "In a purely inductive AC circuit, the current:",
+  "o": [
+   "Leads the voltage by π/2",
+   "Lags the voltage by π/2",
+   "Is in phase with the voltage",
+   "Lags the voltage by π"
+  ],
+  "a": 1,
+  "e": "For a pure inductor, i lags v by 90°, and the average power consumed over a cycle is zero.",
+  "topic": "Physics – AC & EM Waves",
+  "level": "medium"
+ },
+ {
+  "q": "The concept of displacement current was introduced by:",
+  "o": [
+   "Faraday",
+   "Ampere",
+   "Maxwell",
+   "Hertz"
+  ],
+  "a": 2,
+  "e": "Maxwell added displacement current ε₀ dΦ_E/dt to Ampere's law to make it consistent, e.g. between capacitor plates.",
+  "topic": "Physics – AC & EM Waves",
+  "level": "medium"
+ },
+ {
+  "q": "The speed of electromagnetic waves in vacuum is given by:",
+  "o": [
+   "√(μ₀ε₀)",
+   "μ₀/ε₀",
+   "√(μ₀/ε₀)",
+   "1/√(μ₀ε₀)"
+  ],
+  "a": 3,
+  "e": "Maxwell's equations give c = 1/√(μ₀ε₀) ≈ 3 × 10⁸ m/s.",
+  "topic": "Physics – AC & EM Waves",
+  "level": "hard"
+ },
+ {
+  "q": "The average power dissipated in a pure capacitor connected to an AC source over a complete cycle is:",
+  "o": [
+   "Zero",
+   "V_rms I_rms",
+   "V₀I₀",
+   "V₀I₀/2"
+  ],
+  "a": 0,
+  "e": "Current leads voltage by 90° in a pure capacitor, so the power factor cos 90° = 0 and average power is zero.",
+  "topic": "Physics – AC & EM Waves",
+  "level": "medium"
+ },
+ {
+  "q": "The power of a convex lens of focal length 25 cm is:",
+  "o": [
+   "+0.25 D",
+   "+4 D",
+   "−4 D",
+   "+25 D"
+  ],
+  "a": 1,
+  "e": "P = 1/f (in metres) = 1/0.25 = +4 D (positive for a converging lens).",
+  "topic": "Physics – Optics",
+  "level": "easy"
+ },
+ {
+  "q": "An object is placed 20 cm in front of a concave mirror of focal length 15 cm. The image distance (Cartesian sign convention) is:",
+  "o": [
+   "−12 cm",
+   "−30 cm",
+   "−60 cm",
+   "+60 cm"
+  ],
+  "a": 2,
+  "e": "1/v = 1/f − 1/u = −1/15 + 1/20 = −1/60, so v = −60 cm (real image in front of the mirror).",
+  "topic": "Physics – Optics",
+  "level": "medium"
+ },
+ {
+  "q": "An object is placed 15 cm in front of a convex lens of focal length 10 cm. The image is formed at (Cartesian sign convention):",
+  "o": [
+   "+6 cm",
+   "−30 cm",
+   "+15 cm",
+   "+30 cm"
+  ],
+  "a": 3,
+  "e": "1/v = 1/f + 1/u = 1/10 − 1/15 = 1/30, so v = +30 cm (real, on the other side).",
+  "topic": "Physics – Optics",
+  "level": "medium"
+ },
+ {
+  "q": "The critical angle for light going from glass (n = 1.5) to air is about:",
+  "o": [
+   "41.8°",
+   "48.6°",
+   "30.0°",
+   "60.0°"
+  ],
+  "a": 0,
+  "e": "sin C = 1/n = 1/1.5 = 0.667, so C ≈ 41.8°.",
+  "topic": "Physics – Optics",
+  "level": "medium"
+ },
+ {
+  "q": "In Young's double-slit experiment, λ = 600 nm, slit separation 0.5 mm and screen distance 1 m. The fringe width is:",
+  "o": [
+   "0.6 mm",
+   "1.2 mm",
+   "2.4 mm",
+   "0.12 mm"
+  ],
+  "a": 1,
+  "e": "β = λD/d = 600 × 10⁻⁹ × 1/(0.5 × 10⁻³) = 1.2 × 10⁻³ m = 1.2 mm.",
+  "topic": "Physics – Optics",
+  "level": "hard"
+ },
+ {
+  "q": "A prism of angle 60° has refractive index √2. Its angle of minimum deviation is:",
+  "o": [
+   "45°",
+   "60°",
+   "30°",
+   "15°"
+  ],
+  "a": 2,
+  "e": "n = sin((A + δm)/2)/sin(A/2) ⇒ sin((60° + δm)/2) = √2 × ½ = 1/√2, so (60° + δm)/2 = 45° and δm = 30°.",
+  "topic": "Physics – Optics",
+  "level": "hard"
+ },
+ {
+  "q": "A convex lens of focal length 20 cm is placed in contact with a concave lens of focal length 40 cm. The focal length of the combination is:",
+  "o": [
+   "+13.3 cm",
+   "−40 cm",
+   "+20 cm",
+   "+40 cm"
+  ],
+  "a": 3,
+  "e": "1/F = 1/20 − 1/40 = 1/40, so F = +40 cm (converging).",
+  "topic": "Physics – Optics",
+  "level": "medium"
+ },
+ {
+  "q": "A coin lies at the bottom of a tank filled with water (n = 4/3) to a depth of 12 cm. Viewed from directly above, it appears to be at a depth of:",
+  "o": [
+   "9 cm",
+   "16 cm",
+   "3 cm",
+   "8 cm"
+  ],
+  "a": 0,
+  "e": "Apparent depth = real depth/n = 12/(4/3) = 9 cm.",
+  "topic": "Physics – Optics",
+  "level": "easy"
+ },
+ {
+  "q": "Total internal reflection can occur only when light travels from:",
+  "o": [
+   "A rarer to a denser medium at any angle",
+   "A denser to a rarer medium at an angle of incidence greater than the critical angle",
+   "A denser to a rarer medium at normal incidence",
+   "A rarer to a denser medium beyond the critical angle"
+  ],
+  "a": 1,
+  "e": "TIR requires going from optically denser to rarer medium with angle of incidence exceeding the critical angle.",
+  "topic": "Physics – Optics",
+  "level": "easy"
+ },
+ {
+  "q": "The sky appears blue because:",
+  "o": [
+   "Blue light is absorbed by the atmosphere",
+   "Red light is reflected by clouds",
+   "Shorter wavelengths are scattered much more strongly by air molecules",
+   "Of total internal reflection in the atmosphere"
+  ],
+  "a": 2,
+  "e": "Rayleigh scattering ∝ 1/λ⁴, so blue light is scattered far more than red and fills the sky.",
+  "topic": "Physics – Optics",
+  "level": "medium"
+ },
+ {
+  "q": "The phenomenon of polarisation of light shows that light waves are:",
+  "o": [
+   "Longitudinal",
+   "Mechanical",
+   "Stationary",
+   "Transverse"
+  ],
+  "a": 3,
+  "e": "Only transverse waves can be polarised; longitudinal waves cannot.",
+  "topic": "Physics – Optics",
+  "level": "medium"
+ },
+ {
+  "q": "If the entire Young's double-slit apparatus is immersed in water, the fringe width:",
+  "o": [
+   "Decreases",
+   "Increases",
+   "Remains the same",
+   "Becomes zero"
+  ],
+  "a": 0,
+  "e": "Wavelength in water is λ/n, and β = λD/d, so the fringe width decreases by a factor n.",
+  "topic": "Physics – Optics",
+  "level": "medium"
+ },
+ {
+  "q": "The resolving power of an astronomical telescope can be increased by:",
+  "o": [
+   "Decreasing the diameter of the objective",
+   "Increasing the diameter of the objective",
+   "Using light of longer wavelength",
+   "Decreasing the focal length of the eyepiece"
+  ],
+  "a": 1,
+  "e": "Resolving power ∝ D/λ (limit of resolution ≈ 1.22λ/D), so a larger aperture objective resolves finer detail.",
+  "topic": "Physics – Optics",
+  "level": "hard"
+ },
+ {
+  "q": "The energy of a photon of wavelength 620 nm is about (h = 6.63 × 10⁻³⁴ J·s, c = 3 × 10⁸ m/s):",
+  "o": [
+   "1.0 eV",
+   "4.0 eV",
+   "2.0 eV",
+   "3.1 eV"
+  ],
+  "a": 2,
+  "e": "E = hc/λ = (6.63 × 10⁻³⁴ × 3 × 10⁸)/(620 × 10⁻⁹) ≈ 3.2 × 10⁻¹⁹ J ≈ 2.0 eV.",
+  "topic": "Physics – Modern Physics",
+  "level": "medium"
+ },
+ {
+  "q": "Light of photon energy 5 eV falls on a metal of work function 2 eV. The stopping potential is:",
+  "o": [
+   "7 V",
+   "2 V",
+   "2.5 V",
+   "3 V"
+  ],
+  "a": 3,
+  "e": "K_max = hν − φ = 5 − 2 = 3 eV, so the stopping potential V₀ = 3 V.",
+  "topic": "Physics – Modern Physics",
+  "level": "easy"
+ },
+ {
+  "q": "The de Broglie wavelength of an electron accelerated through 100 V is about:",
+  "o": [
+   "1.23 Å",
+   "12.3 Å",
+   "0.123 Å",
+   "3.9 Å"
+  ],
+  "a": 0,
+  "e": "λ = h/√(2meV) ≈ 1.227/√100 nm = 0.123 nm = 1.23 Å.",
+  "topic": "Physics – Modern Physics",
+  "level": "medium"
+ },
+ {
+  "q": "The energy of the electron in the n = 2 orbit of a hydrogen atom is:",
+  "o": [
+   "−6.8 eV",
+   "−3.4 eV",
+   "−1.51 eV",
+   "−13.6 eV"
+  ],
+  "a": 1,
+  "e": "Eₙ = −13.6/n² eV = −13.6/4 = −3.4 eV.",
+  "topic": "Physics – Modern Physics",
+  "level": "easy"
+ },
+ {
+  "q": "The wavelength of the first line (H-α) of the Balmer series of hydrogen is about (R = 1.097 × 10⁷ m⁻¹):",
+  "o": [
+   "486 nm",
+   "122 nm",
+   "656 nm",
+   "365 nm"
+  ],
+  "a": 2,
+  "e": "1/λ = R(1/2² − 1/3²) = 5R/36, so λ = 36/(5 × 1.097 × 10⁷) ≈ 6.56 × 10⁻⁷ m = 656 nm.",
+  "topic": "Physics – Modern Physics",
+  "level": "hard"
+ },
+ {
+  "q": "A radioactive sample of 16 g has a half-life of 5 days. The amount left undecayed after 20 days is:",
+  "o": [
+   "2 g",
+   "4 g",
+   "0.5 g",
+   "1 g"
+  ],
+  "a": 3,
+  "e": "20 days = 4 half-lives, so remaining = 16 × (½)⁴ = 1 g.",
+  "topic": "Physics – Modern Physics",
+  "level": "medium"
+ },
+ {
+  "q": "The mass defect in a nuclear reaction is 0.02 u. The energy released is (1 u = 931.5 MeV/c²):",
+  "o": [
+   "18.6 MeV",
+   "9.3 MeV",
+   "37.3 MeV",
+   "1.86 MeV"
+  ],
+  "a": 0,
+  "e": "E = Δm c² = 0.02 × 931.5 ≈ 18.6 MeV.",
+  "topic": "Physics – Modern Physics",
+  "level": "medium"
+ },
+ {
+  "q": "The radius of a nucleus with mass number 64 is how many times the radius of a nucleus with mass number 8?",
+  "o": [
+   "8 times",
+   "2 times",
+   "4 times",
+   "3 times"
+  ],
+  "a": 1,
+  "e": "R = R₀A^(1/3), so R₁/R₂ = (64/8)^(1/3) = 8^(1/3) = 2.",
+  "topic": "Physics – Modern Physics",
+  "level": "hard"
+ },
+ {
+  "q": "The photoelectric effect provides evidence for the:",
+  "o": [
+   "Wave nature of light",
+   "Transverse nature of light",
+   "Particle (photon) nature of light",
+   "Wave nature of electrons"
+  ],
+  "a": 2,
+  "e": "Instantaneous emission and the threshold frequency can only be explained by light consisting of photons of energy hν.",
+  "topic": "Physics – Modern Physics",
+  "level": "easy"
+ },
+ {
+  "q": "In the photoelectric effect, increasing the intensity of incident light (frequency above threshold) increases the:",
+  "o": [
+   "Maximum kinetic energy of photoelectrons",
+   "Stopping potential",
+   "Threshold frequency",
+   "Photoelectric current"
+  ],
+  "a": 3,
+  "e": "Higher intensity means more photons and more emitted electrons, so the current rises; K_max and stopping potential depend only on frequency.",
+  "topic": "Physics – Modern Physics",
+  "level": "medium"
+ },
+ {
+  "q": "Nuclear forces are:",
+  "o": [
+   "Short-range and nearly independent of charge",
+   "Long-range and electrostatic in nature",
+   "Purely attractive at all distances",
+   "Weaker than gravitational forces"
+  ],
+  "a": 0,
+  "e": "Nuclear forces act over a few femtometres, are much stronger than Coulomb force, and act similarly between n–n, p–p and n–p.",
+  "topic": "Physics – Modern Physics",
+  "level": "medium"
+ },
+ {
+  "q": "The binding energy per nucleon is maximum for nuclei around mass number:",
+  "o": [
+   "4",
+   "56",
+   "120",
+   "238"
+  ],
+  "a": 1,
+  "e": "The binding energy curve peaks near A ≈ 56 (iron), about 8.8 MeV per nucleon.",
+  "topic": "Physics – Modern Physics",
+  "level": "hard"
+ },
+ {
+  "q": "The Davisson–Germer experiment confirmed the:",
+  "o": [
+   "Particle nature of light",
+   "Existence of the nucleus",
+   "Wave nature of electrons",
+   "Quantisation of charge"
+  ],
+  "a": 2,
+  "e": "Electrons scattered by a nickel crystal showed diffraction, verifying de Broglie's hypothesis.",
+  "topic": "Physics – Modern Physics",
+  "level": "medium"
+ },
+ {
+  "q": "A full-wave rectifier is fed with a 50 Hz AC input. The fundamental frequency of the output ripple is:",
+  "o": [
+   "50 Hz",
+   "25 Hz",
+   "200 Hz",
+   "100 Hz"
+  ],
+  "a": 3,
+  "e": "A full-wave rectifier gives two output pulses per input cycle, so ripple frequency = 2 × 50 = 100 Hz.",
+  "topic": "Physics – Semiconductors",
+  "level": "easy"
+ },
+ {
+  "q": "A transistor has a current gain β = 100. If the base current is 20 μA, the collector current is:",
+  "o": [
+   "2 mA",
+   "0.2 mA",
+   "20 mA",
+   "5 mA"
+  ],
+  "a": 0,
+  "e": "I_C = βI_B = 100 × 20 μA = 2000 μA = 2 mA.",
+  "topic": "Physics – Semiconductors",
+  "level": "medium"
+ },
+ {
+  "q": "For a transistor, the common-base current gain α = 0.98. The common-emitter current gain β is:",
+  "o": [
+   "98",
+   "49",
+   "0.49",
+   "24.5"
+  ],
+  "a": 1,
+  "e": "β = α/(1 − α) = 0.98/0.02 = 49.",
+  "topic": "Physics – Semiconductors",
+  "level": "medium"
+ },
+ {
+  "q": "A silicon diode (forward drop 0.7 V) is connected in forward bias in series with a 1 kΩ resistor across a 5 V supply. The current is:",
+  "o": [
+   "5.0 mA",
+   "5.7 mA",
+   "4.3 mA",
+   "0.7 mA"
+  ],
+  "a": 2,
+  "e": "I = (5 − 0.7)/1000 Ω = 4.3 × 10⁻³ A = 4.3 mA.",
+  "topic": "Physics – Semiconductors",
+  "level": "hard"
+ },
+ {
+  "q": "A 10 V Zener diode is connected with a 250 Ω series resistor across a 15 V supply. The current through the series resistor is:",
+  "o": [
+   "60 mA",
+   "40 mA",
+   "4 mA",
+   "20 mA"
+  ],
+  "a": 3,
+  "e": "Voltage across resistor = 15 − 10 = 5 V; I = 5/250 = 0.02 A = 20 mA.",
+  "topic": "Physics – Semiconductors",
+  "level": "medium"
+ },
+ {
+  "q": "In a silicon sample, nᵢ = 1.5 × 10¹⁶ m⁻³. It is doped so that the electron density is 4.5 × 10²² m⁻³. The hole density is:",
+  "o": [
+   "5 × 10⁹ m⁻³",
+   "1.5 × 10¹⁶ m⁻³",
+   "4.5 × 10²² m⁻³",
+   "3 × 10⁶ m⁻³"
+  ],
+  "a": 0,
+  "e": "Mass action law: nₕ = nᵢ²/nₑ = (1.5 × 10¹⁶)²/(4.5 × 10²²) = 2.25 × 10³²/4.5 × 10²² = 5 × 10⁹ m⁻³.",
+  "topic": "Physics – Semiconductors",
+  "level": "hard"
+ },
+ {
+  "q": "An n-type semiconductor is obtained by doping silicon with a:",
+  "o": [
+   "Trivalent impurity such as boron",
+   "Pentavalent impurity such as arsenic",
+   "Trivalent impurity such as aluminium",
+   "Tetravalent impurity such as germanium"
+  ],
+  "a": 1,
+  "e": "A pentavalent donor (P, As, Sb) contributes an extra free electron, making electrons the majority carriers.",
+  "topic": "Physics – Semiconductors",
+  "level": "easy"
+ },
+ {
+  "q": "In a p-type semiconductor, the majority charge carriers are:",
+  "o": [
+   "Electrons",
+   "Positive ions",
+   "Holes",
+   "Negative ions"
+  ],
+  "a": 2,
+  "e": "Trivalent acceptor atoms create holes, which become the majority carriers.",
+  "topic": "Physics – Semiconductors",
+  "level": "easy"
+ },
+ {
+  "q": "When a p–n junction is forward biased, the width of its depletion region:",
+  "o": [
+   "Increases",
+   "Remains unchanged",
+   "Becomes infinite",
+   "Decreases"
+  ],
+  "a": 3,
+  "e": "Forward bias opposes the built-in potential, reducing the barrier height and narrowing the depletion layer.",
+  "topic": "Physics – Semiconductors",
+  "level": "medium"
+ },
+ {
+  "q": "Which logic gate is called a universal gate?",
+  "o": [
+   "NAND",
+   "OR",
+   "AND",
+   "XOR"
+  ],
+  "a": 0,
+  "e": "Any logic gate (AND, OR, NOT) can be built using only NAND gates, so NAND is a universal gate (as is NOR).",
+  "topic": "Physics – Semiconductors",
+  "level": "medium"
+ },
+ {
+  "q": "A Zener diode is used as a voltage regulator when it is operated in the:",
+  "o": [
+   "Forward bias region",
+   "Reverse breakdown region",
+   "Cut-off region at zero voltage",
+   "Forward breakdown region"
+  ],
+  "a": 1,
+  "e": "In reverse breakdown the Zener voltage stays nearly constant over a wide range of current, regulating the output.",
+  "topic": "Physics – Semiconductors",
+  "level": "medium"
+ },
+ {
+  "q": "A photodiode is normally operated in ______ bias, while an LED is operated in ______ bias.",
+  "o": [
+   "Forward; reverse",
+   "Forward; forward",
+   "Reverse; forward",
+   "Reverse; reverse"
+  ],
+  "a": 2,
+  "e": "A photodiode in reverse bias shows a measurable change in reverse current with light; an LED emits light when forward biased.",
+  "topic": "Physics – Semiconductors",
+  "level": "hard"
+ },
+ {
+  "q": "The output of a two-input NOR gate is 1 only when:",
+  "o": [
+   "Both inputs are 1",
+   "Exactly one input is 1",
+   "At least one input is 1",
+   "Both inputs are 0"
+  ],
+  "a": 3,
+  "e": "NOR = NOT(A + B); A + B is 0 only when A = B = 0, giving output 1.",
+  "topic": "Physics – Semiconductors",
+  "level": "medium"
+ }
+]

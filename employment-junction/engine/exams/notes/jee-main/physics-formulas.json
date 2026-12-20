@@ -1,0 +1,180 @@
+{
+  "id": "physics-formulas",
+  "order": 20,
+  "title": "Physics Formula Sheet for JEE & NEET",
+  "intro": "This sheet collects the standard Class 11 and 12 Physics formulas that are used again and again in JEE Main, JEE Advanced, NEET and the NDA General Ability paper. Each section covers one block of the NCERT syllabus, states what every formula means, and includes a few worked numbers so you can check that you are applying it correctly. Keep it beside you while solving numericals, and use the quick revision list for a last look before the exam.",
+  "sections": [
+    {
+      "h": "Units, Dimensions and Kinematics",
+      "points": [
+        "The SI system has seven base units: metre (length), kilogram (mass), second (time), ampere (current), kelvin (temperature), mole (amount of substance) and candela (luminous intensity).",
+        "Common dimensional formulas are force [MLT⁻²], work or energy [ML²T⁻²], power [ML²T⁻³], pressure [ML⁻¹T⁻²], G [M⁻¹L³T⁻²] and Planck's constant [ML²T⁻¹], which is the same as that of angular momentum.",
+        "By the principle of homogeneity every term of a correct equation has the same dimensions, but dimensional analysis cannot find dimensionless constants or derive relations involving sums, trigonometric or exponential functions.",
+        "If Z = A^p B^q / C^r, the maximum fractional error is ΔZ/Z = p(ΔA/A) + q(ΔB/B) + r(ΔC/C).",
+        "For uniform acceleration, v = u + at, s = ut + ½at², v² = u² + 2as, and the distance covered in the n-th second is sₙ = u + (a/2)(2n − 1).",
+        "A body thrown straight up with speed u reaches a maximum height u²/2g in time u/g, and returns to the point of projection after 2u/g (air resistance neglected).",
+        "For a projectile launched with speed u at angle θ to the horizontal, the time of flight is T = 2u sin θ/g, the maximum height is H = u² sin²θ/2g and the horizontal range is R = u² sin 2θ/g.",
+        "The range is greatest at θ = 45° (R_max = u²/g), the angles θ and 90° − θ give the same range, and the path is the parabola y = x tan θ − gx²/(2u² cos²θ).",
+        "Example: for u = 20 m/s at 30° with g = 10 m/s², T = 2 s, H = 5 m and R = 20√3 ≈ 34.6 m.",
+        "The velocity of A relative to B is v_AB = v_A − v_B, and a swimmer crosses a river in the shortest time d/v when swimming perpendicular to the current, where v is his speed relative to the water."
+      ]
+    },
+    {
+      "h": "Laws of Motion, Friction, Work–Energy–Power and Circular Motion",
+      "points": [
+        "Newton's second law is F = dp/dt, which becomes F = ma for constant mass, and impulse J = FΔt equals the change in momentum Δp.",
+        "When the net external force on a system is zero its total linear momentum is conserved, which explains recoil of a gun and rocket propulsion.",
+        "Static friction adjusts itself up to a limiting value fₛ = μₛN, kinetic friction is f_k = μ_kN with usually μ_k < μₛ, and the angle of repose θ satisfies tan θ = μₛ.",
+        "In a lift, the apparent weight is m(g + a) when accelerating upward, m(g − a) when accelerating downward, and zero in free fall.",
+        "Work is W = F·s = Fs cos θ, and the work-energy theorem states that the net work done equals the change in kinetic energy, with KE = ½mv² = p²/2m.",
+        "Gravitational potential energy near the Earth is mgh, the energy stored in a spring is ½kx², and power is P = dW/dt = F·v, with 1 horsepower = 746 W.",
+        "In an elastic collision both momentum and kinetic energy are conserved, and in a one-dimensional elastic collision of equal masses the bodies exchange velocities.",
+        "The coefficient of restitution is e = (relative speed of separation)/(relative speed of approach), with e = 1 for an elastic and e = 0 for a perfectly inelastic collision.",
+        "In uniform circular motion v = ωr, the centripetal acceleration is v²/r = ω²r, and the required centripetal force is mv²/r directed towards the centre.",
+        "On a level road the maximum safe speed is √(μrg), on a banked road without friction tan θ = v²/rg, and a body on a string in a vertical circle needs at least √(gr) at the top and √(5gr) at the bottom."
+      ]
+    },
+    {
+      "h": "Centre of Mass and Rotational Motion",
+      "points": [
+        "The centre of mass of a system of particles is at x_cm = Σmᵢxᵢ/Σmᵢ (similarly for y and z), and it moves as if all external forces act on the total mass placed there.",
+        "Torque is τ = r × F with magnitude rF sin θ, and for rotation about a fixed axis τ = Iα, the rotational form of F = ma.",
+        "Angular momentum is L = r × p, which equals Iω for a rigid body about a fixed axis; τ = dL/dt, so with zero external torque L is conserved and I₁ω₁ = I₂ω₂.",
+        "Rotational kinetic energy is ½Iω², the work done by a torque is τθ and the power is τω.",
+        "The parallel axis theorem is I = I_cm + Md², and for a flat (laminar) body the perpendicular axis theorem is I_z = I_x + I_y.",
+        "Moments of inertia: ring about its central axis MR², ring about a diameter ½MR², disc or solid cylinder about its central axis ½MR², and disc about a diameter ¼MR².",
+        "Moments of inertia: solid sphere about a diameter (2/5)MR², thin hollow sphere about a diameter (2/3)MR², thin rod about a perpendicular axis through its centre ML²/12, and through one end ML²/3.",
+        "The radius of gyration k is defined by I = Mk², and the equations of rotational kinematics are ω = ω₀ + αt, θ = ω₀t + ½αt² and ω² = ω₀² + 2αθ.",
+        "For rolling without slipping v = Rω, and the total kinetic energy is ½mv²(1 + k²/R²).",
+        "A body rolling down an incline has acceleration a = g sin θ/(1 + k²/R²), so a solid sphere reaches the bottom before a solid cylinder or disc, which in turn beats a ring."
+      ]
+    },
+    {
+      "h": "Gravitation, Elasticity and Fluids",
+      "points": [
+        "Newton's law of gravitation is F = Gm₁m₂/r² with G = 6.67 × 10⁻¹¹ N m² kg⁻², and at the Earth's surface g = GM/R² ≈ 9.8 m/s².",
+        "At height h, g_h = g(1 + h/R)⁻² ≈ g(1 − 2h/R) for h ≪ R; at depth d, g_d = g(1 − d/R), which becomes zero at the centre; and because of rotation g is least at the equator and greatest at the poles.",
+        "The gravitational potential at distance r from a mass M is V = −GM/r, and the potential energy of a mass m there is U = −GMm/r.",
+        "The orbital speed at radius r is v₀ = √(GM/r), about √(gR) ≈ 7.9 km/s close to the Earth's surface, and the orbital period is T = 2π√(r³/GM).",
+        "The escape speed is vₑ = √(2GM/R) = √(2gR) ≈ 11.2 km/s for the Earth, so vₑ = √2 × v₀ for an orbit just above the surface; it does not depend on the mass of the body or the direction of projection.",
+        "For a satellite in a circular orbit KE = GMm/2r, PE = −GMm/r and total energy E = −GMm/2r; a geostationary satellite has a period of 24 hours and orbits about 36,000 km above the equator.",
+        "Kepler's laws: planets move in ellipses with the Sun at one focus, the radius vector sweeps equal areas in equal times (a result of conservation of angular momentum), and T² ∝ a³.",
+        "Young's modulus is Y = (F/A)/(ΔL/L), bulk modulus is B = −p/(ΔV/V), and the elastic energy stored per unit volume is ½ × stress × strain.",
+        "Pressure at depth h in a liquid is P₀ + ρgh, the buoyant force equals the weight of fluid displaced (Archimedes), the continuity equation is A₁v₁ = A₂v₂, Bernoulli's equation is P + ½ρv² + ρgh = constant, and the speed of efflux from a hole at depth h is √(2gh).",
+        "Stokes' law gives the viscous drag F = 6πηrv and the terminal speed v_t = 2r²(ρ − σ)g/9η; the excess pressure inside a liquid drop is 2T/R and inside a soap bubble 4T/R, and the capillary rise is h = 2T cos θ/(rρg)."
+      ]
+    },
+    {
+      "h": "Thermal Properties, Thermodynamics and Kinetic Theory",
+      "points": [
+        "The coefficients of linear, area and volume expansion are related by β = 2α and γ = 3α, heat absorbed is Q = mcΔT without change of state and Q = mL during a change of state, and the rate of conduction is KAΔT/L.",
+        "Stefan's law gives the power radiated per unit area by a black body as σT⁴ with σ = 5.67 × 10⁻⁸ W m⁻² K⁻⁴, and Wien's law is λ_m T = b ≈ 2.9 × 10⁻³ m K.",
+        "In physics the first law is written ΔQ = ΔU + ΔW, where ΔW is the work done by the system; chemistry books write the same law as ΔU = q + w with w the work done on the system.",
+        "Work done by an ideal gas: isothermal W = nRT ln(V₂/V₁) with ΔU = 0, isobaric W = PΔV, isochoric W = 0, and adiabatic W = (P₁V₁ − P₂V₂)/(γ − 1) with PVᵞ = constant and Q = 0.",
+        "For an ideal gas Cₚ − Cᵥ = R (Mayer's relation), and γ = Cₚ/Cᵥ is 5/3 for a monatomic gas and 7/5 for a diatomic gas at ordinary temperatures.",
+        "The efficiency of a Carnot engine working between T₁ (source) and T₂ (sink) is η = 1 − T₂/T₁, and the coefficient of performance of a Carnot refrigerator is T₂/(T₁ − T₂), with temperatures in kelvin.",
+        "The ideal gas equation is PV = nRT with R = 8.314 J mol⁻¹ K⁻¹, and Boltzmann's constant is k = R/N_A = 1.38 × 10⁻²³ J K⁻¹.",
+        "Kinetic theory gives P = ⅓ρv²_rms, and the molecular speeds are v_rms = √(3RT/M), v_avg = √(8RT/πM) and v_mp = √(2RT/M), so v_rms > v_avg > v_mp; for example, v_rms of N₂ at 300 K is about 517 m/s.",
+        "The average kinetic energy of a gas molecule is (3/2)kT, which depends only on temperature.",
+        "By the law of equipartition each degree of freedom carries ½kT per molecule, so for f degrees of freedom U = (f/2)nRT, Cᵥ = (f/2)R and γ = 1 + 2/f."
+      ]
+    },
+    {
+      "h": "Oscillations (SHM) and Waves",
+      "points": [
+        "In SHM the acceleration is a = −ω²x, the displacement is x = A sin(ωt + φ), the speed at displacement x is v = ω√(A² − x²), and the maximum speed and acceleration are ωA and ω²A.",
+        "The period of a spring-mass system is T = 2π√(m/k), and that of a simple pendulum with small swings is T = 2π√(l/g); for l = 1 m and g = 9.8 m/s², T ≈ 2.0 s.",
+        "The total energy in SHM is ½kA² = ½mω²A², which stays constant while it keeps changing between kinetic and potential forms.",
+        "Springs in series combine as 1/k = 1/k₁ + 1/k₂, and springs in parallel combine as k = k₁ + k₂.",
+        "A travelling wave y = A sin(kx − ωt) has wave number k = 2π/λ and speed v = fλ = ω/k; the speed of a transverse wave on a string is √(T/μ), where μ is mass per unit length.",
+        "The speed of sound in a gas is √(γP/ρ) (Laplace's correction to Newton's √(P/ρ)), so it increases with temperature and does not depend on pressure at constant temperature.",
+        "A string fixed at both ends or a pipe open at both ends has frequencies fₙ = nv/2L with all harmonics present, while a pipe closed at one end has fₙ = (2n − 1)v/4L with only odd harmonics.",
+        "In a standing wave adjacent nodes (or antinodes) are λ/2 apart, and the beat frequency of two nearby notes is |f₁ − f₂|.",
+        "Doppler effect for sound: f′ = f(v + v₀)/(v − vₛ) when observer and source move towards each other, where v₀ and vₛ are the speeds of observer and source; the signs of v₀ and vₛ reverse for motion away from each other.",
+        "The intensity of a wave is proportional to the square of its amplitude."
+      ]
+    },
+    {
+      "h": "Electrostatics and Current Electricity",
+      "points": [
+        "Coulomb's law is F = kq₁q₂/r² with k = 1/(4πε₀) ≈ 9 × 10⁹ N m² C⁻² and ε₀ = 8.85 × 10⁻¹² C² N⁻¹ m⁻²; a point charge produces field E = kq/r² and potential V = kq/r, and E = −dV/dr.",
+        "For an electric dipole of moment p = q × 2a, the field far away is 2kp/r³ on the axis and kp/r³ on the equatorial line, the torque in a uniform field is p × E and the potential energy is −p·E.",
+        "Gauss's law says the flux through a closed surface is q_enclosed/ε₀, giving E = λ/(2πε₀r) for an infinite line charge, σ/(2ε₀) for an infinite sheet, σ/ε₀ just outside a conductor and zero inside a charged conducting shell.",
+        "Capacitance is C = Q/V; a parallel-plate capacitor has C = ε₀A/d, which becomes Kε₀A/d with a dielectric of constant K, and the stored energy is ½CV² = Q²/2C = ½QV.",
+        "Capacitors in series combine as 1/C = 1/C₁ + 1/C₂ + …, and in parallel as C = C₁ + C₂ + ….",
+        "Current is I = dq/dt = neAv_d, Ohm's law is V = IR, resistance is R = ρL/A, and resistivity is ρ = m/(ne²τ), where τ is the relaxation time.",
+        "Resistors in series add (R = R₁ + R₂ + …), in parallel 1/R = 1/R₁ + 1/R₂ + …, and the power dissipated is P = VI = I²R = V²/R.",
+        "A cell of emf E and internal resistance r sends current I = E/(R + r) through an external resistance R, and its terminal voltage is V = E − Ir while discharging.",
+        "Kirchhoff's junction rule (sum of currents into a junction is zero) follows from conservation of charge, and the loop rule (sum of emfs and potential drops round a loop is zero) follows from conservation of energy.",
+        "A Wheatstone bridge is balanced when P/Q = R/S, with no current through the galvanometer; the meter bridge gives an unknown resistance X = R × l/(100 − l) (l in cm), and a potentiometer compares emfs as E₁/E₂ = l₁/l₂."
+      ]
+    },
+    {
+      "h": "Magnetism, Electromagnetic Induction and AC",
+      "points": [
+        "The magnetic force on a moving charge is F = q(v × B) with magnitude qvB sin θ; in a uniform field a charge moving perpendicular to B follows a circle of radius r = mv/qB with period 2πm/qB, which is independent of its speed.",
+        "A straight wire of length L carrying current I in field B feels F = I(L × B), and two long parallel wires a distance d apart feel a force per unit length μ₀I₁I₂/(2πd), attracting when the currents are in the same direction.",
+        "The Biot–Savart law gives the field of a current element as dB = (μ₀/4π) I dl sin θ/r², with μ₀ = 4π × 10⁻⁷ T m A⁻¹, and Ampère's circuital law is ∮B·dl = μ₀I_enclosed.",
+        "Standard fields: long straight wire μ₀I/(2πr), centre of a circular coil of N turns μ₀NI/(2R), axis of a circular loop μ₀IR²/[2(R² + x²)^(3/2)], long solenoid μ₀nI (n turns per unit length) and toroid μ₀NI/(2πr).",
+        "A current loop has magnetic moment m = NIA and experiences torque m × B; a galvanometer of resistance G becomes an ammeter with a shunt S = I_gG/(I − I_g) and a voltmeter with a series resistance R = V/I_g − G.",
+        "Faraday's law gives the induced emf e = −N dΦ/dt, the minus sign expressing Lenz's law that the induced current opposes the change causing it, and a rod of length l moving with speed v perpendicular to B has motional emf Blv.",
+        "A self-induced emf is e = −L dI/dt, a long solenoid has L = μ₀n²Al, and the energy stored in an inductor is ½LI².",
+        "For AC, V_rms = V₀/√2 and I_rms = I₀/√2; inductive reactance is X_L = ωL, capacitive reactance is X_C = 1/(ωC), and in a series LCR circuit Z = √[R² + (X_L − X_C)²] with phase angle tan φ = (X_L − X_C)/R.",
+        "The average power in an AC circuit is P = V_rms I_rms cos φ, where cos φ = R/Z is the power factor, and a purely inductive or capacitive circuit consumes no average power.",
+        "At resonance X_L = X_C, so ω₀ = 1/√(LC) and f₀ = 1/(2π√(LC)), the impedance is minimum (Z = R) and current is maximum; for L = 10 mH and C = 1 µF, f₀ ≈ 1592 Hz, and an ideal transformer obeys Vₛ/Vₚ = Nₛ/Nₚ = Iₚ/Iₛ."
+      ]
+    },
+    {
+      "h": "Ray Optics and Wave Optics",
+      "points": [
+        "With the Cartesian sign convention, the mirror formula is 1/v + 1/u = 1/f with f = R/2 and magnification m = −v/u.",
+        "The thin lens formula is 1/v − 1/u = 1/f with magnification m = v/u; for example, an object 30 cm in front of a convex lens of focal length 20 cm (u = −30 cm) gives a real image at v = +60 cm with m = −2.",
+        "The power of a lens is P = 1/f (f in metres) in dioptres, lenses in contact add their powers (P = P₁ + P₂), and the lens maker's formula is 1/f = (μ − 1)(1/R₁ − 1/R₂).",
+        "Snell's law is μ₁ sin i = μ₂ sin r, the refractive index of a medium is μ = c/v, and an object under a liquid appears raised, with apparent depth = real depth/μ.",
+        "Total internal reflection happens when light goes from a denser to a rarer medium at an angle greater than the critical angle C, where sin C = 1/μ for a medium–air boundary; it explains optical fibres, the sparkle of diamond and mirages.",
+        "Refraction at a single spherical surface obeys μ₂/v − μ₁/u = (μ₂ − μ₁)/R.",
+        "For a prism of angle A, μ = sin[(A + δ_m)/2]/sin(A/2), where δ_m is the angle of minimum deviation, and a thin prism deviates light by δ = (μ − 1)A.",
+        "In Young's double-slit experiment the fringe width is β = λD/d; bright fringes occur where the path difference is nλ and dark fringes where it is (2n − 1)λ/2, and with two equal slits I = 4I₀ cos²(φ/2).",
+        "In single-slit diffraction the minima occur at a sin θ = nλ (n = 1, 2, …), and the central maximum has angular width 2λ/a, that is linear width 2λD/a on a screen.",
+        "At Brewster's angle tan i_p = μ and the reflected light is completely plane polarised; Malus' law is I = I₀ cos²θ, and an astronomical telescope in normal adjustment has magnifying power fₒ/fₑ (focal lengths of objective and eyepiece)."
+      ]
+    },
+    {
+      "h": "Modern Physics and Semiconductors",
+      "points": [
+        "A photon has energy E = hν = hc/λ with h = 6.63 × 10⁻³⁴ J s, and hc ≈ 1240 eV nm, so a 500 nm photon carries about 2.48 eV.",
+        "Einstein's photoelectric equation is K_max = hν − φ₀ = eV₀, where φ₀ = hν₀ is the work function; the stopping potential depends on frequency but not on intensity, while the photocurrent is proportional to intensity.",
+        "The de Broglie wavelength is λ = h/p = h/√(2mK), and for an electron accelerated through V volts λ ≈ 1.227/√V nm.",
+        "In Bohr's model mvr = nh/2π, the orbit radius is rₙ = 0.529 n²/Z Å and the energy is Eₙ = −13.6 Z²/n² eV, so the ionisation energy of a hydrogen atom in its ground state is 13.6 eV.",
+        "Hydrogen spectral lines follow 1/λ = RZ²(1/n₁² − 1/n₂²) with R ≈ 1.097 × 10⁷ m⁻¹; the Lyman series (n₁ = 1) is ultraviolet, Balmer (n₁ = 2) is visible, and Paschen (3), Brackett (4) and Pfund (5) are infrared.",
+        "Nuclear radius is R = R₀A^(1/3) with R₀ ≈ 1.2 fm, so nuclear density is nearly the same for all nuclei; binding energy is Δm·c², with 1 u equivalent to 931.5 MeV.",
+        "Radioactive decay follows N = N₀e^(−λt), the activity is A = λN, the half-life is T½ = ln 2/λ ≈ 0.693/λ and the mean life is τ = 1/λ; α-decay lowers A by 4 and Z by 2, β⁻ decay raises Z by 1 with A unchanged, and γ-emission changes neither.",
+        "In an intrinsic semiconductor nₑ = nₕ = nᵢ, and in general nₑnₕ = nᵢ²; doping with pentavalent atoms (P, As, Sb) gives n-type and with trivalent atoms (B, Al, Ga, In) gives p-type material.",
+        "A p-n junction conducts in forward bias and blocks in reverse bias; a Zener diode works in reverse breakdown as a voltage regulator, and a full-wave rectifier gives ripple at twice the input frequency while a half-wave rectifier gives the input frequency.",
+        "NAND and NOR are universal gates, since any other logic gate can be built from either of them alone."
+      ]
+    }
+  ],
+  "quick_revision": [
+    "Projectile: R = u² sin 2θ/g, H = u² sin²θ/2g, T = 2u sin θ/g.",
+    "Angle of repose θ: tan θ = μₛ.",
+    "Banking of road without friction: tan θ = v²/rg.",
+    "I (solid sphere) = (2/5)MR²; I (rod about centre) = ML²/12.",
+    "Parallel axis theorem: I = I_cm + Md².",
+    "Escape speed √(2gR) ≈ 11.2 km/s; orbital speed near surface ≈ 7.9 km/s.",
+    "g at depth d: g(1 − d/R); zero at the Earth's centre.",
+    "Bernoulli: P + ½ρv² + ρgh = constant.",
+    "Terminal speed ∝ r² (Stokes' law).",
+    "Carnot efficiency η = 1 − T₂/T₁.",
+    "v_rms = √(3RT/M); average KE per molecule (3/2)kT.",
+    "Closed pipe gives only odd harmonics.",
+    "Parallel-plate capacitor C = ε₀A/d; energy ½CV².",
+    "Balanced Wheatstone bridge: P/Q = R/S.",
+    "Field at centre of circular loop μ₀I/2R; inside a solenoid μ₀nI.",
+    "LCR resonance: f₀ = 1/(2π√(LC)).",
+    "Lens: 1/v − 1/u = 1/f; power in dioptres = 1/f (m).",
+    "Critical angle: sin C = 1/μ.",
+    "YDSE fringe width β = λD/d.",
+    "Hydrogen: Eₙ = −13.6/n² eV; half-life T½ = 0.693/λ."
+  ]
+}

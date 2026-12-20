@@ -1,0 +1,66 @@
+{
+ "id": 6838,
+ "source_url": "https://cicfr.res.in/wp-content/uploads/2026/12/Recruitment-Revised.pdf",
+ "org_full": "ICAR-Central Institute of Coldwater Fisheries Research (ICAR-CICFR)",
+ "org_about": "ICAR-CICFR is a research institute of the Indian Council of Agricultural Research (ICAR). It is located at Bhimtal-263136, District Nainital, Uttarakhand.",
+ "state": "Uttarakhand",
+ "posting_area": "ICAR-CICFR, Bhimtal, District Nainital (Uttarakhand)",
+ "advt_no": "F. No.3-1(14)/88-Estt./1618-21",
+ "advt_date": "2026-12-08",
+ "posts_total": 17,
+ "post_breakdown": [
+  {"post": "Technician (T-1) (Lab. Tech.)", "count": 2},
+  {"post": "Technician (T-3) (Lab. Tech.)", "count": 2},
+  {"post": "Assistant", "count": 5},
+  {"post": "Upper Division Clerk (UDC)", "count": 1},
+  {"post": "Lower Division Clerk (LDC)", "count": 1},
+  {"post": "Skilled Supporting Staff (MTS)", "count": 6}
+ ],
+ "category_breakdown": [
+  {"category": "UR", "count": 11},
+  {"category": "OBC", "count": 2},
+  {"category": "SC", "count": 4}
+ ],
+ "pay": {"text": "Technician (T-1) Level-3; Technician (T-3) Level-5; Assistant Level-6; UDC Level-4; LDC Level-2; Skilled Supporting Staff Level-1 (7th CPC pay matrix)", "level": "Level-1 to Level-6 (7th CPC)", "basic_min": null, "basic_max": null, "scale_type": "central_7cpc"},
+ "age": {"cutoff_date": null, "min": null, "max": [], "notes": "No age limit stated. The proforma asks for date of birth and age as on the date of circulation."},
+ "domicile_rule": "Not open to the public: only regular employees of ICAR Hqrs/ICAR Institutes holding analogous or feeder posts (for UDC, also officials of Central Government/UTs/Autonomous Bodies/PSUs) may apply, through proper channel.",
+ "education": "No educational qualification is prescribed in the circular; eligibility is by holding the analogous post or a feeder post. Technician T-1/T-3: analogous Technician (Field/Farm) post at Level-3/Level-5. Assistant: Assistant at Level-6, or UDC at Level-4 with at least 10 years' regular service. UDC: analogous post, or regular LDC at Level-2 with 8 years' service, or inter-institutional transfer. LDC: regular LDC at Level-2, or Group C employee with 3 years' regular service in ICAR at Level-2. SSS: regular SSS of ICAR Institutes at Level-1.",
+ "physical_standards": null,
+ "selection_stages": [
+  {"stage": "Scrutiny by Selection Committee / Director, ICAR-CICFR", "details": "Applications through proper channel with APARs and no-disciplinary-proceedings certificate; the Selection Committee/Director may accept or reject any application without assigning reasons"}
+ ],
+ "exam_pattern": [],
+ "exam_duration": null,
+ "negative_marking": null,
+ "qualifying_marks": null,
+ "fee": [],
+ "key_dates": [
+  {"event": "Circular dated", "date": "2026-12-08"},
+  {"event": "Last date for receipt of application", "date": "2026-12-31"}
+ ],
+ "documents": [
+  "Application in proforma (Annexure-I) with FMS No., present basic pay and level, category, qualifications and service details",
+  "Attested copies of APAR dossiers for the last five years",
+  "Certificate that no disciplinary proceedings are pending/contemplated",
+  "Vigilance Clearance Certificate",
+  "Head of Office certificate verifying the information from service records",
+  "Supporting certificates for the transfer ground (spouse/medical/difficult area) as per ICAR letter F. No. TS-19(01)/2002-Estt.IV dated 19.03.2020, if claimed"
+ ],
+ "photo_signature": null,
+ "gotchas": [
+  "This is deputation/transfer on permanent basis, not direct recruitment; only serving regular employees holding the analogous or feeder post can apply.",
+  "The application must come through proper channel to the Director, ICAR-CICFR, Bhimtal and reach by 31.12.2026; late or incomplete applications are not likely to be considered.",
+  "Forwarding offices are asked to send particulars of candidates who can be relieved immediately.",
+  "For the Assistant post, UDCs need at least 10 years of regular service in the grade; for UDC, LDCs need 8 years.",
+  "The proforma asks for the reason for transfer (spouse ground, medical ground, service in difficult areas) with certificates as per ICAR letter dated 19.03.2020."
+ ],
+ "page_errors": [],
+ "evidence": [
+  {"fact": "F. No.3-1(14)/88-Estt./1618-21 dated 8/12/2026", "where": "notice page 1"},
+  {"fact": "Technician, Assistant posts with categories and levels", "where": "notice page 1"},
+  {"fact": "UDC (SC), LDC (UR), SSS (UR-05, SC-01)", "where": "notice page 2"},
+  {"fact": "Last date 31.12.2026, proper channel, APARs", "where": "notice page 2"},
+  {"fact": "Proforma and Head of Office certificate", "where": "notice pages 3-5"}
+ ],
+ "not_found": ["Age limit", "Application fee", "Deputation tenure or deputation allowance terms", "Educational qualification"]
+}

@@ -1,0 +1,1 @@
+{"amazon_tag": "", "note": "Put the Amazon Associates tracking ID (e.g. employmentj-21) here, then rebuild mock pages: python3 engine/mock/build_v2.py --no-images"}

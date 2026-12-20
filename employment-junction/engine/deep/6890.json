@@ -1,0 +1,66 @@
+{
+ "id": 6890,
+ "source_url": "https://dpcc.delhi.gov.in/sites/default/files/DPCC/important-news/rolling_advertisement_0001.pdf",
+ "org_full": "Delhi Pollution Control Committee (DPCC), Department of Environment, Government of NCT of Delhi",
+ "org_about": "The Delhi Pollution Control Committee works under the Department of Environment, Government of NCT of Delhi. Its office is on the 3rd Floor, IT Park, DMRC Building, Shastri Park, Delhi-110053.",
+ "state": "Delhi",
+ "posting_area": "Delhi Pollution Control Committee, Delhi (deputation posts in the department)",
+ "advt_no": "DPCC/(3)(2)(46)/Admn-19/6197",
+ "advt_date": "2026-12-09",
+ "posts_total": 60,
+ "post_breakdown": [
+  {"post": "Senior Environmental Engineer (Level-12)", "count": 8},
+  {"post": "Environmental Engineer (Level-11)", "count": 16},
+  {"post": "Assistant Environmental Engineer (Level-10)", "count": 15},
+  {"post": "Additional Director (Scientist 'E') (Level-13)", "count": 1},
+  {"post": "Senior Scientist L-II (Scientist-D) (Level-12)", "count": 1},
+  {"post": "Senior Scientist L-I (Scientist-C) (Level-11)", "count": 2},
+  {"post": "Scientist-B (Level-10)", "count": 1},
+  {"post": "Scientific Assistant (Level-6)", "count": 4},
+  {"post": "Senior Lab Assistant (Level-4)", "count": 5},
+  {"post": "Assistant Law Officer (Level-7)", "count": 1},
+  {"post": "Legal Assistant (Level-6)", "count": 5},
+  {"post": "System Analyst (Level-11)", "count": 1}
+ ],
+ "category_breakdown": [],
+ "pay": {"text": "Pay Matrix Level-4 (Rs 25500-81100) to Level-13 (Rs 123100-215900); pay and allowances regulated per DoPT O.M. No. 6/8/2009-Estt.(Pay II) dated 17.06.2010", "level": "Level-4 to Level-13 (7th CPC Pay Matrix)", "basic_min": 25500, "basic_max": 215900, "scale_type": "central_7cpc"},
+ "age": {"cutoff_date": null, "min": null, "max": [{"category": "All (deputation)", "max": 56}], "notes": "Maximum age for deputation is 56 years on the last date of receipt of applications; crucial date is the closing date for receipt of applications."},
+ "domicile_rule": "Open to Indian nationals holding a regular post in Central/State Government, Union Territory, Recognized Research Institute, Autonomous/Statutory Bodies or PSUs. Private, unemployed, retired or contractual persons not considered.",
+ "education": "Post-wise in circular: e.g. Senior Environmental Engineer - Master's in Engineering (relevant field) + 10 yrs experience; Environmental Engineer - B.E. + 8 yrs or M.E. + 6 yrs; AEE - Degree in Engineering + 2 yrs or Master's in Engineering; Addl. Director - M.Sc + 15 yrs or Doctorate + 10 yrs; Sr Scientist L-II - M.Sc + 13 yrs or Doctorate; Sr Scientist L-I - M.Sc + 8 yrs; Scientist-B - M.Sc + 3 yrs; Scientific Assistant - B.Sc + lab experience; Assistant Law Officer - LLB + 4 yrs legal experience; Legal Assistant - Degree in Law; System Analyst - MCA/M.Tech/B.E. (Computer) + EDP experience or alternatives. Plus analogous post or prescribed regular service in feeder level.",
+ "physical_standards": null,
+ "selection_stages": [
+  {"stage": "Scrutiny of applications received through proper channel", "details": "Incomplete applications or those without attested APAR dossier etc. not considered"},
+  {"stage": "Interview / assessment by Selection Committee", "details": "Notice refers to call for interview; no marks scheme given"}
+ ],
+ "exam_pattern": [],
+ "exam_duration": null,
+ "negative_marking": null,
+ "qualifying_marks": null,
+ "fee": [],
+ "key_dates": [
+  {"event": "Advertisement dated", "date": "2026-12-09"},
+  {"event": "Applications received up to - 1st phase", "date": "2026-12-31"},
+  {"event": "Applications received up to - 2nd phase", "date": "2027-01-15"},
+  {"event": "Applications received up to - 3rd phase", "date": "2027-01-31"}
+ ],
+ "documents": ["Application in prescribed proforma (English or Hindi) with recent passport size photograph", "Bio-data signed by the officer", "Attested copies of APAR dossier for last 5 years", "Integrity Certificate", "Vigilance Clearance", "Statement of major/minor penalties in last 10 years", "Self-attested certificates of age, educational qualifications, work experience, SC/ST/OBC/PwD claim", "Latest salary slip", "Employer/Cadre Controlling Authority certification", "NOC and undertaking if advance copy is sent"],
+ "photo_signature": "Recent passport size photograph to be affixed on the application form; no size specification",
+ "gotchas": [
+  "Only officers holding a regular post in Govt/UT/recognised research institute/autonomous/statutory body/PSU can apply; private, unemployed, retired or contractual persons are not considered.",
+  "Application must come 'Through Proper Channel'; an advance copy needs an NOC from the department plus an undertaking.",
+  "Attested APAR copies for the last 5 years, integrity certificate, vigilance clearance and 10-year penalty statement are mandatory or the application is rejected.",
+  "Age limit 56 years is counted on the closing date for receipt of applications.",
+  "Name of the post must be superscribed on the envelope; candidates cannot withdraw candidature after applying.",
+  "Those who already applied with complete documents against previous advertisements need not apply afresh."
+ ],
+ "page_errors": [],
+ "evidence": [
+  {"fact": "60 posts in 12 cadres, Level-4 to Level-13", "where": "notice page 1"},
+  {"fact": "Phases: 31-12-2026, 15-01-2027, 31-01-2027", "where": "notice pages 1 and 6"},
+  {"fact": "Deputation 1 year extendable up to 3 years; DoPT OM 17.06.2010", "where": "notice page 2"},
+  {"fact": "Max age 56 on last date of receipt; documents list", "where": "notice page 5"},
+  {"fact": "Through proper channel; NOC for advance copy", "where": "notice page 5, General Condition 4"},
+  {"fact": "Address: Administrative Officer, DPCC, 3rd Floor, IT Park, DMRC Building, Shastri Park, Delhi-110053", "where": "notice page 6"}
+ ],
+ "not_found": ["Application fee", "Reservation/category break-up", "Interview date", "Written test details"]
+}

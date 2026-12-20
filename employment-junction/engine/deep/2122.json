@@ -1,0 +1,70 @@
+{
+ "id": 2122,
+ "source_url": "https://employmentjunction.in/wp-content/uploads/2026/12/uppsc-pcs-j-2026-official-notification.pdf (copy of UPPSC official Advt A-6/E-1/2026; original on https://uppsc.up.nic.in)",
+ "org_full": "Uttar Pradesh Public Service Commission",
+ "org_about": "The Uttar Pradesh Public Service Commission (UPPSC) is the Government of Uttar Pradesh's recruiting commission, based in Prayagraj. It conducts the U.P. Judicial Service Civil Judge (Junior Division) Examination under the U.P. Judicial Service Rules, 2001, using its One Time Registration (OTR) system.",
+ "state": "Uttar Pradesh",
+ "posting_area": "U.P. Judicial Service (Civil Judge Junior Division) in Uttar Pradesh; posts are Group 'B', Gazetted, temporary but likely to continue",
+ "advt_no": "A-6/E-1/2026",
+ "advt_date": "2026-11-20",
+ "posts_total": 365,
+ "post_breakdown": [{"post": "Civil Judge (Junior Division)", "count": 365}],
+ "category_breakdown": [{"category": "Unreserved", "count": 148}, {"category": "OBC (27%)", "count": 98}, {"category": "SC (21%)", "count": 76}, {"category": "EWS (10%)", "count": 36}, {"category": "ST (2%)", "count": 7}, {"category": "Women 20% (horizontal)", "count": 71}, {"category": "Ex-Servicemen 5% (horizontal)", "count": 15}, {"category": "PwD 4% (horizontal)", "count": 12}, {"category": "Dependents of Freedom Fighters 2% (horizontal)", "count": 4}],
+ "pay": {"text": "PAY SCALE: Level-10, (Revised Pay Scale Rs. 77840-136520)", "level": "Level-10", "basic_min": 77840, "basic_max": 136520, "scale_type": "other"},
+ "age": {"cutoff_date": "2027-07-01", "min": 22, "max": [{"category": "General/EWS", "max": 35}, {"category": "SC/ST/OBC of U.P.", "max": 40}, {"category": "Skilled players of U.P.", "max": 40}, {"category": "PwD of U.P.", "max": 50}], "notes": "Age 22-35 on 01.07.2027. Upper age +5 for SC/ST/OBC and skilled players of U.P.; +3 years plus army service for ECO/SSCO/Ex-Army personnel of U.P.; +15 for PwD (not born before 02.07.1977). Candidates age-eligible in 2023, 2024 and 2025 deemed eligible (not born before 2 July 1989). Maximum four chances. Govt employees may apply but get no relaxation. Non-U.P. domiciles get no relaxation. The 35-to-40 age increase (2012 rules) is not adopted by the High Court.",
+  "dob_windows": [
+   {"course": "General", "born_not_earlier_than": "1992-07-02", "born_not_later_than": "2005-07-01"},
+   {"course": "Candidates age-eligible in 2023/2024/2025 (Rule 10 savings)", "born_not_earlier_than": "1989-07-02", "born_not_later_than": "2005-07-01"},
+   {"course": "PwD of U.P.", "born_not_earlier_than": "1977-07-02", "born_not_later_than": "2005-07-01"}
+  ]},
+ "domicile_rule": "Anyone eligible may apply, but reservation and age relaxation for SC/ST/OBC/EWS, DFF, PH, skilled players and Ex-Servicemen are only for permanent residents (domicile) of U.P.; women's caste certificate must be from father's side.",
+ "education": "Indian national with a Bachelor of Laws degree from a University established by law in U.P. or any other University in India recognised by the Governor; must be an advocate enrolled under the Advocates Act, 1961; must have at least one year of legal practice as on the date of the advertisement (reckoned from provisional enrolment with State Bar Council), with a certificate of practice (not required for the period from passing LL.B. to 21.08.2026 under the Supreme Court's Bhumika Trust judgment transitional arrangement); thorough knowledge of Hindi in Devanagari script. Qualifications must be held by the last date of application; those still appearing in the qualifying exam are not eligible.",
+ "physical_standards": null,
+ "selection_stages": [
+  {"stage": "Preliminary Examination (objective MCQ)", "details": "Paper-I General Knowledge 150 marks (2 hrs) + Paper-II Law 300 marks (2 hrs); screening; 1:10 ratio for Mains"},
+  {"stage": "Main Examination (written conventional)", "details": "GK 200, English 100, Hindi 100, Law-I 200, Law-II 200, Law-III 200 (3 hrs each); separate application and fee; 1:3 ratio for interview"},
+  {"stage": "Interview (Viva-voce)", "details": "100 marks; final selection on Main (written) + Interview total; originals verified"}
+ ],
+ "exam_pattern": [
+  {"part": "Prelims Paper-I General Knowledge (2 hours)", "questions": null, "marks": 150},
+  {"part": "Prelims Paper-II Law (2 hours)", "questions": null, "marks": 300},
+  {"part": "Mains Paper 1 General Knowledge (3 hours)", "questions": null, "marks": 200},
+  {"part": "Mains Paper 2 English Language - essay 50, precis 30, Hindi-to-English translation 20", "questions": null, "marks": 100},
+  {"part": "Mains Paper 3 Hindi Language", "questions": null, "marks": 100},
+  {"part": "Mains Paper 4 Law-I (Substantive Law)", "questions": null, "marks": 200},
+  {"part": "Mains Paper 5 Law-II (Procedure and Evidence)", "questions": null, "marks": 200},
+  {"part": "Mains Paper 6 Law-III (Penal, Revenue and Local Laws)", "questions": null, "marks": 200},
+  {"part": "Interview", "questions": null, "marks": 100}
+ ],
+ "exam_duration": "Prelims: 2 hours per paper; Mains: 3 hours per paper",
+ "negative_marking": "Prelims: one third (0.33) of marks of a question deducted per wrong answer; multiple answers treated as wrong; no penalty for blank",
+ "qualifying_marks": "Minimum efficiency standard: 40% for general categories; 35% for SC/ST and PwBD in Preliminary and Main examination",
+ "fee": [{"category": "Unreserved/EWS/OBC (Prelims)", "amount": "Rs 100 + Rs 25 processing = Rs 125"}, {"category": "SC/ST (Prelims)", "amount": "Rs 40 + Rs 25 = Rs 65"}, {"category": "PwD (Prelims)", "amount": "Nil + Rs 25 = Rs 25"}, {"category": "Ex-Servicemen (Prelims)", "amount": "Rs 40 + Rs 25 = Rs 65"}, {"category": "DFF/Women/Skilled Player", "amount": "As per original category"}, {"category": "Mains: UR/EWS/OBC/other states", "amount": "Rs 200 + Rs 25 = Rs 225"}, {"category": "Mains: SC/ST of U.P. and Ex-Army of U.P.", "amount": "Rs 80 + Rs 25 = Rs 105"}, {"category": "Mains: PH of U.P.", "amount": "Rs 25 processing only"}],
+ "key_dates": [{"event": "Advertisement / online application starts", "date": "2026-11-20"}, {"event": "Last date for fee payment and online application", "date": "2026-12-21"}, {"event": "Last date for correction/modification and fee reconciliation", "date": "2026-12-28"}, {"event": "Preliminary exam date", "date": "To be intimated through e-Admission Certificate"}],
+ "documents": ["OTR number (from otr.pariksha.nic.in, at least 72 hours before applying)", "Printout of online application and fee transaction slip", "Category / reservation certificates in Appendix-1 proforma", "High School certificate (only accepted DOB proof), to attach with Mains form", "Self-attested mark sheets, certificates and degrees with Mains form", "Advocate enrolment and certificate of practice", "Disability certificate countersigned by CMO", "Four passport size photographs (two attested) at interview", "No Objection Certificate for Govt employees at interview"],
+ "photo_signature": "Photo and signature come from the OTR profile; no size specs in the advertisement",
+ "gotchas": [
+  "OTR must be obtained at least 72 hours before submitting the online application.",
+  "At least one year of legal practice as an enrolled advocate by the advertisement date is mandatory under the transitional rules.",
+  "Maximum four chances; candidates who were age-eligible in 2023-2025 remain eligible (born on/after 2 July 1989).",
+  "Qualification can be modified only once till 28.12.2026; category, domicile, DOB etc. as on the last date are final.",
+  "Mains needs a separate online application and fee; the same roll number as prelims is used.",
+  "Reservation and age relaxation only for U.P. domiciles; claiming more than one gives only one concession."
+ ],
+ "page_errors": [
+  "Page says the application fee is 'Not confirmed from the official notice yet'; the notice states Rs 125 (UR/EWS/OBC), Rs 65 (SC/ST, Ex-Servicemen), Rs 25 (PwD) (notice p.1).",
+  "Page says age relaxations are 'Not confirmed'; notice gives +5 years for SC/ST/OBC/skilled players of U.P., +15 for PwD, +3 plus service for ex-army (notice p.2-3).",
+  "Page eligibility omits the mandatory one year legal practice as an enrolled advocate (notice p.2).",
+  "Page shows salary as not given; notice states Level-10, Rs 77840-136520 (notice p.2)."
+ ],
+ "evidence": [
+  {"fact": "Advt A-6/E-1/2026 dated 20/11/2026; dates 20/11-21/12/2026, correction till 28/12/2026", "where": "notice p.1"},
+  {"fact": "Fees", "where": "notice p.1"},
+  {"fact": "Vacancy table 365: SC 76, ST 7, OBC 98, EWS 36, UR 148", "where": "notice p.1-2"},
+  {"fact": "Pay Level-10 77840-136520; qualifications incl. 1 yr practice", "where": "notice p.2"},
+  {"fact": "Age 22-35 on 01.07.2027; DOB 02.07.1992-01.07.2005; four chances", "where": "notice p.2-3"},
+  {"fact": "Negative marking 1/3; MES 40%/35%; ratios 1:10, 1:3", "where": "notice p.3"},
+  {"fact": "Plan of exam and syllabus, interview 100 marks", "where": "notice p.6 (Appendix-2, 3)"}
+ ],
+ "not_found": ["Prelims exam date", "Number of questions in prelims papers", "Photo/signature specifications"]
+}

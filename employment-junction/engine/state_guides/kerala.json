@@ -1,0 +1,79 @@
+{
+ "state": "Kerala",
+ "overview": [
+  "Kerala is unusual because one body, the Kerala Public Service Commission (Kerala PSC), handles almost all regular state government recruitment. That includes clerks (LDC), last grade servants, police constables, school teachers, Kerala Administrative Service (KAS) officers, many PSU posts and even some university staff. Every candidate needs a Thulasi profile, the one-time registration on the Kerala PSC website.",
+  "Kerala PSC has its own way of working. For many exams you must submit a confirmation within a fixed window, or you will not get a hall ticket. Selection is through ranked lists that stay valid for a set period, and posts like LDC are filled district-wise, so you apply for one district. Common preliminary exams at 10th, 12th and degree level are used to screen candidates for many posts at once.",
+  "Outside Kerala PSC, the High Court of Kerala recruits its own staff. Contract and project jobs in government agencies are often handled through the Centre for Management Development (CMD) in Thiruvananthapuram, and the National Health Mission (Arogyakeralam) hires contract health staff in districts."
+ ],
+ "bodies": [
+  {
+   "name": "Kerala Public Service Commission",
+   "short": "Kerala PSC",
+   "site": "https://www.keralapsc.gov.in",
+   "recruits": "Most state government posts: LDC, police, teachers, KAS, PSU posts"
+  },
+  {
+   "name": "High Court of Kerala",
+   "short": "HC Kerala",
+   "site": "https://hckrecruitment.keralacourts.in",
+   "recruits": "High Court assistants and other court staff"
+  },
+  {
+   "name": "Centre for Management Development",
+   "short": "CMD",
+   "site": "https://cmd.kerala.gov.in",
+   "recruits": "Contract and project posts for government agencies and PSUs"
+  },
+  {
+   "name": "National Health Mission Kerala (Arogyakeralam)",
+   "short": "NHM Kerala",
+   "site": "https://arogyakeralam.gov.in",
+   "recruits": "Contract doctors, nurses, and other health staff in districts"
+  }
+ ],
+ "local_rules": [
+  "All Kerala PSC applications go through the Thulasi one-time registration profile.",
+  "For many Kerala PSC exams you must submit a confirmation in your profile within the given dates; without it, no admission ticket is issued.",
+  "Knowledge of Malayalam is generally required; candidates who did not study Malayalam usually must pass a Malayalam test conducted by Kerala PSC within a set period, such as during probation.",
+  "For district-level posts like LDC, you can usually apply for only one district in a recruitment."
+ ],
+ "prep_tips": [
+  "Study the Kerala renaissance: Sree Narayana Guru, Ayyankali, Chattampi Swamikal, and the Vaikom and Guruvayur satyagrahas.",
+  "Know Kerala's formation on 1 November 1956, its rivers (Periyar, Bharathapuzha, Pamba) and the Western Ghats.",
+  "Practise Malayalam grammar and vocabulary, which appear in many Kerala PSC papers.",
+  "Use Kerala PSC's previous question papers; questions in common preliminary exams follow a familiar style."
+ ],
+ "faq": [
+  [
+   "What is the Thulasi profile?",
+   "It is Kerala PSC's one-time registration. You create it once with your photo, signature and details, and apply for all notifications through it."
+  ],
+  [
+   "What happens if I do not submit confirmation?",
+   "For exams that need confirmation, Kerala PSC will not issue your admission ticket, so you cannot write the exam."
+  ],
+  [
+   "Are Kerala police constables recruited by Kerala PSC?",
+   "Yes. Civil police officer posts are filled by Kerala PSC through a written test, physical test and rank list."
+  ]
+ ],
+ "verified_sites": [
+  {
+   "url": "https://www.keralapsc.gov.in",
+   "http_status": 200
+  },
+  {
+   "url": "https://hckrecruitment.keralacourts.in",
+   "http_status": 0,
+   "note": "blocked for datacenter IPs (connection reset); official domain confirmed via web search (not independently confirmed by search)"
+  },
+  {
+   "url": "https://cmd.kerala.gov.in",
+   "http_status": 200
+  },
+  {
+   "url": "https://arogyakeralam.gov.in",
+   "http_status": 200
+  }
+ ]
+}

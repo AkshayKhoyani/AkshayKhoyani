@@ -1,0 +1,179 @@
+{
+ "id": "science-technology",
+ "order": 80,
+ "title": "Science & Technology Notes for UPSC",
+ "intro": "Science and technology questions in Prelims GS Paper 1 and Mains GS Paper 3 usually test basic school science and an understanding of technologies that appear in the news. These notes give you the NCERT-level foundation in physics, chemistry and biology along with clear explanations of space, nuclear, defence, biotechnology, digital technology and intellectual property concepts. Mission launch dates and new missiles keep changing, so use these notes for the underlying concepts and follow official ISRO, DRDO and PIB releases for current developments.",
+ "sections": [
+  {
+   "h": "Physics in Daily Life",
+   "points": [
+    "A rocket moves forward by pushing hot gases backward, which is an application of Newton's third law of motion that every action has an equal and opposite reaction.",
+    "Passengers lean forward when a moving bus stops suddenly because of inertia, the tendency of a body to resist a change in its state of motion.",
+    "Stars twinkle because of atmospheric refraction of their light, while planets do not twinkle much because they are much closer and appear as extended sources.",
+    "The sky looks blue because the tiny molecules of air scatter blue light more than red light, and red is used for danger signals because it is scattered the least and can be seen from far away.",
+    "A rainbow forms when sunlight is dispersed, refracted and internally reflected by water droplets in the air.",
+    "Optical fibres carry light signals over long distances using total internal reflection.",
+    "Sound needs a medium to travel, so it cannot travel through a vacuum, and it travels faster in solids than in liquids and gases.",
+    "Convex mirrors are used as rear-view mirrors in vehicles because they give a wider field of view, and concave mirrors are used in torches and shaving mirrors.",
+    "Myopia (short-sightedness) is corrected with a concave lens, and hypermetropia (long-sightedness) is corrected with a convex lens.",
+    "An electric fuse contains a wire with a low melting point that melts and breaks the circuit when too much current flows."
+   ]
+  },
+  {
+   "h": "Chemistry Basics",
+   "points": [
+    "Acids turn blue litmus red and bases turn red litmus blue, and on the pH scale from 0 to 14 a value of 7 is neutral, below 7 is acidic and above 7 is basic.",
+    "Human blood is slightly basic with a pH of about 7.4, and tooth decay starts when the pH in the mouth falls below about 5.5.",
+    "Baking soda is sodium hydrogen carbonate, washing soda is sodium carbonate, bleaching powder is calcium oxychloride and plaster of Paris is calcium sulphate hemihydrate.",
+    "Antacids such as milk of magnesia (magnesium hydroxide) are mild bases that neutralise excess acid in the stomach.",
+    "Rusting of iron needs both oxygen and water, and it can be prevented by painting, oiling or galvanisation, which is coating iron with zinc.",
+    "Brass is an alloy of copper and zinc, bronze is an alloy of copper and tin, and stainless steel is iron mixed with chromium and nickel.",
+    "Diamond and graphite are both forms (allotropes) of carbon, but diamond is very hard and does not conduct electricity, while graphite is soft and conducts electricity.",
+    "Temporary hardness of water is caused by bicarbonates of calcium and magnesium and can be removed by boiling, while permanent hardness is caused by their chlorides and sulphates.",
+    "LPG consists mainly of butane and propane, and a strong-smelling compound is added to it so that leaks can be detected, while CNG is mainly methane.",
+    "Noble gases such as helium, neon and argon are very unreactive because their outermost electron shells are full."
+   ]
+  },
+  {
+   "h": "Human Body, Nutrition and Deficiency Diseases",
+   "points": [
+    "Vitamins A, D, E and K are fat-soluble and can be stored in the body, while vitamin B complex and vitamin C are water-soluble.",
+    "Deficiency of vitamin A causes night blindness, vitamin B1 (thiamine) causes beriberi, and vitamin B3 (niacin) causes pellagra.",
+    "Deficiency of vitamin C causes scurvy with bleeding gums, deficiency of vitamin D causes rickets in children, and deficiency of vitamin K delays blood clotting.",
+    "Lack of iodine causes goitre, and lack of iron causes anaemia because the body cannot make enough haemoglobin.",
+    "Kwashiorkor is caused mainly by a lack of protein, while marasmus is caused by a lack of both protein and total energy in the diet.",
+    "Karl Landsteiner discovered the ABO blood groups, and a person with group O is called a universal donor while a person with group AB is called a universal recipient.",
+    "The liver is the largest gland in the human body, and the skin is the largest organ.",
+    "Insulin is a hormone made by the pancreas that lowers blood sugar, and its lack or poor action causes diabetes mellitus.",
+    "Mature red blood cells in humans have no nucleus and carry oxygen with the help of haemoglobin, while white blood cells fight infection and platelets help blood to clot."
+   ]
+  },
+  {
+   "h": "Communicable Diseases and Immunity",
+   "points": [
+    "Tuberculosis, cholera, typhoid, tetanus, diphtheria and leprosy are caused by bacteria, and tuberculosis is caused by Mycobacterium tuberculosis.",
+    "Polio, measles, chickenpox, rabies, hepatitis, dengue, AIDS and COVID-19 are caused by viruses.",
+    "Malaria is caused by the protozoan Plasmodium and is spread by the bite of the female Anopheles mosquito.",
+    "Dengue, chikungunya and Zika are spread by Aedes mosquitoes, while filariasis is spread by Culex mosquitoes.",
+    "Kala-azar (visceral leishmaniasis) is caused by the protozoan Leishmania and is spread by sand flies.",
+    "HIV causes AIDS by attacking helper T cells, which weakens the body's immune system.",
+    "Antibiotics act against bacteria but are not effective against viruses, and the first antibiotic, penicillin, was discovered by Alexander Fleming in 1928.",
+    "Edward Jenner developed the first vaccine, against smallpox, and the World Health Organization declared smallpox eradicated in 1980.",
+    "India was certified polio-free by the World Health Organization in 2014 as part of the South-East Asia Region.",
+    "Antimicrobial resistance happens when microbes stop responding to medicines, and it is made worse by the misuse and overuse of antibiotics."
+   ]
+  },
+  {
+   "h": "Biotechnology",
+   "points": [
+    "DNA is a double-helix molecule carrying genetic information, and its structure was described by James Watson and Francis Crick in 1953 using X-ray data that included the work of Rosalind Franklin.",
+    "DNA has four bases, adenine, thymine, guanine and cytosine, while RNA has uracil in place of thymine.",
+    "Restriction enzymes act as molecular scissors that cut DNA at specific sites, which makes recombinant DNA technology possible.",
+    "The polymerase chain reaction (PCR) makes millions of copies of a small piece of DNA and is widely used in disease testing and forensic work.",
+    "Bt cotton contains a gene from the soil bacterium Bacillus thuringiensis that produces a protein toxic to certain insect pests, especially the bollworm.",
+    "In India, the Genetic Engineering Appraisal Committee (GEAC) under the Ministry of Environment, Forest and Climate Change appraises genetically modified organisms for environmental release.",
+    "Golden rice is a genetically modified rice that produces beta-carotene, which the body converts into vitamin A.",
+    "Vaccines may use a weakened or killed microbe, a part of the microbe such as a protein, or genetic instructions such as messenger RNA (mRNA) to train the immune system.",
+    "CRISPR-Cas9 is a gene-editing tool that can cut DNA at a chosen location, and Emmanuelle Charpentier and Jennifer Doudna received the 2020 Nobel Prize in Chemistry for developing it.",
+    "Dolly the sheep, born in 1996, was the first mammal cloned from an adult cell, and DNA fingerprinting was developed by Alec Jeffreys."
+   ]
+  },
+  {
+   "h": "Space Technology and ISRO",
+   "points": [
+    "The Indian Space Research Organisation (ISRO) was set up in 1969 and is headquartered in Bengaluru, and Vikram Sarabhai is known as the father of the Indian space programme.",
+    "India's first satellite, Aryabhata, was launched in 1975 with the help of a Soviet rocket.",
+    "The Polar Satellite Launch Vehicle (PSLV) is mainly used to place satellites in low Earth orbit and sun-synchronous polar orbits, and it uses alternate solid and liquid stages.",
+    "The Geosynchronous Satellite Launch Vehicle (GSLV) uses a cryogenic upper stage that burns liquid hydrogen with liquid oxygen, which gives the extra power needed to reach geosynchronous transfer orbit.",
+    "LVM3 (earlier called GSLV Mk III) is ISRO's heaviest launch vehicle, and the Small Satellite Launch Vehicle (SSLV) is designed for launching small satellites quickly and cheaply.",
+    "A geostationary satellite orbits about 35,786 km above the equator and takes the same time as the Earth to complete one rotation, so it appears fixed over one spot.",
+    "A sun-synchronous orbit passes over any given place at the same local solar time, which makes it ideal for remote sensing and Earth observation satellites.",
+    "Satish Dhawan Space Centre at Sriharikota in Andhra Pradesh is India's main launch site, and the first rocket launch in India took place from Thumba near Thiruvananthapuram in 1963.",
+    "NavIC is India's own regional satellite navigation system, providing positioning services over India and the surrounding region.",
+    "Chandrayaan-3 made India the first country to soft-land a spacecraft near the Moon's south pole on 23 August 2023, which is now observed as National Space Day."
+   ]
+  },
+  {
+   "h": "Nuclear Technology",
+   "points": [
+    "Nuclear fission is the splitting of a heavy nucleus such as uranium-235 into smaller nuclei with the release of a large amount of energy, and it is the basis of nuclear power plants.",
+    "Nuclear fusion is the joining of light nuclei, such as isotopes of hydrogen, into a heavier nucleus, and it is the process that powers the Sun.",
+    "In a reactor, a moderator such as heavy water or graphite slows down neutrons, and control rods made of materials like cadmium or boron absorb extra neutrons to control the chain reaction.",
+    "Homi J. Bhabha planned India's three-stage nuclear power programme to make the best use of India's limited uranium and large thorium reserves.",
+    "The first stage uses pressurised heavy water reactors with natural uranium, the second stage uses fast breeder reactors with plutonium, and the third stage aims to use thorium.",
+    "The Atomic Energy Commission was set up in 1948, and the Bhabha Atomic Research Centre (BARC) is located at Trombay in Mumbai.",
+    "Tarapur in Maharashtra was the site of India's first nuclear power station.",
+    "India conducted nuclear tests at Pokhran in 1974 and again in 1998.",
+    "India has not signed the Nuclear Non-Proliferation Treaty (NPT), and its nuclear doctrine is based on credible minimum deterrence and no first use.",
+    "ITER is an international project in France to build an experimental fusion reactor, and India is one of its members."
+   ]
+  },
+  {
+   "h": "Defence Technology Concepts",
+   "points": [
+    "The Defence Research and Development Organisation (DRDO) was formed in 1958 and develops weapons and defence systems for the armed forces.",
+    "The Integrated Guided Missile Development Programme was started in 1983 under the leadership of Dr A.P.J. Abdul Kalam, producing missiles such as Prithvi, Agni, Akash, Trishul and Nag.",
+    "A ballistic missile is powered only in the initial phase and then follows a high, curved path, while a cruise missile flies within the atmosphere under power for most of its path, often at low altitude.",
+    "Supersonic speed is faster than the speed of sound (above Mach 1), and hypersonic speed is at least five times the speed of sound (Mach 5 and above).",
+    "BrahMos is a supersonic cruise missile developed jointly by India and Russia, and its name comes from the Brahmaputra and Moskva rivers.",
+    "The Agni series are surface-to-surface ballistic missiles, Akash is a surface-to-air missile, Nag is an anti-tank missile and Astra is an air-to-air missile.",
+    "A nuclear triad is the ability to deliver nuclear weapons from land, air and sea, and India's nuclear-powered submarine INS Arihant gives it the sea-based leg.",
+    "INS Vikrant is India's first indigenously built aircraft carrier, and Tejas is an indigenous light combat aircraft.",
+    "MIRV (Multiple Independently targetable Re-entry Vehicle) technology allows one missile to carry several warheads that can hit different targets.",
+    "Stealth technology reduces how easily an aircraft, ship or missile can be detected by radar, infrared and other sensors."
+   ]
+  },
+  {
+   "h": "IT and Emerging Technologies",
+   "points": [
+    "Artificial intelligence is the ability of machines to perform tasks that normally need human intelligence, such as understanding language, recognising images and making decisions.",
+    "Machine learning is a branch of AI in which computers learn patterns from data instead of being given fixed rules, and deep learning uses many-layered artificial neural networks.",
+    "Generative AI systems, such as large language models, create new text, images or other content based on patterns learned from very large amounts of data.",
+    "Blockchain is a distributed digital ledger shared across many computers, in which records are linked in blocks and are very hard to alter once added.",
+    "Cryptocurrencies run on blockchains, and smart contracts are programs on a blockchain that run automatically when set conditions are met.",
+    "5G is the fifth generation of mobile networks and offers much higher speeds, very low latency and the ability to connect a huge number of devices, and network slicing lets operators create separate virtual networks for different uses.",
+    "The Internet of Things (IoT) is a network of everyday devices, such as meters, sensors and appliances, that collect and share data over the internet.",
+    "Quantum computers use qubits, which can exist in a superposition of states and can be entangled, allowing some problems to be solved much faster than with ordinary computers.",
+    "Cloud computing provides computing resources over the internet, and its main service models are Infrastructure as a Service, Platform as a Service and Software as a Service.",
+    "The Information Technology Act, 2000 is India's main law on electronic transactions and cybercrime, and CERT-In is the national agency for responding to cyber security incidents."
+   ]
+  },
+  {
+   "h": "Intellectual Property Rights (IPR)",
+   "points": [
+    "Intellectual property rights are legal rights given to creators and inventors over their creations, such as inventions, brand names, artistic works and designs.",
+    "A patent gives an inventor exclusive rights over an invention for 20 years, and in India patents are governed by the Patents Act, 1970.",
+    "Section 3(d) of the Indian Patents Act prevents the patenting of new forms of known substances unless they show significantly better efficacy, which checks the practice of evergreening.",
+    "Compulsory licensing allows the government to permit someone other than the patent holder to produce a patented product, for example when it is not available at an affordable price.",
+    "A trademark protects a brand name, logo or symbol, and its registration in India is valid for 10 years and can be renewed again and again.",
+    "Copyright protects literary, artistic, musical and similar works, and in India it generally lasts for the lifetime of the author plus 60 years.",
+    "A Geographical Indication (GI) tag identifies a product as coming from a particular place with qualities linked to that place, and Darjeeling tea was the first product in India to get a GI tag.",
+    "GI tags in India are registered under the Geographical Indications of Goods (Registration and Protection) Act, 1999, and a registration is valid for 10 years and can be renewed.",
+    "The Protection of Plant Varieties and Farmers' Rights Act, 2001 protects new plant varieties while also protecting the rights of farmers to save and use seeds.",
+    "The World Intellectual Property Organization (WIPO) is headquartered in Geneva, and the WTO's TRIPS Agreement sets minimum standards of IPR protection for its members."
+   ]
+  }
+ ],
+ "quick_revision": [
+  "Rocket propulsion works on Newton's third law.",
+  "The sky is blue because air scatters blue light the most.",
+  "Optical fibres work on total internal reflection.",
+  "Myopia is corrected with a concave lens; hypermetropia with a convex lens.",
+  "Baking soda is sodium hydrogen carbonate; washing soda is sodium carbonate.",
+  "Galvanisation means coating iron with zinc.",
+  "Vitamin C deficiency causes scurvy; vitamin D deficiency causes rickets.",
+  "O is the universal donor blood group; AB is the universal recipient.",
+  "Malaria is caused by Plasmodium and spread by the female Anopheles mosquito.",
+  "Penicillin was discovered by Alexander Fleming in 1928.",
+  "WHO declared smallpox eradicated in 1980; India was certified polio-free in 2014.",
+  "Watson and Crick described the DNA double helix in 1953.",
+  "Bt cotton carries a gene from Bacillus thuringiensis.",
+  "CRISPR-Cas9 earned Charpentier and Doudna the 2020 Nobel Prize in Chemistry.",
+  "ISRO was set up in 1969; Aryabhata was launched in 1975.",
+  "The GSLV uses a cryogenic upper stage with liquid hydrogen and liquid oxygen.",
+  "A geostationary orbit is about 35,786 km above the equator.",
+  "India's three-stage nuclear programme ends with thorium-based reactors.",
+  "Hypersonic means Mach 5 or more.",
+  "A patent lasts 20 years; Darjeeling tea was India's first GI product."
+ ]
+}

@@ -1,0 +1,92 @@
+{
+ "state": "West Bengal",
+ "overview": [
+  "Recruitment in West Bengal is shared by several boards, each with a clear area. The Public Service Commission, West Bengal (WBPSC) runs the WBCS (Executive) exam for officer posts, and also the Clerkship exam, the Miscellaneous Services exam and many technical posts.",
+  "Police jobs go through the West Bengal Police Recruitment Board, formed in 2010, which recruits constables, lady constables and sub-inspectors for West Bengal Police and Kolkata Police. Teacher hiring is split: the West Bengal School Service Commission (WBSSC) selects teachers and non-teaching staff for government-aided secondary and higher secondary schools through the SLST, while the West Bengal Board of Primary Education handles primary teacher recruitment and the primary TET.",
+  "Health posts such as nurses and medical officers are filled by the West Bengal Health Recruitment Board. Language is a real factor: WBCS mains has a compulsory language paper (Bengali, Hindi, Urdu, Nepali or Santali), and many notices ask that the candidate can read, write and speak Bengali, or Nepali for hill areas of Darjeeling. Reservation is only for residents of West Bengal."
+ ],
+ "bodies": [
+  {
+   "name": "Public Service Commission, West Bengal",
+   "short": "WBPSC",
+   "site": "https://psc.wb.gov.in",
+   "recruits": "WBCS (Exe.), Clerkship, Miscellaneous Services and technical posts"
+  },
+  {
+   "name": "West Bengal Police Recruitment Board",
+   "short": "WBPRB",
+   "site": "https://prb.wb.gov.in",
+   "recruits": "Constables, lady constables, sub-inspectors for WB Police and Kolkata Police"
+  },
+  {
+   "name": "West Bengal School Service Commission",
+   "short": "WBSSC",
+   "site": "https://www.westbengalssc.com",
+   "recruits": "Assistant teachers (SLST) and non-teaching staff in aided secondary schools"
+  },
+  {
+   "name": "West Bengal Board of Primary Education",
+   "short": "WBBPE",
+   "site": "https://wbbpe.org",
+   "recruits": "Primary teacher recruitment and primary TET"
+  },
+  {
+   "name": "West Bengal Health Recruitment Board",
+   "short": "WBHRB",
+   "site": "https://www.wbhrb.in",
+   "recruits": "Medical officers, staff nurses and other health posts"
+  }
+ ],
+ "local_rules": [
+  "Many West Bengal notices require the ability to read, write and speak Bengali; for hill areas of Darjeeling district, Nepali is usually accepted instead.",
+  "WBCS mains has a compulsory language paper in Bengali, Hindi, Urdu, Nepali or Santali.",
+  "SC, ST and OBC reservation applies only to candidates whose caste is recognised in West Bengal and who hold a certificate from a West Bengal authority.",
+  "Police constable recruitment usually has a preliminary written test, physical measurement and efficiency tests, and a final written test, with separate notices for WB Police and Kolkata Police."
+ ],
+ "prep_tips": [
+  "Study the Bengal Renaissance and freedom movement: Raja Rammohan Roy, Ishwar Chandra Vidyasagar, the 1905 Partition of Bengal and Netaji Subhas Chandra Bose.",
+  "Learn West Bengal geography: the Hooghly and Teesta rivers, the Sundarbans delta, Darjeeling hills and the Farakka Barrage.",
+  "For WBCS, practise letter writing, precis and translation in your chosen language paper early.",
+  "Revise Rabindranath Tagore, Santiniketan (a UNESCO site), and state schemes like Kanyashree."
+ ],
+ "faq": [
+  [
+   "Who recruits school teachers in West Bengal?",
+   "Secondary and higher secondary teachers in aided schools come through WBSSC, while primary teachers come through the West Bengal Board of Primary Education."
+  ],
+  [
+   "Is Bengali compulsory for West Bengal government jobs?",
+   "For many posts the notice asks for Bengali knowledge, but Nepali is usually accepted for the Darjeeling hill areas. WBCS lets you choose among five languages for the language paper."
+  ],
+  [
+   "Does WBPRB recruit for Kolkata Police too?",
+   "Yes, WBPRB issues separate notices for Kolkata Police constables and sub-inspectors as well as for West Bengal Police."
+  ]
+ ],
+ "verified_sites": [
+  {
+   "url": "https://psc.wb.gov.in",
+   "http_status": 0,
+   "note": "blocked for datacenter IPs (connection reset); official domain confirmed via web search"
+  },
+  {
+   "url": "https://prb.wb.gov.in",
+   "http_status": 0,
+   "note": "blocked for datacenter IPs (connection reset); official domain confirmed via web search"
+  },
+  {
+   "url": "https://www.westbengalssc.com",
+   "http_status": 200
+  },
+  {
+   "url": "https://wbbpe.org",
+   "http_status": 403,
+   "note": "site responds but blocks automated requests"
+  },
+  {
+   "url": "https://www.wbhrb.in",
+   "http_status": 0,
+   "note": "proxy could not connect (502); domain not independently confirmed by search"
+  }
+ ]
+}

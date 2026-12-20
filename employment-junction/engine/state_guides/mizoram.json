@@ -1,0 +1,92 @@
+{
+ "state": "Mizoram",
+ "overview": [
+  "The Mizoram Public Service Commission (MPSC) in Aizawl recruits for the Mizoram Civil Service and other Group A and Group B posts, and it also handles a large share of Group C posts such as LDC, UDC, assistants and peons. Applications are filed through the commission's online portal, mpsconline.mizoram.gov.in.",
+  "Mizoram Police recruits constables and other ranks, including for the Mizoram Armed Police battalions. The Gauhati High Court's Aizawl Bench handles court staff, and NHM Mizoram hires contract health workers. District administrations and some departments also advertise short-term or contract posts.",
+  "The most distinctive rule is the Mizo language test. Most MPSC notices require candidates to qualify in a Mizo language proficiency test unless they studied Mizo up to Class X or higher, so Mizo literacy is practically essential for a state government job. The commission has also been the subject of reform discussions after student protests, so procedures can change. Candidates should read each new advertisement fully rather than relying on what earlier notices said."
+ ],
+ "bodies": [
+  {
+   "name": "Mizoram Public Service Commission",
+   "short": "MPSC",
+   "site": "https://mpsc.mizoram.gov.in",
+   "recruits": "Mizoram Civil Service, Group A/B posts and many Group C posts (LDC, UDC, assistants)"
+  },
+  {
+   "name": "MPSC Online Application Portal",
+   "short": "MPSC Online",
+   "site": "https://mpsconline.mizoram.gov.in",
+   "recruits": "Online applications for MPSC advertisements"
+  },
+  {
+   "name": "Mizoram Police",
+   "short": "Mizoram Police",
+   "site": "https://police.mizoram.gov.in",
+   "recruits": "Constables, ASI/SI and Mizoram Armed Police posts"
+  },
+  {
+   "name": "Gauhati High Court, Aizawl Bench",
+   "short": "GHC Aizawl",
+   "site": "https://ghcazlbench.nic.in",
+   "recruits": "Court staff and Mizoram Judicial Service matters"
+  },
+  {
+   "name": "National Health Mission, Mizoram",
+   "short": "NHM Mizoram",
+   "site": "https://nhm.mizoram.gov.in",
+   "recruits": "Contract health staff"
+  }
+ ],
+ "local_rules": [
+  "Most MPSC posts require qualifying in a Mizo Language Proficiency Test; candidates who studied Mizo at Class X or above (or took Mizo as a modern Indian language) are usually exempt.",
+  "Scheduled Tribe reservation follows Mizoram's state rules; an ST certificate issued in Mizoram is needed to claim it.",
+  "Applications for MPSC posts are filed online at mpsconline.mizoram.gov.in.",
+  "Mizoram follows the Inner Line Permit system, so non-residents travelling for an exam or interview need an ILP."
+ ],
+ "prep_tips": [
+  "Learn Mizo well enough to pass the language test: reading, writing and basic grammar in the Mizo script (Roman-based).",
+  "Study Mizoram GK: the Mizo National Front movement, the 1986 Mizo Peace Accord, statehood in 1987, and the Chakma, Lai and Mara autonomous district councils.",
+  "Cover culture and geography: Chapchar Kut, Mim Kut and Pawl Kut festivals, Cheraw (bamboo dance), the Tlawng and Tuirial rivers, Phawngpui peak and Dampa tiger reserve.",
+  "MPSC Group C exams usually include general English, general knowledge and an arithmetic/aptitude paper, so practise all three."
+ ],
+ "faq": [
+  [
+   "Do I need to know Mizo for a Mizoram government job?",
+   "Usually yes. Most MPSC posts require you to clear a Mizo language proficiency test, unless you studied Mizo at Class X level or higher, in which case you are exempt."
+  ],
+  [
+   "Where do I apply for MPSC Mizoram posts?",
+   "On the commission's online portal mpsconline.mizoram.gov.in. Notices are also posted on the commission's main website."
+  ],
+  [
+   "Does MPSC Mizoram recruit clerks too?",
+   "Yes. Besides gazetted officers, the commission runs combined exams for LDC, UDC, assistants and other Group C posts across departments."
+  ]
+ ],
+ "verified_sites": [
+  {
+   "url": "https://mpsc.mizoram.gov.in",
+   "http_status": 403,
+   "note": "HTTP 403 (site responds but blocks bots); confirmed via search"
+  },
+  {
+   "url": "https://mpsconline.mizoram.gov.in",
+   "http_status": 200
+  },
+  {
+   "url": "https://police.mizoram.gov.in",
+   "http_status": 403,
+   "note": "HTTP 403 (site responds but blocks bots)"
+  },
+  {
+   "url": "https://ghcazlbench.nic.in",
+   "http_status": null,
+   "note": "curl reset; domain hosts the bench's own PDFs (seen in search)"
+  },
+  {
+   "url": "https://nhm.mizoram.gov.in",
+   "http_status": 403,
+   "note": "HTTP 403 (site responds but blocks bots)"
+  }
+ ]
+}

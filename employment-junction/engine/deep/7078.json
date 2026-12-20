@@ -1,0 +1,64 @@
+{
+ "id": 7078,
+ "source_url": "http://sihfwrajasthan.com/ME_NPM_2026-27/DETAILED_ADVT_ME_NPM_2026-27.pdf",
+ "org_full": "State Institute of Health and Family Welfare (SIHFW), Jaipur",
+ "org_about": "The State Institute of Health and Family Welfare (SIHFW), Jaipur conducts this selection for the Medical and Health Department, Government of Rajasthan. Its office is near Doordarshan Kendra, Jhalana Institutional Area, Jaipur - 302004.",
+ "state": "Rajasthan",
+ "posting_area": null,
+ "advt_no": "F-100(33)/SIHFW/Recruit-NHM/ME & NPM/2026-27/6296",
+ "advt_date": "2026-12-09",
+ "posts_total": 252,
+ "post_breakdown": [{"post": "Midwifery Educator (ME)", "count": 12}, {"post": "Nurse Practitioner Midwifery (NPM)", "count": 240}],
+ "category_breakdown": null,
+ "pay": {"text": null, "level": null, "basic_min": null, "basic_max": null, "scale_type": "other"},
+ "age": {"cutoff_date": "2026-12-31", "min": null, "max": [{"category": "All", "max": 45}], "notes": "Maximum age 45 years as on the last date of application, 31.12.2026. No relaxation clause stated."},
+ "domicile_rule": "Open only to regular government servants currently working under the Medical and Health Department, Government of Rajasthan.",
+ "education": "ME (essential): M.Sc. (minimum 2 years' experience) or B.Sc. Nursing (minimum 3 years' experience) in maternal care, with hands-on experience of conducting deliveries and willingness to continue clinical practice. ME (desirable): M.Sc. Nursing in OBG/paediatrics/community health with 2 years' recent clinical maternity experience; B.Sc. Nursing with Nurse Practitioner in Midwifery and 2 years' recent clinical experience; OBG teaching experience preferred; research experience an advantage. NPM: GNM / B.Sc. Nursing with minimum 2 years' recent clinical experience in maternal care. All: valid RNC registration up to last date; basic computer (MS Word, PPT, Excel) and internet knowledge.",
+ "physical_standards": null,
+ "selection_stages": [
+  {"stage": "Written examination", "details": "40% weightage for both ME and NPM"},
+  {"stage": "OSCE", "details": "ME 20%; NPM 40%"},
+  {"stage": "Interview", "details": "ME 40%; NPM 20%"}
+ ],
+ "exam_pattern": [],
+ "exam_duration": null,
+ "negative_marking": null,
+ "qualifying_marks": null,
+ "fee": [{"category": "All applicants, per post", "amount": "Rs.1500 (non-refundable) by Demand Draft in favour of \"STATE INSTITUTE OF HEALTH AND FAMILY WELFARE\" payable at Jaipur"}],
+ "key_dates": [
+  {"event": "Detailed advertisement date", "date": "2026-12-09"},
+  {"event": "Form available for download (as printed in notice)", "date": "2026-12-31"},
+  {"event": "Last date to send application (by 5:00 PM)", "date": "2026-12-31"},
+  {"event": "Written exam / OSCE / interview", "date": "not stated"}
+ ],
+ "documents": [
+  "Demand Draft of Rs.1500 in favour of STATE INSTITUTE OF HEALTH AND FAMILY WELFARE payable at Jaipur",
+  "Application form with current passport size photograph",
+  "Updated CV",
+  "Personal statement in 1000 words",
+  "Photocopy of 10th certificate",
+  "Self-attested GNM marksheets and diploma",
+  "Self-attested B.Sc./M.Sc. Nursing marksheets and degree",
+  "Self-attested valid Rajasthan Nursing Council registration and renewal receipt",
+  "Clinical/teaching maternity experience certificate in prescribed format endorsed by CMHO/PMO/Principal Nursing College/Govt. Medical College or competent authority (area ANC/PNC/LR/MOT clearly stated)",
+  "Self-attested employee ID card / Aadhaar / valid government ID"
+ ],
+ "photo_signature": "Current passport size photograph on the application form",
+ "gotchas": [
+  "Only regular government employees of the Rajasthan Medical and Health Department can apply.",
+  "Separate application form and separate Rs.1500 DD needed for ME and NPM if applying for both.",
+  "Application only by Speed Post/Registered Post to Director, SIHFW, Jaipur-302004; courier or by-hand not accepted, late receipt not considered.",
+  "DD must be exactly in the name \"STATE INSTITUTE OF HEALTH AND FAMILY WELFARE\"; write DD number on the form and name, father's name, mobile and post on the back of the DD.",
+  "RNC registration must be valid on the last date; if expired, apply for renewal first and attach the receipt, else the form is rejected.",
+  "A 1000-word personal statement with CV is mandatory; form to be filled in CAPITAL letters; no TA/DA and candidates must arrange 2-3 days' stay themselves."
+ ],
+ "page_errors": [],
+ "evidence": [
+  {"fact": "Advt no. and date 9/12/26; 12 ME + 240 NPM; only in-service govt servants", "where": "notice page 1"},
+  {"fact": "Qualifications, age 45 on 31.12.2026, selection weightages", "where": "notice page 1"},
+  {"fact": "Last date 31.12.2026 5 PM, address, fee Rs.1500 DD, RNC rule, 1000-word statement", "where": "notice page 2"},
+  {"fact": "Computer knowledge, separate forms, capital letters, no TA/DA, DD format", "where": "notice page 3"},
+  {"fact": "Document checklist", "where": "notice page 4"}
+ ],
+ "not_found": ["pay/stipend", "category-wise breakdown", "training duration/location", "exam dates", "age relaxation"]
+}

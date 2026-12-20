@@ -1,0 +1,173 @@
+{
+ "id": "environment-ecology",
+ "order": 70,
+ "title": "Environment & Ecology Notes for UPSC",
+ "intro": "Environment and ecology regularly supply a large share of questions in Prelims GS Paper 1 and form part of Mains GS Paper 3 under conservation, pollution and disaster management. These notes cover the basic ecological concepts, biodiversity, protected areas, Indian environmental laws and the major international conventions. Counts such as the number of Ramsar sites, tiger reserves or biosphere reserves change often, so learn the concepts here and check the latest figures from the Ministry of Environment, Forest and Climate Change before the exam.",
+ "sections": [
+  {
+   "h": "Ecosystem: Structure and Functions",
+   "points": [
+    "An ecosystem is a functional unit of nature in which living organisms interact with each other and with their physical environment, and the term was coined by A.G. Tansley in 1935.",
+    "The biotic components of an ecosystem are producers, consumers and decomposers, while the abiotic components include sunlight, water, air, soil, temperature and minerals.",
+    "Producers, mainly green plants and algae, make food by photosynthesis, while decomposers such as bacteria and fungi break down dead matter and return nutrients to the soil.",
+    "Energy flows through an ecosystem in one direction, from the Sun to producers and then to consumers, and it cannot be recycled.",
+    "According to the ten percent law given by Lindeman, only about 10 percent of the energy at one trophic level passes on to the next level.",
+    "Gross primary productivity is the total rate of photosynthesis, and net primary productivity is what remains after the plants use some of it for respiration.",
+    "An ecotone is a transition zone between two ecosystems, such as the area between a forest and a grassland, and it often has more species than either side, which is called the edge effect.",
+    "Ecological succession is the gradual change in the species of an area over time, starting with pioneer species and ending in a stable climax community.",
+    "Primary succession begins on bare areas where no soil exists, such as cooled lava, while secondary succession begins where a community was destroyed but soil remains, such as an abandoned farm."
+   ]
+  },
+  {
+   "h": "Food Chains, Food Webs and Ecological Pyramids",
+   "points": [
+    "A food chain is a sequence of organisms in which each one eats the one before it, such as grass, deer and tiger.",
+    "The grazing food chain starts with living green plants, while the detritus food chain starts with dead organic matter.",
+    "A food web is a network of many interconnected food chains, and it makes an ecosystem more stable than a single food chain would.",
+    "Each step in a food chain is a trophic level: producers form the first level, herbivores the second and carnivores the higher levels.",
+    "The pyramid of energy is always upright because energy decreases at every higher trophic level.",
+    "The pyramid of numbers can be inverted, as in a tree ecosystem where one large tree supports many insects.",
+    "The pyramid of biomass is usually upright on land but can be inverted in the sea, where a small mass of fast-growing phytoplankton supports a larger mass of consumers.",
+    "Biomagnification is the increase in the concentration of a non-degradable toxic substance, such as DDT or mercury, at each higher trophic level.",
+    "Bioaccumulation is the build-up of a toxic substance inside a single organism over time because it is absorbed faster than it is removed."
+   ]
+  },
+  {
+   "h": "Biogeochemical Cycles",
+   "points": [
+    "Biogeochemical cycles move nutrients between living organisms and the non-living environment, and they are either gaseous (such as carbon and nitrogen) or sedimentary (such as phosphorus and sulphur).",
+    "In the carbon cycle, plants take in carbon dioxide during photosynthesis, and it is returned to the air by respiration, decomposition and the burning of fossil fuels.",
+    "Oceans and forests are major carbon sinks because they absorb and store large amounts of carbon dioxide.",
+    "Nitrogen makes up most of the atmosphere, but plants cannot use it directly, so it must first be fixed into compounds such as ammonia or nitrates.",
+    "Biological nitrogen fixation is done by bacteria such as Rhizobium in the root nodules of leguminous plants and by cyanobacteria, while lightning also fixes some nitrogen.",
+    "In nitrification, Nitrosomonas bacteria convert ammonia into nitrites and Nitrobacter bacteria convert nitrites into nitrates.",
+    "Denitrifying bacteria such as Pseudomonas convert nitrates back into nitrogen gas, which returns to the atmosphere.",
+    "The phosphorus cycle has no significant gaseous phase, and phosphorus mainly moves from rocks to soil, water and living things.",
+    "Eutrophication is the excess enrichment of water bodies with nutrients such as nitrates and phosphates, which causes algal blooms, reduces dissolved oxygen and kills fish."
+   ]
+  },
+  {
+   "h": "Biodiversity and Hotspots",
+   "points": [
+    "Biodiversity exists at three levels: genetic diversity within a species, species diversity in an area and ecosystem diversity across a region.",
+    "Alpha diversity is the diversity within one community, beta diversity is the change in species between communities, and gamma diversity is the total diversity of a large region.",
+    "India is one of the megadiverse countries of the world, holding a large share of the world's recorded species on a small share of its land area.",
+    "The concept of biodiversity hotspots was given by Norman Myers in 1988.",
+    "To be a hotspot, a region must have at least 1,500 species of endemic vascular plants and must have lost at least 70 percent of its original natural habitat.",
+    "India has parts of four global hotspots: the Himalaya, Indo-Burma, the Western Ghats and Sri Lanka, and Sundaland (which includes the Nicobar Islands); the total number of hotspots worldwide may be revised, so check the latest count.",
+    "A keystone species has a much larger effect on its ecosystem than its numbers suggest, a flagship species is a popular animal used to attract support for conservation, and an endemic species is found only in one area.",
+    "The main threats to biodiversity are habitat loss, invasive species, pollution, over-exploitation and climate change.",
+    "In-situ conservation protects species in their natural habitat, such as national parks and sanctuaries, while ex-situ conservation protects them outside, such as zoos, botanical gardens and seed banks."
+   ]
+  },
+  {
+   "h": "IUCN Red List and Species Conservation Projects",
+   "points": [
+    "The International Union for Conservation of Nature (IUCN) was founded in 1948 and is headquartered in Gland, Switzerland.",
+    "The IUCN Red List assesses the extinction risk of species and is the most widely used global list of threatened species.",
+    "The Red List categories are Extinct, Extinct in the Wild, Critically Endangered, Endangered, Vulnerable, Near Threatened, Least Concern, Data Deficient and Not Evaluated.",
+    "Only the three categories Critically Endangered, Endangered and Vulnerable are together called threatened species.",
+    "The Great Indian Bustard and the gharial are examples of Indian species listed as Critically Endangered.",
+    "Project Tiger was launched in India in 1973 to protect the tiger and its habitat, and the National Tiger Conservation Authority was later made a statutory body through a 2006 amendment to the Wildlife Protection Act.",
+    "Project Elephant was launched in 1992 to protect elephants, their habitats and migration corridors.",
+    "A species' Red List status can change after reassessment, so always check the current category of any species in the news."
+   ]
+  },
+  {
+   "h": "Protected Areas",
+   "points": [
+    "National parks and wildlife sanctuaries are declared under the Wildlife (Protection) Act, 1972, and both are forms of in-situ conservation.",
+    "A national park has a higher level of protection, and activities such as grazing and private rights over land are generally not allowed inside it.",
+    "A wildlife sanctuary has somewhat less strict protection, and some activities, such as regulated grazing or collection of minor forest produce, may be permitted.",
+    "Conservation reserves and community reserves were added as new categories of protected areas by an amendment to the Wildlife Protection Act in 2002.",
+    "Biosphere reserves are based on UNESCO's Man and the Biosphere (MAB) Programme started in 1971, and they aim to combine conservation with sustainable use by local people.",
+    "A biosphere reserve has three zones: a strictly protected core zone, a surrounding buffer zone with limited activities and an outer transition zone where people live and work.",
+    "The Nilgiri Biosphere Reserve, set up in 1986, was the first biosphere reserve of India.",
+    "India's first national park was set up in 1936 as Hailey National Park, which is now known as Jim Corbett National Park in Uttarakhand.",
+    "Gir in Gujarat is the only natural home of the Asiatic lion, and Kaziranga in Assam is famous for the one-horned rhinoceros.",
+    "Eco-sensitive zones are notified around protected areas under the Environment (Protection) Act, 1986 to act as shock absorbers against harmful activities nearby."
+   ]
+  },
+  {
+   "h": "Environmental Laws of India",
+   "points": [
+    "The 42nd Amendment of 1976 added Article 48A, which directs the State to protect the environment, and Article 51A(g), which makes protecting the environment a fundamental duty of citizens.",
+    "The Supreme Court has interpreted the right to life under Article 21 to include the right to a clean and healthy environment.",
+    "The Wildlife (Protection) Act, 1972 protects wild animals, birds and plants through schedules, and the 2022 amendment reduced the number of schedules from six to four.",
+    "The Water (Prevention and Control of Pollution) Act, 1974 was the first major pollution law in India, and the Central and State Pollution Control Boards were set up under it.",
+    "The Air (Prevention and Control of Pollution) Act, 1981 gave the Pollution Control Boards powers to control air pollution as well.",
+    "The Forest (Conservation) Act, 1980 requires prior approval of the Central Government before forest land can be used for non-forest purposes, and a 2023 amendment renamed it the Van (Sanrakshan Evam Samvardhan) Adhiniyam.",
+    "The Environment (Protection) Act, 1986 is an umbrella law passed after the Bhopal gas tragedy of 1984, and it gives the Central Government wide powers to protect the environment.",
+    "Environmental Impact Assessment (EIA) notifications are issued under the Environment (Protection) Act and require certain projects to get environmental clearance.",
+    "The Biological Diversity Act, 2002 was passed to implement the Convention on Biological Diversity and set up a three-tier structure: the National Biodiversity Authority in Chennai, State Biodiversity Boards and local Biodiversity Management Committees.",
+    "The National Green Tribunal was set up under the National Green Tribunal Act, 2010 for quick disposal of environmental cases."
+   ]
+  },
+  {
+   "h": "International Environmental Conventions",
+   "points": [
+    "The Ramsar Convention on wetlands was signed in 1971 at Ramsar in Iran, and Chilika Lake and Keoladeo National Park were India's first Ramsar sites, designated in 1981.",
+    "The Montreux Record is a list of Ramsar sites where the ecological character has changed or is likely to change because of human activity.",
+    "CITES (Convention on International Trade in Endangered Species of Wild Fauna and Flora) was signed in 1973 in Washington, D.C. and controls trade in wildlife through Appendices I, II and III.",
+    "The Convention on Biological Diversity (CBD) was opened for signature at the Rio Earth Summit in 1992, and its Cartagena Protocol deals with biosafety of living modified organisms while its Nagoya Protocol deals with access and benefit sharing.",
+    "The United Nations Framework Convention on Climate Change (UNFCCC) was also adopted in 1992, and its parties meet every year at the Conference of the Parties (COP).",
+    "The Kyoto Protocol was adopted in 1997 and came into force in 2005, setting binding emission reduction targets only for developed (Annex I) countries.",
+    "The Paris Agreement, adopted at COP21 in 2015, aims to keep global warming well below 2 degrees Celsius above pre-industrial levels and to pursue efforts to limit it to 1.5 degrees Celsius.",
+    "Under the Paris Agreement, each country sets its own climate targets called Nationally Determined Contributions (NDCs) and updates them every five years.",
+    "The Montreal Protocol of 1987, under the Vienna Convention of 1985, phases out ozone-depleting substances such as CFCs, and its Kigali Amendment of 2016 phases down HFCs, which are powerful greenhouse gases.",
+    "The Stockholm Conference of 1972 led to the creation of the United Nations Environment Programme (UNEP), headquartered in Nairobi, and 5 June is observed as World Environment Day."
+   ]
+  },
+  {
+   "h": "Climate Change Basics",
+   "points": [
+    "The greenhouse effect is a natural process in which certain gases trap heat in the atmosphere, and without it the Earth would be too cold for most life.",
+    "The main greenhouse gases are water vapour, carbon dioxide, methane, nitrous oxide, ozone and fluorinated gases such as HFCs.",
+    "Methane traps much more heat per molecule than carbon dioxide, so it has a higher global warming potential, although it stays in the atmosphere for a shorter time.",
+    "Global warming is the rise in the Earth's average surface temperature caused mainly by the increase in greenhouse gases from burning fossil fuels and cutting forests.",
+    "The Intergovernmental Panel on Climate Change (IPCC) was set up in 1988 by the World Meteorological Organization and UNEP to assess the science of climate change.",
+    "Effects of climate change include rising sea levels, melting glaciers, coral bleaching, ocean acidification and more frequent extreme weather events.",
+    "Mitigation means reducing greenhouse gas emissions or increasing carbon sinks, while adaptation means adjusting to the effects of climate change that cannot be avoided.",
+    "India released its National Action Plan on Climate Change (NAPCC) in 2008 with eight national missions, including missions on solar energy and energy efficiency.",
+    "At COP26 in Glasgow in 2021, India announced its target of reaching net-zero emissions by 2070."
+   ]
+  },
+  {
+   "h": "Pollution Types and Effects",
+   "points": [
+    "Major air pollutants include particulate matter (PM10 and PM2.5), sulphur dioxide, nitrogen oxides, carbon monoxide and ground-level ozone.",
+    "Acid rain forms when sulphur dioxide and nitrogen oxides react with water vapour in the air to form acids, and it damages buildings, forests and lakes.",
+    "Classical smog, seen in London, is caused by smoke and sulphur dioxide in cool damp weather, while photochemical smog, seen in Los Angeles, forms when sunlight acts on nitrogen oxides and hydrocarbons.",
+    "Biochemical Oxygen Demand (BOD) is the amount of oxygen microorganisms need to break down organic matter in water, so a high BOD shows heavy organic pollution.",
+    "Minamata disease is caused by mercury poisoning, and itai-itai disease is caused by cadmium poisoning.",
+    "Excess fluoride in drinking water causes fluorosis, excess nitrate can cause blue baby syndrome in infants, and arsenic in groundwater is a serious problem in parts of the Ganga–Brahmaputra delta.",
+    "Noise is measured in decibels, and long exposure to high noise levels can cause hearing loss, stress and sleep problems.",
+    "Plastic pollution is a major problem because most plastics do not biodegrade and break into tiny pieces called microplastics that enter food chains.",
+    "E-waste from discarded electronic devices contains toxic metals such as lead, mercury and cadmium and must be handled through safe recycling.",
+    "The Bhopal gas tragedy of December 1984 was caused by the leak of methyl isocyanate gas from a pesticide plant."
+   ]
+  }
+ ],
+ "quick_revision": [
+  "The term ecosystem was coined by A.G. Tansley in 1935.",
+  "Energy flow in an ecosystem is unidirectional; nutrients are recycled.",
+  "Lindeman's ten percent law governs energy transfer between trophic levels.",
+  "The pyramid of energy is always upright.",
+  "DDT and mercury show biomagnification.",
+  "Rhizobium fixes nitrogen in legume root nodules.",
+  "The phosphorus cycle has no significant gaseous phase.",
+  "Hotspot concept: Norman Myers, 1988; criteria: 1,500 endemic plants and 70 percent habitat loss.",
+  "India has parts of four global biodiversity hotspots.",
+  "IUCN: founded 1948, headquarters Gland, Switzerland.",
+  "Threatened = Critically Endangered + Endangered + Vulnerable.",
+  "Project Tiger began in 1973; Project Elephant in 1992.",
+  "Nilgiri was India's first biosphere reserve (1986).",
+  "Jim Corbett (formerly Hailey) became India's first national park in 1936.",
+  "Environment (Protection) Act, 1986 followed the Bhopal gas tragedy.",
+  "National Biodiversity Authority is in Chennai.",
+  "Ramsar Convention: 1971, Iran; India's first sites: Chilika and Keoladeo.",
+  "Kyoto Protocol: adopted 1997, in force 2005.",
+  "Paris Agreement: COP21, 2015; well below 2°C, aiming for 1.5°C.",
+  "Kigali Amendment (2016) to the Montreal Protocol phases down HFCs."
+ ]
+}

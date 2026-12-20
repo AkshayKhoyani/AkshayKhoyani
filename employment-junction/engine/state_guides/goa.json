@@ -1,0 +1,89 @@
+{
+ "state": "Goa",
+ "overview": [
+  "Goa is a small state with a simple recruitment structure. The Goa Public Service Commission (GPSC), set up in 1988, recruits for Group A and Group B gazetted posts such as officers, lecturers, medical officers and engineers. Most selections are by interview or recruitment exam, depending on the post.",
+  "For Group C posts, Goa now uses the Goa Staff Selection Commission (GSSC), created under a 2019 state Act. Before GSSC, each department ran its own hiring; today GSSC conducts common computer-based exams for clerks, multi-tasking staff and similar posts across departments. Goa Police issues its own notices for constables and sub-inspectors, and Goa University and other state institutions hire staff for themselves.",
+  "Two local conditions are well known in Goa. Most recruitment rules make knowledge of Konkani essential and Marathi desirable. And most notices ask for a residence certificate showing that the candidate has lived in Goa for at least 15 years, which effectively limits jobs to long-term residents."
+ ],
+ "bodies": [
+  {
+   "name": "Goa Public Service Commission",
+   "short": "GPSC",
+   "site": "https://gpsc.goa.gov.in",
+   "recruits": "Group A and B gazetted posts: officers, lecturers, medical officers, engineers"
+  },
+  {
+   "name": "Goa Staff Selection Commission",
+   "short": "GSSC",
+   "site": "https://gssc.goa.gov.in",
+   "recruits": "Group C posts across government departments through common exams"
+  },
+  {
+   "name": "Goa Police",
+   "short": "Goa Police",
+   "site": "https://citizen.goapolice.gov.in",
+   "recruits": "Police constables, sub-inspectors and other police posts"
+  },
+  {
+   "name": "Goa University",
+   "short": "GU",
+   "site": "https://www.unigoa.ac.in",
+   "recruits": "Teaching and non-teaching university posts"
+  },
+  {
+   "name": "Government of Goa portal",
+   "short": "goa.gov.in",
+   "site": "https://www.goa.gov.in",
+   "recruits": "Department-level notices and recruitment rules"
+  }
+ ],
+ "local_rules": [
+  "Recruitment rules for most posts list knowledge of Konkani as essential and Marathi as desirable.",
+  "Most notices ask for a residence certificate showing at least 15 years of residence in Goa.",
+  "Group C posts are now filled through GSSC instead of separate department-level recruitment.",
+  "State reservation (SC, ST, OBC) needs certificates issued by Goa authorities."
+ ],
+ "prep_tips": [
+  "Study Portuguese rule from 1510 and Goa's liberation on 19 December 1961 through Operation Vijay.",
+  "Know the 1967 Opinion Poll, Goa's statehood on 30 May 1987, and Konkani's inclusion in the Eighth Schedule in 1992.",
+  "Learn Goa geography: the Mandovi and Zuari rivers, the talukas, the Western Ghats sanctuaries and the mining belt.",
+  "Practise basic Konkani; it is often tested or checked at the interview stage."
+ ],
+ "faq": [
+  [
+   "Can someone from outside Goa apply for Goa government jobs?",
+   "Most notices ask for a 15-year residence certificate in Goa, so people who moved recently usually do not qualify."
+  ],
+  [
+   "What does GSSC do?",
+   "The Goa Staff Selection Commission conducts common exams to fill Group C posts across Goa government departments."
+  ],
+  [
+   "Is Konkani compulsory?",
+   "For most posts the rules list Konkani as essential and Marathi as desirable. Always check the exact wording in the notice."
+  ]
+ ],
+ "verified_sites": [
+  {
+   "url": "https://gpsc.goa.gov.in",
+   "http_status": 403,
+   "note": "site responds but blocks automated requests; domain confirmed via web search"
+  },
+  {
+   "url": "https://gssc.goa.gov.in",
+   "http_status": 200
+  },
+  {
+   "url": "https://citizen.goapolice.gov.in",
+   "http_status": 200
+  },
+  {
+   "url": "https://www.unigoa.ac.in",
+   "http_status": 200
+  },
+  {
+   "url": "https://www.goa.gov.in",
+   "http_status": 200
+  }
+ ]
+}
