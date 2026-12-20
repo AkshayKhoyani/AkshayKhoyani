@@ -48,7 +48,10 @@ Then install the uploader's packages:
 pip install -q -r autopost/requirements.txt
 ```
 
-**Credentials** are network secrets on the environment `AkshayKhoyani-autopost`. Code sends the placeholder `dummy` / `proxy-injected`, and the proxy swaps in the real key.
+**Credentials.** Since 2026-12-20, credentials are environment variables on `AkshayKhoyani-autopost`:
+`YOUTUBE_CLIENT_ID`, `YOUTUBE_CLIENT_SECRET`, `YOUTUBE_REFRESH_TOKEN`, `FB_PAGE_TOKEN`, `FB_PAGE_ID`, `IG_USER_ID`, `ELEVENLABS_API_KEY`.
+The user adds them via `SETUP_CHROME_PROMPT.md`. If they are set, run commands as-is, without the `proxy-injected` placeholders.
+Older note: the proxy network secret on `graph.facebook.com` still exists, but `rupload.facebook.com` needs the real token as `OAuth <token>`, which only the environment variable gives.
 
 | Host | Secret | Status (2026-12-19) |
 |---|---|---|

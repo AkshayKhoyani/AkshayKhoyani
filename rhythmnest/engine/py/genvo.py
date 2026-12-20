@@ -10,7 +10,7 @@ for k in (sys.argv[1:] or list(d)):
         "voice_settings": {"stability": v.get("stability", .4), "similarity_boost": v.get("similarity", .8),
                            "style": v.get("style", .35), "use_speaker_boost": True}}).encode()
     req = urllib.request.Request(f"https://api.elevenlabs.io/v1/text-to-speech/{VID}/with-timestamps?output_format=mp3_44100_128",
-        data=body, headers={"xi-api-key": "dummy", "Content-Type": "application/json"})
+        data=body, headers={"xi-api-key": os.environ.get("ELEVENLABS_API_KEY", "dummy"), "Content-Type": "application/json"})
     try: r = json.load(urllib.request.urlopen(req, timeout=300))
     except urllib.error.HTTPError as e: print(k, "ERR", e.read().decode()[:300]); continue
     open(f"vo/{k}.mp3", "wb").write(base64.b64decode(r["audio_base64"]))
