@@ -16,6 +16,7 @@ from urllib.parse import quote
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 import wp  # noqa: E402
+from ejmode import apply_label  # noqa: E402
 
 API = "https://employmentjunction.in/wp-json/wp/v2"
 ARGS = sys.argv
@@ -97,7 +98,7 @@ def summary_card(p, rows):
     wa = "https://wa.me/?text=" + quote(f"{title}\n👉 {p['link']}")
     btns = ""
     if m.get("ej_apply_url"):
-        btns += f'<a class="ejp-btn ap" href="{html.escape(m["ej_apply_url"])}" target="_blank" rel="noopener nofollow">📝 Apply Online</a>'
+        btns += f'<a class="ejp-btn ap" href="{html.escape(m["ej_apply_url"])}" target="_blank" rel="noopener nofollow">{apply_label(p)}</a>'
     if m.get("ej_notification_url") and m.get("ej_notification_url") != m.get("ej_apply_url"):
         btns += f'<a class="ejp-btn nt" href="{html.escape(m["ej_notification_url"])}" target="_blank" rel="noopener nofollow">📄 Notification</a>'
     btns += f'<a class="ejp-btn wa" href="{wa}" target="_blank" rel="noopener">💬 WhatsApp Share</a>'

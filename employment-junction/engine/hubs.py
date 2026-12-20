@@ -269,37 +269,7 @@ def hi_date(d):
     return f"{d.day} {HI_MONTHS[d.month - 1]} {d.year}" if d else "आधिकारिक अधिसूचना देखें"
 
 
-def apply_mode(job):
-    """Application mode from the page's own 'Application Mode' line, else its title, else its text."""
-    c = re.sub(r"<!-- ej-hindi -->.*?<!-- /ej-hindi -->", "", (job.get("content") or {}).get("raw", ""), flags=re.S)
-    t = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", c)).lower()
-
-    def classify(x):
-        if re.search(r"walk[- ]?in", x):
-            return "walkin"
-        if re.search(r"offline|by post|speed post|registered post|courier|by hand", x):
-            return "offline"
-        if re.search(r"online", x):
-            return "online"
-        return ""
-    m = re.search(r"(?:application|apply) mode\s*:?\s*(.{0,50})", t)
-    if m:
-        v = m.group(1)
-        for key, pat in (("online", r"online"), ("walkin", r"walk[- ]?in"), ("email", r"(by )?e-?mail"),
-                         ("offline", r"offline|registered post|speed post|sealed|by post|by hand|in person")):
-            if re.match(pat, v):
-                return key
-    ttl = (job.get("title") or {}).get("raw", "").lower()
-    m = re.search(r"(apply online|apply offline|walk-?in)", ttl)
-    if m:
-        return classify(m.group(1))
-    if re.search(r"walk[- ]?in interview", t):
-        return "walkin"
-    if re.search(r"apply (offline|by post)|application (form )?(must|should) be sent|speed post|registered post", t):
-        return "offline"
-    if re.search(r"apply online|online application|register online", t):
-        return "online"
-    return ""
+from ejmode import apply_mode  # noqa: E402
 
 
 def hindi_block(job):
