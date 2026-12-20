@@ -17,3 +17,21 @@
 योजना: पहले होर्मुज़ को FB + IG और उसके Shorts, फिर बाकी दो हर जगह।
 
 ## पोस्ट
+| 2026-12-20 19:00 (scheduled) | IPL2027_Auction_Documentary.mp4 | facebook | https://www.facebook.com/reel/1716191966851379/ | uploaded 2026-12-20 |
+| 2026-12-21 19:00 (scheduled) | Hormuz_Documentary.mp4 | facebook | https://www.facebook.com/reel/1486012073679417/ | uploaded 2026-12-20 |
+| 2026-12-27 19:00 (scheduled) | Year2026_Recap_Documentary.mp4 | facebook | https://www.facebook.com/reel/1453456016776066/ | uploaded 2026-12-20 |
+| 2026-12-21 13:00 (scheduled) | Hormuz_Short_1.mp4 | facebook | https://www.facebook.com/reel/2121015231882426/ | uploaded 2026-12-20 |
+| 2026-12-22 13:00 (scheduled) | IPL2027_Short_1.mp4 | facebook | https://www.facebook.com/reel/1196923436162259/ | uploaded 2026-12-20 |
+| 2026-12-23 13:00 (scheduled) | Hormuz_Short_3.mp4 | facebook | https://www.facebook.com/reel/1880147586523951/ | uploaded 2026-12-20 |
+| 2026-12-24 13:00 (scheduled) | IPL2027_Short_2.mp4 | facebook | https://www.facebook.com/reel/2292492941324021/ | uploaded 2026-12-20 |
+| 2026-12-25 13:00 (scheduled) | Hormuz_Short_2.mp4 | facebook | https://www.facebook.com/reel/1090210700770535/ | uploaded 2026-12-20 |
+| 2026-12-26 13:00 (scheduled) | IPL2027_Short_3.mp4 | facebook | https://www.facebook.com/reel/2424165265061118/ | uploaded 2026-12-20 |
+| 2026-12-27 13:00 (scheduled) | Year2026_Short_1.mp4 | facebook | https://www.facebook.com/reel/1126011643808962/ | uploaded 2026-12-20 |
+| 2026-12-28 13:00 (scheduled) | Hormuz_Short_4.mp4 | facebook | https://www.facebook.com/reel/1471406595140574/ | uploaded 2026-12-20 |
+| 2026-12-29 13:00 (scheduled) | Year2026_Short_2.mp4 | facebook | https://www.facebook.com/reel/1686164279908917/ | uploaded 2026-12-20 |
+| 2026-12-30 13:00 (scheduled) | IPL2027_Short_4.mp4 | facebook | https://www.facebook.com/reel/3217441495127486/ | uploaded 2026-12-20 |
+| 2026-12-31 13:00 (scheduled) | Year2026_Short_3.mp4 | facebook | https://www.facebook.com/reel/1536428941882585/ | uploaded 2026-12-20 |
+| 2027-01-01 13:00 (scheduled) | Hormuz_Short_5.mp4 | facebook | https://www.facebook.com/reel/2705158729920658/ | uploaded 2026-12-20 |
+| 2027-01-02 13:00 (scheduled) | Year2026_Short_4.mp4 | facebook | https://www.facebook.com/reel/1180025038328184/ | uploaded 2026-12-20 |
+| 2027-01-03 13:00 (scheduled) | IPL2027_Short_5.mp4 | facebook | https://www.facebook.com/reel/4573020759580821/ | uploaded 2026-12-20 |
+| 2027-01-04 13:00 (scheduled) | Year2026_Short_5.mp4 | facebook | https://www.facebook.com/reel/2182681252621136/ | uploaded 2026-12-20 |
