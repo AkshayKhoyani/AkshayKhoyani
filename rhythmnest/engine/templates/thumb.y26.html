@@ -1,0 +1,69 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>body{margin:0;background:#000}canvas{display:block}</style></head>
+<body><canvas id="c" width="1280" height="720"></canvas><script>
+const W=1280,H=720,cv=document.getElementById('c'),ctx=cv.getContext('2d');
+const DEV='"Noto Sans Devanagari"', NUM='"Inter Display","Noto Sans"';
+function img(n){return new Promise((r,j)=>{const i=new Image();i.onload=()=>r(i);i.onerror=j;i.src='/v/img/'+n+'.jpg';});}
+function cover(im,x,y,w,h,zoom=1,fx=.5,fy=.5){const s=Math.max(w/im.width,h/im.height)*zoom;const iw=im.width*s,ih=im.height*s;ctx.drawImage(im,x+(w-iw)*fx,y+(h-ih)*fy,iw,ih);}
+function grade(c1,c2,a){const g=ctx.createLinearGradient(0,0,W,0);g.addColorStop(0,c1);g.addColorStop(1,c2);ctx.save();ctx.globalAlpha=a;ctx.fillStyle=g;ctx.fillRect(0,0,W,H);ctx.restore();}
+function vignette(s=.75){const g=ctx.createRadialGradient(W/2,H/2,H*.35,W/2,H/2,W*.75);g.addColorStop(0,'rgba(0,0,0,0)');g.addColorStop(1,`rgba(0,0,0,${s})`);ctx.fillStyle=g;ctx.fillRect(0,0,W,H);}
+// big outlined text
+function big(s,x,y,size,fill,o={}){
+  ctx.save();ctx.font=`800 ${size}px ${o.font||DEV}`;ctx.textAlign=o.al||'left';ctx.textBaseline='alphabetic';ctx.lineJoin='round';
+  if(o.rot){ctx.translate(x,y);ctx.rotate(o.rot);x=0;y=0;}
+  if(o.glow){ctx.shadowColor=o.glow;ctx.shadowBlur=o.gb||40;}
+  ctx.lineWidth=o.stroke??size*.16;ctx.strokeStyle=o.sc||'#000';ctx.strokeText(s,x+(o.dx??size*.04),y+(o.dy??size*.06));
+  ctx.strokeText(s,x,y);ctx.shadowBlur=0;
+  if(Array.isArray(fill)){const g=ctx.createLinearGradient(0,y-size*.8,0,y+size*.1);g.addColorStop(0,fill[0]);g.addColorStop(1,fill[1]);ctx.fillStyle=g;}else ctx.fillStyle=fill;
+  ctx.fillText(s,x,y);ctx.restore();
+  ctx.save();ctx.font=`800 ${size}px ${o.font||DEV}`;const w=ctx.measureText(s).width;ctx.restore();return w;
+}
+function banner(x,y,w,h,col,skew=-.08){ctx.save();ctx.translate(x,y);ctx.transform(1,skew,0,1,0,0);ctx.shadowColor='rgba(0,0,0,.7)';ctx.shadowBlur=25;ctx.shadowOffsetY=8;ctx.fillStyle=col;ctx.fillRect(0,0,w,h);ctx.restore();}
+function burst(x,y,r,col){ctx.save();ctx.translate(x,y);ctx.fillStyle=col;ctx.shadowColor='rgba(0,0,0,.6)';ctx.shadowBlur=20;ctx.beginPath();for(let i=0;i<32;i++){const a=i*Math.PI/16,rr=i%2?r*.78:r;ctx.lineTo(Math.cos(a)*rr,Math.sin(a)*rr);}ctx.fill();ctx.restore();}
+function upArrow(x,y,s,col){ctx.save();ctx.fillStyle=col;ctx.strokeStyle='#000';ctx.lineWidth=6;ctx.beginPath();ctx.moveTo(x,y-s);ctx.lineTo(x+s*.75,y-s*.1);ctx.lineTo(x+s*.28,y-s*.1);ctx.lineTo(x+s*.28,y+s*.8);ctx.lineTo(x-s*.28,y+s*.8);ctx.lineTo(x-s*.28,y-s*.1);ctx.lineTo(x-s*.75,y-s*.1);ctx.closePath();ctx.stroke();ctx.fill();ctx.restore();}
+function stampT(s,x,y,size,col,rot=-.12){ctx.save();ctx.translate(x,y);ctx.rotate(rot);ctx.font=`900 ${size}px ${NUM}`;const w=ctx.measureText(s).width+size*.7,h=size*1.35;
+ ctx.shadowColor=col;ctx.shadowBlur=30;ctx.lineWidth=10;ctx.strokeStyle=col;ctx.beginPath();ctx.roundRect(-w/2,-h/2,w,h,14);ctx.stroke();ctx.fillStyle='rgba(0,0,0,.55)';ctx.fill();
+ ctx.fillStyle=col;ctx.textAlign='center';ctx.textBaseline='middle';ctx.fillText(s,0,size*.05);ctx.restore();}
+function rays(x,y,col,a=.35){ctx.save();ctx.globalAlpha=a;ctx.translate(x,y);for(let i=0;i<24;i++){ctx.rotate(Math.PI/12);ctx.fillStyle=i%2?col:'rgba(0,0,0,0)';ctx.beginPath();ctx.moveTo(0,0);ctx.lineTo(1400,-120);ctx.lineTo(1400,120);ctx.fill();}ctx.restore();}
+
+function tile(im,pts,zoom,fx,fy,tint){ctx.save();ctx.beginPath();pts.forEach((p,i)=>i?ctx.lineTo(...p):ctx.moveTo(...p));ctx.closePath();ctx.clip();cover(im,0,0,W,H,zoom,fx,fy);if(tint){ctx.fillStyle=tint;ctx.fillRect(0,0,W,H);}ctx.restore();
+ ctx.save();ctx.strokeStyle='#ffcf4a';ctx.lineWidth=6;ctx.beginPath();pts.forEach((p,i)=>i?ctx.lineTo(...p):ctx.moveTo(...p));ctx.closePath();ctx.stroke();ctx.restore();}
+const V={
+ A:async()=>{ // 4-way collage + giant 2026
+  const [a,b,c,d]=await Promise.all(['F02','F13','F08','F18'].map(img));
+  tile(a,[[0,0],[700,0],[560,360],[0,360]],1.1,.5,.5,'rgba(255,40,0,.12)');
+  tile(b,[[700,0],[W,0],[W,360],[560,360]],1.2,.5,.3);
+  tile(c,[[0,360],[560,360],[420,H],[0,H]],1.1,.5,.4,'rgba(255,0,0,.12)');
+  tile(d,[[560,360],[W,360],[W,H],[420,H]],1.15,.5,.4);
+  vignette(.55);
+  const g=ctx.createRadialGradient(W/2,H/2,40,W/2,H/2,520);g.addColorStop(0,'rgba(0,0,0,.75)');g.addColorStop(1,'rgba(0,0,0,0)');ctx.fillStyle=g;ctx.fillRect(0,0,W,H);
+  big('2026',W/2,445,270,['#fff3b0','#ffb000'],{font:NUM,al:'center',glow:'rgba(255,170,0,.9)',gb:60});
+  banner(250,515,780,108,'#e8121f',-.03);
+  big('सब बदल गया!',W/2,598,92,'#fff',{al:'center',stroke:12});
+  banner(30,26,370,70,'#000',0);big('पूरे साल का रिकैप',215,76,46,'#ffcf4a',{al:'center',stroke:6});
+ },
+ B:async()=>{ // earth + cracked year
+  const e=await img('F01');cover(e,0,0,W,H,1.15,.5,.6);vignette(.8);
+  rays(W/2,330,'rgba(255,190,40,1)',.12);
+  big('2026',W/2,400,330,['#ffffff','#ffc21a'],{font:NUM,al:'center',glow:'rgba(255,150,0,1)',gb:70});
+  // crack
+  ctx.save();ctx.strokeStyle='#000';ctx.lineWidth=12;ctx.beginPath();[[700,90],[660,190],[720,250],[650,350],[700,430]].forEach((p,i)=>i?ctx.lineTo(...p):ctx.moveTo(...p));ctx.stroke();ctx.strokeStyle='#ff3b2f';ctx.lineWidth=4;ctx.shadowColor='#ff3b2f';ctx.shadowBlur=20;ctx.stroke();ctx.restore();
+  banner(140,470,1000,120,'#ffcf4a',-.02);
+  big('12 महीने • 12 झटके',W/2,560,88,'#111',{al:'center',stroke:0,sc:'#ffcf4a'});
+  big('वो साल जिसने दुनिया हिला दी',W/2,670,56,'#fff',{al:'center',stroke:9});
+ },
+ C:async()=>{ // pain vs celebration
+  const [l,r]=await Promise.all([img('F09'),img('F11')]);
+  ctx.save();ctx.beginPath();ctx.moveTo(0,0);ctx.lineTo(700,0);ctx.lineTo(580,H);ctx.lineTo(0,H);ctx.clip();cover(l,0,0,W,H,1.1,.35,.5);ctx.fillStyle='rgba(160,0,0,.28)';ctx.fillRect(0,0,W,H);ctx.restore();
+  ctx.save();ctx.beginPath();ctx.moveTo(700,0);ctx.lineTo(W,0);ctx.lineTo(W,H);ctx.lineTo(580,H);ctx.clip();cover(r,0,0,W,H,1.1,.6,.5);ctx.fillStyle='rgba(255,170,0,.12)';ctx.fillRect(0,0,W,H);ctx.restore();
+  ctx.save();ctx.strokeStyle='#fff';ctx.lineWidth=10;ctx.shadowColor='#fff';ctx.shadowBlur=30;ctx.beginPath();ctx.moveTo(700,0);ctx.lineTo(580,H);ctx.stroke();ctx.restore();
+  vignette(.6);
+  big('जंग',290,190,150,['#fff','#ff4a3a'],{al:'center',glow:'rgba(255,0,0,.9)'});
+  big('जश्न',1000,190,150,['#fff','#ffcf4a'],{al:'center',glow:'rgba(255,190,0,.9)'});
+  burst(640,420,150,'#ffcf4a');big('2026',640,460,110,'#111',{font:NUM,al:'center',stroke:0});
+  banner(160,585,960,100,'#000',0);
+  big('सब कुछ एक ही साल में!',W/2,660,70,'#fff',{al:'center',stroke:8});
+ }
+};
+async function render(k){ctx.clearRect(0,0,W,H);await V[k]();return cv.toDataURL('image/png');}
+document.fonts.load('800 40px "Noto Sans Devanagari"').then(()=>document.fonts.load('900 40px "Inter Display"')).then(()=>window.READY=1);
+</script></body></html>

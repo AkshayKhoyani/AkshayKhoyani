@@ -1,0 +1,105 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>body{margin:0;background:#000}canvas{display:block}</style></head>
+<body><canvas id="c" width="1280" height="720"></canvas>
+<script src="/mg/geo.js"></script>
+<script>
+const W=1280,H=720,cv=document.getElementById('c'),ctx=cv.getContext('2d');
+const DEV='"Noto Sans Devanagari"', NUM='"Inter Display","Noto Sans"';
+function img(n){return new Promise((r,j)=>{const i=new Image();i.onload=()=>r(i);i.onerror=j;i.src='/hz/img/'+n+'.png';});}
+function cover(im,x,y,w,h,zoom=1,fx=.5,fy=.5){const s=Math.max(w/im.width,h/im.height)*zoom;const iw=im.width*s,ih=im.height*s;ctx.drawImage(im,x+(w-iw)*fx,y+(h-ih)*fy,iw,ih);}
+function grade(c1,c2,a){const g=ctx.createLinearGradient(0,0,W,0);g.addColorStop(0,c1);g.addColorStop(1,c2);ctx.save();ctx.globalAlpha=a;ctx.fillStyle=g;ctx.fillRect(0,0,W,H);ctx.restore();}
+function vignette(s=.75){const g=ctx.createRadialGradient(W/2,H/2,H*.35,W/2,H/2,W*.75);g.addColorStop(0,'rgba(0,0,0,0)');g.addColorStop(1,`rgba(0,0,0,${s})`);ctx.fillStyle=g;ctx.fillRect(0,0,W,H);}
+// big outlined text
+function big(s,x,y,size,fill,o={}){
+  ctx.save();ctx.font=`800 ${size}px ${o.font||DEV}`;ctx.textAlign=o.al||'left';ctx.textBaseline='alphabetic';ctx.lineJoin='round';
+  if(o.rot){ctx.translate(x,y);ctx.rotate(o.rot);x=0;y=0;}
+  if(o.glow){ctx.shadowColor=o.glow;ctx.shadowBlur=o.gb||40;}
+  ctx.lineWidth=o.stroke??size*.16;ctx.strokeStyle=o.sc||'#000';ctx.strokeText(s,x+(o.dx??size*.04),y+(o.dy??size*.06));
+  ctx.strokeText(s,x,y);ctx.shadowBlur=0;
+  if(Array.isArray(fill)){const g=ctx.createLinearGradient(0,y-size*.8,0,y+size*.1);g.addColorStop(0,fill[0]);g.addColorStop(1,fill[1]);ctx.fillStyle=g;}else ctx.fillStyle=fill;
+  ctx.fillText(s,x,y);ctx.restore();
+  ctx.save();ctx.font=`800 ${size}px ${o.font||DEV}`;const w=ctx.measureText(s).width;ctx.restore();return w;
+}
+function banner(x,y,w,h,col,skew=-.08){ctx.save();ctx.translate(x,y);ctx.transform(1,skew,0,1,0,0);ctx.shadowColor='rgba(0,0,0,.7)';ctx.shadowBlur=25;ctx.shadowOffsetY=8;ctx.fillStyle=col;ctx.fillRect(0,0,w,h);ctx.restore();}
+// map
+const merc=l=>Math.log(Math.tan(Math.PI/4+l*Math.PI/360))*180/Math.PI;
+function map(px,py,pw,ph,lon0,lon1,lat0,lat1,o={}){
+  const sx=pw/(lon1-lon0),my1=merc(lat1),my0=merc(lat0),sy=ph/(my1-my0),s=Math.min(sx,sy);
+  const cx=(lon0+lon1)/2,cy=(my0+my1)/2;const P=ll=>[px+pw/2+(ll[0]-cx)*s,py+ph/2-(merc(ll[1])-cy)*s];
+  ctx.save();ctx.beginPath();o.clip(ctx);ctx.clip();
+  const g=ctx.createRadialGradient(px+pw/2,py+ph/2,50,px+pw/2,py+ph/2,pw*.8);g.addColorStop(0,'#0d2a44');g.addColorStop(1,'#030b14');ctx.fillStyle=g;ctx.fillRect(px,py,pw,ph);
+  for(const c of GEO){if(c.n==='Siachen Glacier')continue;ctx.beginPath();for(const poly of c.p)for(const ring of poly){ring.forEach((ll,i)=>{const[x,y]=P(ll);i?ctx.lineTo(x,y):ctx.moveTo(x,y);});ctx.closePath();}
+    const hl=o.hl&&o.hl[c.n];ctx.fillStyle=hl?hl:'#1c2a37';ctx.fill();ctx.strokeStyle=hl?'#ffd27a':'rgba(140,175,205,.55)';ctx.lineWidth=hl?3:1.2;ctx.stroke();}
+  o.draw&&o.draw(P,s);ctx.restore();return P;
+}
+function arrow(pts,col,w){ // quadratic arrow with glow
+  const [a,c,b]=pts;ctx.save();ctx.lineCap='round';ctx.shadowColor=col;ctx.shadowBlur=30;ctx.strokeStyle=col;ctx.lineWidth=w;
+  ctx.beginPath();ctx.moveTo(...a);ctx.quadraticCurveTo(...c,...b);ctx.stroke();
+  const ang=Math.atan2(b[1]-c[1],b[0]-c[0]),L=w*3.2;ctx.fillStyle=col;ctx.beginPath();ctx.moveTo(b[0]+Math.cos(ang)*L*.6,b[1]+Math.sin(ang)*L*.6);
+  ctx.lineTo(b[0]+Math.cos(ang+2.5)*L,b[1]+Math.sin(ang+2.5)*L);ctx.lineTo(b[0]+Math.cos(ang-2.5)*L,b[1]+Math.sin(ang-2.5)*L);ctx.fill();ctx.restore();
+}
+function burst(x,y,r,col){ctx.save();ctx.translate(x,y);ctx.fillStyle=col;ctx.shadowColor='rgba(0,0,0,.6)';ctx.shadowBlur=20;ctx.beginPath();for(let i=0;i<32;i++){const a=i*Math.PI/16,rr=i%2?r*.78:r;ctx.lineTo(Math.cos(a)*rr,Math.sin(a)*rr);}ctx.fill();ctx.restore();}
+function upArrow(x,y,s,col){ctx.save();ctx.fillStyle=col;ctx.strokeStyle='#000';ctx.lineWidth=6;ctx.beginPath();ctx.moveTo(x,y-s);ctx.lineTo(x+s*.75,y-s*.1);ctx.lineTo(x+s*.28,y-s*.1);ctx.lineTo(x+s*.28,y+s*.8);ctx.lineTo(x-s*.28,y+s*.8);ctx.lineTo(x-s*.28,y-s*.1);ctx.lineTo(x-s*.75,y-s*.1);ctx.closePath();ctx.stroke();ctx.fill();ctx.restore();}
+const STR=[56.42,26.56], INDIA=[78.5,21.5];
+
+const V={
+ // A: होर्मुज़ बंद! + map arrow to India
+ async A(){
+  const bg=await img('S06_06');cover(bg,0,0,W,H,1.08,.3,.5);
+  ctx.save();ctx.globalCompositeOperation='overlay';grade('#ff4d00','#200000',.55);ctx.restore();
+  const g=ctx.createLinearGradient(0,0,W*.62,0);g.addColorStop(0,'rgba(0,0,0,.72)');g.addColorStop(1,'rgba(0,0,0,0)');ctx.fillStyle=g;ctx.fillRect(0,0,W,H);
+  vignette(.7);
+  // map panel right
+  const px=770,py=70,pw=470,ph=470;
+  ctx.save();ctx.shadowColor='#ff2a00';ctx.shadowBlur=45;ctx.fillStyle='#000';ctx.beginPath();ctx.roundRect(px,py,pw,ph,28);ctx.fill();ctx.restore();
+  map(px,py,pw,ph,47,84,6,29.2,{clip:c=>c.roundRect(px,py,pw,ph,28),hl:{'India':'rgba(255,153,51,.55)'},draw:(P)=>{
+     const a=P(STR),b=P([75.5,21.8]);arrow([a,[ (a[0]+b[0])/2, a[1]-90 ],b],'#ff2222',14);
+     const [x,y]=a;ctx.save();ctx.strokeStyle='#fff';ctx.lineWidth=5;ctx.shadowColor='#ff0';ctx.shadowBlur=20;ctx.beginPath();ctx.arc(x,y,22,0,7);ctx.stroke();ctx.restore();
+  }});
+  ctx.save();ctx.strokeStyle='#ffd400';ctx.lineWidth=7;ctx.beginPath();ctx.roundRect(px,py,pw,ph,28);ctx.stroke();ctx.restore();
+  big('भारत?',px+pw-40,py+ph-40,92,'#fff',{al:'right',glow:'rgba(0,0,0,.9)'});
+  // headline
+  big('होर्मुज़',48,250,190,['#fff36b','#ffb300'],{glow:'rgba(255,90,0,.9)',gb:50});
+  banner(52,300,520,175,'#e60000');
+  big('बंद!',95,440,170,'#fff',{stroke:22});
+  // bottom line
+  ctx.save();ctx.fillStyle='rgba(0,0,0,.78)';ctx.fillRect(0,585,W,135);ctx.fillStyle='#ffd400';ctx.fillRect(0,585,W,8);ctx.restore();
+  big('पेट्रोल-गैस पर सीधा असर',48,688,74,'#fff',{stroke:10,dy:3,dx:3});
+  upArrow(985,660,52,'#ff2a2a');big('$114',1230,690,74,'#ffd400',{font:NUM,al:'right',stroke:10});
+ },
+ // B: 33 KM, आपकी जेब
+ async B(){
+  const bg=await img('S01_02');cover(bg,0,0,W,H,1.15,.75,.45);
+  ctx.save();ctx.globalCompositeOperation='overlay';grade('#ff6a00','#001a33',.6);ctx.restore();vignette(.8);
+  // strait zoom map on left panel
+  const px=50,py=60,pw=520,ph=600;
+  ctx.save();ctx.shadowColor='#00c8ff';ctx.shadowBlur=40;ctx.fillStyle='#000';ctx.beginPath();ctx.roundRect(px,py,pw,ph,30);ctx.fill();ctx.restore();
+  map(px,py,pw,ph,54.6,58.4,24.6,28.0,{clip:c=>c.roundRect(px,py,pw,ph,30),hl:{'Iran':'rgba(255,50,50,.35)'},draw:(P)=>{
+    const a=P([56.36,26.95]),b=P([56.48,26.25]);ctx.save();ctx.strokeStyle='#ffd400';ctx.lineWidth=8;ctx.shadowColor='#ffd400';ctx.shadowBlur=25;ctx.setLineDash([18,10]);ctx.beginPath();ctx.moveTo(...a);ctx.lineTo(...b);ctx.stroke();ctx.setLineDash([]);
+    for(const p of[a,b]){ctx.beginPath();ctx.arc(...p,12,0,7);ctx.fillStyle='#ffd400';ctx.fill();}ctx.restore();
+  }});
+  ctx.save();ctx.strokeStyle='#33d6ff';ctx.lineWidth=7;ctx.beginPath();ctx.roundRect(px,py,pw,ph,30);ctx.stroke();ctx.restore();
+  big('ईरान',px+40,py+110,70,'#ff6b6b',{stroke:9});big('ओमान',px+pw-40,py+ph-50,64,'#bfe9ff',{al:'right',stroke:9});
+  // headline right
+  big('33 KM',W-50,250,215,['#ffffff','#ffd400'],{font:NUM,al:'right',glow:'rgba(255,140,0,.9)',gb:55});
+  big('की एक गली',W-55,385,105,'#fff',{al:'right'});
+  banner(640,430,600,150,'#e60000',-.06);
+  big('जेब खाली!',W-70,550,118,'#fff',{al:'right',stroke:18});
+ },
+ // C: जंग, भारत पर असर — navy vs fire split
+ async C(){
+  const a=await img('S06_06'),b=await img('S06_05');
+  ctx.save();ctx.beginPath();ctx.moveTo(0,0);ctx.lineTo(W*.58,0);ctx.lineTo(W*.46,H);ctx.lineTo(0,H);ctx.clip();cover(a,0,0,W*.6,H,1.1,.4,.5);ctx.globalCompositeOperation='overlay';grade('#ff3300','#ff3300',.5);ctx.restore();
+  ctx.save();ctx.beginPath();ctx.moveTo(W*.58,0);ctx.lineTo(W,0);ctx.lineTo(W,H);ctx.lineTo(W*.46,H);ctx.clip();cover(b,W*.45,0,W*.55,H,1.25,.55,.65);ctx.globalCompositeOperation='overlay';grade('#004cff','#002266',.45);ctx.restore();
+  ctx.save();ctx.strokeStyle='#fff';ctx.lineWidth=12;ctx.shadowColor='#ffd400';ctx.shadowBlur=40;ctx.beginPath();ctx.moveTo(W*.58,0);ctx.lineTo(W*.46,H);ctx.stroke();ctx.restore();
+  vignette(.6);
+  const gg=ctx.createLinearGradient(0,H*.45,0,H);gg.addColorStop(0,'rgba(0,0,0,0)');gg.addColorStop(1,'rgba(0,0,0,.9)');ctx.fillStyle=gg;ctx.fillRect(0,0,W,H);
+  burst(W*.52,H*.42,120,'#ffd400');big('VS',W*.52,H*.42+38,100,'#e60000',{font:NUM,al:'center',stroke:10});
+  big('ईरान',60,150,120,'#fff',{stroke:16,glow:'rgba(255,60,0,.9)'});
+  big('अमेरिका',W-60,150,120,'#fff',{al:'right',stroke:16,glow:'rgba(0,120,255,.9)'});
+  big('फँस गया',W/2,560,130,['#fff36b','#ffb300'],{al:'center',glow:'rgba(255,90,0,.9)'});
+  banner(W/2-270,595,540,110,'#e60000',-.04);big('भारत?',W/2,685,100,'#fff',{al:'center',stroke:14});
+ }
+};
+window.render=async k=>{await document.fonts.load('800 100px "Noto Sans Devanagari"');await document.fonts.load('800 100px "Inter Display"');ctx.clearRect(0,0,W,H);await V[k]();return cv.toDataURL('image/png');};
+window.READY=true;
+</script></body></html>

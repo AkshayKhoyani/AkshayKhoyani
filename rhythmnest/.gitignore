@@ -1,0 +1,16 @@
+# वीडियो/ऑडियो/इमेज git में नहीं जाते
+engine/mg/node_modules/
+engine/mg/geo.js
+videos/*/vo/
+videos/*/music/
+videos/*/img/
+videos/*/clips/
+videos/*/out/
+videos/*/final/
+videos/*/shorts/
+videos/*/*.wav
+videos/*/*.mp3
+videos/*/*.mp4
+videos/*/cues.json
+*.mp4
+__pycache__/
