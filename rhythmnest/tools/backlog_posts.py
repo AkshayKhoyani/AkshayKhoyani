@@ -6,10 +6,11 @@ R = Path(__file__).resolve().parents[1] / "engine-import"
 media, out = Path(sys.argv[1]), Path(sys.argv[2]); out.mkdir(parents=True, exist_ok=True)
 ids = json.load(open(sys.argv[3])); sched = json.load(open(sys.argv[4]))
 SRC = {"hz": "Hormuz", "ipl": "IPL2027", "y26": "Year2026"}
-FULL = {"ipl": "IPL2027_Auction_Documentary.mp4", "y26": "Year2026_Recap_Documentary.mp4"}
+FULL = {"hz": "Hormuz_Documentary.mp4", "ipl": "IPL2027_Auction_Documentary.mp4", "y26": "Year2026_Recap_Documentary.mp4"}
+FULL_PLATFORMS = {"hz": ["facebook"]}  # होर्मुज़ YouTube पर पहले से है
 def blocks(s): return re.findall(r"```\n(.*?)```", s, re.S)
 def split_tags(caption):
-    tags = re.findall(r"#(\w+)", caption); body = re.sub(r"\n*(#\w+\s*)+$", "", caption.strip()).strip()
+    tags = re.findall(r"#([^\s#]+)", caption); body = re.sub(r"\n*(#[^\s#]+\s*)+$", "", caption.strip()).strip()
     return body, tags
 for key, pfx in SRC.items():
     cap = (R / key / "final/shorts/Shorts_Captions.md").read_text()
@@ -18,7 +19,7 @@ for key, pfx in SRC.items():
         if not when: continue
         title = re.search(r"\*\*YouTube टाइटल:\*\*\s*(.+)", sec).group(1).strip()
         body, tags = split_tags(blocks(sec)[0])
-        title_clean = re.sub(r"\s*#\w+", "", title).strip()
+        title_clean = re.sub(r"\s*#[^\s#]+", "", title).strip()
         p = {"kind": "short", "ai_generated": True, "video": str(media / name), "title": title_clean,
              "description": body, "tags": [t for t in tags if t.lower() != "shorts"], "hashtags": tags,
              "schedule": when,
@@ -34,7 +35,7 @@ for key, pfx in SRC.items():
         p = {"kind": "full", "ai_generated": True, "video": str(media / FULL[key]), "title": title,
              "description": desc, "tags": tags, "hashtags": [], "thumbnail": str(thumb) if thumb.exists() else None,
              "schedule": sched[FULL[key]],
-             "platforms": {"youtube": {"privacy": "public", "category_id": "27", "language": "hi"},
-                           "facebook": {"title": title}}}
+             "platforms": {k: v for k, v in {"youtube": {"privacy": "public", "category_id": "27", "language": "hi"},
+                           "facebook": {"title": title}}.items() if k in FULL_PLATFORMS.get(key, ["youtube", "facebook"])}}
         json.dump(p, open(out / f"{pfx}_full.json", "w"), ensure_ascii=False, indent=2)
 print(sorted(x.name for x in out.glob("*.json")))
