@@ -1,6 +1,6 @@
 # Page-error fixer brief (Employment Junction)
 
-For each assigned post id, D/deep/<id>.json (D = /tmp/claude-0/-home-user-AkshayKhoyani/86c6539b-be5f-5a9a-a5f4-6bbc2850eae1/scratchpad)
+For each assigned post id, D/deep/<id>.json (D = /tmp/claude-0/s/337954916299/scratchpad)
 has "page_errors": statements on the live page that contradict the official notice (D/pdfs/<id>.txt).
 Fix them on the live WordPress post with MINIMAL edits.
 

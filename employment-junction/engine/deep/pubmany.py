@@ -3,7 +3,7 @@ import sys, os, json, html, shutil, subprocess
 sys.path.insert(0, '/home/user/AkshayKhoyani/employment-junction/engine')
 from wp import req
 D = os.path.dirname(os.path.abspath(__file__))
-S = '/tmp/claude-0/-home-user-AkshayKhoyani/86c6539b-be5f-5a9a-a5f4-6bbc2850eae1/scratchpad/deep'
+S = '/tmp/claude-0/s/337954916299/scratchpad/deep'
 for pid in sys.argv[1:]:
     j = json.load(open(f'{S}/{pid}.json'))
     if j.get('skip'):

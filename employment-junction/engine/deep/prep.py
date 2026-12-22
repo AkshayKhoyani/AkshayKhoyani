@@ -4,7 +4,7 @@ notification PDF into SCRATCH/pdfs/<id>.pdf / .txt (pdftotext -layout). Prints a
 import sys, os, re, json, html, subprocess
 sys.path.insert(0, '/home/user/AkshayKhoyani/employment-junction/engine')
 from wp import req
-S = os.environ.get('SCRATCH', '/tmp/claude-0/-home-user-AkshayKhoyani/86c6539b-be5f-5a9a-a5f4-6bbc2850eae1/scratchpad')
+S = os.environ.get('SCRATCH', '/tmp/claude-0/s/337954916299/scratchpad')
 os.makedirs(f'{S}/deep', exist_ok=True); os.makedirs(f'{S}/pdfs', exist_ok=True)
 for pid in sys.argv[1:]:
     p = req('GET', f'/wp/v2/ej_job/{pid}?context=edit&_fields=id,link,title,content,meta')

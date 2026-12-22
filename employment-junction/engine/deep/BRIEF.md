@@ -3,7 +3,7 @@
 Goal: for each assigned job page, collect VERIFIED facts from the OFFICIAL source so we can add original,
 useful sections to the page. You only research and write JSON; you do not edit the website.
 
-Files (dir D = /tmp/claude-0/-home-user-AkshayKhoyani/86c6539b-be5f-5a9a-a5f4-6bbc2850eae1/scratchpad):
+Files (dir D = /tmp/claude-0/s/337954916299/scratchpad):
 - D/deep/<id>_page.txt  : current page text + its meta JSON (line 2) incl. ej_notification_url / ej_apply_url.
 - D/pdfs/<id>.txt       : text of the official notification (pdftotext, or Hindi OCR when the PDF was scanned).
 - D/pdfs/ocr<id>/p-NN.png : page images of scanned PDFs. OCR is noisy (numbers, dates!) — when a number
