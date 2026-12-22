@@ -1,0 +1,111 @@
+{
+ "id": 7703,
+ "source_url": "https://www.mgu.ac.in/uploads/2026/12/61272-AD_A5-1-2021-_-_-_5-3.pdf",
+ "org_full": "Mahatma Gandhi University, Kerala (Kottayam) - School of Bio Sciences",
+ "org_about": "Mahatma Gandhi University is a state university in Kottayam, Kerala; its letterhead describes it as graded a Category 1 Autonomous University by UGC. This notification is for a temporary contract post in the university's School of Bio Sciences.",
+ "state": "Kerala",
+ "posting_area": "School of Bio Sciences, Mahatma Gandhi University",
+ "advt_no": "No.61272/AD A5-1/2021/AD A 5",
+ "advt_date": "2026-12-10",
+ "posts_total": 1,
+ "post_breakdown": [
+  {
+   "post": "Instrument Technician (School of Bio Sciences)",
+   "count": 1
+  }
+ ],
+ "category_breakdown": [
+  {
+   "category": "OC",
+   "count": 1
+  }
+ ],
+ "pay": {
+  "text": "Rs 30,000/- per month (Rupees thirty thousand) consolidated",
+  "level": "consolidated",
+  "basic_min": 30000,
+  "basic_max": 30000,
+  "scale_type": "other"
+ },
+ "age": {
+  "cutoff_date": "2026-01-01",
+  "min": null,
+  "max": [
+   {
+    "category": "General",
+    "max": 50
+   }
+  ],
+  "notes": "Must not exceed 50 years as on 01.01.2026; SC, ST and OBC get upper age relaxation as permissible under rules."
+ },
+ "domicile_rule": null,
+ "education": "Post-graduate degree in Life Science and at least five years of work experience in laboratory facilities such as animal cell culture, GC-MS, HPLC, FTIR, HPTLC, inverted phase contrast microscope, LCMS and UV-Visible spectroscopy.",
+ "physical_standards": null,
+ "selection_stages": [
+  {
+   "stage": "Interview",
+   "details": "Date and time to be informed later"
+  }
+ ],
+ "exam_pattern": null,
+ "exam_duration": null,
+ "negative_marking": null,
+ "qualifying_marks": null,
+ "fee": null,
+ "key_dates": [
+  {
+   "event": "Notification date",
+   "date": "2026-12-10"
+  },
+  {
+   "event": "Application to reach by email",
+   "date": "Within 15 days from the notification date (10.12.2026)"
+  },
+  {
+   "event": "Interview",
+   "date": "To be informed later"
+  }
+ ],
+ "documents": [
+  "Filled application proforma attached to the notification",
+  "Self-attested copy of proof of age (SSLC)",
+  "Self-attested mark lists and certificates of educational qualification",
+  "Self-attested proof of work experience"
+ ],
+ "photo_signature": null,
+ "gotchas": [
+  "Email subject must be 'Application for the post of Instrument Technician (SBS)'.",
+  "Application must reach ada5@mgu.ac.in within 15 days of 10.12.2026; late or defective applications are rejected.",
+  "Experience of at least 5 years must be on the listed lab facilities (cell culture, GC-MS, HPLC, FTIR, HPTLC, LCMS, UV-Vis etc.).",
+  "Age is counted as on 01.01.2026, not on the last date.",
+  "Selected candidate must sign a one-year contract with the University; renewal yearly on performance up to 3 years."
+ ],
+ "page_errors": [],
+ "evidence": [
+  {
+   "fact": "No.61272/AD A5-1/2021 dated 10.12.2026, vacancy OC-1",
+   "where": "notice page 1"
+  },
+  {
+   "fact": "PG Life Science + 5 yrs experience",
+   "where": "notice page 1"
+  },
+  {
+   "fact": "Age 50 on 01.01.2026",
+   "where": "notice page 1"
+  },
+  {
+   "fact": "Rs 30,000 consolidated; 1 yr, max 3 yrs",
+   "where": "notice page 1"
+  },
+  {
+   "fact": "Proforma",
+   "where": "notice pages 2-3"
+  }
+ ],
+ "not_found": [
+  "Application fee",
+  "Exact interview date",
+  "Exact calendar last date (notice says within 15 days)"
+ ]
+}

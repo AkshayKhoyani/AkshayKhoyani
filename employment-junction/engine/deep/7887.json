@@ -1,0 +1,104 @@
+{
+ "id": 7887,
+ "source_url": "https://cdnbbsr.s3waas.gov.in/s3cf05968255451bdefe3c5bc64d550517/uploads/2026/12/202612141719635178.pdf",
+ "org_full": "Uttarakhand Electricity Regulatory Commission (UERC)",
+ "org_about": "The Uttarakhand Electricity Regulatory Commission is a statutory body discharging its functions under the Electricity Act, 2003. Its office is at Vidyut Niyamak Bhawan, Near ISBT, PO Majra, Dehradun-248171, Uttarakhand.",
+ "state": "Uttarakhand",
+ "posting_area": "UERC, Dehradun (Tariff wing); tours outside Dehradun possible",
+ "advt_no": null,
+ "advt_date": null,
+ "posts_total": 1,
+ "post_breakdown": [
+  {
+   "post": "Consultant (Tariff)",
+   "count": 1
+  }
+ ],
+ "category_breakdown": [],
+ "pay": {
+  "text": "A lump-sum consultancy fee of Rs. 40,000/- (Rupees Forty Thousand only) per month",
+  "level": "lump-sum consultancy fee",
+  "basic_min": 40000,
+  "basic_max": 40000,
+  "scale_type": "other"
+ },
+ "age": {
+  "cutoff_date": null,
+  "min": null,
+  "max": [],
+  "notes": "No age limit stated in the ToR."
+ },
+ "domicile_rule": "Not stated.",
+ "education": "CA (Inter)/CMA (Inter)/MBA (Finance). Power-sector experience is an added advantage. Demonstrated experience in drafting and compiling reports and strong proficiency in MS Office.",
+ "physical_standards": null,
+ "selection_stages": [
+  {
+   "stage": "Shortlisting",
+   "details": "Only short-listed candidates called"
+  },
+  {
+   "stage": "Interaction with the Selection Committee",
+   "details": "No marks stated"
+  }
+ ],
+ "exam_pattern": [],
+ "exam_duration": null,
+ "negative_marking": null,
+ "qualifying_marks": null,
+ "fee": [],
+ "key_dates": [
+  {
+   "event": "ToR issued",
+   "date": "December 2026"
+  },
+  {
+   "event": "Last date (speed post)",
+   "date": "2027-01-08"
+  }
+ ],
+ "documents": [
+  "Application in prescribed format (Annexure-I)",
+  "Requisite documents/certificates"
+ ],
+ "photo_signature": null,
+ "gotchas": [
+  "Applications only through speed post; incomplete or late applications are rejected.",
+  "Initial tenure 11 months; Commission may curtail or extend; up to 5% fee escalation on extension based on performance.",
+  "TDS deducted from the fee as per Income Tax Rules.",
+  "Working hours 9.30 am-6.00 pm, 5 days; may be called on Saturdays, Sundays and holidays.",
+  "Termination with one month's written notice if work is unsatisfactory.",
+  "Purely contractual; no claim to regular appointment."
+ ],
+ "page_errors": [
+  "Page says the application format (Annexure-I) can be downloaded from the official PDF ('ToR & Application Format (PDF)'), but the official 4-page ToR PDF does not contain Annexure-I; it only refers to 'the prescribed attached format given in Annexure-I' (notice page 4, clause 2(m))."
+ ],
+ "evidence": [
+  {
+   "fact": "1 Consultant (Tariff)",
+   "where": "ToR page 2"
+  },
+  {
+   "fact": "CA Inter/CMA Inter/MBA Finance",
+   "where": "ToR page 2"
+  },
+  {
+   "fact": "Rs 40,000 per month lump-sum; 11 months",
+   "where": "ToR page 3"
+  },
+  {
+   "fact": "Speed post by 08.01.2027 to Dy. Director (Admin)",
+   "where": "ToR page 4"
+  },
+  {
+   "fact": "Shortlisted candidates for interaction",
+   "where": "ToR page 4"
+  }
+ ],
+ "not_found": [
+  "advertisement number",
+  "exact issue date",
+  "age limit",
+  "application fee",
+  "Annexure-I application form (not in the PDF)"
+ ]
+}

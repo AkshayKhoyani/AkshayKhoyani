@@ -1,0 +1,106 @@
+{
+ "id": 7817,
+ "source_url": "https://www.drrmlims.ac.in/Assets/pages/recruitment/Dr_RMLIMS_Advertisement_for_Junior_Research_Assistant_UPCST_Project_Dept_of_Microbiology_14122026.pdf",
+ "org_full": "Dr. Ram Manohar Lohia Institute of Medical Sciences (Dr. RMLIMS), Lucknow - Department of Microbiology",
+ "org_about": "Dr. Ram Manohar Lohia Institute of Medical Sciences is at Vibhuti Khand, Gomti Nagar, Lucknow-226010, Uttar Pradesh. This post is in a UPCST-funded project in its Department of Microbiology.",
+ "state": "Uttar Pradesh",
+ "posting_area": "Department of Microbiology, Dr. RMLIMS, Lucknow (UPCST project, Project ID 7125)",
+ "advt_no": "716/Dr.RMLIMS/Microbiology/2026 (handwritten)",
+ "advt_date": "2026-12-14",
+ "posts_total": 1,
+ "post_breakdown": [
+  {
+   "post": "Junior Research Assistant (JRA)",
+   "count": 1
+  }
+ ],
+ "category_breakdown": [],
+ "pay": {
+  "text": "Rs 25,000/month for 2 years, and Rs 28,000/month for 3rd year consolidated",
+  "level": "consolidated",
+  "basic_min": 25000,
+  "basic_max": 28000,
+  "scale_type": "other"
+ },
+ "age": {
+  "cutoff_date": "2026-04-01",
+  "min": null,
+  "max": [
+   {
+    "category": "All",
+    "max": 28
+   }
+  ],
+  "notes": "Less than or equal to 28 years as on 1st April 2026."
+ },
+ "domicile_rule": "Indian citizen who is resident of Uttar Pradesh.",
+ "education": "M.Sc in Agriculture/Veterinary Science or B.E./B.Tech or M.Pharm or equivalent; 1st division in Graduation and Post Graduation.",
+ "physical_standards": null,
+ "selection_stages": [
+  {
+   "stage": "Screening committee shortlisting",
+   "details": "Qualified candidates intimated by email by 05.01.2027"
+  },
+  {
+   "stage": "Interview",
+   "details": "07.01.2027, 3:00 PM, Seminar Room, Dept of Microbiology, 3rd Floor, Academic Block"
+  }
+ ],
+ "exam_pattern": [],
+ "exam_duration": null,
+ "negative_marking": null,
+ "qualifying_marks": null,
+ "fee": [],
+ "key_dates": [
+  {
+   "event": "Notice date",
+   "date": "2026-12-14"
+  },
+  {
+   "event": "Last date to email application",
+   "date": "2026-12-31"
+  },
+  {
+   "event": "Shortlist intimation by email",
+   "date": "2027-01-05"
+  },
+  {
+   "event": "Interview",
+   "date": "2027-01-07 3:00 PM"
+  }
+ ],
+ "documents": [
+  "Application on plain paper with full biodata (Annexure I)",
+  "Self-attested mark sheets and certificates (high school to PG)",
+  "Experience certificate (if any)",
+  "Aadhaar/PAN copy for DOB",
+  "CV, originals and photocopies at interview"
+ ],
+ "photo_signature": null,
+ "gotchas": [
+  "Must be a resident of Uttar Pradesh.",
+  "1st division required in both graduation and post-graduation.",
+  "Age limit counted as on 1 April 2026, not the last date.",
+  "Attach Aadhaar/PAN for date-of-birth verification.",
+  "No TA/DA for interview."
+ ],
+ "page_errors": [],
+ "evidence": [
+  {
+   "fact": "Ref no and date 14/12/2026",
+   "where": "notice page 1"
+  },
+  {
+   "fact": "Pay, age, residence, qualification",
+   "where": "notice page 1"
+  },
+  {
+   "fact": "Dates 31/12/2026, 5/01/2027, 07/01/2027",
+   "where": "notice page 1"
+  }
+ ],
+ "not_found": [
+  "application fee",
+  "category-wise vacancy"
+ ]
+}

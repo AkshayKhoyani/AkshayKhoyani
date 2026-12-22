@@ -1,0 +1,61 @@
+{
+ "id": 7908,
+ "source_url": "https://ipa.org.in/upload/media/media-2026121114171237607851.pdf",
+ "org_full": "Indian Ports Association (IPA)",
+ "org_about": "Indian Ports Association is the apex body of the Major Ports of India, established in 1966 under the Societies Registration Act and functioning besides the Ministry of Ports, Shipping and Waterways. It facilitates port development, capacity enhancement, technology upgradation and port connectivity. Its application address is NBCC Place, Lodhi Road, New Delhi, and it has a Satellite Office in Mumbai.",
+ "state": "Maharashtra",
+ "posting_area": "Mumbai (IPA Satellite Office; also Head of the Cargo Facilitation Centre housed there)",
+ "advt_no": "IPA/PHRD/EDSO/2026",
+ "advt_date": "2026-12-11",
+ "posts_total": 1,
+ "post_breakdown": [{"post": "Executive Director (Satellite Office)", "count": 1}],
+ "category_breakdown": null,
+ "pay": {"text": "Rs.1,60,000-2,90,000/- (Industrial Dearness Allowance Pattern); pay scale of Rs. 1,60,000 - 2,90,000/- and allowances as per IDA Pattern or parent pay scale along with Deputation allowance apart from admissible allowances", "level": "IDA pattern scale Rs 1,60,000-2,90,000", "basic_min": 160000, "basic_max": 290000, "scale_type": "other"},
+ "age": {"cutoff_date": "2027-01-11", "min": null, "max": [{"category": "All", "max": 57}], "notes": "Upper age limit 57 years. The crucial date for determining eligibility is the last date of receipt of applications (11.01.2027)."},
+ "domicile_rule": null,
+ "education": null,
+ "physical_standards": null,
+ "selection_stages": [
+  {"stage": "Deputation selection on record", "details": "Applications through proper channel with cadre clearance; benchmark in overall grading of APARs for the last five years shall not be below 'Very Good'. No interview or test is described."}
+ ],
+ "exam_pattern": null,
+ "exam_duration": null,
+ "negative_marking": null,
+ "qualifying_marks": null,
+ "fee": null,
+ "key_dates": [
+  {"event": "Date of issue", "date": "2026-12-11"},
+  {"event": "Last date for receipt of application", "date": "2027-01-11 (17:00 hrs)"}
+ ],
+ "documents": [
+  "Duly filled application form (Annexure I)",
+  "Attested copies of APARs for the last 5 years (2021-22 to 2025-26), certified by an officer not below Dy. HOD of a Major Port or Under Secretary in GoI; 'No Report Certificate' where an APAR is pending",
+  "Statement showing year-wise APAR grading",
+  "Vigilance clearance certificate in the prescribed format (Annexure II)",
+  "Statement of major/minor penalties imposed during the last 10 years, if any",
+  "Cadre clearance / No Objection Certificate from present employer"
+ ],
+ "photo_signature": null,
+ "gotchas": [
+  "Application must go through proper channel with cadre clearance; direct applications are not the route.",
+  "APAR grading for each of the last five years must be at least 'Very Good'.",
+  "Email applications must use the subject line 'Application for the Post of Executive Director (Satellite Office)'.",
+  "Applications not in the prescribed format or without requisite annexures are summarily rejected.",
+  "An advance copy received by 11.01.2027 is considered even if the proper-channel copy arrives later.",
+  "For AIS/Central Group 'A' officers the post is not part of the central staffing scheme."
+ ],
+ "page_errors": [
+  "Page says the role will 'support DG Shipping' in the Coastal Cargo Promotion Scheme; the notice names the Nodal Implementing Agency as the 'Directorate General of Maritime Administration' (notice page 1, para 2).",
+  "Page meta sets eligibility to 'bachelor degree'; the notice prescribes no educational qualification - eligibility is by service grade/post and experience only (notice para 3)."
+ ],
+ "evidence": [
+  {"fact": "Advt IPA/PHRD/EDSO/2026 issued 11 Dec 2026", "where": "notice page 1"},
+  {"fact": "1 post, Mumbai, Rs 1,60,000-2,90,000 IDA, deputation", "where": "notice page 1"},
+  {"fact": "Last date 11.01.2027 17:00 hrs", "where": "notice page 1"},
+  {"fact": "Eligibility criteria and age 57", "where": "notice para 3"},
+  {"fact": "Tenure 3 years extendable by 2", "where": "notice para 5"},
+  {"fact": "APAR benchmark Very Good", "where": "notice para 10"},
+  {"fact": "Address and email ed.g@ipa.org.in", "where": "notice para 12"}
+ ],
+ "not_found": ["educational qualification", "application fee", "interview/selection procedure details", "age relaxation"]
+}

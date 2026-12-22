@@ -1,0 +1,53 @@
+{
+ "id": 7856,
+ "source_url": "https://tmc.gov.in/postmaster/DownloadFile.aspx?FileId=2788",
+ "org_full": "Homi Bhabha Cancer Hospital and Research Centre (HBCH&RC), Muzaffarpur; recruitment through M/s. SBC Exports Ltd. (outsourcing agency)",
+ "org_about": "Homi Bhabha Cancer Hospital and Research Centre is a cancer hospital at Umanagar, Muzaffarpur, Bihar. This walk-in is run by M/s. SBC Exports Ltd., an outsourcing agency that supplies manpower to HBCH&RC Muzaffarpur on contract basis. The notice is hosted on tmc.gov.in.",
+ "state": "Bihar",
+ "posting_area": "Homi Bhabha Cancer Hospital and Research Centre, Muzaffarpur (deployment through M/s. SBC Exports Ltd.)",
+ "advt_no": "OS/MUZ/2026/109",
+ "advt_date": "2026-12-14",
+ "posts_total": 1,
+ "post_breakdown": [{"post": "Scientific Officer (Hematopathology)", "count": 1}],
+ "category_breakdown": null,
+ "pay": {"text": "Rs. 35,000/- (Rupees Thirty Five Thousand only) monthly remuneration", "level": "consolidated monthly remuneration (outsourced contract)", "basic_min": 35000, "basic_max": 35000, "scale_type": "other"},
+ "age": {"cutoff_date": "2026-12-29", "min": null, "max": [{"category": "All", "max": 35}], "notes": "Age limit is as on the walk-in interview date. No relaxation is stated in the notice."},
+ "domicile_rule": null,
+ "education": "Essential: M.Sc. (Botany/ Zoology/ Biochemistry/ Applied Biology/ Life Sciences/ Biotechnology/ Microbiology/ Medical Microbiology/ Medical Genetics) or M.Tech (Biotechnology/Life Sciences) with minimum 60% marks from a recognized institute. B.Sc. & M.Sc. by distance, correspondence or open university courses are not considered. Desirable: at least 1 year experience in a Clinical Diagnostic Laboratory of a large hospital/Diagnostic Centre in Flowcytometry and Molecular Pathology/Molecular Biology; preference for proficiency in English, computer skills and Quality Assurance/Accreditation processes.",
+ "physical_standards": null,
+ "selection_stages": [
+  {"stage": "Walk-in interview", "details": "Tuesday 29.12.2026, reporting between 09.00 am and 10.00 am at HBCH&RC, Umanagar, Muzaffarpur"},
+  {"stage": "Online interview (outstation candidates)", "details": "On request by email by 24.12.2026, 3:00 p.m.; only shortlisted candidates who fulfil the norms are contacted"}
+ ],
+ "exam_pattern": null,
+ "exam_duration": null,
+ "negative_marking": null,
+ "qualifying_marks": null,
+ "fee": null,
+ "key_dates": [
+  {"event": "Advertisement date", "date": "2026-12-14"},
+  {"event": "Last date for email request for online interview", "date": "2026-12-24 (up to 3:00 p.m.)"},
+  {"event": "Walk-in interview", "date": "2026-12-29 (09.00 am to 10.00 am)"}
+ ],
+ "documents": ["Bio-data", "Recent passport size photograph", "PAN Card", "Aadhar Card", "Educational certificates in original", "Experience certificates in original", "One set of self-attested copies"],
+ "photo_signature": null,
+ "gotchas": [
+  "Reporting window is only 09.00 am to 10.00 am on 29.12.2026.",
+  "Degrees (B.Sc. & M.Sc.) earned by distance, correspondence or open university courses are not considered.",
+  "Minimum 60% marks in M.Sc./M.Tech is required.",
+  "Outstation candidates wanting an online interview must email all documents as a single PDF with the post name in the subject line by 24.12.2026, 3:00 p.m.",
+  "Accommodation will not be provided to outstation candidates.",
+  "This is an outsourced contract through M/s. SBC Exports Ltd., initially for six months and extendable if required."
+ ],
+ "page_errors": [
+  "Page labels the job type 'Central Govt Hospital (DAE)'; the notice does not mention DAE or central government - it only says M/s. SBC Exports Ltd. supplies manpower to HBCH&RC Muzaffarpur on contract basis (notice page 1)."
+ ],
+ "evidence": [
+  {"fact": "Advt OS/MUZ/2026/109 dated 14.12.2026", "where": "notice page 1"},
+  {"fact": "1 post, Rs 35,000/month, age 35 on interview date", "where": "notice page 1 table"},
+  {"fact": "Walk-in Tuesday 29.12.2026, 9-10 am", "where": "notice page 1"},
+  {"fact": "Online interview email request by 24.12.2026 3 pm to recruitment-hrd.hbchrcmzp@tmc.gov.in", "where": "notice page 1"},
+  {"fact": "Initial period six months, extendable", "where": "notice page 1"}
+ ],
+ "not_found": ["application fee", "age relaxation", "category-wise vacancies", "selection marks/criteria beyond interview"]
+}

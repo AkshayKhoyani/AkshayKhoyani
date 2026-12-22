@@ -1,0 +1,99 @@
+{
+ "id": 7672,
+ "source_url": "https://cazri.res.in/English/jobs/1srfdiv1-2026.pdf",
+ "org_full": "ICAR - Central Arid Zone Research Institute (CAZRI), Jodhpur",
+ "org_about": "ICAR-CAZRI is an institute of the Indian Council of Agricultural Research. Its Head Office is at Light Industrial Area, Jodhpur, Rajasthan.",
+ "state": "Rajasthan",
+ "posting_area": "NRSC and ICAR-CAZRI project, Division of Natural Resources (Division I), ICAR-CAZRI, Jodhpur",
+ "advt_no": null,
+ "advt_date": null,
+ "posts_total": 1,
+ "post_breakdown": [
+  {
+   "post": "Senior Research Fellow (SRF)",
+   "count": 1
+  }
+ ],
+ "category_breakdown": [],
+ "pay": {
+  "text": null,
+  "level": null,
+  "basic_min": null,
+  "basic_max": null,
+  "scale_type": "stipend"
+ },
+ "age": {
+  "cutoff_date": "2026-12-28",
+  "min": null,
+  "max": [
+   {
+    "category": "General",
+    "max": 35
+   }
+  ],
+  "notes": "35 years as on date of walk-in-interview; relaxation for SC/ST/OBC and women as per rules."
+ },
+ "domicile_rule": "Not stated.",
+ "education": "Postgraduate degree in Agricultural Meteorology/Agricultural Physics/Soil and Water Conservation Engineering/Geoinformatics/GIS and Remote Sensing; NET/GATE qualification as per ICAR rules. Desirable: statistical/mathematical data processing and programming (R/IDL/MatLab/Python/QGIS/ArcGIS).",
+ "physical_standards": null,
+ "selection_stages": [
+  {
+   "stage": "Walk-in interview",
+   "details": "11:00 AM, 28 December 2026, Head Office, Division of Natural Resources (Division I), ICAR-CAZRI, Jodhpur"
+  }
+ ],
+ "exam_pattern": [],
+ "exam_duration": null,
+ "negative_marking": null,
+ "qualifying_marks": null,
+ "fee": [],
+ "key_dates": [
+  {
+   "event": "Walk-in interview",
+   "date": "2026-12-28 11:00 AM"
+  },
+  {
+   "event": "Position valid up to",
+   "date": "2027-03-31 (subject to funds)"
+  }
+ ],
+ "documents": [
+  "Bio-data on plain paper, signed, with recent colour passport photo",
+  "Original educational certificates and attested copies",
+  "Two character testimonials from gazetted officers",
+  "Relevant publications",
+  "Brief of PG research work",
+  "NOC from employer (if employed)",
+  "Original experience certificate, if any",
+  "Declaration about relatives employed in ICAR/CAZRI"
+ ],
+ "photo_signature": "Recent colour passport size photograph pasted on the signed bio-data.",
+ "gotchas": [
+  "Bring two character testimonials from gazetted officers.",
+  "Declaration regarding any relative employed in ICAR/CAZRI is required.",
+  "Experience less than six months will not be considered (application format).",
+  "Position only up to 31 March 2027, subject to funds.",
+  "No TA/DA for interview."
+ ],
+ "page_errors": [],
+ "evidence": [
+  {
+   "fact": "1 SRF post, qualifications, age 35",
+   "where": "notice page 1"
+  },
+  {
+   "fact": "Walk-in 11:00 on 28.12.2026",
+   "where": "notice page 1"
+  },
+  {
+   "fact": "Documents list",
+   "where": "notice page 1"
+  }
+ ],
+ "not_found": [
+  "fellowship amount",
+  "advertisement number",
+  "notice date",
+  "application fee"
+ ]
+}

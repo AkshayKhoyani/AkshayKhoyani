@@ -1,0 +1,101 @@
+{
+ "id": 7047,
+ "source_url": "https://nams-india.in/downloads/Adv.%20%E2%80%93%20NAMS%20Admin%20Lower%20Division%20Clerk.pdf",
+ "org_full": "National Academy of Medical Sciences (India)",
+ "org_about": "The National Academy of Medical Sciences (India) is an autonomous organisation under the Ministry of Health & Family Welfare, Government of India. It is located at NAMS House, Ansari Nagar, Mahatma Gandhi Marg, New Delhi - 110029.",
+ "state": "Delhi",
+ "posting_area": "National Academy of Medical Sciences (India), New Delhi",
+ "advt_no": "NAMS/Admn/ Lower Division Clerk /2026",
+ "advt_date": "2026-11-05",
+ "posts_total": 2,
+ "post_breakdown": [
+  {
+   "post": "Lower Division Clerk (Group C, regular)",
+   "count": 2
+  }
+ ],
+ "category_breakdown": [],
+ "pay": {
+  "text": "Grade Pay : Rs. 1900/-",
+  "level": "Grade Pay Rs. 1900",
+  "basic_min": null,
+  "basic_max": null,
+  "scale_type": "other"
+ },
+ "age": {
+  "cutoff_date": null,
+  "min": null,
+  "max": [
+   {
+    "category": "All",
+    "max": 40
+   }
+  ],
+  "notes": "Below 40 years. Relaxable up to 45 years in case of suitable candidate. No cut-off date stated."
+ },
+ "domicile_rule": "Not stated; the proforma asks for citizenship (Indian/Foreigner).",
+ "education": "(i) 12th class or equivalent from a recognised Board/University; (ii) typing speed of 35 w.p.m. in English or 30 w.p.m. in Hindi on computer; (iii) knowledge of computer.",
+ "physical_standards": null,
+ "selection_stages": [
+  {
+   "stage": "Direct recruitment",
+   "details": "Method of recruitment: Direct Recruitment. Test/interview details not stated. Probation: two years."
+  }
+ ],
+ "exam_pattern": [],
+ "exam_duration": null,
+ "negative_marking": null,
+ "qualifying_marks": null,
+ "fee": [],
+ "key_dates": [
+  {
+   "event": "Advertisement date",
+   "date": "2026-11-05"
+  },
+  {
+   "event": "Last date for receipt of applications",
+   "date": "2026-12-24 (05:00 PM)"
+  }
+ ],
+ "documents": [
+  "Application in the prescribed bio-data proforma",
+  "Experience certificates",
+  "Recent passport-size photograph pasted on the form, signed across",
+  "Signed self-certificate and declaration (no vigilance/disciplinary proceedings pending)"
+ ],
+ "photo_signature": "Recent passport-size photograph pasted on the proforma, duly signed across the photo.",
+ "gotchas": [
+  "Typing speed is on computer: 35 w.p.m. English or 30 w.p.m. Hindi.",
+  "Applications must reach by 24 December 2026, 05:00 PM, by e-mail (namsaca01@gmail.com) or by post to The Secretary, NAMS.",
+  "Use the prescribed bio-data proforma and attach experience certificates.",
+  "Upper age is below 40 years; relaxation up to 45 years only in case of a suitable candidate.",
+  "Two-year probation period.",
+  "The declaration requires certifying that no vigilance or disciplinary proceedings are pending."
+ ],
+ "page_errors": [],
+ "evidence": [
+  {
+   "fact": "2 LDC posts, Group C, Grade Pay Rs 1900",
+   "where": "notice page 1"
+  },
+  {
+   "fact": "Age below 40, relaxable to 45",
+   "where": "notice page 1"
+  },
+  {
+   "fact": "Last date 24.12.2026 5 PM; email or post",
+   "where": "notice page 1"
+  },
+  {
+   "fact": "Probation two years; direct recruitment",
+   "where": "notice page 1"
+  }
+ ],
+ "not_found": [
+  "application fee",
+  "category-wise vacancies",
+  "age cut-off date",
+  "pay level / pay matrix (only Grade Pay 1900 given; page's 'Pay Level-2' is the standard 7th CPC equivalent, not stated in notice)",
+  "selection test/interview details"
+ ]
+}

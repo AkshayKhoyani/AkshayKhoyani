@@ -1,0 +1,93 @@
+{
+ "id": 7626,
+ "source_url": "https://theallahabadmuseum.com/pdf/Advertisement_14_12_2026.pdf",
+ "org_full": "Allahabad Museum (Allahabad Museum Society), under the aegis of Ministry of Culture, Government of India",
+ "org_about": "Allahabad Museum functions under the aegis of the Ministry of Culture, Government of India, and the Director's post is under the Allahabad Museum Society. It is located at Chandrashekhar Azad Park, Kamla Nehru Road, Prayagraj-211002, Uttar Pradesh.",
+ "state": "Uttar Pradesh",
+ "posting_area": "Allahabad Museum, Prayagraj",
+ "advt_no": null,
+ "advt_date": null,
+ "posts_total": 1,
+ "post_breakdown": [
+  {
+   "post": "Director",
+   "count": 1
+  }
+ ],
+ "category_breakdown": null,
+ "pay": {
+  "text": "Pay Band-4: Rs. 37400-67000 plus Grade-Pay of Rs. 8700/- (Pay Matrix Level-13), Group-'A'; allowances as per Central Government rules",
+  "level": "Pay Matrix Level-13 (PB-4 + GP 8700)",
+  "basic_min": null,
+  "basic_max": null,
+  "scale_type": "central_7cpc"
+ },
+ "age": {
+  "cutoff_date": "2027-01-11",
+  "min": null,
+  "max": [
+   {
+    "category": "All (deputation incl. short term contract)",
+    "max": 56
+   }
+  ],
+  "notes": "Maximum age for appointment by deputation (including short term contract) not exceeding 56 years as on the closing date of receipt of applications."
+ },
+ "domicile_rule": "Open only to officers of Central or State Government, Universities, recognized Research Institutions or Autonomous organizations of Central/State Government (deputation).",
+ "education": "Officers holding (i) analogous posts on regular basis, or (ii) 5 years regular service in PB-3 Rs 15600-39100 + GP 7600 or equivalent, or (iii) 10 years regular service in PB-3 Rs 15600-39100 + GP 6600 or equivalent; AND Essential: (1) Master's degree from a recognized university in History or Archaeology or Museology or History of Art or Fine Arts or Sanskrit or Pali or Prakrit or Persian; (2) 10 years experience at a level of Curator or above in a Museum of National or International repute including 5 years administrative experience in a responsible post; (3) evidence of published research work. Desirable: study of museum practices abroad; P.G. Diploma in Museology or equivalent or Management.",
+ "physical_standards": null,
+ "selection_stages": null,
+ "exam_pattern": null,
+ "exam_duration": null,
+ "negative_marking": null,
+ "qualifying_marks": null,
+ "fee": null,
+ "key_dates": [
+  {
+   "event": "Last date for receipt of application (by Speed-Post, through proper channel)",
+   "date": "2027-01-11"
+  }
+ ],
+ "documents": [
+  "Application in proforma (Annexure-II) with recent passport size photograph affixed",
+  "Employer's forwarding note certifying correctness, vigilance clearance, integrity, no penalty in last 10 years, cadre clearance, no disciplinary case",
+  "Copy of last 5 years APAR (CR dossier per Hindi version)"
+ ],
+ "photo_signature": "Passport size recent photograph to be affixed on the proforma",
+ "gotchas": [
+  "Only serving officers on deputation (incl. short term contract) can apply - application must be forwarded by the employer through proper channel.",
+  "Must reach by Speed-Post on or before 11.01.2027; late or incomplete applications are not considered.",
+  "Once applied, officers will not be allowed to withdraw the application.",
+  "Age limit 56 years is counted on the closing date (11.01.2027).",
+  "Deputation period ordinarily not to exceed five years.",
+  "Experience needed: 10 years at Curator level or above including 5 years administrative experience, plus evidence of published research."
+ ],
+ "page_errors": [
+  "'Selection Process' states selection is 'by the competent authority on the recommendation of the Selection Committee'; the notice does not describe a selection procedure - the Selection Committee appears only in the relaxation notes (Notes 1-2, page 3)."
+ ],
+ "evidence": [
+  {
+   "fact": "1 post Director, PB-4 + GP 8700, Level-13, Group A",
+   "where": "notice pages 1-3"
+  },
+  {
+   "fact": "Deputation incl. short term contract; max age 56",
+   "where": "notice page 3"
+  },
+  {
+   "fact": "Last date 11.01.2027 by Speed-Post",
+   "where": "notice pages 1-3"
+  },
+  {
+   "fact": "Annexure-II proforma and forwarding note",
+   "where": "notice page 4-5"
+  }
+ ],
+ "not_found": [
+  "Advertisement number",
+  "Advertisement date (only the PDF file name shows 14_12_2026)",
+  "Application fee",
+  "Selection method",
+  "7th CPC basic pay figures (only Level-13 stated)"
+ ]
+}

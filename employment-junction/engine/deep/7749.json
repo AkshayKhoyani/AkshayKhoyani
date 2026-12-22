@@ -1,0 +1,118 @@
+{
+ "id": 7749,
+ "source_url": "https://ncert.nic.in/pdf/announcement/vacancies/projectstaffvacancy/dess_jpf_618_en.pdf",
+ "org_full": "National Council of Educational Research and Training (NCERT) - Department of Education in Social Sciences (DESS)",
+ "org_about": "NCERT (Rashtriya Shaikshik Anusandhan aur Prashikshan Parishad) is located at Sri Aurobindo Marg, New Delhi - 110016. This walk-in is held by its Department of Education in Social Sciences (DESS) for a project on developing Social Sciences textbooks for Grades IX and X.",
+ "state": "Delhi",
+ "posting_area": "DESS, NCERT, New Delhi (project 5.14)",
+ "advt_no": "F.No. 5-14/2026-27/DESS/PAC Prog./618-657",
+ "advt_date": "2026-12-11",
+ "posts_total": 1,
+ "post_breakdown": [
+  {
+   "post": "Junior Project Fellow (JPF) - Project code 5.14, Development of Textbooks of Social Sciences, Grade IX and X",
+   "count": 1
+  }
+ ],
+ "category_breakdown": null,
+ "pay": {
+  "text": "Rs. 37,000/- Per Month (NET/PhD Qualified Candidate, Consolidated and fixed); Rs. 35,000/- Per Month (Non-NET Candidate, Consolidated and fixed)",
+  "level": "consolidated fixed fellowship",
+  "basic_min": 35000,
+  "basic_max": 37000,
+  "scale_type": "stipend"
+ },
+ "age": {
+  "cutoff_date": null,
+  "min": null,
+  "max": [
+   {
+    "category": "General",
+    "max": 40
+   }
+  ],
+  "notes": "Below 40 years (Relaxation as per GOI). Cut-off date not stated."
+ },
+ "domicile_rule": null,
+ "education": "Essential: Master Degree in Social Science with minimum 55% marks. SC/ST/PH candidates are eligible with minimum 50% marks in relevant subject. Desirable: (1) basic knowledge of computer, proficiency in MS Office, data processing, preparing reports, etc.; (2) good communication and writing skills in Hindi and English.",
+ "physical_standards": null,
+ "selection_stages": [
+  {
+   "stage": "Registration",
+   "details": "22.12.2026, 9.30 to 11.00 AM"
+  },
+  {
+   "stage": "Walk-in interview",
+   "details": "22.12.2026 from 11.00 AM at Conference Room, 3rd Floor, DESS, Janaki Ammal Khand, NCERT; after 11.00 AM no candidate will be entertained"
+  }
+ ],
+ "exam_pattern": null,
+ "exam_duration": null,
+ "negative_marking": null,
+ "qualifying_marks": null,
+ "fee": null,
+ "key_dates": [
+  {
+   "event": "Advertisement date",
+   "date": "2026-12-11"
+  },
+  {
+   "event": "Walk-in registration",
+   "date": "2026-12-22, 9.30 to 11.00 AM"
+  },
+  {
+   "event": "Interview",
+   "date": "2026-12-22, 11.00 AM"
+  },
+  {
+   "event": "Tenure ends",
+   "date": "Up to 2027-03-31 or till the tenure of the project, whichever is earlier"
+  }
+ ],
+ "documents": [
+  "Application form (Annexure I)",
+  "Attested copy of salary slip/bank statement/ITR where claimed experience (remuneration Rs. 40,000 and above) is an essential condition",
+  "Application forwarded through employer or No Objection Certificate for candidates working elsewhere"
+ ],
+ "photo_signature": null,
+ "gotchas": [
+  "Entry closes at 11.00 AM - after that no candidate will be entertained.",
+  "Pay differs: Rs 37,000 only for NET/PhD qualified; non-NET get Rs 35,000.",
+  "55% in Master's needed (50% only for SC/ST/PH).",
+  "Employed candidates must route the application through the employer or bring an NOC.",
+  "Time spent on MPhil/PhD does not count as teaching or research experience.",
+  "No TA/DA; selected candidate must join immediately; no claim to regular NCERT employment."
+ ],
+ "page_errors": [
+  "Page ('How to Apply') tells candidates to keep original certificates with self-attested copies; the notice (pages 1-2) does not ask for originals or self-attested copies - it only mentions the Annexure I form, salary slip/bank statement/ITR for claimed experience, and employer forwarding/NOC.",
+  "Selection Process lists 'Registration and document check'; the notice (page 1) only states Registration 9.30-11.00 AM and interview at 11.00 AM - no document check stage is mentioned."
+ ],
+ "evidence": [
+  {
+   "fact": "1 JPF, project 5.14, dated 11.12.2026",
+   "where": "notice page 1"
+  },
+  {
+   "fact": "55% / 50% SC/ST/PH, below 40",
+   "where": "notice page 1 table"
+  },
+  {
+   "fact": "Rs 37,000 NET/PhD, Rs 35,000 non-NET",
+   "where": "notice page 1 table"
+  },
+  {
+   "fact": "Registration 9.30-11.00, interview 11 AM, venue",
+   "where": "notice page 1 table"
+  },
+  {
+   "fact": "Notes 1-8 (Annexure I, NOC, no TA/DA, join immediately)",
+   "where": "notice page 2"
+  }
+ ],
+ "not_found": [
+  "Age cut-off date",
+  "Application fee",
+  "Category-wise reservation",
+  "Annexure I form is referred to but not included in the 2-page PDF"
+ ]
+}

@@ -1,0 +1,103 @@
+{
+ "id": 7687,
+ "source_url": "https://nmi.gov.in/downloads/Vacancy_Project%20Assistant.pdf",
+ "org_full": "Indian Institute of Heritage (IIH), Noida - Department of History of Art",
+ "org_about": "The Indian Institute of Heritage is located at A-19, Institutional Area, Sector-62, Noida-201309, Uttar Pradesh. This notice from its Department of History of Art is for a project on Jain Pata conservation funded by DST's Scientific and Heritage Research Initiative (SHRI) and guided by IIT Delhi.",
+ "state": "Uttar Pradesh",
+ "posting_area": "Department of History of Art, IIH, Noida (DST SHRI project)",
+ "advt_no": "Ref.No. 27(19)/2024-IIH",
+ "advt_date": "2026-12-15",
+ "posts_total": 1,
+ "post_breakdown": [
+  {
+   "post": "Project Assistant (contractual) - project 'Illuminating Heritage: A Comprehensive Approach to Jain Pata Conservation'",
+   "count": 1
+  }
+ ],
+ "category_breakdown": null,
+ "pay": {
+  "text": "The consolidated monthly remuneration shall be Rs. 25,000/- Plus 20% HRA per month",
+  "level": "consolidated project remuneration",
+  "basic_min": 25000,
+  "basic_max": 25000,
+  "scale_type": "stipend"
+ },
+ "age": {
+  "cutoff_date": null,
+  "min": null,
+  "max": [
+   {
+    "category": "All",
+    "max": 35
+   }
+  ],
+  "notes": "Not to exceed 35 years 'on the last date of issue of this advertisement'. Relaxation for deserving candidates, if any, at the sole discretion of the competent authority of IIH."
+ },
+ "domicile_rule": null,
+ "education": "Essential: Master's Degree with a minimum of 55% marks in History of Art. Desirable: good working knowledge of MS Office and Google Workspace, etc.",
+ "physical_standards": null,
+ "selection_stages": [
+  {
+   "stage": "Verification of original certificates",
+   "details": "On reporting; only eligible candidates allowed to appear for interview"
+  },
+  {
+   "stage": "Walk-in interview",
+   "details": "22.12.2026, reporting 01.30 PM; application forms not accepted after 02.00 PM"
+  }
+ ],
+ "exam_pattern": null,
+ "exam_duration": null,
+ "negative_marking": null,
+ "qualifying_marks": null,
+ "fee": null,
+ "key_dates": [
+  {
+   "event": "Notice date",
+   "date": "2026-12-15"
+  },
+  {
+   "event": "Walk-in interview",
+   "date": "2026-12-22, reporting 01.30 PM (forms not accepted after 02.00 PM)"
+  }
+ ],
+ "documents": [
+  "Filled application form (prescribed format)",
+  "Updated resume",
+  "Self-attested copies of educational qualification and experience certificates",
+  "Original and copy of identity proof (Aadhar Card / PAN Card / Voter-ID) - mandatory"
+ ],
+ "photo_signature": null,
+ "gotchas": [
+  "Application forms will not be accepted after 02.00 PM on 22.12.2026.",
+  "Original ID proof (Aadhaar/PAN/Voter-ID) plus a copy is mandatory.",
+  "Master's must be in History of Art with at least 55%.",
+  "Original certificates are verified first; only eligible candidates may be interviewed.",
+  "Engagement is initially for one year, extendable up to two years or until completion of the project."
+ ],
+ "page_errors": [],
+ "evidence": [
+  {
+   "fact": "Ref.No. 27(19)/2024-IIH dated 15-12-2026, 1 Project Assistant",
+   "where": "notice page 1"
+  },
+  {
+   "fact": "Rs 25,000 + 20% HRA",
+   "where": "notice page 1"
+  },
+  {
+   "fact": "Age 35, 55% MA History of Art",
+   "where": "notice page 1"
+  },
+  {
+   "fact": "Walk-in 22.12.2026, 1.30 PM, Sector-62 Noida",
+   "where": "notice page 1"
+  }
+ ],
+ "not_found": [
+  "Application fee",
+  "Reservation",
+  "Exact age cut-off date (wording 'last date of issue of this advertisement')",
+  "Application form (referred to as 'given below' but not in the 1-page PDF)"
+ ]
+}

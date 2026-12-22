@@ -1,0 +1,56 @@
+{
+ "id": 7715,
+ "source_url": "https://api.amu.ac.in/storage/file/8010/notice-and-circular/1797233633.pdf",
+ "org_full": "Aligarh Muslim University - Faculty of Unani Medicine (Office of the Dean), Ajmal Khan Tibbiya College",
+ "org_about": "The Faculty of Unani Medicine of Aligarh Muslim University, Aligarh - 202001 (Uttar Pradesh) runs Ajmal Khan Tibbiya College. This local advertisement is issued by the Office of the Dean, Faculty of Unani Medicine, for a temporary teaching post in the Department of Kulliyat.",
+ "state": "Uttar Pradesh",
+ "posting_area": "Department of Kulliyat, Faculty of Unani Medicine, Ajmal Khan Tibbiya College, AMU, Aligarh",
+ "advt_no": "Local Advertisement No. 16/2026 (Dispatch No. 681/FUM)",
+ "advt_date": "2026-12-14",
+ "posts_total": 1,
+ "post_breakdown": [{"post": "Assistant Professor (Temporary) - Kulliyat", "count": 1}],
+ "category_breakdown": null,
+ "pay": null,
+ "age": {"cutoff_date": null, "min": null, "max": [], "notes": "As per the letter of President, MARBISM, NCISM, Ministry of AYUSH (Ref. No. 3/2025/MARB/General Matters, dated 13.02.2025) on relaxation in the maximum age limit in MSE 2022 for Assistant Professor in ASU&SR colleges. No age figure is printed."},
+ "domicile_rule": "Indian Nationals (including OCI Cardholders under Section-7A of the Citizenship Act, 1955).",
+ "education": "Postgraduate degree in the concerned specialty from a recognized university included in the Second Schedule of the IMCC Act, 1970 or recognized under section 35 of the Act, with valid registration with the State Board/Council or Central/National registration by the Board of Ethics and Registration for ISM, NCISM (registration not applicable for non-medical teachers) - per Gazette Notification No. 764 dated 26 September 2024, Regulation 32. No teaching experience required for Assistant Professor, but must have qualified the National Teachers Eligibility Test (NTET) conducted by NCISM.",
+ "physical_standards": null,
+ "selection_stages": [
+  {"stage": "Scrutiny and shortlisting", "details": "University may restrict the number called for interview; list of eligible candidates displayed at amu.ac.in Faculty of Unani Medicine notice page; call letters only to shortlisted"},
+  {"stage": "Interview", "details": "Notified separately; held in the Chamber of the Dean, Faculty of Unani Medicine, AMU, Aligarh; no TA/DA"}
+ ],
+ "exam_pattern": null,
+ "exam_duration": null,
+ "negative_marking": null,
+ "qualifying_marks": null,
+ "fee": [{"category": "All (per application form)", "amount": "Rs. 500/- non-refundable processing fee, online only"}, {"category": "PwD (with authentic disability certificate on prescribed proforma)", "amount": "Exempted"}],
+ "key_dates": [
+  {"event": "Advertisement date", "date": "2026-12-14"},
+  {"event": "Last date - online application", "date": "2026-12-23 (Wednesday), 00.00 Hours"},
+  {"event": "Last date - hard copy in the office of the Dean, Faculty of Unani Medicine", "date": "2026-12-30 (Wednesday), 04.00 PM"},
+  {"event": "Interview", "date": "To be notified separately"}
+ ],
+ "documents": ["Printout of online application (A4) signed with recent front-facing photograph", "High School Certificate", "Mark sheet and degree of Graduation", "Mark sheet and degree of Post-Graduation", "Mark sheet and degree of Ph.D.", "Certificates", "No Objection Certificate from present employer (if employed at time of interview)", "NCISM Teacher's Code (if held) at interview", "NTET (AYUSH) certificate with scorecard (new candidates)", "Disability certificate on Appendix-I proforma (PwD)"],
+ "photo_signature": "Signature and front-facing recent photograph to be pasted on the printed application form",
+ "gotchas": [
+  "Online deadline is printed as 23.12.2026 at 00.00 Hours - effectively the start of 23 December, so do not wait until the day itself.",
+  "The printed form with self-attested documents must physically reach the Dean's office by 30.12.2026, 4 PM, with the post, advertisement number and date super-scribed on the top-left of the cover.",
+  "Missing self-attested copies of the mandatory documents leads to summary rejection.",
+  "NTET (NCISM) qualification is mandatory; new candidates must present the NTET certificate with scorecard.",
+  "Eligibility is reckoned as on the last date of submission; documents cannot be added later.",
+  "No TA/DA for the interview."
+ ],
+ "page_errors": [
+  "Page says allied PG specialties are accepted 'e.g. Manafeul Aza -> Kulliyat Tib and Mahiyatul Amraz -> Moalajat or Kulliyat Tib', implying those PG holders can teach Kulliyat. The notice's table works the other way: holders of a PG in Kulliyate Tib (column 3) are eligible to teach Manafeul Aza / Mahiyatul Amraz (column 2) (notice page 1, table under Regulation 32(1)(b)).",
+  "Page gives the online last date as '23 December 2026' without the time; the notice says 23.12.2026 at 00.00 Hours (notice page 1)."
+ ],
+ "evidence": [
+  {"fact": "Local Advt 16/2026 dated 14-12-2026; Kulliyat 01 post", "where": "notice page 1 (read from image)"},
+  {"fact": "Online 23.12.2026 00.00 Hours; hard copy 30.12.2026 04.00 PM", "where": "notice page 1 (read from image)"},
+  {"fact": "NTET required, no teaching experience", "where": "notice page 1, Experience (d)"},
+  {"fact": "Age as per MARBISM letter 13.02.2025", "where": "notice page 1"},
+  {"fact": "Rs 500 fee, PwD exempt; online at careers.amuonline.ac.in", "where": "notice page 2"},
+  {"fact": "Mandatory document list", "where": "notice page 2, item 7"}
+ ],
+ "not_found": ["pay/salary", "specific age limit figure", "interview date", "category reservation"]
+}

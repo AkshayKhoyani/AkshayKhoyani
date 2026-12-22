@@ -1,0 +1,119 @@
+{
+ "id": 7829,
+ "source_url": "https://tmc.gov.in/postmaster/DownloadFile.aspx?FileId=2787",
+ "org_full": "Homi Bhabha Cancer Hospital and Research Centre (HBCH&RC), Muzaffarpur; recruitment by M/s. SBC Exports Ltd. (outsourcing agency)",
+ "org_about": "Homi Bhabha Cancer Hospital and Research Centre is a cancer hospital at Umanagar, Muzaffarpur, Bihar - 842004; the notice is hosted on the Tata Memorial Centre website (tmc.gov.in). This walk-in is held by M/s. SBC Exports Ltd., which describes itself as the outsourcing agency that supplies manpower to HBCH&RC Muzaffarpur on contract basis.",
+ "state": "Bihar",
+ "posting_area": "Homi Bhabha Cancer Hospital and Research Centre, Muzaffarpur (deployment through M/s. SBC Exports Ltd.)",
+ "advt_no": "OS/MUZ/2026/108",
+ "advt_date": "2026-12-14",
+ "posts_total": 1,
+ "post_breakdown": [
+  {
+   "post": "Scientific Officer (Microbiology)",
+   "count": 1
+  }
+ ],
+ "category_breakdown": null,
+ "pay": {
+  "text": "Rs. 35,000/- (Rupees Thirty Five Thousand only) monthly remuneration",
+  "level": "consolidated monthly remuneration (outsourced contract)",
+  "basic_min": 35000,
+  "basic_max": 35000,
+  "scale_type": "other"
+ },
+ "age": {
+  "cutoff_date": "2026-12-28",
+  "min": null,
+  "max": [
+   {
+    "category": "All",
+    "max": 30
+   }
+  ],
+  "notes": "Age limit 30 years as on Walk-In-Interview date. No relaxation is mentioned."
+ },
+ "domicile_rule": null,
+ "education": "Essential: M.Sc. (Microbiology / Biotechnology) with minimum 50% and degree or Diploma in Medical Laboratory Technology (M.L.T.) from recognized institute. Essential experience: 1 year experience in an institutional clinical Microbiology Department.",
+ "physical_standards": null,
+ "selection_stages": [
+  {
+   "stage": "Walk-in interview",
+   "details": "Monday 28.12.2026, reporting between 09.00 am and 10.00 am at HBCH&RC, Umanagar, Muzaffarpur"
+  },
+  {
+   "stage": "Online interview (outstation candidates)",
+   "details": "Only shortlisted candidates who fulfil the norms will be contacted for online interview after emailing documents by 24.12.2026, 3:00 p.m."
+  }
+ ],
+ "exam_pattern": null,
+ "exam_duration": null,
+ "negative_marking": null,
+ "qualifying_marks": null,
+ "fee": null,
+ "key_dates": [
+  {
+   "event": "Advertisement date",
+   "date": "2026-12-14"
+  },
+  {
+   "event": "Last date for email request for online interview",
+   "date": "2026-12-24 up to 3:00 p.m."
+  },
+  {
+   "event": "Walk-in interview",
+   "date": "2026-12-28 (Monday), 09.00 am to 10.00 am"
+  }
+ ],
+ "documents": [
+  "Bio-data",
+  "Recent passport size photograph",
+  "PAN Card",
+  "Aadhar Card",
+  "Educational and Experience Certificates in original",
+  "One set of self-attested copies",
+  "Outstation (online) candidates: resume with educational certificates, experience certificates and copy of Aadhar & PAN in a single PDF file"
+ ],
+ "photo_signature": null,
+ "gotchas": [
+  "Reporting window is only 09.00 am to 10.00 am on 28.12.2026.",
+  "Age limit is 30 years counted on the walk-in interview date.",
+  "M.Sc. alone is not enough: an MLT degree or diploma AND 1 year experience in an institutional clinical Microbiology department are both essential.",
+  "Online-interview requests must mention the post name in the email subject and send all documents as ONE PDF to recruitment-hrd.hbchrcmzp@tmc.gov.in by 24.12.2026, 3:00 p.m.",
+  "No accommodation is provided to outstation candidates.",
+  "The engagement is through the outsourcing agency M/s. SBC Exports Ltd., initially for six months (extendable if required)."
+ ],
+ "page_errors": [
+  "Page labels the job 'Central Govt Hospital (DAE)' and calls HBCH&RC 'a unit of Tata Memorial Centre'; the notice (page 1) says neither - it is a walk-in by M/s. SBC Exports Ltd., an outsourcing agency supplying manpower to HBCH&RC Muzaffarpur on contract basis. Remove the DAE/central-govt label or attribute it to the official TMC website, not the notice."
+ ],
+ "evidence": [
+  {
+   "fact": "Advt OS/MUZ/2026/108 dated 14.12.2026",
+   "where": "notice page 1"
+  },
+  {
+   "fact": "1 post, Rs 35,000, age 30",
+   "where": "notice page 1 table"
+  },
+  {
+   "fact": "Walk-in Monday 28.12.2026, 09.00-10.00 am",
+   "where": "notice page 1"
+  },
+  {
+   "fact": "Email requests by 24.12.2026 3 pm",
+   "where": "notice page 1"
+  },
+  {
+   "fact": "Six months, extendable",
+   "where": "notice page 1"
+  }
+ ],
+ "not_found": [
+  "Category-wise reservation",
+  "Age relaxation",
+  "Application fee",
+  "Selection criteria/marks",
+  "Organisational parent (DAE/TMC unit) is not stated in the notice itself",
+  "Experience certificate format"
+ ]
+}

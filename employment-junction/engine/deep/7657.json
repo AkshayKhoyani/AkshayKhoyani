@@ -1,0 +1,89 @@
+{
+ "id": 7657,
+ "source_url": "https://www.iitrpr.ac.in/api/v2/files/download/245",
+ "org_full": "Indian Institute of Technology Ropar",
+ "org_about": "Indian Institute of Technology Ropar is a technical institute; this advertisement (R&D AD-01) is for a JRF on an Institute Research Initiation Support (IRIS) grant project under Dr. Aaditya Pandey, whose office is C204, SAB, IIT Ropar.",
+ "state": "Punjab",
+ "posting_area": "IIT Ropar (lab of Dr. Aaditya Pandey, C204, SAB)",
+ "advt_no": "R&D AD - 01",
+ "advt_date": null,
+ "posts_total": 1,
+ "post_breakdown": [
+  {
+   "post": "Junior Research Fellow (JRF) - IRIS project",
+   "count": 1
+  }
+ ],
+ "category_breakdown": null,
+ "pay": {
+  "text": "37000 pm +HRA",
+  "level": "fellowship",
+  "basic_min": 37000,
+  "basic_max": 37000,
+  "scale_type": "stipend"
+ },
+ "age": {
+  "cutoff_date": null,
+  "min": null,
+  "max": [],
+  "notes": "No age limit stated."
+ },
+ "domicile_rule": null,
+ "education": "1. Candidate must be GATE/NET qualified. 2. MTech (Preferably in Chemical/Mechanical/Polymer or similar field).",
+ "physical_standards": null,
+ "selection_stages": [
+  {
+   "stage": "Online interview",
+   "details": "Link shared only with shortlisted candidates; time slot notified by email after 25 December 2026"
+  }
+ ],
+ "exam_pattern": null,
+ "exam_duration": null,
+ "negative_marking": null,
+ "qualifying_marks": null,
+ "fee": null,
+ "key_dates": [
+  {
+   "event": "Last date to apply",
+   "date": "2026-12-25"
+  },
+  {
+   "event": "Interview intimation",
+   "date": "By email after 25 December 2026"
+  }
+ ],
+ "documents": [
+  "Detailed CV with a recent passport-size photograph embedded",
+  "Scanned copies of academic transcripts/certificates",
+  "Proof of GATE/NET qualification"
+ ],
+ "photo_signature": "Recent passport-size photograph embedded in the CV",
+ "gotchas": [
+  "All documents must go in a single PDF file.",
+  "Subject line must be 'Application for JRF – IRIS/CH'.",
+  "GATE/NET qualification is compulsory and its proof must be attached.",
+  "Interview link goes only to shortlisted candidates - check email and spam after 25 December 2026.",
+  "Tenure is 1 year or till the appointment of PhD/project staff under the PI."
+ ],
+ "page_errors": [],
+ "evidence": [
+  {
+   "fact": "R&D AD-01, 1 JRF, IRIS project, PI Dr Aaditya Pandey",
+   "where": "notice page 1"
+  },
+  {
+   "fact": "37000 pm + HRA; last date 25/12/2026",
+   "where": "notice page 1 table"
+  },
+  {
+   "fact": "Online interview for shortlisted",
+   "where": "notice page 1"
+  }
+ ],
+ "not_found": [
+  "Advertisement date",
+  "Age limit",
+  "Application fee",
+  "Department name (subject line suffix 'CH' only)"
+ ]
+}

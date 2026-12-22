@@ -1,0 +1,94 @@
+{
+ "id": 7720,
+ "source_url": "https://cdn.s3waas.gov.in/s3be3159ad04564bfb90db9e32851ebf9c/uploads/2026/11/17972505579674.pdf",
+ "org_full": "Office of the Collector and District Magistrate, Bharuch",
+ "org_about": "The Collector and District Magistrate's office, Bharuch is the district administration office in Gujarat. It is at Extra Chitnis Branch, First Floor, Jilla Seva Sadan, Bharuch - 392001.",
+ "state": "Gujarat",
+ "posting_area": "Special POCSO Court, District Court, Bharuch",
+ "advt_no": "MAG-2/Nimnuk/Vashi/921/2026 (Letter No. BHR/0280/12/2026)",
+ "advt_date": "2026-12-12",
+ "posts_total": 1,
+ "post_breakdown": [
+  {
+   "post": "Female Public Prosecutor (Special POCSO Court) - panel",
+   "count": 1
+  }
+ ],
+ "category_breakdown": [],
+ "pay": {
+  "text": "Fees and other allowances as per the Gujarat Prosecuting Officer (Appointment and Service Conditions) and Government Legal Affairs Conduct Rules-2026",
+  "level": null,
+  "basic_min": null,
+  "basic_max": null,
+  "scale_type": "other"
+ },
+ "age": {
+  "cutoff_date": null,
+  "min": 30,
+  "max": [
+   {
+    "category": "All",
+    "max": 60
+   }
+  ],
+  "notes": "Not less than 30 and not more than 60 years; can serve up to maximum age 60."
+ },
+ "domicile_rule": "Not stated.",
+ "education": "Law graduate; woman advocate actively practising for at least seven years.",
+ "physical_standards": null,
+ "selection_stages": [
+  {
+   "stage": "Interview",
+   "details": "Candidates called attend at own cost with original certificates"
+  }
+ ],
+ "exam_pattern": [],
+ "exam_duration": null,
+ "negative_marking": null,
+ "qualifying_marks": null,
+ "fee": [],
+ "key_dates": [
+  {
+   "event": "Notice e-signed",
+   "date": "2026-12-12"
+  },
+  {
+   "event": "Last date for receipt by speed post",
+   "date": "2026-12-31"
+  }
+ ],
+ "documents": [
+  "Application form (from bharuch.nic.in) with recent passport photo",
+  "Attested copies of birth date proof, experience and educational certificates",
+  "Income-tax returns of last three years",
+  "Sanad (enrolment) copy and court certificate of practice start (per form)"
+ ],
+ "photo_signature": "Recent passport size photograph pasted with candidate's signature (form).",
+ "gotchas": [
+  "Applications only by Speed Post, must reach by 31.12.2026.",
+  "Must have been an income-tax payer for at least 3 years before appointment; attach last three years' ITRs.",
+  "At least seven years of active practice as a woman advocate.",
+  "Incomplete or late applications are not considered.",
+  "Interview attendance at own cost with originals."
+ ],
+ "page_errors": [],
+ "evidence": [
+  {
+   "fact": "1 female PP for Special POCSO Court, Sec 32 POCSO Act",
+   "where": "notice page 1"
+  },
+  {
+   "fact": "Eligibility 7 yrs, age 30-60, IT payer 3 yrs",
+   "where": "notice page 1"
+  },
+  {
+   "fact": "Speed post by 31/12/2026",
+   "where": "notice page 1 (read from image)"
+  }
+ ],
+ "not_found": [
+  "remuneration amount",
+  "application fee",
+  "interview date"
+ ]
+}
