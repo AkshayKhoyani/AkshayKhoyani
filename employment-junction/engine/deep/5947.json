@@ -1,0 +1,50 @@
+{
+ "id": 5947,
+ "source_url": "https://dfccil.com/upload/VN_47615_031226_0UOR.pdf",
+ "org_full": "Dedicated Freight Corridor Corporation of India Limited (DFCCIL)",
+ "org_about": "Dedicated Freight Corridor Corporation of India Limited is a Government of India undertaking under the Ministry of Railways. Its Corporate Office is at Sector-145, Noida, Uttar Pradesh, and its Registered Office is at World Trade Center, Nauroji Nagar, New Delhi.",
+ "state": "All India",
+ "posting_area": "Junior Executive (Security): CO Noida (2), Marwar (Ajmer Unit), Bhaupur (Tundla Unit), OCC/PRYJ, Sambhu (Ambala Unit). Junior Manager (Security): Taloja (Mumbai Unit), Sonnagar (DDU Unit), OCC/PRYJ.",
+ "advt_no": "HQ-HRODPOU(DEP)/45/2026/47615",
+ "advt_date": "2026-11-30",
+ "posts_total": 9,
+ "post_breakdown": [
+  {"post": "Junior Executive (Security)", "count": 6},
+  {"post": "Junior Manager (Security)", "count": 3}
+ ],
+ "category_breakdown": [],
+ "pay": {"text": "Parent pay plus all other Perks and Allowances as applicable as per DFCCIL policy", "level": "Parent pay (deputation)", "basic_min": null, "basic_max": null, "scale_type": "other"},
+ "age": {"cutoff_date": null, "min": null, "max": [{"category": "All", "max": 55}], "notes": "Below 55 years as on closing date of the vacancy notice (closing date is 30 days from the date of issue)."},
+ "domicile_rule": "Deputation only: serving Central/State Government employees in the analogous grade (and, for Junior Manager, PSU employees); service/department: Security Deptt of Indian Railway.",
+ "education": "No academic qualification stated. Junior Executive (Security): Central/State Govt employees in analogous grade (Level-4/Level-5) in relevant discipline. Junior Manager (Security): Central/State Govt employees in analogous grade (L-8) in relevant discipline, or holding substantive posts in Level-7, or PSU employees in analogous grade or in Rs. 40000-140000 (IDA) (E1) with four years' service in that grade; must have worked minimum 4 years in Railway Protection Force. Knowledge of computer required for both.",
+ "physical_standards": null,
+ "selection_stages": [{"stage": "Deputation selection", "details": "Names of willing, eligible employees who can be spared are sent by the parent department with Bio-data, APARs for the last 5 years (attested) and D&AR/Vigilance clearance to JGM/HR, DFCCIL for further action"}],
+ "exam_pattern": [],
+ "exam_duration": null,
+ "negative_marking": null,
+ "qualifying_marks": null,
+ "fee": [],
+ "key_dates": [
+  {"event": "Vacancy notice date", "date": "2026-11-30"},
+  {"event": "Forwarding letter to DG/RPF", "date": "2026-12-03"},
+  {"event": "Closing date", "date": "30 days from the date of issue"}
+ ],
+ "documents": ["Deputation application proforma (with self-attested recent photograph)", "Bio-data", "Attested copies of APARs for the last 5 years", "D&AR / Vigilance clearance", "Signature of controlling officer with official seal"],
+ "photo_signature": "Recent photograph, self-attested, pasted on the proforma",
+ "gotchas": [
+  "Only serving government employees in the analogous grade can apply; no direct recruitment.",
+  "Application goes through the parent department/controlling officer, not directly.",
+  "Junior Manager (Security) needs at least 4 years' service in the Railway Protection Force.",
+  "Age must be below 55 on the closing date.",
+  "Deputation is for 3 years, extendable for 5 years only with DPE exemption from immediate absorption.",
+  "Proforma asks for 3 choices of posting and whether you are debarred from deputation."
+ ],
+ "page_errors": [],
+ "evidence": [
+  {"fact": "Forwarding letter No. 47615 dated 03.12.2026 to DG/RPF; 6 JE + 3 JM with locations", "where": "notice page 1"},
+  {"fact": "Vacancy notice dated 30.11.2026; age, pay, duration, eligibility", "where": "notice page 2"},
+  {"fact": "JM 4 years RPF; closing date 30 days from issue", "where": "notice page 3"},
+  {"fact": "Application proforma", "where": "notice pages 4-5"}
+ ],
+ "not_found": ["exact closing date", "application fee", "academic qualification", "category-wise reservation", "selection test or interview details"]
+}

@@ -1,0 +1,60 @@
+{
+ "id": 6502,
+ "source_url": "https://jkhighcourt.nic.in/upload/notices/Advertisement%20for%20tthe%20posts%20of%20Readers_07122026.pdf",
+ "org_full": "High Court of Jammu & Kashmir and Ladakh (Office of the Registrar Recruitment at Jammu)",
+ "org_about": "The High Court of Jammu & Kashmir and Ladakh is the common High Court for the Union Territories of Jammu and Kashmir and Ladakh, with wings at Jammu and Srinagar. This recruitment is run by the Office of the Registrar Recruitment at Jammu.",
+ "state": "Jammu and Kashmir",
+ "posting_area": null,
+ "advt_no": "02 of 2026/RR/RC",
+ "advt_date": "2026-12-07",
+ "posts_total": 10,
+ "post_breakdown": [{"post": "Reader (Direct Quota) (Gazetted)", "count": 10}],
+ "category_breakdown": [
+  {"category": "OM", "count": 5},
+  {"category": "ST-1", "count": 1},
+  {"category": "ST-2", "count": 1},
+  {"category": "RBA", "count": 1},
+  {"category": "OBC", "count": 1},
+  {"category": "EWS", "count": 1}
+ ],
+ "pay": {"text": null, "level": null, "basic_min": null, "basic_max": null, "scale_type": "other"},
+ "age": {"cutoff_date": "2026-01-01", "min": 18, "max": [{"category": "Open Merit", "max": 40}, {"category": "SC/ST1/ST2/RBA", "max": 43}, {"category": "Physically Challenged", "max": 42}, {"category": "Ex-servicemen", "max": 48}, {"category": "Government Service/Contractual employees", "max": 40}], "notes": "Age is reckoned on 1 January 2026; qualifications on 30.12.2026."},
+ "domicile_rule": "Only domiciles of the UT of Jammu and Kashmir (S.O. 166 dated 18.05.2020, GAD) and residents of the UT of Ladakh for not less than 15 years before applying who actually reside there may apply. Reservation as per S.O. 176 dated 15.03.2024 and S.O. 305 dated 21.05.2024.",
+ "education": "Law Graduate (Professional) from any recognized University established by Law in India and recognized as such by the Bar Council of India, held by 30.12.2026.",
+ "physical_standards": null,
+ "selection_stages": [
+  {"stage": "Written test", "details": "As per criteria/syllabus in High Court Notification No. 1572/RG/GS dated 17.12.2021, Order No. 270 of 2021/RG dated 27.04.2021 and Notification No. 2990 of 2026/RG/GS dated 03.12.2026"},
+  {"stage": "Viva-voce", "details": "Same criteria as above"}
+ ],
+ "exam_pattern": [],
+ "exam_duration": null,
+ "negative_marking": null,
+ "qualifying_marks": null,
+ "fee": [{"category": "All candidates", "amount": "Rs. 1,200 (Twelve Hundred Only), online"}],
+ "key_dates": [
+  {"event": "Advertisement notice", "date": "2026-12-07"},
+  {"event": "Online applications open", "date": "2026-12-10"},
+  {"event": "Last date for online application", "date": "2026-12-30"},
+  {"event": "Last date for online fee", "date": "2026-12-30"},
+  {"event": "Written test / interview", "date": "To be notified separately on jkhighcourt.nic.in and in media"}
+ ],
+ "documents": ["Printout of online application form", "Fee payment receipt", "Copies of required documents (to be kept ready, submitted only when asked)"],
+ "photo_signature": null,
+ "gotchas": [
+  "Do not send the printout of the form or fee receipt to the High Court at this stage; keep it ready for later.",
+  "In-service and contractual employees must route a photocopy of the form through their Head of Department, who forwards it within 15 days of the last date; otherwise they are treated as not in-service.",
+  "No individual call letters: test dates are announced only on jkhighcourt.nic.in and in print/electronic media.",
+  "Category certificates (except category by birth) obtained after 30.12.2026 are not considered.",
+  "Incomplete online forms are not accepted, and no other mode of application is allowed.",
+  "No TA/DA is paid for the test."
+ ],
+ "page_errors": [],
+ "evidence": [
+  {"fact": "Dates 10.12.2026 to 30.12.2026; 10 posts", "where": "notice page 1"},
+  {"fact": "Domicile and age limits as on 01.01.2026", "where": "notice page 1"},
+  {"fact": "Fee Rs. 1,200; portal exams.jklhc.in", "where": "notice page 2"},
+  {"fact": "Reservation S.O. 176/2024 and S.O. 305/2024", "where": "notice page 2, para l"},
+  {"fact": "Category split, qualification, selection mode", "where": "notice page 4, Annexure-A"}
+ ],
+ "not_found": ["pay scale / pay level", "exam pattern, marks and duration", "negative marking", "posting place", "fee concession by category", "photo/signature specifications"]
+}

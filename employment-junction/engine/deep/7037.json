@@ -1,0 +1,78 @@
+{
+ "id": 7037,
+ "source_url": "https://www.cup.edu.in/sites/default/files/Advt%20details%2026_27_017%20Dec%2026.pdf",
+ "org_full": "Central University of Punjab",
+ "org_about": "The Central University of Punjab is a central university established by Act No. 25 (2009) of Parliament. Its campus is at VPO Ghudda, District Bathinda-151401, Punjab.",
+ "state": "Punjab",
+ "posting_area": "Anywhere under the jurisdiction of the Central University of Punjab (campus at Ghudda, Bathinda); candidates must arrange their own accommodation",
+ "advt_no": "CUPB/26-27/017",
+ "advt_date": "2026-12-10",
+ "posts_total": 11,
+ "post_breakdown": [
+  {"post": "Technical Assistant (Computer Lab 1, Science Lab 1)", "count": 2},
+  {"post": "Upper Division Clerk", "count": 1},
+  {"post": "Lower Division Clerk", "count": 6},
+  {"post": "Cook", "count": 2}
+ ],
+ "category_breakdown": [
+  {"category": "UR", "count": 6},
+  {"category": "SC", "count": 2},
+  {"category": "ST", "count": 1},
+  {"category": "OBC", "count": 1},
+  {"category": "EWS", "count": 1}
+ ],
+ "pay": {"text": "Technical Assistant: Level 5 (Rs. 29200/-); Upper Division Clerk: Level 4 (Rs. 25500/-); Lower Division Clerk: Level 2 (Rs. 19900/-); Cook: Level 2 (Rs. 19900/-) (Pay Level as per 7th CPC with Entry Pay)", "level": "Level-2 to Level-5 (7th CPC)", "basic_min": 19900, "basic_max": 29200, "scale_type": "central_7cpc"},
+ "age": {"cutoff_date": "2027-01-09", "min": null, "max": [{"category": "Lower Division Clerk", "max": 30}, {"category": "Upper Division Clerk", "max": 32}, {"category": "Technical Assistant", "max": 32}, {"category": "Cook", "max": 32}], "notes": "Relaxation for SC/ST/OBC(NCL)/PWD/EWS/ESM as per GoI/UGC policy; Govt employees and ex-servicemen as per GoI rules. Reserved candidates applying for an unreserved post get no age or marks relaxation. Eligibility date stays 09.01.2027 even if the closing date is extended."},
+ "domicile_rule": "No domicile restriction stated; OCI card holders under section 7A of the Citizenship Act, 1955 are also eligible.",
+ "education": "Technical Assistant (Science Lab): Bachelor's in Biology/Life Sciences + 3 years' working and maintenance experience of sophisticated scientific instruments in a laboratory. Technical Assistant (Computer Lab): Bachelor's in Computer Science/CS&T/Computer Engg/CSE/IT/Computer Applications/Electronics/ECE + 3 years' same experience. UDC: Bachelor's degree + 2 years' experience as LDC/equivalent (University/Research/Central/State Govt/PSU/Autonomous or reputed private company/corporate bank with turnover at least Rs.200 crore) + English typing 35 wpm or Hindi 30 wpm + computer proficiency. LDC: 12th or equivalent + English typing 35 wpm or Hindi typing 30 wpm on computer (10 minutes) + proficiency in computer operations (MS Office). Cook: Class 10th + 2 years' cooking/catering experience in educational institutions/guest houses/reputed hotels/restaurants + one-year ITI trade certificate in Bakery and Confectionery.",
+ "physical_standards": null,
+ "selection_stages": [
+  {"stage": "Written Test Paper-I", "details": "100 objective MCQs, 100 marks, 2 hours; qualifying 50% UR, 45% SC/ST/OBC/EWS/PWD/ESM (relaxation only for posts reserved for that category)"},
+  {"stage": "Written Test Paper-II", "details": "Descriptive, 100 marks, 2 hours, 5-10 subjective questions; evaluated only for those who qualify Paper-I; qualifying 50% UR / 45% reserved"},
+  {"stage": "Eligibility screening", "details": "Screening Committee checks eligibility of candidates who qualify Paper-II"},
+  {"stage": "Skill Test", "details": "Qualifying only (50 marks). LDC: typing test Part-A then MS Office Part-B (25/50 to qualify); UDC: typing + MS Office; Technical Assistant: lab/computer skills; Cook: cooking/baking"},
+  {"stage": "Merit list", "details": "Based on Paper-II marks only, subject to qualifying the skill test; ties go to the older candidate"}
+ ],
+ "exam_pattern": [
+  {"part": "Paper-I (objective: reasoning, maths, GK, general science/studies, current affairs, English and Hindi, computer knowledge)", "questions": 100, "marks": 100},
+  {"part": "Paper-II (descriptive, post-related domain/office procedure)", "questions": null, "marks": 100},
+  {"part": "Skill Test", "questions": null, "marks": 50}
+ ],
+ "exam_duration": "Paper-I 2 hours; Paper-II 2 hours",
+ "negative_marking": null,
+ "qualifying_marks": "Paper-I and Paper-II separately: 50% UR, 45% SC/ST/OBC/EWS/PWD/ESM (General Instruction 7); skill test qualifying (LDC Part-B: 25 of 50)",
+ "fee": [
+  {"category": "Per post (UR/OBC/EWS, other than women)", "amount": "Rs. 600 (online only)"},
+  {"category": "SC/ST/PWD/Women", "amount": "Exempted"},
+  {"category": "Earlier Technical Assistant applicants under Advt. CUPB/25-26/008", "amount": "No fee, but must apply afresh"}
+ ],
+ "key_dates": [
+  {"event": "Advertisement date", "date": "2026-12-10"},
+  {"event": "Last date to apply online", "date": "2027-01-09 (up to 05:00 PM)"},
+  {"event": "Written test", "date": "Will be informed on the university website"}
+ ],
+ "documents": ["Experience certificate showing date of joining, date of relieving, initial and current designation, pay scale, date of promotion", "At least one salary slip for each financial year of claimed experience (uploaded on portal)", "Balance sheet of each financial year if private-sector experience is claimed (turnover proof of Rs.200 crore)", "OBC (NCL) / EWS certificate issued on or after 01.04.2026 in GoI format", "SC/ST/PwD certificates in GoI format", "NOC from employer (in-service candidates not applying through proper channel)", "Original certificates of age, qualification, experience, caste at document verification"],
+ "photo_signature": null,
+ "gotchas": [
+  "A separate online application and Rs.600 fee is needed for each post.",
+  "Paper-II is checked only if you clear Paper-I, and final merit is on Paper-II marks only.",
+  "Experience claims need at least one salary slip per financial year uploaded with the form.",
+  "OBC-NCL and EWS certificates must be issued on or after 01.04.2026.",
+  "Technical Assistant applicants under withdrawn Advt. CUPB/25-26/008 must apply again (fee waived).",
+  "One LDC post, the UDC post and the Computer Lab Technical Assistant post are against lien vacancies; the appointee can be relieved if the lien holder returns."
+ ],
+ "page_errors": [
+  "Lien vacancy note says only the UDC post and one LDC post are lien vacancies; the notice also marks the Technical Assistant (Computer Lab.-01*) post with * as a lien vacancy (notice page 1)."
+ ],
+ "evidence": [
+  {"fact": "11 posts, pay levels, category split", "where": "notice page 1"},
+  {"fact": "Last date 09.01.2027 05 PM; apply at cupnt.samarth.edu.in", "where": "notice page 1"},
+  {"fact": "Fee Rs.600 per post; SC/ST/PWD/Women exempt", "where": "notice page 2, para 3"},
+  {"fact": "Selection process and qualifying marks", "where": "notice page 2, para 7"},
+  {"fact": "Eligibility date 09.01.2027; OCI eligible", "where": "notice page 2, paras 8-9"},
+  {"fact": "Salary slips, balance sheet, OBC/EWS certificate date", "where": "notice pages 3-4, paras 31, 35"},
+  {"fact": "Age limits and qualifications per post", "where": "notice page 5"},
+  {"fact": "Syllabus and skill test", "where": "notice pages 8-10 (Annexure-1)"}
+ ],
+ "not_found": ["minimum age", "negative marking", "written test date", "photo/signature specifications", "start date of online application"]
+}

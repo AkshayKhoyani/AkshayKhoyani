@@ -1,0 +1,55 @@
+{
+ "id": 7776,
+ "source_url": "https://www.echs.gov.in/assets/advertisement/Advt%20of%20jamnagar.pdf",
+ "org_full": "Ex-Servicemen Contributory Health Scheme (ECHS), Station Headquarters (ECHS Cell), Jamnagar - Government of India, Ministry of Defence",
+ "org_about": "The Ex-Servicemen Contributory Health Scheme (ECHS) is a Government of India, Ministry of Defence scheme. The ECHS Cell at Station Headquarters, Jamnagar Military Station (Gujarat) runs the ECHS Polyclinics at Jamnagar and Rajkot.",
+ "state": "Gujarat",
+ "posting_area": "ECHS Polyclinics of Jamnagar and Rajkot (post-wise as listed)",
+ "advt_no": null,
+ "advt_date": null,
+ "posts_total": 10,
+ "post_breakdown": [
+  {"post": "Dental Officer (ECHS Polyclinic Jamnagar)", "count": 1},
+  {"post": "Pharmacist (ECHS Polyclinic Jamnagar & Rajkot)", "count": 2},
+  {"post": "Clerks / DEO (ECHS Polyclinic Jamnagar & Rajkot)", "count": 2},
+  {"post": "Chowkidar (ECHS Polyclinic Rajkot)", "count": 1},
+  {"post": "Dental Assistant / Dental Hygienist OR Dental Technician (ECHS Polyclinic Rajkot)", "count": 1},
+  {"post": "Peon (ECHS Polyclinic Jamnagar)", "count": 1},
+  {"post": "Female Attendant (ECHS Polyclinic Jamnagar)", "count": 1},
+  {"post": "Safaiwala (ECHS Polyclinic Jamnagar)", "count": 1}
+ ],
+ "category_breakdown": [],
+ "pay": {"text": "Dental Officer Rs. 95,000/- (Per month); Pharmacist Rs. 36,500/- (Per month); Clerks/DEO Rs 29,200/- Per Month; Chowkidar Rs 21,800/- Per Month; Dental Assistant/Hygienist/Technician Rs. 36,500/- (Per month); Peon, Female Attendant, Safaiwala Rs 21,800/- Per Month", "level": "Fixed monthly contractual salary", "basic_min": 21800, "basic_max": 95000, "scale_type": "other"},
+ "age": {"cutoff_date": null, "min": null, "max": [{"category": "Dental Officer", "max": 65}, {"category": "Pharmacist", "max": 58}, {"category": "Dental Assistant/Hygienist/Technician", "max": 58}, {"category": "Chowkidar", "max": 55}, {"category": "Peon", "max": 55}, {"category": "Female Attendant", "max": 55}, {"category": "Safaiwala", "max": 55}], "notes": "No maximum age shown for Clerks/DEO ('-'). No age cut-off date given."},
+ "domicile_rule": null,
+ "education": "Dental Officer: BDS + min 3 years' work experience. Pharmacist: B Pharmacy, OR 10+2 science (PCB) + approved Diploma in Pharmacy (PCI) and registered as Pharmacist under the Pharmacy Act 1948; min 3 years' experience. Clerks/DEO: Graduate / Class I Clerical Trade (Armed Forces); min 5 years' work experience. Chowkidar: Class 8th or GD trade for Armed Forces personnel. Dental Assistant/Hygienist/Technician: Diploma in Dental Hygienist / Class-1 DH/DORA course (Armed Forces) OR 10+2 science + two-year Diploma in Dental Hygienist/Dental Mechanic registered with Central/State Govt or Dental Council of India; min 5 years' experience in dental laboratory OR min 3 years' experience in dental laboratory. Peon: Class 8th or GD trade for Armed Forces personnel; min 5 years' experience in Civil/Army health institutions. Female Attendant: Literate; min 5 years' work experience in civil/Army health institutions. Safaiwala: Literate; min 5 years' experience.",
+ "physical_standards": null,
+ "selection_stages": [{"stage": "Interview", "details": "Date, time and venue intimated later by e-mail / call letter; no TA/DA"}],
+ "exam_pattern": [],
+ "exam_duration": null,
+ "negative_marking": null,
+ "qualifying_marks": null,
+ "fee": [],
+ "key_dates": [
+  {"event": "Last date for receipt of application", "date": "2026-12-22"},
+  {"event": "Interview", "date": "To be intimated by e-mail / call letter"}
+ ],
+ "documents": ["Application in requisite format, in duplicate", "Self-attested photocopies of educational qualifications and work experience", "Medical fitness certificate (Military Hospital for ESM; authorised Govt hospital for civilians)", "At interview: original mark sheets of 8th/10th/12th/Graduation/PG, work experience certificates, one passport-size colour photograph, Aadhaar card", "ESM at interview: original Discharge Book, PPO, Service Record"],
+ "photo_signature": "One passport size colour photograph at interview",
+ "gotchas": [
+  "Application must be submitted in duplicate.",
+  "A medical fitness certificate must be attached: from a Military Hospital for ex-servicemen, an authorised Govt hospital for civilians.",
+  "Applications received after 22 Dec 26 are not accepted.",
+  "Engagement is for one year for ESM but only 11 months for civil candidates.",
+  "Most posts need 3-5 years' experience, even Peon, Female Attendant and Safaiwala (5 years).",
+  "Interview call comes only by e-mail / call letter; no TA/DA."
+ ],
+ "page_errors": [],
+ "evidence": [
+  {"fact": "Posts, ages, qualifications, experience, vacancies, salary", "where": "notice page 1, table"},
+  {"fact": "Contract one year ESM / 11 months civil; Jamnagar & Rajkot polyclinics", "where": "notice page 1, para 1"},
+  {"fact": "Submit in duplicate to OIC ECHS Cell, Infantry Lines, Near Pawan Chakki, Jail Road, Jamnagar-361005 by 22 Dec 26", "where": "notice page 1, para 3"},
+  {"fact": "Interview documents, no TA/DA", "where": "notice page 1, para 4"}
+ ],
+ "not_found": ["advertisement number and date", "application fee", "age cut-off date", "Clerk/DEO maximum age", "category-wise reservation", "start date of applications"]
+}

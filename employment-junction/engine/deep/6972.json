@@ -1,0 +1,64 @@
+{
+ "id": 6972,
+ "source_url": "https://megeducation.gov.in/edu_dept/notices_and_circulars/2026/KHASI%20&%20GARO%20MERB%20Advertisement.pdf",
+ "org_full": "Meghalaya Education Recruitment Board (MERB) (advertisement issued by Director of Higher & Technical Education, Meghalaya, Shillong)",
+ "org_about": "The Meghalaya Education Recruitment Board (MERB) recruits teachers for the Education Department of the Government of Meghalaya. This advertisement was issued from Shillong by the Director of Higher & Technical Education, Meghalaya, for teaching posts in Government Colleges in Meghalaya.",
+ "state": "Meghalaya",
+ "posting_area": "Government Colleges in Meghalaya",
+ "advt_no": "CE/GC/MERB/5/2024/108",
+ "advt_date": "2026-12-10",
+ "posts_total": 9,
+ "post_breakdown": [
+  {"post": "Assistant Professor/Lecturer in Khasi", "count": 4},
+  {"post": "Assistant Professor/Lecturer in Garo", "count": 5}
+ ],
+ "category_breakdown": [
+  {"category": "UR", "count": 0},
+  {"category": "KJ (Khasi-Jaintia)", "count": 4},
+  {"category": "Garo", "count": 4},
+  {"category": "OSTs/SCs", "count": 1}
+ ],
+ "pay": {"text": "Level 15 (State Scale)", "level": "Level 15 (Meghalaya State Scale)", "basic_min": null, "basic_max": null, "scale_type": "state_matrix"},
+ "age": {"cutoff_date": "2026-01-01", "min": null, "max": [
+   {"category": "General", "max": 32},
+   {"category": "SC/ST", "max": 37}],
+  "notes": "Usual relaxation of 5 years for SC/ST. No age limit for candidates already in Meghalaya Government service if they entered service within the prescribed age limit. DOB only as entered in Matriculation/SSLC or equivalent certificate."},
+ "domicile_rule": "Not restricted to residents; the half-fee concession for SC/ST applies only to permanent residents of Meghalaya.",
+ "education": "Master's degree in Khasi/Garo with 55% marks (or equivalent grade in a point scale) from an Indian University or an equivalent degree from an accredited foreign university; 5% relaxation at Bachelor's and Master's level for SC/ST. Qualification must be acquired by the last date of application (date of result declaration counts).",
+ "physical_standards": null,
+ "selection_stages": [
+  {"stage": "Shortlisting on academic score", "details": "Graduation max 21, Post-Graduation max 25, Ph.D 25, research publications max 6 (2 each), teaching/post-doctoral experience max 10 (2 per year), awards max 3; used only for shortlisting"},
+  {"stage": "Personal Interview", "details": "Selection based only on interview performance; candidates called in ratio of about 1:2.5 of vacancies; originals of all documents required"}
+ ],
+ "exam_pattern": [],
+ "exam_duration": null, "negative_marking": null, "qualifying_marks": null,
+ "fee": [
+  {"category": "General / others", "amount": "Rs. 460/- (non-refundable, online)"},
+  {"category": "SC/ST permanent residents of Meghalaya", "amount": "Half the rate"}
+ ],
+ "key_dates": [
+  {"event": "Advertisement date", "date": "2026-12-10"},
+  {"event": "Age reckoning date", "date": "2026-01-01"},
+  {"event": "Last date for online application (5:00 PM)", "date": "2027-01-10"}
+ ],
+ "documents": ["Originals relating to educational qualification, date of birth, caste, community and other certificates at the interview stage"],
+ "photo_signature": null,
+ "gotchas": [
+  "Applications only online at rpa.meghalaya.gov.in; any other mode is summarily rejected; link disabled after 5:00 PM on 10 January 2027.",
+  "Candidates must update their profile on the portal before applying.",
+  "Academic score is only for shortlisting; final selection is on interview performance alone.",
+  "Only candidates producing all original documents are called for the interview.",
+  "Date of birth accepted only from Matriculation/SSLC or equivalent certificate.",
+  "Bank commission may be added to the fee depending on payment mode; fee not refundable."
+ ],
+ "page_errors": [],
+ "evidence": [
+  {"fact": "Advt no, date, last date 10.01.2027 5 PM", "where": "notice page 1"},
+  {"fact": "Posts and reservation roster, Level 15", "where": "notice page 1"},
+  {"fact": "Master's 55%, 5% relaxation SC/ST", "where": "notice page 1-2"},
+  {"fact": "Age 32 as on 01.01.2026, +5 SC/ST", "where": "notice page 2"},
+  {"fact": "Fee Rs.460, half for SC/ST residents", "where": "notice page 2"},
+  {"fact": "Academic score table and interview ratio 1:2.5", "where": "notice page 3"}
+ ],
+ "not_found": ["pay figures in rupees for Level 15", "interview date", "photo/signature specs", "list of documents to upload online"]
+}

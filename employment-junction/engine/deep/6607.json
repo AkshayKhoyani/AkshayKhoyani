@@ -1,0 +1,42 @@
+{
+ "id": 6607,
+ "source_url": "https://cdn.s3waas.gov.in/s3bac9162b47c56fc8a4d2a519803d51b3/uploads/2026/12/17966362069548.pdf",
+ "org_full": "Collectorate, East Champaran, Motihari (District Programme Branch, ICDS) - Shakti Sadan under Mission Shakti",
+ "org_about": "The Shakti Sadan scheme is run under the Government of India Ministry of Women and Child Development's 'Mission Shakti' by the Women and Child Development Corporation, Social Welfare Department, Bihar, to give relief and rehabilitation under one roof to women in difficult circumstances and victims of human trafficking. This recruitment is issued by the District Programme Branch (ICDS) of the Collectorate, East Champaran at Motihari, Bihar.",
+ "state": "Bihar",
+ "posting_area": "Shakti Sadan, East Champaran district (Motihari)",
+ "advt_no": "01/26",
+ "advt_date": null,
+ "posts_total": 8,
+ "post_breakdown": [{"post": "Office Assistant (Karyalay Sahayak)", "count": 1}, {"post": "Multi Purpose Staff", "count": 2}, {"post": "Cook", "count": 2}, {"post": "Security Guard / Night Guard (Suraksha/Ratri Prahari)", "count": 3}],
+ "category_breakdown": [{"category": "UR", "count": 5}, {"category": "EBC", "count": 3}, {"category": "SC", "count": 0}, {"category": "ST", "count": 0}, {"category": "BC", "count": 0}, {"category": "BC Women", "count": 0}, {"category": "EWS", "count": 0}],
+ "pay": {"text": "Monthly honorarium (basic): Office Assistant 10,200; Multi Purpose Staff 9,650; Cook 9,300; Security/Night Guard 9,650", "level": "Contract honorarium", "basic_min": 9300, "basic_max": 10200, "scale_type": "other"},
+ "age": {"cutoff_date": null, "min": null, "max": [{"category": "UR (Male)", "max": 37}, {"category": "BC/EBC (Male & Female)", "max": 40}, {"category": "UR (Female)", "max": 40}, {"category": "SC/ST (Male & Female)", "max": 42}], "notes": "Age is calculated on the basis of the advertisement date. No upper age bar for ex-servicemen/para-military."},
+ "domicile_rule": "Bihar Government reservation policy applies; reserved-category candidates must produce valid certificates from the competent authority. The form asks whether the candidate is a permanent (domicile) resident of Bihar and a residence certificate must be brought.",
+ "education": "Office Assistant: Graduate with minimum 3 years experience in office documentation work with computer proficiency at state/district level with government or non-government organisations. Multi Purpose Staff: literate with knowledge/experience in the relevant domain; knowledge of cycling mandatory. Cook: literate with knowledge/experience in the relevant domain; High School pass or equivalent preferred. Security/Night Guard: literate with 2 years experience as security personnel in a government or reputed organisation at district/state level; retired military/para-military preferred.",
+ "physical_standards": null,
+ "selection_stages": [{"stage": "Walk-in interview", "details": "Before District Level Selection Committee; marks claimed in application verified at interview"}, {"stage": "Final engagement", "details": "On recommendation of the District Level Selection Committee"}],
+ "exam_pattern": [],
+ "exam_duration": null, "negative_marking": null, "qualifying_marks": null,
+ "fee": [],
+ "key_dates": [{"event": "Detailed notice viewable on eastchamparan.nic.in from", "date": "2026-12-07"}, {"event": "Walk-in interview (11:00 AM, Rajendra Sabha Bhawan)", "date": "2027-01-12"}],
+ "documents": ["Fully filled application form in prescribed format", "Original + 5 self-attested copies of all educational certificates", "Original + 5 self-attested copies of experience certificate", "Caste / non-creamy-layer certificate (if applicable), original + 5 copies", "Residence certificate, original + 5 copies", "Photo ID card, original + 5 copies", "Two passport size photographs"],
+ "photo_signature": "Two passport size photographs; self-attested photo on the application form",
+ "gotchas": [
+  "Knowledge of cycling is mandatory for Multi Purpose Staff.",
+  "Only experience gained after acquiring the essential qualification is counted.",
+  "Bring originals plus 5 self-attested copies of each certificate to the walk-in.",
+  "Age is counted on the advertisement date; UR male limit is 37 years.",
+  "False claims of marks or certificates lead to cancellation and legal action.",
+  "Purely contractual and temporary; no claim to regular appointment, not treated as government servants."
+ ],
+ "page_errors": [],
+ "evidence": [
+  {"fact": "Advt 01/26; post table with pay, vacancies, roster (UR/EBC) and walk-in date 12-01-2027", "where": "notice page 2 (read from page image)"},
+  {"fact": "Details on eastchamparan.nic.in from 07/12/2026", "where": "notice page 2"},
+  {"fact": "Post-wise qualifications", "where": "notice pages 3-4"},
+  {"fact": "Walk-in 12/01/2027, 11:00 AM, Rajendra Sabha Bhawan (handwritten)", "where": "notice page 4 (read from page image)"},
+  {"fact": "Documents list, age limits, general instructions", "where": "notice page 5"}
+ ],
+ "not_found": ["application fee", "printed advertisement date", "minimum age", "contract duration"]
+}

@@ -1,0 +1,82 @@
+{
+ "id": 6859,
+ "source_url": "https://bel-india.in/wp-content/uploads/2026/11/Deputy_Engineers_Manager_Supply_chain-FTE-2026-web-advertisement_25.11.2026_uploaded_link.pdf",
+ "org_full": "BEL-THALES Systems Limited (BTSL)",
+ "org_about": "BEL-THALES Systems Limited (BTSL), Bengaluru is a Joint Venture Company under the Ministry of Defence, Government of India, and describes itself as a Govt. of India Enterprise under the Ministry of Defence. Its office is at CNP Area, BEL Industrial Estate, Jalahalli Post, Bengaluru - 560013.",
+ "state": "Karnataka",
+ "posting_area": "Bengaluru",
+ "advt_no": "10006/BTSL/HR/2026/FTE/02",
+ "advt_date": "2026-11-25",
+ "posts_total": 10,
+ "post_breakdown": [
+  {"post": "Fixed Tenure Deputy Engineer (E-I) - Electronics (DEE01)", "count": 5},
+  {"post": "Fixed Tenure Deputy Engineer (E-I) - Mechanical (DEM01)", "count": 4},
+  {"post": "Fixed Tenure Manager (Supply Chain) (E-IV) - Electronics/Mechanical (MSC01)", "count": 1}
+ ],
+ "category_breakdown": [
+  {"category": "UR", "count": 5},
+  {"category": "EWS", "count": 1},
+  {"category": "OBC", "count": 3},
+  {"category": "SC", "count": 1}
+ ],
+ "pay": {"text": "Dy. Engineer (E-I grade) - Rs.40,000-3%-Rs.1,40,000; Manager (E-IV grade) - Rs.70,000-3%-Rs.2,00,000 (*Pay due for revision w.e.f 01.01.2027). Plus DA, HRA, 35% of Basic Pay as perquisites, PF, Gratuity as per Company rules; up to 5 additional increments may be proposed for deserving candidates.", "level": "E-I grade / E-IV grade (IDA)", "basic_min": 40000, "basic_max": 200000, "scale_type": "other"},
+ "age": {"cutoff_date": "2026-11-01", "min": null, "max": [
+   {"category": "Deputy Engineer - UR/EWS", "max": 29},
+   {"category": "Deputy Engineer - OBC (reserved post)", "max": 32},
+   {"category": "Deputy Engineer - SC (reserved post)", "max": 34},
+   {"category": "Manager (Supply Chain) - UR", "max": 44}],
+  "notes": "PwBD (40% or more) get 10 years relaxation in addition to category relaxation. Age relaxation only subject to vacancy in the respective category in that post."},
+ "domicile_rule": "Only Indian Nationals are eligible; no state domicile condition stated.",
+ "education": "B.E./B.Tech with FIRST CLASS from AICTE approved College/Institute or recognised University for UR, OBC and EWS; PASS CLASS for PwBD and SC. DEE01: Electronics & Communication, Electronics & Telecommunication, Telecommunication Engineering. DEM01: Mechanical, Mechanical & Automation, Industrial Engineering and Management, Thermal Engineering, Mechatronics. MSC01: any of the above Electronics or Mechanical disciplines (MBA in Supply Chain Management desirable). Experience as on 01.11.2026: 4 years relevant post-qualification industrial experience (Deputy Engineer), 12 years (Manager).",
+ "physical_standards": null,
+ "selection_stages": [
+  {"stage": "Written Test (Deputy Engineer E-I)", "details": "For eligible candidates; shortlisting for interview in the ratio 1:5 from written test result; held in Bengaluru only"},
+  {"stage": "Interview", "details": "Deputy Engineer: shortlisted from written test. Manager (E-IV): selection through interview only. Held in Bengaluru only; dates intimated by e-mail"}
+ ],
+ "exam_pattern": [],
+ "exam_duration": null, "negative_marking": null, "qualifying_marks": null,
+ "fee": [
+  {"category": "UR / OBC (NCL) / EWS", "amount": "Rs.472 (Rs.400 + 18% GST) via SBI Collect"},
+  {"category": "SC / ST / PwBD / Ex-servicemen", "amount": "Exempted"}
+ ],
+ "key_dates": [
+  {"event": "Advertisement date", "date": "2026-11-25"},
+  {"event": "Original last date for receipt of application (by post)", "date": "2026-12-15"},
+  {"event": "Extended last date for receipt of application (per official BEL Job Notifications page and extended advertisement)", "date": "2026-12-30"},
+  {"event": "Cut-off date for age and experience", "date": "2026-11-01"},
+  {"event": "Written test / interview", "date": "To be intimated by e-mail"}
+ ],
+ "documents": [
+  "SSLC/SSC/10th marks card (DOB proof)",
+  "PUC/12th marks card",
+  "Degree marks sheets and degree certificate; final consolidated marks sheet",
+  "Proof of percentage conversion from university/institution if CGPA/DGPA/OGPA/letter grade",
+  "Caste/Tribe/Community/Disability/Economic status certificate in prescribed BTSL format (OBC certificate issued on or after 01.11.2025; EWS certificate for 2026-27)",
+  "Post-qualification experience certificates, joining/appointment and relieving letters; for current job: joining letter, first and latest month pay slip and employee ID",
+  "No Objection Certificate if working in PSU/Government/Quasi Government",
+  "Physical copy of SBI Collect payment receipt",
+  "Identity proof (Aadhaar / Driving Licence / Voter ID)"
+ ],
+ "photo_signature": null,
+ "gotchas": [
+  "Applications by speed/registered post only; e-mail or any other channel is not considered; write Post and Post Code on the envelope.",
+  "Missing enclosures lead to disqualification even if the fee is paid.",
+  "Discipline in the degree certificate must tally with the advertised discipline.",
+  "Academic/teaching/research experience is not counted as industrial experience.",
+  "Use the same mobile number and e-mail in SBI Collect as in the application form and enter the SBI Collect Reference No. in the form.",
+  "Category certificates must be in the BTSL prescribed format, otherwise the candidate is treated as UR/General."
+ ],
+ "page_errors": [],
+ "evidence": [
+  {"fact": "Advt no and date, 10 posts with post codes and categories", "where": "notice page 1"},
+  {"fact": "Age limits and relaxations as on 01.11.2026", "where": "notice page 1"},
+  {"fact": "First class (UR/OBC/EWS), pass class (SC/PwBD)", "where": "notice page 1"},
+  {"fact": "Pay scales E-I and E-IV, 35% perks, revision w.e.f. 01.01.2027", "where": "notice page 4"},
+  {"fact": "Selection: written test + interview 1:5 (DyE), interview only (Manager), Bengaluru", "where": "notice page 4"},
+  {"fact": "Documents list", "where": "notice page 5"},
+  {"fact": "Fee Rs.472 via SBI Collect; exemptions", "where": "notice page 5-6"},
+  {"fact": "Original last date 15.12.2026; postal address", "where": "notice page 7"},
+  {"fact": "Last date extended to 30-12-2026", "where": "https://bel-india.in/job-notifications/"}
+ ],
+ "not_found": ["exam pattern / syllabus of written test", "photo/signature specs", "ST category vacancy", "minimum age"]
+}

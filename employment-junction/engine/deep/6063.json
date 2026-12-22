@@ -1,0 +1,48 @@
+{
+ "id": 6063,
+ "source_url": "https://sskapurthala.com/assets/Docu/news-event/GCP1.pdf",
+ "org_full": "Sainik School Kapurthala, Punjab",
+ "org_about": "Sainik School Kapurthala is a residential school in Kapurthala, Punjab (PIN 144 601) functioning under the aegis of the Sainik Schools Society, Ministry of Defence. It is affiliated to CBSE (Affiliation No. 1680001). Staff appointed are employees of the Sainik Schools Society.",
+ "state": "Punjab",
+ "posting_area": "Sainik School Kapurthala, Punjab; regular appointments are on All India Transferable basis.",
+ "advt_no": null,
+ "advt_date": "2026-12-03",
+ "posts_total": 6,
+ "post_breakdown": [
+  {"post": "TGT (Maths) - regular", "count": 1},
+  {"post": "TGT (Hindi) - regular", "count": 1},
+  {"post": "TGT (English) - regular", "count": 2},
+  {"post": "LDC - regular", "count": 1},
+  {"post": "PEM cum Matron - contractual", "count": 1}
+ ],
+ "category_breakdown": [{"category": "UR", "count": 2}, {"category": "OBC", "count": 2}, {"category": "SC", "count": 2}],
+ "pay": {"text": "TGT: Level 7 Cell 1 starting Rs 44,900/- plus applicable DA, Transport Allowance, Rent Free Accommodation, Medical Allowance; LDC: Level 2 Cell 1 starting Rs 19,900/- plus the same allowances; PEM cum Matron: Rs 40,000/- pm consolidated", "level": "Level 7 (TGT), Level 2 (LDC), consolidated (PEM cum Matron)", "basic_min": 19900, "basic_max": 44900, "scale_type": "central_7cpc"},
+ "age": {"cutoff_date": null, "min": 18, "max": [{"category": "TGT (min 21)", "max": 35}, {"category": "LDC (min 18)", "max": 50}, {"category": "PEM cum Matron (min 21)", "max": 35}], "notes": "Age relaxation admissible as per Government rules. Cut-off date not stated."},
+ "domicile_rule": "Only Indian nationals can apply; no state domicile rule stated.",
+ "education": "TGT (Maths/Hindi/English): Graduate/Post Graduate with at least 50% marks in graduation or PG in the subject, B.Ed. from NCTE-recognised institution, and pass in TET/CTET. LDC: Matriculation with typing speed of at least 40 wpm; shorthand and English correspondence are additional qualifications; graduates with computer qualification preferred. PEM cum Matron: B.P.Ed (4-year) OR 3-year graduation + 1-year B.P.Ed diploma OR B.Sc Physical Education, Health Education and Sports + 1-year B.P.Ed diploma.",
+ "physical_standards": null,
+ "selection_stages": [{"stage": "Shortlisting", "details": "Only candidates meeting all eligibility criteria"}, {"stage": "Written test", "details": "Shortlist and date posted on school website and emailed"}, {"stage": "Skill / practical test", "details": "List based on written test performance"}, {"stage": "Document verification", "details": "Original certificates must be produced during the selection process itself"}],
+ "exam_pattern": [],
+ "exam_duration": null, "negative_marking": null, "qualifying_marks": null,
+ "fee": [{"category": "General/OBC", "amount": "Rs 500/- (non-refundable DD in favour of 'Sainik School Fund Account')"}, {"category": "SC/ST", "amount": "Rs 250/- (non-refundable DD)"}],
+ "key_dates": [{"event": "Notice date", "date": "2026-12-03"}, {"event": "Last date for receipt of application at school", "date": "2027-01-11"}],
+ "documents": ["Application in prescribed format (from www.sskapurthala.com)", "Attested copies of testimonials", "Demand Draft", "Original educational and professional certificates at selection"],
+ "photo_signature": null,
+ "gotchas": [
+  "Application must reach the school by 11 Jan 2027; the school is not responsible for postal delays.",
+  "Any blank field or false information leads to summary rejection.",
+  "Write your email ID in capital letters plus mobile and alternate mobile number; all communication is by email only.",
+  "Originals must be produced during the selection process itself, else candidature is rejected.",
+  "No salary during the 70-day summer/winter vacation for contractual staff (and if vacation falls in first six months of regular appointment); one month's salary is held as security deposit for contractual staff.",
+  "No TA/DA for selection tests/interview."
+ ],
+ "page_errors": [],
+ "evidence": [
+  {"fact": "Posts, pay, qualification, reservation and age", "where": "notice pages 1-2, para 1"},
+  {"fact": "Fee Rs 500/250 by DD; last date 11 Jan 2027", "where": "notice page 2, para 2.2"},
+  {"fact": "Email-only communication", "where": "notice page 2, para 2.4"},
+  {"fact": "Written test then skill/practical test", "where": "notice page 3, para 2.5"},
+  {"fact": "Dated 03 Dec 2026; Indian nationals only", "where": "notice page 3, para 3"}
+ ],
+ "not_found": ["advertisement number", "age cut-off date", "written test date and syllabus"]
+}

@@ -1,0 +1,48 @@
+{
+ "id": 7383,
+ "source_url": "https://kmclu.ac.in/public/media/files/155747Advertisement%20of%20assistant%20professor,%2012-Dec-2026%2015-47-08.pdf",
+ "org_full": "Khwaja Moinuddin Chishti Language University, Lucknow",
+ "org_about": "Khwaja Moinuddin Chishti Language University (KMCLU) is an Uttar Pradesh State Government University located on Sitapur-Hardoi Bypass Road, Lucknow-226013, Uttar Pradesh. Its letterhead shows NAAC accreditation with B++ grade.",
+ "state": "Uttar Pradesh",
+ "posting_area": "Departments of the University at Lucknow (Law; English & M.E.A.L.; Pharmacy)",
+ "advt_no": "2378/APT/KMCLU/2026",
+ "advt_date": "2026-12-11",
+ "posts_total": 10,
+ "post_breakdown": [
+  {"post": "Assistant Professor (Temporary) - Law", "count": 2},
+  {"post": "Assistant Professor (Temporary) - Japanese (English & M.E.A.L.)", "count": 1},
+  {"post": "Assistant Professor (Temporary) - German (English & M.E.A.L.)", "count": 2},
+  {"post": "Assistant Professor (Temporary) - Pharmacology", "count": 2},
+  {"post": "Assistant Professor (Temporary) - Pharmaceutical Chemistry", "count": 1},
+  {"post": "Assistant Professor (Temporary) - Pharmacognosy (for M.Pharm.)", "count": 2}
+ ],
+ "category_breakdown": [],
+ "pay": {"text": "Finally selected candidates shall be paid honorarium as per university norms.", "level": "Honorarium", "basic_min": null, "basic_max": null, "scale_type": "other"},
+ "age": {"cutoff_date": null, "min": null, "max": [], "notes": "No age limit is stated in the advertisement."},
+ "domicile_rule": "Not stated; no domicile restriction mentioned.",
+ "education": "Minimum qualification as per the U.P. State University Act-1973 / University Statute / BCI / PCI / UGC Regulation. Eligibility is judged on qualifications, experience and publications acquired up to the date of the advertisement on the University website.",
+ "physical_standards": null,
+ "selection_stages": [{"stage": "Written examination or interview or both", "details": "For all posts; the fee clause refers to a Walk-in-Interview"}, {"stage": "Document check at interview", "details": "Originals plus one set of photocopies and proof of fee deposit"}],
+ "exam_pattern": [],
+ "exam_duration": null, "negative_marking": null, "qualifying_marks": null,
+ "fee": [{"category": "All candidates", "amount": "Rs.1000/- non-refundable, by Demand Draft in favour of 'FINANCE OFFICER KMCLU Income Account' payable at Lucknow, or online transfer to KMCLU Income Account, ICICI A/c 482701000048, at the time of Walk-in-Interview"}],
+ "key_dates": [{"event": "Advertisement date", "date": "2026-12-11"}, {"event": "Last date to apply by email (recruitment_apt@kmclu.ac.in)", "date": "2027-01-01"}],
+ "documents": ["Application form for each post (from www.kmclu.ac.in)", "Self-attested photocopies of all documents supporting claims", "Originals and one set of photocopies at interview", "Proof of fee deposit at interview"],
+ "photo_signature": null,
+ "gotchas": [
+  "A separate application form is required for each post.",
+  "Applications are sent to recruitment_apt@kmclu.ac.in, by 01 January 2027.",
+  "Eligibility counts only qualifications/experience/publications acquired up to the date of the advertisement on the University website.",
+  "Fee proof (DD or online transfer) and originals must be brought at the interview.",
+  "Engagement is purely temporary with no claim of any kind; no TA/DA is given."
+ ],
+ "page_errors": [],
+ "evidence": [
+  {"fact": "Advt No. 2378/APT/KMCLU/2026 dated 11 December 2026", "where": "notice page 1"},
+  {"fact": "10 posts incl. Law 02 (hand-corrected)", "where": "notice page 1 table"},
+  {"fact": "Fee Rs.1000, ICICI A/c 482701000048", "where": "notice page 1"},
+  {"fact": "Apply till 01 January 2027 by email", "where": "notice page 1, instruction 4"},
+  {"fact": "Honorarium; temporary; no TA/DA", "where": "notice page 2, instructions 9-11"}
+ ],
+ "not_found": ["age limit", "honorarium amount", "interview date/venue", "reservation/category breakdown"]
+}

@@ -1,0 +1,48 @@
+{
+ "id": 7868,
+ "source_url": "https://cdn.s3waas.gov.in/s332bb90e8976aab5298d5da10fe66f21d/uploads/2026/12/17972423647778.pdf",
+ "org_full": "Office of the Sub-Divisional Magistrate (Sub-Divisional Officer), Durgapur, Paschim Bardhaman - ASHA Selection Committee, Durgapur Sub-Division",
+ "org_about": "The notice is issued by the Office of the Sub-Divisional Magistrate, Durgapur (City Centre, District Paschim Bardhaman, PIN 713216), Government of West Bengal. The Sub-Divisional Officer acts as Member Secretary of the Durgapur Sub-Division ASHA Selection Committee, which engages ASHA workers under the West Bengal NRHM/NHM guidelines of the Health & Family Welfare Department.",
+ "state": "West Bengal",
+ "posting_area": "Specific sub-centre villages/parts in Andal, Durgapur-Faridpur, Pandabeswar and Kanksa blocks of Durgapur Sub-Division, Paschim Bardhaman (Annexure-2).",
+ "advt_no": "459/Dev/Dgp",
+ "advt_date": "2026-12-15",
+ "posts_total": 9,
+ "post_breakdown": [
+  {"post": "ASHA - Andal block (Khandra SC; Palashbon/Babuisol)", "count": 2},
+  {"post": "ASHA - Durgapur-Faridpur block (Srikrishnapur/Baidyanathpur-Jot Balarampur)", "count": 1},
+  {"post": "ASHA - Pandabeswar block (Shankarpur, Jowalbhanga/Kumardihi B Colliery, Dannya/Sonabandhi, Parascole/C.L Jambad Chanak)", "count": 4},
+  {"post": "ASHA - Kanksa block (Babnabera/Beharpur, Bamunara/Pathardia)", "count": 2}
+ ],
+ "category_breakdown": [{"category": "SC preference", "count": 1}, {"category": "UR", "count": 8}],
+ "pay": {"text": null, "level": "Contractual ASHA engagement", "basic_min": null, "basic_max": null, "scale_type": "other"},
+ "age": {"cutoff_date": "2026-12-15", "min": 30, "max": [{"category": "General", "max": 40}, {"category": "SC/ST", "max": 40}], "notes": "General candidates 30 to 40 years; SC/ST candidates 22 to 40 years, as on the date of publication of the notice."},
+ "domicile_rule": "Only women who are permanent residents of the concerned village may apply; EPIC or ration card per the latest voter list must be submitted. For candidates who recently changed residence, family links will be verified, and residence claims are checked by field enquiry. In SC/ST-majority villages, eligible SC/ST applicants get priority (marked in Annexure-2).",
+ "education": "Madhyamik or equivalent pass from a Central/State Government recognised board. Clause 4 also states that Madhyamik non-passed candidates and higher-qualified candidates will be considered as applicants; only Madhyamik/equivalent marks are evaluated and higher qualifications carry no extra weight.",
+ "physical_standards": null,
+ "selection_stages": [{"stage": "Scrutiny of applications", "details": "Incomplete or defective applications rejected"}, {"stage": "Interview", "details": "Date, time and venue sent by post to eligible candidates; originals of documents (a) to (f) must be shown"}],
+ "exam_pattern": [],
+ "exam_duration": null, "negative_marking": null, "qualifying_marks": null,
+ "fee": [],
+ "key_dates": [{"event": "Notice date", "date": "2026-12-15"}, {"event": "Application submission", "date": "2026-12-15 to 2026-12-29, 11:00 AM to 4:00 PM (except government holidays)"}],
+ "documents": ["Date of birth certificate or Madhyamik/equivalent admit card", "EPIC (voter card) or ration card as residence proof", "Caste certificate (SC/ST) from competent authority, if applicable", "Madhyamik or equivalent mark sheet", "Proof of present marital status (married/divorced/widow)", "Self-addressed envelope with Rs.5 postage stamp", "2 signed colour passport-size photographs"],
+ "photo_signature": "2 copies of passport-size colour photographs with the candidate's signature.",
+ "gotchas": [
+  "Only married, widowed or legally divorced women (by court/competent authority order) can apply.",
+  "Applicant must be a permanent resident of the specific village listed for the vacancy.",
+  "Application must be dropped in the designated box at the concerned BDO office; postal or email applications are not accepted.",
+  "Only one application per candidate; collect the acknowledgement slip at submission.",
+  "Missing any one self-attested certificate leads to rejection of the application.",
+  "Merit uses Madhyamik/equivalent marks only; higher qualifications get no extra weight."
+ ],
+ "page_errors": [],
+ "evidence": [
+  {"fact": "Notice No. 459/Dev/Dgp dated 15.12.2026", "where": "notice page 1"},
+  {"fact": "Age 30-40 General, 22-40 SC/ST on notice date", "where": "notice page 1, clause 3"},
+  {"fact": "Madhyamik marks basis; non-pass also considered", "where": "notice page 1, clause 4"},
+  {"fact": "Documents list and rejection if any missing", "where": "notice page 2, clause 6"},
+  {"fact": "Submission 15.12.2026-29.12.2026, 11 AM-4 PM at BDO office box; one application only", "where": "notice page 2, clauses 9-10"},
+  {"fact": "9 vacancies, 1 SC preference", "where": "notice page 6 (Annexure-2)"}
+ ],
+ "not_found": ["honorarium/remuneration", "application fee", "interview date"]
+}

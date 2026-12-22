@@ -1,0 +1,55 @@
+{
+ "id": 7750,
+ "source_url": "https://cdn.s3waas.gov.in/s33644a684f98ea8fe223c713b77189a77/uploads/2026/12/17972333697895.pdf",
+ "org_full": "Office of the Chief Medical Officer, District Mainpuri (National Health Mission, Uttar Pradesh)",
+ "org_about": "The Office of the Chief Medical Officer, Mainpuri heads public health services in Mainpuri district of Uttar Pradesh. These contractual doctor posts are under programmes of the National Health Mission, U.P., run in the district on the instructions of the Mission Director, NHM U.P. and the State Executive Committee.",
+ "state": "Uttar Pradesh",
+ "posting_area": "Mainpuri district: Urban AAM Bewar; Urban PHC Power House; District Hospital (1) and District Woman Hospital (1); CHC Jagir and CHC Kishni",
+ "advt_no": "मु0चि0अ0/एन0एच0एम0/वॉक-इन-इंटरव्यू/2026-27/4076 (CMO/NHM/Walk-in-Interview/2026-27/4076)",
+ "advt_date": "2026-12-10",
+ "posts_total": 6,
+ "post_breakdown": [
+  {"post": "Medical Officer - NUHM 15th Finance/HWC (Urban AAM Bewar)", "count": 1},
+  {"post": "Medical Officer - NUHM (Urban PHC Power House)", "count": 1},
+  {"post": "Emergency Medical Officer - District Health Strengthening (District Hospital 1, District Woman Hospital 1)", "count": 2},
+  {"post": "General Physician / Medical Officer - NCD (NP-NCD) (CHC Jagir, CHC Kishni)", "count": 2}
+ ],
+ "category_breakdown": [
+  {"category": "UR", "count": 1},
+  {"category": "OBC", "count": 2},
+  {"category": "SC", "count": 2},
+  {"category": "EWS", "count": 1}
+ ],
+ "pay": {"text": "Medical Officer (NUHM): 80000 Basic (Rs Eighty Thousand) + 20000 PBI (Rs Twenty Thousand only); Emergency Medical Officer and General Physician/Medical Officer: 100000/- (Rs one Lakh only) per month (fixed honorarium)", "level": "Fixed contractual honorarium", "basic_min": 80000, "basic_max": 100000, "scale_type": "other"},
+ "age": {"cutoff_date": "2026-12-10", "min": null, "max": [{"category": "All", "max": 65}], "notes": "Age must not exceed 65 years on the date the advertisement is published (advertisement dated 10/12/2026)."},
+ "domicile_rule": "Reservation as per U.P. Government reservation policy.",
+ "education": "Medical Officer (NUHM) and Emergency Medical Officer: MBBS degree recognized by MCI and registration from council of the state. General Physician/Medical Officer (NP-NCD): MD (Medicine)/MBBS degree recognized by the National Medical Council and registration from council of the state, with minimum 1 year experience.",
+ "physical_standards": null,
+ "selection_stages": [{"stage": "Walk-in interview and document verification", "details": "28.12.2026 from 10.30 AM at Collectorate Sabhagar (meeting hall), Mainpuri"}],
+ "exam_pattern": [],
+ "exam_duration": null,
+ "negative_marking": null,
+ "qualifying_marks": null,
+ "fee": [],
+ "key_dates": [
+  {"event": "Notice date", "date": "2026-12-10"},
+  {"event": "Walk-in interview and document verification", "date": "2026-12-28 (from 10:30 AM)"}
+ ],
+ "documents": ["Latest bio-data", "All required original documents", "Registration", "Two latest colour photographs", "01 set of self-attested copies of required certificates (another 01 set may be sent to CMO office, Mainpuri)"],
+ "photo_signature": "Two latest colour photographs",
+ "gotchas": [
+  "Age limit 65 is counted on the advertisement publication date, not the interview date.",
+  "The NP-NCD General Physician post needs minimum 1 year experience.",
+  "State medical council registration is compulsory for all posts.",
+  "Posts are on fixed honorarium contract for one financial year with no claim to regularisation; extension only with Government of India approval.",
+  "No travel allowance for the interview.",
+  "The contract can be ended with one month's notice or one month's pay in lieu if any adverse fact is found."
+ ],
+ "page_errors": [],
+ "evidence": [
+  {"fact": "Letter no. 4076 dated 10/12/2026; post table, categories, honorarium (read from page image)", "where": "notice page 1"},
+  {"fact": "Walk-in 28.12.2026 10.30 AM Collectorate Sabhagar; 01 set of copies", "where": "notice page 1"},
+  {"fact": "One financial year, no TA, age 65, UP reservation, termination clause", "where": "notice page 2"}
+ ],
+ "not_found": ["application fee", "minimum age", "experience requirement for MO/EMO posts", "selection marks/criteria"]
+}

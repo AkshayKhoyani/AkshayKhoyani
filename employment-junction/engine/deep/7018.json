@@ -1,0 +1,53 @@
+{
+ "id": 7018,
+ "source_url": "https://cdnbbsr.s3waas.gov.in/s33837a451cd0abc5ce4069304c5442c87/uploads/2026/12/20261210863056195.pdf",
+ "org_full": "National Institute for Empowerment of Persons with Multiple Disabilities (Divyangjan) - NIEPMD(D)",
+ "org_about": "NIEPMD(D) is a national institute under the Department of Empowerment of Persons with Disabilities (Divyangjan), Ministry of Social Justice & Empowerment, Government of India. It is located at Muttukadu, East Coast Road, Kovalam (P.O), Chennai - 603 112, Tamil Nadu, and runs Composite Regional Centres (CRCs) such as CRC Madurai and CRC Karaikal. The notice states it is accredited by NAAC and ISO 9001:2015.",
+ "state": "Tamil Nadu",
+ "posting_area": "NIEPMD(D) Chennai, CRC Madurai and CRC Karaikal (Puducherry) per the post table; selected candidates may be posted at NIEPMD(D) Chennai, its CRCs, sub-centres or out-reach centres and are liable to be transferred anywhere in India under NIEPMD's administrative control.",
+ "advt_no": "Manpower Engagement Notification (Temporary) No. 09/2026",
+ "advt_date": "2026-12-10",
+ "posts_total": 11,
+ "post_breakdown": [
+  {"post": "Assistant Professor (Occupational Therapy) (Consultant) - NIEPMD(D) Chennai", "count": 2},
+  {"post": "Lecturer (Occupational Therapy) (Consultant) - NIEPMD(D) Chennai", "count": 1},
+  {"post": "Clinical Assistant (Occupational Therapy) (Consultant) - NIEPMD(D) Chennai", "count": 2},
+  {"post": "Lecturer (Physiotherapy) - CRC Madurai", "count": 1},
+  {"post": "Administrative Officer - CRC Madurai", "count": 1},
+  {"post": "Special Educator - CRC Madurai", "count": 1},
+  {"post": "Vocational Instructor - CRC Madurai", "count": 1},
+  {"post": "Assistant - CRC Madurai", "count": 1},
+  {"post": "Clinical Assistant (Speech Therapist) - CRC Karaikal, Puducherry", "count": 1}
+ ],
+ "category_breakdown": [],
+ "pay": {"text": "Consolidated salary per month: Assistant Professor Rs.75,000/-; Lecturer (OT) Rs.60,000/-; Clinical Assistant (OT) Rs.50,000/-; Lecturer (Physiotherapy) Rs.60,000/-; Administrative Officer Rs.50,000/-; Special Educator Rs.45,000/-; Vocational Instructor Rs.45,000/-; Assistant Rs.45,000/-; Clinical Assistant (Speech Therapist) Rs.50,000/-. Annual increment @3% during the term of the contract. No other allowances.", "level": "Consolidated contractual remuneration", "basic_min": 45000, "basic_max": 75000, "scale_type": "other"},
+ "age": {"cutoff_date": null, "min": null, "max": [{"category": "All posts", "max": 56}], "notes": "Maximum age limit for all posts is 56 years, reckoned as on the closing date of receipt of application."},
+ "domicile_rule": "Open to eligible Indian Nationals; no domicile restriction stated.",
+ "education": "Asst Professor (OT): full-time PG degree in Occupational Therapy + min 5 years teaching/research/clinical experience. Lecturer (OT): full-time PG in OT + min 3 years teaching/research experience. Clinical Assistant (OT): Graduate degree in OT + min 3 years teaching/clinical/research experience, OR PG degree in OT. Lecturer (Physiotherapy): full-time Masters in Physiotherapy + min 3 years teaching/research experience. Administrative Officer: PG degree/MBA + min 5 years establishment/admin experience in Govt/autonomous body/PSU/semi-Govt/quasi-Govt. Special Educator: Graduation with Diploma/B.Ed/PG Diploma in Special Education or equivalent + min 2 years experience + RCI registration. Vocational Instructor: Higher Secondary with Diploma in Vocational Training/D.Ed/B.Ed/PG Diploma in Special Education/equivalent RCI-recognised course + min 2 years experience + RCI registration. Assistant: Graduate with knowledge of computer + min 2 years administrative experience in Govt department/reputed organisation. Clinical Assistant (Speech Therapist): B.Sc. (Sp. & Hg.) or equivalent + 2 years relevant experience + RCI registration.",
+ "physical_standards": null,
+ "selection_stages": [],
+ "exam_pattern": [],
+ "exam_duration": null, "negative_marking": null, "qualifying_marks": null,
+ "fee": [{"category": "General candidates (paid online via RTGS/NEFT/IMPS/UPI)", "amount": "Rs.590/- (including GST)"}, {"category": "SC/ST/PwD/Female/Transgender", "amount": "Exempted"}],
+ "key_dates": [{"event": "Notification date", "date": "2026-12-10"}, {"event": "Last date for online application", "date": "Within 21 days from the date of publishing the advertisement in the Employment News"}],
+ "documents": ["Proof of requisite application fee", "Requisite documents with the online application (incomplete applications/without requisite documents will be summarily rejected)"],
+ "photo_signature": null,
+ "gotchas": [
+  "A separate online application, with separate proof of fee, is needed for each post or discipline.",
+  "Applications are accepted only online; no other mode is entertained.",
+  "Fee of Rs.590 must be paid only online (RTGS/NEFT/IMPS/UPI); fee is not refunded if vacancies are cancelled.",
+  "Last date is counted as 21 days from publication in Employment News, not from the notice date.",
+  "Contract is full time; no other commercial assignment is permitted, and the post is transferable anywhere in India under NIEPMD's control.",
+  "RCI registration is essential for Special Educator, Vocational Instructor and Clinical Assistant (Speech Therapist)."
+ ],
+ "page_errors": [],
+ "evidence": [
+  {"fact": "Notification No. 09/2026 dated 10-12-2026", "where": "notice page 1"},
+  {"fact": "11 posts and salaries Rs.45,000-75,000", "where": "notice pages 1-2"},
+  {"fact": "Fee Rs.590 incl GST; SC/ST/PWD/Female/Transgender exempted", "where": "notice page 3, note xiii"},
+  {"fact": "Max age 56 as on closing date", "where": "notice page 3, note xvi"},
+  {"fact": "Last date within 21 days of Employment News publication", "where": "notice page 3, note xx"},
+  {"fact": "3% annual increment; term up to 3 years, max 5 years", "where": "notice pages 2-3, notes iv, vi"}
+ ],
+ "not_found": ["selection procedure (interview/test)", "exact closing date", "category-wise reservation", "photo/signature specs", "Employment News publication date"]
+}

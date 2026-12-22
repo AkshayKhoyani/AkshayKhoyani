@@ -1,0 +1,44 @@
+{
+ "id": 7111,
+ "source_url": "https://www.mgu.ac.in/uploads/2026/12/vacancy-notification-.pdf",
+ "org_full": "Inter University Centre for Disability Studies (IUCDS), Mahatma Gandhi University, Kottayam",
+ "org_about": "IUCDS is an inter university centre of Mahatma Gandhi University, Priyadarsini Hills P.O., Kottayam, Kerala - 686 560. Mahatma Gandhi University was established by the Kerala State Legislature by Notification No. 3431/Leg.C1/85/Law dated 17 April 1985.",
+ "state": "Kerala",
+ "posting_area": "IUCDS, Mahatma Gandhi University, Kottayam",
+ "advt_no": null,
+ "advt_date": null,
+ "posts_total": 6,
+ "post_breakdown": [
+  {"post": "Project Coordinator", "count": 2},
+  {"post": "Course Coordinator", "count": 2},
+  {"post": "Accountant", "count": 1},
+  {"post": "Office Attendant", "count": 1}
+ ],
+ "category_breakdown": [],
+ "pay": {"text": "Project Coordinator Rs.40,000/- per month; Course Coordinator Rs.40,000/- per month; Accountant Rs.25000/- per month; Office Attendant Rs.525/- per day", "level": "Contract / daily wage", "basic_min": 25000, "basic_max": 40000, "scale_type": "other"},
+ "age": {"cutoff_date": "2027-01-01", "min": null, "max": [{"category": "Project Coordinator", "max": 45}, {"category": "Course Coordinator", "max": 50}, {"category": "Accountant", "max": 60}, {"category": "Office Attendant", "max": 45}], "notes": "Age must not exceed the limit as on 01.01.2027."},
+ "domicile_rule": "Not stated.",
+ "education": "Project Coordinator: MASWDSA / MSW, NET (desirable: work experience in a similar field). Course Coordinator: M.Ed, NET, PG degree in Psychology, Disability Studies or Special Education (desirable: teaching experience). Accountant: B.Com, HDCA/PGDCA (desirable: experience in similar field). Office Attendant: SSLC (desirable: experience in similar field).",
+ "physical_standards": null,
+ "selection_stages": [{"stage": "Shortlisting", "details": "Late or defective applications rejected"}, {"stage": "Interview", "details": "Shortlisted candidates informed by e-mail"}],
+ "exam_pattern": [],
+ "exam_duration": null, "negative_marking": null, "qualifying_marks": null,
+ "fee": [],
+ "key_dates": [{"event": "Last date for application to reach Director, IUCDS, MG University, Kottayam - 686560", "date": "2026-12-24"}],
+ "documents": ["Self-attested copies of documents proving qualification"],
+ "photo_signature": null,
+ "gotchas": [
+  "Application must physically reach the Director, IUCDS, Mahatma Gandhi University, Kottayam - 686560 by 24 December 2026.",
+  "Applications received after the date or with defects are rejected.",
+  "Interview call is sent only by e-mail to shortlisted candidates.",
+  "Tenure is 1 year from appointment for Coordinator/Accountant posts and only 179 days for Office Attendant.",
+  "Age limit is counted as on 01.01.2027, which differs by post (45/50/60/45)."
+ ],
+ "page_errors": [],
+ "evidence": [
+  {"fact": "Posts, vacancies, qualification, pay, tenure, age (Malayalam)", "where": "notice pages 1-2"},
+  {"fact": "Last date 24 December 2026; interview intimation by email", "where": "notice page 2"},
+  {"fact": "Signed by Rincymol Mathew, Director IUCDS", "where": "notice page 2"}
+ ],
+ "not_found": ["notice number/date", "closing time (page says 5:00 pm; notice states only the date)", "application fee", "application form format"]
+}
