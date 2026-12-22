@@ -1,0 +1,51 @@
+{
+ "id": 7114,
+ "source_url": "https://cdn.s3waas.gov.in/s33dc4876f3f08201c7c76cb71fa1da439/uploads/2026/12/17968848136426.pdf",
+ "org_full": "Office of the District Magistrate-cum-Deputy Commissioner, East Singhbhum, Jamshedpur (District Rural Development Branch)",
+ "org_about": "The Office of the District Magistrate-cum-Deputy Commissioner, East Singhbhum, Jamshedpur is the district administration of East Singhbhum in Jharkhand. Its District Rural Development Branch issued this notice for contract posts under Pradhan Mantri Awas Yojana (Gramin), in line with notifications of the Rural Development Department, Jharkhand, Ranchi.",
+ "state": "Jharkhand",
+ "posting_area": "East Singhbhum district – one District Level post and one Block (Prakhand) Level post",
+ "advt_no": "1/2026-27 (Memo No. 1806/Zi.Gra., dated 08/12/2026)",
+ "advt_date": "2026-12-08",
+ "posts_total": 2,
+ "post_breakdown": [
+  {"post": "District Level Accountant-cum-Computer Operator (PMAY-G)", "count": 1},
+  {"post": "Block Level Accountant-cum-Computer Operator (PMAY-G)", "count": 1}
+ ],
+ "category_breakdown": [{"category": "UR (District Level)", "count": 1}, {"category": "EWS (Block Level)", "count": 1}],
+ "pay": {"text": "Monthly honorarium: District Level 15000/-; Block Level 10000/-", "level": "Fixed monthly honorarium (contract)", "basic_min": 10000, "basic_max": 15000, "scale_type": "other"},
+ "age": {"cutoff_date": "2026-01-01", "min": 18, "max": [{"category": "All", "max": 30}], "notes": "18-30 years for both posts; age calculated as on 01.01.2026. No relaxation is stated in the notice."},
+ "domicile_rule": null,
+ "education": "Intermediate pass in Commerce from a recognised Board/University/Institution and Diploma in Computer Application (DCA), with work experience (District Level: one year; Block Level: 6 months), and Hindi and English typing proficiency mandatory.",
+ "physical_standards": null,
+ "selection_stages": null,
+ "exam_pattern": null,
+ "exam_duration": null, "negative_marking": null, "qualifying_marks": null,
+ "fee": null,
+ "key_dates": [
+  {"event": "Notice date (Memo 1806)", "date": "2026-12-08"},
+  {"event": "Online application starts", "date": "2026-12-18"},
+  {"event": "Online application ends", "date": "2026-12-31"}
+ ],
+ "documents": null,
+ "photo_signature": null,
+ "gotchas": [
+  "Applications only online on the Rural Development Department portal http://applyrdd.jharkhand.gov.in.",
+  "Intermediate must be in Commerce; DCA is also mandatory.",
+  "Hindi AND English typing proficiency are both mandatory.",
+  "Experience differs: 1 year for District Level, 6 months for Block Level.",
+  "The single Block Level post is reserved for EWS; the District Level post is UR.",
+  "Age is counted as on 01.01.2026, not on the last date."
+ ],
+ "page_errors": [
+  "Selection Process section says 'Selection as per the Rural Development Department, Jharkhand norms and reservation roster' – the notice (pages 1-2) does not describe any selection procedure; it only says reservation will follow the category-wise and district-wise roster. The selection method should be stated as not specified in the notice."
+ ],
+ "evidence": [
+  {"fact": "Advt 1/2026-27; table UR 1 District Rs 15000, EWS 1 Block Rs 10000, 18-30 yrs", "where": "notice page 1"},
+  {"fact": "Age as on 01.01.2026", "where": "notice page 1"},
+  {"fact": "District: Inter Commerce + DCA + 1 yr experience + Hindi & English typing", "where": "notice page 1"},
+  {"fact": "Block: same with 6 months experience; apply 18.12.26 to 31.12.26 on applyrdd.jharkhand.gov.in", "where": "notice page 2"},
+  {"fact": "Memo 1806 dated 08/12/2026", "where": "notice page 2"}
+ ],
+ "not_found": ["selection procedure", "application fee", "age relaxation", "documents to upload", "contract tenure"]
+}

@@ -1,0 +1,47 @@
+{
+ "id": 7490,
+ "source_url": "https://cotcorp.org.in/storage/recruitments-documents/recruitment_6b1fe263d061f1797251683.pdf",
+ "org_full": "The Cotton Corporation of India Ltd. (A Government of India Undertaking), Branch Office – Adilabad",
+ "org_about": "The Cotton Corporation of India Ltd. (CCI) is a Government of India Undertaking. This walk-in notice is from its Branch Office at Mangalmurti Tower, 1st Floor, Cinema Road, Adilabad – 504 001, Telangana.",
+ "state": "Telangana",
+ "posting_area": "CCI Branch Office, Adilabad (management may change job profile)",
+ "advt_no": "CCI/ADL/HRD/Temp-MTS/2026",
+ "advt_date": "2026-12-14",
+ "posts_total": 2,
+ "post_breakdown": [{"post": "Temporary Multi-Tasking Staff (MTS)", "count": 2}],
+ "category_breakdown": null,
+ "pay": {"text": "consolidated wage of Rs.22,000/- per month all inclusive (subject to all statutory deduction)", "level": "Consolidated wage", "basic_min": 22000, "basic_max": 22000, "scale_type": "other"},
+ "age": {"cutoff_date": "2026-12-15", "min": null, "max": [{"category": "General", "max": 35}, {"category": "OBC (non-creamy layer)", "max": 38}, {"category": "SC/ST", "max": 40}], "notes": "Maximum 35 years as on 15-12-2026; relaxation 5 years SC/ST, 3 years OBC (excluding creamy layer)."},
+ "domicile_rule": "The candidate must be residing in Adilabad city; local address proof in the candidate's own name is mandatory.",
+ "education": "10th passed.",
+ "physical_standards": null,
+ "selection_stages": [
+  {"stage": "Walk-in Interview", "details": "23-12-2026, 11:00 AM to 1:00 PM at CCI Branch Office, Adilabad, with filled application form and original certificates"},
+  {"stage": "Police verification", "details": "Appointment subject to police verification"}
+ ],
+ "exam_pattern": null,
+ "exam_duration": null, "negative_marking": null, "qualifying_marks": null,
+ "fee": null,
+ "key_dates": [
+  {"event": "Notice date", "date": "2026-12-14"},
+  {"event": "Age reckoning date", "date": "2026-12-15"},
+  {"event": "Walk-in interview", "date": "2026-12-23 (11:00 AM – 1:00 PM)"}
+ ],
+ "documents": ["Filled prescribed application form with colour passport size photo", "Self-attested proof of date of birth (SSC/HSC)", "10th class mark sheet", "Caste certificate from empowered authority (if applicable)", "OBC non-creamy layer certificate valid as on advertisement date plus Annexure-I declaration", "Original Aadhaar card, PAN card", "Local residence address proof in own name", "Bank account details/passbook", "One self-attested copy of all documents"],
+ "photo_signature": "Colour passport size photo affixed on the application form",
+ "gotchas": [
+  "Only residents of Adilabad city can apply; local address proof must be in the candidate's own name.",
+  "Engagement is for a maximum of 85 days and can be terminated earlier without notice; no claim to permanent recruitment.",
+  "OBC candidates must submit a recent/valid non-creamy-layer certificate and sign the Annexure-I declaration, or it is rejected.",
+  "Original Aadhaar, PAN and bank details must be brought to the interview.",
+  "Selected candidate is informed only by e-mail given in the application.",
+  "No benefits other than consolidated salary and bonus as per Bonus Act."
+ ],
+ "page_errors": [],
+ "evidence": [
+  {"fact": "Ref CCI/ADL/HRD/Temp-MTS/2026 dated 14-12-2026; 02 posts; 10th pass; age 35 as on 15-12-2026", "where": "notice page 2"},
+  {"fact": "Rs.22,000 consolidated; must reside in Adilabad city; walk-in 23-12-2026 11 AM-1 PM", "where": "notice pages 1-2"},
+  {"fact": "85 days, police verification, documents", "where": "notice page 3"}
+ ],
+ "not_found": ["application fee", "category-wise vacancy"]
+}

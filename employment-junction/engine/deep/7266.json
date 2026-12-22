@@ -1,0 +1,53 @@
+{
+ "id": 7266,
+ "source_url": "https://iitgn.ac.in/assets/pdfs/careers/Advertisement-Media-Communication-Office-November_2026.pdf",
+ "org_full": "Indian Institute of Technology Gandhinagar (Media & Communication Office)",
+ "org_about": "Indian Institute of Technology Gandhinagar is an Indian Institute of Technology located at Palaj Campus, Gandhinagar, Gujarat - 382055. These contractual posts are in the Institute's Media & Communication Office.",
+ "state": "Gujarat",
+ "posting_area": "Media & Communication Office, IIT Gandhinagar, Palaj Campus, Gandhinagar",
+ "advt_no": "Advt.\\M&C\\2026-27\\03\\P-01, P-02, P-03",
+ "advt_date": null,
+ "posts_total": 3,
+ "post_breakdown": [
+  {"post": "Program Associate-I (Science Writer / Research Communication) - P-01", "count": 1},
+  {"post": "Assistant Administrative Officer (Science Writer / Research Communication) - P-02", "count": 1},
+  {"post": "Program Associate-I (Photographer) - P-03", "count": 1}
+ ],
+ "category_breakdown": [],
+ "pay": {"text": "Consolidated monthly pay based on experience and credentials: P-01 Rs. 45,000/- to Rs. 80,000/-; P-02 Rs. 87,000/- to Rs. 1,50,000/-; P-03 Rs. 45,000/- to Rs. 80,000/- per month", "level": "Consolidated (contractual)", "basic_min": 45000, "basic_max": 150000, "scale_type": "other"},
+ "age": {"cutoff_date": null, "min": null, "max": [{"category": "Program Associate-I (P-01, P-03)", "max": 40}, {"category": "Assistant Administrative Officer (P-02)", "max": 45}], "notes": "Age limit is as on the date of advertisement; the advertisement date is not printed in the notice. No relaxation rules stated."},
+ "domicile_rule": null,
+ "education": "All posts: minimum 60% or equivalent grade from Graduation onwards and 55% in class 10th and 12th. P-01 & P-03: B.Tech/B.E./M.Sc./MCA/LLM/CA/CMA/CS/MBA/professional qualification, OR BCA/B.Sc./B.A./B.Com./BBA/LLB with minimum 04 years post-qualification experience. P-02: Ph.D. + 04 years, OR M.Tech/M.S./M.Phil. + 06 years, OR B.Tech/B.E./M.Sc./MCA/LLM/CA/CMA/CS/MBA + 08 years post-qualification experience in Teaching/Research/Industrial/Design and Development/IT/Administration. Plus post-specific essential experience (P-01: 1 year at HEI/research/science-communication outlet or 2 years freelance with bylines; P-02: 3 years science writing incl. 1 year leading a team, or 2 years with coordination experience; P-03: 1 year at HEI/research institution or 1 year freelance with strong portfolio).",
+ "physical_standards": null,
+ "selection_stages": [
+  {"stage": "Shortlisting", "details": "Institute reserves the right to limit the number of candidates called for test and/or interview"},
+  {"stage": "Written/Practical test and/or Interview (online/offline)", "details": "Selection based on performance in the written/practical test and/or interview"}
+ ],
+ "exam_pattern": [],
+ "exam_duration": null,
+ "negative_marking": null,
+ "qualifying_marks": null,
+ "fee": [],
+ "key_dates": [{"event": "Last date for online application", "date": "2026-12-23"}],
+ "documents": ["All original documents from Class 10 onwards up to the highest degree, to be brought to the written test/interview"],
+ "photo_signature": null,
+ "gotchas": [
+  "Minimum 55% in Class 10 and 12 AND 60% from graduation onwards - applies to every post.",
+  "Bachelor-level degrees like B.Sc/B.A./B.Com/BBA/BCA/LLB qualify for Program Associate-I only with 4 years post-qualification experience.",
+  "Online application only; no manual, paper or email application is accepted.",
+  "All communication is by email only - give a correct, active email address.",
+  "No TA/DA for attending the test/interview; originals from Class 10 onwards must be brought.",
+  "Purely temporary contractual post for one year; no claim to regularisation."
+ ],
+ "page_errors": [
+  "Vacancy table, salary section and FAQ give Program Associate-I (Science Writer) P-01 pay as Rs 50,000 - Rs 90,000; the notice (page 1) says Rs. 45,000/- to Rs. 80,000/- per month."
+ ],
+ "evidence": [
+  {"fact": "P-01 pay Rs 45,000-80,000, age 40", "where": "notice pages 1-2"},
+  {"fact": "P-02 pay Rs 87,000-1,50,000, age 45", "where": "notice pages 3-4"},
+  {"fact": "P-03 pay Rs 45,000-80,000, age 40", "where": "notice pages 6-7"},
+  {"fact": "Last date December 23, 2026; online only; email-only communication", "where": "notice page 8"},
+  {"fact": "Shared hostel accommodation may be provided on chargeable basis subject to availability", "where": "notice page 8"}
+ ],
+ "not_found": ["advertisement date", "application fee", "reservation/category breakdown", "age relaxation", "exam pattern"]
+}

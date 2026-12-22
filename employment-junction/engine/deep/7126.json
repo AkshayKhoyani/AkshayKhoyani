@@ -1,0 +1,49 @@
+{
+ "id": 7126,
+ "source_url": "https://www.iisertvm.ac.in/files/read/opening-admin-apprentice-2026-12",
+ "org_full": "Indian Institute of Science Education and Research Thiruvananthapuram (IISER TVM)",
+ "org_about": "Indian Institute of Science Education and Research Thiruvananthapuram (IISER TVM) is the institute engaging these graduate apprentices under the Apprentices Act 1961 for 2026-27. Training is held at IISER Thiruvananthapuram only.",
+ "state": "Kerala",
+ "posting_area": "Indian Institute of Science Education and Research, Thiruvananthapuram only",
+ "advt_no": "IISERTVM/NAT/AT/2026/003",
+ "advt_date": "2026-12-10",
+ "posts_total": 5,
+ "post_breakdown": [{"post": "Graduate Apprentice Trainee – Secretarial Assistance", "count": 5}],
+ "category_breakdown": null,
+ "pay": {"text": "Stipend Rs.16150/- (Establishment pays its share; Government share credited directly to trainee's bank account via BOAT(SR) after NATS contract number is generated)", "level": "Apprentice stipend", "basic_min": 16150, "basic_max": 16150, "scale_type": "stipend"},
+ "age": {"cutoff_date": "2026-12-01", "min": null, "max": [{"category": "UR", "max": 28}, {"category": "OBC", "max": 31}, {"category": "SC", "max": 33}, {"category": "ST", "max": 33}], "notes": "Age limit and other terms governed as per the Apprenticeship Act."},
+ "domicile_rule": "Indian Nationals only need to apply; no state domicile condition stated.",
+ "education": "Degree in any discipline with 60% marks from a recognized university, completed through regular mode in 2022 or later.",
+ "physical_standards": null,
+ "selection_stages": [
+  {"stage": "Scrutiny and screening of applications", "details": "Institute may adopt its own shortlisting criteria"},
+  {"stage": "Document verification and/or written test", "details": "For eligible candidates"},
+  {"stage": "Interview", "details": "Selection panel based on interview performance; final selection strictly on academic merit and eligibility"}
+ ],
+ "exam_pattern": null,
+ "exam_duration": null, "negative_marking": null, "qualifying_marks": null,
+ "fee": null,
+ "key_dates": [
+  {"event": "Advertisement date", "date": "2026-12-10"},
+  {"event": "Starting date of receipt of applications", "date": "2026-12-10"},
+  {"event": "Ending date of receipt of applications", "date": "2026-12-22 (1500 hrs)"}
+ ],
+ "documents": ["Recent passport size photo", "SSLC", "Degree certificate and marksheet", "Proof of date of birth", "Category certificate", "PwBD certificate (if any)", "Valid ID proof", "Experience certificate (if any)", "At joining/DV: originals, Govt. ID, Aadhaar, DBT-enabled Aadhaar-seeded bank passbook"],
+ "photo_signature": "Recent passport size photo to be uploaded; certificates combined as a single PDF",
+ "gotchas": [
+  "Only the Google Form link is accepted; no other mode of application.",
+  "Degree must be through regular mode and completed in 2022 or later.",
+  "Anyone undergoing or who has completed apprenticeship of one year or more anywhere is not eligible.",
+  "All certificates must be combined into a single PDF with the application.",
+  "A DBT-enabled, Aadhaar-seeded bank account and NATS enrolment are needed for the Government share of stipend.",
+  "Any discrepancy in name, age, qualification, percentage, year of passing or caste category disqualifies the application."
+ ],
+ "page_errors": [],
+ "evidence": [
+  {"fact": "Advt IISERTVM/NAT/AT/2026/003 dated 10 Dec 2026, 05 positions, Rs.16150", "where": "notice page 1"},
+  {"fact": "Age as on 01.12.2026 UR 28 / OBC 31 / SC 33 / ST 33", "where": "notice page 1"},
+  {"fact": "Google Form only; selection procedure", "where": "notice page 2"},
+  {"fact": "Last date 1500 hrs 22.12.2026", "where": "notice page 4"}
+ ],
+ "not_found": ["application fee", "category-wise vacancy", "written test pattern", "interview date"]
+}

@@ -1,0 +1,50 @@
+{
+ "id": 7767,
+ "source_url": "https://cdn.s3waas.gov.in/s300ac8ed3b4327bdd4ebbebcb2ba10a00/uploads/2026/12/17972527788788.pdf",
+ "org_full": "Zila Laghu Vanopaj Sahkari Sangh Maryadit (District Minor Forest Produce Cooperative Union Ltd.), General Forest Division, Mahasamund (C.G.)",
+ "org_about": "The District Minor Forest Produce Cooperative Union Ltd., General Forest Division, Mahasamund is a district-level cooperative union in Chhattisgarh whose Managing Director recruits Managers for its primary minor forest produce cooperative societies. Salaries for these managers are fixed by the Chhattisgarh State Minor Forest Produce Cooperative Federation Ltd., Raipur.",
+ "state": "Chhattisgarh",
+ "posting_area": "Primary Minor Forest Produce Cooperative Societies Tendukona and Bhithidih, Mahasamund district",
+ "advt_no": "Kramank/Stha./Prabandhak/Bharti 2026/82",
+ "advt_date": "2026-12-08",
+ "posts_total": 2,
+ "post_breakdown": [
+  {"post": "Manager (Prabandhak) – Tendukona society (villages: Tendukona, Samhar, Tilaidadar, Kotanipali, Turijhar, Dokarpali, Kauhakuda, Karmapatpar, Bhikhapali, Sarayapali, Kalyanpur, Kausara)", "count": 1},
+  {"post": "Manager (Prabandhak) – Bhithidih society (villages: Amlidih, Kokobhatha, Patparpali, Sukhrupali, Sarkada, Bhithidih, Chhibarra)", "count": 1}
+ ],
+ "category_breakdown": [{"category": "Unreserved", "count": 2}],
+ "pay": {"text": "Salary as fixed by Chhattisgarh Rajya Laghu Vanopaj Sangh Maryadit, Raipur; travel allowance at rates approved by the Sangh", "level": null, "basic_min": null, "basic_max": null, "scale_type": "other"},
+ "age": {"cutoff_date": "2026-01-01", "min": 18, "max": [{"category": "General", "max": 35}, {"category": "SC/ST/OBC (non-creamy layer)", "max": 40}, {"category": "Women", "max": 45}, {"category": "Absolute maximum after all relaxations", "max": 45}], "notes": "18-35 years as on 1 January 2026; up to 5 years relaxation SC/ST/OBC (NCL); up to 10 years for women under C.G. Civil Services (Special Provision for Appointment of Women) Rules 1997; relaxation for C.G. ex-servicemen, inter-caste marriage awardees and Nagar Sainiks per rules; maximum 45 in any case. (Day digit read from a scanned page.)"},
+ "domicile_rule": "Must be a resident of the society's area (villages listed for that society's tendu-leaf phads) and a tendu-leaf collector there; outsiders who collect in the area are ineligible.",
+ "education": "Minimum Higher Secondary (10+2) pass, plus mandatory computer qualification: 1-year diploma/certificate in Computer Operator & Programming Assistant trade from recognised institute; or diploma (min. 2 years) in Computer Science/IT/Modern Office Management from Board of Technical Education/State Technical University; or 1-year diploma/graduate/PG degree in Computer Science/IT/Computer Application from a recognised university; or DOEACC diplomas. Qualifications must be obtained on or before the last date.",
+ "physical_standards": null,
+ "selection_stages": [
+  {"stage": "Merit (125 marks)", "details": "10+2 percentage = marks (max 100); graduation percentage x 1/5 (max 20, e.g. 70% = 14); computer certificate/diploma 3 marks, higher degree 5 marks (max 5)"},
+  {"stage": "Pre-appointment", "details": "Original documents before selection committee, police verification, medical certificate from District Hospital medical board, Rs. 10,000 security, 1 year probation"}
+ ],
+ "exam_pattern": null,
+ "exam_duration": null, "negative_marking": null, "qualifying_marks": null,
+ "fee": null,
+ "key_dates": [
+  {"event": "Advertisement date", "date": "2026-12-08"},
+  {"event": "Last date for receipt of applications (Regd./Speed Post)", "date": "2027-01-15 (5:00 PM)"}
+ ],
+ "documents": ["Application in prescribed format with self-attested photo", "Self-attested copies of all listed certificates and mark sheets", "Tendu-leaf collection card and bank statement of collection wages", "Live Employment Exchange registration certificate", "Caste certificate (if applicable)", "C.G. domicile certificate (if applicable)", "NOC from employer (Govt/semi-Govt employees)"],
+ "photo_signature": "Self-attested photograph on the application form",
+ "gotchas": [
+  "Applications only by Registered/Speed Post; in person, e-mail or other electronic submissions are not accepted; postal delay is applicant's risk.",
+  "Family must have collected at least 500 standard bundles of tendu leaves in each of at least 3 of the 5 years before appointment.",
+  "Live Employment Exchange registration is mandatory.",
+  "Relatives of board of directors members of the District Union/Primary Society are ineligible.",
+  "Incomplete applications or non-self-attested documents lead to rejection.",
+  "Rs. 10,000 security deposit (cash/FD/solvency) before appointment."
+ ],
+ "page_errors": [],
+ "evidence": [
+  {"fact": "Advt 2026/82 dated 08/12/2026; 2 Unreserved posts with village lists; last date 15/01/2027 5 PM; Regd/Speed post only", "where": "notice page 1"},
+  {"fact": "Qualification, residence, 500 bundles rule, computer qualification", "where": "notice page 2"},
+  {"fact": "Employment exchange; age 18-35, relaxations, max 45", "where": "notice page 3"},
+  {"fact": "125-mark merit, Rs 10,000 security, probation 1 year, salary per CG MFP Federation", "where": "notice page 4"}
+ ],
+ "not_found": ["salary amount", "application fee", "interview"]
+}

@@ -1,0 +1,93 @@
+{
+ "id": 7753,
+ "source_url": "https://megsoil.gov.in/notice/2026-12-14-MSWWDA-ADB-14-84-727Megh%20soil%20advt.pdf",
+ "org_full": "Meghalaya State Watershed & Wasteland Development Agency (MSWWDA), Government of Meghalaya",
+ "org_about": "The Meghalaya State Watershed & Wasteland Development Agency is an agency of the Government of Meghalaya based in Shillong. Its office is at the Directorate of Soil & Water Conservation, 4th Administrative Building, Lower Lachumiere, Shillong - 793001.",
+ "state": "Meghalaya",
+ "posting_area": "Khasi & Jaintia Hills Region (1 post) and Garo Hills Region (1 post)",
+ "advt_no": "No. MSWWDA/ADB-14/84/727",
+ "advt_date": "2026-12-11",
+ "posts_total": 2,
+ "post_breakdown": [
+  {
+   "post": "Executive Engineer (Contractual) - Khasi & Jaintia Hills Region",
+   "count": 1
+  },
+  {
+   "post": "Executive Engineer (Contractual) - Garo Hills Region",
+   "count": 1
+  }
+ ],
+ "category_breakdown": null,
+ "pay": {
+  "text": "Fixed as per standard Government rules and norms governing re-employed retired officers.",
+  "level": null,
+  "basic_min": null,
+  "basic_max": null,
+  "scale_type": "other"
+ },
+ "age": {
+  "cutoff_date": null,
+  "min": null,
+  "max": [
+   {
+    "category": "All",
+    "max": 65
+   }
+  ],
+  "notes": "Must be below 65 years of age; reckoning date not stated."
+ },
+ "domicile_rule": "Open only to retired Executive Engineers (rank of Executive Engineer and above) of the State Government/Bodies.",
+ "education": "No educational qualification stated; eligibility is retired State Government/Body officers who have held the rank of Executive Engineer and above.",
+ "physical_standards": null,
+ "selection_stages": null,
+ "exam_pattern": null,
+ "exam_duration": null,
+ "negative_marking": null,
+ "qualifying_marks": null,
+ "fee": null,
+ "key_dates": [
+  {
+   "event": "Advertisement notice dated",
+   "date": "2026-12-11"
+  },
+  {
+   "event": "Last date for submission",
+   "date": "2027-01-11 4:30 PM"
+  }
+ ],
+ "documents": [
+  "Application in the Standard Form",
+  "Self-attested photocopies of relevant documents and credentials"
+ ],
+ "photo_signature": null,
+ "gotchas": [
+  "Only retired officers who held the rank of Executive Engineer or above in the State Government/Bodies can apply.",
+  "Must be below 65 years.",
+  "Application must be in the Standard Form with self-attested photocopies.",
+  "Submit physically at Office of the Registrar, Soil & Water Conservation Department, 4th Administrative Building, Room No. 116, Lower Lachumiere, Shillong by 11 January 2027, 4:30 PM.",
+  "Engagement is for one year only; remuneration per re-employment rules, not a fixed amount."
+ ],
+ "page_errors": [],
+ "evidence": [
+  {
+   "fact": "No. MSWWDA/ADB-14/84/727 dated 11 December 2026 (handwritten, read from page image)",
+   "where": "notice p1"
+  },
+  {
+   "fact": "Eligibility, age below 65, 1-year tenure, 2 posts by region",
+   "where": "notice p1"
+  },
+  {
+   "fact": "Last date 11 January 2027 4:30 PM, Room 116",
+   "where": "notice p1"
+  }
+ ],
+ "not_found": [
+  "remuneration amount",
+  "selection method",
+  "application fee",
+  "Standard Form itself (not attached to notice)",
+  "age reckoning date"
+ ]
+}

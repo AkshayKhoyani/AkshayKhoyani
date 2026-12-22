@@ -1,0 +1,54 @@
+{
+ "id": 6610,
+ "source_url": "https://cdnbbsr.s3waas.gov.in/s3ec030987b8b338d6c90bbedd8631bc49/uploads/2026/12/2026120787.pdf",
+ "org_full": "Principal District and Sessions Judge's Court, Srikakulam",
+ "org_about": "The Principal District and Sessions Judge's Court, Srikakulam is the principal district court of Srikakulam district in Andhra Pradesh. It issued this notification under the Andhra Pradesh Special Judicial Magistrate of II Class Service Rules, 2024; selection is made by a Committee of Judges of the High Court of Andhra Pradesh.",
+ "state": "Andhra Pradesh",
+ "posting_area": "Srikakulam district unit: Sompeta, Srikakulam (IPC) and Kotabommali (under 13th Finance Commission)",
+ "advt_no": "Order in P.R.No. 140/2026",
+ "advt_date": "2026-12-03",
+ "posts_total": 3,
+ "post_breakdown": [
+  {"post": "Special Judicial Magistrate of II Class, Sompeta", "count": 1},
+  {"post": "Special Judicial Magistrate of II Class (IPC), Srikakulam", "count": 1},
+  {"post": "Special Judicial Magistrate of II Class, Kotabommali (under 13th finance commission)", "count": 1}
+ ],
+ "category_breakdown": null,
+ "pay": {"text": "Rs. 45,000/- per month honorarium and Rs. 5,000/- per month towards conveyance, subject to enhancement by the Government from time to time", "level": "Honorarium", "basic_min": 45000, "basic_max": 45000, "scale_type": "other"},
+ "age": {"cutoff_date": "2026-12-03", "min": 45, "max": [{"category": "Non-practising advocates (5 years practice)", "max": 64}, {"category": "Retired persons", "max": 63}], "notes": "Non-practising advocates must be above 45 and below 65 years; retired persons must have at least one and a half years to complete 65 years, as on the date of notification. The application proforma separately asks for age as on 30.09.2026. Powers stand withdrawn on attaining 65."},
+ "domicile_rule": "Unit of appointment is the respective judicial district of the candidate to which he/she belongs.",
+ "education": "Qualified if the person: (i) held any post in AP State Judicial Service and retired/resigned; or (ii) held a post in AP Judicial Ministerial Subordinate Service not below Superintendent and has a law degree; or (iii) held Section Officer or above in AP High Court Service and has a law degree; or (iv) practised as an advocate at least five years and is at present not on the rolls of the Bar Council; or (v) is a retired Gazetted Officer with a law degree or who passed the criminal judicial test (IPC & CrPC or BNS & BNSS) conducted by APPSC and exercised magisterial powers for not less than three years. A suitable retired Judicial Officer gets preference.",
+ "physical_standards": null,
+ "selection_stages": [
+  {"stage": "Scrutiny by the Principal District Judge", "details": "Only applications in order are sent to the High Court"},
+  {"stage": "Written test or interview or both", "details": "Conducted by the Committee of Judges of the High Court"}
+ ],
+ "exam_pattern": null,
+ "exam_duration": null, "negative_marking": null, "qualifying_marks": null,
+ "fee": null,
+ "key_dates": [
+  {"event": "Notification / Order date", "date": "2026-12-03"},
+  {"event": "Last date for receipt of applications", "date": "2026-12-23 (5.00 PM)"}
+ ],
+ "documents": ["Attested SSC certificate (age proof)", "Attested educational qualification certificates", "Attested law degree", "Bar enrolment certificate (advocates)", "Latest community certificate (reserved categories)", "Departmental test pass certificate", "Pension certificate (retired employees)", "Service certificate (retired employees)", "Certificate of exercising magisterial powers for not less than 3 years (Revenue Dept Gazetted Officers)", "Advocates: certificate of not less than 5 years practice, suspension of practice certificates from State Bar Association and from the Bar Association where previously practised", "Fitness certificate", "Passport size photographs in duplicate"],
+ "photo_signature": "Latest passport size photo attested by a Gazetted Officer affixed on form; photographs in duplicate",
+ "gotchas": [
+  "A practising advocate is disqualified; the advocate must not be on Bar Council rolls at present and must enclose suspension-of-practice certificates.",
+  "The cover must be headed 'APPLICATION FOR THE POST OF SPECIAL JUDICIAL MAGISTRATE OF SECOND CLASS, IN THE DISTRICT UNIT, SRIKAKULAM'.",
+  "Missing any listed document leads to rejection; office not responsible for postal/courier delay.",
+  "Retired persons need at least 1.5 years left before 65 as on the date of notification.",
+  "Court sits Monday to Friday 07:30 AM to 10:30 AM; only 15 days casual leave per calendar year and no other leave.",
+  "The form asks for order of preference among the posting places."
+ ],
+ "page_errors": [],
+ "evidence": [
+  {"fact": "P.R.No.140/2026 dated 03.12.2026; 3 posts; last date 23.12.2026 5 PM", "where": "notice page 1"},
+  {"fact": "Qualifications and disqualifications", "where": "notice pages 2-3"},
+  {"fact": "Age rule", "where": "notice page 3"},
+  {"fact": "Selection by Committee of Judges: written test or interview or both", "where": "notice page 4"},
+  {"fact": "Rs.45,000 + Rs.5,000 conveyance; 15 days CL", "where": "notice page 5"},
+  {"fact": "Documents list", "where": "notice page 6"},
+  {"fact": "Form: age as on 30.09.2026", "where": "notice page 8"}
+ ],
+ "not_found": ["application fee", "tenure length", "category-wise reservation", "test/interview dates"]
+}

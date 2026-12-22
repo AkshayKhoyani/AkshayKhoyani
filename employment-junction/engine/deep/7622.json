@@ -1,0 +1,112 @@
+{
+ "id": 7622,
+ "source_url": "https://iimr.res.in/storage/events/1797248835_127608.pdf",
+ "org_full": "ICAR - Indian Institute of Maize Research (ICAR-IIMR), Ludhiana",
+ "org_about": "ICAR-Indian Institute of Maize Research is an institute of the Indian Council of Agricultural Research. It is located at Village Chahar, Ladhowal, Ludhiana, Punjab - 141008.",
+ "state": "Punjab",
+ "posting_area": "ICAR-IIMR, Ladhowal Campus, Ludhiana (Institute Budget positions)",
+ "advt_no": "File No.30-33/YP/2020/Partfile/1800/4",
+ "advt_date": "2026-12-14",
+ "posts_total": 2,
+ "post_breakdown": [
+  {
+   "post": "Young Professional-I (Sr. 1 - office/e-office profile)",
+   "count": 1
+  },
+  {
+   "post": "Young Professional-I (Sr. 2 - accounts profile)",
+   "count": 1
+  }
+ ],
+ "category_breakdown": null,
+ "pay": {
+  "text": "Rs. 30,000/- (consolidated)",
+  "level": "consolidated",
+  "basic_min": 30000,
+  "basic_max": 30000,
+  "scale_type": "other"
+ },
+ "age": {
+  "cutoff_date": null,
+  "min": 21,
+  "max": [
+   {
+    "category": "All",
+    "max": 45
+   }
+  ],
+  "notes": "Notice heading reads 'For Young Professional-IIs: Minimum 21 Years, Maximum 45 Years' although the posts are Young Professional-I. Application form asks age as on closing date for receipt of applications."
+ },
+ "domicile_rule": null,
+ "education": "Essential (both): Graduate in any subject. Desirable Sr.1: 03 years of relevant work experience with working knowledge of e-office, basic knowledge of GFR and GeM. Desirable Sr.2: M.Com or MBA; knowledge of Tally ERP 9.0 or Teller Diamond Accounting Software; bookkeeping, financial records and accounting procedures; 02 years' experience in Accounts Section of ICAR institutes, Central/State Govt Departments, PSUs or other government organisations.",
+ "physical_standards": null,
+ "selection_stages": [
+  {
+   "stage": "Written test (may be conducted)",
+   "details": "before the oral interview (T&C 6)"
+  },
+  {
+   "stage": "Walk-in oral interview",
+   "details": "28.12.2026 at 11.00 AM, ICAR-IIMR Ladhowal Campus, Ludhiana"
+  }
+ ],
+ "exam_pattern": null,
+ "exam_duration": null,
+ "negative_marking": null,
+ "qualifying_marks": null,
+ "fee": null,
+ "key_dates": [
+  {
+   "event": "Notice dated",
+   "date": "2026-12-14"
+  },
+  {
+   "event": "Walk-in interview",
+   "date": "2026-12-28 11:00 AM"
+  }
+ ],
+ "documents": [
+  "Bio-data with age, qualification, subjects, year of passing, marks, address proof; photograph pasted top right",
+  "Original certificates and attested copies",
+  "Relevant publications (if any)",
+  "Original experience certificate (if any)",
+  "NOC from present employer (if employed)",
+  "Application form in prescribed format with declaration about relatives in ICAR/IIMR"
+ ],
+ "photo_signature": "Recent passport-size photograph pasted on application/bio-data (top right)",
+ "gotchas": [
+  "A candidate can apply for one position only (application form).",
+  "Candidates must declare in writing any near or distant relative employed in ICAR/IIMR (T&C 8 and declaration).",
+  "No interview without original educational certificates (T&C 5).",
+  "Employed persons must bring NOC from present employer (T&C 4).",
+  "A written test may be held before the interview (T&C 6); no TA/DA (T&C 3).",
+  "Any change in interview date is notified only on https://iimr.res.in."
+ ],
+ "page_errors": [
+  "Final Words says 'send your application on time' - this is a walk-in interview on 28.12.2026; the notice does not ask for applications to be sent (notice p1)."
+ ],
+ "evidence": [
+  {
+   "fact": "File No and date 14.12.2026, 02 YP-I, 28.12.2026 11.00 AM (read from page image)",
+   "where": "notice p1"
+  },
+  {
+   "fact": "Qualifications and Rs 30,000 consolidated",
+   "where": "notice p1 table"
+  },
+  {
+   "fact": "Age 21-45, documents, NOC, written test, no TA/DA",
+   "where": "notice p2"
+  },
+  {
+   "fact": "One position only",
+   "where": "application form p3"
+  }
+ ],
+ "not_found": [
+  "application fee",
+  "category reservation",
+  "age reckoning date",
+  "contract duration"
+ ]
+}

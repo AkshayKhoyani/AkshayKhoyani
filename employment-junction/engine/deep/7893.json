@@ -1,0 +1,55 @@
+{
+ "id": 7893,
+ "source_url": "https://www.annauniv.edu/pdf/fatInternship_Brochure2026.pdf",
+ "org_full": "Department of Computer Science and Engineering & Department of Information Science and Technology, College of Engineering Guindy, Anna University, Chennai (sponsored by the Information Security Education & Awareness (ISEA) Phase III Project, MeitY, Government of India)",
+ "org_about": "College of Engineering Guindy is a constituent college of Anna University, Chennai. This internship is run by its Department of Computer Science and Engineering and Department of Information Science and Technology. It is sponsored by the Information Security Education & Awareness (ISEA) Phase III project of the Ministry of Electronics and Information Technology (MeitY), Government of India.",
+ "state": "Tamil Nadu",
+ "posting_area": null,
+ "advt_no": null,
+ "advt_date": null,
+ "posts_total": 5,
+ "post_breakdown": [{"post": "Cybersecurity Intern (18 Jan 2027 - 04 Mar 2027)", "count": 5}],
+ "category_breakdown": [],
+ "pay": {"text": "A stipend of 20k will be provided after the successful completion of 45 days internship (brochure header: Rs 20,000 stipend)", "level": "stipend", "basic_min": 20000, "basic_max": 20000, "scale_type": "stipend"},
+ "age": {"cutoff_date": null, "min": null, "max": [], "notes": "No age limit stated in the brochure."},
+ "domicile_rule": null,
+ "education": "1. Pre-final and final year students of B.E/B.Tech/M.E/M.Tech in Computer Science and Engineering / Information Technology and other relevant branches. 2. Final year of B.Sc Computer Science / Information Technology and other relevant branches. UG/PG students with CGPA 8.5 or above.",
+ "physical_standards": null,
+ "selection_stages": [
+  {"stage": "Shortlisting on academic excellence", "details": "Only 5 seats, offered based on academic excellence and Entrance Test performance; CGPA 8.5 or above required"},
+  {"stage": "Selection Test / Interview", "details": "Selection by Interview / Test; Selection Test on 12 Jan 2027 at Department of CSE, CEG"}
+ ],
+ "exam_pattern": [],
+ "exam_duration": null,
+ "negative_marking": null,
+ "qualifying_marks": null,
+ "fee": [],
+ "key_dates": [
+  {"event": "Last date to register", "date": "2027-01-10"},
+  {"event": "Selection Test (Venue: Department of CSE, CEG)", "date": "2027-01-12"},
+  {"event": "Intimation of selection", "date": "2027-01-17"},
+  {"event": "Internship period", "date": "2027-01-18 to 2027-03-04"}
+ ],
+ "documents": ["Signed PDF of the registration form (Name, Roll number, UG/PG programme, branch, department, semester, CGPA/percentage, subjects of interest, institution, e-mail, mobile, college address, Aadhaar No.)", "No Objection Certificate (NoC) from the institution - Authorization Certificate signed by HOD/Principal with seal, stating CGPA and permission to attend"],
+ "photo_signature": null,
+ "gotchas": [
+  "Minimum CGPA 8.5 for both UG and PG students.",
+  "Registration must upload a signed PDF registration form AND a NoC (Authorization Certificate) signed by the HOD/Principal with seal.",
+  "B.Sc students are eligible only in their final year; B.E/B.Tech/M.E/M.Tech students in pre-final or final year.",
+  "The stipend of Rs 20,000 is paid only after successful completion of the full 45-day internship.",
+  "The declaration commits the applicant to attend the internship for the entire duration and to inform coordinators in advance if unable to attend.",
+  "The Selection Test on 12 Jan 2027 is held in person at the Department of CSE, CEG."
+ ],
+ "page_errors": [
+  "Meta field ej_eligibility says 'high school' - the brochure (page 1) requires pre-final/final-year B.E/B.Tech/M.E/M.Tech or final-year B.Sc (CS/IT and relevant branches) students with CGPA 8.5+.",
+  "Page says 'Completion of an MVP/POC/product patent is valued' - the brochure (page 1) and declaration (page 2) say 'Completion of MVP/POC/Product patent will be granted internship' / 'will grant the internship'; the page softens this condition."
+ ],
+ "evidence": [
+  {"fact": "5 seats, Rs 20,000 stipend after 45 days", "where": "notice page 1"},
+  {"fact": "CGPA 8.5 or above; selection by Interview/Test", "where": "notice page 1"},
+  {"fact": "Register before Jan 10 2027; test Jan 12; intimation Jan 17", "where": "notice page 1"},
+  {"fact": "Internship 18 Jan 2027 - 04 Mar 2027", "where": "notice page 1-2"},
+  {"fact": "Registration form and Authorization Certificate format", "where": "notice page 2"}
+ ],
+ "not_found": ["advertisement number/date", "age limit", "application fee", "category-wise seats", "mode of internship (onsite/online) and place of internship"]
+}

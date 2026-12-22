@@ -1,0 +1,53 @@
+{
+ "id": 7223,
+ "source_url": "https://ipgmer.gov.in/pdf/notice/notice-10122026-7240.pdf",
+ "org_full": "Institute of Post Graduate Medical Education & Research (IPGME&R) and SSKM Hospital, Kolkata - Office of the Director, Government of West Bengal",
+ "org_about": "IPGME&R and SSKM Hospital is a Government of West Bengal medical institute located at 244 A.J.C. Bose Road, Kolkata - 700020. These posts are in its Department of Neonatology for the ICMR-funded multicentre SAFE-FEED trial, a nine-site project initiated from JIPMER, Puducherry.",
+ "state": "West Bengal",
+ "posting_area": "Department of Neonatology, IPGME&R, Kolkata only",
+ "advt_no": "Memo No: Inst./7240",
+ "advt_date": "2026-12-10",
+ "posts_total": 5,
+ "post_breakdown": [
+  {"post": "Project Nurse-III", "count": 4},
+  {"post": "Project Technical Support-III", "count": 1}
+ ],
+ "category_breakdown": [],
+ "pay": {"text": "Monthly consolidated salary: Rs 28,000 + 30% HRA (Rs 8,400) = Rs 36,400 per month (both posts)", "level": "ICMR project consolidated", "basic_min": 28000, "basic_max": 28000, "scale_type": "other"},
+ "age": {"cutoff_date": null, "min": null, "max": [{"category": "Project Nurse-III", "max": 30}, {"category": "Project Technical Support-III", "max": 35}], "notes": "Upper age limits only; no cut-off date or relaxation stated."},
+ "domicile_rule": "No domicile rule stated; Project Nurse-III requires valid registration with WBNC (West Bengal Nursing Council).",
+ "education": "Project Nurse-III: B.Sc. Nursing from a recognised institution, valid registration with WBNC, willingness to work shifts incl. night duties (desirable: clinical research or NICU experience preferably at least 6 months; Bengali and English). Project Technical Support-III: three-year graduate degree in Life Sciences, Nursing, Biomedical Sciences, Biotechnology or related health science discipline with three years post-qualification experience OR postgraduate degree in one of these disciplines; proficiency in MS Word, Excel and basic Internet. All qualifications from recognised Board/University and full-time.",
+ "physical_standards": null,
+ "selection_stages": [
+  {"stage": "Screening", "details": "Based on academic merit (marks in qualifying degree/diploma), relevant work experience and higher qualifications; only shortlisted candidates interviewed; verification of application form and originals before interview"},
+  {"stage": "Walk-in Interview", "details": "13 January 2027 from 11:30 AM; reporting 10:00 AM to 11:00 AM"}
+ ],
+ "exam_pattern": [],
+ "exam_duration": null,
+ "negative_marking": null,
+ "qualifying_marks": null,
+ "fee": [],
+ "key_dates": [
+  {"event": "Notice dated", "date": "2026-12-10"},
+  {"event": "Walk-in Interview (reporting 10:00-11:00 AM; interview from 11:30 AM)", "date": "2027-01-13"}
+ ],
+ "documents": ["Filled application in prescribed format with passport size photo", "Photo ID issued by Government", "Proof of age", "Proof of address", "Aadhaar card", "PAN card", "Class X pass certificate", "Mark sheets (all years) and degree certificates", "WBNC nursing registration (Nurse)", "Experience certificates", "Computer knowledge certificate (if any)", "NOC if working in Govt./PSU", "All originals plus one set of self-attested photocopies, recent colour passport size photograph"],
+ "photo_signature": "Recent colour passport size photograph",
+ "gotchas": [
+  "Reporting closes at 11:00 AM on interview day; no candidates entertained after that.",
+  "Project Nurse-III needs valid West Bengal Nursing Council (WBNC) registration and willingness to do night shifts for 24x7 coverage.",
+  "Applications with CV alone, without the prescribed form and certificates, will be rejected.",
+  "Separate application form needed for each post.",
+  "Govt./PSU employees must produce a No Objection Certificate at the interview.",
+  "Engagement is initially for 6 months, extendable six-monthly; no accommodation and no TA/DA."
+ ],
+ "page_errors": [],
+ "evidence": [
+  {"fact": "Memo Inst./7240 dated 10/12/2026; Project Nurse-III 4 posts, Rs 36,400, age 30, 32 months", "where": "notice page 1"},
+  {"fact": "Project Technical Support-III 1 post, Rs 36,400, age 35, 33 months", "where": "notice page 2"},
+  {"fact": "Reporting 10:00-11:00 AM, screening, 6-month engagement, NOC", "where": "notice pages 3-4"},
+  {"fact": "Venue 8th Floor Seminar Room; 13 January 2027 from 11:30 AM", "where": "notice page 5"},
+  {"fact": "Document checklists", "where": "notice pages 6-9"}
+ ],
+ "not_found": ["application fee", "age cut-off date", "age relaxation", "category-wise reservation"]
+}

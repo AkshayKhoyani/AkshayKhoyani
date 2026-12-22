@@ -1,0 +1,122 @@
+{
+ "id": 6407,
+ "source_url": "https://igrua.gov.in/sites/default/files/Advertisement_Asst..pdf ; https://igrua.gov.in/sites/default/files/Advertisement_Instructor%20Airframe%20%20Power%20Plant.pdf",
+ "org_full": "Indira Gandhi Rashtriya Uran Akademi (IGRUA)",
+ "org_about": "Indira Gandhi Rashtriya Uran Akademi is an autonomous body under the Ministry of Civil Aviation, Government of India, and describes itself as India's premier flying training institute. It is located at Fursatganj Airfield, Amethi - 229302, Uttar Pradesh.",
+ "state": "Uttar Pradesh",
+ "posting_area": "IGRUA Campus, Fursatganj Airfield, Amethi (UP)",
+ "advt_no": "IGRUA/ADVT/38/2026 (Assistant); IGRUA/ADVT/37/2026 (Instructor: Airframe and Power Plant)",
+ "advt_date": null,
+ "posts_total": 4,
+ "post_breakdown": [
+  {
+   "post": "Assistant",
+   "count": 3
+  },
+  {
+   "post": "Instructor: Airframe and Power Plant",
+   "count": 1
+  }
+ ],
+ "category_breakdown": null,
+ "pay": {
+  "text": "Assistant: Rs 30,000/month + Transport Allowance Rs 1800/month + Aviation Allowance Rs 300/month + Employer's EPF Rs 3600/month (12% of basic). Instructor: Rs 45,000/month + TA Rs 1,800 + Aviation Allowance Rs 300 + Employer's EPF Rs 5400/month. Both: Medical Allowance Rs 25,000 per annum, TA/DA for outstation duty, Group Insurance; Instructor also campus accommodation subject to availability.",
+  "level": "fixed contractual remuneration",
+  "basic_min": 30000,
+  "basic_max": 45000,
+  "scale_type": "other"
+ },
+ "age": {
+  "cutoff_date": "2026-12-25",
+  "min": null,
+  "max": [
+   {
+    "category": "Assistant",
+    "max": 55
+   },
+   {
+    "category": "Instructor: Airframe and Power Plant",
+    "max": 65
+   }
+  ],
+  "notes": "Age as on last date of receipt of applications. No category-wise relaxation stated."
+ },
+ "domicile_rule": "Only Indian Nationals are eligible; no state domicile condition stated.",
+ "education": "Assistant: Graduation in any discipline from a recognised University with minimum 02 years' relevant post-qualification experience in a similar work profile in a Government Department/PSU/Autonomous Organisation; English typing 30 wpm and Hindi typing 25 wpm (Mangal or Kruti Dev). Desirable: GoI noting & drafting, e-Office, GeM, GFR 2017, CCS (CCA) Rules. Instructor: Instructor's Techniques Course and understanding of CAR-66 and CAR-147 (Basic), plus any one of: CAR-66 AME Licence in relevant category / BAMEL/BAMEEC in LA, CP/HA, JE / Degree in Aeronautical/Aerospace Engineering incl. Airframe and Engine Systems / Degree/Diploma in Mechanical Engineering from IAF; minimum 03 years' instructional experience in a DGCA-approved Maintenance Training Organization.",
+ "physical_standards": null,
+ "selection_stages": [
+  {
+   "stage": "Shortlisting",
+   "details": "Only shortlisted candidates called"
+  },
+  {
+   "stage": "Written test / Interview",
+   "details": "Online interviews as required; link emailed a day before"
+  },
+  {
+   "stage": "Document verification and medical fitness",
+   "details": "Appointment subject to these"
+  }
+ ],
+ "exam_pattern": null,
+ "exam_duration": null,
+ "negative_marking": null,
+ "qualifying_marks": null,
+ "fee": null,
+ "key_dates": [
+  {
+   "event": "Last date for receipt of applications (both posts)",
+   "date": "2026-12-25"
+  }
+ ],
+ "documents": [
+  "CV",
+  "Self-attested educational certificates from 10th onward",
+  "Self-attested experience certificates from earliest to latest",
+  "All combined into one single PDF"
+ ],
+ "photo_signature": null,
+ "gotchas": [
+  "Apply only by email to career@igrua.gov.in; all documents merged into ONE PDF in the order CV, education (10th onward), experience (earliest to latest).",
+  "Exact subject line required: 'APPLICATION – ASSISTANT– IGRUA/ADVT/38/2026' or 'APPLICATION – Instructor: Airframe and Power Plant IGRUA/ADVT/37/2026'.",
+  "Applications without self-attested qualification and experience certificates are treated as incomplete.",
+  "Assistant needs BOTH English 30 wpm and Hindi 25 wpm typing (Mangal or Kruti Dev).",
+  "Assistant's 2 years' experience must be post-qualification in Govt Dept/PSU/Autonomous Organisation.",
+  "Online interview link is sent to the candidate's email only a day before."
+ ],
+ "page_errors": [],
+ "evidence": [
+  {
+   "fact": "Assistant: 3 posts, max 55, Rs 30,000 + allowances, last date 25/12/2026",
+   "where": "Assistant notice p1"
+  },
+  {
+   "fact": "Assistant qualification and typing",
+   "where": "Assistant notice p2"
+  },
+  {
+   "fact": "Email application, subject line",
+   "where": "Assistant notice p3"
+  },
+  {
+   "fact": "Shortlisting, written test/interview, medical fitness",
+   "where": "Assistant notice p3-4"
+  },
+  {
+   "fact": "Instructor: 1 post, max 65, Rs 45,000, EPF Rs 5400, accommodation",
+   "where": "Instructor notice p1"
+  },
+  {
+   "fact": "Instructor qualification + 3 yrs DGCA MTO",
+   "where": "Instructor notice p2"
+  }
+ ],
+ "not_found": [
+  "application fee",
+  "category-wise reservation",
+  "advertisement date",
+  "exam pattern",
+  "interview date",
+  "age relaxation"
+ ]
+}
