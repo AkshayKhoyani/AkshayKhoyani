@@ -1,5 +1,170 @@
 {
  "id": 7291,
- "skip": true,
- "reason": "Official PDF (biada1.bihar.gov.in/pdf/5710.pdf, 2 pages) is scanned; OCR was run but not verified against page images within the coordinator's 12-minute limit."
+ "source_url": "https://biada1.bihar.gov.in/pdf/5710.pdf",
+ "org_full": "Bihar Industrial Area Development Authority (BIADA)",
+ "org_about": "BIADA is an undertaking of the Government of Bihar that works for industrial development in Bihar. Its office is on the First Floor, Udyog Bhawan, East Gandhi Maidan, Patna-800004.",
+ "state": "Bihar",
+ "posting_area": null,
+ "advt_no": null,
+ "advt_date": "2026-12-11",
+ "posts_total": 14,
+ "post_breakdown": [
+  {
+   "post": "General Manager (GM) - HR & Admin",
+   "count": 1
+  },
+  {
+   "post": "General Manager (GM) - Industrial Development",
+   "count": 2
+  },
+  {
+   "post": "General Manager (GM) - Technical",
+   "count": 2
+  },
+  {
+   "post": "General Manager (GM) - Finance & Accounts",
+   "count": 1
+  },
+  {
+   "post": "General Manager (GM) - Legal",
+   "count": 1
+  },
+  {
+   "post": "General Manager (GM) - Investment Promotion",
+   "count": 1
+  },
+  {
+   "post": "Deputy General Manager (DGM) - Land Allotment",
+   "count": 1
+  },
+  {
+   "post": "Deputy General Manager (DGM) - Technical (Electrical)",
+   "count": 2
+  },
+  {
+   "post": "Deputy General Manager (DGM) - Accounts",
+   "count": 1
+  },
+  {
+   "post": "Deputy General Manager (DGM) - Planning",
+   "count": 2
+  }
+ ],
+ "category_breakdown": [
+  {
+   "category": "UR",
+   "count": 10
+  },
+  {
+   "category": "EBC",
+   "count": 4
+  }
+ ],
+ "pay": {
+  "text": "Honorarium: GM posts (Sl. 1-6) 1,43,444/-; DGM posts (Sl. 7-10) 1,04,173/-. All allowances are included in the contractual remuneration. Deputationists from Govt. of Bihar, Govt. of India or their PSUs get pay protection and deputation allowance under Bihar/GoI rules.",
+  "level": "Consolidated honorarium (contract) / pay protection (deputation)",
+  "basic_min": 104173,
+  "basic_max": 143444,
+  "scale_type": "other"
+ },
+ "age": {
+  "cutoff_date": "2026-11-30",
+  "min": null,
+  "max": [
+   {
+    "category": "GM posts (Sl. 1-6)",
+    "max": 52
+   },
+   {
+    "category": "DGM posts (Sl. 7-10)",
+    "max": 45
+   }
+  ],
+  "notes": "Working BIADA employees get an extra 5 years of age relaxation. Age is counted from the matriculation certificate."
+ },
+ "domicile_rule": "Anyone can apply. Reservation applies only to permanent residents of Bihar (male/female), and they must give a residential certificate and an Aadhaar card. Reservation is as per GAD Bihar resolutions No. 962 dated 22.01.2021 and No. 2526 dated 18.02.2016.",
+ "education": "Post-wise. GM HR & Admin: MBA/PGDM in HR/IR/Personnel Management + 14 yrs (7+ in generalist HR). GM Industrial Development: BE/BTech/MBA/PGDM + 14 yrs (7+ relevant). GM Technical: BE/BTech Civil or equivalent (AICTE); deputation/retired GoB/GoI officer not below Superintending Engineer, or from open market 14 yrs (7+ technical/facilities). GM Finance & Accounts: MBA/PGDM in financial management, MBA (Finance) or CA + 14 yrs (7+ finance/accounts). GM Legal: LLB + 14 yrs (7+ relevant). GM Investment Promotion: MBA/PGDM/BE/BTech + 14 yrs (7+ relevant). DGM Land Allotment: MBA/PGDM/BE/BTech + 10 yrs (5+ relevant). DGM Technical (Electrical): BE/BTech Electrical + 10 yrs (5+). DGM Accounts: MBA/PGDM/MBA (Finance)/CA/Cost Accountant + 10 yrs (5+). DGM Planning: B.Arch (CoA) + Master's in Planning + 10 yrs.",
+ "physical_standards": null,
+ "selection_stages": [
+  {
+   "stage": "Shortlisting",
+   "details": "Applications are shortlisted"
+  },
+  {
+   "stage": "Written examination / interview",
+   "details": "Shortlisted candidates are invited by e-mail; marks not stated"
+  }
+ ],
+ "exam_pattern": [],
+ "exam_duration": null,
+ "negative_marking": null,
+ "qualifying_marks": null,
+ "fee": [
+  {
+   "category": "All",
+   "amount": "Rs 1000/- (online only)"
+  }
+ ],
+ "key_dates": [
+  {
+   "event": "Notice signed",
+   "date": "2026-12-11"
+  },
+  {
+   "event": "Online application opens",
+   "date": "2026-12-14 10:00 AM"
+  },
+  {
+   "event": "Online application closes",
+   "date": "2027-01-13 5:00 PM"
+  }
+ ],
+ "documents": [
+  "Residential certificate and Aadhaar card (reserved-category Bihar residents)"
+ ],
+ "photo_signature": null,
+ "gotchas": [
+  "Only post-qualification experience is counted.",
+  "Age is calculated from the matriculation certificate; cut-off 30.11.2026.",
+  "Reservation only for permanent residents of Bihar; residential certificate and Aadhaar are mandatory to claim it.",
+  "All posts are non-practising.",
+  "Contract is 3 years, extended each year on performance; honorarium includes all allowances.",
+  "All communication about selection is sent by e-mail."
+ ],
+ "page_errors": [
+  "How to Apply section invents steps the notice does not give: 'register', 'upload the required documents' and 'Keep a printout'. The notice (page 2, para 8) says only that applications are accepted online via the link on biada1.bihar.gov.in/Recruitment.aspx, following the process given there."
+ ],
+ "evidence": [
+  {
+   "fact": "10 posts, counts, honorarium 1,43,444 / 1,04,173",
+   "where": "notice page 1"
+  },
+  {
+   "fact": "Age 52/45 as on 30.11.2026, +5 for BIADA staff",
+   "where": "notice page 2 para 5"
+  },
+  {
+   "fact": "Dates 14.12.2026 10:00 to 13.01.2027 17:00",
+   "where": "notice page 2 para 9"
+  },
+  {
+   "fact": "Fee 1000 online",
+   "where": "notice page 2 para 10"
+  },
+  {
+   "fact": "Written exam/interview, e-mail",
+   "where": "notice page 2 para 12"
+  },
+  {
+   "fact": "Signed 11/12/2026 by Executive Director (Operations)",
+   "where": "notice page 2"
+  }
+ ],
+ "not_found": [
+  "Advertisement number",
+  "Posting location",
+  "Exam pattern",
+  "Fee category concessions",
+  "Photo/signature specs"
+ ]
 }

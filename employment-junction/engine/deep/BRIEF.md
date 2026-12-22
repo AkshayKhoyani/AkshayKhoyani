@@ -10,7 +10,7 @@ Files (dir D = /tmp/claude-0/s/337954916299/scratchpad):
   matters and the OCR looks odd, open the PNG with the Read tool and read it yourself.
 - If there is no D/pdfs/<id>.txt, find the official notification on the organisation's OFFICIAL site
   (gov.in / nic.in / the org's own domain) via web search/fetch. Download PDFs with
-  `curl -sL -A "Mozilla/5.0 Chrome/131" -o D/pdfs/<id>.pdf <url>` then pdftotext -layout.
+  `curl -sL -o D/pdfs/<id>.pdf <url>` (no spoofed browser headers) then pdftotext -layout.
   For scanned PDFs: `pdftoppm -r 200 -gray -png` then `OMP_THREAD_LIMIT=1 tesseract img out -l hin+eng --psm 6`.
   Never use aggregator sites (sarkariresult, freejobalert, etc.) as a source.
 

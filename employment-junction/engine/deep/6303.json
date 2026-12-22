@@ -1,0 +1,141 @@
+{
+ "id": 6303,
+ "source_url": "https://www.keralapsc.gov.in/sites/default/files/2026-11/noti-196-2026.pdf",
+ "org_full": "Kerala Public Service Commission",
+ "org_about": "The Kerala Public Service Commission (Kerala PSC) selects candidates for posts in Kerala Government Service. This notification (Category No. 196/2026) is for direct recruitment to the Fire and Rescue Services Department of Kerala, with applications taken only online through the Commission's One Time Registration system at www.keralapsc.gov.in.",
+ "state": "Kerala",
+ "posting_area": "Fire and Rescue Services Department, Kerala Government Service (no specific posting location stated)",
+ "advt_no": "Category No. 196/2026",
+ "advt_date": null,
+ "posts_total": null,
+ "post_breakdown": [
+  {
+   "post": "Fire and Rescue Officer (Driver)(Trainee)",
+   "count": null
+  }
+ ],
+ "category_breakdown": null,
+ "pay": {
+  "text": "Rs 27,900-63,700/-",
+  "level": null,
+  "basic_min": 27900,
+  "basic_max": 63700,
+  "scale_type": "state_matrix"
+ },
+ "age": {
+  "cutoff_date": null,
+  "min": 18,
+  "max": [
+   {
+    "category": "General",
+    "max": 30
+   }
+  ],
+  "notes": "Only candidates born between 02.01.1996 and 01.01.2008 (both dates included) are eligible. OBC, Scheduled Caste converts and SC/ST get the usual age relaxation under Rule 10(c) of the General Rules; other age relaxations do not apply to this post."
+ },
+ "domicile_rule": null,
+ "education": "Pass in Plus Two or equivalent examination. Preferential: Diploma in Computer Application. Must also hold a valid motor driving licence with endorsement for heavy goods vehicles or heavy passenger vehicles, with badge.",
+ "physical_standards": [
+  {
+   "group": "General candidates",
+   "height_cm": "165 (without footwear); weight 50 kg",
+   "chest_cm": "81, expansion not less than 5",
+   "run": "PET: pass at least 5 of 8 items of National Physical Efficiency One Star Standard (100 m in 14 s, 1500 m in 5 min 44 s, etc.)"
+  },
+  {
+   "group": "SC/ST candidates",
+   "height_cm": "160 (without footwear); weight 48 kg",
+   "chest_cm": "76, expansion not less than 5",
+   "run": "Same PET as General"
+  }
+ ],
+ "selection_stages": [
+  {
+   "stage": "Written/OMR/Online test (if conducted)",
+   "details": "Candidates must submit a confirmation through their OTR profile to write the test; applications without confirmation are rejected."
+  },
+  {
+   "stage": "Physical measurement",
+   "details": "Taken before the PET; candidates who do not meet the measurements are not admitted to the PET."
+  },
+  {
+   "stage": "Physical Efficiency Test",
+   "details": "Qualify in at least 5 of 8 items of the National Physical Efficiency One Star Standard test."
+  },
+  {
+   "stage": "Practical driving test",
+   "details": "Proficiency in driving tested by a practical test conducted by the Commission."
+  },
+  {
+   "stage": "Medical certificates",
+   "details": "Vision certificate from a Government Ophthalmologist and physical fitness certificate from a Medical Officer not below Civil Surgeon Gr-II, in the prescribed format, when called for."
+  }
+ ],
+ "exam_pattern": null,
+ "exam_duration": null,
+ "negative_marking": null,
+ "qualifying_marks": null,
+ "fee": [
+  {
+   "category": "All",
+   "amount": "No application fee is required"
+  }
+ ],
+ "key_dates": [
+  {
+   "event": "Last date for online application",
+   "date": "2026-12-30"
+  }
+ ],
+ "documents": [
+  "Original documents to prove qualification, experience, community, age etc., when called for",
+  "Medical certificate (Part A vision by Government Ophthalmologist; Part B physical fitness by Medical Officer not below Civil Surgeon Gr-II) in original, in the prescribed format",
+  "Gazette notification plus Non Creamy Layer/Community Certificate if the caste in the application differs from the SSLC book",
+  "Printout of the online application with all correspondence"
+ ],
+ "photo_signature": "New profiles must upload a photograph taken within six months, with the candidate's name and date of photograph printed legibly at the bottom; a valid upload stays valid for 10 years.",
+ "gotchas": [
+  "Women and differently abled candidates are not eligible for this post.",
+  "The heavy vehicle driving licence with badge must remain valid at every stage: last date, OMR test, practical test and PET.",
+  "Vision must be 6/6 distant and 0.5 near in each eye WITHOUT glasses; colour blindness or squint disqualifies.",
+  "If a written/OMR test is held, you must submit an exam confirmation in your OTR profile; without it the application is rejected.",
+  "Selected candidates do 4 months of training at the State Fire Service Training School and must pass the end-of-training test; failing the re-test leads to discharge.",
+  "Appointees must sign a bond to serve the department for five years."
+ ],
+ "page_errors": [
+  "Page says the notification appeared in the 'Extraordinary Gazette dated 30 November 2026' (post date and Gazette link); the notice PDF itself does not state a gazette or notification date (pages 1-6) - unverified from the notice."
+ ],
+ "evidence": [
+  {
+   "fact": "Category No. 196/2026, Fire and Rescue Services, pay Rs 27,900-63,700, vacancies Anticipated",
+   "where": "notice page 1"
+  },
+  {
+   "fact": "Women and differently abled not eligible",
+   "where": "notice page 1"
+  },
+  {
+   "fact": "Age 18-30, born 02.01.1996-01.01.2008",
+   "where": "notice page 1"
+  },
+  {
+   "fact": "Plus Two + HGV/HPV licence with badge; physical and visual standards",
+   "where": "notice page 2"
+  },
+  {
+   "fact": "PET 5 of 8 items; training 4 months; Home Guard preference",
+   "where": "notice page 5"
+  },
+  {
+   "fact": "No application fee; confirmation rule; last date 30.12.2026 Wednesday 12 midnight; 5-year bond",
+   "where": "notice page 6"
+  }
+ ],
+ "not_found": [
+  "number of vacancies (shown as Anticipated)",
+  "exam pattern, marks, duration and negative marking",
+  "exam / PET / driving test dates",
+  "notification/gazette date",
+  "category-wise vacancy breakdown"
+ ]
+}

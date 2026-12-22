@@ -1,5 +1,185 @@
 {
  "id": 6249,
- "skip": true,
- "reason": "Scanned BPSC PDF OCR'd (D/pdfs/6249.txt), but not verified within the coordinator's 12-minute hard limit."
+ "source_url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Advertisement-23-252026-Associate-Professor-Phy-Math-Chem-in-EC_BPSC-20261127-8o94lb.pdf",
+ "org_full": "Bihar Public Service Commission",
+ "org_about": "The Bihar Public Service Commission (BPSC) is the state recruitment commission of Bihar, located at 15, Nehru Path (Bailey Road), Patna-800001. This advertisement fills Associate Professor posts in Government Engineering Colleges under the Science, Technology and Technical Education Department, Government of Bihar.",
+ "state": "Bihar",
+ "posting_area": "Government Engineering Colleges under the Science, Technology and Technical Education Department, Bihar",
+ "advt_no": "23/2026 (Physics), 24/2026 (Chemistry), 25/2026 (Mathematics)",
+ "advt_date": "2026-11-27",
+ "posts_total": 12,
+ "post_breakdown": [
+  {
+   "post": "Associate Professor - Physics (Advt 23/2026)",
+   "count": 5
+  },
+  {
+   "post": "Associate Professor - Chemistry (Advt 24/2026)",
+   "count": 4
+  },
+  {
+   "post": "Associate Professor - Mathematics (Advt 25/2026)",
+   "count": 3
+  }
+ ],
+ "category_breakdown": [
+  {
+   "category": "UR (subject rows: Physics 2, Chemistry 1, Maths 1; the printed total row shows 03)",
+   "count": 4
+  },
+  {
+   "category": "SC (incl. 2 backlog)",
+   "count": 3
+  },
+  {
+   "category": "ST",
+   "count": 0
+  },
+  {
+   "category": "EBC (incl. 2 backlog)",
+   "count": 3
+  },
+  {
+   "category": "BC (backlog)",
+   "count": 1
+  },
+  {
+   "category": "EWS",
+   "count": 1
+  },
+  {
+   "category": "Women (35%) / Freedom fighter descendants (2%) / PwBD (4%)",
+   "count": 0
+  }
+ ],
+ "pay": {
+  "text": "Pay Level-13A1 (entry pay Rs. 1,31,400.00/-)",
+  "level": "Level-13A1",
+  "basic_min": 131400,
+  "basic_max": null,
+  "scale_type": "central_7cpc"
+ },
+ "age": {
+  "cutoff_date": "2026-08-01",
+  "min": 30,
+  "max": [],
+  "notes": "Minimum 30 years on 01.08.2026; no maximum age limit. Retirement age is 65 years."
+ },
+ "domicile_rule": "Open to Indian candidates; reservation benefit (including EWS and PwBD horizontal reservation) is only for original residents (mool niwasi) of Bihar.",
+ "education": "Ph.D in the subject (Physics/Chemistry/Mathematics) and First Class or equivalent at either Bachelor's or Master's level in that subject. Experience: at least 6 research publications in SCI journals / UGC / AICTE approved list of journals, AND minimum 8 years of teaching/research/industry experience of which at least 2 years post-Ph.D. Experience in Assistant Professor pay level (Level-10) is counted. Distance/Open University degrees from UGC & AICTE recognised institutions valid for humanities and science subjects; partial degrees from an Integrated Course before its completion are not recognised; English version of qualification prevails.",
+ "physical_standards": null,
+ "selection_stages": [
+  {
+   "stage": "Academic Background",
+   "details": "Weightage 20: up to 10 (10% of M.Sc percentage), up to 5 (5% of B.Sc (Hons) percentage), Ph.D 5"
+  },
+  {
+   "stage": "Evaluation of academic/research performance, domain knowledge and teaching skill",
+   "details": "Weightage 60: research publications max 20, seminar presentation max 10, sponsored research projects max 10, M.Phil/M.E./M.Tech guidance max 10, Ph.D guidance max 10"
+  },
+  {
+   "stage": "Interview (viva-voce) with document verification",
+   "details": "Weightage 20; candidates called = five times the requisitioned vacancies; originals of all claimed certificates required"
+  }
+ ],
+ "exam_pattern": null,
+ "exam_duration": null,
+ "negative_marking": null,
+ "qualifying_marks": null,
+ "fee": [
+  {
+   "category": "Every candidate",
+   "amount": "Rs. 100/- (plus bank charges)"
+  },
+  {
+   "category": "Candidates who do not enter Aadhaar number in the online application",
+   "amount": "Additional Rs. 200/- Biometric fee"
+  }
+ ],
+ "key_dates": [
+  {
+   "event": "Advertisement date",
+   "date": "2026-11-27"
+  },
+  {
+   "event": "Fee payment start",
+   "date": "2026-12-22"
+  },
+  {
+   "event": "Online application start",
+   "date": "2026-12-22"
+  },
+  {
+   "event": "Last date for fee payment",
+   "date": "2027-01-21"
+  },
+  {
+   "event": "Last date for online application",
+   "date": "2027-01-22"
+  }
+ ],
+ "documents": [
+  "Matric certificate/marksheet (date of birth proof)",
+  "Graduation degree certificate and marksheet",
+  "Master's certificate and year/semester-wise marksheet",
+  "University certificate that Bachelor's and Master's degrees were obtained in regularly conducted courses",
+  "Ph.D certificate (with Ph.D notification / course-work / registration certificate if the pass date or subject is unclear)",
+  "Distance/Open University degree certificate, if applicable",
+  "CGPA-to-percentage conversion formula certificate from the Board/University",
+  "Experience certificates per AICTE Regulations 2019 para 2.25 (appointment/promotion letters, joining report, salary slips/ITR)",
+  "Non-creamy layer certificate (BC/EBC)",
+  "Caste and permanent residence certificate (SC/ST)",
+  "EWS income and asset certificate in prescribed format",
+  "Disability certificate from competent authority",
+  "Ex-serviceman certificate if claiming age relaxation",
+  "NOC from employer if in Central/State government service",
+  "Photo identity card",
+  "4 recent photographs",
+  "Hard copy of the online application"
+ ],
+ "photo_signature": "Live photo captured by web camera during OTR; one English and one Hindi signature, max 20 kb, width 150-220 pixels, height 250-320 pixels",
+ "gotchas": [
+  "All required certificates must be issued on or before 22.01.2027; an extension of the last date does not extend the eligibility date.",
+  "Rs. 200 extra Biometric fee applies if Aadhaar number is not given in the online application.",
+  "Only one OTR registration is allowed; earlier OTR holders must complete OTR afresh on the new portal.",
+  "Do not send a hard copy of the application; claims made through hard copies are not accepted.",
+  "Married women claiming reservation need caste/residence/non-creamy-layer certificates issued in the father's name and address, not the husband's.",
+  "Only five times the number of vacancies are called for interview, and the weightage claims made in the online form are checked against originals at document verification."
+ ],
+ "page_errors": [],
+ "evidence": [
+  {
+   "fact": "Date 27.11.2026; 12 posts; category table; pay Level-13A1 entry Rs 1,31,400; qualification and experience",
+   "where": "notice page 1"
+  },
+  {
+   "fact": "Age min 30 on 01.08.2026, no maximum, retirement 65; weightage scheme 20/60/20",
+   "where": "notice page 2"
+  },
+  {
+   "fact": "Interview call = 5x vacancies; document verification with originals",
+   "where": "notice page 3"
+  },
+  {
+   "fact": "Reservation only for Bihar original residents",
+   "where": "notice page 4"
+  },
+  {
+   "fact": "Certificates must be issued by 22.01.2027; document list",
+   "where": "notice pages 5-6"
+  },
+  {
+   "fact": "Fee Rs 100, Biometric fee Rs 200, dates 22.12.2026-22.01.2027, no hard copy, OTR",
+   "where": "notice page 6"
+  },
+  {
+   "fact": "Signature 20kb, 150-220 x 250-320 px, live photo by webcam",
+   "where": "notice page 8"
+  }
+ ],
+ "not_found": [
+  "Interview date",
+  "Pay maximum",
+  "Category-wise age relaxation (not relevant: no upper age limit)"
+ ]
 }

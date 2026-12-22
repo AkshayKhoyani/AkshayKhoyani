@@ -1,5 +1,1 @@
-{
- "id": 6835,
- "skip": true,
- "reason": "Scanned PDF downloaded from aft.gov.in and OCR'd (D/pdfs/6835.txt), but not verified within the coordinator's 12-minute hard limit."
-}
+{"id": 6835, "skip": true, "reason": "Official notice not reachable: aft.gov.in fails TLS certificate verification (curl error 60) on two attempts; TLS verification was not disabled. D/pdfs/6835.txt does not exist."}

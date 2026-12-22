@@ -1,5 +1,1 @@
-{
- "id": 6048,
- "skip": true,
- "reason": "No D/pdfs/6048.txt. The official notice is hosted only on rect.crpf.gov.in, which resets every connection from this environment (curl and WebFetch both fail, 503/connection reset). crpf.mha.gov.in loads but does not host this advertisement (same path returns 404; its Job-Seeker/Recruitment pages only link to rect.crpf.gov.in). Only aggregator copies were found, and they are not allowed as a source."
-}
+{"id": 6048, "skip": true, "reason": "Official notice not reachable on retry (https://rect.crpf.gov.in/Upload/Recruitment/ADVERTISEMENT_NOTICE_360122026_ASSISTANT_SUB_INSPECTOR_STENOGRAPHER_AND_HEAD_CONSTABLE_MINISTERIAL_ON_COMPASSIONATE_GROUND-715.pdf): curl fails with Connection reset by peer (curl rc 35), and a second attempt on the site home page (rect.crpf.gov.in) also got no response (HTTP 000). WebFetch of the notice returned HTTP 503. D/pdfs/6048.txt does not exist."}

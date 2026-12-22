@@ -1,1 +1,281 @@
-{"id": 7088, "skip": true, "reason": "Official notice is a scanned PDF (OCR done) but it could not be verified within the coordinator's 12-minute time limit; needs a follow-up pass."}
+{
+ "id": 7088,
+ "source_url": "https://cdnbbsr.s3waas.gov.in/s3ec0103bfc1d4783966c69cc6aef8247e/uploads/2026/12/2026121042.pdf",
+ "org_full": "Court of the Principal District and Sessions Judge, Raichur (Karnataka)",
+ "org_about": "The Principal District and Sessions Court, Raichur heads the district judiciary of Raichur in Karnataka. It is recruiting for the Raichur unit, which includes the taluk courts such as Lingasugur, Sindhanur, Devadurga and Manvi. The notices are issued under the Karnataka High Court's letters DJA/712/2025 and DJA/411/2026.",
+ "state": "Karnataka",
+ "posting_area": "Raichur district court unit. Notice 1/ADMN/2026 posts are Kalyana-Karnataka local cadre; Notice 2/ADMN/2026 posts are residual parent cadre.",
+ "advt_no": "1/ADMN/2026 and 2/ADMN/2026",
+ "advt_date": "2026-12-10",
+ "posts_total": 23,
+ "post_breakdown": [
+  {
+   "post": "Typist (Notice 1, KK local cadre)",
+   "count": 3
+  },
+  {
+   "post": "Typist-Copyist (Notice 1, KK local cadre)",
+   "count": 2
+  },
+  {
+   "post": "Peon (Notice 1, KK local cadre)",
+   "count": 11
+  },
+  {
+   "post": "Stenographer Grade-III (Notice 2, residual parent cadre)",
+   "count": 1
+  },
+  {
+   "post": "Typist (Notice 2, residual parent cadre)",
+   "count": 2
+  },
+  {
+   "post": "Peon (Notice 2, residual parent cadre)",
+   "count": 4
+  }
+ ],
+ "category_breakdown": [
+  {
+   "category": "N1 Typist: Cat-2A General",
+   "count": 1
+  },
+  {
+   "category": "N1 Typist: GM PwD (blind/low vision)",
+   "count": 1
+  },
+  {
+   "category": "N1 Typist: SC Women",
+   "count": 1
+  },
+  {
+   "category": "N1 Typist-Copyist: GM",
+   "count": 1
+  },
+  {
+   "category": "N1 Typist-Copyist: ST",
+   "count": 1
+  },
+  {
+   "category": "N1 Peon: GM (Women 1, Rural 1, Kannada Medium 1, Project Displaced 1)",
+   "count": 4
+  },
+  {
+   "category": "N1 Peon: SC Rural",
+   "count": 1
+  },
+  {
+   "category": "N1 Peon: ST (Rural 1, PwD blind/low vision 1)",
+   "count": 2
+  },
+  {
+   "category": "N1 Peon: Cat-1 Women",
+   "count": 1
+  },
+  {
+   "category": "N1 Peon: 2A (Women 1, Rural 1)",
+   "count": 2
+  },
+  {
+   "category": "N1 Peon: 2B Women",
+   "count": 1
+  },
+  {
+   "category": "N2 Steno Gr-III: GM",
+   "count": 1
+  },
+  {
+   "category": "N2 Typist: GM Women",
+   "count": 1
+  },
+  {
+   "category": "N2 Typist: Cat-1 General",
+   "count": 1
+  },
+  {
+   "category": "N2 Peon: GM (Rural 1, PwD blind/low vision 1)",
+   "count": 2
+  },
+  {
+   "category": "N2 Peon: Cat-1 General",
+   "count": 1
+  },
+  {
+   "category": "N2 Peon: 2A General",
+   "count": 1
+  }
+ ],
+ "pay": {
+  "text": "Stenographer Gr-III: 44425-1125-47800-1250-52800-1375-58300-1500-64300-1650-74200-1900-83700; Typist / Typist-Copyist: 34100-800-35700-900-39300-1000-43300-1125-47800-1250-52800-1375-58300-1500-64300-1650-67600; Peon: 27000-650-29600-725-32500-800-35700-900-39300-1000-43300-1125-46675; plus other allowances",
+  "level": "Karnataka state pay scales",
+  "basic_min": 27000,
+  "basic_max": 83700,
+  "scale_type": "state_matrix"
+ },
+ "age": {
+  "cutoff_date": "2027-01-08",
+  "min": 18,
+  "max": [
+   {
+    "category": "General Merit",
+    "max": 40
+   },
+   {
+    "category": "Cat 2A, 2B, 3A, 3B",
+    "max": 43
+   },
+   {
+    "category": "SC, ST, Cat-1",
+    "max": 45
+   }
+  ],
+  "notes": "Base limits are 35/38/40 plus a one-time 5-year relaxation under GO No. ಸಿಆಸುಇ 262 ಸೇನೆನಿ 2025 dated 29.01.2026, which applies to notifications issued up to 31.12.2027. Further relaxation as per rules for government servants, widows, ex-servicemen and persons with disabilities."
+ },
+ "domicile_rule": "Notice 1 posts are Kalyana-Karnataka local cadre. Local candidates must hold the eligibility certificate (Annexure-A, Rule 3(3) of the 2013 rules, notification DPAR 43 HKC 2013 dated 29.01.2014) from the Assistant Commissioner, obtained before the last date. Notice 2 posts are residual parent cadre.",
+ "education": "Typist: 2nd PUC or 3-year Diploma in Commercial Practice + KSEEB Senior Grade typewriting in Kannada and English + computer knowledge. Typist-Copyist: 2nd PUC/Diploma + KSEEB Junior Grade typewriting in Kannada and English + computer knowledge. Stenographer Gr-III: 2nd PUC/Diploma + KSEEB Senior Grade typewriting and Senior Grade shorthand + computer knowledge. Peon: SSLC or equivalent + ability to read and write Kannada.",
+ "physical_standards": null,
+ "selection_stages": [
+  {
+   "stage": "Typist/Typist-Copyist: merit on qualifying exam %",
+   "details": "Candidates called based on qualifying-exam percentage"
+  },
+  {
+   "stage": "Typist/Typist-Copyist skill test",
+   "details": "15-minute dictation typed on computer; Kannada and English 50 marks each (total 100); min 25 each and 50 total; Kannada typing on Kuvempu-Surabhi"
+  },
+  {
+   "stage": "Steno skill test",
+   "details": "Shorthand dictation at 120 words/min for 5 minutes, transcribed in 45 minutes; 50+50 marks, min 25 each / 50 total"
+  },
+  {
+   "stage": "Viva-voce",
+   "details": "10 marks"
+  },
+  {
+   "stage": "Peon",
+   "details": "Called for interview 1:10 on qualifying-exam %; interview 10 marks, minimum 05 to qualify"
+  }
+ ],
+ "exam_pattern": [
+  {
+   "part": "Kannada typing (skill test)",
+   "questions": null,
+   "marks": 50
+  },
+  {
+   "part": "English typing (skill test)",
+   "questions": null,
+   "marks": 50
+  },
+  {
+   "part": "Viva-voce (Typist/Steno)",
+   "questions": null,
+   "marks": 10
+  },
+  {
+   "part": "Interview (Peon)",
+   "questions": null,
+   "marks": 10
+  }
+ ],
+ "exam_duration": "Typing dictation 15 minutes; Steno shorthand 5 minutes at 120 wpm + 45 minutes transcription",
+ "negative_marking": null,
+ "qualifying_marks": "Skill test: 25 in each language and 50 overall; Peon interview: 05 of 10",
+ "fee": [
+  {
+   "category": "General, 2A, 2B, 3A, 3B",
+   "amount": "Rs 200/-"
+  },
+  {
+   "category": "SC, ST, PwD, Cat-1",
+   "amount": "Exempt"
+  }
+ ],
+ "key_dates": [
+  {
+   "event": "Notification",
+   "date": "2026-12-10"
+  },
+  {
+   "event": "Online application",
+   "date": "2026-12-10 to 2027-01-08 11:59 PM"
+  },
+  {
+   "event": "Last date for fee payment",
+   "date": "2027-01-09"
+  }
+ ],
+ "documents": [
+  "Copy of online application",
+  "Fee receipt",
+  "SSLC marks card and marks cards of the required qualification",
+  "Caste / caste-and-income certificate from Tahsildar (Form D for SC/ST, Form E for Cat-1, Form F for 2A/2B/3B)",
+  "Rural reservation certificate (Form-2, countersigned by Block Education Officer; GM also Form-1 affidavit)",
+  "PwD medical certificate from District Medical Board",
+  "Ex-servicemen discharge certificate",
+  "Kalyana-Karnataka eligibility certificate (Annexure-A) from Assistant Commissioner",
+  "Project displaced certificate from Tahsildar",
+  "Age-relaxation certificate (widows, bonded labour etc.)",
+  "Two conduct certificates from respectable persons and school conduct certificate, issued within 6 months",
+  "Peon applicants must upload 10th marks card"
+ ],
+ "photo_signature": "Recent colour photo 5 cm x 3.6 cm, max 50 KB, JPG (do not sign on photo); signature in black ballpoint on white paper 2.5 cm x 7.5 cm, max 25 KB, JPG",
+ "gotchas": [
+  "Fee only via SBI Collect online; DD/challan/postal order not accepted; fee last date 09.01.2027.",
+  "Grades in 10th/12th must be converted to marks by the head of school and percentage entered exactly; mismatches are rejected.",
+  "Distance-education 10th from unrecognised boards/institutions is rejected unless recognition orders are attached.",
+  "Kalyana-Karnataka eligibility certificate must be obtained before the last date.",
+  "Peon applicants must upload the 10th marks card.",
+  "Recruitment is subject to final orders in writ petitions 200448/2025, 17968/2025 and 3145/2023 in the Karnataka High Court."
+ ],
+ "page_errors": [
+  "Eligibility says 'Typist / Typist-Copyist: ... Senior Grade Kannada and English typewriting'. For Typist-Copyist, Notice 1 page 3 requires Junior Grade (ಕಿರಿಯ ಶ್ರೇಣಿ) typewriting, not Senior Grade.",
+  "Selection Process calls the Kannada typing software 'Kuvempu-Suragi'. The notice (page 2 of Notice 1; page 2 of Notice 2) names it 'Kuvempu-Surabhi'.",
+  "Eligibility says Stenographer Grade-III needs 'Senior Grade Kannada and English typewriting and shorthand'. Notice 2 page 1 says only KSEEB Senior Grade typewriting and Senior Grade shorthand or equivalent, with no languages named."
+ ],
+ "evidence": [
+  {
+   "fact": "Notice 1 dated 10.12.2026, dates 10.12.2026-08.01.2027",
+   "where": "PDF page 1"
+  },
+  {
+   "fact": "Typist 3 table, qualifications, typing test",
+   "where": "PDF pages 1-2"
+  },
+  {
+   "fact": "Typist-Copyist 2, Junior grade typing",
+   "where": "PDF page 3"
+  },
+  {
+   "fact": "Peon 11 table, SSLC, 1:10, interview 10/min 5",
+   "where": "PDF page 4"
+  },
+  {
+   "fact": "Age, probation, CLT, fee",
+   "where": "PDF page 5"
+  },
+  {
+   "fact": "SBI Collect, photo/sign, fee date 09.01.2027",
+   "where": "PDF page 6"
+  },
+  {
+   "fact": "Documents",
+   "where": "PDF page 7"
+  },
+  {
+   "fact": "Notice 2: Steno 1, pay, qualification",
+   "where": "PDF page 11"
+  },
+  {
+   "fact": "Steno shorthand 120 wpm/5 min/45 min; Typist 2 table",
+   "where": "PDF page 12"
+  },
+  {
+   "fact": "Peon 4 table",
+   "where": "PDF page 13"
+  }
+ ],
+ "not_found": [
+  "Exam dates",
+  "Exact number of Kannada medium/other horizontal posts in Notice 2 beyond the tables"
+ ]
+}

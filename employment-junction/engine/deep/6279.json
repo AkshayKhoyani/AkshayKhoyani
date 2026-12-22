@@ -1,5 +1,1 @@
-{
- "id": 6279,
- "skip": true,
- "reason": "No local notice text; the official THDC PDF was not downloaded or searched for within the coordinator's 12-minute limit."
-}
+{"id": 6279, "skip": true, "reason": "Official notice not reachable on retry (https://thdc.co.in/sites/default/files/career/ENGAGEMENT_OF_FIELD_ENGINEER_FIELD%20OFFICER_VARIOUS_DISCIPLINE_ON_FIXED_TENURE.pdf): curl fails with TLS certificate error (curl rc 60), and a second attempt on the site home page (thdc.co.in) also got no response (HTTP 000). D/pdfs/6279.txt does not exist."}

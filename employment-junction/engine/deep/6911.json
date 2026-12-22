@@ -1,1 +1,112 @@
-{"id": 6911, "skip": true, "reason": "Official notice is a scanned PDF (OCR done) but it could not be verified within the coordinator's 12-minute time limit; needs a follow-up pass."}
+{
+ "id": 6911,
+ "source_url": "https://cdn.s3waas.gov.in/s34558dbb6f6f8bb2e16d03b85bde76e2c/uploads/2026/12/17968151396862.pdf",
+ "org_full": "Office of the Collector & District Magistrate, Ahmedabad",
+ "org_about": "The Office of the Collector & District Magistrate, Ahmedabad is the district administration office of Ahmedabad district in Gujarat. It is located near Subhash Bridge Circle, Ashram Road, Ahmedabad-380027. This notice prepares a panel of Additional Public Prosecutors for the Ahmedabad (Rural) district courts on instructions of the Gujarat Home Department.",
+ "state": "Gujarat",
+ "posting_area": "Ahmedabad (Rural) district: District Court (12) and Special POCSO Court (3)",
+ "advt_no": "DC/MAG-1/APP/Rural/Panel/2026 (Gujarati: નં.ડીસી/એમએજી-૧/એડિ.પ.પ્રો./ગ્રામ્ય/પેનલ/૨૦૨૬)",
+ "advt_date": null,
+ "posts_total": 15,
+ "post_breakdown": [
+  {
+   "post": "Additional Public Prosecutor, District Court, Ahmedabad (Rural)",
+   "count": 12
+  },
+  {
+   "post": "Mahila (woman) Additional Public Prosecutor, Special POCSO Court",
+   "count": 3
+  }
+ ],
+ "category_breakdown": null,
+ "pay": {
+  "text": "Fees and other allowances as per the Gujarat Prosecuting Officers (Appointment and Conditions of Service) and Conduct of Government Legal Affairs Business Rules-2026",
+  "level": null,
+  "basic_min": null,
+  "basic_max": null,
+  "scale_type": "other"
+ },
+ "age": {
+  "cutoff_date": null,
+  "min": 30,
+  "max": [
+   {
+    "category": "All",
+    "max": 60
+   }
+  ],
+  "notes": "Not less than 30 and not more than 60 years; can serve up to a maximum age of 60 years. Form asks age as on the date of application."
+ },
+ "domicile_rule": null,
+ "education": "Law graduate; active as an advocate for at least 07 (seven) years; income tax payer for at least 3 years before appointment.",
+ "physical_standards": null,
+ "selection_stages": [
+  {
+   "stage": "Interview",
+   "details": "Called candidates must attend at the fixed date, time and place at their own cost with original certificates"
+  }
+ ],
+ "exam_pattern": null,
+ "exam_duration": null,
+ "negative_marking": null,
+ "qualifying_marks": null,
+ "fee": null,
+ "key_dates": [
+  {
+   "event": "Home Department circular HD/MIS/e-file/8/2026/3525/L-1",
+   "date": "2026-07-17"
+  },
+  {
+   "event": "Last date for application to reach the Collector Office (Speed Post only)",
+   "date": "2026-12-24"
+  }
+ ],
+ "documents": [
+  "Prescribed application form with recent passport-size photograph (signed by candidate)",
+  "Attested copies of date of birth, experience and educational qualification certificates",
+  "Income tax returns of the last three years",
+  "Copy of Sanad (registration as advocate under Section 17 of the Advocates Act, 1961)",
+  "Certificate from the court where practice started",
+  "Attested proof of any other qualification"
+ ],
+ "photo_signature": "Recent passport-size photograph pasted on the form and signed by the candidate",
+ "gotchas": [
+  "Application must be sent by Speed Post only and must reach the office by 24 December 2026; incomplete or late applications are not considered.",
+  "Income tax returns of the last three years must be attached (applicant must have been an income tax payer for at least 3 years before appointment).",
+  "At least 7 years of active practice as an advocate is required.",
+  "The 3 Special POCSO Court posts are for Mahila (women) Additional Public Prosecutors.",
+  "Interview attendance is at the candidate's own cost, with original certificates.",
+  "The form asks for details of any police case or pending court case against the applicant, and criminal cases conducted in the last three years."
+ ],
+ "page_errors": [],
+ "evidence": [
+  {
+   "fact": "15 APP posts: 12 District Court + 3 Mahila APP Special POCSO Court; BNSS 2023 Section 18(4)",
+   "where": "notice page 1"
+  },
+  {
+   "fact": "7 years advocate, age 30-60, income tax payer 3 years",
+   "where": "notice page 1"
+  },
+  {
+   "fact": "Speed Post only, reach by 24/12/2026, documents to attach",
+   "where": "notice page 1"
+  },
+  {
+   "fact": "Fees/allowances per Rules-2026; interview at own cost with originals",
+   "where": "notice page 1"
+  },
+  {
+   "fact": "Application form fields (Sanad, IT returns, cases)",
+   "where": "notice pages 3-4"
+  }
+ ],
+ "not_found": [
+  "Exact notice date (day is handwritten and illegible in the scan: '0?/12/2026')",
+  "Application fee",
+  "Remuneration amount",
+  "Category-wise reservation",
+  "Interview date",
+  "Age cut-off date"
+ ]
+}

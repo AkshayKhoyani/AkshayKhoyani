@@ -1,5 +1,236 @@
 {
  "id": 5599,
- "skip": true,
- "reason": "Not processed within the coordinator's 12-minute hard limit (notice text available at D/pdfs/5599.txt)."
+ "source_url": "https://www.balmerlawrie.com/storage/CareerDocument//Career_1796116387.pdf ; https://www.balmerlawrie.com/storage/CareerDocument//Career_1796812058.pdf",
+ "org_full": "Balmer Lawrie & Co. Ltd.",
+ "org_about": "Balmer Lawrie is a Miniratna-1 public sector enterprise under the Ministry of Petroleum and Natural Gas, Government of India. It is a diversified company in manufacturing and services with eight SBUs, including Industrial Packaging, Greases & Lubricants, Chemicals, Travel & Vacations, Logistics Infrastructure, Logistics Services, Cold Chain and Refinery & Oil Field Services.",
+ "state": "All India",
+ "posting_area": "Initial postings as listed per post (Kolkata, Taloja, Mumbai, Hyderabad, NRO Okhla, Chittoor, Chennai, Bengaluru); selected candidates may be placed anywhere in India or abroad where the Company or its JVs operate (regular) / anywhere in the country (fixed term).",
+ "advt_no": "BL/HR/CHR/RECT/RECEX/202627/0003 (regular) and BL/HR/CHR/RECT/RECFT/202627/0004 (3-year fixed term)",
+ "advt_date": "2026-12-02",
+ "posts_total": 18,
+ "post_breakdown": [
+  {
+   "post": "Chief Operating Officer [Logistics Services] (E8, regular, Kolkata)",
+   "count": 1
+  },
+  {
+   "post": "Deputy Manager [Technical Procurement] (E2, regular, Kolkata)",
+   "count": 1
+  },
+  {
+   "post": "Deputy Manager [Electrical & Electronics Engineering] (E2, regular, Taloja)",
+   "count": 1
+  },
+  {
+   "post": "Assistant Manager [OL & Administration] (E1, regular, Ballard Mumbai)",
+   "count": 1
+  },
+  {
+   "post": "Assistant Manager [Sales & Marketing] (E1, regular, Cold Chain Kolkata)",
+   "count": 1
+  },
+  {
+   "post": "Deputy Manager [Pharma Vertical] (FTE-2, contract, Hyderabad)",
+   "count": 1
+  },
+  {
+   "post": "Assistant Manager [Sales & Marketing] (FTE-1, contract, NRO Okhla)",
+   "count": 1
+  },
+  {
+   "post": "Assistant Manager [Developer] (FTE-1, contract, Kolkata)",
+   "count": 1
+  },
+  {
+   "post": "Assistant Manager [Networking] (FTE-1, contract, Kolkata)",
+   "count": 1
+  },
+  {
+   "post": "Assistant Manager [IT Service Delivery] (FTE-1, contract, Kolkata)",
+   "count": 1
+  },
+  {
+   "post": "Assistant Manager [HR & Administration] (FTE-1, contract, Chittoor)",
+   "count": 1
+  },
+  {
+   "post": "Assistant Manager [Civil] (FTE-1, contract, Manali Chennai)",
+   "count": 1
+  },
+  {
+   "post": "Officer [Electrical & Maintenance] (FTO-2, contract, Manali Chennai)",
+   "count": 1
+  },
+  {
+   "post": "Officer [Quality] (FTO-2, contract, Chittoor)",
+   "count": 1
+  },
+  {
+   "post": "Officer [SCM] (FTO-2, contract, Ballard Mumbai)",
+   "count": 1
+  },
+  {
+   "post": "Junior Officer [OL & Administration] (FTO-1, contract, Manali Chennai)",
+   "count": 1
+  },
+  {
+   "post": "Junior Officer [Operations] (FTO-1, contract, Dronagiri Mumbai)",
+   "count": 1
+  },
+  {
+   "post": "Junior Officer [Sales & Marketing] (FTO-1, contract, Bengaluru)",
+   "count": 1
+  }
+ ],
+ "category_breakdown": [
+  {
+   "category": "Regular posts: UR",
+   "count": 3
+  },
+  {
+   "category": "Regular posts: ST",
+   "count": 1
+  },
+  {
+   "category": "Regular posts: SC",
+   "count": 1
+  }
+ ],
+ "pay": {
+  "text": "Regular: E8 Rs 120000-280000, E2 Rs 50000-160000, E1 Rs 40000-140000 (X city net take home 240191 / 99963 / 79930; CTC 49.62 / 18.37 / 14.69 lakh p.a., quarter Oct'26-Dec'26). Fixed term: maximum take home Rs 39,706 to Rs 94,970 per month before tax.",
+  "level": "E1/E2/E8 (regular); FTE-1/FTE-2/FTO-1/FTO-2 (contract)",
+  "basic_min": 40000,
+  "basic_max": 280000,
+  "scale_type": "other"
+ },
+ "age": {
+  "cutoff_date": "2026-12-25",
+  "min": null,
+  "max": [
+   {
+    "category": "COO (E8)",
+    "max": 52
+   },
+   {
+    "category": "Deputy Manager E2 (regular)",
+    "max": 32
+   },
+   {
+    "category": "Assistant Manager OL & Admin (regular)",
+    "max": 30
+   },
+   {
+    "category": "Assistant Manager Sales & Marketing (regular)",
+    "max": 27
+   },
+   {
+    "category": "Deputy Manager Pharma (contract)",
+    "max": 35
+   },
+   {
+    "category": "Assistant Manager (contract)",
+    "max": 32
+   },
+   {
+    "category": "Officer / Junior Officer (contract)",
+    "max": 30
+   }
+  ],
+  "notes": "Relaxation: SC/ST 5, OBC-NCL 3, PwBD General/EWS 10, PwBD OBC-NCL 13, PwBD SC/ST 15 years, Ex-Servicemen as per Govt rules. For fixed-term posts no candidate beyond 58 years will be engaged."
+ },
+ "domicile_rule": null,
+ "education": "Post-wise. Regular: COO - full-time engineering graduate or 2-year full-time MBA/PG degree/diploma in management + 22 years; Deputy Manager (E2) - full-time engineering graduate + 5 years; Asst Manager OL & Admin - full-time M.A. (Hindi) with English at graduation + 4 years; Asst Manager Sales & Marketing - engineering graduate or 2-year MBA/PGDM + 1 year. Fixed term: Junior Officers - full-time graduate, freshers may apply (OL post needs Hindi as elective and English as 1st or 2nd language); Officers - 2 years' experience with graduate/engineering degree as specified; Assistant Managers - engineering/MCA/M.Tech/M.Sc/MBA/MSW as specified + 2 years; Deputy Manager Pharma - graduate + 7 years or engineering/MBA + 4 years in logistics & SCM. Only AICTE/UGC/Govt recognised qualifications; CA/ICWA not considered.",
+ "physical_standards": null,
+ "selection_stages": [
+  {
+   "stage": "Shortlisting",
+   "details": "Based on relevance and quality of experience; minimum qualification does not guarantee shortlisting."
+  },
+  {
+   "stage": "Written test and/or personal interview (company may also use group discussion)",
+   "details": "Company decides the modalities; interview intimation by email only."
+  },
+  {
+   "stage": "Document verification at interview and pre-joining medical examination",
+   "details": "Original certificates at interview; medical fitness required before joining."
+  }
+ ],
+ "exam_pattern": null,
+ "exam_duration": null,
+ "negative_marking": null,
+ "qualifying_marks": null,
+ "fee": null,
+ "key_dates": [
+  {
+   "event": "Advertisement date",
+   "date": "2026-12-02"
+  },
+  {
+   "event": "Online application opens",
+   "date": "2026-12-02 10:00"
+  },
+  {
+   "event": "Online application closes",
+   "date": "2026-12-25 23:59"
+  },
+  {
+   "event": "Cut-off for age and experience",
+   "date": "2026-12-25"
+  }
+ ],
+ "documents": [
+  "Proof of age",
+  "Educational qualifications (all mark sheets and certificates; % equivalent if CGPA)",
+  "Service certificate of past employment and proof of joining/continuity in present organisation",
+  "Last salary certificate / payslips (last 3 months), where applicable",
+  "SC/ST/OBC-NCL/PwBD/EWS/ES certificate in prescribed format, if applicable",
+  "NOC (where applicable)",
+  "Past and present employment proof",
+  "Identity proof (Aadhaar / PAN / Passport)",
+  "Latest passport size photo"
+ ],
+ "photo_signature": null,
+ "gotchas": [
+  "Apply only online on the SAP e-recruitment portal; applications emailed to the recruitment mail id are summarily rejected.",
+  "Enter work experience start and end dates in DD.MM.YYYY format; wrong or missing dates lead to rejection.",
+  "Reserved category candidates must upload a self-attested caste/PwBD/EWS certificate in the prescribed format, else they are treated as General.",
+  "Government/CPSU employees must apply through proper channel; without NOC there is no pay protection or continuity of service.",
+  "Fixed-term posts are a 3-year contract and vacancy numbers and locations are only indicative.",
+  "Interview call letters are sent by email only."
+ ],
+ "page_errors": [
+  "Selection process on the page (and FAQ) is given as only shortlisting followed by a personal interview; the advertisements say shortlisted candidates may be called for a written test and/or personal interview and the company may decide on interview / written test / group discussion (Ref 0003 page 9 conditions 11 and 19; Ref 0004 page 10-11 conditions 11 and 14)."
+ ],
+ "evidence": [
+  {
+   "fact": "Ref 0003 dated 02 Dec 2026, 5 regular posts, grades, max age, qualifications",
+   "where": "Ref 0003 page 1"
+  },
+  {
+   "fact": "Cut-off date 25.12.2026; vacancies indicative",
+   "where": "Ref 0003 page 2"
+  },
+  {
+   "fact": "Apply 1000 hrs 02.12.2026 to 23:59 hrs 25.12.2026; pay scales and CTC",
+   "where": "Ref 0003 page 6"
+  },
+  {
+   "fact": "Age relaxation table and reservation 1 UR / 1 ST & 1 UR / 1 SC & 1 UR",
+   "where": "Ref 0003 page 7"
+  },
+  {
+   "fact": "Ref 0004 dated 02 Dec 2026, 13 posts on 3-year fixed term, max age, freshers for Junior Officer",
+   "where": "Ref 0004 pages 1-3"
+  },
+  {
+   "fact": "Maximum take-home Rs 39,706-94,970 per month",
+   "where": "Ref 0004 page 9"
+  }
+ ],
+ "not_found": [
+  "application fee (neither advertisement mentions one)",
+  "interview dates",
+  "category-wise reservation for fixed-term posts",
+  "photo/signature specifications"
+ ]
 }

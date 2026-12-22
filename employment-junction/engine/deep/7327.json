@@ -1,5 +1,129 @@
 {
  "id": 7327,
- "skip": true,
- "reason": "Not processed: coordinator imposed a 12-minute hard limit. D/pdfs/7327.txt is empty (scanned 4-page PDF). Page images were rendered at D/img/p7327-1..4.png but not read, so this id can be redone later by reading those images."
+ "source_url": "https://media.kalahandiuniversity.ac.in/storage/notices/261212/174117.pdf",
+ "org_full": "Maa Manikeshwari University",
+ "org_about": "Maa Manikeshwari University is a university at Manikya Vihar, Bhawanipatna - 766001, Odisha. This advertisement is for teaching posts in its Teacher Education Department for the Integrated Teacher Education Programme (B.A. B.Ed., B.Sc. B.Ed., B.Com. B.Ed.), run under self-financing mode.",
+ "state": "Odisha",
+ "posting_area": "Teacher Education Department, Maa Manikeshwari University, Bhawanipatna (Odisha)",
+ "advt_no": "4585/MMU",
+ "advt_date": "2026-12-12",
+ "posts_total": 12,
+ "post_breakdown": [
+  {
+   "post": "Head of the Department (Professor / Associate Professor of Education)",
+   "count": 1
+  },
+  {
+   "post": "Assistant Professor in Business Studies",
+   "count": 1
+  },
+  {
+   "post": "Assistant Professor in Informatics Practice / Mathematics",
+   "count": 1
+  },
+  {
+   "post": "Assistant Professor in English",
+   "count": 2
+  },
+  {
+   "post": "Assistant Professor Communicative Skills in English",
+   "count": 3
+  },
+  {
+   "post": "Assistant Professor Communicative Skills in Odia",
+   "count": 2
+  },
+  {
+   "post": "Assistant Professor in Liberal Discipline and Pedagogy of Science - Chemistry",
+   "count": 1
+  },
+  {
+   "post": "Assistant Professor in Liberal Discipline and Pedagogy in Social Science - History",
+   "count": 1
+  }
+ ],
+ "category_breakdown": null,
+ "pay": {
+  "text": "HoD: Professor Rs. 50,000/- (Negotiable), Associate Professor Rs. 40,000/- (Negotiable) per month; Assistant Professor Rs. 35,000/- per month (Consolidated)",
+  "level": "consolidated remuneration",
+  "basic_min": 35000,
+  "basic_max": 50000,
+  "scale_type": "other"
+ },
+ "age": {
+  "cutoff_date": null,
+  "min": null,
+  "max": [
+   {
+    "category": "Head of the Department (Professor/Associate Professor)",
+    "max": 65
+   }
+  ],
+  "notes": "No age limit is stated for the Assistant Professor posts."
+ },
+ "domicile_rule": null,
+ "education": "HoD: PG in Sciences/Mathematics/Social Sciences/Commerce/Languages, M.Ed., Ph.D. in Education, and 10 years' teaching experience in a teacher education institution for Professor (8 years for Associate Professor), plus any qualification prescribed by UGC 2018; desirable: diploma/degree in Educational Administration or Leadership. Assistant Professor: PG in the concerned subject (55% for Business Studies, Informatics Practice/Mathematics, Chemistry and History; no percentage stated for English and Odia), B.Ed. with minimum 55%, and NET/SLET/Ph.D. as prescribed by UGC; desirable: M.Ed. and Ph.D. in Education.",
+ "physical_standards": null,
+ "selection_stages": [
+  {
+   "stage": "Walk-in interview",
+   "details": "22.12.2026 at 8.30 am, Administrative building, Maa Manikeshwari University, Bhawanipatna"
+  }
+ ],
+ "exam_pattern": null,
+ "exam_duration": null,
+ "negative_marking": null,
+ "qualifying_marks": null,
+ "fee": null,
+ "key_dates": [
+  {
+   "event": "Advertisement date",
+   "date": "2026-12-12"
+  },
+  {
+   "event": "Walk-in interview",
+   "date": "2026-12-22 08:30"
+  }
+ ],
+ "documents": [
+  "Filled-in application form in the prescribed format (download from kalahandiuniversity.ac.in)",
+  "Original and self-attested photocopies of mark sheets / grade sheets and certificates of all educational qualifications",
+  "Work experience certificates and other relevant documents"
+ ],
+ "photo_signature": null,
+ "gotchas": [
+  "Engagement is contractual / guest / post-retired under self-financing mode, initially for one year, extendable year to year with a one-day break.",
+  "Engaged faculty cannot claim regular posts and must give an undertaking on non-judicial stamp paper.",
+  "Bring the filled application form in the prescribed format to the interview.",
+  "For HoD, preference goes to retired or experienced academicians with academic management experience.",
+  "No TA/DA is paid for attending the interview.",
+  "Vacancy numbers are subject to change and the university may cancel the walk-in without giving reasons."
+ ],
+ "page_errors": [
+  "Page (eligibility section, Quick Summary, FAQ and Hindi summary) says every Assistant Professor post needs PG with at least 55% marks; the notice states 55% PG only for Business Studies, Informatics Practice/Mathematics, Chemistry and History - for English (2) and Communicative Skills in English (3) / Odia (2) it says only 'Postgraduate degree in Language English/Odia' with no percentage (notice pages 3-4)."
+ ],
+ "evidence": [
+  {
+   "fact": "No. 4585/MMU dated 12/12/2026; walk-in 22.12.2026 8.30 am; no TA/DA",
+   "where": "notice page 1"
+  },
+  {
+   "fact": "12 posts, self-financing, 1-year tenure, stamp paper undertaking; HoD eligibility and pay",
+   "where": "notice page 2"
+  },
+  {
+   "fact": "Assistant Professor posts, counts, eligibility, Rs 35,000 consolidated",
+   "where": "notice pages 3-4"
+  },
+  {
+   "fact": "Documents to bring; venue",
+   "where": "notice page 4"
+  }
+ ],
+ "not_found": [
+  "application fee",
+  "age limit for Assistant Professor posts",
+  "reservation / category breakdown",
+  "selection marks or criteria beyond interview"
+ ]
 }

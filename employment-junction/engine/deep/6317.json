@@ -1,0 +1,314 @@
+{
+ "id": 6317,
+ "source_url": "https://www.keralapsc.gov.in/extra-ordinary-gazette-date-30112026 (individual notifications noti-193-2026.pdf ... noti-215-220-26.pdf under https://www.keralapsc.gov.in/sites/default/files/2026-11/)",
+ "org_full": "Kerala Public Service Commission",
+ "org_about": "The Kerala Public Service Commission recruits for posts in Kerala Government service and in some state public sector companies. It publishes notifications in an Extraordinary Gazette, and candidates apply online through One Time Registration on keralapsc.gov.in.",
+ "state": "Kerala",
+ "posting_area": "Kerala. Statewide for most posts. Beat Forest Officer and Pharmacist (Homoeo/Ayurveda) are by district (separate district ranked lists).",
+ "advt_no": "Category No. 193/2026 to 220/2026",
+ "advt_date": "2026-11-30",
+ "posts_total": null,
+ "post_breakdown": [
+  {
+   "post": "193/2026 Assistant Professor in General Surgery (Medical Education) - Anticipated",
+   "count": null
+  },
+  {
+   "post": "194/2026 Assistant Professor in Orthopaedics (Medical Education)",
+   "count": 13
+  },
+  {
+   "post": "195/2026 Public Prosecutor (VACB)",
+   "count": 9
+  },
+  {
+   "post": "196/2026 Fire and Rescue Officer (Driver)(Trainee) - Anticipated",
+   "count": null
+  },
+  {
+   "post": "197/2026 Fitter Grade II (Kerala State Water Transport)",
+   "count": 2
+  },
+  {
+   "post": "198/2026 Dredger Cleaner (Irrigation)",
+   "count": 7
+  },
+  {
+   "post": "199/2026 Fitter (SKB) (Travancore Sugars & Chemicals)",
+   "count": 1
+  },
+  {
+   "post": "200/2026 Welder (Travancore Sugars & Chemicals)",
+   "count": 1
+  },
+  {
+   "post": "201/2026 Electrician Gr II (Kerala Ceramics)",
+   "count": 2
+  },
+  {
+   "post": "202/2026 Assistant Professor in Arabic (Collegiate Education) - I NCA SC",
+   "count": 2
+  },
+  {
+   "post": "203/2026 Veterinary Surgeon Gr II (Animal Husbandry) - I NCA SCCC",
+   "count": 2
+  },
+  {
+   "post": "204/2026 Caretaker (Male) (Women and Child Development) - I NCA LC/AI",
+   "count": 1
+  },
+  {
+   "post": "205-211/2026 Peon/Watchman (KSFE, from part-time employees) - II NCA",
+   "count": 9
+  },
+  {
+   "post": "212/2026 Pharmacist Gr-II (Homoeo) - IV NCA ST, Thiruvananthapuram",
+   "count": 1
+  },
+  {
+   "post": "213-214/2026 Pharmacist Grade-II (Ayurveda) - I NCA LC/AI and Viswakarma, Kasaragod",
+   "count": 2
+  },
+  {
+   "post": "215-220/2026 Beat Forest Officer (Forest and Wildlife) - I NCA, district-wise",
+   "count": 10
+  }
+ ],
+ "category_breakdown": [
+  {
+   "category": "Peon/Watchman KSFE: E/T/B (205)",
+   "count": 2
+  },
+  {
+   "category": "Peon/Watchman: ST (206)",
+   "count": 2
+  },
+  {
+   "category": "Peon/Watchman: LC/AI (207)",
+   "count": 1
+  },
+  {
+   "category": "Peon/Watchman: OBC (208)",
+   "count": 1
+  },
+  {
+   "category": "Peon/Watchman: Muslim (209)",
+   "count": 1
+  },
+  {
+   "category": "Peon/Watchman: Dheevara (210)",
+   "count": 1
+  },
+  {
+   "category": "Peon/Watchman: Viswakarma (211)",
+   "count": 1
+  },
+  {
+   "category": "BFO SC (215): Kannur 1, Wayanad 1",
+   "count": 2
+  },
+  {
+   "category": "BFO ST (216): Thiruvananthapuram 1, Wayanad 2",
+   "count": 3
+  },
+  {
+   "category": "BFO Muslim (217): Ernakulam 1, Kottayam 1",
+   "count": 2
+  },
+  {
+   "category": "BFO Hindu Nadar (218): Idukki",
+   "count": 1
+  },
+  {
+   "category": "BFO E/B/T (219): Thiruvananthapuram",
+   "count": 1
+  },
+  {
+   "category": "BFO Viswakarma (220): Palakkad",
+   "count": 1
+  }
+ ],
+ "pay": {
+  "text": "Post-wise: Asst Prof (Gen Surgery/Ortho) as per UGC norms; Asst Prof Arabic UGC scale; Public Prosecutor Rs 95,600-1,53,200; Veterinary Surgeon Gr II Rs 55,200-1,15,300; Fire and Rescue Officer (Driver), Caretaker, Pharmacists, Beat Forest Officer Rs 27,900-63,700; Fitter Gr II Rs 25,100-57,900; Peon/Watchman KSFE Rs 24,500-42,900; Dredger Cleaner Rs 23,000-50,200; Fitter (SKB)/Welder Rs 15,080-24,450; Electrician Gr II Rs 8,710-17,980",
+  "level": "Post-wise Kerala scales / UGC",
+  "basic_min": 8710,
+  "basic_max": 95600,
+  "scale_type": "other"
+ },
+ "age": {
+  "cutoff_date": "2026-01-01",
+  "min": null,
+  "max": [
+   {
+    "category": "Asst Prof Gen Surgery/Ortho (22-49)",
+    "max": 49
+   },
+   {
+    "category": "Public Prosecutor (18-49)",
+    "max": 49
+   },
+   {
+    "category": "Fire and Rescue Officer (Driver) (18-30)",
+    "max": 30
+   },
+   {
+    "category": "Fitter Gr II, Fitter (SKB), Welder (18-40)",
+    "max": 40
+   },
+   {
+    "category": "Dredger Cleaner (20-40)",
+    "max": 40
+   },
+   {
+    "category": "Electrician Gr II (18-43)",
+    "max": 43
+   },
+   {
+    "category": "Asst Prof Arabic NCA (22-50)",
+    "max": 50
+   },
+   {
+    "category": "Veterinary Surgeon NCA (18-46)",
+    "max": 46
+   },
+   {
+    "category": "Caretaker NCA (18-43)",
+    "max": 43
+   },
+   {
+    "category": "Peon/Watchman KSFE (18-50)",
+    "max": 50
+   },
+   {
+    "category": "Pharmacist Homoeo NCA (18-45)",
+    "max": 45
+   },
+   {
+    "category": "Pharmacist Ayurveda NCA: ISM/IMS 18-43, Ayurveda Colleges 19-43",
+    "max": 43
+   },
+   {
+    "category": "Beat Forest Officer NCA: SC/ST 19-39",
+    "max": 39
+   },
+   {
+    "category": "Beat Forest Officer NCA: other communities 19-37",
+    "max": 37
+   }
+  ],
+  "notes": "Each notification gives birth-date ranges (e.g. 02.01.1977-01.01.2004 for Asst Prof). NCA limits already include the para 2(i) relaxation. OBC/SC/ST relaxation applies where stated, usually capped at 50."
+ },
+ "domicile_rule": "NCA notifications (202-220) are open only to candidates of the community named; applications from other communities are summarily rejected (BFO). District-wise posts: apply to the district with the vacancy.",
+ "education": "Post-wise. Asst Prof: MS/DNB + 1 yr Senior Resident (or listed alternatives) + TCMC registration. Public Prosecutor: law degree + 10 yrs active Bar practice or 8 yrs as APP. Fire and Rescue Officer (Driver): Plus Two + HGV/HPV licence with badge + physical/visual standards. Fitter Gr II: SSLC + NTC Mechanic Motor Vehicle. Dredger Cleaner: NTC Mechanic (Diesel)/(Motor Vehicles). Fitter (SKB)/Welder: SSLC + ITI. Asst Prof Arabic: Master's with 50% + comprehensive test (NET/SET); Ph.D exempts NET. Veterinary Surgeon: BVSc + KSVC registration + working knowledge of Malayalam. Caretaker: PDC/Plus Two + 1 yr caregiver experience. Peon/Watchman: Std VI + 3 yrs service in KSFE. Pharmacists: SSLC + relevant pharmacist course. BFO: Plus Two + physical standards.",
+ "physical_standards": [
+  {
+   "group": "Fire and Rescue Officer (Driver) - General",
+   "height_cm": "165",
+   "chest_cm": "81 (+5 expansion); weight 50 kg",
+   "run": "National Physical Efficiency One Star test (5 of 8 items) + driving test"
+  },
+  {
+   "group": "Fire and Rescue Officer (Driver) - SC/ST",
+   "height_cm": "160",
+   "chest_cm": "76 (+5 expansion); weight 48 kg",
+   "run": "Same PET"
+  },
+  {
+   "group": "Beat Forest Officer (male)",
+   "height_cm": "see notification 215-220",
+   "chest_cm": "see notification",
+   "run": "2 km endurance run in 13 minutes + PET"
+  }
+ ],
+ "selection_stages": [
+  {
+   "stage": "OMR/online test",
+   "details": "Where conducted; exam confirmation required in profile"
+  },
+  {
+   "stage": "Physical measurement, PET, driving test",
+   "details": "Fire and Rescue Officer (Driver)"
+  },
+  {
+   "stage": "Physical measurement, PET, endurance test",
+   "details": "Beat Forest Officer"
+  },
+  {
+   "stage": "Verification and ranked list",
+   "details": "Certificates verified; ranked list per notification"
+  }
+ ],
+ "exam_pattern": [],
+ "exam_duration": null,
+ "negative_marking": null,
+ "qualifying_marks": null,
+ "fee": [
+  {
+   "category": "All",
+   "amount": "No application fee is required"
+  }
+ ],
+ "key_dates": [
+  {
+   "event": "Gazette date",
+   "date": "2026-11-30"
+  },
+  {
+   "event": "Last date",
+   "date": "2026-12-30 (Wednesday) up to 12 midnight"
+  }
+ ],
+ "documents": [
+  "Certificates to be produced when required by the Commission (verification)",
+  "Public Prosecutor: Bar Council enrolment + 10-year practice certificate from a Judicial Officer not below Civil Judge (Annexure I), or APP service certificate (Annexure II)",
+  "Fire and Rescue Officer (Driver): ophthalmologist certificate of visual standards; valid HGV/HPV licence with badge"
+ ],
+ "photo_signature": "As per the instructions on uploading photographs in the Commission's website (no specs in the notification text)",
+ "gotchas": [
+  "Women and differently abled candidates cannot apply for Fire and Rescue Officer (Driver)(Trainee) (Cat 196).",
+  "The driving licence for Cat 196 must stay valid through every stage: last date, OMR test, practical test and PET.",
+  "NCA posts are only for the named community; Beat Forest Officer applications from other communities are summarily rejected.",
+  "Beat Forest Officer staff already holding the post in a district cannot apply again (Cat 215-220).",
+  "Peon/Watchman (Cat 205-211) is only for part-time employees of KSFE with 3 years' service.",
+  "Asst Prof Arabic: age relaxation under General Condition 2(i) is not applicable."
+ ],
+ "page_errors": [
+  "Selection Process says 'Interview for Assistant Professor / Public Prosecutor posts as per notification'. None of the 16 notifications (Cat 193-220/2026) mentions an interview.",
+  "The table gives age 18-43 for Cat 213 & 214/2026 Pharmacist Grade-II (Ayurveda). The notification (para 6) gives 18-43 for Indian Systems of Medicine/Insurance Medical Services but 19-43 for Ayurveda Colleges."
+ ],
+ "evidence": [
+  {
+   "fact": "Cat 193 anticipated, 22-49",
+   "where": "https://www.keralapsc.gov.in/sites/default/files/2026-11/noti-193-2026.pdf p1"
+  },
+  {
+   "fact": "Cat 194: 13 vacancies",
+   "where": "https://www.keralapsc.gov.in/sites/default/files/2026-11/noti-194-2026.pdf p1"
+  },
+  {
+   "fact": "Cat 195: 9, Rs 95,600-1,53,200",
+   "where": "https://www.keralapsc.gov.in/sites/default/files/2026-11/noti-195-2026.pdf p1"
+  },
+  {
+   "fact": "Cat 196: no women/differently abled, 18-30, physical standards",
+   "where": "https://www.keralapsc.gov.in/sites/default/files/2026-11/noti-196-2026.pdf p1-2"
+  },
+  {
+   "fact": "Last date 30.12.2026 midnight; no fee",
+   "where": "all notifications, para 9/10"
+  },
+  {
+   "fact": "BFO district vacancies, 19-39/19-37",
+   "where": "https://www.keralapsc.gov.in/sites/default/files/2026-11/noti-215-220-26.pdf p1"
+  },
+  {
+   "fact": "Ayurveda Colleges 19-43",
+   "where": "https://www.keralapsc.gov.in/sites/default/files/2026-11/noti-213%26214-26.pdf para 6"
+  }
+ ],
+ "not_found": [
+  "Interview for any post",
+  "Exam dates",
+  "Total vacancy count (two posts are anticipated)"
+ ]
+}

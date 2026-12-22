@@ -1,1 +1,1 @@
-{"id":5452,"skip":true,"reason":"Official WBPSC advertisement (psc.wb.gov.in) unreachable: connection reset from this IP and WebFetch 503; web search found no official gov.in/nic.in mirror, only aggregator pages."}
+{"id": 5452, "skip": true, "reason": "Official notice not reachable. psc.wb.gov.in (Download?param1=...Livestock_Development_Assistant-23_2024.pdf) resets the connection (curl exit 35, twice) and WebFetch gets HTTP 503. D/pdfs/5452.txt does not exist."}

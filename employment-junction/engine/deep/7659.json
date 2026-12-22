@@ -1,5 +1,124 @@
 {
  "id": 7659,
- "skip": true,
- "reason": "Scanned FIU-IND PDF OCR'd (D/pdfs/7659.txt), but not verified within the coordinator's 12-minute hard limit."
+ "source_url": "https://fiuindia.gov.in/pdfs/downloads/vacancy04112026.pdf",
+ "org_full": "Financial Intelligence Unit-India (FIU-IND), Department of Revenue, Ministry of Finance, Government of India",
+ "org_about": "Financial Intelligence Unit-India (FIU-IND) is a unit under the Department of Revenue, Ministry of Finance, Government of India. Its office is at 7th Floor, Tower II, Jeevan Bharati Building, Connaught Place, New Delhi.",
+ "state": "Delhi",
+ "posting_area": "The posts are based in Delhi (FIU-IND, Connaught Place, New Delhi).",
+ "advt_no": "No. 2-1/2022/Admn/FIU-IND",
+ "advt_date": "2026-11-04",
+ "posts_total": 12,
+ "post_breakdown": [
+  {
+   "post": "Personal Assistant",
+   "count": 9
+  },
+  {
+   "post": "Data Entry Operator",
+   "count": 1
+  },
+  {
+   "post": "Upper Division Clerk",
+   "count": 1
+  },
+  {
+   "post": "Lower Division Clerk",
+   "count": 1
+  }
+ ],
+ "category_breakdown": null,
+ "pay": {
+  "text": "PA: Level-6 Rs. 35,400-1,12,400; DEO: Level-6 Rs. 35,400-1,12,400; UDC: Level-4 Rs. 25,500-81,100; LDC: Level-2 Rs. 19,900-63,200 in the Pay Matrix as per 7th CPC",
+  "level": "Level-2 to Level-6 (7th CPC)",
+  "basic_min": 19900,
+  "basic_max": 112400,
+  "scale_type": "central_7cpc"
+ },
+ "age": {
+  "cutoff_date": null,
+  "min": null,
+  "max": [
+   {
+    "category": "All (appointment by deputation)",
+    "max": 56
+   }
+  ],
+  "notes": "Maximum age for appointment by deputation shall not exceed 56 years as on the closing date of receipt of applications."
+ },
+ "domicile_rule": "No domicile rule; open only to officers/officials of the Central Government (deputation).",
+ "education": "PA: bachelor's degree + stenography 100 wpm (English or Hindi), desirable computer knowledge; DEO: bachelor's degree + not less than 8000 key depressions per hour; UDC: bachelor's degree + stenography 100 wpm (English or Hindi), desirable computer knowledge; LDC: 12th class pass or equivalent + experience in administration, desirable ability to work on computers. Plus service conditions: PA - analogous post or 7 years regular service in Level-4; DEO - analogous post, or 3 years in Level-5, or 6 years regular service in Level-4; UDC - analogous post, or 5 years regular service in Level-3, or 5 years regular service in Level-2; LDC - analogous post or 3 years service in Level-1.",
+ "physical_standards": null,
+ "selection_stages": [
+  {
+   "stage": "Deputation selection from applications forwarded through proper channel",
+   "details": "Complete applications received by the 30th of every month are considered for selection in the subsequent month for available vacancies, until all vacancies are filled."
+  }
+ ],
+ "exam_pattern": null,
+ "exam_duration": null,
+ "negative_marking": null,
+ "qualifying_marks": null,
+ "fee": null,
+ "key_dates": [
+  {
+   "event": "Circular dated",
+   "date": "2026-11-04"
+  },
+  {
+   "event": "Monthly cut-off",
+   "date": "Complete applications received by 30th of every month are considered in the subsequent month (open vacancy circular, till all vacancies are filled)"
+  }
+ ],
+ "documents": [
+  "Application in prescribed proforma (Annexure-II)",
+  "Copies of ACRs/APARs (last five years)",
+  "Vigilance Clearance",
+  "Integrity Certificate",
+  "Certificate by competent authority (information correct, will be relieved if selected, no vigilance case, cadre clearance obtained)"
+ ],
+ "photo_signature": null,
+ "gotchas": [
+  "Only Central Government officers/officials can apply; it is a deputation circular, not open recruitment.",
+  "Applications must come through proper channel; those received incomplete, other than through proper channel, or without ACRs/APARs, vigilance clearance and integrity certificate will not be entertained.",
+  "Only candidates who can be relieved in the event of selection should be forwarded.",
+  "Maximum age 56 years as on the closing date of receipt of applications.",
+  "Deputation period ordinarily not exceeding three years, including any immediately preceding ex-cadre deputation.",
+  "Open circular: applications received by the 30th of each month are considered in the next month."
+ ],
+ "page_errors": [
+  "Page meta (ej_last_date / ej_valid_through) gives a last date of 2026-12-30; the circular has no fixed last date - it is an open vacancy circular where applications received by the 30th of every month are considered in the next month until vacancies are filled (notice page 2, para 3)."
+ ],
+ "evidence": [
+  {
+   "fact": "Circular No. 2-1/2022/Admn/FIU-IND dated 4 November 2026 (handwritten '4th')",
+   "where": "notice page 1"
+  },
+  {
+   "fact": "9 PA, 1 DEO, 1 UDC, 1 LDC with pay levels",
+   "where": "notice pages 1-2"
+  },
+  {
+   "fact": "Posts based in Delhi",
+   "where": "notice page 1"
+  },
+  {
+   "fact": "Max age 56, deputation max 3 years",
+   "where": "notice page 2 Note"
+  },
+  {
+   "fact": "Open circular, 30th of every month",
+   "where": "notice page 2 para 3"
+  },
+  {
+   "fact": "Proforma Annexure-II, APARs of last five years",
+   "where": "notice pages 3-4"
+  }
+ ],
+ "not_found": [
+  "application fee",
+  "category-wise vacancies",
+  "written test / exam",
+  "photo/signature specs",
+  "fixed last date"
+ ]
 }

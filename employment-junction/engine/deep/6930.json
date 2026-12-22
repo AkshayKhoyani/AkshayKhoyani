@@ -1,5 +1,170 @@
 {
  "id": 6930,
- "skip": true,
- "reason": "Scanned notice; OCR done (D/pdfs/6930.txt) but numbers are noisy and the page images could not be checked within the coordinator's 12-minute limit. The 09.12.2026 corrigendum is not in the PDF."
+ "source_url": "https://cdn.s3waas.gov.in/s3fc3cf452d3da8402bebb765225ce8c0e/uploads/2026/12/17963605489253.pdf",
+ "org_full": "District Health & Family Welfare Samiti, Rampurhat Health District (Office of the Chief Medical Officer of Health), Health & Family Welfare Department, Government of West Bengal",
+ "org_about": "The District Health & Family Welfare Samiti, Rampurhat Health District, works under the Health & Family Welfare Department, Government of West Bengal, through the office of the Chief Medical Officer of Health of Rampurhat Health District in Birbhum district. This recruitment is for contractual posts under the National AYUSH Mission (NAM).",
+ "state": "West Bengal",
+ "posting_area": "Rampurhat Health District (Birbhum)",
+ "advt_no": "Recruitment Notice AYUSH : I/2026-2027, Memo No. DHFWS/RPH/DPMU/4440",
+ "advt_date": "2026-12-03",
+ "posts_total": 24,
+ "post_breakdown": [
+  {
+   "post": "AYUSH Doctor (Ayurveda) - AYURVIDYA",
+   "count": 1
+  },
+  {
+   "post": "Multipurpose Staff - AYURVIDYA",
+   "count": 1
+  },
+  {
+   "post": "Yoga Professional (Male) - NAM",
+   "count": 12
+  },
+  {
+   "post": "Yoga Professional (Female) - NAM",
+   "count": 10
+  }
+ ],
+ "category_breakdown": [
+  {
+   "category": "AYUSH Doctor: UR",
+   "count": 1
+  },
+  {
+   "category": "Multipurpose Staff: UR",
+   "count": 1
+  },
+  {
+   "category": "Yoga Professional (Male): UR 5, UR(PwBD) 1, SC 3, ST 1, OBC 1, EWS 1",
+   "count": 12
+  },
+  {
+   "category": "Yoga Professional (Female): UR 3, UR(PwBD) 1, SC 3, ST 1, OBC 1, EWS 1",
+   "count": 10
+  }
+ ],
+ "pay": {
+  "text": "AYUSH Doctor: Rs.40,000/- monthly consolidated; Multipurpose Staff: Rs.15,000/- monthly consolidated; Yoga Professional (Male): Rs.8000/- for 32 sessions @ Rs.250/-; Yoga Professional (Female): Rs.5000/- ('Rupees Eight Thousand' in words, an error in the notice) for 20 sessions @ Rs.250/-",
+  "level": "consolidated contractual remuneration",
+  "basic_min": 5000,
+  "basic_max": 40000,
+  "scale_type": "other"
+ },
+ "age": {
+  "cutoff_date": "2026-01-01",
+  "min": 21,
+  "max": [
+   {
+    "category": "AYUSH Doctor (DOB 01/01/1976 to 01/01/2005)",
+    "max": 50
+   },
+   {
+    "category": "Multipurpose Staff (DOB 01/01/1986 to 01/01/2005)",
+    "max": 40
+   },
+   {
+    "category": "Yoga Professional Male/Female",
+    "max": 40
+   }
+  ],
+  "notes": "Age relaxation for reserved candidates as per Govt. norms."
+ },
+ "domicile_rule": "Candidates must be permanent residents of West Bengal and able to read, write and speak Bengali. Caste/Disability/EWS/re-validated OBC certificates must be issued by competent authorities of West Bengal only.",
+ "education": "AYUSH Doctor: Graduate degree in Ayurveda (BAMS) from recognized university. Multipurpose Staff: Graduate from any recognized university plus at least 01 year Diploma Course in Computer (incl. MS Word, MS PowerPoint, MS Excel) from Govt. registered institution; desirable: exposure in social sector schemes/Govt. Missions at National, State and District level. Yoga Professional: Secondary/Madhyamik pass with Certificate/Diploma in Yoga affiliated by West Bengal Council of Yoga and Naturopathy (WBCYN) and registration with WBCYN; male post only male, female post only female.",
+ "physical_standards": null,
+ "selection_stages": [
+  {
+   "stage": "Scoring - AYUSH Doctor (100 marks)",
+   "details": "Notice table: Basic qualification 80 (based on % marks in total BAMS exam), PG Degree 05 / PG Diploma 03, Experience 15. Enclosed WB AYUSH Samity corrigendum: PG not a desirable qualification for AYUSH Doctors (except NPCDCS district level); distribution 85% basic qualification and 15% experience."
+  },
+  {
+   "stage": "Scoring - Multipurpose Staff (100 marks)",
+   "details": "Basic qualification 75 (based on % marks in final degree exam), Computer Test 15, Experience 10"
+  },
+  {
+   "stage": "Scoring - Yoga Professional (50 marks)",
+   "details": "Madhyamik 15 (proportionate), Certificate/Diploma in Yoga 15, Demonstration 10, Interview 10"
+  },
+  {
+   "stage": "Interview",
+   "details": "Only shortlisted candidates will be called for interview; panel valid up to 1 year from date of publish"
+  }
+ ],
+ "exam_pattern": null,
+ "exam_duration": null,
+ "negative_marking": null,
+ "qualifying_marks": null,
+ "fee": [
+  {
+   "category": "General Caste",
+   "amount": "Rs.100/- (non-refundable)"
+  },
+  {
+   "category": "Reserved Category",
+   "amount": "Rs.50/- (non-refundable)"
+  }
+ ],
+ "key_dates": [
+  {
+   "event": "Notice dated",
+   "date": "2026-12-03"
+  },
+  {
+   "event": "Registration",
+   "date": "2026-12-08 to 2026-12-22"
+  },
+  {
+   "event": "Fee submission",
+   "date": "2026-12-08 to 2026-12-22"
+  },
+  {
+   "event": "Form submission",
+   "date": "2026-12-08 to 2026-12-24"
+  }
+ ],
+ "documents": [
+  "Experience certificate on official letterhead with name, post, place of posting, project, joining/leaving dates and signature of issuing authority",
+  "Caste/Disability/EWS/re-validated OBC certificate issued on or before last date by competent authority of West Bengal",
+  "Print of online registration form (needed for document verification)",
+  "Original testimonials for verification"
+ ],
+ "photo_signature": "Proper and full signature and photograph must be uploaded at the time of online application, else the application is cancelled (no size specs given).",
+ "gotchas": [
+  "Registration and fee payment close on 22/12/2026; only final form submission runs to 24/12/2026.",
+  "After paying the fee with application ID and date of birth, candidates must log in again for final submission; do not deposit the fee more than once.",
+  "Must be a permanent resident of West Bengal and able to read, write and speak Bengali; reserved-category certificates only from West Bengal authorities.",
+  "Yoga Professional applicants must be registered with WBCYN; male post is only for males and female post only for females.",
+  "Without the printed online registration form, candidates will not be entertained at testimonial verification.",
+  "Experience certificate must be on official letterhead with full details, or it may not count."
+ ],
+ "page_errors": [],
+ "evidence": [
+  {
+   "fact": "Memo 4440 dated 03/12/2026, AYUSH : I/2026-2027",
+   "where": "notice page 1"
+  },
+  {
+   "fact": "Vacancies, pay, age, qualification, scoring",
+   "where": "notice pages 1-3"
+  },
+  {
+   "fact": "General info, fee Rs.100/50, online payment modes, dates 08/12-22/12/24/12/2026",
+   "where": "notice pages 3-4"
+  },
+  {
+   "fact": "85/15 scoring for AYUSH Doctors without PG desirable",
+   "where": "enclosed WB AYUSH Samity corrigendum, PDF page 21"
+  },
+  {
+   "fact": "AYUSH Doctors must be registered in respective State Councils of West Bengal",
+   "where": "enclosed WB AYUSH Samity corrigendum & addendum, PDF page 6"
+  }
+ ],
+ "not_found": [
+  "The district corrigendum Memo No. DHFWS/RPH/DPMU/4510 dated 09.12.2026 that the page cites is not in this PDF; the same 85/15 change appears only in an enclosed state-level WB AYUSH Samity corrigendum",
+  "written exam pattern",
+  "photo/signature size specs",
+  "computer test details for Multipurpose Staff"
+ ]
 }

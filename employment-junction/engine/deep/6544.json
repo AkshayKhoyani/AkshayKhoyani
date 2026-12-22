@@ -1,0 +1,179 @@
+{
+ "id": 6544,
+ "source_url": "https://www.barc.gov.in/careers/vacancy30.pdf",
+ "org_full": "Bhabha Atomic Research Centre (BARC) Training Schools, Department of Atomic Energy (DAE), Government of India",
+ "org_about": "The BARC Training Schools, under the Department of Atomic Energy, Government of India, are at BARC Mumbai and AMDER Hyderabad. Through OCES and DGFS they recruit engineering graduates and science postgraduates as Scientific Officers (a Group-A post) for DAE units and the Atomic Energy Regulatory Board.",
+ "state": "All India",
+ "posting_area": "After training: Scientific Officer in a DAE unit or AERB - BARC Mumbai, IGCAR Kalpakkam, RRCAT Indore, VECC Kolkata, HWB, NFC, BRIT, NPCIL, BHAVINI, AMDER, UCIL, DCSEM or AERB (head office or other facilities in India). DGFS fellows: BARC (IIT Bombay) or IGCAR (IIT Madras). Geology selectees: AMDER offices.",
+ "advt_no": "CBC 48103/11/0009/2627",
+ "advt_date": null,
+ "posts_total": null,
+ "post_breakdown": [
+  {
+   "post": "Trainee Scientific Officer (OCES-2027) / DGFS-2027 Fellow - number not stated",
+   "count": 0
+  }
+ ],
+ "category_breakdown": null,
+ "pay": {
+  "text": "Training: OCES TSOs stipend Rs 74,000/- per month + one-time book allowance Rs 30,000/-; DGFS fellows Rs 74,000/- per month + contingency grant Rs 60,000/- per annum for two years + M.Tech tuition fee reimbursement + up to Rs 4,00,000 under BRNS fast track project scheme. On appointment: Scientific Officer, Group-A, Level 10 (basic pay Rs 56,100/-) of 7th CPC with 2-3 increments (OCES) or 3-4 increments (DGFS) by performance; total monthly emoluments approx. Rs 1,37,000/- in Mumbai (with max three increments).",
+  "level": "Level 10 (7th CPC)",
+  "basic_min": 56100,
+  "basic_max": null,
+  "scale_type": "central_7cpc"
+ },
+ "age": {
+  "cutoff_date": "2027-08-01",
+  "min": 18,
+  "max": [
+   {
+    "category": "General",
+    "max": 26
+   },
+   {
+    "category": "OBC (Non-Creamy Layer)",
+    "max": 29
+   },
+   {
+    "category": "SC/ST",
+    "max": 31
+   },
+   {
+    "category": "Dependents of 1984 riot victims",
+    "max": 31
+   },
+   {
+    "category": "Domiciled in Kashmir Division 01/01/1980-31/12/1989",
+    "max": 31
+   }
+  ],
+  "notes": "Persons with 40% or more disability will be considered for age relaxation and may be permitted a scribe."
+ },
+ "domicile_rule": "Applicant must be a citizen of India; no state domicile rule.",
+ "education": "Engineering (codes 21-28): B.E./B.Tech./B.Sc.(Engg)/5-year Integrated M.Tech. in the listed core discipline with min 60% aggregate. Physics (41): M.Sc./Integrated M.Sc. Physics with Physics and Maths at B.Sc., or B.E./B.Tech./Integrated M.Tech. Engineering Physics, 60%; M.Sc. candidates also 60% in B.Sc. Chemistry (42): M.Sc./Integrated M.Sc. Chemistry with Physics up to B.Sc. and Mathematics at Std. XII or B.Sc., 60% in M.Sc. and 60% in B.Sc. Biosciences (43): listed M.Sc. subjects or B.E./B.Tech. Food Technology, 60%. Geology (45): M.Sc./Integrated M.Sc./equivalent M.Tech. Geology or Applied Geology, 60%, two of Maths/Physics/Chemistry up to B.Sc., Maths in Std XII. 60% = as per university ordinance, else CGPA 6.0/10. Only regular full-time degrees. Final-year 2026-27 students may apply.",
+ "physical_standards": null,
+ "selection_stages": [
+  {
+   "stage": "Screening",
+   "details": "Online Screening Exam (CBT) in March 2027 at 50+ cities, or GATE-2025/2026/2027 score; GATE cut-off decided after CBT"
+  },
+  {
+   "stage": "Selection interview",
+   "details": "At BARC TS Mumbai (Geology at BARC TS AMDER Hyderabad), May-June 2027; final selection solely on interview performance"
+  },
+  {
+   "stage": "Pre-employment medical test",
+   "details": "At hospital of concerned DAE unit; stipend released only after medical fitness"
+  }
+ ],
+ "exam_pattern": null,
+ "exam_duration": null,
+ "negative_marking": null,
+ "qualifying_marks": null,
+ "fee": [
+  {
+   "category": "General and OBC male",
+   "amount": "Rs 500/- (non-refundable)"
+  },
+  {
+   "category": "Women, transgender, SC/ST, DODPKIA, physically challenged",
+   "amount": "Exempted"
+  }
+ ],
+ "key_dates": [
+  {
+   "event": "Online application portal opens",
+   "date": "2026-12-15 (tentative)"
+  },
+  {
+   "event": "Last date for online application",
+   "date": "2027-01-12"
+  },
+  {
+   "event": "Correction window",
+   "date": "2027-01-22 to 2027-01-27"
+  },
+  {
+   "event": "CBT venue allocation and admit card",
+   "date": "2027-01-29 to 2027-02-04"
+  },
+  {
+   "event": "Online screening exam (CBT)",
+   "date": "2027-03-13 and 2027-03-14"
+  },
+  {
+   "event": "Upload GATE-2027 score",
+   "date": "2027-03-26 to 2027-03-31"
+  },
+  {
+   "event": "Shortlist for interview",
+   "date": "Second week of April 2027"
+  },
+  {
+   "event": "Interview slot selection",
+   "date": "2027-04-21 to 2027-04-26"
+  },
+  {
+   "event": "Selection interviews",
+   "date": "2027-05-11 to 2027-06-11"
+  },
+  {
+   "event": "Final selection list",
+   "date": "Third week of June 2027"
+  },
+  {
+   "event": "M.Tech admission details by DGFS aspirants",
+   "date": "1st week of July 2027"
+  },
+  {
+   "event": "DGFS-2027 selection list",
+   "date": "2nd week of July 2027"
+  },
+  {
+   "event": "Pre-employment medical test",
+   "date": "2027-07-01 and 2027-07-20 to 2027-07-29"
+  }
+ ],
+ "documents": [
+  "NOC from employer (Central/State Govt units, PSUs, aided institutes) at selection interview",
+  "Fee-exemption proof at exam centre",
+  "Certificate of completion of academic requirements (if result awaited) on joining",
+  "Original tickets for travel fare reimbursement"
+ ],
+ "photo_signature": null,
+ "gotchas": [
+  "Apply under only one OCES screening discipline even if eligible for more.",
+  "Many similar-sounding degrees are NOT eligible (e.g. Aerospace, IT, Production, M.Sc. Applied/Industrial Chemistry, M.Sc. Medical Physics, B.Tech Biotechnology); check the list.",
+  "Use both screening routes (CBT and GATE) - the GATE cut-off is fixed only after the CBT.",
+  "Leaving during training means repaying 3 times the stipend and allowances; a bond to serve DAE at least 3 years after training is required.",
+  "Final-year students must finish all academic requirements before 31 July 2027 and submit final marksheets by 31 Dec 2027 (OCES).",
+  "Government/PSU employees need an NOC at the interview or may not be interviewed."
+ ],
+ "page_errors": [
+  "Page says Chemistry candidates need 'Physics & Maths in B.Sc.'; the notice requires Physics up to B.Sc. and Mathematics at Std. XII OR at B.Sc. (Maths in Class 12 is enough) (notice, Eligibility Criteria (c), page 2)."
+ ],
+ "evidence": [
+  {
+   "fact": "Stipend 74,000, book allowance 30,000; Level 10 basic 56,100; approx 1,37,000 in Mumbai",
+   "where": "notice page 1"
+  },
+  {
+   "fact": "Age limits as on 01.08.2027; fee 500",
+   "where": "notice page 2, sections C and F"
+  },
+  {
+   "fact": "Table-4 important dates",
+   "where": "notice page 3"
+  },
+  {
+   "fact": "CBC 48103/11/0009/2627",
+   "where": "notice page 3 footer"
+  }
+ ],
+ "not_found": [
+  "number of vacancies/seats",
+  "advertisement date",
+  "CBT exam pattern, duration and negative marking",
+  "photo/signature specs"
+ ]
+}

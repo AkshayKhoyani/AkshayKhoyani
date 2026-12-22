@@ -1,1 +1,261 @@
-{"id": 7027, "skip": true, "reason": "Official notice is a scanned PDF (OCR done) but it could not be verified within the coordinator's 12-minute time limit; needs a follow-up pass."}
+{
+ "id": 7027,
+ "source_url": "https://mpsc.meghalaya.gov.in/advt/Advt12Nov2026.pdf",
+ "org_full": "Meghalaya Public Service Commission",
+ "org_about": "The Meghalaya Public Service Commission (MPSC) is the state recruitment commission of the Government of Meghalaya. Its office is at Lower Lachaumiere, Shillong-793001. It conducts screening tests and interviews for posts in Meghalaya government departments.",
+ "state": "Meghalaya",
+ "posting_area": "Meghalaya: PWD (R&B), Finance (Economic Affairs) Department, Directorate of Sports & Youth Affairs (Shillong), and Directorate of Information and Public Relations and its subordinate offices",
+ "advt_no": "01/2026-2027",
+ "advt_date": "2026-11-12",
+ "posts_total": 20,
+ "post_breakdown": [
+  {
+   "post": "Assistant Engineer (Mechanical), Gazetted Group A, PWD (R&B) (Post Code 01)",
+   "count": 4
+  },
+  {
+   "post": "Assistant Research Officer in Finance (Economic Affairs) Department (Post Code 02)",
+   "count": 5
+  },
+  {
+   "post": "Junior Athletic Coach, Directorate of Sports & Youth Affairs (Post Code 03, unfilled vacancies)",
+   "count": 2
+  },
+  {
+   "post": "Junior Archery Coach, Directorate of Sports & Youth Affairs (Post Code 04)",
+   "count": 1
+  },
+  {
+   "post": "Journalist, Directorate of Information and Public Relations (Post Code 05)",
+   "count": 8
+  }
+ ],
+ "category_breakdown": [
+  {
+   "category": "UR",
+   "count": 3
+  },
+  {
+   "category": "KJ (Khasi-Jaintia)",
+   "count": 8
+  },
+  {
+   "category": "Garo",
+   "count": 9
+  }
+ ],
+ "pay": {
+  "text": "Post 01 and 02: Level 15 of Revised Pay Structure; Post 03 and 04: Level 11 of Revised Pay Structure; Post 05: Level 8 of Revised Pay Structure",
+  "level": "Level 15 / Level 11 / Level 8 of Revised Pay Structure (Meghalaya)",
+  "basic_min": null,
+  "basic_max": null,
+  "scale_type": "state_matrix"
+ },
+ "age": {
+  "cutoff_date": "2026-01-01",
+  "min": 18,
+  "max": [
+   {
+    "category": "All (Post 01, min age 21)",
+    "max": 32
+   },
+   {
+    "category": "All (Posts 02-05, min age 18)",
+    "max": 32
+   },
+   {
+    "category": "SC/ST with Meghalaya certificate",
+    "max": 37
+   },
+   {
+    "category": "National-level athletes (Posts 03 & 04, Sports Quota)",
+    "max": 43
+   }
+  ],
+  "notes": "Post 01: 21-32 years; Posts 02-05: 18-32 years, as on 01.01.2026. +5 years for SC/ST holding a certificate from a competent authority of the Government of Meghalaya. No age bar for regular Meghalaya Government employees who entered service within the age limit (Posts 01, 02, 05). PwD relaxation per notification dated 18 January 2023: Group C & D +10 (15 for ST/SC); Group A & B other than open competitive exam +5 (10 for ST/SC); Group A & B through open competitive exam +10 (15 for ST/SC). Coaches: up to 43 years for athletes who participated at National Level (para 7.2, Meghalaya State Sports Policy 2019)."
+ },
+ "domicile_rule": "Open to citizens of India. Category posts are UR, Khasi-Jaintia and Garo under the State Reservation Policy; SC/ST age relaxation needs a Meghalaya certificate and the half fee applies to SC/ST who are permanent residents of Meghalaya.",
+ "education": "AE (Mech): B.E. in Mechanical Engineering or equivalent. ARO: Master's in Economics/Statistics/Commerce/Mathematics, OR Honours degree in these with 5 years experience in Government Accounting/Banking/Statistical works. Junior Athletic/Archery Coach: Graduate with 1-year Diploma in Sports Coaching from NSNIS or other Govt-recognised institute, OR 4-year (8-semester) B.Sc. Sports Coaching from National Sports University, Manipur, OR 10+2 with Diploma in sports coaching from NSNIS/recognised institute; special preference to medal winners. Journalist: Graduate in any discipline with Diploma in Mass Communication/Journalism, or Graduate in Mass Communication/Journalism. Qualification must be held by the last date of application.",
+ "physical_standards": null,
+ "selection_stages": [
+  {
+   "stage": "Screening Test (MCQ)",
+   "details": "300 marks for AE, ARO and Journalist; 200 marks for the coach posts"
+  },
+  {
+   "stage": "Personal Interview",
+   "details": "Only those who pass the screening test; ratio as per Commission decision dated 13 April 2023; originals of all documents required"
+  }
+ ],
+ "exam_pattern": [
+  {
+   "part": "AE (Mech): General English",
+   "questions": null,
+   "marks": 50
+  },
+  {
+   "part": "AE (Mech): General Knowledge & Current Affairs",
+   "questions": null,
+   "marks": 60
+  },
+  {
+   "part": "AE (Mech): Aptitude and Reasoning",
+   "questions": null,
+   "marks": 20
+  },
+  {
+   "part": "AE (Mech): Mechanical Engineering (Degree level)",
+   "questions": null,
+   "marks": 170
+  },
+  {
+   "part": "ARO: General English",
+   "questions": null,
+   "marks": 50
+  },
+  {
+   "part": "ARO: General Knowledge & Current Affairs",
+   "questions": null,
+   "marks": 50
+  },
+  {
+   "part": "ARO: Basic Computer & Aptitude & Reasoning",
+   "questions": null,
+   "marks": 30
+  },
+  {
+   "part": "ARO: Economics/Statistics/Mathematics/Commerce (Degree level)",
+   "questions": null,
+   "marks": 170
+  },
+  {
+   "part": "Coaches: General English",
+   "questions": null,
+   "marks": 50
+  },
+  {
+   "part": "Coaches: General Knowledge and Current Affairs (Class XII level)",
+   "questions": null,
+   "marks": 100
+  },
+  {
+   "part": "Coaches: Reasoning",
+   "questions": null,
+   "marks": 50
+  },
+  {
+   "part": "Journalist: General English",
+   "questions": null,
+   "marks": 50
+  },
+  {
+   "part": "Journalist: General Knowledge & Current Affairs",
+   "questions": null,
+   "marks": 50
+  },
+  {
+   "part": "Journalist: Basic Computer & Aptitude & Reasoning",
+   "questions": null,
+   "marks": 30
+  },
+  {
+   "part": "Journalist: Mass Communication/Journalism (Diploma level)",
+   "questions": null,
+   "marks": 170
+  }
+ ],
+ "exam_duration": null,
+ "negative_marking": null,
+ "qualifying_marks": null,
+ "fee": [
+  {
+   "category": "Posts 01, 02",
+   "amount": "Rs. 460/-"
+  },
+  {
+   "category": "Posts 03, 04",
+   "amount": "Rs. 350/-"
+  },
+  {
+   "category": "Post 05",
+   "amount": "Rs. 320/-"
+  },
+  {
+   "category": "SC/ST permanent residents of Meghalaya",
+   "amount": "Half the rate"
+  },
+  {
+   "category": "Persons with Benchmark Disabilities",
+   "amount": "Exempted (on furnishing Disability Certificate)"
+  }
+ ],
+ "key_dates": [
+  {
+   "event": "Advertisement date",
+   "date": "2026-11-12"
+  },
+  {
+   "event": "Last date for online application (as per original advertisement)",
+   "date": "2026-12-12 17:00 hrs"
+  }
+ ],
+ "documents": [
+  "Matriculation/Secondary School Leaving Certificate (or equivalent / certified Board register extract) as proof of date of birth",
+  "Originals of educational qualification, date of birth, caste, community and other certificates at Personal Interview",
+  "Disability Certificate from competent authority (PwD / fee exemption)",
+  "SC/ST certificate from competent authority of Government of Meghalaya (age relaxation)"
+ ],
+ "photo_signature": null,
+ "gotchas": [
+  "Only the Matriculation/SSLC certificate (or equivalent) is accepted as date-of-birth proof; horoscopes, affidavits, municipal birth extracts and service records are not accepted.",
+  "Category (ST/SC/OST/OSC/General) cannot be changed after the online application.",
+  "Change of examination centre is not allowed; candidates for Jowai, Nongstoin and Williamnagar may be shifted to the nearest centre if numbers are low.",
+  "There is no 'Ineligibility List': all applicants are called to the screening test, and ineligibility found at any stage cancels the candidature.",
+  "Degrees from IETE / Aeronautical Society of India with admission after 31.05.2013 are not admissible; Institution of Engineers (India) degrees after that date are subject to Government decision.",
+  "Fee is non-refundable and bank commission may be extra; e-Challan is the preferred mode and need not be submitted to MPSC."
+ ],
+ "page_errors": [],
+ "evidence": [
+  {
+   "fact": "Advt No. 01/2026-2027 dated 12 November 2026; last date 17:00 hrs 12 December 2026",
+   "where": "notice page 1"
+  },
+  {
+   "fact": "AE 4 (UR1 KJ2 Garo1), ARO 5 (UR1 KJ2 Garo2), Level 15",
+   "where": "notice page 1"
+  },
+  {
+   "fact": "Junior Athletic Coach 2 Garo unfilled, Level 11",
+   "where": "notice page 2"
+  },
+  {
+   "fact": "Junior Archery Coach 1 Garo, Level 11",
+   "where": "notice page 3"
+  },
+  {
+   "fact": "Journalist 8 (UR1 KJ4 Garo3), Level 8; age limits as on 01.01.2026",
+   "where": "notice page 4"
+  },
+  {
+   "fact": "DOB proof, PwD relaxation, fees 460/350/320",
+   "where": "notice page 5"
+  },
+  {
+   "fact": "Payment modes, selection method, screening-test pattern",
+   "where": "notice pages 6-8"
+  },
+  {
+   "fact": "Instructions, no ineligibility list, debarment",
+   "where": "notice pages 9-10"
+  }
+ ],
+ "not_found": [
+  "Exam date",
+  "Exam duration",
+  "Negative marking",
+  "Qualifying marks",
+  "Pay amounts in rupees",
+  "Photo/signature specifications",
+  "The last-date extensions (ARO to 12 January 2027; coaches to 26 December 2026) and the 9 December 2026 Automobile Engineering corrigendum quoted on the page are separate notices that were not checked; the main advertisement does not contain them"
+ ]
+}

@@ -1,5 +1,1 @@
-{
- "id": 3976,
- "skip": true,
- "reason": "Official Karnataka Forest Dept Beat Forester notification PDF (aranya.gov.in) not retrievable: connection closed by curl and WebFetch 503 twice; web search found only aggregator/news copies, no official mirror."
-}
+{"id": 3976, "skip": true, "reason": "Official notice not reachable on retry (https://aranya.gov.in/aranyacms/downloads/Recruitment/beat%20forester%20rpc%20355.pdf): curl fails with Connection reset by peer (curl rc 35), and a second attempt on the site home page (aranya.gov.in) also got no response (HTTP 000). D/pdfs/3976.txt does not exist."}

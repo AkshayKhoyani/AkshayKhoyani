@@ -1,5 +1,205 @@
 {
  "id": 5666,
- "skip": true,
- "reason": "Not processed within the coordinator's 12-minute hard limit (notice text available at D/pdfs/5666.txt)."
+ "source_url": "https://iiitl.ac.in/wp-content/uploads/2026/11/Non-Teaching-Advt.pdf",
+ "org_full": "Indian Institute of Information Technology, Lucknow (IIIT Lucknow)",
+ "org_about": "IIIT Lucknow is an Institute of National Importance established by an Act of Parliament under the public private partnership (PPP) model of the Ministry of Education, Government of India. It is located at Chak Ganjaria (C.G.) City, Lucknow, Uttar Pradesh.",
+ "state": "Uttar Pradesh",
+ "posting_area": "IIIT Lucknow, C.G. City, Lucknow",
+ "advt_no": "IIITL/NT/2026",
+ "advt_date": "2026-12-01",
+ "posts_total": 15,
+ "post_breakdown": [
+  {
+   "post": "Registrar (Level 14)",
+   "count": 1
+  },
+  {
+   "post": "Deputy Registrar (Level 12)",
+   "count": 2
+  },
+  {
+   "post": "Assistant Registrar (Level 10)",
+   "count": 3
+  },
+  {
+   "post": "Junior Superintendent (Level 6)",
+   "count": 2
+  },
+  {
+   "post": "Junior Engineer (Civil) (Level 6)",
+   "count": 1
+  },
+  {
+   "post": "Junior Engineer (Electrical) (Level 6)",
+   "count": 1
+  },
+  {
+   "post": "Junior Assistant (Level 3)",
+   "count": 4
+  },
+  {
+   "post": "Junior Technician (Level 3)",
+   "count": 1
+  }
+ ],
+ "category_breakdown": [
+  {
+   "category": "UR",
+   "count": 9
+  },
+  {
+   "category": "OBC",
+   "count": 3
+  },
+  {
+   "category": "SC",
+   "count": 2
+  },
+  {
+   "category": "EWS",
+   "count": 1
+  },
+  {
+   "category": "ST",
+   "count": 0
+  },
+  {
+   "category": "PwD",
+   "count": 0
+  }
+ ],
+ "pay": {
+  "text": "Level (7th CPC): Registrar 14; Deputy Registrar 12; Assistant Registrar 10; Junior Superintendent, Junior Engineer (Civil/Electrical) 6; Junior Assistant, Junior Technician 3",
+  "level": "7th CPC Level 3 to Level 14",
+  "basic_min": null,
+  "basic_max": null,
+  "scale_type": "central_7cpc"
+ },
+ "age": {
+  "cutoff_date": "2027-01-31",
+  "min": null,
+  "max": [
+   {
+    "category": "Registrar, Deputy Registrar (Group A, Sl. 1 & 2)",
+    "max": 55
+   },
+   {
+    "category": "Assistant Registrar (Sl. 3)",
+    "max": 45
+   },
+   {
+    "category": "Junior Superintendent, Junior Engineer (Group B)",
+    "max": 32
+   },
+   {
+    "category": "Junior Assistant, Junior Technician (Group C)",
+    "max": 27
+   }
+  ],
+  "notes": "Relaxation 5 yrs SC/ST, 3 yrs OBC-NCL, additional 10 yrs PwD; Central Govt employees and Ex-Servicemen as per GoI rules. Group C: widows/divorced/judicially separated women up to 35 (General)/40 (SC/ST); meritorious sportspersons up to 5 years. Age limits not applicable to regular employees of the Institute; relaxation for contractual staff for period of contractual service in the Institute."
+ },
+ "domicile_rule": "No domicile restriction; reservation as per GoI rules (caste must be in Central Government list). OBC (NCL) certificate must be issued on or after 01/04/2026.",
+ "education": "Registrar: PG with 55% + 15 yrs as Asst Prof AGP 7000 with academic administration, OR 8 yrs as Assoc/Asst Prof AGP 8000+ with educational administration, OR 15 yrs administrative experience incl. 8 yrs as Deputy Registrar GP 7600. Deputy Registrar: PG 55% + 5 yrs administrative experience in Pay Level-10 or above in Govt/Govt Research Establishments/Universities. Assistant Registrar: PG 55% with excellent academic record. Junior Superintendent: First class Bachelor's degree + 6 yrs experience in relevant area. Junior Engineer (Civil/Electrical): Engineering degree + 2 yrs or Diploma + 5 yrs experience. Junior Assistant: Bachelor's degree with knowledge of computer operations. Junior Technician: Diploma in Engg./Bachelor's Degree (or) ITI with 2 years' experience.",
+ "physical_standards": null,
+ "selection_stages": [
+  {
+   "stage": "Registrar",
+   "details": "Presentation and Interview"
+  },
+  {
+   "stage": "Deputy Registrar, Assistant Registrar",
+   "details": "Written Test and Interview"
+  },
+  {
+   "stage": "Junior Superintendent, Junior Engineer (Civil/Electrical), Junior Assistant, Junior Technician",
+   "details": "Written Test & Skill Test"
+  }
+ ],
+ "exam_pattern": null,
+ "exam_duration": null,
+ "negative_marking": null,
+ "qualifying_marks": null,
+ "fee": [
+  {
+   "category": "Group-A (Sl. 1, 2, 3)",
+   "amount": "Rs. 1500/-"
+  },
+  {
+   "category": "Group-B & C (Sl. 4-8)",
+   "amount": "Rs. 1000/-"
+  },
+  {
+   "category": "SC/ST/PwD/Female - Group-A",
+   "amount": "Rs. 750/-"
+  },
+  {
+   "category": "SC/ST/PwD/Female - Group-B & C",
+   "amount": "Rs. 500/-"
+  }
+ ],
+ "key_dates": [
+  {
+   "event": "Advertisement date",
+   "date": "2026-12-01"
+  },
+  {
+   "event": "Online application and fee opens",
+   "date": "2026-12-01 (07:00 PM)"
+  },
+  {
+   "event": "Last date for online application and fee",
+   "date": "2027-01-31 (11:59 PM)"
+  },
+  {
+   "event": "Hard copy through proper channel (Govt/PSU/deputation candidates)",
+   "date": "within 10 days of last date"
+  }
+ ],
+ "documents": [
+  "OBC (NCL) certificate issued on or after 01/04/2026",
+  "SC/ST/PwD certificate from competent authority as per GoI norms",
+  "Govt/PSU employees: printout through proper channel or NOC at selection",
+  "Deputation candidates: attested APARs/ACRs for last five years, Cadre Clearance, Vigilance Clearance, Integrity Certificate, statement of penalties"
+ ],
+ "photo_signature": null,
+ "gotchas": [
+  "Separate application and separate fee for each post applied for.",
+  "Fee only through SBI Collect; bank transaction charges extra; fee not refundable.",
+  "OBC candidates need an NCL certificate issued on or after 01/04/2026.",
+  "Government/PSU employees must send the printout through proper channel within 10 days of the last date, or produce an NOC at the selection process.",
+  "Eligibility in every respect is judged on the closing date 31.01.2027.",
+  "The Institute may shortlist for test/interview using qualifications and experience higher than the minimum."
+ ],
+ "page_errors": [
+  "Page calls these 'a permanent job'; the notice does not say the posts are permanent, and the Registrar post is by Direct recruitment OR Deputation OR Contract for a tenure of up to 5 years or till age 62 (notice page 2, Registrar 'Mode of Appointment').",
+  "Page says Registrar needs '15 years' relevant experience'; the notice also allows 8 years as Associate/Assistant Professor in AGP 8000 (Pay Level-12) or above with educational administration experience (notice page 2, Registrar Essential)."
+ ],
+ "evidence": [
+  {
+   "fact": "Advt IIITL/NT/2026 dated 01.12.2026, vacancy table, age limits",
+   "where": "notice page 1"
+  },
+  {
+   "fact": "Qualifications per post",
+   "where": "notice pages 2-3"
+  },
+  {
+   "fact": "Dates 01.12.2026 7 PM to 31.01.2027 11:59 PM",
+   "where": "notice page 3"
+  },
+  {
+   "fact": "Selection process, fee, Samarth portal",
+   "where": "notice page 4"
+  },
+  {
+   "fact": "Age relaxations",
+   "where": "notice pages 4-5"
+  }
+ ],
+ "not_found": [
+  "pay amounts in rupees (only levels given)",
+  "written/skill test dates",
+  "exam pattern",
+  "photo/signature specs"
+ ]
 }

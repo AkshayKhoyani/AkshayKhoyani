@@ -1,1 +1,1 @@
-{"id":5448,"skip":true,"reason":"Official WBPSC advertisement (psc.wb.gov.in) unreachable: connection reset from this IP (retried) and WebFetch 503; web search found no official gov.in/nic.in mirror, only aggregator pages."}
+{"id": 5448, "skip": true, "reason": "Official notice not reachable: psc.wb.gov.in resets the connection (curl error 35, 'Connection reset by peer') on two attempts, for both the Download URL and the homepage. D/pdfs/5448.txt does not exist."}

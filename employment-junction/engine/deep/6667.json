@@ -1,5 +1,1 @@
-{
- "id": 6667,
- "skip": true,
- "reason": "No D/pdfs/6667.txt. calcuttahighcourt.gov.in (with and without www) resets connections from this environment and WebFetch returns 503; calcuttahighcourt.nic.in fails too (502). No other official copy was found. Search results suggest two notifications dated 07.12.2026 (5851-RG direct recruitment, 11 posts; 5852-RG LCE, 20 posts), but those come from aggregators and were not used."
-}
+{"id": 6667, "skip": true, "reason": "Official notice not reachable: calcuttahighcourt.gov.in resets the connection (curl error 35) on three attempts. D/pdfs/6667.txt does not exist."}

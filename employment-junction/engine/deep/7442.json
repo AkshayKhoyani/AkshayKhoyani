@@ -1,5 +1,130 @@
 {
  "id": 7442,
- "skip": true,
- "reason": "Not processed: coordinator imposed a 12-minute hard limit. The official notice text is available (D/pdfs/7442.txt, 31 KB, from the ej_notification_url PDF), so this id can be redone later."
+ "source_url": "https://culture.gov.in/files/vacancies_documents/SSA.pdf",
+ "org_full": "Anthropological Survey of India (AnSI), Ministry of Culture, Government of India",
+ "org_about": "The Anthropological Survey of India is a subordinate office under the Ministry of Culture, Government of India. Its head office is at E.N-7-9, Sector-V, Salt Lake City, Kolkata-700091, and it has regional centres at Nagpur, Sri Vijaya Puram, Dehradun, Mysore and Shillong and a field station at Ranchi.",
+ "state": "All India",
+ "posting_area": "Initially: 2 posts each at Head Office Kolkata, Central Regional Centre Nagpur, Andaman & Nicobar Regional Centre Sri Vijaya Puram, North West Regional Centre Dehradun and Southern Regional Centre Mysore; 1 post each at North East Regional Centre Shillong and Ranchi Field Station.",
+ "advt_no": "File No. 2-171/2019/Estt.",
+ "advt_date": "2026-11-26",
+ "posts_total": 12,
+ "post_breakdown": [
+  {
+   "post": "Senior Secretariat Assistant - Head Office, Kolkata",
+   "count": 2
+  },
+  {
+   "post": "Senior Secretariat Assistant - Central Regional Centre, Nagpur",
+   "count": 2
+  },
+  {
+   "post": "Senior Secretariat Assistant - Andaman & Nicobar Regional Centre, Sri Vijaya Puram",
+   "count": 2
+  },
+  {
+   "post": "Senior Secretariat Assistant - North West Regional Centre, Dehradun",
+   "count": 2
+  },
+  {
+   "post": "Senior Secretariat Assistant - Southern Regional Centre, Mysore",
+   "count": 2
+  },
+  {
+   "post": "Senior Secretariat Assistant - North East Regional Centre, Shillong",
+   "count": 1
+  },
+  {
+   "post": "Senior Secretariat Assistant - Ranchi Field Station, Ranchi",
+   "count": 1
+  }
+ ],
+ "category_breakdown": [],
+ "pay": {
+  "text": "LEVEL-04 (Rs.25500 - 81100/-) in the 7th CPC Pay Matrix",
+  "level": "Level-4",
+  "basic_min": 25500,
+  "basic_max": 81100,
+  "scale_type": "central_7cpc"
+ },
+ "age": {
+  "cutoff_date": null,
+  "min": null,
+  "max": [
+   {
+    "category": "Deputation",
+    "max": 56
+   }
+  ],
+  "notes": "Not exceeding 56 years as on the closing date of receipt of applications (closing date = 60 days from publication in Employment News)."
+ },
+ "domicile_rule": "No domicile rule. Open only to Central Government officers (deputation/absorption).",
+ "education": "Degree from a recognised University. Service: Central Government officers holding an analogous post on a regular basis, or with 8 years' regular service as LDC / Junior Secretariat Assistant or equivalent in Level-2 (19900-63200).",
+ "physical_standards": null,
+ "selection_stages": [],
+ "exam_pattern": [],
+ "exam_duration": null,
+ "negative_marking": null,
+ "qualifying_marks": null,
+ "fee": [],
+ "key_dates": [
+  {
+   "event": "Notice date",
+   "date": "2026-11-26"
+  },
+  {
+   "event": "Last date (receipt at AnSI Kolkata)",
+   "date": "Within sixty days from the date of publication of the advertisement in Employment News"
+  }
+ ],
+ "documents": [
+  "Bio-data in proforma (Annexure-I)",
+  "Complete and up-to-date APARs for the last five years, attested on each page",
+  "Cadre Clearance",
+  "Vigilance Clearance",
+  "Integrity Certificate",
+  "Statement of major/minor penalties imposed during the last ten years, if any",
+  "Certificate by employer/cadre controlling authority (countersigned) as in the proforma"
+ ],
+ "photo_signature": null,
+ "gotchas": [
+  "Application must go through proper channel, not directly.",
+  "Feeder-grade departmental officers in the direct line of promotion are not eligible for deputation.",
+  "Deputation period ordinarily not more than 3 years, including any immediately preceding ex-cadre deputation.",
+  "APARs of the last 5 years must be attested on every page.",
+  "Selected candidate must join immediately and cannot withdraw once nominated.",
+  "Late or incomplete applications are rejected."
+ ],
+ "page_errors": [
+  "Selection Process section claims 'Scrutiny of bio-data, APARs and service records forwarded by the parent department' as the selection method. The notice (page 1) gives no selection method.",
+  "Meta ej_last_date/ej_valid_through is 2027-01-25 (60 days from the notice date). The notice (page 1) sets the last date at 60 days from publication in Employment News, which is not given, so 2027-01-25 is not supported.",
+  "Pay section adds 'with deputation terms as per Government of India rules'. The notice (page 1) does not state this."
+ ],
+ "evidence": [
+  {
+   "fact": "12 posts, Level-04 25500-81100, deputation/absorption",
+   "where": "notice page 1"
+  },
+  {
+   "fact": "Max age 56 on closing date",
+   "where": "notice page 1 Note 3"
+  },
+  {
+   "fact": "Posting locations",
+   "where": "notice page 1"
+  },
+  {
+   "fact": "Documents and 60-day deadline",
+   "where": "notice page 1"
+  },
+  {
+   "fact": "File No 2-171/2019/Estt dated 26 Nov 2026",
+   "where": "notice page 1"
+  }
+ ],
+ "not_found": [
+  "Application fee",
+  "Selection method",
+  "Exact last date",
+  "Category-wise reservation"
+ ]
 }

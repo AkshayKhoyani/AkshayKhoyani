@@ -1,5 +1,226 @@
 {
  "id": 4072,
- "skip": true,
- "reason": "Official PDF (cihts.ac.in Advertisement-02_2026.pdf, 12 pages) is scanned; OCR was run but the numbers could not be verified against page images within the coordinator's 12-minute limit."
+ "source_url": "https://cihts.ac.in/wp-content/uploads/2026/11/Advertisement-02_2026.pdf",
+ "org_full": "Central Institute of Higher Tibetan Studies (Deemed to be University), Sarnath, Varanasi",
+ "org_about": "The Central Institute of Higher Tibetan Studies is a Deemed to be University at Sarnath, Varanasi (Uttar Pradesh). These posts are in its Yuthog Sowa-Rigpa Medical College and Hospital, its Centre for Teacher Education and its Research Departments.",
+ "state": "Uttar Pradesh",
+ "posting_area": "CIHTS, Sarnath, Varanasi (Yuthog Sowa-Rigpa Medical College and Hospital, Centre for Teacher Education, Research Departments)",
+ "advt_no": "CIHTS/Admn./Rectt./02/2026",
+ "advt_date": null,
+ "posts_total": 19,
+ "post_breakdown": [
+  {
+   "post": "A26201 Deputy Medical Superintendent (Sowa-Rigpa)",
+   "count": 1
+  },
+  {
+   "post": "A26202 Medical Officer (Sowa-Rigpa)",
+   "count": 2
+  },
+  {
+   "post": "A26203 Nursing Superintendent / Matron (Sowa-Rigpa)",
+   "count": 1
+  },
+  {
+   "post": "A26204 Assistant Librarian (Sowa-Rigpa)",
+   "count": 1
+  },
+  {
+   "post": "B26205 Research Assistant (Translation)",
+   "count": 2
+  },
+  {
+   "post": "B26206 Research Assistant (Dictionary)",
+   "count": 1
+  },
+  {
+   "post": "B26207 Research Assistant (Restoration)",
+   "count": 1
+  },
+  {
+   "post": "B26208 Research Assistant (RBTR)",
+   "count": 1
+  },
+  {
+   "post": "B26209 Research Assistant (Transcribe Bhoti)",
+   "count": 1
+  },
+  {
+   "post": "B26210 Research Assistant (Transcribe Newari)",
+   "count": 1
+  },
+  {
+   "post": "B26211 Pharmacist (Sowa-Rigpa)",
+   "count": 1
+  },
+  {
+   "post": "C26212 Lab Technician (Sowa-Rigpa)",
+   "count": 1
+  },
+  {
+   "post": "C26213 Junior Office Assistant (Account) (Sowa-Rigpa)",
+   "count": 1
+  },
+  {
+   "post": "C26214 Office Assistant (CTE)",
+   "count": 1
+  },
+  {
+   "post": "C26215 Compounder",
+   "count": 1
+  },
+  {
+   "post": "C26216 Office Staff (Registration and Account) (Sowa-Rigpa)",
+   "count": 1
+  },
+  {
+   "post": "C26217 Dresser (Sowa-Rigpa)",
+   "count": 1
+  }
+ ],
+ "category_breakdown": [
+  {
+   "category": "UR",
+   "count": 16
+  },
+  {
+   "category": "OBC",
+   "count": 1
+  },
+  {
+   "category": "PwBD",
+   "count": 2
+  }
+ ],
+ "pay": {
+  "text": "7th CPC Pay Matrix: L-10 Rs 56,100-1,77,500; L-7 Rs 44,900-1,42,400; L-6 Rs 35,400-1,12,400; L-5 Rs 29,200-92,300; L-4 Rs 25,500-81,100; L-2 Rs 19,900-63,200; L-1 Rs 18,000-56,900. Allowances as admissible under GoI/Institute rules.",
+  "level": "Level-1 to Level-10",
+  "basic_min": 18000,
+  "basic_max": 56100,
+  "scale_type": "central_7cpc"
+ },
+ "age": {
+  "cutoff_date": "2026-12-28",
+  "min": null,
+  "max": [
+   {
+    "category": "Group A and Group B posts (A26201-B26211)",
+    "max": 40
+   },
+   {
+    "category": "C26212-C26216 (Lab Technician, JOA, Office Assistant, Compounder, Office Staff)",
+    "max": 35
+   },
+   {
+    "category": "C26217 Dresser",
+    "max": 30
+   }
+  ],
+  "notes": "Upper age limits are for direct recruitment. Relaxation for SC/ST/OBC(NCL)/PwBD/ESM is as per GoI/UGC instructions. Departmental Central Govt employees with 3 years' continuous service may apply up to age 40 (45 for SC/ST) for Group C posts, and get 5 years' concession for Group A/B. CIHTS contract, ad-hoc, daily-wage or casual staff get a one-time relaxation (DoPT OM dated 06.09.2022)."
+ },
+ "domicile_rule": "No domicile restriction is stated. Reservation is as per GoI/UGC (Central List OBC-NCL).",
+ "education": "Post-wise (pages 3-7). Examples: DMS: Menpa Kachupa/BTMS/BSMS (Sowa-Rigpa)/BSRMS + 2 yrs clinical experience + ASUS Commission/Council registration. Medical Officer: same degree + NCISM/State Council registration. Nursing Supdt: Graduate in Nursing or GNM + 3 yrs + Nursing Council registration. Pharmacist: Diploma in Pharmacy + State Pharmacy Council registration. Lab Technician: Degree/Diploma in MLT. JOA (Account): B.Com + Bhoti proficiency + 2 yrs as LDC/Junior Clerk (Level-2) + typing 35/30 wpm, OR M.Com + Bhoti + typing. Office Assistant (CTE): Bachelor's + 2 yrs LDC + typing, OR any Master's + typing. Compounder: B.Sc Nursing/GNM + 2 yrs Govt experience, OR 10+2 (Biology) + 5 yrs. Office Staff: Bachelor's + typing 35 wpm English / 30 wpm Hindi. Dresser: Class 10.",
+ "physical_standards": null,
+ "selection_stages": [
+  {
+   "stage": "Written test and/or skill/typing test",
+   "details": "As prescribed for the post in the RR. Scheme, syllabus and dates to be notified."
+  },
+  {
+   "stage": "Interview (where prescribed)",
+   "details": "Called on merit in written/skill test in the ratio 10:1 to vacancies"
+  },
+  {
+   "stage": "Document verification",
+   "details": "Originals checked; candidature provisional"
+  }
+ ],
+ "exam_pattern": [],
+ "exam_duration": null,
+ "negative_marking": null,
+ "qualifying_marks": null,
+ "fee": [
+  {
+   "category": "UR/OBC/EWS",
+   "amount": "Rs 1,000/- (online only, non-refundable)"
+  },
+  {
+   "category": "Women, SC/ST/PwBD",
+   "amount": "Exempt (SC/ST/PwBD must upload certificate)"
+  }
+ ],
+ "key_dates": [
+  {
+   "event": "Online registration opens",
+   "date": "2026-11-28 10:00 AM"
+  },
+  {
+   "event": "Last date online",
+   "date": "2026-12-28 11:59 PM"
+  },
+  {
+   "event": "Hard copy to reach Registrar, CIHTS",
+   "date": "2027-01-07"
+  }
+ ],
+ "documents": [
+  "Recent colour passport-size photo and signature",
+  "Proof of date of birth (Matriculation certificate)",
+  "Certificates and mark-sheets of all qualifications",
+  "Experience certificates showing post, pay level, period and duties",
+  "Caste/category/EWS/PwBD certificate",
+  "NOC/proof of applying through proper channel (in-service)",
+  "Age-relaxation certificates",
+  "Documents supporting desirable qualifications or other claims",
+  "OBC: NCL certificate for the relevant financial year + self-declaration",
+  "Self-attested English/Hindi translation for certificates in other languages"
+ ],
+ "photo_signature": null,
+ "gotchas": [
+  "The printed application with self-attested enclosures must reach the Registrar by Registered/Speed Post by 07.01.2027; the envelope must show Advt No., Post Code, post name and category.",
+  "A separate application and fee is needed for each post code; clashing test dates will not be rescheduled.",
+  "Eligibility and age are reckoned on 28.12.2026 (last online date), not the hard-copy date.",
+  "Women are fee-exempt; SC/ST/PwBD must upload a certificate or the exemption is refused.",
+  "JOA (Account) needs Bhoti (Tibetan) proficiency; office posts need typing 35 wpm English / 30 wpm Hindi.",
+  "In-service candidates must apply through proper channel with an employer NOC."
+ ],
+ "page_errors": [
+  "Quick Summary gives qualification as '10+2 / Diploma / Graduate / PG', and Final Words says '10+2 to postgraduate candidates'. The Dresser post (C26217) needs only a Class 10 pass (notice page 7).",
+  "Meta ej_salary_max is 56100, which is the Level-10 minimum. The highest pay in the notice is Rs 1,77,500 (Level-10, notice page 2)."
+ ],
+ "evidence": [
+  {
+   "fact": "Post table and totals 19 (UR16, OBC1, PwBD2)",
+   "where": "notice pages 1-2"
+  },
+  {
+   "fact": "Pay scales",
+   "where": "notice page 2"
+  },
+  {
+   "fact": "Age per post",
+   "where": "notice pages 3-7"
+  },
+  {
+   "fact": "Dates and fee",
+   "where": "notice page 8"
+  },
+  {
+   "fact": "Documents, crucial date",
+   "where": "notice page 9"
+  },
+  {
+   "fact": "Age relaxation",
+   "where": "notice page 10"
+  },
+  {
+   "fact": "Selection, 10:1 ratio",
+   "where": "notice page 11"
+  }
+ ],
+ "not_found": [
+  "Advertisement date",
+  "Exam syllabus/pattern",
+  "Photo/signature size specs"
+ ]
 }

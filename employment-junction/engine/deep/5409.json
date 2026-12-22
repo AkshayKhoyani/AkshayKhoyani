@@ -1,5 +1,185 @@
 {
  "id": 5409,
- "skip": true,
- "reason": "Not processed within the coordinator's 12-minute hard limit (notice text available at D/pdfs/5409.txt)."
+ "source_url": "https://iocl.com/admin/img/Apprenticeships/Files/194d6fe63e0b4cf89eb9dd3e44219140.pdf",
+ "org_full": "Indian Oil Corporation Limited (A Government of India Undertaking), Refinery Unit - Guwahati Refinery",
+ "org_about": "Indian Oil Corporation Limited is a Government of India Undertaking, described in the notice as one of the largest commercial undertakings in India and a Fortune 'Global 500' company. This notice is for apprentices at its Guwahati Refinery unit in Assam under the Apprentices Act, 1961/1973.",
+ "state": "Assam",
+ "posting_area": "Guwahati Refinery, Guwahati (Assam)",
+ "advt_no": "GR/P/APP/2026-27/1",
+ "advt_date": "2026-12-01",
+ "posts_total": 20,
+ "post_breakdown": [
+  {
+   "post": "101 Trade Apprentice - Attendant Operator (Chemical Plant), 12 months",
+   "count": 9
+  },
+  {
+   "post": "103 Trade Apprentice (Boiler), Mechanical, 24 months",
+   "count": 3
+  },
+  {
+   "post": "104 Technician Apprentice - Chemical, 12 months",
+   "count": 6
+  },
+  {
+   "post": "107 Technician Apprentice - Instrumentation, 12 months",
+   "count": 2
+  }
+ ],
+ "category_breakdown": [
+  {
+   "category": "UR",
+   "count": 10
+  },
+  {
+   "category": "EWS",
+   "count": 2
+  },
+  {
+   "category": "SC",
+   "count": 1
+  },
+  {
+   "category": "ST",
+   "count": 2
+  },
+  {
+   "category": "OBC (NCL)",
+   "count": 5
+  },
+  {
+   "category": "PwBD (horizontal, Code 107 only)",
+   "count": 1
+  }
+ ],
+ "pay": {
+  "text": "Rate of stipend payable to apprentices per month shall be as prescribed under Apprentices Act, 1961/1973/ Apprentices Rules 1992 (as amended) and Corporation's guidelines.",
+  "level": "stipend",
+  "basic_min": null,
+  "basic_max": null,
+  "scale_type": "stipend"
+ },
+ "age": {
+  "cutoff_date": "2026-11-30",
+  "min": 18,
+  "max": [
+   {
+    "category": "General/EWS",
+    "max": 24
+   },
+   {
+    "category": "SC/ST (reserved positions)",
+    "max": 29
+   },
+   {
+    "category": "OBC (NCL) (reserved positions)",
+    "max": 27
+   },
+   {
+    "category": "PwBD (General/EWS)",
+    "max": 34
+   }
+  ],
+  "notes": "PwBD get 10 years irrespective of reservation, plus 5 years (SC/ST) or 3 years (OBC-NCL) for respective reserved positions. Class X marksheet/certificate is the only accepted age proof."
+ },
+ "domicile_rule": "No domicile restriction stated; reservation as per prescribed reservation of the concerned state.",
+ "education": "101 & 103: 3 years B.Sc. (Maths, Physics, Chemistry or Industrial Chemistry). 104: 3 years Diploma in Chemical Engg./Petrochemical Engg./Chemical Technology/Refinery and Petrochemical Engg. 107: 3 years Diploma in Instrumentation Engg/Instrumentation & Electronics/Instrumentation & Control Engg/Applied Electronics and Instrumentation Engineering. Regular full-time course with minimum 50% aggregate (45% for SC/ST/PwBD for reserved seats); qualification passed as on 30-11-2026.",
+ "physical_standards": null,
+ "selection_stages": [
+  {
+   "stage": "Merit list",
+   "details": "No written test; percentage of marks in prescribed qualification in descending order; first-time apprentices preferred; tie broken by older date of birth, then higher Class X percentage"
+  },
+  {
+   "stage": "Document verification",
+   "details": "Shortlisted candidates as per merit and seats"
+  },
+  {
+   "stage": "Pre-engagement medical examination",
+   "details": "Only those declared fit are engaged"
+  }
+ ],
+ "exam_pattern": null,
+ "exam_duration": null,
+ "negative_marking": null,
+ "qualifying_marks": null,
+ "fee": null,
+ "key_dates": [
+  {
+   "event": "Notification date",
+   "date": "2026-12-01"
+  },
+  {
+   "event": "Opening of online application on NAPS/NATS and Microsoft Form",
+   "date": "2026-12-01 (10:00 hrs)"
+  },
+  {
+   "event": "Last date (NAPS/NATS and Microsoft Form)",
+   "date": "2026-12-31 (17:00 hrs)"
+  },
+  {
+   "event": "Date of reckoning eligibility",
+   "date": "2026-11-30"
+  },
+  {
+   "event": "Tentative list for document verification",
+   "date": "2027-01-06"
+  },
+  {
+   "event": "Tentative document verification",
+   "date": "2027-01-12 to 2027-01-18"
+  }
+ ],
+ "documents": [
+  "10th certificate as proof of date of birth",
+  "Semester/year-wise mark sheets of Graduation/Diploma",
+  "Graduation/Diploma certificate",
+  "CGPA-to-percentage conversion certificate, if applicable",
+  "Principal's certificate on date of result publication (if not on mark sheet), regular full-time mode and good conduct",
+  "SC/ST/OBC(NCL)/EWS/Disability certificate in prescribed format",
+  "Print of NATS/NAPS portal registration",
+  "Affidavit on eligibility (Annexure-A)",
+  "One original photo ID (Aadhaar/PAN/Voter ID/Driving Licence/Passport)"
+ ],
+ "photo_signature": null,
+ "gotchas": [
+  "Both steps are compulsory: apply on NAPS (codes 101, 103) or NATS (codes 104, 107) AND submit the Microsoft Form on iocl.com; only one Microsoft Form response.",
+  "Apply for only one trade/discipline; multiple applications are summarily rejected.",
+  "BE/B.Tech, MBA, CA, LLB, MCA holders (or those completing them before joining) are not eligible; part-time/distance qualifications are not accepted.",
+  "Not eligible if 5 years have passed since qualifying, or (for engineering graduates/diploma/vocational holders) with 1 year or more job experience after qualification.",
+  "Use the same email and mobile as on NAPS/NATS; establishment IDs: NATS EASKMC000002, NAPS E08191800001.",
+  "PwBD candidates can apply only against Code 107."
+ ],
+ "page_errors": [],
+ "evidence": [
+  {
+   "fact": "Advt GR/P/APP/2026-27/1 dated 01.12.2026, seat table",
+   "where": "notice page 1"
+  },
+  {
+   "fact": "50%/45% marks, ineligibility rules",
+   "where": "notice pages 2-3"
+  },
+  {
+   "fact": "Age 18-24 on 30-11-2026, relaxations",
+   "where": "notice pages 3-4"
+  },
+  {
+   "fact": "No written test, merit selection",
+   "where": "notice page 4-5"
+  },
+  {
+   "fact": "Stipend as per Apprentices Act/Rules",
+   "where": "notice page 6"
+  },
+  {
+   "fact": "Two-step application, establishment IDs, dates",
+   "where": "notice pages 6-8"
+  }
+ ],
+ "not_found": [
+  "stipend amount",
+  "application fee",
+  "photo/signature specs"
+ ]
 }
