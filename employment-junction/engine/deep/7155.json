@@ -1,0 +1,43 @@
+{
+ "id": 7155,
+ "source_url": "https://cdnbbsr.s3waas.gov.in/s3ec037a4bf9ba2bd774068ad50351fb89/uploads/2026/12/2026120969.pdf",
+ "org_full": "District Court, Pathanamthitta (Kerala)",
+ "org_about": "The District Court, Pathanamthitta is the district judiciary of Pathanamthitta district, Kerala. This notice prepares a panel for contract appointment in the Special Fast Track Court, Pathanamthitta, sanctioned under Kerala Government orders to dispose of cases registered under the POCSO Act.",
+ "state": "Kerala",
+ "posting_area": "Special Fast Track Court (POCSO), Pathanamthitta",
+ "advt_no": "J.S.10106/2026",
+ "advt_date": "2026-12-03",
+ "posts_total": 1,
+ "post_breakdown": [{"post": "Confidential Assistant", "count": 1}],
+ "category_breakdown": null,
+ "pay": {"text": "Consolidated Monthly Pay Rs. 24,590/-", "level": "Consolidated (contract)", "basic_min": 24590, "basic_max": 24590, "scale_type": "other"},
+ "age": {"cutoff_date": null, "min": null, "max": [{"category": "All", "max": 62}], "notes": "Applicant must not have completed 62 years; the appointee will be relieved on completing 62 years (point 3)."},
+ "domicile_rule": null,
+ "education": "Applicants must have retired from the post of Confidential Assistant in the Kerala Judicial Department (point 2). No other qualification is stated.",
+ "physical_standards": null,
+ "selection_stages": [{"stage": "Panel preparation", "details": "Applications invited to prepare a panel for contract appointment; no selection method, test or interview is stated"}],
+ "exam_pattern": [],
+ "exam_duration": null, "negative_marking": null, "qualifying_marks": null,
+ "fee": [],
+ "key_dates": [{"event": "Notice date", "date": "2026-12-03"}, {"event": "Application to reach District Court office", "date": "2026-12-24"}],
+ "documents": ["Application in the prescribed proforma", "Documents proving age, qualification and identity", "Recent passport size photo affixed on the form"],
+ "photo_signature": "Affix recent passport size photo on the application form",
+ "gotchas": [
+  "Only persons retired from the Confidential Assistant post of the Kerala Judicial Department are eligible.",
+  "Engagement lasts only up to 179 continuous days, or till age 62, or till the court stops functioning, whichever is earliest.",
+  "Application in the prescribed proforma (asks Pension Payment Order No., date of retirement, total service in the cadre) must reach the District Court office, Pathanamthitta on or before 24.12.2026, in person or by post.",
+  "Selected person must sign a contract agreement in the prescribed form before the District Judge.",
+  "Attach proof of age, qualification and identity."
+ ],
+ "page_errors": [
+  "Selection Process section lists 'Panel prepared from eligible applications by the District Judge' and 'Verification of age, qualification and identity documents' as stages. The notice only says applications are invited to prepare a panel and must be accompanied by proof of age, qualification and identity; it states no selection procedure or verification stage (notice page 1, preamble and point 5)."
+ ],
+ "evidence": [
+  {"fact": "No. J.S.10106/2026 dated 03.12.2026", "where": "notice page 1 (Malayalam, read from page image)"},
+  {"fact": "1 Confidential Assistant, Rs. 24,590/- consolidated", "where": "notice page 1 table"},
+  {"fact": "179 days / 62 years / court functioning; retired CA of Kerala Judicial Dept; age 62", "where": "notice page 1, points 1-3"},
+  {"fact": "Apply in prescribed form in person/by post; reach by 24.12.2026", "where": "notice page 1, points 5-6"},
+  {"fact": "Proforma fields incl. PPO No.", "where": "notice page 2"}
+ ],
+ "not_found": ["application fee", "interview/selection method", "minimum age", "reservation"]
+}

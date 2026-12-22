@@ -1,0 +1,108 @@
+{
+ "id": 7552,
+ "source_url": "https://www.aiimsjammu.edu.in/wp-content/uploads/2026/12/Recruitment.pdf",
+ "org_full": "All India Institute of Medical Sciences (AIIMS) Vijaypur, Jammu - Department of Pathology",
+ "org_about": "AIIMS Vijaypur, Jammu is an All India Institute of Medical Sciences located at Vijaypur, Jammu. This advertisement is issued by the Department of Pathology for an ICMR-funded extramural research study.",
+ "state": "Jammu and Kashmir",
+ "posting_area": "AIIMS Vijaypur campus; may need to travel to other study sites and ICMR Headquarters for project work.",
+ "advt_no": null,
+ "advt_date": null,
+ "posts_total": 1,
+ "post_breakdown": [
+  {
+   "post": "Project Technical Support - I (ICMR study on ML model for prediction of hemoglobinopathies and discrimination from iron deficiency anemia using CBC parameters)",
+   "count": 1
+  }
+ ],
+ "category_breakdown": null,
+ "pay": {
+  "text": "₹18,000/- + HRA (10% = ₹1,800) per month (approx.); no other allowances or benefits beyond the consolidated remuneration",
+  "level": "Project post (contract)",
+  "basic_min": 18000,
+  "basic_max": 18000,
+  "scale_type": "stipend"
+ },
+ "age": {
+  "cutoff_date": null,
+  "min": null,
+  "max": [
+   {
+    "category": "All",
+    "max": 28
+   }
+  ],
+  "notes": "Upper age limit 28 years; the notice gives no cut-off date and no category-wise relaxation."
+ },
+ "domicile_rule": null,
+ "education": "Three years Graduate degree in relevant subject (BSc MLT) + one year experience in relevant subject, gained after the essential qualification, from a recognised Board/University. Experience in Government organisations preferred; reputed national/international organisations also considered.",
+ "physical_standards": null,
+ "selection_stages": [
+  {
+   "stage": "Shortlisting",
+   "details": "Candidates may be shortlisted based on merit and requirements of the project; list of eligible candidates uploaded on AIIMS Jammu website."
+  },
+  {
+   "stage": "Interview (in person, AIIMS Jammu campus)",
+   "details": "Selection based on marks obtained in the interview; tie broken in favour of the candidate senior in age. Call letter by email to shortlisted candidates only. Assessment topics: hematological techniques, research methodology (quantitative research), project management, data management, analysis and reporting."
+  }
+ ],
+ "exam_pattern": [],
+ "exam_duration": null,
+ "negative_marking": null,
+ "qualifying_marks": null,
+ "fee": [],
+ "key_dates": [
+  {
+   "event": "Last date for online application",
+   "date": "2026-12-29 5:00 PM"
+  },
+  {
+   "event": "Joining after result",
+   "date": "within 15 days of declaration of result"
+  }
+ ],
+ "documents": [
+  "Online application with documents and photographs",
+  "No Objection Certificate (NOC) from present employer for candidates in regular Government service (at the time specified by the Institute)"
+ ],
+ "photo_signature": null,
+ "gotchas": [
+  "Experience must be gained after the essential qualification (BSc MLT) and be relevant to the project.",
+  "Separate application needed for each post applied for.",
+  "Interview is in person at AIIMS Jammu; no TA for interview or joining.",
+  "Shortlisted candidates get the call letter only by email; no separate communication on date changes - watch the website.",
+  "Government employees must submit an NOC from their present employer.",
+  "Selected candidate may have to join within 15 days of the result."
+ ],
+ "page_errors": [],
+ "evidence": [
+  {
+   "fact": "1 post, ₹18,000 + HRA ₹1,800, age 28",
+   "where": "notice page 1 table"
+  },
+  {
+   "fact": "Last date 29.12.2026 5 PM, Open Jobs",
+   "where": "notice page 1, Selection Process (i)"
+  },
+  {
+   "fact": "Interview marks, tie by age",
+   "where": "notice Selection Process (v)"
+  },
+  {
+   "fact": "12-month contract, extendable",
+   "where": "notice Terms 1"
+  },
+  {
+   "fact": "Join within 15 days",
+   "where": "notice Terms 12"
+  }
+ ],
+ "not_found": [
+  "advertisement number",
+  "advertisement date",
+  "application fee",
+  "age relaxation",
+  "interview date",
+  "category-wise reservation"
+ ]
+}

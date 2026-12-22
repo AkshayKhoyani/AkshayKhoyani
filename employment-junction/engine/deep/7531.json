@@ -1,0 +1,40 @@
+{
+ "id": 7531,
+ "source_url": "https://niperahm.ac.in/wp-content/uploads/2026/12/Advertisement-Project-hiring-_PRS-I_ICMR_SS.pdf",
+ "org_full": "National Institute of Pharmaceutical Education and Research, Ahmedabad (NIPER-Ahmedabad), Department of Medicinal Chemistry",
+ "org_about": "NIPER-Ahmedabad is a National Institute of Pharmaceutical Education and Research located in Ahmedabad, Gujarat. This advertisement engages project staff in its Department of Medicinal Chemistry under an ICMR-funded project.",
+ "state": "Gujarat",
+ "posting_area": "Department of Medicinal Chemistry, NIPER-Ahmedabad",
+ "advt_no": "Project/2026/020",
+ "advt_date": "2026-12-14",
+ "posts_total": 1,
+ "post_breakdown": [{"post": "Project Research Scientist-I (Non-Medical)", "count": 1}],
+ "category_breakdown": null,
+ "pay": {"text": "₹56,000 per month plus HRA, as admissible. The approximate total emoluments are ₹ 72,800 per month.", "level": "Project Research Scientist-I (Non-Medical)", "basic_min": 56000, "basic_max": 56000, "scale_type": "other"},
+ "age": {"cutoff_date": "2026-12-28", "min": null, "max": [{"category": "All", "max": 35}], "notes": "35 years as on the last date of application. No category-wise relaxation is stated."},
+ "domicile_rule": null,
+ "education": "Master's degree or Integrated Master's degree (M.Sc./M.Pharm./M.S. or equivalent) in Organic Chemistry, Medicinal Chemistry, Pharmaceutical Chemistry, Natural Products, or any other relevant discipline from a recognized University/Institute, with a good academic record. Preferred: Ph.D. or relevant research experience in synthetic organic chemistry, medicinal chemistry or drug discovery; multi-step synthesis; anticancer/heterocyclic design; cell-based assays; docking/MD is an added advantage.",
+ "physical_standards": null,
+ "selection_stages": [{"stage": "Shortlisting", "details": "Shortlisted candidates informed via email"}, {"stage": "Screening process / interview (Online/Offline)", "details": "No marks stated; originals and proof of application to be produced"}],
+ "exam_pattern": [],
+ "exam_duration": null, "negative_marking": null, "qualifying_marks": null,
+ "fee": [],
+ "key_dates": [{"event": "Advertisement date", "date": "2026-12-14"}, {"event": "Last date to apply via Google form", "date": "2026-12-28"}],
+ "documents": ["All original certificates and relevant documents at the time of selection", "Copy of the submitted application (proof of application) attached with documents during verification"],
+ "photo_signature": null,
+ "gotchas": [
+  "Apply only through the Google form https://forms.gle/oMq69UbV5YkCvZqK9; any other mode is not entertained.",
+  "Age limit of 35 is counted on the last date of application (28.12.2026).",
+  "Keep a copy of the submitted Google form: proof of application must be attached during document verification.",
+  "No TA/DA for attending the interview; canvassing leads to disqualification.",
+  "Engagement is 1 year initially, renewable up to two more years subject to performance, funds and project duration; co-terminus with the project."
+ ],
+ "page_errors": [],
+ "evidence": [
+  {"fact": "Advt No. Project/2026/020 dated 14.12.2026; ICMR Project ID EMDR/SG/18/2026-01-01754", "where": "notice page 1"},
+  {"fact": "Salary ₹56,000 + HRA, approx ₹72,800", "where": "notice page 1"},
+  {"fact": "Age 35 on last date of application", "where": "notice page 1"},
+  {"fact": "Google form by 28.12.2026; other modes not entertained", "where": "notice General Instructions 1, 9, 10"}
+ ],
+ "not_found": ["application fee", "age relaxation", "category reservation", "interview date"]
+}

@@ -1,0 +1,1 @@
+{"id": 7588, "skip": true, "reason": "Official notice unreachable: efilingreat.up.gov.in serves a certificate chained to emSign Root TLS CA - G1, which is not in the trusted CA store (TLS verification was not bypassed); plain HTTP gives 503 and reat.up.gov.in resets the connection. No D/pdfs/7588.txt existed."}

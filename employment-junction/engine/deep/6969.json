@@ -1,0 +1,55 @@
+{
+ "id": 6969,
+ "source_url": "https://www.gujaratmetrorail.com/wp-content/uploads/2026/12/Recruitment-notification-CGM-GM-RS-10122026.pdf",
+ "org_full": "Gujarat Metro Rail Corporation (GMRC) Limited",
+ "org_about": "Gujarat Metro Rail Corporation (GMRC) Limited is a 50:50 Special Purpose Vehicle jointly owned by the Government of India and the Government of Gujarat. It is responsible for implementing the Ahmedabad Metro Rail Project and the Surat Metro Rail Project and their operations and maintenance.",
+ "state": "Gujarat",
+ "posting_area": "Ahmedabad / Gandhinagar / Surat or any other project of GMRC anywhere in Gujarat",
+ "advt_no": "GMRCL/HR/RECT/RS/Dec-2026/35",
+ "advt_date": "2026-12-10",
+ "posts_total": 1,
+ "post_breakdown": [{"post": "Chief General Manager / General Manager (Rolling Stock) - contract/deputation/post-superannuation, minimum 3 years extendable up to 5 years", "count": 1}],
+ "category_breakdown": null,
+ "pay": {"text": "Revised IDA scale of Rs 120000-280000; for deputation as per standard terms & conditions; for post superannuation basis consolidated pay of Rs 1,70,000 per month", "level": "IDA Rs 1,20,000-2,80,000 (E-9 equivalent not stated)", "basic_min": 120000, "basic_max": 280000, "scale_type": "other"},
+ "age": {"cutoff_date": "2026-12-10", "min": null, "max": [{"category": "Contract", "max": 57}, {"category": "Deputation", "max": 58}, {"category": "Post-superannuation", "max": 62}], "notes": "Age and experience reckoned as on 10 December 2026. Age limit not applicable to GMRCL employees, but not to officials re-employed in GMRCL after superannuation."},
+ "domicile_rule": "No domicile requirement; preference to candidates who have worked in Gujarat State for at least 3 years and are conversant with Gujarati.",
+ "education": "Graduate engineering in Electrical / Mechanical / Electrical & Electronics / Electronics & Communication / Power Electronics / Instrumentation or equivalent discipline from a Govt. recognised University/Institute; 10 years relevant rolling stock experience. CGM: 23 years post-qualification experience (private) or 20 years (Govt/Railways/PSU/Metro) with minimum 4 years in SAG/GM grade (Level-14 or IDA 120000-280000). GM: 20 years (private) or 17 years (Govt/Railways/PSU/Metro). Pay-scale eligibility per page 2 table; private sector candidates need minimum CTC Rs 2,50,000 per month.",
+ "physical_standards": null,
+ "selection_stages": [
+  {"stage": "Document verification", "details": "Done before the interview; without originals candidate not allowed to attend interview"},
+  {"stage": "Personal interview", "details": "Venue, date and time informed in advance via call letter by registered email"},
+  {"stage": "Medical examination", "details": "As per category prescribed for the post"}
+ ],
+ "exam_pattern": null,
+ "exam_duration": null, "negative_marking": null, "qualifying_marks": null,
+ "fee": null,
+ "key_dates": [{"event": "Notification date", "date": "2026-12-10"}, {"event": "Last date for online application", "date": "2026-12-25"}],
+ "documents": [
+  "Detailed curriculum vitae",
+  "Proof of age: Matriculation/Birth Certificate",
+  "SSC/HSC marksheets, all year/semester graduation marksheets and degree/diploma certificates",
+  "Experience/service certificates with joining/relieving dates and pay scale/CTC details",
+  "Latest CTC break-up (private sector candidates; application not considered without it); Form-16",
+  "Current organisation: appointment letter, proof of joining, latest payslip, Form-16 of last three years",
+  "NOC and last 5 years APAR (PSU/Govt/Metro candidates) on or before interview date"
+ ],
+ "photo_signature": null,
+ "gotchas": [
+  "Private sector applicants must attach their latest CTC break-up; without it the application is not considered.",
+  "Online form cannot be edited after submission.",
+  "Original certificates must be carried; document verification is before the interview and failure bars the interview.",
+  "Selected candidate must accept the offer within three working days.",
+  "GMRC may offer a grade lower than the one applied for.",
+  "Govt/PSU candidates must submit NOC and last 5 years' APAR on or before the interview date."
+ ],
+ "page_errors": [
+  "Important Dates table lists 'Online application starts: 10 December 2026' - the notice gives no application start date; it only states the notification date (10.12.2026) and the last date 25.12.2026 (page 4)."
+ ],
+ "evidence": [
+  {"fact": "Advt no., 10 Dec 2026, 1 post, IDA 120000-280000, post-superannuation Rs 1,70,000, qualifications/experience", "where": "notice page 1"},
+  {"fact": "Ages 57/58/62, pay-scale eligibility, CTC Rs 2,50,000, Gujarat preference, reckoning date 10.12.2026", "where": "notice page 2 (read from page image)"},
+  {"fact": "Posting locations, benefits, selection process", "where": "notice page 3"},
+  {"fact": "Documents, application steps, last date 25.12.2026, call letters by registered email", "where": "notice page 4"}
+ ],
+ "not_found": ["application fee", "category-wise reservation", "application start date", "interview date"]
+}

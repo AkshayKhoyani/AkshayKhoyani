@@ -1,0 +1,38 @@
+{
+ "id": 7488,
+ "source_url": "https://www.hpnlu.ac.in/PDF/75d6ce73-eb5c-4164-b61b-1618e8e3a60f.pdf",
+ "org_full": "Himachal Pradesh National Law University (HPNLU), Shimla",
+ "org_about": "Himachal Pradesh National Law University is a law university in Himachal Pradesh, located at 16 Mile, Shimla-Mandi National Highway, Ghandal, District Shimla-171014. This walk-in is for a Major Research Project funded by the Indian Council of Social Science Research (ICSSR), New Delhi.",
+ "state": "Himachal Pradesh",
+ "posting_area": "HPNLU, Shimla - ICSSR Major Research Project on elder care in Himachal Pradesh",
+ "advt_no": "45-3/23HPNLU(ICSSR/PROJECT)",
+ "advt_date": "2026-12-12",
+ "posts_total": 1,
+ "post_breakdown": [{"post": "Field Investigator (Social Science) - project 'Changing Family Structures and Future for Elder Care in India: A Socio-Legal Study with Special Reference to Policies for Elder Care in State of Himachal Pradesh'", "count": 1}],
+ "category_breakdown": [{"category": "UR", "count": 1}],
+ "pay": {"text": "Rs 20,000/- per month (as per ICSSR Guidelines)", "level": "Project emoluments (ICSSR)", "basic_min": 20000, "basic_max": 20000, "scale_type": "other"},
+ "age": null,
+ "domicile_rule": "No domicile condition stated.",
+ "education": "Essential: Post Graduate in Social Science with minimum 55% marks. Desirable: good command of computer operations and writing skills in the English language. 'Result Awaited' candidates not considered.",
+ "physical_standards": null,
+ "selection_stages": [{"stage": "Walk-in interview", "details": "23 December 2026; reporting 10:30 AM, interview 11:30 AM (header of notice prints 23.12.2026 (05:00 PM)); decision of selection committee final"}],
+ "exam_pattern": null,
+ "exam_duration": null, "negative_marking": null, "qualifying_marks": null,
+ "fee": [{"category": "All", "amount": "No application fee"}],
+ "key_dates": [{"event": "Notice date", "date": "2026-12-12"}, {"event": "Walk-in interview (reporting 10:30 AM, interview 11:30 AM)", "date": "2026-12-23"}],
+ "documents": ["Complete application form (attached to notice) with latest passport-size photograph", "Original documents with one set of self-attested photocopies of certificates", "Recent C.V.", "Two passport-size photographs"],
+ "photo_signature": "Latest passport size photograph affixed on form; two extra passport-size photographs",
+ "gotchas": [
+  "Notice header says interview 23.12.2026 (05:00 PM) but closing lines give reporting 10:30 AM and interview 11:30 AM - arrive by 10:30 AM.",
+  "'Result Awaited' candidates in the PG qualification will not be considered.",
+  "Minimum 55% marks in PG Social Science is essential.",
+  "No TA/DA for attending the interview; appointment can be cancelled if work is unsatisfactory.",
+  "Number of vacancies and duration of work may increase or decrease."
+ ],
+ "page_errors": [],
+ "evidence": [
+  {"fact": "Ref 45-3/23HPNLU(ICSSR/PROJECT) dated 12-12-2026; 1 UR post; Rs 20,000; PG 55%", "where": "notice page 1"},
+  {"fact": "No application fee; documents; Result Awaited not considered; 23 Dec 2026 10:30/11:30 AM", "where": "notice pages 1-2"}
+ ],
+ "not_found": ["age limit", "project duration", "category relaxations"]
+}

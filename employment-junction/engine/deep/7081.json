@@ -1,0 +1,115 @@
+{
+ "id": 7081,
+ "source_url": "https://kpesrb.kerala.gov.in/wp-content/uploads/2026/11/042-2026-Assistant-Manager-Keltron-Marketing-Office-Mumbai-Kerala-State-Electronics-Development-Corporation-Limited.pdf",
+ "org_full": "Kerala Public Enterprises (Selection & Recruitment) Board (KPESRB), for Kerala State Electronics Development Corporation Limited (KELTRON)",
+ "org_about": "KPESRB, at Vellayambalam, Vikas Bhavan P.O., Thiruvananthapuram, recruits for Kerala public sector undertakings. KELTRON (Kerala State Electronics Development Corporation Limited) is a company incorporated under the Companies Act, 1956 and fully owned by the Government of Kerala; the KELTRON Group comprises the holding company and ten subsidiary and associate companies making more than a hundred types of products.",
+ "state": "Kerala",
+ "posting_area": "KELTRON Marketing Office, Mumbai (Maharashtra)",
+ "advt_no": "Category No. 042/2026",
+ "advt_date": "2026-12-10",
+ "posts_total": 1,
+ "post_breakdown": [
+  {
+   "post": "Assistant Manager (Keltron Marketing Office, Mumbai)",
+   "count": 1
+  }
+ ],
+ "category_breakdown": null,
+ "pay": {
+  "text": "Pay Scale: 38,600 - 79,300",
+  "level": "PSU Category B; permanent post",
+  "basic_min": 38600,
+  "basic_max": 79300,
+  "scale_type": "other"
+ },
+ "age": {
+  "cutoff_date": "2026-12-10",
+  "min": null,
+  "max": [
+   {
+    "category": "General",
+    "max": 45
+   }
+  ],
+  "notes": "Maximum 45 years as on the date of Notification (opening date 10-12-2026 taken as notification date). Upper age relaxation applicable to eligible candidates as per rules."
+ },
+ "domicile_rule": "No domicile restriction stated; SC/ST/OBC/EWS reservation benefits as per rules only with valid, updated certificates uploaded.",
+ "education": "BTech/BE in Electronics and Communication Engg / Computer Science / Electrical and Electronics Engg / Electronics and Instrumentation / Applied Electronics and Instrumentation Engg / Electrical Engg, passed in regular course with minimum 60% marks from a recognised University. Experience: minimum 06 years of proven experience in marketing and business development in Electrical/Electronics fields; experience in handling large-scale projects from business development to execution. Skills: excellent communication in English/Hindi; Marathi preferable.",
+ "physical_standards": null,
+ "selection_stages": [
+  {
+   "stage": "Written examination / skill test / interview",
+   "details": "Mentioned as stages to which admittance is provisional; no marks or pattern given."
+  }
+ ],
+ "exam_pattern": [],
+ "exam_duration": null,
+ "negative_marking": null,
+ "qualifying_marks": null,
+ "fee": [
+  {
+   "category": "General (all others)",
+   "amount": "Rs. 1000/-"
+  },
+  {
+   "category": "SC/ST",
+   "amount": "Rs. 250/-"
+  }
+ ],
+ "key_dates": [
+  {
+   "event": "Opening date",
+   "date": "2026-12-10"
+  },
+  {
+   "event": "Closing date",
+   "date": "2027-01-10"
+  }
+ ],
+ "documents": [
+  "Essential qualification certificates (upload)",
+  "Essential experience certificates specifying experience in the relevant fields (upload)",
+  "Caste/Community/Non-Creamy Layer/EWS certificate for reservation (upload)"
+ ],
+ "photo_signature": null,
+ "gotchas": [
+  "Experience certificate must specify the experience in the relevant fields as in the notification.",
+  "Failure to upload essential qualification and experience certificates leads to summary rejection.",
+  "BTech/BE must be through a regular course with minimum 60% marks.",
+  "Reservation benefit only with valid, updated caste/NCL/EWS certificates uploaded.",
+  "Online applications only; other modes summarily rejected.",
+  "Posting is at the KELTRON Marketing Office, Mumbai, not in Kerala."
+ ],
+ "page_errors": [
+  "Page 'How to Apply' says 'Pay the fee online'; the notice states the fee amount (Rs 1000; SC/ST Rs 250) but not any payment mode - notice page 2, item III.6."
+ ],
+ "evidence": [
+  {
+   "fact": "Category 042/2026, dates 10-12-2026 to 10-01-2027",
+   "where": "notice page 1"
+  },
+  {
+   "fact": "1 post, permanent, 38,600-79,300",
+   "where": "notice page 1"
+  },
+  {
+   "fact": "Qualification, age 45, 6 yrs experience",
+   "where": "notice page 1-2"
+  },
+  {
+   "fact": "Fee 1000 / 250",
+   "where": "notice page 2"
+  },
+  {
+   "fact": "Notes to applicants 1-10",
+   "where": "notice pages 2-3"
+  }
+ ],
+ "not_found": [
+  "selection pattern/marks",
+  "exam date",
+  "fee payment mode",
+  "age relaxation years",
+  "category-wise vacancy"
+ ]
+}

@@ -1,0 +1,43 @@
+{
+ "id": 7548,
+ "source_url": "https://mnnit.ac.in/images/newstories/2026/Project_Project/Advertisement_12.pdf",
+ "org_full": "Motilal Nehru National Institute of Technology Allahabad (MNNIT Allahabad), Department of Biotechnology",
+ "org_about": "Motilal Nehru National Institute of Technology Allahabad is located at Prayagraj-211004, Uttar Pradesh. This advertisement is from its Department of Biotechnology for a research project sponsored by the Council of Science & Technology, U.P. (CSTUP).",
+ "state": "Uttar Pradesh",
+ "posting_area": "Department of Biotechnology, MNNIT Allahabad, Prayagraj (project of PI Prof. Shivesh Sharma)",
+ "advt_no": null,
+ "advt_date": null,
+ "posts_total": 1,
+ "post_breakdown": [{"post": "Junior Research Assistant (JRA) (on contract)", "count": 1}],
+ "category_breakdown": null,
+ "pay": {"text": "Fellowship: Rs. 25,000.00 per month (for the first 2 Years of project) and 28000 per month for 3rd year (Consolidated)", "level": "Project fellowship (consolidated)", "basic_min": 25000, "basic_max": 28000, "scale_type": "stipend"},
+ "age": {"cutoff_date": "2026-04-01", "min": null, "max": [{"category": "General", "max": 28}, {"category": "SC/ST/OBC/PH and women (relaxed up to 5 years)", "max": 33}], "notes": "28 years on the 1st April of the year 2026; upper age limit relaxed up to 5 years for SC/ST/OBC/PH and women candidates."},
+ "domicile_rule": "Only Indian nationals who are residents of Uttar Pradesh may apply; the candidate must be a resident of Uttar Pradesh.",
+ "education": "BE/B.Tech/M.Sc./M.Tech. in Biotechnology/Lifesciences, M.Pharm./M.V.Sc. or equivalent with First Division. Desirable: lab exposure to microbiology/molecular biology etc.",
+ "physical_standards": null,
+ "selection_stages": [{"stage": "Shortlisting", "details": "On the basis of merit and the need for the project (Note 3)"}, {"stage": "Interview", "details": "Shortlisted candidates informed by email of the interview date (Note 4); no TA/DA"}],
+ "exam_pattern": [],
+ "exam_duration": null, "negative_marking": null, "qualifying_marks": null,
+ "fee": [],
+ "key_dates": [{"event": "CSTUP sanction letter CST/Biotech/D-1795", "date": "2026-11-02"}, {"event": "Last date for application to reach by email", "date": "2026-12-28 (05:00 PM IST)"}, {"event": "Interview", "date": "To be informed to shortlisted candidates by email"}],
+ "documents": ["Prescribed electronic application form (completed on mnnit.edua2z.in)", "Scanned copies of supporting documents (with the emailed application)", "At interview: updated CV, publications if any, original and attested photocopies of mark sheets/certificates", "No Objection Certificate from employer (for employed applicants) at interview"],
+ "photo_signature": null,
+ "gotchas": [
+  "Only residents of Uttar Pradesh are eligible.",
+  "First register on the R&C portal https://mnnit.edua2z.in/login and fill the electronic form, then email the completed application with scanned documents to shiveshs@mnnit.ac.in with subject 'Application for JRA position (on contract)' by 28/12/2026, 05:00 PM.",
+  "First Division is required in the qualifying degree.",
+  "Interview dates are sent only by email, so a valid email ID is essential.",
+  "Employed applicants must bring an NOC from the employer to the interview; no TA/DA is paid.",
+  "Appointment is for one year initially, extendable yearly on performance till the end of the project; co-terminus with the project."
+ ],
+ "page_errors": [
+  "Page lists 'Advertisement No: CST/Biotech/D-1795'. The notice gives no advertisement number; CST/Biotech/D-1795 dated 2/11/2026 is the CSTUP project sanction letter number (notice page 1)."
+ ],
+ "evidence": [
+  {"fact": "1 position; residents of UP; sanction letter CST/Biotech/D-1795 dated 2/11/2026", "where": "notice page 1"},
+  {"fact": "Fellowship Rs 25,000 (yrs 1-2), 28,000 (yr 3)", "where": "notice page 1"},
+  {"fact": "Age 28 on 1 April 2026, 5 yr relaxation SC/ST/OBC/PH/women", "where": "notice page 1"},
+  {"fact": "Email to shiveshs@mnnit.ac.in by 28/12/2026 05:00 PM", "where": "notice page 2, Note 9"}
+ ],
+ "not_found": ["advertisement number", "advertisement date", "application fee", "category-wise vacancy", "interview date", "exam pattern"]
+}

@@ -1,0 +1,106 @@
+{
+ "id": 7502,
+ "source_url": "https://www.du.ac.in/uploads/new-web/14122026_Advertisement-for-JRF_Geology_MoESProject.pdf",
+ "org_full": "Department of Geology, University of Delhi",
+ "org_about": "The University of Delhi is a university in Delhi. This advertisement is issued by its Department of Geology for a research project funded by the Ministry of Earth Sciences (MoES), Government of India.",
+ "state": "Delhi",
+ "posting_area": "Department of Geology, University of Delhi; fieldwork in Uttarakhand Himalaya",
+ "advt_no": null,
+ "advt_date": null,
+ "posts_total": 1,
+ "post_breakdown": [
+  {
+   "post": "Junior Research Fellow, MoES project 'Assessment of Glacial Hazards and their Impact in the Dhauli Ganga Catchment of Uttarakhand Himalaya, India' (MoES letter MOES/PAMC/H&C/165/2025-26/PC-II dated 07.11.2025)",
+   "count": 1
+  }
+ ],
+ "category_breakdown": null,
+ "pay": {
+  "text": "37,000 + permissible HRA",
+  "level": "JRF fellowship",
+  "basic_min": 37000,
+  "basic_max": 37000,
+  "scale_type": "stipend"
+ },
+ "age": {
+  "cutoff_date": null,
+  "min": null,
+  "max": [],
+  "notes": "No age limit stated; form asks Date of Birth and Age."
+ },
+ "domicile_rule": null,
+ "education": "Essential: Postgraduate degree in Geology/Earth Science and CSIR/UGC NET qualified. Desired: knowledge of GIS and remote sensing; experience of working in high-altitude terrain; knowledge of surveying equipment; research experience of one year.",
+ "physical_standards": null,
+ "selection_stages": [
+  {
+   "stage": "Shortlisting",
+   "details": "Shortlisted candidates notified of interview schedule by email."
+  },
+  {
+   "stage": "Interview",
+   "details": "Mode: walk-in/online; date communicated by email."
+  }
+ ],
+ "exam_pattern": [],
+ "exam_duration": null,
+ "negative_marking": null,
+ "qualifying_marks": null,
+ "fee": [],
+ "key_dates": [
+  {
+   "event": "Application deadline (email)",
+   "date": "2027-01-06 12:00 PM"
+  },
+  {
+   "event": "Interview",
+   "date": "to be communicated by email to shortlisted candidates"
+  }
+ ],
+ "documents": [
+  "Application in the provided format with recent photograph",
+  "Detailed Curriculum Vitae (CV)",
+  "Self-attested scanned copies of all relevant certificates and degrees",
+  "Proof of NET/GATE qualification (if qualified)",
+  "Self-attested caste certificate issued by competent authority (if UR/OBC/EWS/SC/ST category claimed)",
+  "Recommendation letter from a teacher/academic mentor (if any)",
+  "Other relevant documents including publications (if any)"
+ ],
+ "photo_signature": "Recent photograph on the form; candidate signature with date. No size specs given.",
+ "gotchas": [
+  "CSIR/UGC NET qualification is essential (GATE is only asked about on the form, not listed as an alternative in the essential qualification).",
+  "Deadline is 12:00 noon on 6 January 2027, not end of day.",
+  "Application must be in the provided format, sent by email to moesglacialhazard@gmail.com.",
+  "Enclose self-attested caste certificate if claiming a category.",
+  "Tenure only up to 06.11.2028 or project completion; temporary."
+ ],
+ "page_errors": [],
+ "evidence": [
+  {
+   "fact": "1 JRF, 37,000 + HRA",
+   "where": "notice page 1"
+  },
+  {
+   "fact": "Deadline 6 Jan 2027 12 PM",
+   "where": "notice page 1"
+  },
+  {
+   "fact": "Walk-in/online interview",
+   "where": "notice page 1"
+  },
+  {
+   "fact": "Documents a-d",
+   "where": "notice page 1, How to Apply"
+  },
+  {
+   "fact": "NET proof, caste certificate",
+   "where": "application form items 7-8"
+  }
+ ],
+ "not_found": [
+  "advertisement number",
+  "advertisement date (only in the file name 14122026)",
+  "age limit",
+  "fee",
+  "interview date"
+ ]
+}

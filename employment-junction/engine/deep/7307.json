@@ -1,0 +1,42 @@
+{
+ "id": 7307,
+ "source_url": "https://pharma-dept.gov.in/sites/default/files/Revised%20Advt%20and%20Application%20Form%20-%20(1).pdf",
+ "org_full": "National Institute of Pharmaceutical Education and Research (NIPER), Guwahati; advertisement issued by Department of Pharmaceuticals, Ministry of Chemicals and Fertilizers, Government of India",
+ "org_about": "NIPER Guwahati is an institute of national importance declared by the National Institute of Pharmaceutical Education and Research Act, 1998, under the administrative control of the Department of Pharmaceuticals, Ministry of Chemicals and Fertilizers, Government of India. It imparts postgraduate and doctoral education, runs executive training, undertakes research and links academia with industry. The notice states it is ranked twelfth in India in the Pharmacy category under NIRF 2025.",
+ "state": "Assam",
+ "posting_area": "NIPER, Guwahati",
+ "advt_no": "NIPERG/2026/DIR-RECTT/01",
+ "advt_date": "2026-12-12",
+ "posts_total": 1,
+ "post_breakdown": [{"post": "Director, NIPER, Guwahati", "count": 1}],
+ "category_breakdown": null,
+ "pay": {"text": "Fixed salary, on contractual basis, of ₹ 2,25,000 per month in Level 17 of the 7th Central Pay Commission pay matrix, subject to the provisions of the NIPER Act and the rules and statutes made thereunder", "level": "Level 17 (7th CPC)", "basic_min": 225000, "basic_max": 225000, "scale_type": "central_7cpc"},
+ "age": {"cutoff_date": "2027-01-11", "min": null, "max": [{"category": "All", "max": 60}], "notes": "Not more than 60 years as on closing date of application (i.e. 11/01/2027). Term of five years subject to maximum age of 70 years."},
+ "domicile_rule": "Indian citizens only; no state domicile condition.",
+ "education": "Doctor of Philosophy and postgraduate degrees in pharmaceuticals or related areas of science or technology. Experience: (a) at least 25 years extensive teaching and research; (b) strong academic track record incl. high impact factor papers; (c) at least 5 years as professor or scientist (regular Level 14 and above, 7th CPC, or equivalent) at reputed academic/research institutes or Government/CSIR labs; (d) demonstrated academic leadership; (e) extensive practical experience in pharmaceutical and medical device research and education; (f) relevant administrative experience.",
+ "physical_standards": null,
+ "selection_stages": [{"stage": "Search-cum-selection", "details": "Search cum Selection Committee considers applications, nominations and names in search mode"}, {"stage": "Interaction with Search cum Selection Committee", "details": "Shortlisted individuals bear their own expenses"}, {"stage": "Panel recommendation", "details": "Committee recommends a panel for consideration for appointment"}],
+ "exam_pattern": [],
+ "exam_duration": null, "negative_marking": null, "qualifying_marks": null,
+ "fee": [],
+ "key_dates": [{"event": "Advertisement date", "date": "2026-12-12"}, {"event": "Last date for receipt of applications/nominations (30 days from publication on pharma-dept.gov.in; closing date stated in age clause)", "date": "2027-01-11"}, {"event": "Proper-channel application with Forwarding Authority certificate and ACRs/APARs", "date": "Latest 15 days beyond the last date"}],
+ "documents": ["Application in the prescribed Application Form (pharma-dept.gov.in/recruitment or niperguwahati.ac.in/permanent_recruitment.html)", "Self-attested documents in support of age, education, professional and administrative experience, achievements (hard copy)", "Separate notes on (i) vision for the institute and (ii) suitability as a candidate", "Government employees: Certificate from Forwarding Authority and attested ACRs/APARs of last five years, attested on each page"],
+ "photo_signature": "Recent passport size photograph to be pasted on application form",
+ "gotchas": [
+  "Application must be sent BOTH in hard copy (Speed Post or by hand in sealed cover at CR Section, Room 23020-C, Kartavya Bhawan-2, New Delhi) AND by email to divhead-niper@pharma-dept.gov.in.",
+  "Age is counted on the closing date 11/01/2027 (not more than 60).",
+  "Government employees must send an advance copy before the last date and the proper-channel copy with forwarding certificate and 5 years' attested APARs within 15 days after it.",
+  "Separate written notes on vision for the institute and on own suitability are required.",
+  "Nominations go only by email to the Chairperson, Search cum Selection Committee with subject 'Nomination for post of Director, NIPER, Guwahati'.",
+  "At least 5 years as professor/scientist in regular Level 14 or above is mandatory, besides 25 years' teaching and research."
+ ],
+ "page_errors": [],
+ "evidence": [
+  {"fact": "Advt No. NIPERG/2026/DIR-RECTT/01 dated 12/12/2026", "where": "notice page 1"},
+  {"fact": "₹2,25,000 fixed, Level 17, contractual; 5-year term up to age 70", "where": "notice page 1-2"},
+  {"fact": "Age not more than 60 as on 11/01/2027", "where": "notice page 3"},
+  {"fact": "Hard copy + email; addresses", "where": "notice page 3"},
+  {"fact": "Search cum Selection Committee procedure", "where": "notice page 4"}
+ ],
+ "not_found": ["application fee", "reservation", "interaction date"]
+}

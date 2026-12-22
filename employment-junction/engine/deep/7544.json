@@ -1,0 +1,49 @@
+{
+ "id": 7544,
+ "source_url": "https://iari.res.in/files/jobs/Young_professional_II_14122026.pdf",
+ "org_full": "ICAR - Indian Agricultural Research Institute (IARI), New Delhi - Division of Microbiology",
+ "org_about": "ICAR-Indian Agricultural Research Institute is an institute of the Indian Council of Agricultural Research (ICAR) located at the Pusa Campus, New Delhi-110012. This walk-in is held by its Division of Microbiology for an ICAR-funded research project.",
+ "state": "Delhi",
+ "posting_area": "Division of Microbiology, ICAR-IARI, Pusa Campus, New Delhi-110012 (ICAR-funded chickpea microbiome project); candidate must be prepared to undertake field experiments",
+ "advt_no": null,
+ "advt_date": null,
+ "posts_total": 1,
+ "post_breakdown": [{"post": "Young Professional-II (project: Exploring chickpea (Cicer arietinum L.) microbiome functions for developing synthetic microbials to improve crop growth and productivity under rice-fallow soil)", "count": 1}],
+ "category_breakdown": [{"category": "Unreserved", "count": 1}],
+ "pay": {"text": "Rs. 42,000/month [Consolidated]; not eligible for HRA or any other allowances", "level": "Young Professional-II (consolidated)", "basic_min": 42000, "basic_max": 42000, "scale_type": "other"},
+ "age": {"cutoff_date": "2027-01-15", "min": null, "max": [{"category": "General", "max": 45}, {"category": "OBC", "max": 48}, {"category": "SC/ST", "max": 50}, {"category": "Women", "max": 50}], "notes": "Maximum 45 years; relaxation 5 years for SC/ST and women, 3 years for OBC as per GOI/ICAR rules. Application form asks age as on date of interview."},
+ "domicile_rule": "No domicile condition stated.",
+ "education": "Essential: Master's degree in Plant Biotechnology / Microbiology / Life Sciences / Bioinformatics with 4/5 years of Bachelor's degree from a recognised university/institution. Desirable: basic knowledge of molecular techniques and bioinformatics analysis; must be prepared to actively undertake field experiments.",
+ "physical_standards": null,
+ "selection_stages": [{"stage": "Walk-in interview", "details": "15 January 2027, reporting 9:30-10:30 am, Division of Microbiology, IARI, Pusa Campus, New Delhi-110012; only candidates with essential qualifications interviewed"}],
+ "exam_pattern": null,
+ "exam_duration": null, "negative_marking": null, "qualifying_marks": null,
+ "fee": null,
+ "key_dates": [{"event": "Walk-in interview (reporting 9:30-10:30 am)", "date": "2027-01-15"}],
+ "documents": [
+  "Application typed on white paper in Annexure-I format with attested recent passport-size photograph pasted",
+  "Original degree certificates and mark sheets of 10th, 12th, UG, PG",
+  "CSIR/UGC/ICAR-NET/equivalent certificate (if any)",
+  "Proof of experience",
+  "One set of self-attested photocopies of all certificates from matriculation onwards",
+  "Category proof",
+  "Signed declarations in Annexure II and III",
+  "No Objection Certificate if presently employed"
+ ],
+ "photo_signature": "Attested recent passport size photograph pasted on the application form",
+ "gotchas": [
+  "Candidates whose relative works in ICAR/IARI must submit the Annexure-II declaration in advance by email.",
+  "Candidates arriving after the 9:30-10:30 am reporting window will not be entertained.",
+  "Master's must be preceded by a 4/5-year Bachelor's degree.",
+  "Unauthorised absence of 8 continuous days leads to automatic termination; leave is 8 days CL + 2 RH per year.",
+  "Annexure-III requires an undertaking to comply with the Official Secrets Act, 1923.",
+  "Position is co-terminus with the project; institute may scrap the post even after interview."
+ ],
+ "page_errors": [],
+ "evidence": [
+  {"fact": "1 unreserved YP-II, Rs 42,000 consolidated, interview 15 Jan 2027", "where": "notice page 1"},
+  {"fact": "Age 45 + relaxations; documents; no HRA; reporting 9.30-10.30 am", "where": "notice pages 1-2"},
+  {"fact": "Application format, Annexure II/III declarations", "where": "notice pages 3-5"}
+ ],
+ "not_found": ["advertisement number", "notice date in text (only filename shows 14122026)", "application fee", "project duration"]
+}

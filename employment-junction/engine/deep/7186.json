@@ -1,0 +1,112 @@
+{
+ "id": 7186,
+ "source_url": "https://csharyana.gov.in/wp-content/uploads/2026/12/SE-Civil.pdf (NEC circular E. Comp. No. 4826 as received and posted by Chief Secretary, Haryana; NEC site: https://necouncil.gov.in)",
+ "org_full": "North Eastern Council Secretariat, Ministry of Development of North Eastern Region, Government of India",
+ "org_about": "The North Eastern Council (NEC) Secretariat is under the Ministry of Development of North Eastern Region, Government of India. Its office is at Nongrim Hills, Shillong - 793003 (website necouncil.gov.in).",
+ "state": "Meghalaya",
+ "posting_area": "NEC Secretariat, Nongrim Hills, Shillong - 793003",
+ "advt_no": "E. Comp. No.: 4826",
+ "advt_date": "2026-11-11",
+ "posts_total": 1,
+ "post_breakdown": [
+  {
+   "post": "Superintending Engineer (Civil) - deputation (including short term contract)",
+   "count": 1
+  }
+ ],
+ "category_breakdown": null,
+ "pay": {
+  "text": "Level-13 (Rs.123100-215900); pay and terms of deputation regulated per DOPT OM No. 6/8/2009-Estt.(Pay-II) dated 17.06.2010 as amended",
+  "level": "Level-13",
+  "basic_min": 123100,
+  "basic_max": 215900,
+  "scale_type": "central_7cpc"
+ },
+ "age": {
+  "cutoff_date": null,
+  "min": null,
+  "max": [
+   {
+    "category": "All (deputation incl. short term contract)",
+    "max": 56
+   }
+  ],
+  "notes": "Not exceeding 56 years as on the closing date of receipt of applications (closing date = 60 days from Employment News publication)."
+ },
+ "domicile_rule": "Open to officers of Central/State Governments, UT Administrations, autonomous/statutory bodies, PSUs, recognised universities or research institutions; no domicile rule.",
+ "education": "Officers (a)(i) holding analogous post on regular basis in parent cadre/department, or (ii) with five years regular service in Level-12 (Rs.78800-209200) or equivalent; and (b) Master Degree or Bachelors Degree in Civil Engineering from a recognised University/institute, and twelve years experience in execution or construction of civil works including hill roads.",
+ "physical_standards": null,
+ "selection_stages": [
+  {
+   "stage": "Assessment by Selection Committee",
+   "details": "CV with supporting documents assessed by the Selection Committee at the time of selection (CV proforma declaration). No other procedure stated."
+  }
+ ],
+ "exam_pattern": [],
+ "exam_duration": null,
+ "negative_marking": null,
+ "qualifying_marks": null,
+ "fee": [],
+ "key_dates": [
+  {
+   "event": "Advertisement/circular date",
+   "date": "2026-11-11"
+  },
+  {
+   "event": "Last date",
+   "date": "within 60 days from the date of publication of the advertisement in the Employment News (publication date not stated in the circular)"
+  }
+ ],
+ "documents": [
+  "Application/CV in prescribed format Annexure-II, signed, countersigned and sealed by Cadre/Appointing authority",
+  "Attested copies of ACRs for last 5 years, each page attested with seal by an officer not below Under Secretary to GoI or equivalent",
+  "Integrity Certificate",
+  "Vigilance Clearance",
+  "Major or minor penalty certificate for last 10 years of service",
+  "Cadre clearance certificate",
+  "Certificate that particulars were verified and found correct as per service records",
+  "Self-attested copies of educational qualification certificates"
+ ],
+ "photo_signature": null,
+ "gotchas": [
+  "Applications must be forwarded through the cadre authority/Head of Department, not sent directly.",
+  "Departmental officers in the feeder category in direct line of promotion are not eligible.",
+  "Once applied, candidates are not allowed to withdraw their candidature.",
+  "Candidates of non-Government organisations are eligible only for short term contract (CV proforma item 17).",
+  "ACR copies must be attested on each page by an officer of at least Under Secretary rank.",
+  "Deputation period is 2 years."
+ ],
+ "page_errors": [
+  "Page states a fixed last date '10 January 2027' (also in meta ej_last_date) computed from the circular date; the notice only says 60 days from the date of publication in Employment News, which had not yet happened ('being published in the Employment News shortly') - notice pages 1-2.",
+  "Page says 'No application fee (deputation post)'; the notice says nothing about a fee - notice pages 1-3.",
+  "Page selection process 'Selection on deputation by the competent authority on the basis of documents, ACRs and vigilance clearance' is not in the notice; the notice only says the CV with documents will be assessed by the Selection Committee - CV proforma declaration (page ~6)."
+ ],
+ "evidence": [
+  {
+   "fact": "E. Comp. No. 4826 dated 11 Nov 2026",
+   "where": "notice pages 1-2"
+  },
+  {
+   "fact": "60 days from Employment News publication",
+   "where": "notice pages 1-2"
+  },
+  {
+   "fact": "Level-13, 1 post, eligibility, 56 years, 2-year deputation",
+   "where": "notice page 3 Annexure-I"
+  },
+  {
+   "fact": "Enclosures list incl. 10-year penalty certificate",
+   "where": "notice page 2"
+  },
+  {
+   "fact": "No withdrawal of candidature",
+   "where": "notice page 3 note"
+  }
+ ],
+ "not_found": [
+  "exact closing date / Employment News publication date",
+  "application fee",
+  "selection method details",
+  "category-wise reservation"
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "id": 7511,
+ "source_url": "https://www.aiims.edu/images/pdf/recruitment/advertisement/cder-14-12-26.pdf",
+ "org_full": "All India Institute of Medical Sciences (AIIMS), New Delhi - Centre for Dental Education and Research (CDER)",
+ "org_about": "The All India Institute of Medical Sciences is a medical institute located at Ansari Nagar, New Delhi-110029. This advertisement is for a post at its Centre for Dental Education and Research (CDER) under an ICMR-funded research project.",
+ "state": "Delhi",
+ "posting_area": "Centre for Dental Education and Research (CDER), AIIMS, New Delhi - ICMR project I-1910 under Dr. Varun Surya",
+ "advt_no": "ICMR Project code No. I-1910 (no separate advertisement number)",
+ "advt_date": "2026-12-12",
+ "posts_total": 1,
+ "post_breakdown": [{"post": "Project Research Scientist-III (Medical)", "count": 1}],
+ "category_breakdown": null,
+ "pay": {"text": "Rs. 93,000/- + HRA (strictly as per ICMR & AIIMS guidelines)", "level": "Project Research Scientist-III (ICMR project scale)", "basic_min": 93000, "basic_max": 93000, "scale_type": "other"},
+ "age": {"cutoff_date": "2026-12-26", "min": null, "max": [{"category": "All", "max": 45}], "notes": "Age as on the last date of application should not exceed 45 years; no relaxation mentioned."},
+ "domicile_rule": "Indian citizens only; no domicile condition.",
+ "education": "Essential: MD in Pathology with a minimum of 3 years of experience after MD. Desirable: hands-on experience in annotation and a sound understanding of research methodology.",
+ "physical_standards": null,
+ "selection_stages": [{"stage": "Shortlisting", "details": "Shortlisted candidates informed via email"}, {"stage": "Interview", "details": "No TA/DA; all original documents to be brought"}],
+ "exam_pattern": null,
+ "exam_duration": null, "negative_marking": null, "qualifying_marks": null,
+ "fee": null,
+ "key_dates": [{"event": "Advertisement date", "date": "2026-12-12"}, {"event": "Last date to submit Google form", "date": "2026-12-26 (up to 4:00 PM)"}],
+ "documents": ["All original documents at the time of interview"],
+ "photo_signature": null,
+ "gotchas": [
+  "Deadline is 26/12/2026 up to 4:00 PM, not midnight.",
+  "Experience of 3 years must be after MD.",
+  "Incomplete applications will not be entertained.",
+  "Interview call is by email only; no TA/DA."
+ ],
+ "page_errors": [],
+ "evidence": [
+  {"fact": "Dated 12/12/2026, ICMR project I-1910, 1 post, Rs 93,000 + HRA, MD Pathology + 3 yrs", "where": "notice page 1"},
+  {"fact": "Age max 45, Google form, last date 26/12/2026 4 PM, email interview, no TA/DA", "where": "notice page 1"}
+ ],
+ "not_found": ["application fee", "age relaxation", "project duration", "interview date"]
+}

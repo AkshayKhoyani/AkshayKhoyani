@@ -1,0 +1,43 @@
+{
+ "id": 7306,
+ "source_url": "https://iimmumbai.ac.in/storage/uploads/careers/2429/179705471973.pdf",
+ "org_full": "Indian Institute of Management Mumbai (IIM Mumbai) - AIC-NIFIE incubator",
+ "org_about": "IIM Mumbai, formerly NITIE (National Institute of Industrial Engineering), is an autonomous body under the Ministry of Education, Government of India, established in 1963 and located at Vihar Lake Road, Mumbai 400087. AIC-NIFIE is its Section 8 incubator company for tech start-ups, supported by Atal Incubation Centre, NITI Aayog.",
+ "state": "Maharashtra",
+ "posting_area": "Mumbai, Maharashtra (AIC-NIFIE incubation facility, IIM Mumbai)",
+ "advt_no": null,
+ "advt_date": null,
+ "posts_total": 1,
+ "post_breakdown": [{"post": "Facility Administrator (Incubator, contract; reports to CEO - Innovation, Incubation and Entrepreneurship)", "count": 1}],
+ "category_breakdown": [{"category": "UR", "count": 1}],
+ "pay": {"text": "Rs 30,000/- to Rs 40,000/- per Month; no other allowances; no accommodation", "level": "Contractual remuneration", "basic_min": 30000, "basic_max": 40000, "scale_type": "other"},
+ "age": {"cutoff_date": "2026-12-31", "min": null, "max": [{"category": "All", "max": 40}], "notes": "Not more than 40 years as of the last date of submission of application. No age relaxation is specified."},
+ "domicile_rule": "No domicile condition stated.",
+ "education": "Any Graduate / Diploma; minimum 1 year of relevant industry experience (prior experience at an incubator, co-working space or startup preferred); computer proficiency in MS Word, MS Excel and online research.",
+ "physical_standards": null,
+ "selection_stages": [{"stage": "Shortlisting", "details": "Institute may restrict shortlist on the basis of higher qualifications and/or experience"}, {"stage": "Interview", "details": "In person or online; date communicated by email only; originals plus one set of photocopies verified at interview"}],
+ "exam_pattern": null,
+ "exam_duration": null, "negative_marking": null, "qualifying_marks": null,
+ "fee": [{"category": "General (all candidates not exempted)", "amount": "Rs 590 non-refundable application processing fee"}, {"category": "SC/ST/PwD", "amount": "Exempted"}, {"category": "Internal candidates", "amount": "Exempted"}],
+ "key_dates": [{"event": "Last date to apply online", "date": "2026-12-31"}],
+ "documents": ["Original certificates, degrees and documents on educational qualification, professional qualification, work experience and age at interview, with one set of photocopies"],
+ "photo_signature": null,
+ "gotchas": [
+  "Interview date is sent by email only - email ID is mandatory in the form.",
+  "Contract starts only after funds are released by Nayara Energy and received by AIC-NIFIE.",
+  "Initial term 1 year; maximum tenure 2 years; no claim to regularisation.",
+  "No accommodation and no other allowances; no TA/DA for interview.",
+  "Only online applications via iimmumbai.ac.in/careers are accepted.",
+  "Waitlist panel valid for one year."
+ ],
+ "page_errors": [
+  "Age Limit section says 'Relaxation: the Institute follows the Government of India reservation policy' - the notice gives no age relaxation; it only states generally that the Institute follows GoI reservation policy (page 4)."
+ ],
+ "evidence": [
+  {"fact": "1 UR Facility Administrator, Rs 30,000-40,000", "where": "notice page 1"},
+  {"fact": "Graduate/Diploma + 1 yr; age max 40; last date 31/12/2026; max tenure 2 years", "where": "notice page 2"},
+  {"fact": "Nayara Energy funding condition; interview by email; in person/online", "where": "notice page 3"},
+  {"fact": "Fee Rs 590; SC/ST/PwD and internal exempt; online only", "where": "notice page 4"}
+ ],
+ "not_found": ["advertisement number", "advertisement date", "fee payment mode", "age relaxation"]
+}
