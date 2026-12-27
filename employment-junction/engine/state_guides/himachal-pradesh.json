@@ -1,0 +1,82 @@
+{
+ "state": "Himachal Pradesh",
+ "overview": [
+  "Himachal Pradesh changed its system recently. The old HP Staff Selection Commission at Hamirpur was dissolved after a paper-leak case, and in its place the state set up the Himachal Pradesh Rajya Chayan Aayog (HPRCA) in September 2023, also headquartered at Hamirpur. HPRCA now recruits for Group C posts in state departments and also for posts in the High Court, the Vidhan Sabha and the HPPSC office, and it handles some posts for state boards and corporations.",
+  "The Himachal Pradesh Public Service Commission (HPPSC) at Shimla continues to fill officer posts through the HP Administrative Services exam (HAS), along with lecturers, medical officers, assistant professors and civil judges.",
+  "Health contract posts come through NHM Himachal, and the education department fills some teacher posts through its own processes. A long-standing feature of HP recruitment rules is the desirable qualification of knowledge of the customs, manners and dialects of Himachal Pradesh, and questions on the state appear in almost every exam."
+ ],
+ "bodies": [
+  {
+   "name": "Himachal Pradesh Public Service Commission",
+   "short": "HPPSC",
+   "site": "https://hppsc.hp.gov.in",
+   "recruits": "HAS, lecturers, medical officers, assistant professors, civil judges"
+  },
+  {
+   "name": "Himachal Pradesh Rajya Chayan Aayog",
+   "short": "HPRCA",
+   "site": "https://hprca.hp.gov.in",
+   "recruits": "Group C posts in state departments, High Court, Vidhan Sabha and HPPSC office, and some board and corporation posts"
+  },
+  {
+   "name": "High Court of Himachal Pradesh",
+   "short": "HPHC",
+   "site": "https://hphighcourt.nic.in",
+   "recruits": "High Court and district court staff"
+  },
+  {
+   "name": "National Health Mission, Himachal Pradesh",
+   "short": "NHM HP",
+   "site": "https://nhm.hp.gov.in",
+   "recruits": "Contract CHOs, staff nurses and programme staff"
+  }
+ ],
+ "local_rules": [
+  "Many HP recruitment and promotion rules list knowledge of the customs, manners and dialects of Himachal Pradesh as a desirable qualification.",
+  "Reservation for SC, ST, OBC and EWS is given only to bonafide Himachalis holding state-issued certificates; others compete as General.",
+  "Group C recruitment that was earlier done by HPSSC Hamirpur is now done by HPRCA, so old HPSSC links should not be used for new applications.",
+  "Some posts reserve seats for wards of ex-servicemen and for candidates from specified tribal areas; check the category break-up in each notice."
+ ],
+ "prep_tips": [
+  "HP GK is a big part of every paper: the princely states that formed HP, the merger history of 1948 and 1966, statehood in 1971, and districts like Kinnaur, Lahaul-Spiti and Chamba.",
+  "Learn HP's geography (Shivalik, Dhauladhar and Pir Panjal ranges, rivers like Beas and Sutlej), fairs such as Kullu Dussehra and Minjar, and hydropower projects.",
+  "HAS prelims and mains include HP-specific GS; read the state's economic survey and budget for current schemes.",
+  "HPRCA Group C exams usually have general English, general Hindi and HP GK sections, so do not skip the language portions."
+ ],
+ "faq": [
+  [
+   "What happened to HPSSC Hamirpur?",
+   "The HP Staff Selection Commission was dissolved after a paper-leak case. Its work has been taken over by the Himachal Pradesh Rajya Chayan Aayog (HPRCA), set up in 2023."
+  ],
+  [
+   "Which body conducts HAS?",
+   "The HP Administrative Services exam is conducted by the HP Public Service Commission (HPPSC) at Shimla."
+  ],
+  [
+   "Is knowledge of HP dialects required?",
+   "Many HP recruitment rules list knowledge of the customs, manners and dialects of Himachal Pradesh as a desirable qualification, and HP GK is tested in most exams."
+  ]
+ ],
+ "verified_sites": [
+  {
+   "url": "https://hppsc.hp.gov.in",
+   "http_status": 0,
+   "note": "no response from our server (site blocks datacenter IPs); official domain confirmed by web search / official references"
+  },
+  {
+   "url": "https://hprca.hp.gov.in",
+   "http_status": 0,
+   "note": "blocked from our server; confirmed via web search showing hprca.hp.gov.in About Us page"
+  },
+  {
+   "url": "https://hphighcourt.nic.in",
+   "http_status": 0,
+   "note": "no response from our server (site blocks datacenter IPs); official domain confirmed by web search / official references"
+  },
+  {
+   "url": "https://nhm.hp.gov.in",
+   "http_status": 0,
+   "note": "no response from our server (site blocks datacenter IPs); official domain confirmed by web search / official references"
+  }
+ ]
+}

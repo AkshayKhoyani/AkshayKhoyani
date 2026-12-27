@@ -1,0 +1,123 @@
+{
+ "id": 7331,
+ "source_url": "https://www.balmerlawrie.com/storage/CareerDocument//Career_1796991923.pdf",
+ "org_full": "Balmer Lawrie & Co. Ltd. (A Government of India Enterprise)",
+ "org_about": "Balmer Lawrie is a Miniratna-1 public sector enterprise under the Ministry of Petroleum and Natural Gas, Government of India, operating in manufacturing and services through eight SBUs including Logistics Services. Disputes fall under the court of jurisdiction at Kolkata.",
+ "state": "Maharashtra",
+ "posting_area": "Logistics Services - Mumbai (indicative); selected candidates may be placed anywhere in India or outside the country, including JVs/associates.",
+ "advt_no": "BL/HR/RHRWR/RECT/202627/0001",
+ "advt_date": "2026-12-14",
+ "posts_total": 1,
+ "post_breakdown": [
+  {
+   "post": "Sr. Associate [Custom Operations], Direct Contract, Logistics Services - Mumbai",
+   "count": 1
+  }
+ ],
+ "category_breakdown": [
+  {
+   "category": "UR",
+   "count": 1
+  }
+ ],
+ "pay": {
+  "text": "One-year Direct contract. Compensation will be linked to qualification and experience; statutory benefits including PF, ESI (if covered), Bonus (if covered) and Gratuity as per rules.",
+  "level": "Direct Contract",
+  "basic_min": null,
+  "basic_max": null,
+  "scale_type": "other"
+ },
+ "age": {
+  "cutoff_date": "2026-12-30",
+  "min": null,
+  "max": [
+   {
+    "category": "General/UR",
+    "max": 35
+   }
+  ],
+  "notes": "Relaxation: SC/ST 5, OBC-NCL 3, PwBD Gen/EWS 10, PwBD OBC-NCL 13, PwBD SC/ST 15 years; Ex-Servicemen as per Govt regulations. No candidate beyond 58 years shall be engaged."
+ },
+ "domicile_rule": "No domicile rule; open all India.",
+ "education": "Minimum: 12th / Higher Secondary. Preferred: Graduate (any discipline). Minimum experience: 5 years in customs related work and having G Card or H Card. Preferred: 8 to 10 years in customs operations; Marathi language proficiency preferred. Cut-off for experience and age: 30.12.2026.",
+ "physical_standards": null,
+ "selection_stages": [
+  {
+   "stage": "Shortlisting",
+   "details": "Based on relevance and quality of experience; only prima facie eligible candidates called."
+  },
+  {
+   "stage": "Written test and/or personal interview",
+   "details": "Company may decide modalities (interview/written test/group discussion etc.); intimation by email only."
+  },
+  {
+   "stage": "Medical examination",
+   "details": "Before joining; unfit candidates debarred."
+  }
+ ],
+ "exam_pattern": [],
+ "exam_duration": null,
+ "negative_marking": null,
+ "qualifying_marks": null,
+ "fee": [],
+ "key_dates": [
+  {
+   "event": "Advertisement date",
+   "date": "2026-12-14"
+  },
+  {
+   "event": "Online application opens",
+   "date": "2026-12-14 10:00"
+  },
+  {
+   "event": "Online application closes",
+   "date": "2026-12-30 23:59"
+  }
+ ],
+ "documents": [
+  "Proof of age",
+  "Educational qualifications (all mark sheets & certificates; % equivalent for CGPA)",
+  "Service certificate of past employment, proof of joining and continuity in present organisation",
+  "Last salary certificate/payslips (last 3 months), where applicable",
+  "SC/ST/OBC-NCL/PwBD/EWS/ES certificate if applicable (OBC must show non-creamy layer)",
+  "NOC (where applicable)",
+  "Past employment proof",
+  "Present employment proof",
+  "Identity proof (Aadhaar/PAN/Passport)",
+  "Latest passport size photo"
+ ],
+ "photo_signature": null,
+ "gotchas": [
+  "A valid G Card or H Card is mandatory along with 5 years of customs work.",
+  "Experience start/end dates must be entered in DD.MM.YYYY format or the application is rejected.",
+  "Reserved-category certificates must be in the Company's prescribed format; otherwise treated as General.",
+  "Only profile creation is not an application - must apply under 'Employment Opportunities'.",
+  "Technical support may not be available after 18:00 on the last date.",
+  "Interview intimation only by email."
+ ],
+ "page_errors": [],
+ "evidence": [
+  {
+   "fact": "Ref no., date, 1 post UR, age 35, qualification",
+   "where": "notice page 1-2"
+  },
+  {
+   "fact": "Application window 14.12.2026 10:00 to 30.12.2026 23:59",
+   "where": "notice page 2, How to Apply 5"
+  },
+  {
+   "fact": "Age relaxation table",
+   "where": "notice page 2"
+  },
+  {
+   "fact": "Documents for interview",
+   "where": "notice page 4, item 26"
+  }
+ ],
+ "not_found": [
+  "application fee",
+  "pay amount",
+  "exam pattern",
+  "interview date"
+ ]
+}

@@ -1,0 +1,31 @@
+{
+ "id": 6657,
+ "source_url": null,
+ "org_full": "Employees' State Insurance Corporation",
+ "org_about": null,
+ "state": null,
+ "posting_area": null,
+ "advt_no": null, "advt_date": null,
+ "posts_total": null,
+ "post_breakdown": null,
+ "category_breakdown": null,
+ "pay": {"text": null, "level": null, "basic_min": null, "basic_max": null, "scale_type": null},
+ "age": {"cutoff_date": null, "min": null, "max": null, "notes": null},
+ "domicile_rule": null,
+ "education": null,
+ "physical_standards": null,
+ "selection_stages": null,
+ "exam_pattern": null,
+ "exam_duration": null, "negative_marking": null, "qualifying_marks": null,
+ "fee": null,
+ "key_dates": null,
+ "documents": null,
+ "photo_signature": null,
+ "gotchas": [],
+ "page_errors": [],
+ "evidence": [],
+ "not_found": [
+  "OFFICIAL SOURCE UNREACHABLE: esic.gov.in and www.esic.gov.in reset the TLS connection / return HTTP 503 from this environment (curl with 180s timeout x3, --http1.1, WebFetch on the PDF and on /recruitments all failed on 2026-12-18). Internet Archive is offline. Only aggregator copies were found by search, which the brief forbids. No facts recorded; retry from an Indian IP or download the PDF manually: https://esic.gov.in/attachments/recruitmentfile/Advertisement_for_Recruitment_of_Insurance_Medical_Officers_Grade_II_IMO_Gr_II_in_ESI_Corporation_quot_and_quot_Details_of_candidates_of_Combined_Medical_Services_Examination_2025_on_the_PRATIBHA_Setu_portal_of_UPSC_1796709134.pdf",
+  "Unverified observation (not a page_error): the page's Hindi summary box says 'ऑनलाइन आवेदन ... शुरू' and 'आवेदन का तरीका: ऑनलाइन' while the page body says applications are offline by Speed Post - internal inconsistency on our own page."
+ ]
+}

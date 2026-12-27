@@ -1,0 +1,877 @@
+{
+ "slug": "delhi-police-constable",
+ "name": "Delhi Police Constable (Executive) Male and Female Examination",
+ "short": "Delhi Police Constable",
+ "group": "Police",
+ "order": 20,
+ "body": "Staff Selection Commission (SSC) for Delhi Police",
+ "website": "https://ssc.gov.in",
+ "tagline": "Join Delhi Police as a Constable (Executive) – free guide: syllabus, CBE pattern, PE&MT standards, strategy and mock tests.",
+ "about": [
+  "The Constable (Executive) Male and Female in Delhi Police Examination is conducted by the Staff Selection Commission (SSC) under an agreement with Delhi Police. Candidates from all over India can apply. The post is Group 'C' in Pay Level 3 (₹21,700–69,100). The 2025 examination was notified on 22 September 2025 with 7,565 provisional vacancies.",
+  "SSC holds a 100-question Computer Based Examination (CBE) in English and Hindi. Shortlisted candidates then go to Delhi for the Physical Endurance and Measurement Test (PE&MT) and document verification, conducted by Delhi Police, followed by a medical examination.",
+  "The PE&MT is only qualifying – the final merit is made by SSC on the (normalised) CBE marks. So a strong score in General Knowledge and Reasoning, plus enough fitness to clear the race and jumps, is the winning formula."
+ ],
+ "posts": [
+  "Constable (Executive) – Male",
+  "Constable (Executive) – Male, Ex-Servicemen (Others)",
+  "Constable (Executive) – Male, Ex-Servicemen (Commando)",
+  "Constable (Executive) – Female"
+ ],
+ "calendar": [
+  [
+   "Notification & online application",
+   "irregular – depends on Delhi Police vacancies (2025 exam: notified 22 September 2025, applications till 21 October 2025)"
+  ],
+  [
+   "Computer Based Examination",
+   "usually 2–3 months after the application window (2025 exam: 18 December 2025 – 6 January 2026)"
+  ],
+  [
+   "Answer key & CBE result",
+   "usually a few weeks to a few months after the CBE"
+  ],
+  [
+   "PE&MT and document verification (Delhi Police)",
+   "usually a few months after the CBE result (2025 exam: CBE result declared in June 2026, PE&MT held later in 2026)"
+  ],
+  [
+   "Medical examination & final result",
+   "after PE&MT"
+  ]
+ ],
+ "eligibility": {
+  "Nationality": "Citizen of India.",
+  "Age limit": "18 to 25 years as on 1 July of the exam year (2025 exam: born between 2 July 2000 and 1 July 2007).",
+  "Age relaxation": "SC/ST 5 years; OBC 3 years; sportspersons of distinction 5 years (10 years for SC/ST); sons and daughters of serving/retired/deceased Delhi Police personnel or Delhi Police MTS up to 29 years; departmental Delhi Police candidates with 3 years' service up to 40 (UR/EWS), 43 (OBC) or 45 (SC/ST) years; ex-servicemen as per rules.",
+  "Educational qualification": "10+2 (Senior Secondary) pass from a recognised board by the closing date. Relaxable to Class 11 pass for wards of Delhi Police personnel/MTS and for bandsmen, buglers, mounted constables, drivers, dispatch riders etc. of Delhi Police.",
+  "Driving licence": "Male candidates must have a valid LMV licence (motorcycle or car) on the date of PE&MT. A learner's licence is not accepted.",
+  "Height": "Male: minimum 170 cm (relaxed by 5 cm for residents of notified hill areas/North-East states, ST candidates and sons of Delhi Police personnel/MTS). Female: minimum 157 cm (relaxed by 2 cm for hill-area residents and SC/ST; by 5 cm for daughters of Delhi Police personnel/MTS).",
+  "Chest (male only)": "81 cm with a minimum 4 cm expansion (81–85 cm), relaxed by 5 cm for hill-area residents, ST candidates and sons of Delhi Police personnel/MTS.",
+  "NCC incentive": "Bonus of 5% (NCC C), 3% (NCC B) or 2% (NCC A) of the maximum marks, as per the notice.",
+  "PwBD": "The post is not identified as suitable for Persons with Benchmark Disabilities.",
+  "Application fee": "₹100. Women, SC, ST and Ex-servicemen eligible for reservation are exempted."
+ },
+ "stages": [
+  {
+   "name": "Computer Based Examination (SSC)",
+   "nature": "Objective MCQ, English and Hindi, Matriculation level – 100 questions, 100 marks; scores normalised across shifts",
+   "papers": [
+    {
+     "paper": "Part A – General Knowledge / Current Affairs",
+     "questions": 50,
+     "marks": 50,
+     "duration": "90 minutes (whole paper)",
+     "negative": "0.25 per wrong answer",
+     "note": "Minimum (normalised) CBE marks to be considered for PE&MT: Unreserved 35, SC/ST/OBC/EWS 30, ESM 25 (2025 notice)"
+    },
+    {
+     "paper": "Part B – Reasoning",
+     "questions": 25,
+     "marks": 25,
+     "negative": "0.25 per wrong answer",
+     "note": ""
+    },
+    {
+     "paper": "Part C – Numerical Ability",
+     "questions": 15,
+     "marks": 15,
+     "negative": "0.25 per wrong answer",
+     "note": ""
+    },
+    {
+     "paper": "Part D – Computer Fundamentals, MS Excel, MS Word, Communication, Internet, WWW and Web Browsers",
+     "questions": 10,
+     "marks": 10,
+     "negative": "0.25 per wrong answer",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "name": "Physical Endurance Test (Delhi Police) – Male",
+   "nature": "Qualifying; the race must be cleared first, then long jump and high jump (3 chances each)",
+   "papers": [
+    {
+     "paper": "Up to 30 years",
+     "note": "1600 m race in 6 minutes; long jump 14 feet; high jump 3'9\""
+    },
+    {
+     "paper": "Above 30 to 40 years",
+     "note": "1600 m race in 7 minutes; long jump 13 feet; high jump 3'6\""
+    },
+    {
+     "paper": "Above 40 years",
+     "note": "1600 m race in 8 minutes; long jump 12 feet; high jump 3'3\""
+    }
+   ]
+  },
+  {
+   "name": "Physical Endurance Test (Delhi Police) – Female",
+   "nature": "Qualifying; same order of events",
+   "papers": [
+    {
+     "paper": "Up to 30 years",
+     "note": "1600 m race in 8 minutes; long jump 10 feet; high jump 3'"
+    },
+    {
+     "paper": "Above 30 to 40 years",
+     "note": "1600 m race in 9 minutes; long jump 9 feet; high jump 2'9\""
+    },
+    {
+     "paper": "Above 40 years",
+     "note": "1600 m race in 10 minutes; long jump 8 feet; high jump 2'6\""
+    }
+   ]
+  },
+  {
+   "name": "Physical Measurement Test, Document Verification & Medical",
+   "nature": "Height (and chest for men) measured only for those who clear the endurance test; then DV and medical. Final merit on CBE marks.",
+   "papers": []
+  }
+ ],
+ "syllabus": [
+  {
+   "paper": "Part A – General Knowledge / Current Affairs (50 questions)",
+   "units": [
+    {
+     "title": "General awareness",
+     "topics": [
+      "Current events of national and international importance",
+      "Everyday science – observations and experience in their scientific aspect",
+      "India and its neighbouring countries"
+     ]
+    },
+    {
+     "title": "Static GK areas",
+     "topics": [
+      "Sports",
+      "History",
+      "Culture",
+      "Geography",
+      "Indian economy",
+      "General polity and the Indian Constitution",
+      "Scientific research"
+     ]
+    }
+   ]
+  },
+  {
+   "paper": "Part B – Reasoning (25 questions)",
+   "units": [
+    {
+     "title": "Mostly non-verbal analytical aptitude",
+     "topics": [
+      "Analogies; similarities and differences",
+      "Spatial visualisation and spatial orientation",
+      "Visual memory; discrimination; observation",
+      "Relationship concepts",
+      "Arithmetical reasoning and figural classification",
+      "Arithmetic number series; non-verbal series",
+      "Coding and decoding"
+     ]
+    }
+   ]
+  },
+  {
+   "paper": "Part C – Numerical Ability (15 questions)",
+   "units": [
+    {
+     "title": "Arithmetic",
+     "topics": [
+      "Number systems; computation of whole numbers; decimals and fractions; relationships between numbers",
+      "Fundamental arithmetical operations",
+      "Percentages; ratio and proportion; averages",
+      "Interest; profit and loss; discount",
+      "Mensuration",
+      "Time and distance; ratio and time; time and work"
+     ]
+    }
+   ]
+  },
+  {
+   "paper": "Part D – Computer (10 questions)",
+   "units": [
+    {
+     "title": "Word processing (MS Word)",
+     "topics": [
+      "Opening and closing documents",
+      "Text creation",
+      "Formatting text and presentation features"
+     ]
+    },
+    {
+     "title": "Spreadsheets (MS Excel)",
+     "topics": [
+      "Elements of a spreadsheet",
+      "Editing cells",
+      "Functions and formulas"
+     ]
+    },
+    {
+     "title": "Communication",
+     "topics": [
+      "Basics of e-mail",
+      "Sending and receiving e-mails and related functions"
+     ]
+    },
+    {
+     "title": "Internet, WWW and web browsers",
+     "topics": [
+      "Internet and its services",
+      "URL, HTTP, FTP",
+      "Websites and blogs",
+      "Web browsers and search engines",
+      "Chat, video conferencing and e-banking"
+     ]
+    }
+   ]
+  }
+ ],
+ "strategy": {
+  "intro": "With only 100 questions and a 0.25 penalty, Delhi Police Constable rewards accuracy. Half the paper is GK/Current Affairs, so a daily GK habit, steady reasoning practice and a short computer-basics revision can carry you to the merit list. Start physical training early – the race is the first PE&MT event and is pass/fail.",
+  "phases": [
+   {
+    "title": "Weeks 1–4: Foundation",
+    "tasks": [
+     "Read the syllabus in the official SSC notice",
+     "Start daily current affairs (30–45 minutes) and a static GK book chapter a day",
+     "Revise Class 8–10 arithmetic: percentage, ratio, average, interest, time-work, time-distance",
+     "Begin running 3–4 days a week and practise long and high jump technique"
+    ]
+   },
+   {
+    "title": "Weeks 5–9: Full coverage",
+    "tasks": [
+     "Cover history, polity, geography, economy and science for GK",
+     "Practise non-verbal reasoning daily – series, analogy, figure classification, mirror images",
+     "Study MS Word, MS Excel, e-mail and internet basics from one guide",
+     "Take topic-wise mock tests on Employment Junction after each topic"
+    ]
+   },
+   {
+    "title": "Weeks 10–12: Mocks and revision",
+    "tasks": [
+     "Attempt the full Delhi Police Constable mock test on Employment Junction twice a week",
+     "Solve previous Delhi Police Constable papers in 90 minutes",
+     "Revise current affairs of the last 8–12 months, including Delhi-related news",
+     "Men: 1600 m under 6 minutes; women: under 8 minutes – with a margin"
+    ]
+   },
+   {
+    "title": "After the CBE: PE&MT readiness",
+    "tasks": [
+     "Keep practising race, long jump and high jump",
+     "Men: get a valid LMV (motorcycle or car) licence before PE&MT",
+     "Arrange all documents and category/height-relaxation certificates in the prescribed format"
+    ]
+   }
+  ],
+  "tips": [
+   "Part A (GK/Current Affairs) is 50% of the paper – it usually decides your rank.",
+   "Negative marking is 0.25 per wrong answer; skip questions where you cannot eliminate two options.",
+   "Reasoning is mostly non-verbal – practise figure questions, not just verbal puzzles.",
+   "The Computer section (10 marks) is easy scoring with a week of focused study.",
+   "Ties are broken by Part A marks, then Part B marks, then age – one more reason to master GK and Reasoning.",
+   "Male candidates without a valid driving licence on the PE&MT date are not eligible – do not leave it for the last minute."
+  ]
+ },
+ "books": [
+  {
+   "subject": "Complete Guide",
+   "items": [
+    [
+     "Delhi Police Constable Guide",
+     "Arihant"
+    ],
+    [
+     "Delhi Police Constable Guide (Hindi)",
+     "Arihant"
+    ]
+   ]
+  },
+  {
+   "subject": "General Knowledge / Current Affairs",
+   "items": [
+    [
+     "Lucent's General Knowledge",
+     "Lucent Publications"
+    ],
+    [
+     "Lucent's Samanya Gyan (Hindi)",
+     "Lucent Publications"
+    ],
+    [
+     "General Knowledge",
+     "Manohar Pandey (Arihant)"
+    ],
+    [
+     "Samanya Gyan (Hindi)",
+     "Manohar Pandey (Arihant)"
+    ],
+    [
+     "Lucent's General Science",
+     "Lucent Publications"
+    ]
+   ]
+  },
+  {
+   "subject": "Reasoning",
+   "items": [
+    [
+     "A Modern Approach to Verbal & Non-Verbal Reasoning",
+     "R.S. Aggarwal (S. Chand)"
+    ],
+    [
+     "A New Approach to Reasoning Verbal & Non-Verbal",
+     "B.S. Sijwali & Indu Sijwali (Arihant)"
+    ],
+    [
+     "Analytical Reasoning",
+     "M.K. Pandey (BSC Publishing)"
+    ],
+    [
+     "A Modern Approach to Verbal & Non-Verbal Reasoning (Hindi)",
+     "R.S. Aggarwal (S. Chand)"
+    ]
+   ]
+  },
+  {
+   "subject": "Numerical Ability",
+   "items": [
+    [
+     "Quantitative Aptitude for Competitive Examinations",
+     "R.S. Aggarwal (S. Chand)"
+    ],
+    [
+     "Fast Track Objective Arithmetic",
+     "Rajesh Verma (Arihant)"
+    ],
+    [
+     "Class Notes Maths",
+     "Rakesh Yadav (Rakesh Yadav Readers Publication)"
+    ],
+    [
+     "Fast Track Objective Arithmetic (Hindi)",
+     "Rajesh Verma (Arihant)"
+    ],
+    [
+     "Quantitative Aptitude (Hindi)",
+     "R.S. Aggarwal (S. Chand)"
+    ]
+   ]
+  },
+  {
+   "subject": "Computer",
+   "items": [
+    [
+     "Objective Computer Awareness",
+     "Arihant"
+    ],
+    [
+     "Objective Computer Awareness (Hindi)",
+     "Arihant"
+    ],
+    [
+     "Lucent's Computer",
+     "Lucent Publications"
+    ]
+   ]
+  },
+  {
+   "subject": "Previous Year Papers",
+   "items": [
+    [
+     "Delhi Police Constable Solved Papers",
+     "Youth Competition Times"
+    ],
+    [
+     "Delhi Police Constable Solved Papers (Hindi)",
+     "Youth Competition Times"
+    ],
+    [
+     "Delhi Police Constable Previous Year Solved Papers",
+     "Kiran Prakashan"
+    ]
+   ]
+  },
+  {
+   "subject": "Practice Sets / Mock Papers",
+   "items": [
+    [
+     "Delhi Police Constable Practice Sets",
+     "Arihant"
+    ],
+    [
+     "Delhi Police Constable Practice Sets (Hindi)",
+     "Agrawal Examcart"
+    ]
+   ]
+  }
+ ],
+ "notes": [],
+ "mock_exam_keys": [
+  "delhi-police-constable"
+ ],
+ "mock_topics": [
+  "Delhi GK",
+  "Current Affairs",
+  "Static GK",
+  "Ancient History",
+  "Medieval History",
+  "Modern History",
+  "Art & Culture",
+  "Constitution & Panchayati Raj",
+  "Indian Geography",
+  "World Geography",
+  "Economy",
+  "Physics",
+  "Chemistry",
+  "Biology",
+  "Analogy",
+  "Classification",
+  "Coding-Decoding",
+  "Blood Relation",
+  "Direction",
+  "Order & Ranking",
+  "Number System",
+  "Simplification",
+  "Percentage",
+  "Profit & Loss",
+  "Simple Interest",
+  "Ratio & Proportion",
+  "Average",
+  "Time & Work",
+  "Speed Time Distance",
+  "Mensuration"
+ ],
+ "pyq_keywords": [
+  "Delhi Police"
+ ],
+ "job_search": "Delhi Police Constable",
+ "faqs": [
+  [
+   "Who conducts the Delhi Police Constable exam?",
+   "The Staff Selection Commission (SSC) conducts the Computer Based Examination and prepares the merit list; Delhi Police conducts the PE&MT, document verification and medical examination."
+  ],
+  [
+   "What is the qualification for Delhi Police Constable?",
+   "10+2 (Senior Secondary) pass. Male candidates also need a valid LMV licence (motorcycle or car) on the date of PE&MT."
+  ],
+  [
+   "What is the age limit?",
+   "18 to 25 years as on 1 July of the exam year, with 5 years' relaxation for SC/ST, 3 years for OBC and other relaxations listed in the notice."
+  ],
+  [
+   "What is the exam pattern?",
+   "One CBE of 100 questions (100 marks) in 90 minutes: GK/Current Affairs 50, Reasoning 25, Numerical Ability 15 and Computer 10. There is a 0.25 negative mark for each wrong answer."
+  ],
+  [
+   "What is the running test in Delhi Police PE&MT?",
+   "1600 metres: men up to 30 years in 6 minutes (7 minutes for 30–40, 8 above 40); women up to 30 years in 8 minutes (9 for 30–40, 10 above 40). Long jump and high jump follow."
+  ],
+  [
+   "What height is required for Delhi Police Constable?",
+   "Men 170 cm and women 157 cm, with relaxations for hill-area residents, reserved categories and wards of Delhi Police personnel as listed in the notice. Men also need a chest of 81–85 cm."
+  ],
+  [
+   "Is PE&MT counted in the final merit?",
+   "No. PE&MT is qualifying only; the final merit is based on the normalised CBE marks."
+  ],
+  [
+   "Is the Employment Junction Delhi Police mock test free?",
+   "Yes – the full Delhi Police Constable mock test, topic tests including Delhi GK and this guide are free with no login."
+  ]
+ ],
+ "sources": [
+  "https://ssc.gov.in",
+  "https://delhipolice.gov.in/RecruitmentFile/63193_NoticeConstable2025.pdf",
+  "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/important_notice_22102025.pdf",
+  "https://delhipolice.gov.in"
+ ],
+ "last_checked": "2026-11-29",
+ "linked_notes": [
+  [
+   "ssc-cgl",
+   "quantitative-aptitude"
+  ],
+  [
+   "ssc-cgl",
+   "reasoning"
+  ],
+  [
+   "ssc-cgl",
+   "general-awareness"
+  ],
+  [
+   "ibps-po",
+   "computer-awareness"
+  ]
+ ],
+ "deep": {
+  "syllabus": {
+   "intro": [
+    "The Delhi Police Constable (Executive) computer based exam has four parts with fixed question counts: Part A General Knowledge and Current Affairs (50), Part B Reasoning (25), Part C Numerical Ability (15) and Part D Computer Fundamentals (10). The SSC notice sets the paper at Matriculation level, and it is offered in English and Hindi. Half of the total marks come from GK alone.",
+    "This unusual weight changes how you should study. Most other constable exams give equal weight to maths and reasoning, but here GK carries 50 marks and maths only 15. The notice also says reasoning is principally non-verbal, and the computer part lists specific skills in MS Word, MS Excel, e-mail and internet use, which makes it very predictable. Below is a priority list built on these weights, the topics many candidates skip, and how the syllabus links to the merit and tie-breaking rules."
+   ],
+   "sections": [
+    {
+     "h": "High priority topics",
+     "points": [
+      "Part A: current events, sports, history, culture, geography, Indian economy, polity and the Constitution, and scientific research, with focus on India and its neighbouring countries as stated in the notice.",
+      "Part B: non-verbal series, analogies, figure classification, spatial visualisation and orientation, and visual memory.",
+      "Part D: MS Word formatting, MS Excel cells, functions and formulas, e-mail basics, and internet terms such as URL, HTTP, FTP and search engines.",
+      "Part C: percentage, ratio, average, interest, profit and loss, discount and time and distance."
+     ]
+    },
+    {
+     "h": "Medium and low priority topics",
+     "points": [
+      "Medium: Delhi-related GK such as Delhi's history, monuments and recent Delhi news, which help in Part A.",
+      "Medium: verbal reasoning such as coding-decoding, number series and relationship concepts.",
+      "Medium: mensuration and time and work in Part C.",
+      "Low: advanced algebra and geometry, which are not listed in the notice's numerical ability section."
+     ]
+    },
+    {
+     "h": "Topics candidates skip but should not",
+     "points": [
+      "Computer topics such as e-banking, video conferencing and blogs, which are named in the notice's syllabus for Part D.",
+      "Everyday science questions, which the notice includes under GK as matters of everyday observation in their scientific aspect.",
+      "India's neighbouring countries, which the notice mentions specifically for GK questions.",
+      "Visual memory and discrimination in reasoning, which candidates rarely practise."
+     ]
+    },
+    {
+     "h": "What the syllabus means for PE&MT and merit",
+     "points": [
+      "Only the CBE is scored; PE&MT is qualifying, so the syllabus above decides your final rank.",
+      "Part A marks are the first tie-breaker, and Part B marks the second, so GK and reasoning matter even more.",
+      "Every part carries the same 0.25 penalty for each wrong answer, so no section is safe for blind guessing.",
+      "The 2025 notice kept the same four-part structure as the previous cycle."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "Which part has the most marks in Delhi Police Constable?",
+     "Part A, General Knowledge and Current Affairs, with 50 of the 100 marks. It is also the first tie-breaker when candidates have equal marks, so it usually decides both selection and rank."
+    ],
+    [
+     "Is the reasoning section verbal or non-verbal?",
+     "The SSC notice says reasoning questions are principally of a non-verbal type, covering analogies, figure classification, spatial visualisation, orientation, visual memory and non-verbal series, along with some coding and number series."
+    ],
+    [
+     "What computer topics are asked in Delhi Police?",
+     "Part D covers MS Word (opening, formatting, text creation), MS Excel (cells, functions, formulas), e-mail, and internet terms such as URL, HTTP, FTP, websites, blogs, search engines, chat, video conferencing and e-banking."
+    ],
+    [
+     "Is Delhi GK asked in the exam?",
+     "The notice does not list Delhi GK as a separate topic, but questions on Delhi's history, monuments and current events can appear in Part A. Preparing Delhi-related facts is a useful addition to national GK."
+    ]
+   ]
+  },
+  "exam-pattern": {
+   "intro": [
+    "SSC conducts the Delhi Police Constable exam as one computer based test of 100 questions for 100 marks in 90 minutes. There is a 0.25 mark penalty for every wrong answer. The test is held in many shifts, so SSC normalises the scores, and these normalised marks are used for shortlisting and the final merit. The questions are at Matriculation level, and you can view them in English or Hindi.",
+    "Shortlisted candidates, around 12 times the vacancies, go to Delhi for the Physical Endurance and Measurement Test (PE&MT) and document verification by Delhi Police. PE&MT is qualifying only. The final merit is prepared category-wise and separately for men and women, based on CBE marks. Understanding this flow shows that every mark in the CBE counts, while the physical tests only need to be cleared."
+   ],
+   "sections": [
+    {
+     "h": "How marks become the final merit",
+     "points": [
+      "Minimum normalised CBE marks for shortlisting in the 2025 notice: Unreserved 35, SC/ST/OBC/EWS 30, ex-servicemen 25.",
+      "About 12 times the vacancies are called for PE&MT and document verification based on CBE merit.",
+      "NCC certificate holders get a bonus of 5% (C), 3% (B) or 2% (A) of the maximum marks.",
+      "Final merit is on aggregate CBE marks; ties are broken by Part A marks, then Part B marks, then the older candidate, then the alphabetical order of names."
+     ]
+    },
+    {
+     "h": "What each part tests",
+     "points": [
+      "Part A (50 marks) tests general awareness and current events, with no special subject study needed.",
+      "Part B (25 marks) tests pattern recognition, mostly through non-verbal questions.",
+      "Part C (15 marks) tests basic arithmetic speed at Matriculation level.",
+      "Part D (10 marks) tests practical knowledge of computers, Word, Excel, e-mail and the internet."
+     ]
+    },
+    {
+     "h": "Time plan for 90 minutes",
+     "points": [
+      "Start with Part A (about 20 minutes), since GK answers are quick if you know them.",
+      "Then Part D (about 5 minutes) for easy computer marks.",
+      "Then Part B (about 25 minutes) and Part C (about 25 minutes).",
+      "Keep 10 to 15 minutes to review marked questions."
+     ]
+    },
+    {
+     "h": "Common mistakes in this format",
+     "points": [
+      "Guessing all unknown GK questions; with a 0.25 penalty, four wrong guesses cancel one correct answer.",
+      "Ignoring Part D because it has only 10 marks, even though it is the easiest to score fully.",
+      "Underestimating the PE&MT race, which must be cleared before the jumps; there is no appeal against the endurance test.",
+      "Men arriving at PE&MT without a valid LMV driving licence, which ends their candidature."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "How is the tie broken in Delhi Police Constable merit?",
+     "As per the 2025 notice, ties in CBE scores are broken first by Part A marks, then by Part B marks, then by date of birth with the older candidate placed higher, and finally by alphabetical order of names."
+    ],
+    [
+     "How many candidates are called for PE&MT?",
+     "About 12 times the number of vacancies, category-wise, based on normalised CBE marks, as per the 2025 notice. Candidates must also meet the minimum marks: 35 for Unreserved, 30 for SC/ST/OBC/EWS and 25 for ex-servicemen."
+    ],
+    [
+     "Does NCC give extra marks in Delhi Police?",
+     "Yes. NCC C certificate holders get 5%, B certificate 3% and A certificate 2% of the maximum marks as a bonus, as per the 2025 notice. The certificate must be valid as on the closing date of the application."
+    ],
+    [
+     "Can I appeal against the PE&MT result?",
+     "Candidates unhappy with height or chest measurement can appeal on the same day to the appellate authority through the presiding officer. There is no appeal against disqualification in the race, long jump or high jump."
+    ]
+   ]
+  },
+  "eligibility": {
+   "intro": [
+    "Delhi Police Constable (Executive) is open to candidates from all over India. You need 10+2 pass by the closing date, an age of 18 to 25 years as on 1 July of the exam year, and, for men, a valid LMV driving licence (motorcycle or car) on the date of PE&MT. Learner's licences are not accepted. Women do not need a licence. Relaxations in age and qualification exist for some groups, as shown below.",
+    "Physical standards include a height of 170 cm for men and 157 cm for women, and a chest of 81 to 85 cm for men, with relaxations for hill-area residents, ST candidates and wards of Delhi Police personnel. The post is not identified as suitable for Persons with Benchmark Disabilities, so PwBD candidates cannot apply. Below are age examples, documents and common reasons for rejection."
+   ],
+   "sections": [
+    {
+     "h": "How age is calculated",
+     "points": [
+      "Age is counted as on 1 July of the exam year; for the 2025 exam, 1 July 2025.",
+      "Worked example: for the 2025 exam, a UR candidate must be born between 2 July 2000 and 1 July 2007; someone born on 10 October 2000 is eligible, but someone born on 30 June 2000 is not.",
+      "SC/ST get 5 years and OBC 3 years of relaxation, so an OBC candidate could be born from 2 July 1997.",
+      "Wards of Delhi Police personnel and MTS can apply up to 29 years; departmental candidates with 3 years of service up to 40 (UR/EWS), 43 (OBC) or 45 (SC/ST)."
+     ]
+    },
+    {
+     "h": "Physical and post-wise differences",
+     "points": [
+      "Men's height 170 cm and women's 157 cm; men's height relaxed by 5 cm for hill-area, North-East, ST and sons of Delhi Police personnel.",
+      "Women's height relaxed by 2 cm for hill-area residents and SC/ST, and by 5 cm for daughters of Delhi Police personnel.",
+      "Separate posts exist for ex-servicemen (Others) and ex-servicemen (Commando), with their own vacancies.",
+      "The race, long jump and high jump standards change with age group: up to 30, above 30 to 40, and above 40 years."
+     ]
+    },
+    {
+     "h": "Documents checked at DV",
+     "points": [
+      "Matriculation certificate for date of birth and the 10+2 certificate.",
+      "Driving licence (motorcycle or car) for men.",
+      "Caste or category certificate, Hill Area certificate (Annexure-IX), and Wards certificate (Annexure-XIII) where claimed.",
+      "NCC certificate, sports certificate, ex-servicemen papers, and NOC if already employed in government."
+     ]
+    },
+    {
+     "h": "Common reasons for rejection",
+     "points": [
+      "Men without a valid permanent LMV licence on the PE&MT date.",
+      "Photographs that do not match the specimen in the notice, unless the form was submitted through Aadhaar-based authentication.",
+      "Claiming a relaxation without the certificate in the format given in the notice's annexures.",
+      "Not meeting height or chest standards measured by Delhi Police."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "Can candidates from any state apply for Delhi Police Constable?",
+     "Yes. The exam is open to Indian citizens from all states. There is no Delhi domicile requirement. Reservation follows central government rules, so OBC candidates need a central list OBC-NCL certificate."
+    ],
+    [
+     "Is a driving licence needed for women?",
+     "No. Only male candidates must have a valid LMV licence (motorcycle or car) on the date of PE&MT. Women candidates do not need a driving licence for this post as per the notice."
+    ],
+    [
+     "Can PwBD candidates apply for Delhi Police Constable?",
+     "No. The 2025 notice says the post is not identified as suitable for Persons with Benchmark Disabilities, so PwBD candidates are not eligible to apply for this examination. Check the notice of each new cycle for any change."
+    ],
+    [
+     "What is the age limit for wards of Delhi Police personnel?",
+     "Sons and daughters of serving, retired or deceased Delhi Police personnel and Delhi Police MTS can apply up to 29 years of age. They also get relaxation in height, chest and educational qualification as listed in the notice."
+    ]
+   ]
+  },
+  "preparation-strategy": {
+   "intro": [
+    "Delhi Police Constable preparation should be built around GK, which carries half the marks, while keeping reasoning sharp and finishing the computer part early. Maths has only 15 marks, so it needs steady practice but not as many hours as in other constable exams. The physical endurance test is qualifying, but the race must be cleared before the jumps. Failing the race ends the PE&MT, so train for it from the start.",
+    "Since PE&MT is held in Delhi only, outstation candidates should plan travel and training well in advance. Previous Delhi Police papers are the best guide for GK and non-verbal reasoning question styles. Below are daily timetables, plans for first and repeat attempts, a last-month plan and tips on using past papers. Adjust the hours to your weak parts, but keep GK as a daily habit."
+   ],
+   "sections": [
+    {
+     "h": "Sample daily timetable",
+     "points": [
+      "Full-time aspirant: 6:00 to 7:00 running and jump practice, 8:00 to 10:00 static GK, 10:30 to 11:30 current affairs, 12:00 to 1:30 non-verbal reasoning, 3:00 to 4:00 numerical ability, 4:30 to 5:00 computer basics, 7:00 to 8:00 sectional test.",
+      "Working aspirant: 30 minutes running before work, 45 minutes GK during travel, 45 minutes reasoning or maths in the evening, and 15 minutes computer revision.",
+      "Weekends: one full 100-question mock and a timed 1600 m run.",
+      "Give at least half your study time to Part A throughout."
+     ]
+    },
+    {
+     "h": "First attempt vs repeat attempt",
+     "points": [
+      "First attempt: complete Part D (computer) in the first two weeks, as it is a short and fixed syllabus.",
+      "Repeat attempt: check your earlier Part A and Part B scores, since they are the tie-breakers.",
+      "If you failed the race earlier, start training three months before the CBE.",
+      "Men should get their LMV licence early, as it is needed by the PE&MT date."
+     ]
+    },
+    {
+     "h": "Last 30 days plan",
+     "points": [
+      "Days 1 to 20: one full mock every day and revision of GK mistakes.",
+      "Days 21 to 27: revise current affairs of the last 8 to 12 months and computer notes.",
+      "Days 28 to 30: two light mocks and rest.",
+      "Keep running daily to maintain stamina for the 1600 m race."
+     ]
+    },
+    {
+     "h": "Using previous year papers",
+     "points": [
+      "Solve Delhi Police Constable papers from recent cycles in 90 minutes with 0.25 negative marking.",
+      "List repeated GK facts and revise them in the last week.",
+      "Note the types of non-verbal reasoning questions that appear most often.",
+      "Use computer questions from past papers to build a short revision sheet."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "How long does it take to prepare for Delhi Police Constable?",
+     "Most candidates need three to four months for the CBE if they read GK daily. Physical training for the race and jumps also needs about two to three months, so start both together."
+    ],
+    [
+     "Should I give more time to GK or maths?",
+     "GK. Part A has 50 marks and is the first tie-breaker, while maths has only 15 marks. Spend about half your study time on GK and current affairs, and keep maths practice short but regular."
+    ],
+    [
+     "Can working candidates clear Delhi Police Constable?",
+     "Yes. Use travel time for current affairs and GK, evenings for reasoning and maths, and weekends for full mocks and timed runs. Two to three focused hours a day are usually enough."
+    ],
+    [
+     "How should I use Delhi Police previous papers?",
+     "Solve them under exam timing with 0.25 negative marking, list repeated GK facts and reasoning types, and use them as your final revision notes. They also show the level of computer questions."
+    ]
+   ]
+  },
+  "books": {
+   "intro": [
+    "Delhi Police Constable needs one strong GK source, a non-verbal reasoning book, a basic maths book and a short computer guide. Lucent's General Knowledge covers most static GK, and a monthly current affairs source fills the rest of Part A. Since the paper is at Matriculation level, you do not need advanced books. A few well-chosen books, revised more than once, are enough for all four parts of the paper.",
+    "Below is how to use each recommended book for this exam, which chapters matter, what to skip, and in what order to read them. We also list free official resources that match the exam, so you can save money and spend more time on practice and revision. Remember that books only build the base; most of your score gains will come from mocks and previous papers."
+   ],
+   "sections": [
+    {
+     "h": "How to use each listed book",
+     "points": [
+      "Lucent's General Knowledge: focus on history, polity, geography, economy and general science; read sports and awards sections too.",
+      "R.S. Aggarwal Verbal and Non-Verbal Reasoning: give more time to the non-verbal part (series, analogy, classification, mirror and water images, paper folding).",
+      "R.S. Aggarwal Quantitative Aptitude: do only arithmetic chapters listed in the notice; skip algebra and geometry.",
+      "Arihant Objective Computer Awareness: read chapters on MS Word, MS Excel, e-mail and the internet; skip deep hardware and programming.",
+      "Arihant Delhi Police Constable Guide: use it for practice sets and a final overview."
+     ]
+    },
+    {
+     "h": "Reading order",
+     "points": [
+      "Weeks 1 to 2: computer book chapters for Part D.",
+      "Weeks 3 to 8: Lucent's GK with daily current affairs.",
+      "Weeks 3 to 8 alongside: non-verbal reasoning and basic arithmetic.",
+      "Weeks 9 onwards: practice sets, previous papers and mocks."
+     ]
+    },
+    {
+     "h": "Free official resources",
+     "points": [
+      "ssc.gov.in publishes the notice, answer keys and results.",
+      "delhipolice.gov.in publishes PE&MT schedules and admit cards.",
+      "NCERT books at ncert.nic.in help with basic science and social science facts.",
+      "Press Information Bureau releases are useful for current affairs."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "Is Lucent enough for Delhi Police GK?",
+     "Lucent covers most static GK, but add a monthly current affairs source for the last 8 to 12 months and some Delhi-related facts. Together with previous papers, this covers most of Part A."
+    ],
+    [
+     "Do I need a computer book for Delhi Police?",
+     "Yes, a short one. Part D has 10 marks and a fixed syllabus of MS Word, MS Excel, e-mail and the internet. A small book or a set of notes is enough, and it is the easiest 10 marks in the paper."
+    ],
+    [
+     "Which reasoning book is best for Delhi Police?",
+     "R.S. Aggarwal's Verbal and Non-Verbal Reasoning is a good choice. Focus more on the non-verbal part, as the SSC notice says reasoning questions are principally non-verbal. Practise figure series, analogies and classification daily for speed."
+    ],
+    [
+     "When should I stop reading books and start mocks?",
+     "After about two months, when you have covered all four parts once. From then on, use mocks and previous papers as your main practice and go back to books only for weak topics."
+    ]
+   ]
+  },
+  "mock-tests": {
+   "intro": [
+    "Mocks for Delhi Police Constable should match the real CBE: 100 questions in 90 minutes, with GK 50, Reasoning 25, Numerical Ability 15 and Computer 10, and a 0.25 penalty for wrong answers. Since about 12 times the vacancies move to PE&MT and the final merit is on CBE marks, every mark you save in mocks counts. Mocks also train you to handle the switch between GK recall, figure reasoning and calculation within one sitting.",
+    "Our free Delhi Police Constable full mock follows the four-part pattern, and topic-wise tests cover Delhi GK, current affairs, history, polity, geography, science, reasoning and arithmetic. Below is when to start, how many to take, how to analyse each mock part by part and how to plan your attempt. All of these tests are free to use, with no login needed."
+   ],
+   "sections": [
+    {
+     "h": "When to start and how many",
+     "points": [
+      "Start topic-wise tests in week two, after each chapter.",
+      "Start full mocks after six to eight weeks, when all four parts are covered.",
+      "Take about 25 to 30 full mocks and 10 or more previous papers.",
+      "In the last month, take mocks at the same time as your exam shift."
+     ]
+    },
+    {
+     "h": "How to analyse a Delhi Police mock",
+     "points": [
+      "Check Part A and Part B scores first, since they are the tie-breakers.",
+      "List wrong GK answers and add them to a revision sheet.",
+      "In Part D, aim for full marks; any mistake there means a topic gap.",
+      "Count marks lost to negative marking; with 0.25 per error, more than 2 marks lost means too much guessing."
+     ]
+    },
+    {
+     "h": "Attempt strategy",
+     "points": [
+      "Part A: attempt questions you know or can narrow down to two options.",
+      "Part B: attempt most questions, as non-verbal reasoning is usually accurate with practice.",
+      "Part C: attempt all 15 if your basics are strong.",
+      "Part D: attempt all 10 after revising the computer syllabus."
+     ]
+    },
+    {
+     "h": "Using our free tests",
+     "points": [
+      "Take the full Delhi Police Constable mock as a baseline, then every two weeks.",
+      "Use the Delhi GK and Current Affairs topic tests weekly to keep Part A fresh.",
+      "Use reasoning topic tests like Analogy and Classification to build speed.",
+      "Use arithmetic topic tests like Percentage and Profit & Loss after each chapter."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "How many mocks should I take for Delhi Police Constable?",
+     "About 25 to 30 full mocks and 10 previous papers is a good target. Analyse each mock part by part and revise mistakes before the next one. Track your Part A and Part B scores over time, since they decide ties."
+    ],
+    [
+     "What is a good score in a Delhi Police mock?",
+     "There is no official safe score, as cut-offs vary by category and cycle. As a working target, aim for 70 or more out of 100 with very few negative marks, well above the minimum of 35 for Unreserved."
+    ],
+    [
+     "Are the free Delhi Police mocks like the real exam?",
+     "Yes. The full mock follows the four-part pattern with 100 questions and 0.25 negative marking. Use a 90-minute timer and take it in one sitting to get the real feel."
+    ],
+    [
+     "Should I also use the SSC official mock?",
+     "If SSC provides a mock link before the exam, try it once to learn the screen layout and buttons. It helps you avoid wasting time on the interface on exam day."
+    ]
+   ]
+  }
+ }
+}

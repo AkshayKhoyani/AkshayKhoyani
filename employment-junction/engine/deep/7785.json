@@ -1,0 +1,39 @@
+{
+ "id": 7785,
+ "source_url": "https://cdn.s3waas.gov.in/s313f3cf8c531952d72e5847c4183e6910/uploads/2026/12/17972381925554.pdf",
+ "org_full": "District Child Protection Unit, Chennai (Department of Children Welfare and Special Services), Chennai District Collectorate",
+ "org_about": "The District Child Protection Unit (DCPU), Chennai functions under the Department of Children Welfare and Special Services, Tamil Nadu, and runs the District Child Helpline and a Railway Kiosk. The recruitment was announced by the Chennai District Collector through a press release of the District Information and Public Relations Office.",
+ "state": "Tamil Nadu",
+ "posting_area": "District Child Helpline and Railway Kiosk under DCPU, Chennai",
+ "advt_no": "P.R. No. 255",
+ "advt_date": "2026-12-13",
+ "posts_total": 10,
+ "post_breakdown": [{"post": "Supervisor", "count": 3}, {"post": "Counsellor", "count": 1}, {"post": "Case Worker", "count": 6}],
+ "category_breakdown": [],
+ "pay": {"text": "Consolidated: Supervisor Rs.21,000; Counsellor Rs.23,000; Case Worker Rs.18,000", "level": "Consolidated pay", "basic_min": 18000, "basic_max": 23000, "scale_type": "other"},
+ "age": {"cutoff_date": null, "min": null, "max": [{"category": "All posts", "max": 42}], "notes": "Age not exceeding 42 years for each post; cut-off date not stated."},
+ "domicile_rule": null,
+ "education": "Supervisor: Graduate, preferably B.A. in Social Work/Computer Sciences/Information Technology/Community Sociology/Social Sciences from a recognised university; computer proficiency; weightage for experience; preference for emergency helpline experience. Counsellor: Graduate in Social Work/Sociology/Psychology/Public Health/Counselling from a recognised university OR PG Diploma in Counselling and Communication; at least 1 year working experience with Govt./NGO preferably in Women & Child Development; computer proficiency. Case Worker: 12th passed from a recognised board; good communication skills; weightage for experience.",
+ "physical_standards": null,
+ "selection_stages": [{"stage": "Merit and experience", "details": "Appointment purely based on merit and experience; Government's decision final"}],
+ "exam_pattern": [],
+ "exam_duration": null, "negative_marking": null, "qualifying_marks": null,
+ "fee": [],
+ "key_dates": [{"event": "Press release", "date": "2026-12-13"}, {"event": "Last date for receipt of applications", "date": "Within fifteen days from the date of the press release, before 5:45 pm"}],
+ "documents": ["Filled application in prescribed format (from chennai.nic.in)", "Passport size photo", "Self-attested xerox copies of required certificates", "Police Verification Certificate at the time of joining (selected candidates)"],
+ "photo_signature": "Passport size photo",
+ "gotchas": [
+  "Application must reach the DCPU Chennai-North office within fifteen days of the press release, before 5:45 pm; late applications are not accepted.",
+  "Application format must be downloaded from chennai.nic.in.",
+  "Incomplete, improperly filled or non-qualified applications are rejected.",
+  "Counsellor needs at least 1 year of Govt./NGO experience.",
+  "Selected candidates must submit a Police Verification Certificate at joining."
+ ],
+ "page_errors": [],
+ "evidence": [
+  {"fact": "P.R. No. 255 dated 13.12.2026; posts 3+1+6; pay 21000/23000/18000; age 42", "where": "notice page 1"},
+  {"fact": "Apply by post within 15 days before 5:45 pm to DCPO, No.300 Purasaiwalkam High Road, Kellys, Chennai-600010", "where": "notice page 1"},
+  {"fact": "Selection on merit and experience; police verification at joining", "where": "notice page 1"}
+ ],
+ "not_found": ["application fee", "age cut-off date", "category-wise reservation", "minimum age"]
+}

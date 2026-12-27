@@ -1,0 +1,1 @@
+{"id": 6030, "skip": true, "reason": "Official notice not reachable on retry (https://www.indiaseeds.com/career/2026Rec/RecAdv2026.pdf): curl to www.indiaseeds.com fails with 'Connection reset by peer' (curl rc 35) on two attempts, and WebFetch returns HTTP 503. D/pdfs/6030.txt does not exist. Page 6030 duplicates 6234 (same NSCL notice)."}

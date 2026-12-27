@@ -1,0 +1,90 @@
+{
+ "state": "Odisha",
+ "overview": [
+  "Odisha has three main recruiting commissions, and knowing which one handles your post saves a lot of confusion. The Odisha Public Service Commission (OPSC) runs the Odisha Civil Services exam and recruits medical officers, lecturers and other Group A and B officers. The Odisha Staff Selection Commission (OSSC) handles many Group B and C posts at state level through exams like the Combined Recruitment Examination and Combined Technical Services exam.",
+  "The third body, the Odisha Subordinate Staff Selection Commission (OSSSC), focuses on district-level Group C posts such as Revenue Inspector, Amin, Junior Assistant, forest guard and similar field jobs. Police constables and sub-inspectors are recruited through the Odisha Police recruitment process, and the Orissa High Court hires its own staff.",
+  "Odia language is the key local condition. Most Odisha government notices require that the candidate can read, write and speak Odia, usually proven by passing Odia as a subject in school or passing an Odia test. Reservation for SC, ST and SEBC applies only to people belonging to Odisha."
+ ],
+ "bodies": [
+  {
+   "name": "Odisha Public Service Commission",
+   "short": "OPSC",
+   "site": "https://www.opsc.gov.in",
+   "recruits": "Odisha Civil Services, medical officers, lecturers, other Group A and B posts"
+  },
+  {
+   "name": "Odisha Staff Selection Commission",
+   "short": "OSSC",
+   "site": "https://www.ossc.gov.in",
+   "recruits": "Group B and C state-level posts via combined recruitment and technical exams"
+  },
+  {
+   "name": "Odisha Subordinate Staff Selection Commission",
+   "short": "OSSSC",
+   "site": "https://www.osssc.gov.in",
+   "recruits": "District-level Group C posts: RI, Amin, Junior Assistant, forest guard etc."
+  },
+  {
+   "name": "Odisha Police",
+   "short": "Odisha Police",
+   "site": "https://odishapolice.gov.in",
+   "recruits": "Constable, sub-inspector and other police recruitment"
+  },
+  {
+   "name": "Orissa High Court",
+   "short": "OHC",
+   "site": "https://www.orissahighcourt.nic.in",
+   "recruits": "High Court staff such as assistants, stenographers, drivers"
+  }
+ ],
+ "local_rules": [
+  "Most notices require knowledge of Odia: usually having passed Odia as a subject at ME school standard or above, or passing an Odia test conducted by the Board of Secondary Education, Odisha.",
+  "SC, ST and SEBC reservation is given only to candidates who belong to Odisha; others apply as unreserved.",
+  "Upper age relaxation for reserved categories, women and persons with disabilities follows Odisha government rules and is stated in each notice.",
+  "OSSC and OSSSC posts are often filled district-wise or by cadre, so read the preference rules carefully before filling the form."
+ ],
+ "prep_tips": [
+  "Prepare Odisha history: the Kalinga war, Kharavela's Hathigumpha inscription, the Paika rebellion of 1817 and the creation of Odisha province on 1 April 1936.",
+  "Learn Odisha geography: Mahanadi and Hirakud dam, Chilika lake, Simlipal and Bhitarkanika, and the mineral belt of Keonjhar and Sundargarh.",
+  "Revise culture and heritage: Konark Sun Temple, Jagannath Puri and Rath Yatra, Odissi dance and Pattachitra art.",
+  "Practise Odia grammar and comprehension if your exam has an Odia paper."
+ ],
+ "faq": [
+  [
+   "What is the difference between OSSC and OSSSC?",
+   "OSSC mainly fills state-level Group B and C posts, while OSSSC fills subordinate posts at district level such as RI, Amin and Junior Assistant."
+  ],
+  [
+   "I studied outside Odisha. Can I still meet the Odia language condition?",
+   "Usually yes, by passing the Odia test conducted by the Board of Secondary Education, Odisha, if the notice allows it."
+  ],
+  [
+   "Who recruits Odisha Civil Services officers?",
+   "OPSC, through the Odisha Civil Services Examination with prelims, mains and interview."
+  ]
+ ],
+ "verified_sites": [
+  {
+   "url": "https://www.opsc.gov.in",
+   "http_status": 0,
+   "note": "blocked for datacenter IPs (connection reset); official domain confirmed via web search"
+  },
+  {
+   "url": "https://www.ossc.gov.in",
+   "http_status": 200
+  },
+  {
+   "url": "https://www.osssc.gov.in",
+   "http_status": 200
+  },
+  {
+   "url": "https://odishapolice.gov.in",
+   "http_status": 0,
+   "note": "blocked for datacenter IPs (connection reset); official domain confirmed via web search (not independently confirmed by search)"
+  },
+  {
+   "url": "https://www.orissahighcourt.nic.in",
+   "http_status": 200
+  }
+ ]
+}

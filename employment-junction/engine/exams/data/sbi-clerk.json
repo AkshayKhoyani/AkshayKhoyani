@@ -1,0 +1,918 @@
+{
+ "slug": "sbi-clerk",
+ "name": "SBI Clerk – Recruitment of Junior Associates (Customer Support & Sales)",
+ "short": "SBI Clerk",
+ "group": "Banking",
+ "order": 40,
+ "body": "State Bank of India – Central Recruitment & Promotion Department (CRPD)",
+ "website": "https://sbi.co.in/web/careers",
+ "tagline": "Clerk jobs in India's largest bank – free SBI Clerk (Junior Associate) guide: pattern, syllabus, strategy, books and mock tests.",
+ "about": [
+  "SBI Clerk is the recruitment of Junior Associates (Customer Support & Sales) in the clerical cadre of the State Bank of India, conducted by the bank's Central Recruitment & Promotion Department. The 2026–27 advertisement (CRPD/CR/2026-27/17) notified thousands of regular vacancies plus backlog vacancies across SBI circles.",
+  "Recruitment is State/UT-wise: you apply for one State/UT only and must know its specified local language. Selection has an online Preliminary exam, an online Main exam and, for those who did not study the local language in Class 10 or 12, a Local Language Proficiency Test. There is no interview – the final merit list is made only from the Main exam marks.",
+  "A Junior Associate starts on a basic pay of ₹26,730 (₹24,050 plus two advance increments for graduates) in the scale ₹24,050–64,480; the advertisement estimated total starting emoluments of about ₹46,000 a month in a metro like Mumbai. Inter-state/inter-circle transfer is not allowed for the first five years, so choose your State carefully."
+ ],
+ "posts": [
+  "Junior Associate (Customer Support & Sales) – clerical cadre, State Bank of India"
+ ],
+ "calendar": [
+  [
+   "Notification & online application",
+   "usually August (2026: 11–31 August)"
+  ],
+  [
+   "Pre-Exam Training (SC/ST/OBC/ex-servicemen/PwBD)",
+   "usually before Prelims"
+  ],
+  [
+   "Preliminary exam",
+   "usually September"
+  ],
+  [
+   "Main exam",
+   "usually November"
+  ],
+  [
+   "Final result & Local Language Test",
+   "usually early next year"
+  ]
+ ],
+ "eligibility": {
+  "Qualification": "Graduation in any discipline from a recognised university or an equivalent qualification. Final-year/semester students may apply provisionally but must show proof of passing by the date in the advertisement (31.12.2026 for the 2026–27 cycle).",
+  "Local language": "You must be proficient (read, write, speak, understand) in the specified local language of the State/UT you apply for. A Class 10 or 12 mark sheet showing that language exempts you from the language test.",
+  "Age limit": "20 to 28 years (2026–27: as on 01.04.2026). Upper age relaxation: OBC 3 years, SC/ST 5 years, PwBD 10 years (Gen/EWS), 13 years (OBC), 15 years (SC/ST), plus relaxations for ex-servicemen, widows/divorced women and trained SBI apprentices as per the advertisement.",
+  "Who cannot apply": "Candidates already working in SBI's clerical cadre, and those who resigned from SBI's clerical cadre, are not eligible as per the advertisement.",
+  "Application fee": "₹750 for General/OBC/EWS; nil for SC/ST/PwBD/XS/DXS (2026–27) – check the latest advertisement."
+ },
+ "stages": [
+  {
+   "name": "Phase I – Preliminary Examination (online)",
+   "nature": "Objective, 100 marks, 1 hour, separately timed sections. No minimum qualifying marks for sections or total; about 10 times the vacancies (category-wise) are shortlisted for Mains on aggregate marks.",
+   "papers": [
+    {
+     "paper": "English Language",
+     "questions": 30,
+     "marks": 30,
+     "duration": "20 minutes",
+     "negative": "1/4 of the marks of the question",
+     "note": "Medium: English"
+    },
+    {
+     "paper": "Numerical Ability",
+     "questions": 35,
+     "marks": 35,
+     "duration": "20 minutes",
+     "negative": "1/4 of the marks of the question",
+     "note": "English, Hindi and the language(s) listed for your State/UT"
+    },
+    {
+     "paper": "Reasoning Ability",
+     "questions": 35,
+     "marks": 35,
+     "duration": "20 minutes",
+     "negative": "1/4 of the marks of the question",
+     "note": "English, Hindi and the language(s) listed for your State/UT"
+    }
+   ]
+  },
+  {
+   "name": "Phase II – Main Examination (online)",
+   "nature": "Objective – 190 questions, 200 marks, 2 hours 40 minutes, separately timed. Minimum aggregate percentage as decided by the bank (5% relaxation for SC/ST/OBC/PwBD/XS/DXS); no sectional minimum. Final merit is State-wise and category-wise on Mains marks only.",
+   "papers": [
+    {
+     "paper": "General / Financial Awareness",
+     "questions": 50,
+     "marks": 50,
+     "duration": "35 minutes",
+     "negative": "1/4 of the marks of the question",
+     "note": ""
+    },
+    {
+     "paper": "General English",
+     "questions": 40,
+     "marks": 40,
+     "duration": "35 minutes",
+     "negative": "1/4 of the marks of the question",
+     "note": "Medium: English"
+    },
+    {
+     "paper": "Quantitative Aptitude",
+     "questions": 50,
+     "marks": 50,
+     "duration": "45 minutes",
+     "negative": "1/4 of the marks of the question",
+     "note": ""
+    },
+    {
+     "paper": "Reasoning Ability & Computer Aptitude",
+     "questions": 50,
+     "marks": 60,
+     "duration": "45 minutes",
+     "negative": "1/4 of the marks of the question",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "name": "Phase III – Local Language Proficiency Test (LLPT)",
+   "nature": "Only for provisionally selected candidates who did not study the specified local language in Class 10 or 12. Non-verbal objective (3 passages, 15 questions, 15 marks), non-verbal subjective (3 passages, 15 questions, 15 marks) and a verbal test (20 marks); minimum qualifying marks in each test as decided by the bank. Failing means no appointment.",
+   "papers": []
+  }
+ ],
+ "syllabus": [
+  {
+   "paper": "Prelims – English Language",
+   "units": [
+    {
+     "title": "Reading Comprehension",
+     "topics": [
+      "Short passages with inference and vocabulary questions"
+     ]
+    },
+    {
+     "title": "Grammar",
+     "topics": [
+      "Error spotting",
+      "Sentence improvement",
+      "Fill in the blanks"
+     ]
+    },
+    {
+     "title": "Verbal ability",
+     "topics": [
+      "Cloze test",
+      "Para jumbles",
+      "Word usage"
+     ]
+    }
+   ]
+  },
+  {
+   "paper": "Prelims – Numerical Ability",
+   "units": [
+    {
+     "title": "Calculation",
+     "topics": [
+      "Simplification and approximation",
+      "Number series"
+     ]
+    },
+    {
+     "title": "Data Interpretation",
+     "topics": [
+      "Table, bar, line and pie chart DI"
+     ]
+    },
+    {
+     "title": "Arithmetic",
+     "topics": [
+      "Percentage, ratio, average, ages",
+      "Profit & loss, simple and compound interest",
+      "Time & work, speed, time & distance",
+      "Mixture & alligation, mensuration basics"
+     ]
+    }
+   ]
+  },
+  {
+   "paper": "Prelims – Reasoning Ability",
+   "units": [
+    {
+     "title": "Puzzles and seating",
+     "topics": [
+      "Linear, circular, floor and box puzzles"
+     ]
+    },
+    {
+     "title": "Other topics",
+     "topics": [
+      "Syllogism",
+      "Inequality",
+      "Blood relations",
+      "Direction sense",
+      "Order & ranking",
+      "Coding-decoding",
+      "Alphanumeric series"
+     ]
+    }
+   ]
+  },
+  {
+   "paper": "Mains – General / Financial Awareness",
+   "units": [
+    {
+     "title": "Current affairs",
+     "topics": [
+      "National and international news of the last 6 months",
+      "Awards, appointments, sports, summits"
+     ]
+    },
+    {
+     "title": "Banking and finance",
+     "topics": [
+      "RBI and monetary policy",
+      "Banking terms, accounts, digital payments",
+      "Government financial inclusion schemes",
+      "Regulators and financial institutions"
+     ]
+    },
+    {
+     "title": "Static GK",
+     "topics": [
+      "Bank headquarters and taglines, capitals and currencies, important days"
+     ]
+    }
+   ]
+  },
+  {
+   "paper": "Mains – General English",
+   "units": [
+    {
+     "title": "Reading and vocabulary",
+     "topics": [
+      "RC passages, cloze test, fillers"
+     ]
+    },
+    {
+     "title": "Grammar and structure",
+     "topics": [
+      "Error detection, sentence correction, para jumbles, connectors"
+     ]
+    }
+   ]
+  },
+  {
+   "paper": "Mains – Quantitative Aptitude",
+   "units": [
+    {
+     "title": "Data Interpretation",
+     "topics": [
+      "Mixed graphs and caselet DI"
+     ]
+    },
+    {
+     "title": "Arithmetic and calculation",
+     "topics": [
+      "All arithmetic chapters at Mains level",
+      "Number series, approximation, quadratic equations",
+      "Probability and permutation–combination basics"
+     ]
+    }
+   ]
+  },
+  {
+   "paper": "Mains – Reasoning Ability & Computer Aptitude",
+   "units": [
+    {
+     "title": "Reasoning",
+     "topics": [
+      "Puzzles and seating arrangement",
+      "Syllogism, inequality, coding-decoding, input-output",
+      "Statement-based logical reasoning, data sufficiency"
+     ]
+    },
+    {
+     "title": "Computer Aptitude",
+     "topics": [
+      "Computer fundamentals, hardware and software",
+      "MS Office, internet and e-mail",
+      "Networking and cyber security basics, shortcuts and abbreviations"
+     ]
+    }
+   ]
+  },
+  {
+   "paper": "Local Language Proficiency Test",
+   "units": [
+    {
+     "title": "Specified local language of the State/UT",
+     "topics": [
+      "Reading passages and answering questions",
+      "Written answers in the language",
+      "Speaking/verbal test"
+     ]
+    }
+   ]
+  }
+ ],
+ "strategy": {
+  "intro": "SBI Clerk Prelims has no sectional cut-off, but the Mains is long (190 questions) and decides the final merit, so speed and stamina both matter. A 4–5 month plan works for most graduates.",
+  "phases": [
+   {
+    "title": "Month 1: Basics",
+    "tasks": [
+     "Learn tables, squares, cubes and percentage–fraction values",
+     "Practise simplification, approximation and number series daily",
+     "Cover basic reasoning topics and grammar rules"
+    ]
+   },
+   {
+    "title": "Month 2: Puzzles, DI and English",
+    "tasks": [
+     "Solve 3 puzzle/seating sets and 2 DI sets daily",
+     "Read one English editorial daily",
+     "Start current affairs and banking notes"
+    ]
+   },
+   {
+    "title": "Month 3: Prelims mocks",
+    "tasks": [
+     "Full Prelims mock daily or alternate days with sectional timers",
+     "Analyse every mock and revise weak chapters"
+    ]
+   },
+   {
+    "title": "Month 4–5: Mains preparation",
+    "tasks": [
+     "Prepare computer aptitude basics",
+     "Practise Mains-level reasoning and quant",
+     "Revise 6 months of financial awareness weekly",
+     "Attempt full 2 hr 40 min Mains mocks for stamina"
+    ]
+   }
+  ],
+  "tips": [
+   "Prelims is shortlisted on total marks, so play to your strengths – but keep accuracy above 85% because of negative marking.",
+   "Reasoning Ability & Computer Aptitude carries 60 marks for 50 questions in Mains – computer basics are easy marks.",
+   "General/Financial Awareness (50 marks) is the biggest scorer for those who read current affairs daily.",
+   "Apply for the State/UT whose language you know; there is no inter-state transfer for the first five years.",
+   "Practise on a screen with sectional timers, exactly like the real exam.",
+   "Revise formulas and your mistake notebook every Sunday."
+  ]
+ },
+ "books": [
+  {
+   "subject": "Numerical Ability / Quantitative Aptitude",
+   "items": [
+    [
+     "Quantitative Aptitude for Competitive Examinations",
+     "R.S. Aggarwal (S. Chand)"
+    ],
+    [
+     "Fast Track Objective Arithmetic",
+     "Rajesh Verma (Arihant)"
+    ],
+    [
+     "Fast Track Objective Arithmetic (Hindi)",
+     "Rajesh Verma (Arihant)"
+    ],
+    [
+     "Magical Book on Quicker Maths",
+     "M. Tyra (BSC Publishing)"
+    ],
+    [
+     "Practice Book on Quicker Maths",
+     "M. Tyra & K. Kundan (BSC Publishing)"
+    ]
+   ]
+  },
+  {
+   "subject": "Reasoning Ability",
+   "items": [
+    [
+     "A Modern Approach to Verbal & Non-Verbal Reasoning",
+     "R.S. Aggarwal (S. Chand)"
+    ],
+    [
+     "Analytical Reasoning",
+     "M.K. Pandey (BSC Publishing)"
+    ],
+    [
+     "A New Approach to Reasoning Verbal & Non-Verbal",
+     "B.S. Sijwali & Indu Sijwali (Arihant)"
+    ],
+    [
+     "A New Approach to Reasoning Verbal & Non-Verbal (Hindi)",
+     "B.S. Sijwali & Indu Sijwali (Arihant)"
+    ]
+   ]
+  },
+  {
+   "subject": "Computer Aptitude",
+   "items": [
+    [
+     "Objective Computer Awareness",
+     "Arihant Experts (Arihant)"
+    ],
+    [
+     "Computer Fundamentals",
+     "Pradeep K. Sinha & Priti Sinha (BPB Publications)"
+    ]
+   ]
+  },
+  {
+   "subject": "English Language",
+   "items": [
+    [
+     "Objective General English",
+     "S.P. Bakshi (Arihant)"
+    ],
+    [
+     "High School English Grammar & Composition",
+     "Wren & Martin (S. Chand)"
+    ],
+    [
+     "Word Power Made Easy",
+     "Norman Lewis"
+    ],
+    [
+     "Objective English for Competitive Examinations",
+     "Hari Mohan Prasad & Uma Rani Sinha (McGraw Hill)"
+    ]
+   ]
+  },
+  {
+   "subject": "General / Financial Awareness",
+   "items": [
+    [
+     "Lucent's General Knowledge",
+     "Lucent Publications"
+    ],
+    [
+     "Banking Awareness",
+     "Arihant Experts (Arihant)"
+    ],
+    [
+     "Banking Awareness",
+     "Disha Experts (Disha Publication)"
+    ],
+    [
+     "Indian Economy",
+     "Ramesh Singh (McGraw Hill)"
+    ],
+    [
+     "RBI press releases and monetary policy statements",
+     "Reserve Bank of India (rbi.org.in)"
+    ]
+   ]
+  },
+  {
+   "subject": "Complete Guide",
+   "items": [
+    [
+     "SBI Clerk Junior Associates Preliminary & Main Exam Guide",
+     "Arihant"
+    ],
+    [
+     "Guide to IBPS & SBI Bank Clerk Exam",
+     "Disha Experts (Disha Publication)"
+    ]
+   ]
+  },
+  {
+   "subject": "Previous Year Papers",
+   "items": [
+    [
+     "SBI Clerk Junior Associates Prelims & Mains Previous Year Solved Papers",
+     "Disha Experts (Disha Publication)"
+    ],
+    [
+     "SBI Clerk Preliminary & Main Exam Solved Papers",
+     "Kiran Prakashan"
+    ],
+    [
+     "SBI Clerk Junior Associates Solved Papers",
+     "Arihant"
+    ]
+   ]
+  },
+  {
+   "subject": "Practice Sets / Mock Papers",
+   "items": [
+    [
+     "SBI Clerk Junior Associates Prelims Practice Sets",
+     "Arihant"
+    ],
+    [
+     "SBI Clerk Prelims & Mains Practice Sets",
+     "Disha Experts (Disha Publication)"
+    ]
+   ]
+  }
+ ],
+ "notes": [],
+ "mock_exam_keys": [
+  "sbi-clerk-prelims"
+ ],
+ "mock_topics": [
+  "English Grammar",
+  "English Vocabulary",
+  "Simplification",
+  "Number Series",
+  "Data Interpretation",
+  "Percentage",
+  "Profit & Loss",
+  "Simple Interest",
+  "Ratio & Proportion",
+  "Average",
+  "Time & Work",
+  "Speed Time Distance",
+  "Coding-Decoding",
+  "Blood Relation",
+  "Direction",
+  "Order & Ranking",
+  "Inequality",
+  "Banking",
+  "Current Affairs",
+  "Static GK"
+ ],
+ "pyq_keywords": [
+  "SBI Clerk",
+  "SBI Junior Associate"
+ ],
+ "job_search": "SBI Clerk",
+ "faqs": [
+  [
+   "What is the age limit for SBI Clerk?",
+   "20 to 28 years (as on 1 April for the 2026–27 cycle), with 3 years' relaxation for OBC, 5 years for SC/ST and 10–15 years for PwBD depending on category."
+  ],
+  [
+   "Is there an interview in SBI Clerk?",
+   "No. The final merit list is prepared State-wise and category-wise only on the Main exam marks; Prelims marks are not added."
+  ],
+  [
+   "Is there a sectional cut-off in SBI Clerk?",
+   "No. Prelims has no minimum marks for sections or total (shortlisting is on aggregate), and Mains needs only a minimum aggregate percentage decided by the bank."
+  ],
+  [
+   "What is the negative marking in SBI Clerk?",
+   "One-fourth of the marks assigned to a question is deducted for every wrong answer in both Prelims and Mains."
+  ],
+  [
+   "Can final-year students apply for SBI Clerk?",
+   "Yes, provisionally, but they must produce proof of passing graduation by the date in the advertisement (31.12.2026 for the 2026–27 cycle)."
+  ],
+  [
+   "Who has to take the local language test?",
+   "Provisionally selected candidates who did not study the specified local language in Class 10 or 12. Those with such a mark sheet are exempt."
+  ],
+  [
+   "Can an SBI Junior Associate get an inter-state transfer?",
+   "Not before completing 5 years of service; after that, only in exceptional cases at the bank's discretion."
+  ],
+  [
+   "Are Employment Junction SBI Clerk mock tests free?",
+   "Yes – the full SBI Clerk Prelims mock and all topic-wise tests are free."
+  ]
+ ],
+ "sources": [
+  "https://sbi.bank.in/web/careers/current-openings",
+  "https://sbi.bank.in/webfiles/uploads/files_2627/08/JA_2026_Detailed_Advt_Eng.pdf",
+  "https://sbi.bank.in/webfiles/uploads/files_2627/11/SBI_Junior_Associates_Mains_IH_Eng_2026_27_17.pdf"
+ ],
+ "last_checked": "2026-11-29",
+ "linked_notes": [
+  [
+   "ibps-po",
+   "banking-awareness"
+  ],
+  [
+   "ibps-po",
+   "reasoning-puzzles-di"
+  ],
+  [
+   "ibps-po",
+   "computer-awareness"
+  ],
+  [
+   "ssc-cgl",
+   "quantitative-aptitude"
+  ],
+  [
+   "ssc-cgl",
+   "english-grammar"
+  ]
+ ],
+ "deep": {
+  "syllabus": {
+   "intro": [
+    "The SBI Clerk (Junior Associate) syllabus has two features that set it apart from IBPS Clerk. First, Mains has a combined Reasoning Ability & Computer Aptitude test of 50 questions for 60 marks, so computer basics are a real scoring area. Second, Mains is long – 190 questions in 2 hours 40 minutes – with 50 questions each in General/Financial Awareness and Quantitative Aptitude. Both changes reward candidates who prepare for Mains from the beginning, not after the Prelims result.",
+    "Prelims (English 30, Numerical Ability 35, Reasoning 35) is a subset of Mains, so the same quant, reasoning and English base serves both. The extra Mains topics are computer aptitude, financial awareness and current affairs, input-output, data sufficiency and statement-based reasoning. In the 2026–27 advertisement (CRPD/CR/2026-27/17) the Prelims and Mains structure is the same as in recent cycles; check the latest information handout on the SBI careers page for any change."
+   ],
+   "sections": [
+    {
+     "h": "Topic priority for SBI Clerk",
+     "points": [
+      "High: puzzles and seating arrangement – the largest block of Prelims Reasoning and of the 60-mark Mains Reasoning & Computer Aptitude test.",
+      "High: simplification, approximation and number series – fast, predictable marks in Prelims Numerical Ability.",
+      "High: Data Interpretation – one or two sets in Prelims and several sets among the 50 Mains Quant questions.",
+      "High: banking and financial awareness – 50 questions for 50 marks in 35 minutes in Mains.",
+      "Medium: computer aptitude – hardware and software, MS Office, internet, networking, cyber security, shortcuts and abbreviations.",
+      "Medium: RC, cloze test, error spotting and fillers in English (30 marks in Prelims, 40 in Mains).",
+      "Low: small reasoning blocks such as direction, blood relation and ranking, and static GK lists."
+     ]
+    },
+    {
+     "h": "How Prelims and Mains overlap",
+     "points": [
+      "Numerical Ability topics from Prelims return in Mains Quant at a higher level with more DI and arithmetic.",
+      "Prelims Reasoning topics appear again in Mains, with additional input-output, data sufficiency and statement-based questions.",
+      "English topics are the same in both stages; Mains passages are longer and there are 40 questions in 35 minutes.",
+      "Financial awareness (50 marks) and computer aptitude (inside the 60-mark reasoning test) exist only in Mains, so they cannot wait for the Prelims result."
+     ]
+    },
+    {
+     "h": "Topics candidates skip but should not",
+     "points": [
+      "Computer aptitude: many skip it thinking it is a small part, but it sits inside a 60-mark test and needs only 3–4 weeks of study.",
+      "Static banking facts: SBI-related facts such as its history, subsidiaries and recent initiatives are worth a short note.",
+      "The opted local language: if your Class 10 or 12 mark sheet does not show it, the LLPT is compulsory and failing it means no appointment.",
+      "Data sufficiency: regular in Mains and easy to score with a fixed method."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "Is there computer aptitude in SBI Clerk Prelims?",
+     "No. Computer aptitude appears only in Mains, as part of the Reasoning Ability & Computer Aptitude test (50 questions, 60 marks, 45 minutes). Prelims has only English, Numerical Ability and Reasoning Ability."
+    ],
+    [
+     "How is SBI Clerk syllabus different from IBPS Clerk?",
+     "The Prelims topics are almost identical. In Mains, SBI Clerk has 190 questions instead of 160, a combined reasoning and computer aptitude test, 50 awareness questions in 35 minutes, and no sectional minimum. IBPS Clerk Mains has no computer section."
+    ],
+    [
+     "How many months of current affairs are needed for SBI Clerk Mains?",
+     "Cover roughly the six months before the Main exam, with focus on banking, RBI, economy, schemes, appointments and awards. Read SBI-related news too, since questions on the bank's own initiatives are common in bank exams."
+    ],
+    [
+     "What is tested in the SBI Clerk language test?",
+     "As per the advertisement, the LLPT has a non-verbal objective test (3 passages, 15 questions), a non-verbal subjective test (3 passages, 15 questions) and a verbal test of 20 marks in the opted language, with minimum qualifying marks set by the bank."
+    ]
+   ]
+  },
+  "exam-pattern": {
+   "intro": [
+    "SBI Clerk has three phases. Phase I Prelims is 100 questions in 60 minutes – English 30, Numerical Ability 35 and Reasoning 35, each with a separate 20-minute timer. Unusually, the advertisement prescribes no minimum marks for any section or for the total; about 10 times the vacancies in each category are called for Mains from a list ranked on aggregate marks. Section-wise marks are not maintained, so a strong section can cover a weak one.",
+    "Phase II Mains is 190 questions for 200 marks in 2 hours 40 minutes: General/Financial Awareness 50/50 in 35 minutes, General English 40/40 in 35 minutes, Quantitative Aptitude 50/50 in 45 minutes and Reasoning Ability & Computer Aptitude 50/60 in 45 minutes. There is no sectional minimum, only a minimum aggregate decided by the bank, with 5 percent relaxation for SC/ST/OBC/PwBD/XS/DXS. The final merit list is State-wise and category-wise on Mains aggregate marks only."
+   ],
+   "sections": [
+    {
+     "h": "How marks become the final merit",
+     "points": [
+      "Prelims marks are not added to the final score; Prelims is only a shortlist.",
+      "Mains aggregate decides rank within your State and category.",
+      "Trained SBI apprentices meeting the advertisement's conditions get 5 bonus marks (2.5 percent of 200) added to the Mains aggregate.",
+      "Provisional selection is subject to the LLPT, where needed, and verification of eligibility.",
+      "A wait list of up to 50 percent of vacancies (State-category wise) is kept for one year and released quarterly against non-joining and resignations."
+     ]
+    },
+    {
+     "h": "Time management per section",
+     "points": [
+      "Prelims Numerical Ability: simplification and series in the first 8–9 minutes, then one DI set and easy arithmetic.",
+      "Prelims Reasoning: small topics first, then two puzzles; leave a third puzzle if under 6 minutes remain.",
+      "Mains Awareness: 50 questions in 35 minutes gives about 40 seconds each; answer known ones first.",
+      "Mains Quant: 45 minutes for 50 questions; start with series and approximation, then DI.",
+      "Mains Reasoning & Computer Aptitude: do the computer questions first (they are quick), then use the remaining time for puzzles."
+     ]
+    },
+    {
+     "h": "Common mistakes in this format",
+     "points": [
+      "Over-guessing because there is no sectional cut-off: one-fourth negative marking still applies to every wrong answer.",
+      "Ignoring that Reasoning & Computer Aptitude questions are worth 1.2 marks each, so a wrong answer costs 0.3 marks.",
+      "Losing stamina in the 2 hour 40 minute Mains; full-length practice is needed, not only sectional tests.",
+      "Forgetting that the Prelims call letter, stamped at the centre, must be carried to Mains with the stamped ID copy.",
+      "Reaching the centre without the photograph pasted on the call letter and two extra copies of the same photo."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "Is there a sectional cut-off in SBI Clerk?",
+     "No. The advertisement prescribes no minimum marks for individual tests in Prelims or Mains. Prelims shortlisting is on aggregate marks, and Mains needs only a minimum aggregate decided by the bank, with 5 percent relaxation for reserved categories."
+    ],
+    [
+     "How many candidates are called for SBI Clerk Mains?",
+     "About 10 times the number of vacancies in each category, subject to availability, taken from the list of all candidates in descending order of aggregate Prelims marks within the State/UT."
+    ],
+    [
+     "What bonus do SBI apprentices get in SBI Clerk?",
+     "Trained apprentices of SBI whose engagement started on or after 01.01.2022 and who completed one year of branch experience by 31.08.2026, with satisfactory conduct, get 5 bonus marks out of 200 added to their Mains aggregate, as per the 2026–27 advertisement."
+    ],
+    [
+     "What is the SBI Clerk wait list?",
+     "SBI keeps a wait list of up to 50 percent of vacancies, State-category wise. Candidates are released from it quarterly against non-joining and resignations of the current batch, and it is valid for one year from the final result."
+    ]
+   ]
+  },
+  "eligibility": {
+   "intro": [
+    "SBI Clerk has one post – Junior Associate (Customer Support & Sales) – so eligibility does not differ by branch, but it is State/UT-wise. You can apply for one State/UT only and must be proficient in its specified language. Unlike IBPS Clerk, final-year graduation students can apply provisionally, but must prove that they passed on or before 31.12.2026 for the 2026–27 cycle. Integrated dual degree holders must also have passed by that date.",
+    "Age is counted as on 01.04.2026: 20 to 28 years, meaning born not earlier than 02.04.1998 and not later than 01.04.2006, both dates included. Example: a candidate born on 20.06.1997 is over-age as General but eligible as OBC, because 3 years of relaxation moves the earliest birth date back to 02.04.1995. The advertisement states that age relaxations are not cumulative, so you get only one of them."
+   ],
+   "sections": [
+    {
+     "h": "Category relaxations",
+     "points": [
+      "OBC 3 years, SC/ST 5 years, PwBD 10 years (Gen/EWS), 13 years (OBC) and 15 years (SC/ST).",
+      "Ex-servicemen: actual service plus 3 years (8 years for disabled SC/ST ex-servicemen), up to age 50.",
+      "Widows, divorced or judicially separated women not remarried: 7 years, up to 35 (Gen/EWS), 38 (OBC) or 40 (SC/ST).",
+      "Trained SBI apprentices: 1 year (Gen/EWS), 4 years (OBC), 6 years (SC/ST), more for PwBD, as per the advertisement.",
+      "OBC creamy-layer candidates must apply as General; the OBC certificate must be issued between 01.04.2026 and the date of joining."
+     ]
+    },
+    {
+     "h": "Who cannot apply",
+     "points": [
+      "Candidates already working in SBI's clerical cadre, and those who resigned from it.",
+      "Candidates with adverse reports on character, antecedents or moral turpitude.",
+      "Anyone submitting more than one application; you can appear only once in this recruitment.",
+      "Candidates who cannot read, write, speak and understand the opted language and who lack a Class 10 or 12 mark sheet in it, unless they pass the LLPT."
+     ]
+    },
+    {
+     "h": "Documents and common rejection reasons",
+     "points": [
+      "Graduation proof with the passing date; if the result was only posted online, a certificate from the university showing that date.",
+      "Caste certificate for SC/ST, OBC (NCL) certificate in the Central format, and EWS Income and Asset Certificate for 2025-26 valid for 2026-27 – EWS candidates who cannot show it at verification are not appointed.",
+      "Disability certificate dated on or before the last date of registration for PwBD.",
+      "Class 10 or 12 mark sheet showing the opted local language, to claim exemption from the LLPT.",
+      "Photo and signature that do not match the uploaded ones, or a signature in capital letters, can stop you at the exam centre."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "Can final-year students apply for SBI Clerk?",
+     "Yes, provisionally. If selected, they must show proof of passing graduation on or before 31.12.2026 for the 2026–27 cycle. The passing date is the date on the mark sheet or provisional certificate issued by the university."
+    ],
+    [
+     "Can I choose any State in SBI Clerk?",
+     "You can apply for one State/UT of your choice, but you must be proficient in its specified local language. There is no inter-state transfer for the first five years, and later only in exceptional cases, so choose the State carefully."
+    ],
+    [
+     "Are age relaxations cumulative in SBI Clerk?",
+     "No. The advertisement clearly says cumulative age relaxation is not available, either within the listed items or in combination with any other item. You get the single relaxation that applies to your category."
+    ],
+    [
+     "Can an SBI apprentice apply for SBI Clerk?",
+     "Yes. Trained apprentices of SBI get extra age relaxation and, if they meet the engagement-date and experience conditions in the advertisement, 5 bonus marks in the Mains aggregate. Current clerical employees of SBI cannot apply."
+    ]
+   ]
+  },
+  "preparation-strategy": {
+   "intro": [
+    "SBI Clerk Prelims has no sectional cut-off, so your Prelims plan can lean on your strongest section while keeping others at a safe level. Mains is where selection happens: 190 questions in 160 minutes, with awareness and computer aptitude worth many marks. Prelims is usually in September and Mains in November, giving about two months in between. Use that time for Mains mocks, not for starting new subjects.",
+    "SBI does not publish its question papers, so use memory-based papers of recent SBI Clerk cycles carefully. They show the usual puzzle count, DI style and the kind of computer questions asked. Solve two or three of them untimed in the first month to understand the level, then re-solve them with the real sectional timers in the last month. Keep a list of question types you could not attempt and revise only those."
+   ],
+   "sections": [
+    {
+     "h": "Sample daily timetable",
+     "points": [
+      "Full-time (8 hours): 2 hours quant, 2 hours reasoning, 1 hour English, 1 hour banking and current affairs, 30 minutes computer aptitude, 1.5 hours mock or sectional test with analysis.",
+      "Working aspirant (3–4 hours): 45 minutes of calculation and one puzzle in the morning, current affairs during the commute, 2 hours of sectional practice in the evening.",
+      "Weekends: one full Prelims mock and, from the third month, one full Mains mock for stamina.",
+      "Computer aptitude: 20–30 minutes a day for about a month is usually enough to cover the basics."
+     ]
+    },
+    {
+     "h": "First attempt vs repeat attempt",
+     "points": [
+      "First attempt: two months of basics, then sectional tests; start awareness and computer notes by the second month.",
+      "Repeat attempt: Prelims is ranked on aggregate, so raise your total by increasing accuracy in your best two sections.",
+      "Repeat attempt: if your Mains score was low, the gap is usually in Awareness or Quant; take daily 50-question awareness quizzes.",
+      "Both: if you are also preparing for IBPS Clerk, the base is the same, but SBI Mains needs computer aptitude and more stamina."
+     ]
+    },
+    {
+     "h": "Last 30 days plan",
+     "points": [
+      "Days 1–15: daily full Prelims mock with analysis.",
+      "Days 16–30: alternate Prelims mocks and full Mains mocks.",
+      "Revise six months of banking news, RBI announcements and schemes from your own notes.",
+      "Revise computer shortcuts, abbreviations and basic networking terms in short daily sessions.",
+      "In the last week, only revision and light mocks; keep your sleep timing close to your exam slot."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "How many months are needed for SBI Clerk?",
+     "Most graduates need 4–5 months, and working aspirants about 6. The first two months go to basics, then sectional tests and mocks, with awareness and computer aptitude studied in parallel."
+    ],
+    [
+     "Can I focus only on my strong sections in SBI Clerk Prelims?",
+     "Partly. With no sectional cut-off, your strongest section can carry your total, but do not ignore any section. Mains also has no sectional minimum, yet weak areas lower the aggregate that decides your rank."
+    ],
+    [
+     "Should I start computer aptitude before Prelims?",
+     "Yes, at least lightly. It is only in Mains, but the gap between Prelims and Mains is about two months. Covering basics like hardware, software, MS Office, internet and shortcuts earlier makes Mains preparation easier."
+    ],
+    [
+     "Can I prepare for SBI Clerk while working?",
+     "Yes. Use mornings for calculation and puzzles, the commute for current affairs, and evenings for sectional tests. Take a full mock each weekend. Steady daily work matters more than long weekend sessions."
+    ]
+   ]
+  },
+  "books": {
+   "intro": [
+    "SBI Clerk needs a small, focused set of books. R.S. Aggarwal and M. Tyra cover the quant methods, M.K. Pandey covers puzzles, and S.P. Bakshi covers English grammar. What these books do not cover well is computer aptitude and current financial awareness, which together carry a large share of the 200 Mains marks – the awareness test alone is 50 marks. For those two areas, short self-made notes and official websites work better than any thick guide.",
+    "Recommended order: calculation speed (M. Tyra chapters), arithmetic from R.S. Aggarwal, reasoning puzzles from M.K. Pandey, grammar from S.P. Bakshi or Wren & Martin, then computer basics and financial awareness for Mains. Use Lucent only for static GK. Free official resources such as the SBI careers page (advertisement and information handouts), rbi.org.in and pib.gov.in are enough for the awareness part."
+   ],
+   "sections": [
+    {
+     "h": "How to use the listed books for SBI Clerk",
+     "points": [
+      "R.S. Aggarwal, Quantitative Aptitude: percentage, ratio, average, profit and loss, interest, time and work, speed, mixtures; skip trigonometry and heights and distances.",
+      "M. Tyra: tables, squares, cubes and approximation chapters to speed up simplification.",
+      "R.S. Aggarwal, Reasoning: verbal chapters such as coding, blood relation, direction, series and syllogism; skip the non-verbal part.",
+      "M.K. Pandey: puzzles, seating, input-output and data sufficiency for Prelims and Mains.",
+      "S.P. Bakshi and Wren & Martin: error spotting, fillers and sentence improvement; skip composition chapters.",
+      "Lucent's General Knowledge: static GK and banking basics only."
+     ]
+    },
+    {
+     "h": "Computer aptitude and awareness sources",
+     "points": [
+      "Any basic computer awareness guide for bank exams: hardware, software, operating systems, MS Office, internet, networking, cyber security and abbreviations.",
+      "RBI press releases and monetary policy statements on rbi.org.in for banking awareness.",
+      "PIB releases for schemes, appointments and awards.",
+      "The SBI careers page for the advertisement and the information handout for each phase."
+     ]
+    },
+    {
+     "h": "What is enough",
+     "points": [
+      "One book per subject plus your own notes is enough; extra books mostly repeat content.",
+      "Quant and reasoning are ready when you can attempt about 25–28 questions in each Prelims section with high accuracy.",
+      "Computer aptitude is ready when you can answer basic questions on hardware, software, shortcuts and networking without hesitation.",
+      "Awareness is ready when you have six months of notes revised two or three times."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "Which book is best for SBI Clerk computer aptitude?",
+     "Any standard computer awareness book for bank exams is enough. Focus on hardware, software, operating systems, MS Office, internet, networking, cyber security and abbreviations. A month of short daily sessions is usually sufficient."
+    ],
+    [
+     "Is R.S. Aggarwal enough for SBI Clerk quant?",
+     "It is enough to learn methods, but you also need speed. Add a calculation book such as M. Tyra and practise timed bank-level DI and arithmetic sets daily from mocks."
+    ],
+    [
+     "Do I need separate books for SBI Clerk Prelims and Mains?",
+     "No. The same quant, reasoning and English books serve both stages, because Mains uses the same topics at a higher level. For Mains, add computer aptitude notes, six months of financial awareness notes, and harder reasoning and DI practice sets from mocks."
+    ],
+    [
+     "Which free resources help for SBI Clerk?",
+     "The SBI careers page for the official advertisement and information handouts, rbi.org.in for banking updates, pib.gov.in for schemes and appointments, and the free mock and topic tests on this page."
+    ]
+   ]
+  },
+  "mock-tests": {
+   "intro": [
+    "Start SBI Clerk full mocks after about two months of basics, once calculation, all puzzle types and core grammar are done. Because Prelims is ranked on aggregate marks with no sectional cut-off, mocks should teach you to maximise the total: which section to push hard and which to keep at a safe, accurate level. In Mains, stamina matters – 190 questions in 2 hours 40 minutes – so include full-length Mains mocks after Prelims and take them in one sitting, without pausing between sections.",
+    "This page offers three free full-length SBI Clerk (Junior Associate) Prelims mocks of 100 questions in the official pattern, plus topic-wise tests in simplification, number series, DI, arithmetic chapters, coding, blood relation, direction, ranking, inequality, grammar, vocabulary, banking, current affairs and static GK. Use topic tests to repair weak areas found in analysis, and full mocks to practise timing and switching between the three 20-minute sections."
+   ],
+   "sections": [
+    {
+     "h": "How many mocks and when",
+     "points": [
+      "Months 1–2: topic tests only.",
+      "Month 3: two or three full Prelims mocks a week.",
+      "Final month before Prelims: a mock daily or on alternate days; around 30–40 in total is common.",
+      "After Prelims: 10–15 full Mains mocks plus daily awareness and computer quizzes."
+     ]
+    },
+    {
+     "h": "How to analyse an SBI Clerk mock",
+     "points": [
+      "Record marks for each section, though the total decides the Prelims shortlist.",
+      "Find questions that took more than a minute in Numerical Ability and practise faster methods.",
+      "List puzzles you abandoned in Reasoning and practise those types.",
+      "Classify English errors as grammar, vocabulary or comprehension."
+     ]
+    },
+    {
+     "h": "Attempt strategy with negative marking",
+     "points": [
+      "Each wrong answer costs one-fourth of the question's marks, so guess only when you can rule out at least two options.",
+      "Prelims Numerical Ability and Reasoning: aim for 25–30 attempts each with high accuracy.",
+      "Prelims English: 20–25 careful attempts.",
+      "Mains Awareness: answer known questions quickly and avoid blind guesses.",
+      "Mains Reasoning & Computer Aptitude: do computer questions first for quick marks."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "Are SBI Clerk mock tests on this page free?",
+     "Yes. The three full-length SBI Clerk Prelims mocks and all topic-wise tests on this page are free. They follow the official Prelims pattern of English 30, Numerical Ability 35 and Reasoning 35 questions."
+    ],
+    [
+     "How many mocks should I take for SBI Clerk?",
+     "Many serious aspirants take 30–40 Prelims mocks and 10–15 full Mains mocks. The number matters less than the analysis: after each mock, find the section and topic where you lost marks or time, and fix it with topic tests before the next one."
+    ],
+    [
+     "Should I take Mains mocks before Prelims?",
+     "Take a few Mains sectional tests in awareness and computer aptitude before Prelims, but focus on full Prelims mocks until then. Start full 190-question Mains mocks soon after Prelims, because the gap between the two phases is usually about two months."
+    ],
+    [
+     "Can I use IBPS Clerk mocks for SBI Clerk?",
+     "Yes, for Prelims practice the two patterns are almost identical: 30 English, 35 Numerical Ability and 35 Reasoning questions with 20-minute timers. Mains is different, with 190 questions and computer aptitude in SBI Clerk, so use SBI-specific practice there."
+    ]
+   ]
+  }
+ }
+}

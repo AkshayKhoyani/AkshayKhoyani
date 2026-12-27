@@ -1,0 +1,45 @@
+{
+ "id": 7689,
+ "source_url": "https://recruitment.nhsrcindia.org/web/content/3024482?download=true",
+ "org_full": "National Health Systems Resource Centre (NHSRC)",
+ "org_about": "The National Health Systems Resource Centre (NHSRC) is a technical support institution under the National Health Mission (NHM), Ministry of Health & Family Welfare, Government of India. It works with MoHFW and the States on health systems strengthening and is organised around eight divisions. This post is in its Publication Section at NHSRC, New Delhi.",
+ "state": "Delhi",
+ "posting_area": "National Health Systems Resource Centre, New Delhi",
+ "advt_no": null,
+ "advt_date": null,
+ "posts_total": 2,
+ "post_breakdown": [{"post": "Consultant (Graphic Designer), Publication Section", "count": 2}],
+ "category_breakdown": [],
+ "pay": {"text": "Remuneration Range: Between Rs. 60,000/- to 1,20,000/-; fee offered within the band will be commensurate with qualification and experience", "level": "Consultant (contract)", "basic_min": 60000, "basic_max": 120000, "scale_type": "other"},
+ "age": {"cutoff_date": "2027-01-05", "min": null, "max": [{"category": "All", "max": 45}], "notes": "45 years and below; maximum age counted from the last date for receiving applications."},
+ "domicile_rule": null,
+ "education": "Regular Bachelor's Degree in Graphic Design, Visual Communication, Multimedia Design, Animation or equivalent from a recognised University/Institute, along with a Master's Degree in Graphic Design or Mass Communication from a recognised University/Institute. Experience: at least 2 years in graphic design, layout design, animation, motion graphics and branding; hands-on proficiency in Adobe Creative Suite (Photoshop, Illustrator, InDesign, After Effects, Premiere Pro), Canva, Figma. Preference: prior experience of book & IEC material designing in Central/State Government, PSUs & autonomous bodies.",
+ "physical_standards": null,
+ "selection_stages": [
+  {"stage": "Shortlisting", "details": "Only shortlisted candidates called for interview"},
+  {"stage": "Written test / design assignment / presentation (may be held)", "details": "To judge design skills, creativity, software proficiency and language skills; portfolio to be shared"},
+  {"stage": "Interview", "details": null}
+ ],
+ "exam_pattern": [],
+ "exam_duration": null,
+ "negative_marking": null,
+ "qualifying_marks": null,
+ "fee": [],
+ "key_dates": [{"event": "Last date for receiving online applications", "date": "2027-01-05"}],
+ "documents": ["Design portfolio (to be shared during selection process)"],
+ "photo_signature": null,
+ "gotchas": [
+  "Both a regular Bachelor's (Graphic Design/Visual Communication/Multimedia/Animation) AND a Master's in Graphic Design or Mass Communication are essential.",
+  "The Bachelor's degree must be a regular degree.",
+  "Age (45 and below) is counted on the last date of application, 05 Jan 2027.",
+  "Applications accepted only in the prescribed online format.",
+  "Keep a design portfolio ready; written test, design assignment or presentation may be held."
+ ],
+ "page_errors": [],
+ "evidence": [
+  {"fact": "02 Consultant level Graphic Designers in Publication Section", "where": "ToR page 1"},
+  {"fact": "Qualification, 2 years experience, software list", "where": "ToR page 2"},
+  {"fact": "Age 45, New Delhi, Rs 60,000-1,20,000, contract till 31 Mar 2029, last date 5 Jan 2027", "where": "ToR page 2-3"}
+ ],
+ "not_found": ["advertisement number/date", "application fee", "category-wise reservation", "age relaxation"]
+}

@@ -1,0 +1,105 @@
+{
+ "id": 7839,
+ "source_url": "https://isri.res.in/iisr/download/announcement/vacancy/vacancy2026-17.pdf",
+ "org_full": "ICAR-Indian Sugarcane Research Institute (ICAR-ISRI), Lucknow",
+ "org_about": "ICAR-Indian Sugarcane Research Institute is a research institute of the Indian Council of Agricultural Research (ICAR). It is located at Raebareli Road, P.O. Dilkusha, Lucknow-226 002, Uttar Pradesh. These positions are under a time-bound project on mechanized sugarcane-pulse cropping systems for subtropical India.",
+ "state": "Uttar Pradesh",
+ "posting_area": "ICAR-ISRI, Lucknow (project positions)",
+ "advt_no": "F. No. 13-01/2020-Adm.I",
+ "advt_date": "2026-12-11",
+ "posts_total": 2,
+ "post_breakdown": [
+  {
+   "post": "Young Professional-I",
+   "count": 1
+  },
+  {
+   "post": "Field/Laboratory Assistant",
+   "count": 1
+  }
+ ],
+ "category_breakdown": null,
+ "pay": {
+  "text": "Young Professional-I: Rs. 30,000/- Fixed per month (consolidated); Field/Laboratory Assistant: Rs. 25,000/- Fixed per month (consolidated)",
+  "level": "fixed consolidated (project)",
+  "basic_min": 25000,
+  "basic_max": 30000,
+  "scale_type": "other"
+ },
+ "age": {
+  "cutoff_date": null,
+  "min": 21,
+  "max": [
+   {
+    "category": "All",
+    "max": 45
+   }
+  ],
+  "notes": "21 to 45 years; relaxation as per rules. Reckoning date not stated."
+ },
+ "domicile_rule": null,
+ "education": "YP-I: B.Sc. Degree in Agriculture from a recognized university (desirable: PG in Agronomy; six-month computer proficiency certificate, MS Office; relevant experience). Field/Laboratory Assistant: Graduate degree in any discipline from a recognized university (desirable: minimum five years' experience in sugarcane research field/lab activities; lab sample preparation, analytical procedures, records; field experiments).",
+ "physical_standards": null,
+ "selection_stages": [
+  {
+   "stage": "Walk-in interview (in person)",
+   "details": "28.12.2026 at 09:30 AM, Director's mini conference hall, ICAR-ISRI, Lucknow; document verification before interview"
+  }
+ ],
+ "exam_pattern": null,
+ "exam_duration": null,
+ "negative_marking": null,
+ "qualifying_marks": null,
+ "fee": null,
+ "key_dates": [
+  {
+   "event": "Notice date",
+   "date": "2026-12-11"
+  },
+  {
+   "event": "Walk-in interview",
+   "date": "2026-12-28 09:30 AM"
+  }
+ ],
+ "documents": [
+  "Bio-data in prescribed proforma with self-attested passport photo",
+  "All original certificates from SSLC onwards",
+  "One set of self-attested photocopies",
+  "Experience certificate",
+  "Latest passport size photograph",
+  "Medical certificate at joining"
+ ],
+ "photo_signature": "Self-attested recent passport size photograph pasted on bio-data proforma",
+ "gotchas": [
+  "Candidates without original certificates for verification will not be allowed to the interview (T&C 5).",
+  "Degree certificate and marksheets (at least provisional) needed; candidates awaiting results or with only website results not allowed (T&C 6).",
+  "Report 30 minutes before reporting time for verification (T&C 10).",
+  "Selected candidate cannot register for any academic programme such as Ph.D. (T&C 8).",
+  "Project initially for 1 year, co-terminus with project; no absorption claim (T&C 1, 2, 7).",
+  "No TA/DA (T&C 16); medical certificate needed at joining (T&C 12)."
+ ],
+ "page_errors": [],
+ "evidence": [
+  {
+   "fact": "F.No and date 11.12.2026",
+   "where": "notice p1"
+  },
+  {
+   "fact": "Posts, pay, qualification, age 21-45, interview 28.12.2026 09:30 AM",
+   "where": "notice p1 table"
+  },
+  {
+   "fact": "Terms 1-20",
+   "where": "notice p1-2"
+  },
+  {
+   "fact": "Bio-data proforma",
+   "where": "notice p3-4"
+  }
+ ],
+ "not_found": [
+  "application fee",
+  "age reckoning date",
+  "category reservation"
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "id": 7567,
+ "source_url": "https://iica.nic.in/Images/Vacancy-2026/Vacancy-Circular-Research-Assistant-HR.pdf",
+ "org_full": "Indian Institute of Corporate Affairs (IICA), Manesar (Ministry of Corporate Affairs)",
+ "org_about": "The Indian Institute of Corporate Affairs is an autonomous institution registered under the Societies Registration Act, 1860 by the Ministry of Corporate Affairs, Government of India. It works as a government think tank and training institute on corporate governance, corporate law, CSR, insolvency and related areas through five Schools and eleven Centres. Its 14-acre campus is at Plot No. 6, 7 & 8, Sector-5, IMT Manesar, District Gurugram, Haryana.",
+ "state": "Haryana",
+ "posting_area": "HR Department, IICA, IMT Manesar, Gurugram (Haryana)",
+ "advt_no": "VC/5/12/2026",
+ "advt_date": "2026-12-12",
+ "posts_total": 1,
+ "post_breakdown": [{"post": "Research Assistant - HR Department (reports to Advisor, Human Resources and Strategic Planning)", "count": 1}],
+ "category_breakdown": null,
+ "pay": {"text": "Monthly consolidated pay of Rs. 40,000/- to Rs. 50,000/- per month; no DA, TA, HRA, LTC, medical facilities or other allowances", "level": "Consolidated (contract)", "basic_min": 40000, "basic_max": 50000, "scale_type": "other"},
+ "age": {"cutoff_date": "2027-01-02", "min": null, "max": [{"category": "All", "max": 40}], "notes": "Below 40 years, relaxable for candidates with exceptional public-sector/institutional experience. Crucial date for age, qualification and experience is the last date of application (02.01.2027)."},
+ "domicile_rule": "Only Indian citizens; no state domicile condition stated.",
+ "education": "Minimum graduation (bachelor's degree) in Management, Economics, Commerce or Public Administration from a recognised university, plus 2-4 years post-qualification experience in government departments, autonomous bodies, think tanks or premier academic/corporate institutions handling strategic initiatives; Chief-of-Staff type office experience; office management; working knowledge of HR management, AI applications, basic purchase procedures and event conduct; experience in financial readings (budgets, financial statements, utilisation reports).",
+ "physical_standards": null,
+ "selection_stages": [
+  {"stage": "Screening/shortlisting", "details": "Applications screened against minimum qualification and experience; IICA may devise its own shortlisting criteria"},
+  {"stage": "Presentation and/or interview", "details": "Before the selection committee at IICA Campus, Manesar or through video conference; date/time communicated separately to shortlisted candidates only"}
+ ],
+ "exam_pattern": null,
+ "exam_duration": null, "negative_marking": null, "qualifying_marks": null,
+ "fee": null,
+ "key_dates": [
+  {"event": "Vacancy circular date", "date": "2026-12-12"},
+  {"event": "Last date of application", "date": "2027-01-02"}
+ ],
+ "documents": [
+  "Self-attested Matriculation or equivalent certificate (proof of age)",
+  "Degree/Diploma certificate and mark sheets (mark sheets alone not accepted)",
+  "Authority (number and date) for equivalence, if qualification is equivalent",
+  "Experience certificate(s) from Head of Organisation on letterhead, stamped, showing period (date/month/year), basic/consolidated pay and nature of duties",
+  "CV"
+ ],
+ "photo_signature": null,
+ "gotchas": [
+  "Applications only through the Google Form link https://forms.gle/4xkSNJRr5Gt7u3CB9; any other mode is not accepted.",
+  "Mark sheets alone in place of the degree certificate are not accepted; provisional eligibility claims are not accepted.",
+  "Experience certificates must be on letterhead, stamped, and state dates, pay and nature of duties.",
+  "Date of birth is accepted only as recorded in the Matriculation/Higher Secondary certificate.",
+  "Application is rejected if the listed certificate copies are not attached.",
+  "No TA/DA for attending test/interview; IICA may offer a lower fee/position within the same School/Centre."
+ ],
+ "page_errors": [],
+ "evidence": [
+  {"fact": "VC/5/12/2026 dated 12.12.2026, 1 post Research Assistant HR, Rs 40,000-50,000", "where": "notice page 1"},
+  {"fact": "Apply via Google Form; last date 02.01.2027", "where": "notice page 2"},
+  {"fact": "Age below 40, qualification, experience, 1-year contract extendable", "where": "notice page 3 (Annexure-I)"},
+  {"fact": "Documents list, interview at Manesar or by video conference", "where": "notice pages 4-5 (Annexure-II)"}
+ ],
+ "not_found": ["application fee", "category-wise reservation", "exam pattern", "interview date", "photo/signature specs"]
+}

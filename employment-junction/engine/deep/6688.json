@@ -1,0 +1,45 @@
+{
+ "id": 6688,
+ "source_url": "https://cdn.s3waas.gov.in/s3b5b41fac0361d157d9673ecb926af5ae/uploads/2026/12/17967226178043.pdf",
+ "org_full": "District Child Protection Unit (Zila Bal Sanrakshan Ikai), Katihar, Collectorate (Samaharnalaya), Katihar, Government of Bihar",
+ "org_about": "The District Child Protection Unit (DCPU), Katihar works under the Collectorate of Katihar district, Government of Bihar. This empanelment follows the Social Welfare Department, Bihar 'Guidelines for Support Persons, Bihar 2026' for implementing the POCSO Act, 2012 and POCSO Rules, 2020. Its office is at Prashasanik Bhawan, Vrihad Ashray Grih, near Block Office, Katihar, PIN 854105.",
+ "state": "Bihar",
+ "posting_area": "Katihar district (panel of Support Persons for child victims under the POCSO Act)",
+ "advt_no": "05/2026",
+ "advt_date": null,
+ "posts_total": 40,
+ "post_breakdown": [{"post": "Support Person (panel formation and empanelment) and waiting list", "count": 40}],
+ "category_breakdown": null,
+ "pay": {"text": "Remuneration : Rs. 9000/- per case (in 03 instalments)", "level": "per-case remuneration", "basic_min": null, "basic_max": null, "scale_type": "other"},
+ "age": {"cutoff_date": null, "min": 30, "max": [{"category": "All", "max": 65}], "notes": "Age is calculated on the date of publication of the advertisement (exact date not printed on the notice). No category relaxation is mentioned."},
+ "domicile_rule": "Applicant must be a citizen of India and a resident of Katihar district. Per departmental guidelines the panel will include 25% SC/ST, 20% Backward/Extremely Backward and 20% minority community candidates; within all categories 40% women must be empanelled.",
+ "education": "Post Graduation degree in Social Work (MSW) / Sociology / Psychology / Child Development or Law. Alternative: Graduation in any faculty with a Diploma in Child Rights/Counselling plus three years' experience. Desirable: at least three years' experience in child rights / child protection / legal work / social work / child psychology / counselling / sociology / psychology. Preference to those with experience in DLSA, Bihar State Legal Services Authority, DCPU, CWC, JJB, POCSO Court or Childline/Child Helpline services.",
+ "physical_standards": null,
+ "selection_stages": [{"stage": "Scrutiny / empanelment by selection committee", "details": "Notice does not describe a test or interview. Empanelment is for 02 years; work is reviewed annually by the selection committee."}],
+ "exam_pattern": null,
+ "exam_duration": null, "negative_marking": null, "qualifying_marks": null,
+ "fee": null,
+ "key_dates": [{"event": "Last date for application to reach DCPU office (post) or by email", "date": "2027-01-05"}],
+ "documents": ["Complete bio-data (application form)", "Educational qualification certificates (self-attested copies)", "Experience certificate", "Residential certificate", "Affidavit regarding character / no criminal case / no moral turpitude"],
+ "photo_signature": null,
+ "gotchas": [
+  "Only residents of Katihar district are eligible.",
+  "Minimum age is 30 years (maximum 65), counted on the date of publication of the advertisement.",
+  "An affidavit is required stating no criminal case is registered anywhere in India and no conviction for moral turpitude.",
+  "Persons removed or blacklisted from any child protection/child development institution are not eligible.",
+  "Application must be sent in a sealed envelope by registered post/speed post, or by email to adcpkatihar@gmail.com, by 05.01.2027.",
+  "Candidates who applied earlier do not need to apply again."
+ ],
+ "page_errors": [
+  "Page gives the application email as adcpukatihar@gmail.com; the notice gives adcpkatihar@gmail.com (notice page 1, para 6).",
+  "Page says the selection committee is 'chaired by' the Additional District & Sessions Judge-VI / Special Judge (POCSO Court); the notice signs as that officer in the capacity of Co-Chairperson (Sah-Adhyaksh) of the selection committee (notice page 1, signature block)."
+ ],
+ "evidence": [
+  {"fact": "Advt No. 05/2026, 40 posts", "where": "notice page 1"},
+  {"fact": "Rs. 9000/- per case in 03 instalments", "where": "notice page 1, para 1"},
+  {"fact": "Age 30-65 on date of publication", "where": "notice page 1, para 4"},
+  {"fact": "Empanelment 02 years, annual review", "where": "notice page 1, para 5"},
+  {"fact": "Last date 05.01.2027, address PIN 854105, email adcpkatihar@gmail.com", "where": "notice page 1, para 6"}
+ ],
+ "not_found": ["advertisement date", "application fee", "selection test/interview details", "category-wise age relaxation", "photo/signature specifications"]
+}

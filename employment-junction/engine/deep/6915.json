@@ -1,0 +1,140 @@
+{
+ "id": 6915,
+ "source_url": "https://cdn.s3waas.gov.in/s318997733ec258a9fcaf239cc55d53363/uploads/2026/12/17968856309039.pdf (tiruvannamalai.nic.in; scanned Tamil/English PDF read from page images)",
+ "org_full": "District Health Society, Tiruvannamalai District (National Health Mission, Tamil Nadu)",
+ "org_about": "The District Health Society, Tiruvannamalai works under the National Health Mission in Tiruvannamalai district, Tamil Nadu. Its office is the District Health Office, Old Government Hospital campus, Sengam Road, Tiruvannamalai. The District Collector is its Chairman and the District Health Officer is its Executive Secretary.",
+ "state": "Tamil Nadu",
+ "posting_area": "Per the posting table (p8): DEO at Govt. Tiruvannamalai Medical College Hospital (ECRC), BPMU Jamunamarathur and BPMU Kattampoondi; Lab Technician at TB unit Tiruvannamalai (NTEP); Health Inspector Gr II and ANM at Cheyyar; ECHO Technician, Radiographers, Therapeutic Assistant, MPHW, Sanitary Worker and Security at Govt. Tiruvannamalai Medical College Hospital.",
+ "advt_no": "Na.Ka. No. 5233/Aa3/2024 (ந.க.எண்: 5233/ஆ3/2024)",
+ "advt_date": null,
+ "posts_total": 27,
+ "post_breakdown": [
+  {
+   "post": "Data Entry Operator (DEO)",
+   "count": 3
+  },
+  {
+   "post": "Health Inspector Grade II (corrected by hand from 09 to 10)",
+   "count": 10
+  },
+  {
+   "post": "ANM (corrected by hand from 01 to 02)",
+   "count": 2
+  },
+  {
+   "post": "ECHO Technician",
+   "count": 1
+  },
+  {
+   "post": "Radiographer",
+   "count": 3
+  },
+  {
+   "post": "Lab Technician",
+   "count": 1
+  },
+  {
+   "post": "Therapeutic Assistant (Yoga and Wellness Centre)",
+   "count": 1
+  },
+  {
+   "post": "Multi Purpose Hospital Worker (MPHW)",
+   "count": 2
+  },
+  {
+   "post": "Security",
+   "count": 3
+  },
+  {
+   "post": "Sanitary Worker",
+   "count": 1
+  }
+ ],
+ "category_breakdown": [],
+ "pay": {
+  "text": "DEO, Health Inspector Gr II, ANM, Lab Technician Rs.17,500/-; ECHO Technician, Radiographer Rs.17,000/-; Therapeutic Assistant Rs.15,000/-; MPHW, Security, Sanitary Worker Rs.11,000/- per month",
+  "level": "Fixed monthly contract pay",
+  "basic_min": 11000,
+  "basic_max": 17500,
+  "scale_type": "other"
+ },
+ "age": {
+  "cutoff_date": null,
+  "min": null,
+  "max": [
+   {
+    "category": "DEO",
+    "max": 40
+   },
+   {
+    "category": "All other posts",
+    "max": 35
+   }
+  ],
+  "notes": "Notice says 'Below 40 years' for DEO and 'Below 35 years' for other posts; no cut-off date or relaxation stated."
+ },
+ "domicile_rule": "Not stated; residence certificate must be attached. Health Inspector Gr II requires Tamil as a subject at SSLC level.",
+ "education": "DEO: Computer graduate or any graduate with Diploma in Computer Application. Health Inspector Gr II: Plus two with Biology or Botany & Zoology, Tamil at SSLC, and 2-year MPHW/Health Inspector/Sanitary Inspector course certificate (Director of Public Health). ANM: ANM certificate from Govt/approved school recognised by INC and TN Nurses & Midwives Council registration. ECHO Technician: Diploma/Bachelor's in Echocardiography/Cardiac Care Technology. Radiographer: 2-year Diploma in Radio Diagnosis Technology or B.Sc Radiography & Imaging Technology (DME recognised). Lab Technician: 10+2 and Diploma/Certificate in MLT, 1 year experience in NTEP or sputum smear microscopy. Therapeutic Assistant: Diploma in Nursing Therapy (Directorate of Indian Medicine & Homoeopathy, TN). MPHW/Security/Sanitary Worker: minimum 8th std, able to read and write.",
+ "physical_standards": null,
+ "selection_stages": [],
+ "exam_pattern": [],
+ "exam_duration": null,
+ "negative_marking": null,
+ "qualifying_marks": null,
+ "fee": [],
+ "key_dates": [
+  {
+   "event": "Notice signed",
+   "date": "2026-12-09"
+  },
+  {
+   "event": "Last date for applications (in person or by post)",
+   "date": "2026-12-23 5:00 PM"
+  }
+ ],
+ "documents": [
+  "Educational qualification certificate",
+  "Mark sheets",
+  "Community (caste) certificate",
+  "Residence certificate"
+ ],
+ "photo_signature": null,
+ "gotchas": [
+  "Applications must reach the District Health Office by 5:00 PM on 23.12.2026, in person or by post; later ones are not accepted (p3).",
+  "Posts are purely temporary contract posts and will never be made permanent (p2).",
+  "Health Inspector Gr II needs Tamil as a subject at SSLC level (p1).",
+  "Lab Technician needs one year experience in NTEP or sputum smear microscopy (p2).",
+  "DEO age limit is below 40; all other posts below 35 (p1-2)."
+ ],
+ "page_errors": [],
+ "evidence": [
+  {
+   "fact": "Post table with qualification, age, pay; HI 09->10 and ANM 01->02 hand corrections",
+   "where": "notice p1-2"
+  },
+  {
+   "fact": "Documents and conditions; address",
+   "where": "notice p2"
+  },
+  {
+   "fact": "Last date 23.12.2026 5 PM; signatures dated 09.12.2026",
+   "where": "notice p3"
+  },
+  {
+   "fact": "Uncorrected second copy (HI 09, ANM 01)",
+   "where": "notice p4-6"
+  },
+  {
+   "fact": "Place of posting table",
+   "where": "notice p8"
+  }
+ ],
+ "not_found": [
+  "Application fee",
+  "Selection process",
+  "Age cut-off date and relaxations",
+  "Category-wise reservation",
+  "Exact notice date (day left blank '.12.2026')",
+  "Application form format"
+ ]
+}

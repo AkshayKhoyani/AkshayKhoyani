@@ -1,0 +1,40 @@
+{
+ "id": 7822,
+ "source_url": "https://seepz.gov.in/uploads/17972646276b2014f3bdc01_Vacancy%20Circular%20along%20with%20Biodata.pdf",
+ "org_full": "Office of the Development Commissioner, SEEPZ Special Economic Zone, Mumbai (Ministry of Commerce & Industry, Government of India)",
+ "org_about": "The Office of the Development Commissioner, SEEPZ Special Economic Zone is an office of the Ministry of Commerce & Industry, Government of India. It is located at the SEEPZ Service Centre Building, Andheri (East), Mumbai - 400096, Maharashtra.",
+ "state": "Maharashtra",
+ "posting_area": "Office of the Development Commissioner, SEEPZ SEZ, Mumbai (station of posting may differ depending on actual requirement)",
+ "advt_no": "F. No.: SEEPZ-SEZ/ADMIN/460/2015-16/Vol-X/243",
+ "advt_date": "2026-11-25",
+ "posts_total": 6,
+ "post_breakdown": [{"post": "Superintendent", "count": 1}, {"post": "Preventive Officer", "count": 5}],
+ "category_breakdown": [],
+ "pay": {"text": "Superintendent: Rs.9300-34800/- Grade Pay Rs.4800/- equivalent to Level 8 of the Pay Matrix under 7th CPC; Preventive Officer: Rs.9300-34800/- Grade Pay Rs.4600/- equivalent to Level 7 of the Pay Matrix under 7th CPC", "level": "Level-8 / Level-7", "basic_min": null, "basic_max": null, "scale_type": "central_7cpc"},
+ "age": {"cutoff_date": null, "min": null, "max": [{"category": "All (deputation)", "max": 56}], "notes": "Maximum age for appointment by deputation not exceeding 56 years as on the closing date of receipt of application."},
+ "domicile_rule": "Deputation only for officers of the Central Board of Indirect Taxes and Customs (CBIC).",
+ "education": "Superintendent: CBIC officers (i) holding analogous posts on regular basis, or (ii) with three years' regular service in pre-revised scale Rs.6500-10500 (PB Rs.9300-34800 + GP Rs.4600) or equivalent; and two years' experience in Excise or Customs procedural work. Officers with non-functional upgradation to Level 9 (GP 5400) may also apply. Preventive Officer: CBIC officers (i) holding analogous posts on regular basis, or (ii) with six years' regular service in pre-revised scale Rs.4500-7000 (PB Rs.5200-20200 + GP Rs.2800) or equivalent; and two years' experience in Excise or Customs procedural work.",
+ "physical_standards": null,
+ "selection_stages": [{"stage": "Selection on deputation", "details": "As per DoPT deputation rules; application considered only if received through proper channel"}],
+ "exam_pattern": [],
+ "exam_duration": null, "negative_marking": null, "qualifying_marks": null,
+ "fee": [],
+ "key_dates": [{"event": "Vacancy circular issued", "date": "2026-11-25"}, {"event": "Last date of receipt", "date": "45 days from the date of issue of the advertisement in the newspaper"}],
+ "documents": ["Application on proforma (Annexure-I)", "Attested APAR copies for the last five years (mandatory for both posts)", "Vigilance clearance certificate", "Integrity certificate", "Details of penalty imposed during last 10 years / proceedings pending or contemplated"],
+ "photo_signature": null,
+ "gotchas": [
+  "Only CBIC officers are eligible; two years' Excise or Customs procedural work experience is required for both posts.",
+  "Application is considered only when received through proper channel; incomplete applications are not entertained.",
+  "Last date is 45 days from the newspaper advertisement date, not from the circular date.",
+  "An officer in a higher grade pay/scale is ineligible for deputation to a lower grade post (DoPT O.M. dt 17.06.2010), except NFU/MACP cases clarified in the circular.",
+  "Only officers who can be relieved on selection should apply.",
+  "Deputation tenure normally 3 years; maximum age 56 on closing date."
+ ],
+ "page_errors": [],
+ "evidence": [
+  {"fact": "F. No. .../243 dated 25.11.2026; Superintendent 1, Preventive Officer 5; pay and eligibility", "where": "notice pages 1-2"},
+  {"fact": "NFU clarification; deputation max 3 years; age 56", "where": "notice pages 2-3"},
+  {"fact": "Documents, proper channel, address, 45-day deadline", "where": "notice pages 3-4"}
+ ],
+ "not_found": ["exact closing date", "application fee", "selection procedure details", "pay range in rupees under 7th CPC"]
+}

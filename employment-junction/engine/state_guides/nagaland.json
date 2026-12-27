@@ -1,0 +1,88 @@
+{
+ "state": "Nagaland",
+ "overview": [
+  "In Nagaland, the Nagaland Public Service Commission (NPSC) in Kohima conducts the Combined Civil Services Examination for the Nagaland Civil Service, Police Service and allied posts, along with recruitment for gazetted technical and teaching posts.",
+  "A separate body, the Nagaland Staff Selection Board (NSSB), was set up to fill non-gazetted posts. It runs combined exams such as the Combined Technical Services Examination (CETSE) and Combined Subordinate Services Examination (CUSE) for many departments at once. Nagaland Police recruits its own constables and armed police, the Kohima Bench of the Gauhati High Court hires court staff, and NHM Nagaland handles contract health posts.",
+  "The defining feature is the Indigenous Inhabitant Certificate. Since 1972 the state has given preference to indigenous local people, and NSSB advertisements say non-gazetted posts are fully reserved for indigenous inhabitants. Backward Tribe reservation within this is also applied. Candidates should get their Indigenous Inhabitant, ST and BT certificates from the Deputy Commissioner's office early, because NSSB checks them at the interview and document stage."
+ ],
+ "bodies": [
+  {
+   "name": "Nagaland Public Service Commission",
+   "short": "NPSC",
+   "site": "https://npsc.nagaland.gov.in",
+   "recruits": "Nagaland Civil Service/Police Service combined exam, gazetted posts"
+  },
+  {
+   "name": "Nagaland Staff Selection Board",
+   "short": "NSSB",
+   "site": "https://nssb.nagaland.gov.in",
+   "recruits": "Non-gazetted posts through CETSE, CUSE and other combined exams"
+  },
+  {
+   "name": "Department of Personnel & AR, Nagaland",
+   "short": "DPAR",
+   "site": "https://dpar.nagaland.gov.in",
+   "recruits": "Rules on reservation and indigenous inhabitant certificates"
+  },
+  {
+   "name": "Nagaland Police",
+   "short": "Nagaland Police",
+   "site": "https://police.nagaland.gov.in",
+   "recruits": "Constables, NAP battalions, SI posts"
+  },
+  {
+   "name": "National Health Mission, Nagaland",
+   "short": "NHM Nagaland",
+   "site": "https://nhmnagaland.in",
+   "recruits": "Contract health staff"
+  }
+ ],
+ "local_rules": [
+  "NSSB advertisements state that non-gazetted vacancies are reserved for indigenous inhabitants of Nagaland; an Indigenous Inhabitant Certificate issued by a Deputy Commissioner is required.",
+  "Backward Tribe (BT) reservation applies within state posts; a BT certificate is needed to claim it.",
+  "At the interview stage NSSB asks for the Indigenous Inhabitant Certificate along with ST/BT certificates, so keep them ready.",
+  "The Inner Line Permit system applies to Nagaland, which matters for non-residents travelling to the state."
+ ],
+ "prep_tips": [
+  "Study Naga history: the Naga Club memorandum (1929), the 16-Point Agreement, statehood in 1963 and Article 371A.",
+  "Know the major Naga tribes (Angami, Ao, Sema/Sumi, Lotha, Konyak and others), village councils and the Hornbill Festival at Kisama.",
+  "For NSSB CETSE and CUSE, follow the scheme on the NSSB website; past exams combine general English, general studies and subject papers.",
+  "Read Nagaland geography: Mount Saramati, Dzükou Valley, the Doyang and Dhansiri rivers, and Intanki national park."
+ ],
+ "faq": [
+  [
+   "What is the difference between NPSC and NSSB?",
+   "NPSC recruits gazetted officers through exams like the Combined Civil Services Examination. NSSB recruits non-gazetted staff through combined exams such as CETSE and CUSE."
+  ],
+  [
+   "Do I need an Indigenous Inhabitant Certificate?",
+   "For NSSB non-gazetted posts, yes. The board's advertisements reserve these vacancies for indigenous inhabitants, and the certificate is issued by the Deputy Commissioner."
+  ],
+  [
+   "Where can I find Nagaland police recruitment?",
+   "Check the Nagaland Police website (police.nagaland.gov.in) for constable and NAP battalion notices."
+  ]
+ ],
+ "verified_sites": [
+  {
+   "url": "https://npsc.nagaland.gov.in",
+   "http_status": 200
+  },
+  {
+   "url": "https://nssb.nagaland.gov.in",
+   "http_status": 200
+  },
+  {
+   "url": "https://dpar.nagaland.gov.in",
+   "http_status": 200
+  },
+  {
+   "url": "https://police.nagaland.gov.in",
+   "http_status": 200
+  },
+  {
+   "url": "https://nhmnagaland.in",
+   "http_status": 200
+  }
+ ]
+}

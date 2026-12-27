@@ -1,0 +1,176 @@
+{
+ "id": 6519,
+ "source_url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Advertisement-272026-Exploration-Excavation-Officer-Art-Culture-Dept_BPSC-20261207-1oeckq.pdf",
+ "org_full": "Bihar Public Service Commission (BPSC)",
+ "org_about": "The Bihar Public Service Commission recruits for posts under the Government of Bihar. Its office is at 15, Nehru Path (Bailey Road), Patna - 800001. This vacancy is for the Art and Culture Department, Bihar (Bihar Archaeology Service).",
+ "state": "Bihar",
+ "posting_area": "Art and Culture Department, Government of Bihar (Bihar Archaeology Service)",
+ "advt_no": "27/2026",
+ "advt_date": "2026-12-07",
+ "posts_total": 2,
+ "post_breakdown": [
+  {
+   "post": "Exploration and Excavation Officer / Assistant Director (Conservation) / Conservation Officer (Bihar Archaeology Service)",
+   "count": 2
+  }
+ ],
+ "category_breakdown": [
+  {
+   "category": "Unreserved",
+   "count": 1
+  },
+  {
+   "category": "Backward Class",
+   "count": 1
+  }
+ ],
+ "pay": {
+  "text": "Pay Level-6, Pay Matrix 35400-112400/-",
+  "level": "Level-6",
+  "basic_min": 35400,
+  "basic_max": 112400,
+  "scale_type": "state_matrix"
+ },
+ "age": {
+  "cutoff_date": "2026-08-01",
+  "min": 21,
+  "max": [
+   {
+    "category": "Unreserved (Male)",
+    "max": 37
+   },
+   {
+    "category": "BC/EBC (Male & Female) and Unreserved Female",
+    "max": 40
+   },
+   {
+    "category": "SC/ST (Male & Female)",
+    "max": 42
+   }
+  ],
+  "notes": "Divyang +10 years; Bihar Govt regular employees +5 years (max 5 attempts since 12.12.2022); ex-servicemen 3 years + defence service, actual age not over 57."
+ },
+ "domicile_rule": "Reservation only for Bihar domiciles; the 32% qualifying marks for women/PwD and horizontal reservation (35% women, 4% PwD) only for Bihar domiciles.",
+ "education": "PG degree in Ancient Indian History and Culture/Archaeology or Ancient Indian and Asiatic Studies/Ancient Indian History and Art History; AND PG Diploma in Museology/Archaeology with minimum 55% marks OR 3 years' work experience in excavation/conservation/museum.",
+ "physical_standards": null,
+ "selection_stages": [
+  {
+   "stage": "Written exam (objective)",
+   "details": "Two papers of 45 marks each"
+  },
+  {
+   "stage": "Interview",
+   "details": "10 marks; 2.5 times the vacancies called"
+  },
+  {
+   "stage": "Merit list",
+   "details": "Written + interview marks; no re-evaluation"
+  }
+ ],
+ "exam_pattern": [
+  {
+   "part": "Paper I - Ancient Indian Political and Cultural History (up to 1206 AD)",
+   "questions": 45,
+   "marks": 45
+  },
+  {
+   "part": "Paper II - Iconography, Epigraphy, Numismatics, Museology and Archaeology",
+   "questions": 45,
+   "marks": 45
+  },
+  {
+   "part": "Interview",
+   "questions": null,
+   "marks": 10
+  }
+ ],
+ "exam_duration": "1 hour per paper",
+ "negative_marking": "Five options A-E; option E for not attempting; 1/3 mark deducted for each question where none of the five options is marked.",
+ "qualifying_marks": "General 40%, EBC 34%, BC 36.5%, SC/ST, women and PwD 32%.",
+ "fee": [
+  {
+   "category": "Every candidate",
+   "amount": "Rs. 100 + bank charges"
+  },
+  {
+   "category": "Candidates not entering Aadhaar number",
+   "amount": "Rs. 200 extra biometric fee"
+  }
+ ],
+ "key_dates": [
+  {
+   "event": "Advertisement date",
+   "date": "2026-12-07"
+  },
+  {
+   "event": "Payment and online application start",
+   "date": "2026-12-23"
+  },
+  {
+   "event": "Last date of payment",
+   "date": "2027-01-21"
+  },
+  {
+   "event": "Last date of online application",
+   "date": "2027-01-22"
+  }
+ ],
+ "documents": [
+  "Matric certificate (DOB)",
+  "PG certificate and marksheet",
+  "PG Diploma certificate and marksheet OR 3-year experience certificate with appointment/salary proof",
+  "CGPA conversion formula certificate",
+  "Non-creamy layer certificate (BC; women in father's name)",
+  "Disability certificate / Annexure-I & II for scribe",
+  "Age relaxation certificates",
+  "NOC if in government service",
+  "Photo ID",
+  "4 passport size photos",
+  "Hard copy of online application (at document verification)"
+ ],
+ "photo_signature": null,
+ "gotchas": [
+  "Fresh OTR on the new portal is required even for those registered earlier.",
+  "All certificates must be issued by 22.01.2027.",
+  "Married women's caste/residence/non-creamy-layer certificate must be in father's name and address.",
+  "Rs. 200 extra biometric fee if Aadhaar is not entered.",
+  "Option E must be marked for unattempted questions, else 1/3 negative marking.",
+  "Only one OTR allowed; multiple registrations may cancel the application."
+ ],
+ "page_errors": [
+  "Page says the posts are under the 'Art, Culture & Youth Department'; the notice says Art and Culture Department (Kala evam Sanskriti Vibhag), Bihar (notice page 1).",
+  "Page claims BPSC issued Advt No. 26/2026 for 4 District Art and Culture Officer posts with the same dates and links a 'Short Notice (Advt 26/2026)'; neither the advertisement nor the official short notice (Important Notice dated 07.12.2026) mentions Advt 26/2026; that short notice is for Advt 27/2026 itself.",
+  "Page calls it a 'Group B-level opening'; the notice does not state any Group classification (notice pages 1-8)."
+ ],
+ "evidence": [
+  {
+   "fact": "2 posts UR 1 BC 1, Level-6",
+   "where": "notice page 1"
+  },
+  {
+   "fact": "Age 21-37/40/42 on 01.08.2026",
+   "where": "notice page 1"
+  },
+  {
+   "fact": "Exam pattern, interview 10, qualifying %, negative 1/3",
+   "where": "notice page 2"
+  },
+  {
+   "fact": "Fee 100 + 200 biometric; dates",
+   "where": "notice page 4"
+  },
+  {
+   "fact": "OTR fresh on new portal",
+   "where": "notice page 5"
+  },
+  {
+   "fact": "Short notice is for 27/2026",
+   "where": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Important-Notice-272026-Exploration-Excavation-Officer-Art-Culture-Dept_BPSC-20261207-k1n7fl.pdf"
+  }
+ ],
+ "not_found": [
+  "exam date",
+  "Advt 26/2026 details",
+  "Group classification"
+ ]
+}

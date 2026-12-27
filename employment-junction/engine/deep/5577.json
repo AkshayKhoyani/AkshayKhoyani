@@ -1,0 +1,75 @@
+{
+ "id": 5577,
+ "source_url": "https://www.upsc.gov.in/uploads/2026/09/Notif-CDSE-I-27-Engl-02122027.pdf",
+ "org_full": "Union Public Service Commission",
+ "org_about": "The Union Public Service Commission (UPSC) conducts the Combined Defence Services Examination under rules notified by the Government of India, Ministry of Defence. Selection after the written exam is completed by the Services Selection Boards of the Army, Navy and Air Force.",
+ "state": "All India",
+ "posting_area": "Training at IMA Dehradun, INA Ezhimala, AFA Hyderabad and OTA Chennai; thereafter as commissioned officers in the Army, Navy or Air Force",
+ "advt_no": "Examination Notice No. 4/2027-CDS-I (F.No.8/2/2026-E.I(B))",
+ "advt_date": "2026-12-02",
+ "posts_total": 451,
+ "post_breakdown": [
+  {"post": "Indian Military Academy, Dehradun - 164th (DE) Course, Jan 2028 (incl. 13 NCC 'C' Army Wing)", "count": 100},
+  {"post": "Indian Naval Academy, Ezhimala - Executive Branch (GS)/Hydro, Jan 2028 (incl. 6 NCC 'C' Naval Wing; 2 Hydro)", "count": 26},
+  {"post": "Air Force Academy, Hyderabad - 223 F(P) Course, Jan 2028 (incl. 3 NCC 'C' Air Wing)", "count": 32},
+  {"post": "Officers' Training Academy, Chennai - 127th SSC (Men) (NT), April 2028", "count": 275},
+  {"post": "Officers' Training Academy, Chennai - 127th SSC Women (NT), April 2028", "count": 18}
+ ],
+ "category_breakdown": [{"category": "NCC 'C' certificate reserved (IMA 13 + INA 6 + AFA 3)", "count": 22}],
+ "pay": {"text": "Lieutenant Level 10 Rs 56,100-1,77,500; Military Service Pay Rs 15,500 p.m.; fixed stipend Rs 56,100 p.m. to Officer Cadets during training at IMA, INA, AFA and OTA", "level": "Level 10 (Lieutenant)", "basic_min": 56100, "basic_max": 177500, "scale_type": "central_7cpc"},
+ "age": {"cutoff_date": null, "min": 19, "max": [{"category": "IMA (unmarried men)", "max": 24}, {"category": "INA (unmarried men)", "max": 24}, {"category": "AFA", "max": 24}, {"category": "AFA with DGCA Commercial Pilot Licence", "max": 26}, {"category": "OTA SSC Men", "max": 25}, {"category": "OTA SSC Women", "max": 25}], "notes": "No category-wise relaxation; age defined by birth-date windows. AFA: 20-24 years as on 1 January 2028; under 25 must be unmarried, married 25+ eligible without married accommodation. OTA Women: unmarried, or issueless widows/divorcees not remarried. Male divorcees/widowers not eligible. DOB only as in Matriculation certificate.",
+  "dob_windows": [
+   {"course": "IMA", "born_not_earlier_than": "2004-01-01", "born_not_later_than": "2009-01-01"},
+   {"course": "INA", "born_not_earlier_than": "2004-01-01", "born_not_later_than": "2009-01-01"},
+   {"course": "AFA", "born_not_earlier_than": "2004-01-01", "born_not_later_than": "2008-01-01"},
+   {"course": "AFA (DGCA CPL holders)", "born_not_earlier_than": "2002-01-01", "born_not_later_than": "2008-01-01"},
+   {"course": "OTA SSC Men", "born_not_earlier_than": "2003-01-01", "born_not_later_than": "2009-01-01"},
+   {"course": "OTA SSC Women (NT)", "born_not_earlier_than": "2003-01-01", "born_not_later_than": "2009-01-01"}
+  ]},
+ "domicile_rule": "All India; Citizen of India, subject of Nepal, or specified persons of Indian origin (certificate of eligibility needed except Gorkha subjects of Nepal).",
+ "education": "IMA and OTA: degree of a recognised University or equivalent. INA: degree in Engineering or B.Sc. with Physics as core/elective (with Physics and Mathematics at 10+2). AFA: degree with Physics and Mathematics at 10+2, or Bachelor of Engineering. Final-year students may apply but must submit proof of passing by 1 Jan 2028 (IMA/INA), 13 Nov 2027 (AFA) or 1 April 2028 (OTA).",
+ "physical_standards": null,
+ "selection_stages": [
+  {"stage": "Written examination (objective, OMR)", "details": "IMA/INA/AFA: 3 papers of 100 marks each (300); OTA: 2 papers (200). Commission fixes minimum qualifying marks."},
+  {"stage": "SSB intelligence and personality test", "details": "Two-stage; Stage-I screening on first day; SSB max marks 300 (IMA/INA/AFA) or 200 (OTA). AFA candidates also take CPSS and/or PABT."},
+  {"stage": "Medical examination and final merit", "details": "Merit on total of written + SSB marks, subject to medical fitness and vacancies"}
+ ],
+ "exam_pattern": [
+  {"part": "English (Code 11), 2 hours", "questions": null, "marks": 100},
+  {"part": "General Knowledge (Code 12), 2 hours", "questions": null, "marks": 100},
+  {"part": "Elementary Mathematics (Code 13), 2 hours - IMA/INA/AFA only", "questions": null, "marks": 100}
+ ],
+ "exam_duration": "2 hours per paper",
+ "negative_marking": "One third (0.33) of the marks assigned to a question deducted for each wrong answer; multiple answers treated as wrong; no penalty for blank",
+ "qualifying_marks": "Fixed by the Commission at its discretion (written) and by SSB (interview); no figures given",
+ "fee": [{"category": "General/OBC/EWS (male)", "amount": "Rs 200"}, {"category": "Female candidates", "amount": "Nil"}, {"category": "SC/ST", "amount": "Nil"}],
+ "key_dates": [{"event": "Notification", "date": "2026-12-02"}, {"event": "Last date for online application", "date": "2026-12-22 (06:00 PM)"}, {"event": "Examination", "date": "2027-04-11"}, {"event": "e-Admit card", "date": "Last working day of the week preceding the exam"}, {"event": "Question paper representation window", "date": "3rd day to 06:00 PM of 7th day after exam"}, {"event": "SSB (IMA/INA/AFA qualifiers)", "date": "August-September 2027"}, {"event": "SSB (SSC only qualifiers)", "date": "July-August 2027"}],
+ "documents": ["Photo ID card details (Aadhaar recommended) in URN profile", "Uploaded photograph plus live photo capture", "Signature (three times, black ink) upload", "At SSB Stage-II: Matriculation certificate for DOB, Bachelor's degree/provisional degree with all mark sheets", "Final-year students: bonafide certificate from University/College at SSB"],
+ "photo_signature": "Upload photograph and capture a live photograph in the CAF; sign three times one below the other on plain white paper in black ink and upload",
+ "gotchas": [
+  "Women are considered only for SSC at OTA and must give OTA as their only choice.",
+  "AFA aspirants must give AFA as first choice; AFA as second/third choice is invalid.",
+  "Men applying for both PC and SSC must put OTA as last preference, otherwise it is treated as last anyway; declining a first choice offered cancels candidature for other regular commission choices.",
+  "No correction of any field after submission; only a one-time URN profile edit that does not affect submitted applications.",
+  "Army first-choice qualifiers must register on joinindianarmy.nic.in with the same e-mail as given to UPSC to receive SSB call-up.",
+  "Entry to the exam venue closes 30 minutes before start; face authentication mandatory; exam centres are first-apply-first-allot with caps."
+ ],
+ "page_errors": [
+  "Page says INA age 19-22 years; notice says INA 19 to 24 years, born between 1 Jan 2004 and 1 Jan 2009 (notice p.8).",
+  "Page says INA qualification is a degree in Engineering only; notice also allows B.Sc. with Physics as core/elective (with Physics and Maths at 10+2) (notice p.10).",
+  "Page says fee can be paid in cash at any SBI branch; notice allows only net banking, Visa/Master/RuPay credit/debit card or UPI (notice p.11).",
+  "Page says admit card about 2-3 weeks before the exam; notice says e-Admit Card on the last working day of the week preceding the exam (notice p.3).",
+  "Page says training stipend 'as per rules'; notice states a fixed stipend of Rs 56,100 p.m. during training (notice p.30) - incomplete rather than wrong."
+ ],
+ "evidence": [
+  {"fact": "Notice 4/2027-CDS-I; notified 02.12.2026; last date 22.12.2026 6 PM; exam 11.04.2027", "where": "notice p.1, p.3"},
+  {"fact": "Vacancies 100/26/32/275/18 = 451", "where": "notice p.5"},
+  {"fact": "Age/DOB windows", "where": "notice p.8-9"},
+  {"fact": "Education", "where": "notice p.10"},
+  {"fact": "Fee Rs 200; female/SC/ST exempt", "where": "notice p.11"},
+  {"fact": "Scheme 300/200 marks, 2 hours each", "where": "notice p.22"},
+  {"fact": "Negative marking 1/3", "where": "notice p.25"},
+  {"fact": "Lieutenant Level 10 56,100-1,77,500; MSP 15,500; stipend 56,100", "where": "notice p.30"}
+ ],
+ "not_found": ["Number of questions per paper", "Qualifying marks figures", "Category-wise (SC/ST/OBC) vacancy split (not applicable)"]
+}

@@ -1,0 +1,92 @@
+{
+ "id": 4004,
+ "source_url": "https://www.nhpcindia.com/assests/pzi_public/job/details_1795585942_2973.pdf",
+ "org_full": "NHPC Limited (with NHDC Limited, a Joint Venture of NHPC Ltd and Govt. of Madhya Pradesh)",
+ "org_about": "NHPC Limited, established in 1975, is a Schedule-A Enterprise of the Government of India with 'Navratna' status, working in hydropower development in India and neighbouring countries. Its installed capacity is 9582.90 MW including joint ventures. NHDC Limited (formerly Narmada Hydroelectric Development Corporation Ltd.), a joint venture of NHPC and the Govt. of M.P., was set up on 1 August 2000 with its corporate office at Bhopal.",
+ "state": "All India",
+ "posting_area": "Projects / Power Stations / Offices including Joint Ventures and Subsidiary Companies of NHPC in various parts of the country or abroad",
+ "advt_no": "NH/Talent Acquisition/08/2026",
+ "advt_date": "2026-11-25",
+ "posts_total": 44,
+ "post_breakdown": [
+  {"post": "Trainee Officer (HR) - NHPC", "count": 25},
+  {"post": "Trainee Officer (PR) - NHPC", "count": 2},
+  {"post": "Trainee Officer (Law) - NHPC", "count": 12},
+  {"post": "Trainee Officer (Law) - NHDC", "count": 2},
+  {"post": "Special Recruitment Drive for PwBD: Trainee Officer (HR) - NHPC (Cat a 1, Cat b 1 backlog)", "count": 2},
+  {"post": "Special Recruitment Drive for PwBD: Trainee Officer (Law) - NHDC (Cat a - LV)", "count": 1}
+ ],
+ "category_breakdown": [
+  {"category": "UR", "count": 22},
+  {"category": "EWS", "count": 3},
+  {"category": "OBC (NCL)", "count": 9},
+  {"category": "SC", "count": 6},
+  {"category": "ST", "count": 1},
+  {"category": "PwBD special drive (separate)", "count": 3}
+ ],
+ "pay": {"text": "Rs. 50,000-3%-1,60,000 (IDA) (E2) during one year training period; total annual emoluments for the new joinee approx. Rs.16 to 17 Lacs", "level": "E2", "basic_min": 50000, "basic_max": 160000, "scale_type": "other"},
+ "age": {"cutoff_date": "2026-12-26", "min": null, "max": [
+   {"category": "UR/EWS", "max": 30},
+   {"category": "OBC (NCL)", "max": 33},
+   {"category": "SC/ST", "max": 35},
+   {"category": "PwBD - General", "max": 40},
+   {"category": "PwBD - OBC (NCL)", "max": 43},
+   {"category": "PwBD - SC/ST", "max": 45}
+ ], "notes": "Maximum 30 years as on last date of online application. +5 years for those ordinarily domiciled in J&K during 01.01.1980 to 31.12.1989. Ex-servicemen relaxation as per Government guidelines."},
+ "domicile_rule": "Only Indian nationals are eligible; no state domicile restriction. Reservation as per Government of India norms.",
+ "education": "TO (HR): full-time regular two-year PG Degree/PG Diploma/PG Program in Management with specialization in HR/HRM/HRM & Labour Relations/Industrial Relations/Personnel Management/PM & IR/IR & PM, or two-year MSW (PM & IR), or MHROD (MBA HRD), or two-year MBA with HR as major, from AICTE-approved institute, with minimum 60%. TO (PR): full-time regular two-year PG Degree/PG Diploma in Communication/Mass Communication/Journalism/Public Relations with minimum 60%. TO (Law): full-time regular Graduate Degree in Law (3-year LLB or 5-year integrated) recognized by Bar Council of India with minimum 60%. SC/ST/PwBD: 50% marks. Valid UGC NET June-2026 score (Subject Code 55 for HR, 63 for PR) or CLAT (PG)-2026 score (Law) required.",
+ "physical_standards": null,
+ "selection_stages": [
+  {"stage": "Shortlisting on UGC NET June-2026 / CLAT (PG)-2026 marks", "details": "In order of merit, not more than 5 times the vacancies (all tied candidates called)"},
+  {"stage": "Group Discussion", "details": "5% weightage; no separate cut-off for GD"},
+  {"stage": "Personal Interview", "details": "20% weightage; minimum combined GD+PI score 40% (UR/OBC(NCL)/EWS) and 30% (SC/ST/PwBD). Psychometric assessment may be used as an input to interview."},
+  {"stage": "Final merit", "details": "UGC NET/CLAT score 75% + GD 5% + PI 20%; tie broken by older date of birth"}
+ ],
+ "exam_pattern": null,
+ "exam_duration": null,
+ "negative_marking": null,
+ "qualifying_marks": "Combined GD + PI score: 40% for UR/OBC (NCL)/EWS, 30% for SC/ST/PwBD; no cut-off for GD alone",
+ "fee": [
+  {"category": "UR/EWS/OBC (NCL)", "amount": "Rs. 600/- plus applicable taxes (i.e. Rs.708/-), bank/processing charges extra, non-refundable"},
+  {"category": "SC/ST/PwBD/Women/Ex-Servicemen", "amount": "Nil"}
+ ],
+ "key_dates": [
+  {"event": "Advertisement date", "date": "2026-11-25"},
+  {"event": "Online application opens (10 AM)", "date": "2026-11-27"},
+  {"event": "Online application closes (05 PM)", "date": "2026-12-26"}
+ ],
+ "documents": [
+  "Matriculation/Secondary School Certificate as proof of date of birth",
+  "Mark sheets/certificates of XII, Graduation and Post-Graduation",
+  "Caste certificate in GoI format (OBC certificate within 6 months)",
+  "Disability certificate (if applicable)",
+  "Certificate from principal that course was full-time/regular",
+  "CGPA-to-percentage conversion certificate from university/institution",
+  "UGC NET June-2026 / CLAT (PG)-2026 score card",
+  "Declarations on medical unfitness and on arrest/prosecution/debarment (if applicable)",
+  "Proof of change in name (if applicable)",
+  "EWS income & asset certificate (if applicable)",
+  "NOC for Government/PSU/Autonomous body employees"
+ ],
+ "photo_signature": "Passport size colour photograph in JPEG less than 50 KB; signature in JPEG less than 25 KB; certificates in PDF 100 to 400 KB each",
+ "gotchas": [
+  "Only UGC NET June-2026 / CLAT (PG)-2026 scores are valid; scores of any other year are not accepted and final-year students cannot apply.",
+  "TO (Law) applicants must submit separate applications (and pay fee separately) for NHPC and NHDC.",
+  "Applications with an invalid UGC NET/CLAT registration number are summarily rejected.",
+  "Employees of Govt/PSU/Autonomous bodies must attach NOC, or produce it at GD/PI or candidature is cancelled.",
+  "Selected candidates must sign a 4-year service bond of Rs.4,00,000 + GST (Rs.2,00,000 + GST for SC/ST/PwBD).",
+  "Percentage is computed as average of all semesters/years; email ID cannot be changed once entered."
+ ],
+ "page_errors": [],
+ "evidence": [
+  {"fact": "Advt NH/Talent Acquisition/08/2026 dated 25/11/2026", "where": "notice page 1"},
+  {"fact": "Vacancies 41 (Table 1-B) + 3 PwBD (Table 1-C)", "where": "notice page 1"},
+  {"fact": "Pay Rs.50,000-3%-1,60,000 (IDA) E2, ~Rs.16-17 lakh", "where": "notice page 1"},
+  {"fact": "Weightage 75/5/20, GD+PI qualifying 40%/30%", "where": "notice page 2"},
+  {"fact": "Fee Rs.708, exemptions", "where": "notice page 2"},
+  {"fact": "Age relaxations", "where": "notice page 2"},
+  {"fact": "Bond Rs.4,00,000 / 2,00,000 + GST, 4 years", "where": "notice page 2"},
+  {"fact": "Application window 27.11.2026 10 AM to 26.12.2026 5 PM", "where": "notice pages 2-3"}
+ ],
+ "not_found": ["GD/PI dates", "exam pattern (no written test by NHPC)", "minimum age"]
+}

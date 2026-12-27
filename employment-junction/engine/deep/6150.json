@@ -1,0 +1,72 @@
+{
+ "id": 6150,
+ "source_url": "https://ippbonline.bank.in/documents/20133/133019/1796453898725.pdf",
+ "org_full": "India Post Payments Bank (IPPB)",
+ "org_about": "India Post Payments Bank is a wholly-owned Government of India undertaking under the Department of Posts, Ministry of Communications. It works through 650 branches/banking outlets and the network of post offices, postmen and Gramin Dak Sevaks to provide doorstep banking. Its Corporate Office is at 2nd Floor, Speed Post Centre, Bhai Vir Singh Marg, Gole Market, New Delhi 110001.",
+ "state": "All India",
+ "posting_area": "Corporate Office, New Delhi; the Bank reserves the right to post the candidate anywhere in India",
+ "advt_no": "IPPB/CO/HR/RECT/2026-27/02",
+ "advt_date": "2026-12-01",
+ "posts_total": 7,
+ "post_breakdown": [{"post": "Cyber Security Expert (contract)", "count": 7}],
+ "category_breakdown": [
+  {"category": "UR", "count": 5},
+  {"category": "OBC (NCL) (incl. backlog)", "count": 1},
+  {"category": "EWS", "count": 0},
+  {"category": "SC (incl. backlog)", "count": 1},
+  {"category": "ST", "count": 0},
+  {"category": "PwBD (HI/OC/VI/ID)", "count": 0}
+ ],
+ "pay": {"text": "Competitive and market-aligned remuneration package, commensurate with industry standards and reflective of the candidate's experience, qualifications, current remuneration and suitability; CTC fixed through a CTC Negotiation Meeting", "level": "Market-linked CTC (contract)", "basic_min": null, "basic_max": null, "scale_type": "other"},
+ "age": {"cutoff_date": "2026-10-01", "min": 25, "max": [{"category": "General", "max": 45}], "notes": "Upper age limit relaxed for SC/ST/OBC/PwBD as per Govt. of India guidelines."},
+ "domicile_rule": "Citizen of India, or subject of Nepal/Bhutan, Tibetan refugee (before 1 Jan 1962) or person of Indian origin migrated from listed countries, with eligibility certificate where required. No state domicile.",
+ "education": "B.Sc./M.Sc. in Electronics/Physics/Applied Electronics/Computer Science/Information Technology, or B.Tech/B.E./M.E./M.Tech in Electronics/IT/Computer Science, or MCA, in full-time regular mode. Preferred: CISSP, CISA, CISM, CEH; IIT/INI graduates get added advantage. Minimum 6 years post-qualification experience in Cyber Security domain in a reputed organization; Banking/BFSI preferred.",
+ "physical_standards": null,
+ "selection_stages": [
+  {"stage": "Shortlisting", "details": "Preliminary screening on qualification, experience and profile"},
+  {"stage": "Interview", "details": "Online/offline, 100 marks; minimum qualifying UR/EWS 60, OBC 55, SC/ST 50"},
+  {"stage": "Merit list", "details": "Category-wise merit and wait list on interview marks; ties ranked by age in descending order"},
+  {"stage": "CTC negotiation", "details": "Candidates in merit list offered CTC; if declined, next wait-listed candidate is called"},
+  {"stage": "Pre-engagement checks", "details": "Verification, references, medical examination, police verification"}
+ ],
+ "exam_pattern": [{"part": "Interview", "questions": null, "marks": 100}],
+ "exam_duration": null, "negative_marking": null,
+ "qualifying_marks": "Interview: UR/EWS 60, OBC 55, SC/ST 50 (out of 100)",
+ "fee": [
+  {"category": "UR/OBC/EWS", "amount": "Rs. 1000 + applicable GST"},
+  {"category": "SC/ST", "amount": "Rs. 250 + applicable GST"}
+ ],
+ "key_dates": [
+  {"event": "Advertisement date", "date": "2026-12-01"},
+  {"event": "Online registration opens (10:00 AM)", "date": "2026-12-05"},
+  {"event": "Last date for online submission with fee (11:59 PM)", "date": "2026-12-25"},
+  {"event": "Eligibility cut-off date (age, qualification, experience)", "date": "2026-10-01"}
+ ],
+ "documents": [
+  "Up-to-date experience certificate showing nature of roles, dates/duration, responsibilities and annual CTC",
+  "Photograph, signature, left thumb impression and hand-written declaration (scanned)",
+  "GPA/CGPA to percentage conversion proof where applicable",
+  "No Objection Certificate at interview for Govt/PSU/bank employees"
+ ],
+ "photo_signature": "Photo 200x230 px preferred, 20-50 KB; signature 140x60 px preferred, 10-20 KB, black ink, not in capital letters; left thumb impression 240x240 px at 200 DPI, 20-50 KB; hand-written declaration 800x400 px at 200 DPI, 50-100 KB; jpg/jpeg",
+ "gotchas": [
+  "Enter exact percentage of marks; rounding off is strictly prohibited.",
+  "CGPA must be converted only by the official formula of the university for that programme/year.",
+  "Experience certificate must show annual CTC and role-wise dates, otherwise candidature may be cancelled.",
+  "CIBIL score of 650 or above expected at offer; loan/credit card defaults make a candidate ineligible.",
+  "Hand-written declaration must be in English in the candidate's own handwriting.",
+  "Government/PSU/bank employees must bring NOC at interview."
+ ],
+ "page_errors": [],
+ "evidence": [
+  {"fact": "Advt no, date 01.12.2026, dates 05.12-25.12.2026", "where": "notice page 1"},
+  {"fact": "7 posts: UR 5, OBC 1, SC 1 (incl. backlog)", "where": "notice page 1"},
+  {"fact": "Contract 3+2 years, age 25-45, posting New Delhi", "where": "notice page 2"},
+  {"fact": "Qualification and 6 years experience", "where": "notice page 3"},
+  {"fact": "Fee Rs.1000/250 + GST", "where": "notice page 6"},
+  {"fact": "Interview 100 marks, qualifying marks, CTC negotiation", "where": "notice page 6"},
+  {"fact": "CIBIL 650", "where": "notice page 8"},
+  {"fact": "Upload specifications", "where": "notice Annexure-I"}
+ ],
+ "not_found": ["fixed salary figure", "interview date", "number of years of age relaxation"]
+}

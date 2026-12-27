@@ -1,0 +1,90 @@
+{
+ "id": 2003,
+ "source_url": "https://employmentjunction.in/wp-content/uploads/2026/11/ossc-chsl-recruitment-2026-132-posts-official-notification.pdf",
+ "org_full": "Odisha Staff Selection Commission (OSSC)",
+ "org_about": "The Odisha Staff Selection Commission is the Government of Odisha body that conducts recruitment examinations for posts under different Departments and Heads of Departments of the State. Its office is at Unit-II, Bhubaneswar - 751009. This recruitment fills vacancies reported by the Gopabandhu Academy of Administration, the Directorate of Textiles and the Director, Municipal Administration under the H & UD Department.",
+ "state": "Odisha",
+ "posting_area": "All posts are State Cadre posts; selected candidates may be asked to serve anywhere in Odisha. Tax and Fees Collectors are Urban Local Bodies employees, not government employees.",
+ "advt_no": "ITE-21/2026-4273/OSSC (Post Code: 367)",
+ "advt_date": "2026-11-19",
+ "posts_total": 132,
+ "post_breakdown": [
+  {"post": "Caretaker (State Cadre) - Gopabandhu Academy of Administration, Group-B, Level-9", "count": 2},
+  {"post": "Weaving Supervisor (State Cadre) - Directorate of Textiles, Group-B, Level-9", "count": 15},
+  {"post": "Primary Investigator (State Cadre) - Directorate of Textiles, Group-C, Level-5", "count": 3},
+  {"post": "Technical Assistant (State Cadre) - Directorate of Textiles, Group-C, Level-4", "count": 32},
+  {"post": "Tax and Fees Collector (Special drive for ST & SC) - Director, Municipal Administration, Group-C, Level-4", "count": 80}
+ ],
+ "category_breakdown": [
+  {"category": "UR", "count": 31},
+  {"category": "SEBC", "count": 7},
+  {"category": "SC", "count": 18},
+  {"category": "ST", "count": 76},
+  {"category": "Women (included in above)", "count": 41},
+  {"category": "PwD (included in above)", "count": 5},
+  {"category": "Ex-Servicemen (included in above)", "count": 3},
+  {"category": "Sports Person (included in above)", "count": 1}
+ ],
+ "pay": {"text": "Caretaker & Weaving Supervisor: Level-9 (Cell-1) of ORSP, 2017; Primary Investigator: Level-5 (Cell-1) of ORSP, 2017; Technical Assistant & Tax and Fees Collector: Level-4 (Cell-1) of ORSP, 2017. Appointments on regular basis.", "level": "ORSP 2017 Level-9 / Level-5 / Level-4 (Cell-1)", "basic_min": null, "basic_max": null, "scale_type": "state_matrix"},
+ "age": {"cutoff_date": "2026-01-01", "min": 18, "max": [{"category": "General (all posts)", "max": 42}, {"category": "SEBC/SC/ST/All Women", "max": 47}, {"category": "PwD", "max": 52}],
+  "notes": "Minimum age: Caretaker 21, Weaving Supervisor 21, Primary Investigator 18, Technical Assistant 20, Tax and Fees Collector 21. Relaxation: 5 years SEBC/SC/ST/all women; 10 years PwD; Ex-Servicemen by the period of defence service. PwD in ST & SC get cumulative 10 years over and above the category relaxation. Only one relaxation benefit if a candidate falls in more than one category.",
+  "dob_windows": [
+   {"post": "Caretaker, Weaving Supervisor, Tax and Fees Collector (no relaxation)", "born_not_before": "1984-01-02", "born_not_after": "2005-01-01"},
+   {"post": "Primary Investigator (no relaxation)", "born_not_before": "1984-01-02", "born_not_after": "2008-01-01"},
+   {"post": "Technical Assistant (no relaxation)", "born_not_before": "1984-01-02", "born_not_after": "2006-01-01"}
+  ]},
+ "domicile_rule": "Citizen of India; must be able to read, write and speak Odia (pass in Odia at Middle School / Class VII or above, HSC with Odia medium, or an M.E. standard Odia test of the School & Mass Education Department). Tax and Fees Collector posts are a special drive for ST & SC category.",
+ "education": "Caretaker: 10+2 (Arts/Science/Commerce) plus Diploma in Hospitality/Hotel Management. Weaving Supervisor: Diploma in Handloom Technology/Textile Technology from IIHT or other recognised institution. Primary Investigator: +2 with Economics or Statistics. Technical Assistant: HSC/Matriculation with PMF/Handloom Weaving & Design Training in a Govt. organisation (others need an equivalence certificate from the Head of IHWD, Khordha; ITT Choudwar and IIHT Bargarh diplomas are exempt). Tax and Fees Collector: Higher Secondary/+2 in Arts/Science/Commerce from CHSE or equivalent with Basic Computer Knowledge. Qualification must be held on the closing date.",
+ "physical_standards": null,
+ "selection_stages": [
+  {"stage": "Stage-I Preliminary Examination (OMR/CBRE)", "details": "One MCQ paper, 150 marks, negative marking 0.25 per wrong answer; minimum 5 times the vacancies (category-wise) shortlisted for Main"},
+  {"stage": "Stage-II Main Written Examination (OMR/CBRE)", "details": "Technical paper as per post qualification, 200 marks; 2 times the vacancies (post-wise, category-wise) shortlisted for certificate verification"},
+  {"stage": "Stage-III Certificate Verification", "details": "Absence leads to rejection; final merit based on Main written marks and post preference"}
+ ],
+ "exam_pattern": [
+  {"part": "Preliminary: Arithmetic, Data Interpretation (10th std), Logical Reasoning & GMA, Current Events, Computer/Internet Awareness", "questions": null, "marks": 150},
+  {"part": "Main: Technical Paper (post-specific syllabus, Annexure-C)", "questions": null, "marks": 200}
+ ],
+ "exam_duration": null,
+ "negative_marking": "0.25 marks for each wrong answer (1/4 where four options)",
+ "qualifying_marks": "Commission may fix minimum qualifying marks at its discretion, differently for categories and posts",
+ "fee": [{"category": "Candidates other than SC, ST and PwD", "amount": "Rs. 500 (refunded to those who actually appear in the first stage of the exam)"}, {"category": "SC / ST / PwD", "amount": "Nil"}],
+ "key_dates": [
+  {"event": "Online registration & fee payment", "date": "2026-11-25 to 2026-12-24"},
+  {"event": "Submission of online application", "date": "2026-11-25 to 2026-12-28"},
+  {"event": "Editing of online application", "date": "2026-11-25 to 2026-12-30"},
+  {"event": "Preliminary / Main exam", "date": "To be notified via notice / admission letter"}
+ ],
+ "documents": ["Admission letter for document verification", "Bio-Data-cum-Attestation form", "Signed copy of online application", "HSC certificate & mark sheet (DOB proof)", "+2 certificate & mark sheet", "Diploma in Hospitality/Hotel Management (Caretaker)", "Diploma certificate & mark sheet (as applicable)", "PMF/Handloom Weaving & Design training certificate", "Equivalence certificate from IHWD Khordha (as applicable)", "Computer certificate & mark sheet (Tax and Fees Collector)", "Online caste certificate (SC/ST/SEBC; SEBC within one year of closing date)", "Odia proficiency certificate (HSC with Odia or M.E. standard Odia)", "UDID disability certificate (PwD)", "Discharge certificate & Annexure-D undertaking (Ex-Servicemen)", "NOC (Govt./PSU employees)", "Sports ID card from Director of Sports (Sports persons)"],
+ "photo_signature": "Recent passport-size colour photo in jpg/jpeg, 20 KB to 100 KB; full signature and left/right thumb impression in jpg/jpeg up to 20 KB; scanned documents in PDF, 100 KB to 500 KB.",
+ "gotchas": [
+  "Fee of Rs. 500 is refunded only to candidates who actually appear in the first stage, so bank account number, IFSC and holder name must be filled correctly in the form.",
+  "Only one online application is allowed; multiple applications with different registration numbers lead to rejection of all.",
+  "Technical Assistant applicants with diplomas from institutes other than ITT Choudwar / IIHT Bargarh must obtain and upload a syllabus-equivalence certificate from the Head of IHWD, Khordha.",
+  "Medium (Odia or English) chosen in the form cannot be changed later; PwD candidates not using a scribe in the Preliminary cannot get one in the Main.",
+  "Once a post is allotted on merit-cum-preference, no change is allowed for failing post-specific requirements, so give post options carefully.",
+  "Name, DOB, father's and mother's name must match the HSC certificate; Govt./PSU employees must upload an NOC with the application."
+ ],
+ "page_errors": [
+  "Page says Weaving Supervisor eligibility is 'training in PMF / Handloom Weaving & Design' - the notice requires a Diploma in Handloom Technology/Textile Technology from IIHT/other recognised institution; PMF/Handloom training is the Technical Assistant qualification (notice page 7).",
+  "Page calls all 132 posts 'Group C' - Caretaker and Weaving Supervisor are Group-B posts (Level-9); only Primary Investigator, Technical Assistant and Tax & Fees Collector are Group-C (notice pages 1-2).",
+  "Page says application fee 'not confirmed' and SC/ST/PwD are 'generally exempt' - notice fixes Rs. 500 for all except SC/ST/PwD, refundable on appearing in the first stage (notice pages 2, 9).",
+  "Page lists only Weaving Supervisor (15) and says other post counts are not confirmed - notice gives Caretaker 2, Primary Investigator 3, Technical Assistant 32, Tax and Fees Collector 80 (notice pages 1-2).",
+  "Page lists 'Main written examination / skill test (as applicable)' - notice has no skill test; stages are Preliminary (150), Main Technical Paper (200) and Certificate Verification (notice page 10).",
+  "Page says PwD/Ex-servicemen relaxation 'not confirmed' - notice gives 10 years for PwD and length of defence service for Ex-Servicemen (notice page 8)."
+ ],
+ "evidence": [
+  {"fact": "Advt no., date, post code 367", "where": "notice page 1"},
+  {"fact": "Posts, departments, pay levels, groups", "where": "notice pages 1-2"},
+  {"fact": "Category-wise vacancy table", "where": "notice pages 3-4"},
+  {"fact": "Odia language requirement", "where": "notice pages 6-7"},
+  {"fact": "Educational qualifications", "where": "notice pages 7-8"},
+  {"fact": "Age limits, relaxation, DOB windows", "where": "notice page 8"},
+  {"fact": "Fee Rs. 500 & refund", "where": "notice pages 2, 9-10"},
+  {"fact": "Exam pattern, negative marking", "where": "notice pages 10-11"},
+  {"fact": "State cadre, serve anywhere in Odisha", "where": "notice page 14"},
+  {"fact": "Photo/signature specs", "where": "notice page 17"},
+  {"fact": "Documents for CV", "where": "notice pages 18-19"}
+ ],
+ "not_found": ["Exam duration", "Number of questions in each paper", "Basic pay in rupees", "Exam dates"]
+}

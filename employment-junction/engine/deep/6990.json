@@ -1,0 +1,60 @@
+{
+ "id": 6990,
+ "source_url": "https://onlinevacancy.shipmin.nic.in/home/dwnld_advt/687 (also /686 DTM and /685 EE (Elec.))",
+ "org_full": "Chennai Port Authority (ChPA)",
+ "org_about": "Chennai Port Authority is one of the Major Port Authorities, with its Administrative Office at No. 1, Rajaji Salai, Chennai - 600 001. Its posts are advertised through the Online Application Portal of the Ministry of Ports, Shipping & Waterways, Government of India.",
+ "state": "Tamil Nadu",
+ "posting_area": "Chennai Port Authority, Chennai (Traffic Department for Sr. ATM and DTM; M & EE Department for Executive Engineer (Elec.))",
+ "advt_no": "RC2/2595/Sr.ATM/2026/GA; RC2/2595/DTM/2026/GA; RC1/1387/2026/GA",
+ "advt_date": "2026-12-10",
+ "posts_total": 6,
+ "post_breakdown": [
+  {"post": "Senior Assistant Traffic Manager (Class I), Traffic Department", "count": 3},
+  {"post": "Deputy Traffic Manager (Class I), Traffic Department", "count": 2},
+  {"post": "Executive Engineer (Elec.) (Class I), M & EE Department", "count": 1}
+ ],
+ "category_breakdown": [],
+ "pay": {"text": "Sr. ATM and EE (Elec.): Rs.50000-160000 (Revised) (Pre-revised scales: Rs.20600-46500 / Rs.10750-16750); DTM: Rs.60000-180000 (Revised) (Pre-revised scales: Rs.24900-50500 / Rs.13000-18250)", "level": "Class I, Port IDA scales", "basic_min": 50000, "basic_max": 180000, "scale_type": "other"},
+ "age": {"cutoff_date": "2027-01-23", "min": null, "max": [], "notes": "No age limit stated for absorption/deputation in the circulars; the RR upper age (35 for Sr. ATM/EE, 40 for DTM) is for direct recruitment. Crucial date for eligibility is the last date of receipt (23.01.2027; 22.01.2027 for EE)."},
+ "domicile_rule": "Only eligible officers of Major Port Authorities (circulars addressed to all Major Port Authorities except KPL) on absorption/deputation.",
+ "education": "Sr. ATM: Degree from a recognised university + 5 years experience in shipping/cargo operations/railway transportation in executive cadre; deputation from officers holding analogous posts or Asst. Traffic Manager Gr.I (Rs.9100-15100) with 5 years regular service. DTM: Degree + 9 years such experience; deputation from Sr. Asst. Traffic Manager (Rs.10750-16750) with 4 years regular service in a Major Port. EE (Elec.): Degree or equivalent in Mechanical/Electrical/Electronics & Communication Engineering + 5 years experience in relevant discipline in executive cadre.",
+ "physical_standards": null,
+ "selection_stages": [{"stage": "Absorption / deputation", "details": "Applications forwarded by parent Port; governed by Central Government terms and conditions"}],
+ "exam_pattern": [],
+ "exam_duration": null, "negative_marking": null, "qualifying_marks": null,
+ "fee": [],
+ "key_dates": [
+  {"event": "EE (Elec.) circular date", "date": "2026-12-09"},
+  {"event": "Sr. ATM and DTM circular date", "date": "2026-12-10"},
+  {"event": "Last date for receipt - EE (Elec.)", "date": "2027-01-22"},
+  {"event": "Last date for receipt - Sr. ATM and DTM", "date": "2027-01-23"}
+ ],
+ "documents": [
+  "OAP online application print-out through proper channel",
+  "Copies of educational qualifications and experience",
+  "Undertaking not to withdraw if selected (Annexure-5)",
+  "Self-attested passport size photo affixed on application",
+  "Photocopy of ACRs/APARs for last 5 years attested by officer not below Deputy HoD on each page",
+  "Willingness to join; NOC of Port Authority",
+  "Vigilance/Administrative Clearance (Annexure-2)",
+  "Head of Office certificate (Annexure-3); service details (Annexure-4)",
+  "Details of any penalty in last 10 years"
+ ],
+ "photo_signature": "Self-attested passport size photo to be affixed on the application",
+ "gotchas": [
+  "Apply on the OAP portal and also send the print-out through proper channel.",
+  "Applications without ACRs/APARs or enclosures, or received late, are not considered.",
+  "If an APAR for any year is missing, a certificate to that effect must be enclosed.",
+  "Candidate must give an undertaking not to withdraw if selected.",
+  "EE (Elec.) deadline (22.01.2027) is one day earlier than the Traffic posts (23.01.2027)."
+ ],
+ "page_errors": [],
+ "evidence": [
+  {"fact": "3 Sr. ATM posts, pay, deadline 23.01.2027", "where": "dwnld_advt/687 page 1"},
+  {"fact": "2 DTM posts, Rs.60000-180000, deadline 23.01.2027", "where": "dwnld_advt/686 page 1"},
+  {"fact": "1 EE (Elec.) post, dated 09.12.2026, deadline 22.01.2027", "where": "dwnld_advt/685 pages 1-2"},
+  {"fact": "Recruitment Rules (qualification/experience)", "where": "Annexure-1, page 3 of each circular (rotated scan)"},
+  {"fact": "Documents list", "where": "each circular pages 1-2"}
+ ],
+ "not_found": ["application fee", "age limit for deputation", "deputation tenure", "full EE deputation clause (RR page truncated)"]
+}

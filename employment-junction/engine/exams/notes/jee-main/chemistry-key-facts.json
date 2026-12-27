@@ -1,0 +1,180 @@
+{
+  "id": "chemistry-key-facts",
+  "order": 30,
+  "title": "Chemistry Key Formulas & Facts for JEE & NEET",
+  "intro": "These notes bring together the physical chemistry formulas, inorganic trends and organic name reactions that are asked most often in JEE Main, JEE Advanced and NEET, and they also help with the chemistry part of the NDA General Ability paper. Every point follows the NCERT Class 11 and 12 textbooks, so read each section alongside the matching chapter and practise numericals right after the formula sections. Use the quick revision list for a final run-through before the exam.",
+  "sections": [
+    {
+      "h": "Mole Concept and Concentration Terms",
+      "points": [
+        "One mole contains 6.022 × 10²³ particles (the Avogadro number N_A), and the number of moles is n = mass/molar mass = number of particles/N_A.",
+        "One mole of an ideal gas occupies 22.4 L at 273 K and 1 atm, and about 22.7 L at 273 K and 1 bar (the present IUPAC standard pressure).",
+        "The molecular formula is a whole-number multiple of the empirical formula, n = molar mass/empirical formula mass.",
+        "In a reaction the limiting reagent is the reactant that is used up first, and it alone decides the amount of product formed.",
+        "Molarity (M) is moles of solute per litre of solution and changes with temperature, while molality (m) is moles of solute per kilogram of solvent and does not change with temperature.",
+        "The mole fraction of a component is its moles divided by the total moles, and the mole fractions of all components add up to 1.",
+        "Normality is gram-equivalents of solute per litre of solution, so N = M × n-factor; mass percent is (mass of solute/mass of solution) × 100, and ppm is (mass of solute/mass of solution) × 10⁶.",
+        "On dilution M₁V₁ = M₂V₂, and on mixing two solutions of the same solute the resulting molarity is (M₁V₁ + M₂V₂)/(V₁ + V₂).",
+        "Example: 4 g of NaOH (molar mass 40 g mol⁻¹) dissolved to make 250 mL of solution gives 0.1 mol in 0.25 L, that is 0.4 M.",
+        "Molality can be found from molarity as m = 1000M/(1000d − M·M₂), where d is the density of the solution in g mL⁻¹ and M₂ is the molar mass of the solute."
+      ]
+    },
+    {
+      "h": "Atomic Structure and Periodic Trends",
+      "points": [
+        "For hydrogen-like species Bohr's model gives Eₙ = −2.18 × 10⁻¹⁸ Z²/n² J = −13.6 Z²/n² eV and rₙ = 52.9 n²/Z pm, and an electron falling from level n to the ground state can produce up to n(n − 1)/2 spectral lines.",
+        "The de Broglie relation is λ = h/mv, and Heisenberg's uncertainty principle is Δx·Δp ≥ h/4π.",
+        "The principal quantum number n gives the shell and main energy, the azimuthal number l (0 to n − 1, that is s, p, d, f) gives the shape of the subshell, the magnetic number mₗ runs from −l to +l, and the spin number mₛ is +½ or −½.",
+        "A shell n has n² orbitals and holds at most 2n² electrons, and an orbital has n − l − 1 radial nodes, l angular nodes and n − 1 nodes in total.",
+        "Electrons fill orbitals in order of increasing (n + l), with lower n first when (n + l) is equal (Aufbau principle); no two electrons in an atom have all four quantum numbers the same (Pauli), and electrons pair up only after all orbitals of a subshell are singly filled (Hund).",
+        "Chromium (3d⁵4s¹) and copper (3d¹⁰4s¹) are the well-known exceptions to the expected configuration, because half-filled and completely filled subshells are extra stable.",
+        "Atomic radius decreases across a period and increases down a group, and in an isoelectronic series size falls as nuclear charge rises, for example O²⁻ > F⁻ > Na⁺ > Mg²⁺.",
+        "Ionisation enthalpy generally increases across a period and decreases down a group, but Be > B, N > O and Mg > Al because of stable configurations or easier removal of a p electron.",
+        "Electronegativity increases across a period and decreases down a group, fluorine being the most electronegative element (4.0 on the Pauling scale), while chlorine, not fluorine, has the most negative electron gain enthalpy.",
+        "Metallic character and the basic nature of oxides decrease across a period and increase down a group."
+      ]
+    },
+    {
+      "h": "Chemical Bonding: VSEPR, Hybridisation and MOT",
+      "points": [
+        "VSEPR theory says repulsions decrease in the order lone pair–lone pair > lone pair–bond pair > bond pair–bond pair, which is why lone pairs squeeze bond angles.",
+        "Shapes with no lone pairs: 2 bond pairs linear (BeCl₂, CO₂, 180°), 3 trigonal planar (BF₃, 120°), 4 tetrahedral (CH₄, 109.5°), 5 trigonal bipyramidal (PCl₅) and 6 octahedral (SF₆).",
+        "With four electron pairs, NH₃ (3 bond pairs, 1 lone pair) is pyramidal with angle about 107°, and H₂O (2 bond pairs, 2 lone pairs) is bent with angle about 104.5°.",
+        "With five electron pairs, SF₄ (4 bp + 1 lp) is see-saw, ClF₃ (3 bp + 2 lp) is T-shaped and XeF₂ (2 bp + 3 lp) is linear; with six, BrF₅ (5 bp + 1 lp) is square pyramidal and XeF₄ (4 bp + 2 lp) is square planar.",
+        "A quick way to find hybridisation is H = ½(V + M − C + A), where V is valence electrons of the central atom, M is the number of monovalent atoms attached, C is the positive charge and A the negative charge; H = 2, 3, 4, 5, 6 means sp, sp², sp³, sp³d, sp³d² (for NH₄⁺, H = ½(5 + 4 − 1) = 4, so sp³).",
+        "In molecular orbital theory bond order = ½(N_b − N_a); a bond order of zero means the molecule does not exist (as for He₂), a higher bond order means a shorter and stronger bond, and unpaired electrons make a species paramagnetic.",
+        "N₂ has bond order 3 and is diamagnetic, while O₂ has bond order 2 and is paramagnetic with two unpaired electrons; O₂⁺, O₂⁻ and O₂²⁻ have bond orders 2.5, 1.5 and 1.",
+        "For B₂, C₂ and N₂ the π2p orbitals lie below σ2p because of s–p mixing, which makes B₂ paramagnetic and C₂ diamagnetic.",
+        "Dipole moment is μ = q × d, measured in debye; symmetrical molecules such as CO₂, BF₃, CH₄ and CCl₄ have zero dipole moment, and NH₃ has a larger dipole moment than NF₃.",
+        "By Fajans' rules covalent character of an ionic bond increases with a small, highly charged cation and a large anion, and intramolecular hydrogen bonding in o-nitrophenol makes it more volatile than p-nitrophenol, which is held by intermolecular hydrogen bonds."
+      ]
+    },
+    {
+      "h": "Chemical Thermodynamics and Equilibrium",
+      "points": [
+        "In chemistry the first law is written ΔU = q + w, with w the work done on the system, and enthalpy is related by ΔH = ΔU + Δn_g RT, where Δn_g is moles of gaseous products minus gaseous reactants.",
+        "The work done in reversible isothermal expansion of an ideal gas is w = −2.303 nRT log(V₂/V₁).",
+        "Hess's law states that the enthalpy change of a reaction is the same whether it occurs in one step or several, so ΔᵣH = ΣΔfH(products) − ΣΔfH(reactants), and from bond enthalpies ΔᵣH = Σ(bonds broken in reactants) − Σ(bonds formed in products).",
+        "Gibbs energy change is ΔG = ΔH − TΔS, and a process is spontaneous at constant T and P when ΔG < 0; with ΔH negative and ΔS positive it is spontaneous at all temperatures, with ΔH positive and ΔS negative never, and otherwise it depends on temperature.",
+        "Standard Gibbs energy is linked to the equilibrium constant by ΔG° = −RT ln K = −2.303 RT log K and to cell emf by ΔG° = −nFE°.",
+        "For gaseous equilibria Kₚ = K_c(RT)^Δn, so Kₚ = K_c when Δn = 0.",
+        "By Le Chatelier's principle, adding a reactant shifts equilibrium forward, raising pressure shifts it towards fewer gas moles, and raising temperature favours the endothermic direction; a catalyst does not shift equilibrium, and only temperature changes the value of K.",
+        "pH = −log[H⁺]; at 25 °C K_w = 1.0 × 10⁻¹⁴ and pH + pOH = 14, and for a weak acid α ≈ √(Kₐ/C) and [H⁺] ≈ √(KₐC), so 0.1 M acetic acid (Kₐ = 1.8 × 10⁻⁵) has pH ≈ 2.87.",
+        "The Henderson–Hasselbalch equation gives pH = pKₐ + log([salt]/[acid]) for an acidic buffer and pOH = pK_b + log([salt]/[base]) for a basic buffer.",
+        "For a salt of a weak acid and strong base at 25 °C, pH = 7 + ½(pKₐ + log C); a salt AB has K_sp = s² and AB₂ has K_sp = 4s³, and precipitation occurs when the ionic product exceeds K_sp."
+      ]
+    },
+    {
+      "h": "Electrochemistry and Solutions",
+      "points": [
+        "The Nernst equation is E = E° − (RT/nF) ln Q, which at 298 K becomes E = E° − (0.0591/n) log Q.",
+        "Using standard reduction potentials, E°cell = E°cathode − E°anode; a cell reaction is spontaneous when Ecell > 0 (so ΔG = −nFE < 0), and at equilibrium E = 0 so log K = nE°/0.0591 at 298 K.",
+        "Faraday's first law gives the mass deposited as w = ZIt, where Z = (equivalent mass)/F, and the second law says that the same charge deposits masses in the ratio of equivalent masses; F = 96485 C mol⁻¹.",
+        "Conductance is G = 1/R, conductivity is κ = G × (l/A) where l/A is the cell constant, and molar conductivity is Λₘ = κ × 1000/M in S cm² mol⁻¹ (κ in S cm⁻¹, M in mol L⁻¹).",
+        "Molar conductivity increases on dilution; for strong electrolytes Λₘ = Λₘ° − A√c, and Kohlrausch's law Λₘ° = ν₊λ₊° + ν₋λ₋° gives Λₘ° of weak electrolytes, whose degree of dissociation is α = Λₘ/Λₘ°.",
+        "Raoult's law for a volatile component is p_A = x_A p_A°, and for a non-volatile solute the relative lowering of vapour pressure (p° − p)/p° equals the mole fraction of the solute.",
+        "An ideal solution has ΔH_mix = 0 and ΔV_mix = 0; solutions showing large positive deviation form minimum-boiling azeotropes, and those showing large negative deviation (such as chloroform + acetone) form maximum-boiling azeotropes.",
+        "Colligative properties: ΔT_b = iK_b m, ΔT_f = iK_f m and osmotic pressure π = iCRT, all depending on the number of solute particles rather than their nature.",
+        "The van 't Hoff factor i is the observed colligative property divided by the calculated one; i > 1 means dissociation (about 2 for dilute NaCl), and i < 1 means association (about ½ for acetic acid dimerising in benzene).",
+        "Henry's law states that the partial pressure of a gas above a solution is p = K_H x, where x is its mole fraction in solution, so gas solubility rises with pressure and falls with temperature."
+      ]
+    },
+    {
+      "h": "Chemical Kinetics",
+      "points": [
+        "For a rate law rate = k[A]ˣ[B]ʸ the order is x + y, which is found by experiment and can be zero or fractional, while molecularity applies only to elementary steps and is always a whole number.",
+        "The units of k are (mol L⁻¹)^(1 − n) s⁻¹ for an n-th order reaction: mol L⁻¹ s⁻¹ for zero order, s⁻¹ for first order and L mol⁻¹ s⁻¹ for second order.",
+        "For a zero-order reaction [A] = [A]₀ − kt and t½ = [A]₀/2k, so the half-life is proportional to the initial concentration.",
+        "For a first-order reaction k = (2.303/t) log([A]₀/[A]) and t½ = 0.693/k, which does not depend on the initial concentration.",
+        "In a first-order reaction 75% completion takes 2 half-lives and 99.9% completion takes about 10 half-lives.",
+        "Acid hydrolysis of ethyl acetate and inversion of cane sugar are pseudo first-order reactions, because water is present in such large excess that its concentration stays almost constant.",
+        "The Arrhenius equation is k = A e^(−Eₐ/RT), and for two temperatures log(k₂/k₁) = [Eₐ/(2.303R)] × [(T₂ − T₁)/(T₁T₂)].",
+        "Example: if a rate constant doubles when temperature rises from 300 K to 310 K, the activation energy works out to about 53.6 kJ mol⁻¹.",
+        "Near room temperature the rate of many reactions roughly doubles for every 10 °C rise in temperature.",
+        "A catalyst increases the rate by providing a path of lower activation energy, but it does not change ΔH, ΔG or the equilibrium constant of the reaction."
+      ]
+    },
+    {
+      "h": "Important Organic Name Reactions",
+      "points": [
+        "Wurtz reaction: an alkyl halide heated with sodium in dry ether gives a higher alkane (2R–X + 2Na → R–R + 2NaX); with an aryl and an alkyl halide it is the Wurtz–Fittig reaction (giving alkylbenzene), and with two aryl halides it is the Fittig reaction (giving diphenyl).",
+        "Friedel–Crafts alkylation attaches an alkyl group to benzene using an alkyl halide and anhydrous AlCl₃, and Friedel–Crafts acylation uses an acyl chloride and anhydrous AlCl₃ to give an aromatic ketone.",
+        "Aldol condensation: aldehydes or ketones having at least one α-hydrogen react in dilute alkali to give a β-hydroxy aldehyde (aldol) or β-hydroxy ketone (ketol), which loses water on heating to give an α,β-unsaturated carbonyl compound.",
+        "Cannizzaro reaction: aldehydes with no α-hydrogen, such as HCHO and C₆H₅CHO, undergo self oxidation-reduction with concentrated alkali, giving an alcohol and the salt of a carboxylic acid.",
+        "Hofmann bromamide degradation converts an amide into a primary amine with one carbon atom fewer: RCONH₂ + Br₂ + 4NaOH → RNH₂ + Na₂CO₃ + 2NaBr + 2H₂O.",
+        "Reimer–Tiemann reaction: phenol treated with chloroform and aqueous NaOH, followed by acidification, gives salicylaldehyde (2-hydroxybenzaldehyde), a –CHO group entering the ortho position.",
+        "Kolbe's reaction: sodium phenoxide heated with CO₂ under pressure and then acidified gives salicylic acid (2-hydroxybenzoic acid), while Kolbe's electrolysis of a sodium or potassium carboxylate solution gives an alkane R–R at the anode.",
+        "Sandmeyer reaction: a benzenediazonium salt treated with CuCl/HCl, CuBr/HBr or CuCN/KCN gives chlorobenzene, bromobenzene or benzonitrile, and in the Gattermann reaction copper powder with HCl or HBr does the same job.",
+        "Clemmensen reduction (zinc amalgam and concentrated HCl) and Wolff–Kishner reduction (hydrazine, then KOH in ethylene glycol on heating) both convert the C=O group of aldehydes and ketones into a CH₂ group.",
+        "Rosenmund reduction turns an acyl chloride into an aldehyde with H₂ over Pd/BaSO₄, the Stephen reaction turns a nitrile into an aldehyde with SnCl₂/HCl followed by hydrolysis, and the Hell–Volhard–Zelinsky reaction gives an α-halo acid from a carboxylic acid having an α-hydrogen, using Cl₂ or Br₂ with red phosphorus."
+      ]
+    },
+    {
+      "h": "Reagents and Laboratory Tests",
+      "points": [
+        "Tollens' reagent (ammoniacal silver nitrate) is reduced by aldehydes to a bright silver mirror, which helps to tell aldehydes from ketones.",
+        "Fehling's solution (Fehling A: aqueous copper sulphate; Fehling B: alkaline sodium potassium tartrate) gives a reddish-brown precipitate of Cu₂O with aliphatic aldehydes, but aromatic aldehydes do not give this test.",
+        "The iodoform test (I₂ with NaOH) gives a yellow precipitate of CHI₃ with compounds having a CH₃CO– group or a CH₃CH(OH)– group, such as ethanol, acetaldehyde, acetone, propan-2-ol and acetophenone, but not with methanol.",
+        "In the Lucas test (concentrated HCl with anhydrous ZnCl₂) tertiary alcohols give turbidity at once, secondary alcohols within a few minutes, and primary alcohols give no turbidity at room temperature.",
+        "Unsaturation is detected when an alkene or alkyne decolourises bromine water or Baeyer's reagent (cold, dilute, alkaline KMnO₄), and phenol gives a white precipitate of 2,4,6-tribromophenol with bromine water.",
+        "Phenols give a violet or similar colour with neutral FeCl₃ solution, while carboxylic acids give brisk effervescence of CO₂ with sodium bicarbonate, which ordinary phenols do not.",
+        "Aldehydes and ketones give a yellow, orange or red precipitate with 2,4-dinitrophenylhydrazine (Brady's reagent), which confirms the carbonyl group.",
+        "The carbylamine test: a primary amine (aliphatic or aromatic) heated with chloroform and alcoholic KOH gives an isocyanide with a very unpleasant smell, while secondary and tertiary amines do not respond.",
+        "Hinsberg's reagent (benzenesulphonyl chloride) distinguishes amines: a primary amine gives a sulphonamide soluble in alkali, a secondary amine gives one insoluble in alkali, and a tertiary amine does not react.",
+        "Aromatic primary amines are identified by diazotisation (NaNO₂ + HCl at 273–278 K) followed by coupling with alkaline β-naphthol, which gives an orange-red azo dye."
+      ]
+    },
+    {
+      "h": "Coordination Compounds",
+      "points": [
+        "In Werner's theory the primary valency is the ionisable oxidation state of the metal, while the secondary valency is the non-ionisable coordination number, which decides the geometry.",
+        "IUPAC naming rules: the cation is named before the anion; inside the complex, ligands are named in alphabetical order before the metal (prefixes such as di and tri are ignored in alphabetising, and bis, tris are used for complicated ligand names), and the metal's oxidation state is shown in Roman numerals in brackets.",
+        "Anionic ligands end in -o (chlorido, cyanido, hydroxido, oxalato), neutral ligands keep their names except aqua (H₂O), ammine (NH₃), carbonyl (CO) and nitrosyl (NO), and when the complex is an anion the metal name ends in -ate, with Latin roots such as ferrate, cuprate and argentate.",
+        "Examples: [Co(NH₃)₆]Cl₃ is hexaamminecobalt(III) chloride, K₄[Fe(CN)₆] is potassium hexacyanidoferrate(II), and [Pt(NH₃)₂Cl₂] is diamminedichloridoplatinum(II).",
+        "Ethane-1,2-diamine (en) is bidentate and EDTA⁴⁻ is hexadentate; ligands like NO₂⁻/ONO⁻ and SCN⁻/NCS⁻ are ambidentate, and ring-forming (chelating) ligands give more stable complexes than similar monodentate ones.",
+        "Geometrical (cis–trans) isomerism occurs in square planar [MA₂B₂] and octahedral [MA₄B₂] complexes, fac–mer isomerism in octahedral [MA₃B₃], and optical isomerism in complexes like [Co(en)₃]³⁺; structural isomers include linkage, ionisation, hydrate and coordination isomers.",
+        "In valence bond theory [Ni(CN)₄]²⁻ is dsp², square planar and diamagnetic, [NiCl₄]²⁻ is sp³, tetrahedral and paramagnetic, [Co(NH₃)₆]³⁺ is an inner-orbital d²sp³ diamagnetic complex, and [CoF₆]³⁻ is an outer-orbital sp³d² complex with four unpaired electrons.",
+        "In crystal field theory the d orbitals in an octahedral field split into a lower t₂g set (−0.4Δ₀ each) and an upper e_g set (+0.6Δ₀ each), and in a tetrahedral field the order is reversed with Δₜ = (4/9)Δ₀.",
+        "A part of the spectrochemical series in order of increasing field strength is I⁻ < Br⁻ < Cl⁻ < F⁻ < OH⁻ < H₂O < NH₃ < en < CN⁻ < CO; when Δ₀ is greater than the pairing energy P, a low-spin complex forms, and when Δ₀ < P, a high-spin complex forms.",
+        "The colour of most complexes comes from d–d transitions, the colour seen being complementary to the light absorbed, and in metal carbonyls such as tetrahedral Ni(CO)₄, trigonal bipyramidal Fe(CO)₅ and octahedral Cr(CO)₆ the metal–carbon bond has both σ and π (synergic) character."
+      ]
+    },
+    {
+      "h": "d- and f-Block Elements",
+      "points": [
+        "Transition elements have the general configuration (n − 1)d¹⁻¹⁰ ns¹⁻², and Zn, Cd and Hg are not regarded as typical transition elements because their d subshell is full in the atom and in their common ions.",
+        "Transition metals show variable oxidation states; in the first series manganese reaches the highest state, +7, while scandium shows mainly +3.",
+        "Atomic radii of the first series decrease at first and then stay nearly constant, and because of the lanthanoid contraction the 4d and 5d elements of a group, such as Zr and Hf, have almost the same size.",
+        "Transition metal ions are usually coloured and paramagnetic because of unpaired d electrons; the spin-only magnetic moment is μ = √[n(n + 2)] BM, so a d⁵ ion like Mn²⁺ or Fe³⁺ has about 5.92 BM, while ions such as Sc³⁺, Ti⁴⁺, Cu⁺ and Zn²⁺ are colourless.",
+        "Copper is the only first-series transition metal with a positive E°(M²⁺/M), about +0.34 V, so it does not liberate hydrogen from dilute non-oxidising acids.",
+        "Many transition metals and their compounds act as catalysts, for example iron in the Haber process, V₂O₅ in the contact process for H₂SO₄, nickel in hydrogenation of oils, and TiCl₄ with Al(C₂H₅)₃ (Ziegler–Natta catalyst) in making polythene.",
+        "Acidified potassium dichromate is an oxidising agent: Cr₂O₇²⁻ + 14H⁺ + 6e⁻ → 2Cr³⁺ + 7H₂O, and orange dichromate changes to yellow chromate in alkaline solution and back again in acid.",
+        "Potassium permanganate in acid gives MnO₄⁻ + 8H⁺ + 5e⁻ → Mn²⁺ + 4H₂O, and in neutral or faintly alkaline solution it is reduced to MnO₂ with a gain of 3 electrons.",
+        "Lanthanoids (4f series) show mainly the +3 state, with Ce⁴⁺ acting as an oxidising agent and Eu²⁺ and Yb²⁺ as reducing agents; the lanthanoid contraction, caused by poor shielding by 4f electrons, makes their separation difficult and lowers the basic strength of hydroxides from La(OH)₃ to Lu(OH)₃.",
+        "Actinoids (5f series) are all radioactive, show a wider range of oxidation states than lanthanoids, and have a larger contraction from one element to the next because 5f electrons shield even more poorly."
+      ]
+    }
+  ],
+  "quick_revision": [
+    "N_A = 6.022 × 10²³ mol⁻¹; 1 mol gas = 22.4 L at 273 K and 1 atm.",
+    "Molality does not depend on temperature; molarity does.",
+    "Bohr energy Eₙ = −13.6 Z²/n² eV; maximum electrons in shell n = 2n².",
+    "Total nodes = n − 1; radial nodes = n − l − 1.",
+    "Most electronegative element: F; most negative electron gain enthalpy: Cl.",
+    "XeF₄ square planar, SF₄ see-saw, ClF₃ T-shaped, XeF₂ linear.",
+    "Bond order = ½(N_b − N_a); O₂ is paramagnetic with bond order 2.",
+    "ΔH = ΔU + Δn_g RT and ΔG = ΔH − TΔS.",
+    "ΔG° = −2.303 RT log K = −nFE°.",
+    "Kₚ = K_c(RT)^Δn.",
+    "Buffer: pH = pKₐ + log([salt]/[acid]).",
+    "Nernst at 298 K: E = E° − (0.0591/n) log Q.",
+    "π = iCRT; ΔT_f = iK_f m.",
+    "First-order half-life t½ = 0.693/k, independent of concentration.",
+    "Cannizzaro needs an aldehyde without α-hydrogen; aldol needs α-hydrogen.",
+    "Hofmann bromamide: amine with one carbon fewer than the amide.",
+    "Reimer–Tiemann gives salicylaldehyde; Kolbe's reaction gives salicylic acid.",
+    "Lucas test: tertiary alcohol gives turbidity immediately.",
+    "Iodoform test positive for ethanol and acetone, negative for methanol.",
+    "Spin-only magnetic moment μ = √[n(n + 2)] BM."
+  ]
+}

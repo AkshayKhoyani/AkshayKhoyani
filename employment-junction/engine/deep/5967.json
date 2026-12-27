@@ -1,0 +1,68 @@
+{
+ "id": 5967,
+ "source_url": "https://cbri.res.in/wp-content/uploads/2026/12/Advt-07-2026.pdf",
+ "org_full": "CSIR-Central Building Research Institute (CBRI), Roorkee",
+ "org_about": "CSIR-Central Building Research Institute is a constituent establishment of the Council of Scientific & Industrial Research (CSIR). It is located at Roorkee-247667 (Uttarakhand), and this advertisement fills temporary project staff positions under its sponsored and in-house research projects.",
+ "state": "Uttarakhand",
+ "posting_area": "Project-wise: most posts at CSIR-CBRI Roorkee, but several post codes are marked 'Posted at New Delhi/Delhi' (e.g. 017, 024, 025, 027, 029, 048, 049, 050, 054, 055), code 037 'Posted at Goa', and code 043 'Post at US Nagar, Uttarakhand & PJ Fabrication site Bhivandi'.",
+ "advt_no": "CSIR-CBRI - PROJECT STAFF-07/2026",
+ "advt_date": null,
+ "posts_total": 83,
+ "post_breakdown": [
+  {"post": "Project Associate-I (PAT-I)", "count": 31},
+  {"post": "Project Associate-II (PAT-II)", "count": 15},
+  {"post": "Senior Project Associate (Senior PAT)", "count": 10},
+  {"post": "Principal Project Associate (Principal PAT)", "count": 1},
+  {"post": "Project Scientist-I (PS-I)", "count": 2},
+  {"post": "Project Assistant-I (PA-I)", "count": 2},
+  {"post": "Project Assistant-II (PA-II)", "count": 22}
+ ],
+ "category_breakdown": [],
+ "pay": {"text": "PA-I Rs. 18,000 + HRA; PA-II Rs. 20,000 + HRA; PAT-I Rs. 25,000 + HRA or Rs. 31,000 + HRA (GATE/NET qualified, where offered); PAT-II Rs. 28,000 + HRA or Rs. 35,000 + HRA (GATE qualified, where offered); Senior PAT Rs. 42,000 + HRA; Principal PAT Rs. 49,000 + HRA; PS-I Rs. 56,000 + HRA (monthly emoluments)", "level": "Consolidated monthly emoluments + HRA (CSIR project staff)", "basic_min": 18000, "basic_max": 56000, "scale_type": "other"},
+ "age": {"cutoff_date": null, "min": null, "max": [{"category": "PA-I, PA-II, PAT-I, PAT-II", "max": 35}, {"category": "Senior PAT, Principal PAT, PS-I", "max": 40}], "notes": "Upper age limits relaxable for SC/ST/OBC/PWD/Woman candidates as per CSIR/GoI instructions. Bio-data asks for age as on the date of interview; no separate cut-off date is stated."},
+ "domicile_rule": null,
+ "education": "Post-code-wise: PA-I = SSC/10th plus ITI (Fitter) [014] or ITI (Electrical) [022]; PA-II = B.Sc (PCM) [012, 013] or Diploma (Civil Engg.) [054-058]; PAT-I = B.Arch / B.E/B.Tech in relevant branch, M.Sc / M.Sc (Chemistry), MCA, with GATE/NET option for higher pay; PAT-II = B.Arch/B.Tech with 2 yrs experience or M.Arch/M.Tech (GATE qualified where stated); Senior PAT = M.Arch/M.Tech with 2 yrs exp, B.Arch/B.Tech with 3 yrs exp, or PhD (Chemistry); Principal PAT = Master's degree in Chemistry with 6 yrs exp; PS-I = M.Arch/PhD in Architecture with 4 yrs exp, or Doctoral degree in Science / Master's in Engineering with 4 yrs exp. Candidates whose result for the essential qualification is awaited are not eligible.",
+ "physical_standards": null,
+ "selection_stages": [
+  {"stage": "Verification of original certificates", "details": "Report between 08:00 AM and 10:00 AM at CSIR-CBRI Roorkee on the interview date"},
+  {"stage": "Walk-in interview (or objective MCQ test followed by interview on the same day)", "details": "Selection Committee may adopt either direct interview or MCQ-based objective test followed by interview on the same day"}
+ ],
+ "exam_pattern": [],
+ "exam_duration": null,
+ "negative_marking": null,
+ "qualifying_marks": null,
+ "fee": [],
+ "key_dates": [
+  {"event": "Walk-in interview, post codes 001-013", "date": "2026-12-16"},
+  {"event": "Walk-in interview, post codes 014-028", "date": "2026-12-17"},
+  {"event": "Walk-in interview, post codes 029-038", "date": "2026-12-21"},
+  {"event": "Walk-in interview, post codes 039-053", "date": "2026-12-22"},
+  {"event": "Walk-in interview, post codes 054-058", "date": "2026-12-23"},
+  {"event": "Reporting time for document verification", "date": "08:00 AM to 10:00 AM on interview day"}
+ ],
+ "documents": ["Original documents", "One copy of bio-data on one side of A-4 paper with latest passport size photograph affixed", "Self-attested photocopies of certificates, marksheets and other relevant documents", "Photocopy of Aadhaar card (mandatory)", "No Objection Certificate (proforma enclosed) from present Principal Investigator/Project Leader if presently working in a CSIR-CBRI project post", "Option proforma if selected for more than one post"],
+ "photo_signature": "Latest passport size photograph affixed on bio-data; no size specification given",
+ "gotchas": [
+  "Candidates whose result for the essential qualification is awaited are NOT eligible (Note 1, page 6).",
+  "Each post code has its own walk-in date (16, 17, 21, 22 or 23 Dec 2026); reporting for document verification is only 08:00-10:00 AM.",
+  "Bringing a photocopy of the Aadhaar card is mandatory.",
+  "Those already in a CSIR-CBRI project post must enclose an NOC from the present PI/Project Leader.",
+  "Not all posts are at Roorkee: several are posted at New Delhi, one at Goa (037) and one at US Nagar/Bhivandi (043).",
+  "No TA is paid, online interview requests are not entertained, and total project-staff tenure in CSIR cannot exceed 6 or 7 years."
+ ],
+ "page_errors": [
+  "Page says 18 PA-II posts need a Diploma in Civil Engineering (codes 054-058). Notice counts are 054=2, 055=2, 056=1, 057=1, 058=14, i.e. 20 Diploma (Civil) PA-II posts (notice page 5).",
+  "Page's closing line says the 83 posts are 'at Roorkee'. Notice marks several post codes as posted at New Delhi/Delhi, code 037 at Goa and code 043 at US Nagar (Uttarakhand) & PJ Fabrication site Bhivandi (notice pages 1-5)."
+ ],
+ "evidence": [
+  {"fact": "Advt no. CSIR-CBRI - PROJECT STAFF-07/2026", "where": "notice page 1"},
+  {"fact": "58 post codes, totals PAT-I 31, PAT-II 15, Sr PAT 10, Principal PAT 1, PS-I 2, PA-I 2, PA-II 22 = 83", "where": "notice pages 1-5 (tallied from table)"},
+  {"fact": "Code 058: 14 PA-II, Diploma (Civil Engg.), Rs 20,000+HRA, 23-12-2026", "where": "notice page 5"},
+  {"fact": "Report 08:00-10:00 AM for verification", "where": "notice page 5, General Instruction 3"},
+  {"fact": "Age relaxation per CSIR/GoI", "where": "notice page 5, Instruction 4"},
+  {"fact": "Direct interview or MCQ test followed by interview same day", "where": "notice page 6, Instruction 7"},
+  {"fact": "Result-awaited candidates not eligible", "where": "notice page 6, Note 1"},
+  {"fact": "Aadhaar photocopy mandatory", "where": "notice page 5, Instruction 2"}
+ ],
+ "not_found": ["Advertisement date", "Category-wise reservation break-up", "Application fee", "Age cut-off date (other than 'age as on date of interview' in bio-data)", "Exam pattern details"]
+}

@@ -1,0 +1,41 @@
+{
+ "id": 7796,
+ "source_url": "https://cdn.s3waas.gov.in/s39431c87f273e507e6040fcb07dcb4509/uploads/2026/12/17972350133127.pdf",
+ "org_full": "District Health Society, Tiruvallur (National Health Mission), Department of Public Health and Preventive Medicine, Tamil Nadu",
+ "org_about": "The District Health Society, Tiruvallur functions under the National Health Mission in Tiruvallur district, Tamil Nadu, under the Department of Public Health and Preventive Medicine. Its office is the District Health Office at 54/5, Asoori Street, Tiruvallur. The District Collector is its Chairman.",
+ "state": "Tamil Nadu",
+ "posting_area": "District Health Society, Tiruvallur district",
+ "advt_no": null,
+ "advt_date": null,
+ "posts_total": 9,
+ "post_breakdown": [{"post": "Siddha Medical Officer (PG)", "count": 1}, {"post": "Ayush Medical Officer", "count": 1}, {"post": "Yoga & Naturopathy Consultant", "count": 6}, {"post": "Therapeutic Assistant", "count": 1}],
+ "category_breakdown": [],
+ "pay": {"text": "Monthly consolidated pay: Siddha Medical Officer (PG) Rs.60,000; Ayush Medical Officer Rs.40,000; Yoga & Naturopathy Consultant Rs.40,000; Therapeutic Assistant Rs.17,000", "level": "Consolidated pay (temporary contract)", "basic_min": 17000, "basic_max": 60000, "scale_type": "other"},
+ "age": {"cutoff_date": null, "min": null, "max": [], "notes": "The notice does not state any age limit."},
+ "domicile_rule": null,
+ "education": "Siddha Medical Officer (PG): PG M.D (Siddha) of Siddha Medicine and Surgery degree from a recognized institution, with registration with the respective State Board/Council such as Tamil Nadu Board of Indian Medicine/TSMC/TNHMC. Ayush Medical Officer: BSMS with such registration. Yoga & Naturopathy Consultant: BNYS with such registration. Therapeutic Assistant: Diploma in Nursing Therapist Course (certificates issued by Government of Tamil Nadu only).",
+ "physical_standards": null,
+ "selection_stages": [],
+ "exam_pattern": [],
+ "exam_duration": null, "negative_marking": null, "qualifying_marks": null,
+ "fee": [],
+ "key_dates": [{"event": "Last date for receipt of applications", "date": "2026-12-24 (5:00 pm)"}],
+ "documents": ["Undertaking letter (voluntary consent) at the time of joining"],
+ "photo_signature": null,
+ "gotchas": [
+  "Applications received after 5 pm on 24.12.2026 will not be accepted.",
+  "Apply in person or by Speed Post only; form downloadable from tiruvallur.nic.in.",
+  "Posts are purely temporary on contract and will never be made permanent.",
+  "An undertaking must be given at the time of joining.",
+  "Therapeutic Assistant diploma certificate must be issued by the Government of Tamil Nadu only.",
+  "Medical posts require registration with the State Board/Council (TN Board of Indian Medicine/TSMC/TNHMC)."
+ ],
+ "page_errors": [],
+ "evidence": [
+  {"fact": "Under G.O.(Ms) No.1293 dt 11.11.2015 and G.O.(Ms) No.173 dt 13.06.2025; NHM; temporary contract", "where": "notice page 1"},
+  {"fact": "Posts 1/1/6/1 with pay 60000/40000/40000/17000 and qualifications", "where": "notice page 1 (table, read from page image)"},
+  {"fact": "Conditions: temporary, never permanent, undertaking at joining", "where": "notice page 1"},
+  {"fact": "Address 54/5 Asoori Street; in person/Speed Post; form at tiruvallur.nic.in; deadline 24.12.2026 5 pm", "where": "notice page 1"}
+ ],
+ "not_found": ["advertisement number", "notice date", "age limit", "application fee", "selection process", "category-wise reservation"]
+}

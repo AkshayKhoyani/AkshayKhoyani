@@ -1,0 +1,98 @@
+{
+ "state": "Puducherry",
+ "overview": [
+  "Puducherry is a Union Territory with four separate regions: Puducherry, Karaikal, Mahe and Yanam. It has no public service commission of its own. Group A and many Group B gazetted posts go through UPSC. For Group B non-gazetted and Group C posts, the Department of Personnel and Administrative Reforms (DP&AR) and the Puducherry Examining Authority conduct direct recruitment exams for the UT government.",
+  "Puducherry Police recruits constables and SIs, often through its own website. Central institutions in the UT, such as JIPMER and Pondicherry University, hire separately under central rules. The Labour Department runs the employment exchanges in all four regions.",
+  "Residence matters. Puducherry issues residence and nativity certificates, generally requiring birth in the UT or five years of continuous residence, and these are needed for local reservation. Tamil is the main official language, while Malayalam is used in Mahe and Telugu in Yanam. Some posts are filled region-wise, so a candidate from Karaikal or Yanam should check whether a vacancy belongs to their own region."
+ ],
+ "bodies": [
+  {
+   "name": "Department of Personnel & Administrative Reforms, Puducherry",
+   "short": "DP&AR",
+   "site": "https://dpar.py.gov.in",
+   "recruits": "Group B non-gazetted and Group C exams, recruitment rules and notifications"
+  },
+  {
+   "name": "Government of Puducherry portal",
+   "short": "py.gov.in",
+   "site": "https://py.gov.in",
+   "recruits": "Department recruitment notices for the UT"
+  },
+  {
+   "name": "Puducherry Police",
+   "short": "Puducherry Police",
+   "site": "https://police.py.gov.in",
+   "recruits": "Constables, SIs and other police posts"
+  },
+  {
+   "name": "Labour Department (Employment Exchanges)",
+   "short": "Labour Dept",
+   "site": "https://labour.py.gov.in",
+   "recruits": "Employment exchange registration in all four regions"
+  },
+  {
+   "name": "Pondicherry University",
+   "short": "PU",
+   "site": "https://www.pondiuni.edu.in",
+   "recruits": "Teaching and non-teaching central university posts"
+  },
+  {
+   "name": "Union Public Service Commission",
+   "short": "UPSC",
+   "site": "https://upsc.gov.in",
+   "recruits": "Group A and many gazetted posts for the UT"
+  }
+ ],
+ "local_rules": [
+  "Residence/nativity certificates are needed to claim reservation; they generally require birth in the UT or five years of continuous residence.",
+  "Posts can be region-wise (Puducherry, Karaikal, Mahe, Yanam), so check which region's quota you belong to.",
+  "The Puducherry Examining Authority conducts recruitment exams for Group C and Group B non-gazetted posts under DP&AR.",
+  "Registering with the regional Employment Exchange is open to residents above 14 and is useful for many local posts."
+ ],
+ "prep_tips": [
+  "Study Puducherry GK: French colonial history, the 1954 de facto transfer and the 1962 de jure transfer, and the four enclaves spread across three states.",
+  "Know its culture and places: Auroville, Sri Aurobindo Ashram, the French Quarter, and the Bastille Day tradition.",
+  "DP&AR exams usually include general English, general knowledge, reasoning and arithmetic; practise past DP&AR papers.",
+  "Brush up on Tamil (or Malayalam/Telugu for Mahe/Yanam), since regional knowledge helps for local posts."
+ ],
+ "faq": [
+  [
+   "Does Puducherry have a PSC?",
+   "No. As a Union Territory, Puducherry uses UPSC for higher posts and the DP&AR/Puducherry Examining Authority for Group B non-gazetted and Group C posts."
+  ],
+  [
+   "What residence proof is needed?",
+   "A residence or nativity certificate, usually based on birth in the UT or five years of continuous residence. It is needed for local reservation."
+  ],
+  [
+   "Which language helps for Puducherry jobs?",
+   "Tamil is the main official language. Malayalam is used in Mahe and Telugu in Yanam."
+  ]
+ ],
+ "verified_sites": [
+  {
+   "url": "https://dpar.py.gov.in",
+   "http_status": 200
+  },
+  {
+   "url": "https://py.gov.in",
+   "http_status": 200
+  },
+  {
+   "url": "https://police.py.gov.in",
+   "http_status": 200
+  },
+  {
+   "url": "https://labour.py.gov.in",
+   "http_status": 200
+  },
+  {
+   "url": "https://www.pondiuni.edu.in",
+   "http_status": 200
+  },
+  {
+   "url": "https://upsc.gov.in",
+   "http_status": 200
+  }
+ ]
+}

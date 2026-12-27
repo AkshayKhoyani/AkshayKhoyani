@@ -1,0 +1,55 @@
+{
+ "id": 7609,
+ "source_url": "https://jipmer.edu.in/sites/default/files/PTS%20II%20%20POST%20DTBP%20ADVERTISEMENT%20%20FORM-DR%20KIRUTHIKA_0.pdf",
+ "org_full": "Jawaharlal Institute of Postgraduate Medical Education and Research (JIPMER), Karaikal - Department of Pharmacology",
+ "org_about": "JIPMER is headquartered at Dhanvantari Nagar, Puducherry. This contract post is at JIPMER Karaikal, Department of Pharmacology, in a research project funded by the Indian Council of Medical Research (ICMR). The test and interview venue is the Academic Building, JIPMER Karaikal, FCI Road, Kovilpathu, Karaikal-609602.",
+ "state": "Puducherry",
+ "posting_area": "JIPMER Karaikal, with field work in the rural study area of Karaikal district",
+ "advt_no": "JIP/Kkl/Pharm/ICMR-DTBP/Rect/2026/Dec/02",
+ "advt_date": "2026-12-11",
+ "posts_total": 1,
+ "post_breakdown": [{"post": "Project Technical Support-II", "count": 1}],
+ "category_breakdown": null,
+ "pay": {"text": "Rs. 22,000/- per month (Rs. 20,000/- + 10% HRA, as sanctioned); 5% increment after completion of 24 months as per the sanctioned budget. (No other allowances are payable.)", "level": "consolidated project remuneration (ICMR)", "basic_min": 22000, "basic_max": 22000, "scale_type": "other"},
+ "age": {"cutoff_date": "2026-12-31", "min": null, "max": [{"category": "All", "max": 30}], "notes": "Relaxation up to 5 years for candidates with experience in a Government research organisation, as per ICMR norms."},
+ "domicile_rule": null,
+ "education": "Essential: 12th in Science + Diploma (MLT/DMLT/Engineering or equivalent) + five years' experience in a relevant subject/field; OR three-year graduate degree in a relevant subject/field (Science/Pharmacy/Life Sciences/Public Health) + two years' experience in a relevant subject/field. Fluency in Tamil and English and willingness to undertake community/field work. Desirable: experience in community-based research, public health, pharmacy/drug-inventory work or field data collection; good computer, data-entry and data-management skills.",
+ "physical_standards": null,
+ "selection_stages": [
+  {"stage": "Shortlisting", "details": "Based on application, CV and documentary proof; list of eligible candidates displayed on the JIPMER website"},
+  {"stage": "Written test", "details": "Basic computer and data-entry skills, knowledge of medicines and their safe storage and disposal, biomedical-waste management; 80% weightage; 3-5 candidates per post shortlisted for interview"},
+  {"stage": "Interview", "details": "20% weightage; educational/research experience, Tamil and English communication, problem-solving, teamwork, fieldwork readiness; in person at Department of Pharmacology, JIPMER Karaikal"}
+ ],
+ "exam_pattern": [{"part": "Written test (80% weightage)", "questions": null, "marks": null}, {"part": "Interview (20% weightage)", "questions": null, "marks": null}],
+ "exam_duration": null,
+ "negative_marking": null,
+ "qualifying_marks": null,
+ "fee": null,
+ "key_dates": [
+  {"event": "Advertisement date", "date": "2026-12-11"},
+  {"event": "Last date for application by email", "date": "2026-12-31 (5:00 PM)"},
+  {"event": "Initial tenure (Year I) up to", "date": "2027-10-14"}
+ ],
+ "documents": ["Filled application form (REC-03) with passport size photo", "CV", "Proof of identity (Aadhaar / Voter ID / Passport / Driving Licence)", "Age proof (Tenth / High School certificate)", "Degrees/Diplomas", "Experience certificates / proof of work", "Proof of prior research experience, if any", "SC/ST/OBC proof, if applicable"],
+ "photo_signature": "Recent passport size photo affixed on the form (do not staple)",
+ "gotchas": [
+  "Everything (form, CV, self-attested documents) must be scanned into ONE PDF named 'Candidate name_Post-name_year_application' (e.g. Rani_PTS-II_2026_application).",
+  "Mention the post name in the email subject line; send to dtbpicmr@gmail.com by 5:00 PM on 31/12/2026.",
+  "Applications not in the prescribed format will not be processed.",
+  "The written test carries 80% weightage - only 3-5 candidates per post reach the interview.",
+  "Age limit 30 as on 31/12/2026; 5-year relaxation only for Government research organisation experience (ICMR norms).",
+  "All further correspondence is by email only."
+ ],
+ "page_errors": [
+  "Quick summary/overview state 'Application Fee: Nil'; the advertisement says nothing about any fee (notice pages 3-4)."
+ ],
+ "evidence": [
+  {"fact": "Advt no. and date 11/12/2026", "where": "notice page 3"},
+  {"fact": "1 post, Rs 22,000 (20,000 + 10% HRA), 9 months up to 14.10.2027", "where": "notice page 3"},
+  {"fact": "Eligibility and age 30 as on 31/12/2026", "where": "notice pages 3-4"},
+  {"fact": "Email dtbpicmr@gmail.com, last date 5 PM 31/12/2026", "where": "notice page 4"},
+  {"fact": "Written test 80%, interview 20% at JIPMER Karaikal", "where": "notice page 4"},
+  {"fact": "Document checklist", "where": "notice page 9"}
+ ],
+ "not_found": ["application fee", "written test/interview date", "category-wise reservation"]
+}

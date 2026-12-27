@@ -1,0 +1,75 @@
+{
+ "id": 6947,
+ "source_url": "https://manipurssc.mn.gov.in/notifications/f214505b-1e32-4d57-a974-53f9bb7b94bb/file",
+ "org_full": "Manipur Staff Selection Commission (MSSC)",
+ "org_about": "The Manipur Staff Selection Commission is the Government of Manipur body that recruits staff for state departments. Its office is at the DC Office Complex Imphal West, Lamphelpat, Imphal-795004. This recruitment is for the Education (S) Department, Government of Manipur.",
+ "state": "Manipur",
+ "posting_area": "Education (S) Department, Government of Manipur (regular posts); specific place of posting not stated",
+ "advt_no": "02/2026 (No. MS-SSC/2/2026-MSSC-MSSC)",
+ "advt_date": "2026-07-22",
+ "posts_total": 80,
+ "post_breakdown": [{"post": "Special Primary Teacher", "count": 80}],
+ "category_breakdown": [
+  {"category": "UR", "count": 42},
+  {"category": "ST", "count": 24},
+  {"category": "SC", "count": 1},
+  {"category": "OBC (M)", "count": 10},
+  {"category": "OBC (MP)", "count": 3},
+  {"category": "PwD (a) Blindness and low vision - covered within categories", "count": 1},
+  {"category": "PwD (b) Deaf and hard of hearing - covered within categories", "count": 1},
+  {"category": "PwD (c) Locomotor disability incl. cerebral palsy, leprosy cured, dwarfism, acid attack victims, muscular dystrophy - covered within categories", "count": 1}
+ ],
+ "pay": {"text": "Level 6", "level": "Level 6, Group-C non-Gazetted", "basic_min": null, "basic_max": null, "scale_type": "state_matrix"},
+ "age": {"cutoff_date": "2026-07-22", "min": 18, "max": [{"category": "Unreserved", "max": 40}, {"category": "OBC", "max": 43}, {"category": "SC/ST", "max": 45}], "notes": "Original advertisement: 18-38 years as on date of notification, +5 SC/ST, +3 OBC, Manipur Govt servants relaxable to extent of continuous service. Notice dated 11-12-2026 (per State Govt Notification No. RRDP-30/1/2021-DP-DP dated 21-10-2026) grants one-time upper age relaxation of 2 years till 31-12-2026, making limits 40 (UR), 43 (OBC), 45 (SC/ST)."},
+ "domicile_rule": "Must be a permanent resident of Manipur; a candidate whose parent or any ancestor in direct lineage is a permanent resident of the State, with proper documentary proof, is also eligible. Must be able to speak Manipuri or any tribal dialect of Manipur. Only candidates sponsored by the concerned employment exchange of Manipur can apply.",
+ "education": "10+2 with at least 50% marks (or 10+2 with at least 45% per NCTE Regulations 2002); D.Ed. in Special Education from an RCI approved institute with a valid RCI CRR number (or D.El.Ed. with RCI-recognised qualification equivalent to D.Ed. Special Education with valid CRR number); 6 months training in cross-disability inclusive education (to be completed after recruitment if programme unavailable); passed TET-I conducted by State Govt or NCTE-approved agency.",
+ "physical_standards": null,
+ "selection_stages": [
+  {"stage": "Computer Based Test (CBT)", "details": "100 MCQs, 100 marks, 1 mark each, Class XII level, no negative marking, 75 minutes"},
+  {"stage": "Document verification", "details": "Original documents to be produced when called by the Commission"}
+ ],
+ "exam_pattern": [
+  {"part": "General Knowledge", "questions": 50, "marks": 50},
+  {"part": "Basic Mathematics", "questions": 25, "marks": 25},
+  {"part": "English Language", "questions": 25, "marks": 25}
+ ],
+ "exam_duration": "75 minutes (PwD candidates using a scribe get 20 minutes per hour extra, 100 minutes in total)",
+ "negative_marking": "No negative marking",
+ "qualifying_marks": null,
+ "fee": [
+  {"category": "General & OBC", "amount": "Rs. 400"},
+  {"category": "SC & ST", "amount": "Rs. 200"},
+  {"category": "PwD", "amount": "Nil"}
+ ],
+ "key_dates": [
+  {"event": "Advertisement date", "date": "2026-07-22"},
+  {"event": "Online application opens", "date": "2026-07-31 (5 p.m.)"},
+  {"event": "Original last date", "date": "2026-08-20 (5 p.m.)"},
+  {"event": "Extended last date (notice 19-08-2026)", "date": "2026-08-30 (5 p.m.)"},
+  {"event": "Further extended last date (notice 29-08-2026)", "date": "2026-09-06 (5 p.m.)"},
+  {"event": "Extended last date with age relaxation (notice 11-12-2026)", "date": "2026-12-31 (5 p.m.)"},
+  {"event": "CBT schedule", "date": "To be notified separately"}
+ ],
+ "documents": ["Employment exchange sponsorship", "RCI CRR number", "No Objection Certificate from department for candidates in service (other than casual/muster roll)", "Photo, signature and scanned documents uploaded online", "Original documents proving qualifications, experience, age, community, disability when called", "Benchmark disability certificate (at least 40%) for PwD"],
+ "photo_signature": "Upload photo and signature online; no size specification given",
+ "gotchas": [
+  "Only candidates sponsored by the concerned employment exchange of Manipur can submit the online application.",
+  "A valid RCI CRR number is mandatory; Education (S) Dept clarification (11-08-2026) says 18-month NIOS D.El.Ed and B.Ed. Special Education alone are NOT eligible.",
+  "TET-I pass is an essential qualification.",
+  "In-service candidates (other than casual/muster roll) must upload a No Objection Certificate.",
+  "Fee only online and non-refundable; if the bank does not report payment, the application is treated as fictitious and rejected until proof is given.",
+  "Those who already applied need not apply again after the 11-12-2026 extension."
+ ],
+ "page_errors": [],
+ "evidence": [
+  {"fact": "80 posts: UR 42, ST 24, SC 1, OBC(M) 10, OBC(MP) 3; PwD a/b/c 1 each; Level 6 Group-C", "where": "notice page 1"},
+  {"fact": "Age 18-38 as on date of notification; +5 SC/ST, +3 OBC", "where": "notice pages 1-2"},
+  {"fact": "Application window 31-07-2026 to 20-08-2026, 5 p.m.", "where": "notice page 2"},
+  {"fact": "Fee Rs 400 Gen/OBC, Rs 200 SC/ST, PwD nil", "where": "notice page 3"},
+  {"fact": "CBT GK 50, Maths 25, English 25; 75 min; no negative marking", "where": "notice page 4"},
+  {"fact": "Answer key objection Rs. 100 per question within 3 days", "where": "notice page 4"},
+  {"fact": "Last date 31-12-2026; one-time 2-yr upper age relaxation: 40/43/45", "where": "https://manipurssc.mn.gov.in/notifications/6ee142a5-61f1-4fdb-9bc6-14c7f0a5cfb4/file"},
+  {"fact": "NIOS D.El.Ed and B.Ed. Special Education alone not eligible", "where": "https://manipurssc.mn.gov.in/notifications/a5ee1ae3-b94d-45f3-9bd3-d86626aab37a/file"}
+ ],
+ "not_found": ["Pay matrix amount in rupees", "Qualifying/minimum marks in CBT", "Photo/signature size specs", "CBT date"]
+}

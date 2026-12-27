@@ -1,0 +1,92 @@
+{
+ "id": 7388,
+ "source_url": "https://www.ssvv.ac.in/download/advt/advt-2026/%E0%A4%B8%E0%A4%82%E0%A4%B8%E0%A5%8D%E0%A4%95%E0%A5%83%E0%A4%A4%20%E0%A4%AE%E0%A4%B9%E0%A4%BE%E0%A4%B5%E0%A4%BF%E0%A4%A6%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%B2%E0%A4%AF%20%E0%A4%B0%E0%A4%BE%E0%A4%AE%E0%A4%AA%E0%A5%81%E0%A4%B0%20%E0%A4%97%E0%A4%BE%E0%A4%9C%E0%A4%BC%E0%A5%80%E0%A4%AA%E0%A5%81%E0%A4%B0.pdf",
+ "org_full": "Sanskrit Mahavidyalaya, Rampur, Ghazipur (U.P.)",
+ "org_about": "Sanskrit Mahavidyalaya, Rampur, Ghazipur is a Sanskrit college in Uttar Pradesh, affiliated to and recognised by Sampurnanand Sanskrit Vishwavidyalaya, Varanasi, and aided (state-grant) by the Government of Uttar Pradesh. It is recognised up to Acharya level. The advertisement was uploaded via the university website (ssvv.ac.in).",
+ "state": "Uttar Pradesh",
+ "posting_area": "Sanskrit Mahavidyalaya, Rampur, Ghazipur (PIN 233223)",
+ "advt_no": null,
+ "advt_date": "2026-12-12",
+ "posts_total": 1,
+ "post_breakdown": [
+  {
+   "post": "Principal (Pracharya)",
+   "count": 1
+  }
+ ],
+ "category_breakdown": null,
+ "pay": {
+  "text": "Salary payable at Mahavidyalaya level as per U.P. Government rules",
+  "level": null,
+  "basic_min": null,
+  "basic_max": null,
+  "scale_type": "state_matrix"
+ },
+ "age": {
+  "cutoff_date": null,
+  "min": 30,
+  "max": [],
+  "notes": "Minimum age 30 years; no maximum stated."
+ },
+ "domicile_rule": null,
+ "education": "Acharya (postgraduate) degree in at least second division in a 'Ka' group subject - Sahitya or Vyakaran or Jyotish (traditional degree preferred); at least five years of teaching experience at postgraduate level. As per the university's qualification ordinance.",
+ "physical_standards": null,
+ "selection_stages": [],
+ "exam_pattern": [],
+ "exam_duration": null,
+ "negative_marking": null,
+ "qualifying_marks": null,
+ "fee": [
+  {
+   "category": "All",
+   "amount": "Rs 1000/- bank draft payable in favour of the Manager (Prabandhak)"
+  }
+ ],
+ "key_dates": [
+  {
+   "event": "Advertisement published in dailies Aaj and Jansandesh Times",
+   "date": "2026-12-12"
+  },
+  {
+   "event": "Last date",
+   "date": "within 21 days of advertisement (by registered post)"
+  }
+ ],
+ "documents": [
+  "Self-attested copies of all qualifications (two sets)",
+  "Passport size photo",
+  "Aadhaar card",
+  "Bank draft of Rs 1000 in favour of the Manager"
+ ],
+ "photo_signature": "Passport size photo; no specs.",
+ "gotchas": [
+  "Only registered post to Prabandhak, Sanskrit Mahavidyalaya, Rampur, Ghazipur, PIN 233223 is mentioned.",
+  "Application must arrive within 21 days of the advertisement (12.12.2026).",
+  "Two sets of self-attested copies of all qualifications are required, plus Aadhaar card.",
+  "Acharya must be at least second division in Sahitya, Vyakaran or Jyotish only.",
+  "Defective or late applications will be rejected."
+ ],
+ "page_errors": [],
+ "evidence": [
+  {
+   "fact": "Ad text: 1 post, fee 1000, 21 days, min age 30, PIN 233223",
+   "where": "notice pages 3-4 (newspaper cuttings)"
+  },
+  {
+   "fact": "Ad published 12.12.2026 in Aaj and Jansandesh Times",
+   "where": "notice page 1 (Manager's letter to Registrar)"
+  },
+  {
+   "fact": "DIOS Ghazipur letter 4185/2026-27 dated 25.7.26; principal retired 30-06-2018",
+   "where": "notice page 2"
+  }
+ ],
+ "not_found": [
+  "advertisement number",
+  "selection procedure",
+  "pay level/amount",
+  "maximum age",
+  "age relaxation",
+  "reservation"
+ ]
+}

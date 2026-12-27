@@ -1,0 +1,96 @@
+{
+ "id": 5298,
+ "source_url": "https://docs.pspcl.in/docs/ttiaplm20261130143321057.pdf",
+ "org_full": "Punjab State Power Corporation Limited (PSPCL)",
+ "org_about": "PSPCL is a power generation and distribution company owned by the Government of Punjab, which the notice says has played a key role in the Punjab Government's plan for 24x7 uninterrupted quality power supply in the state. Its registered office is PSEB Head Office, The Mall, Patiala-147001 (Punjab). This notification also fills apprenticeship seats on behalf of PSTCL.",
+ "state": "Punjab",
+ "posting_area": "Apprenticeship training under PSPCL/PSTCL at the station allotted to the candidate (within Punjab); the notice does not name stations and says the place of training will not be changed during the apprenticeship (para 11.5).",
+ "advt_no": "01/Apprenticelineman/2026-27",
+ "advt_date": "2026-11-30",
+ "posts_total": 2500,
+ "post_breakdown": [
+  {"post": "Apprentice (Lineman trade) - PSPCL", "count": 2400},
+  {"post": "Apprentice (Lineman trade) - PSTCL", "count": 100}
+ ],
+ "category_breakdown": [
+  {"category": "General (PSPCL 1416 + PSTCL 59)", "count": 1475},
+  {"category": "Scheduled Caste (PSPCL 600 + PSTCL 25)", "count": 625},
+  {"category": "Backward Class (PSPCL 288 + PSTCL 12)", "count": 300},
+  {"category": "PwD - Deaf/Hard of Hearing, Autism Spectrum Disorder (mild), Specific Learning Disability, Mental Illness (PSPCL 96 + PSTCL 4)", "count": 100}
+ ],
+ "pay": {"text": "Stipend as per Apprentices Act, 1961 and Apprenticeship Rules, 1992; current consolidated monthly stipend is Rs. 10,560/- (Rupees Ten Thousand Five Hundred and Sixty only).", "level": "Consolidated apprenticeship stipend", "basic_min": 10560, "basic_max": 10560, "scale_type": "stipend"},
+ "age": {"cutoff_date": "2026-01-01", "min": 18, "max": [], "notes": "Only a minimum age of 18 years as on 01.01.2026 (as per Apprentices Act, 1961 and Apprenticeship Rules, 1992) is stated. No upper age limit is given in the notice."},
+ "domicile_rule": "Only Punjab domicile candidates are eligible to apply. All categories must produce a Punjab Domicile certificate issued on or after 01.01.2026. PwD reservation only for persons with benchmark disability (at least 40%) who are Punjab domiciles. SC/BC certificates must follow Government of Punjab instructions.",
+ "education": "ITI in Wireman or Electrician trade (certificate issued by NCVT/SCVT) by the last date of online application, plus Punjabi passed at least at Matriculation or equivalent level from a recognised institution by the last date of online application. Candidates awaiting results may apply but must acquire the qualification by the last date.",
+ "physical_standards": null,
+ "selection_stages": [
+  {"stage": "Online (computer-based) test", "details": "100 objective questions, 100 marks, 120 minutes; minimum qualifying 20% for all categories; merit on normalised marks if held in multiple shifts"},
+  {"stage": "Document checking", "details": "Qualified candidates called as per number of seats, in order of merit; originals plus one self-attested photocopy set; two chances to appear, then candidature forfeited"},
+  {"stage": "Selection panel and joining", "details": "Selected candidates must register on www.apprenticeshipindia.gov.in before joining the allotted station"}
+ ],
+ "exam_pattern": [
+  {"part": "Questions related to Wireman/Electrician trade", "questions": 70, "marks": 70},
+  {"part": "Knowledge of Punjabi Grammar", "questions": 10, "marks": 10},
+  {"part": "General Knowledge", "questions": 10, "marks": 10},
+  {"part": "Reasoning & Arithmetic", "questions": 10, "marks": 10}
+ ],
+ "exam_duration": "2 hours (120 minutes)",
+ "negative_marking": "No negative marking; one mark for each correct answer.",
+ "qualifying_marks": "20% for General and 20% for reserved categories (SC/BC/PwD).",
+ "fee": [
+  {"category": "General/BC", "amount": "Rs 1200 + GST 18% Rs 216 = Rs 1416"},
+  {"category": "SC/PwD", "amount": "Rs 600 + GST 18% Rs 108 = Rs 708"}
+ ],
+ "key_dates": [
+  {"event": "Notification date", "date": "2026-11-30"},
+  {"event": "Online registration and fee deposit start", "date": "2026-12-01"},
+  {"event": "Last date of online registration/submission of application", "date": "2026-12-29"},
+  {"event": "Last date of fee deposit", "date": "2026-12-31"},
+  {"event": "Online test", "date": "To be notified on www.pspcl.in / docs.pspcl.in (centre in Punjab/Chandigarh)"}
+ ],
+ "documents": [
+  "ITI certificate in Wireman/Electrician trade issued by NCVT/SCVT",
+  "Proof of Punjabi passed at Matriculation or equivalent level",
+  "Punjab Domicile certificate issued on or after 01.01.2026",
+  "SC/BC certificate as per instructions of the concerned Government of Punjab department",
+  "PwD certificate issued by Civil Surgeon of Government of Punjab (benchmark disability, at least 40%)",
+  "Age proof",
+  "One set of self-attested photocopies of all documents",
+  "Admit card printout and one original valid photo ID (driving licence, voter card, Aadhaar or passport) on exam day"
+ ],
+ "photo_signature": null,
+ "gotchas": [
+  "The Punjab domicile certificate must be issued on or after 01.01.2026; older certificates are not accepted (Note 1(iii), page 2).",
+  "The form is complete only when the fee is paid; if a deducted fee is refunded after the portal closes, the application is treated as not submitted and no admit card is issued (para 13(e)).",
+  "Category once selected cannot be changed; applying in a wrong category leads to rejection (Note 1(v), (viii)).",
+  "A second apprenticeship is allowed only for those who hold ITI in two different trades; earlier Electrician/Wireman apprentices may still apply for Lineman (paras 11.3-11.4).",
+  "If you submit multiple applications, only the latest (highest) application number is considered, and fee paid against one number is not adjusted to another (para 16.1).",
+  "PwD seats are only for Deaf/Hard of Hearing, Autism Spectrum Disorder (mild), Specific Learning Disability and Mental Illness; there is no separate women reservation (Table A, Note 1(x))."
+ ],
+ "page_errors": [
+  "Meta SEO description says 'Apply online ... at recruitment.pspcl.in'; the notification says to apply through the 'HRD Activities' tab on the PSPCL website (www.pspcl.in) and does not name recruitment.pspcl.in (notice page 6, para 13(a)). Not necessarily wrong, but not supported by the notice."
+ ],
+ "evidence": [
+  {"fact": "Notification No 01/Apprenticelineman/2026-27 dated 30.11.2026", "where": "notice page 1"},
+  {"fact": "Dates 01.12.2026 / 29.12.2026 / fee till 31.12.2026", "where": "notice page 1"},
+  {"fact": "Seats PSPCL 2400, PSTCL 100 by category", "where": "notice page 1, Table A"},
+  {"fact": "Punjab domicile only, domicile issued on/after 01.01.2026", "where": "notice pages 1-2, Note 1(ii)-(iii)"},
+  {"fact": "ITI Wireman/Electrician NCVT/SCVT + Punjabi Matric", "where": "notice page 3, para 2"},
+  {"fact": "Stipend Rs 10,560 per month", "where": "notice page 3, para 3"},
+  {"fact": "Minimum age 18 on 01.01.2026", "where": "notice page 3, para 4"},
+  {"fact": "Exam scheme 70+10+10+10, bilingual, 120 minutes", "where": "notice pages 3-4, para 5"},
+  {"fact": "Qualifying 20%, no negative marking, older candidate ranks higher on tie", "where": "notice page 4, para 6"},
+  {"fact": "Register on apprenticeshipindia.gov.in before joining", "where": "notice page 6, para 11.2"},
+  {"fact": "1-year apprenticeship, not a job", "where": "notice page 6, para 12"},
+  {"fact": "Fee 1416 / 708 incl. GST, non-refundable, online only", "where": "notice pages 6-7, para 14"},
+  {"fact": "Help email applm_recruitment@pspcl.in; jurisdiction Patiala courts", "where": "notice page 9, paras 16.18-16.19"}
+ ],
+ "not_found": [
+  "Upper age limit",
+  "Exam date / admit card date",
+  "Photo and signature specifications",
+  "Training stations/districts",
+  "Detailed syllabus topics (notice only refers to DGT CTS Electrician/Wireman syllabus; the separate syllabus notice of 04.12.2026 cited by the page was not in the source used)",
+  "Annexure-A (PwD identified posts list) text was not in the extracted notice"
+ ]
+}

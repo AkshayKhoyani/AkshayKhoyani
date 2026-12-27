@@ -1,0 +1,1 @@
+{"id": 3168, "skip": true, "reason": "Official notice not reachable on retry (https://cetonline.karnataka.gov.in/keawebentry456/dsepuerpc2026/PU_RPC_NOTI_26112026kannada.pdf): curl to cetonline.karnataka.gov.in fails with 'Connection reset by peer' (curl rc 35) on two attempts, and WebFetch returns HTTP 503. D/pdfs/3168.txt does not exist."}

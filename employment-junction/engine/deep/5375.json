@@ -1,0 +1,1 @@
+{"id": 5375, "skip": true, "reason": "Official notice not reachable on retry (https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_STENO-LDC_2026.pdf): curl to ssc.gov.in fails with 'Connection reset by peer' (curl rc 35) on two attempts, and WebFetch returns HTTP 503. D/pdfs/5375.txt does not exist."}

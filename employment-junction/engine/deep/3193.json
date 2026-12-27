@@ -1,0 +1,41 @@
+{
+ "id": 3193,
+ "source_url": "https://www.meity.gov.in/static/uploads/2026/11/25f10c47770171bb6677b89ccc1eadf7.pdf",
+ "org_full": "Ministry of Electronics and Information Technology (MeitY), Government of India",
+ "org_about": "The Ministry of Electronics and Information Technology (MeitY) is a ministry of the Government of India. Its office is at Electronics Niketan, 6 CGO Complex, New Delhi - 110003.",
+ "state": "All India",
+ "posting_area": "Anywhere in India or outside India in public interest",
+ "advt_no": "MeitY/2026/1",
+ "advt_date": null,
+ "posts_total": 20,
+ "post_breakdown": [{"post": "Scientist 'B' - GATE Electronics & Communication Engineering (EC)", "count": 10}, {"post": "Scientist 'B' - GATE Computer Science & Information Technology (CS)", "count": 10}],
+ "category_breakdown": [{"category": "UR", "count": 11}, {"category": "SC", "count": 3}, {"category": "ST", "count": 2}, {"category": "OBC-NCL", "count": 2}, {"category": "EWS", "count": 2}, {"category": "PwBD VH (horizontal, EC)", "count": 1}, {"category": "PwBD HH (horizontal, CS)", "count": 1}, {"category": "PwBD MD (horizontal, CS)", "count": 1}],
+ "pay": {"text": "Level 10 in the Pay Matrix (Rs. 56100- Rs.177500) (7CPC)", "level": "Level-10", "basic_min": 56100, "basic_max": 177500, "scale_type": "central_7cpc"},
+ "age": {"cutoff_date": null, "min": null, "max": [{"category": "UR/EWS", "max": 30}, {"category": "OBC (Non-creamy layer)", "max": 33}, {"category": "SC/ST", "max": 35}], "notes": "Age reckoned as on the closing date of submission of applications (date not yet announced). Relaxation: up to 10 years for PwBD; up to 5 years for Government servants with 3 years continuous Central Government service in same line/allied cadre; Ex-servicemen incl. Ex SSCOs/ECOs as per rules. A Government servant who is also PwBD may claim either relaxation, whichever is more beneficial."},
+ "domicile_rule": "Central Government post; no domicile restriction stated.",
+ "education": "Valid GATE 2024/2025/2026 score in EC or CS paper, AND either (A) Master's degree in Physical, Mathematical or Computational and Information Sciences in the listed subjects (e.g. Electronics, VLSI Design, Semiconductor, Mathematics and Computing, Computer Science, IT, AI, Data Science, Cyber Security, Cryptography) or (B) Bachelor's degree in Engineering/Technology (minimum four-year course) in the listed disciplines (e.g. Electronics, Computer Science/Engineering, IT, ECE, Electronics & Telecommunication, Electrical & Electronics, AI, Data Science, Semiconductor, Cyber Security, Microelectronics, Material Sciences) or any relevant discipline whose degree mentions one of these as main discipline. Qualification must be held on the closing date of online applications.",
+ "physical_standards": null,
+ "selection_stages": [{"stage": "GATE score", "details": "Valid GATE 2024/2025/2026 score in EC or CS"}, {"stage": "Personal Interview", "details": "Marks/weightage not stated"}],
+ "exam_pattern": [],
+ "exam_duration": null, "negative_marking": null, "qualifying_marks": null,
+ "fee": [],
+ "key_dates": [{"event": "Online application", "date": "Online recruitment portal to be launched shortly (dates not stated)"}],
+ "documents": [],
+ "photo_signature": null,
+ "gotchas": [
+  "Only GATE 2024, 2025 or 2026 scores in the EC or CS paper count; scores of other papers are not accepted.",
+  "B.E./B.Tech must be a minimum four-year degree course in a listed discipline.",
+  "Essential qualification must be held on the closing date of online applications.",
+  "Age is counted as on the closing date of online applications, which is yet to be announced.",
+  "Applications only through the online recruitment portal (to be launched); no other mode accepted.",
+  "Number of posts is tentative and may increase or decrease at MeitY's discretion."
+ ],
+ "page_errors": [],
+ "evidence": [
+  {"fact": "Advt No. MeitY/2026/1; Scientist B, Level 10, Rs 56100-177500; GATE + interview", "where": "notice page 1"},
+  {"fact": "Vacancies EC 10, CS 10; UR 11, SC 3, ST 2, OBC 2, EWS 2; PwBD VH1/HH1/MD1", "where": "notice page 1"},
+  {"fact": "Educational qualification options A/B", "where": "notice page 2"},
+  {"fact": "Age limits 30/33/35 as on closing date; relaxations; posting anywhere in India or abroad; online portal only", "where": "notice page 3"}
+ ],
+ "not_found": ["advertisement date", "application start/closing dates", "application fee", "interview weightage", "documents list", "photo/signature specs"]
+}

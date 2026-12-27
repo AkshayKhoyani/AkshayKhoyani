@@ -1,0 +1,63 @@
+{
+ "id": 7810,
+ "source_url": "https://uhf.ac.in/storage/uploads/docs/1797150948.pdf",
+ "org_full": "Dr Yashwant Singh Parmar University of Horticulture and Forestry, Nauni (Solan) - Directorate of Research",
+ "org_about": "Dr Yashwant Singh Parmar University of Horticulture and Forestry is located at Nauni 173230, Solan, Himachal Pradesh. These posts are in its Directorate of Research under the project 'Regional cum Facilitation Centre - Northern Region-1 (RCFC-NR-1)', funded by the National Medicinal Plants Board (NMPB), Ministry of Ayush, Govt. of India.",
+ "state": "Himachal Pradesh",
+ "posting_area": "Directorate of Research, Dr Y.S. Parmar UHF, Nauni (Solan), RCFC-NR-1 project",
+ "advt_no": "Advertisement No. 06/2026 (No. UHF/DR/IV-29/2026/-9480-9520)",
+ "advt_date": "2026-12-11",
+ "posts_total": 9,
+ "post_breakdown": [
+  {"post": "Project Manager", "count": 1},
+  {"post": "Assistant Project Manager (Technical)", "count": 1},
+  {"post": "Assistant Project Manager (Marketing)", "count": 1},
+  {"post": "Project Consultant (Technical)", "count": 2},
+  {"post": "Project Consultant (Marketing)", "count": 1},
+  {"post": "Project Assistant/Office Assistant/DEO", "count": 2},
+  {"post": "MTS/Attendant", "count": 1}
+ ],
+ "category_breakdown": [],
+ "pay": {"text": "Fixed emoluments per month: Project Manager Rs.1,00,000/-; Assistant Project Manager (Technical/Marketing) Rs.65,000/-; Project Consultant (Technical/Marketing) Rs.50,000/-; Project Assistant/Office Assistant/DEO Rs.30,000/-; MTS/Attendant Rs.18,000/-", "level": "Fixed project emoluments", "basic_min": 18000, "basic_max": 100000, "scale_type": "other"},
+ "age": {"cutoff_date": "2026-12-31", "min": 18, "max": [{"category": "General", "max": 45}, {"category": "SC/ST/OBC/PwD", "max": 50}], "notes": "Upper age limit relaxable by 5 years for SC/ST/OBC/PwD as per H.P. Govt rules; reckoned on the last date for receipt of applications."},
+ "domicile_rule": "Applicant must be a citizen of India; no HP domicile condition stated.",
+ "education": "Project Manager: Ph.D or higher in Life Sciences/Botany/Plant Sciences/Medicinal Plants/Agri/Forestry/RS&GIS/Environmental/Pharmaceutical Sciences or Ayush subjects + minimum 10 years in medicinal plants sector other than Ph.D (incl. 5 years in Govt.), OR 20 years Govt. experience for retired DS/Director or higher. Asst. PM (Technical): Master's in listed subjects + 5 years in medicinal plants (Ayush PG holders need no experience). Asst. PM (Marketing): MBA (Marketing/Agri Business) or Master's in Agriculture/Horticulture/Commerce/Economics + 5 years. Project Consultant (Technical): Master's in listed subjects + 3 years (Ayush PG exempt). Project Consultant (Marketing): B.Pharma/BE/B.Tech or Master's in Agriculture/Horticulture/Commerce/Economics, PGDM, or BCA/BBA/B.Sc/BA/B.Com with MBA + 3 years (technical degree with MBA: 1 year). Project/Office Assistant/DEO: Graduation + 1 year experience + computer knowledge. MTS/Attendant: Class 10+2 + 5 years experience in reputed organisation.",
+ "physical_standards": null,
+ "selection_stages": [
+  {"stage": "Scrutiny", "details": "Candidates fulfilling qualifications to the satisfaction of University called"},
+  {"stage": "Document verification (MTS/Attendant)", "details": "11.01.2027, 11:00 AM, Office Chamber of Director of Research, UHF Nauni"},
+  {"stage": "Interview (Sr. 1-3 and 4-6)", "details": "12.01.2027 (Sr. 01-03) and 13.01.2027 (Sr. 04-06), 11:00 AM; no separate call letter"}
+ ],
+ "exam_pattern": [],
+ "exam_duration": null, "negative_marking": null, "qualifying_marks": null,
+ "fee": [
+  {"category": "General", "amount": "Rs. 500/-"},
+  {"category": "Reserved (with attested copy of proof)", "amount": "Rs. 200/-"}
+ ],
+ "key_dates": [
+  {"event": "Advertisement date", "date": "2026-12-11"},
+  {"event": "Last date for receipt of application (05:00 PM)", "date": "2026-12-31"},
+  {"event": "Document verification - MTS/Attendant (11:00 AM)", "date": "2027-01-11"},
+  {"event": "Interview - Sr. No. 01 to 03 (11:00 AM)", "date": "2027-01-12"},
+  {"event": "Interview - Sr. No. 04 to 06 (11:00 AM)", "date": "2027-01-13"}
+ ],
+ "documents": ["Prescribed form (Annexure-I for posts 1-6, Annexure-II for MTS)", "IPO/Bank Draft on SBI/UCO Bank Nauni payable to Comptroller, Dr Y.S. Parmar UHF", "Self-attested copies of certificates of essential qualification", "Category certificate for fee concession", "CGPA/OGPA conversion table/formula if applicable", "Documents as per Annexure-III for MTS", "Original testimonials at interview"],
+ "photo_signature": null,
+ "gotchas": [
+  "Separate application form and fee for each post.",
+  "Applicants already working in a project must apply through their PI/HOD.",
+  "Mobile number and e-mail ID must be written on the form.",
+  "CGPA/OGPA candidates must attach the approved conversion table/formula.",
+  "No separate call letter; candidates attend on the notified date at own expense.",
+  "Selected candidate must sign a service contract on judicial stamp paper, renewed yearly; no claim for regularisation."
+ ],
+ "page_errors": [],
+ "evidence": [
+  {"fact": "Advt 06/2026 dated 11.12.2026, project RCFC-NR-1, FGI-120-22, NMPB", "where": "notice page 1"},
+  {"fact": "Posts, emoluments, qualifications", "where": "notice pages 1-2"},
+  {"fact": "Fee Rs.500/200; last date 31.12.2026 5 PM; DV/interview dates", "where": "notice page 3"},
+  {"fact": "Age 18-45, +5 relaxation", "where": "notice page 3, T&C 4"},
+  {"fact": "Separate form per post; PI/HOD route", "where": "notice page 3, T&C 9-10"}
+ ],
+ "not_found": ["corrigendum dated 14.12.2026 (not in the downloaded file; page says it only changes letter number)", "category-wise vacancy", "photo/signature specs"]
+}

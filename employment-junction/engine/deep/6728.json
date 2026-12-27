@@ -1,0 +1,66 @@
+{
+ "id": 6728,
+ "source_url": "https://andamannicobar.gov.in/admin-pannel/vacancy/1-897-Senior%20Resident%20Advertisement.pdf",
+ "org_full": "Andaman & Nicobar Islands Institute of Medical Sciences (ANIIMS), Sri Vijaya Puram",
+ "org_about": "The Andaman & Nicobar Islands Institute of Medical Sciences (ANIIMS) is a medical institute under the Andaman & Nicobar Administration. Its Director's office is at Sri Vijaya Puram, in the Union Territory of Andaman & Nicobar Islands.",
+ "state": "Andaman and Nicobar Islands",
+ "posting_area": "ANIIMS, Sri Vijaya Puram (departments as listed)",
+ "advt_no": "F.No.1-14/ANIIMS/JR/SR/Residents/2025/1303",
+ "advt_date": "2026-12-08",
+ "posts_total": 47,
+ "post_breakdown": [
+  {"post": "Senior Resident/Demonstrator - Anatomy", "count": 2},
+  {"post": "Senior Resident/Demonstrator - Physiology", "count": 3},
+  {"post": "Senior Resident/Demonstrator - Biochemistry", "count": 3},
+  {"post": "Senior Resident/Demonstrator - Pharmacology", "count": 2},
+  {"post": "Senior Resident/Demonstrator - Pathology", "count": 3},
+  {"post": "Senior Resident/Demonstrator - Microbiology", "count": 3},
+  {"post": "Senior Resident/Demonstrator - Forensic Medicine", "count": 1},
+  {"post": "Senior Resident/Demonstrator - Community Medicine", "count": 2},
+  {"post": "Senior Resident/Demonstrator - General Medicine", "count": 7},
+  {"post": "Senior Resident/Demonstrator - Pediatrics", "count": 3},
+  {"post": "Senior Resident/Demonstrator - General Surgery", "count": 7},
+  {"post": "Senior Resident/Demonstrator - Anesthesiology", "count": 2},
+  {"post": "Senior Resident/Demonstrator - Radiology", "count": 2},
+  {"post": "Senior Resident/Demonstrator - Emergency Medicine", "count": 7}
+ ],
+ "category_breakdown": null,
+ "pay": {"text": "For MD/MS/DNB candidates consolidated monthly Pay of Rs. 1,45,000 per month. For PhD candidates consolidated monthly pay of Rs. 1,20,000 per month. With 03% increment", "level": "consolidated contractual pay", "basic_min": 120000, "basic_max": 145000, "scale_type": "other"},
+ "age": {"cutoff_date": null, "min": null, "max": [], "notes": "No age limit is prescribed; the proforma asks for date of birth and age as on the last date of application."},
+ "domicile_rule": "No domicile restriction stated; the form asks whether the applicant is a citizen of India or an Overseas Citizen of India.",
+ "education": "As per Teachers Eligibility Qualifications in Medical Institutions Regulations, 2025 (MD/MS/DNB or PhD candidates as per the pay clause).",
+ "physical_standards": null,
+ "selection_stages": [
+  {"stage": "Hybrid Interview", "details": "Date to be intimated later; originals of all listed documents to be produced at interview"}
+ ],
+ "exam_pattern": null,
+ "exam_duration": null,
+ "negative_marking": null,
+ "qualifying_marks": null,
+ "fee": [
+  {"category": "All candidates", "amount": "Rs.500 (non-refundable), to SBI Port Blair, A/c ANIIMS REVENUE 43265885640, IFSC SBIN0000156"}
+ ],
+ "key_dates": [
+  {"event": "Advertisement date", "date": "2026-12-08"},
+  {"event": "Last date for e-mail application", "date": "2026-12-30"},
+  {"event": "Interview", "date": "to be intimated later"},
+  {"event": "Rolling cycle", "date": "Rolling advertisement issued monthly until posts filled; vacancy opens every Monday of 2nd week, applications up to the 4th Monday of each month"}
+ ],
+ "documents": ["Application in prescribed proforma", "Proof of age", "MBBS degree certificate", "MD/MS/DNB degree certificate", "PhD degree certificate", "Registration certificates", "Experience certificates", "Publications (first page of each article with proof of indexing)", "BCBR and MET certificates (if applicable)", "Copy of GOI photo ID (Passport or Aadhaar)", "Proof of fee transaction/receipt"],
+ "photo_signature": null,
+ "gotchas": [
+  "Applications go only by e-mail to recruitment.aniims@gmail.com, with the form, soft copies of documents and fee receipt (page 2).",
+  "The Rs.500 fee must be paid to the ANIIMS REVENUE account beforehand, and proof of transaction must be attached; applications without it are not considered (page 2).",
+  "Contract is for 1 year, extendable by another 2 years only on annual performance review; posts are purely temporary (pages 1-2).",
+  "Publications must be supported by the first page of each article and proof of journal indexing in the year of publication (page 3).",
+  "This is a rolling monthly advertisement: vacancies reopen each month until filled (page 2)."
+ ],
+ "page_errors": [],
+ "evidence": [
+  {"fact": "F.No. and date 08.12.2026; 47 posts in 14 departments; contract 1+2 years", "where": "notice page 1"},
+  {"fact": "Pay Rs.1,45,000 (MD/MS/DNB), Rs.1,20,000 (PhD), 3% increment; TEQ Regulations 2025", "where": "notice page 1"},
+  {"fact": "Rolling advertisement; e-mail application; documents list; fee Rs.500 bank details; last date 30.12.2026", "where": "notice page 2"},
+  {"fact": "Prescribed proforma and checklist", "where": "notice pages 3-4"}
+ ],
+ "not_found": ["category-wise reservation", "age limit", "interview date/venue", "photo/signature specifications", "detailed essential qualification text beyond reference to TEQ Regulations 2025"]
+}

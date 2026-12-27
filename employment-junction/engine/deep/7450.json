@@ -1,0 +1,90 @@
+{
+ "id": 7450,
+ "source_url": "https://cdn.iiitkota.ac.in/recruitment/2026-12-11_Faculty%20Advertisement%202026.pdf",
+ "org_full": "Indian Institute of Information Technology Kota (IIIT Kota)",
+ "org_about": "IIIT Kota is an Institute of National Importance established by an Act of Parliament in the Public Private Partnership (PPP) model under the Ministry of Education, Government of India. Its address is SPL-269, RIICO Industrial Area Kuber Extension, Ranpur, Kota-325003, Rajasthan.",
+ "state": "Rajasthan",
+ "posting_area": "IIIT Kota, Kota (Rajasthan)",
+ "advt_no": "IIITK/Recruitment/2026/01",
+ "advt_date": "2026-12-11",
+ "posts_total": 25,
+ "post_breakdown": [
+  {"post": "Professor (Level 14A)", "count": 1},
+  {"post": "Associate Professor (Level 13A2)", "count": 1},
+  {"post": "Assistant Professor Grade-I (Level 12)", "count": 5},
+  {"post": "Assistant Professor Grade-II (Level 10 and Level 11, contract)", "count": 18}
+ ],
+ "category_breakdown": [
+  {"category": "UR", "count": 10},
+  {"category": "OBC-NCL", "count": 7},
+  {"category": "SC", "count": 4},
+  {"category": "ST", "count": 2},
+  {"category": "EWS", "count": 2},
+  {"category": "PwBD (horizontal, within Asst. Prof. Grade-I)", "count": 1}
+ ],
+ "pay": {"text": "Professor: PB-4 with Grade Pay Rs. 10,500 corresponding to Pay Level 14A; Associate Professor: PB-4 with Grade Pay Rs. 9500 corresponding to Pay Level 13A2; Assistant Professor Grade-I: PB-3 with Grade Pay Rs. 8000 corresponding to Pay Level 12; Assistant Professor Grade-II: PB-3 with Grade Pay Rs. 6000 (Pay Level 10) / Rs. 7000 (Pay Level 11) in 7th CPC pay matrix", "level": "Level 10 / 11 / 12 / 13A2 / 14A (7th CPC)", "basic_min": null, "basic_max": null, "scale_type": "central_7cpc"},
+ "age": {"cutoff_date": null, "min": null, "max": [], "notes": "The advertisement states no age limit. It mentions only probation of one year and service until the prescribed superannuation age (except for contract posts)."},
+ "domicile_rule": "Open to Indian nationals including Persons of Indian Origin (PIOs) and Overseas Citizens of India (OCIs). Reservation follows Government of India norms.",
+ "education": "Ph.D. is essential for all posts. Asst. Prof. Gr-II Level 10: Ph.D., no experience. Gr-II Level 11: Ph.D. + 1 year experience + one paper accepted in an SCI journal. Gr-I Level 12: Ph.D. + 3 years after Ph.D. or 6 years total (not counting Ph.D. enrolment) after M.Tech + 2 SCI papers outside Ph.D. work, etc. Associate Professor: Ph.D. + 6 years after Ph.D. or 9 years total (3 years after Ph.D.), including 3 years at AGP 8000 level; 4 SCI papers after Ph.D.; Ph.D. guidance; projects. Professor: Ph.D. + 10 years after Ph.D. or 13 years total (7 after Ph.D.), at least 3 years as Associate Professor; two Ph.D.s guided; further requirements in the past 4 years. For English/Management/Mathematics, a relevant PG degree (M.A./MBA/PG in Mathematics) plus Ph.D. in the relevant area.",
+ "physical_standards": null,
+ "selection_stages": [
+  {"stage": "Short-listing by Screening Committee", "details": "Based on specialization and departmental requirements; the Institute may limit interview candidates using qualifications/experience higher than the minimum"},
+  {"stage": "Presentation / interview before Selection Committee", "details": "Original documents, printout of online application and fee receipt must be produced"}
+ ],
+ "exam_pattern": [],
+ "exam_duration": null,
+ "negative_marking": null,
+ "qualifying_marks": null,
+ "fee": [
+  {"category": "UR / OBC-NCL / EWS", "amount": "Rs. 1500 (non-refundable)"},
+  {"category": "SC / ST / Women / PwD", "amount": "Rs. 750 (non-refundable)"}
+ ],
+ "key_dates": [
+  {"event": "Advertisement date", "date": "2026-12-11"},
+  {"event": "Last date for online application", "date": "21 days from the date of publication of the advertisement in the Employment News"},
+  {"event": "Hard copy to reach the Institute", "date": "Within 07 days from the date of final submission/closing of online application"}
+ ],
+ "documents": [
+  "Matriculation/10th certificate or mark sheet showing date of birth (or school leaving certificate)",
+  "Degree/Diploma certificates with mark sheets of all academic years",
+  "NOC and experience certificates for the entire experience claimed, showing dates, basic and consolidated pay and nature of duties",
+  "Caste certificate (SC/ST/OBC-NCL/EWS) in Government of India format; OBC-NCL/EWS certificate issued on or after 1 April 2026",
+  "EWS Income and Asset Certificate in prescribed proforma",
+  "Disability certificate in prescribed form from Medical Board (PwD)",
+  "ID proof",
+  "Printout of online application and proof of fee paid",
+  "Self-attested photocopies of all qualifications, experience and achievements attached to the hard copy"
+ ],
+ "photo_signature": null,
+ "gotchas": [
+  "Apply online AND send the printed application with self-attested documents to the Registrar, IIIT Kota within 7 days of closing of the online portal, in an envelope superscribed 'Application for the post of ...'.",
+  "A separate application with a separate fee is needed for each post/department.",
+  "OBC-NCL and EWS certificates must be issued on or after 1 April 2026.",
+  "Assistant Professor Grade-II posts (Level 10 and 11) are on contract.",
+  "Experience on part-time, daily-wage, visiting or guest faculty basis is not counted for short-listing.",
+  "Government/PSU employees must apply through proper channel and may need an NOC plus vigilance clearance certificate at interview; online data cannot be changed after submission."
+ ],
+ "page_errors": [
+  "Meta ej_last_date / ej_valid_through = 2027-01-01: the notice gives no fixed closing date; it says 21 days from publication in the Employment News (notice page 7, item 28). The fixed date is not supported by the notice.",
+  "Meta ej_eligibility = 'postgraduate degree': the notice makes a Ph.D. essential for every post (notice pages 2-4)."
+ ],
+ "evidence": [
+  {"fact": "Advt. No. IIITK/Recruitment/2026/01 dated 11.12.2026", "where": "notice page 1"},
+  {"fact": "Vacancy table, 25 posts, category split, 1 PwBD in Gr-I", "where": "notice page 1 (Hindi table page 9)"},
+  {"fact": "Gr-II Level 10/11 on contract", "where": "notice page 1, Note III"},
+  {"fact": "Qualifications and pay levels", "where": "notice pages 2-3"},
+  {"fact": "Departments and specializations", "where": "notice page 4"},
+  {"fact": "Fee Rs 1500 / Rs 750; hard copy within 7 days", "where": "notice page 5, section V"},
+  {"fact": "OBC-NCL/EWS certificate on or after 1 April 2026", "where": "notice pages 5-6"},
+  {"fact": "Last date 21 days from Employment News publication", "where": "notice page 7, item 28"},
+  {"fact": "Documents list", "where": "notice pages 7-8, item 29"},
+  {"fact": "Part-time/guest experience not counted", "where": "notice page 8, Note II"}
+ ],
+ "not_found": [
+  "Age limit",
+  "Exact closing date (depends on Employment News publication)",
+  "Basic pay figures in rupees",
+  "Photo/signature specifications",
+  "Details of the cancelled Advt. No. IIITK/Recruitment/2025/01 and fee exemption for earlier applicants (not in this notice; the institute's recruitment page is a JavaScript app and could not be read)"
+ ]
+}

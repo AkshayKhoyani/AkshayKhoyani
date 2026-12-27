@@ -1,0 +1,53 @@
+{
+ "id": 7693,
+ "source_url": "https://cus.ac.in/images/content/dynamic/noti/2026/Dec/Advt_Dec%2026.pdf",
+ "org_full": "Sikkim University - Department of Geology (School of Physical Sciences)",
+ "org_about": "Sikkim University is located at Gangtok - 737 102, Sikkim. Its Department of Geology, in the School of Physical Sciences, undertakes advanced research on geological hazard assessment including glacial lake outburst flooding, through sponsored projects. This post is in a Ministry of Earth Sciences (MoES) sponsored project.",
+ "state": "Sikkim",
+ "posting_area": "Department of Geology, Sikkim University, Gangtok (MoES project on the Changme Khangpu basin, Teesta River, Northeast Sikkim)",
+ "advt_no": null,
+ "advt_date": "2026-12-11",
+ "posts_total": 1,
+ "post_breakdown": [{"post": "Project Associate-I", "count": 1}],
+ "category_breakdown": null,
+ "pay": {"text": "Monthly Emoluments: 31,000 + Applicable HRA", "level": "project emoluments", "basic_min": 31000, "basic_max": 31000, "scale_type": "other"},
+ "age": null,
+ "domicile_rule": null,
+ "education": "Essential: M.Sc. (Geology/Applied Geology/Earth Science) and related fields. Desirable: Knowledge/Experience of Remote Sensing and GIS.",
+ "physical_standards": null,
+ "selection_stages": [
+  {"stage": "Shortlisting", "details": "Only shortlisted candidates will be informed through email"},
+  {"stage": "Interview", "details": "Hybrid mode (both offline and online); no TA/DA for attending at Sikkim University, Gangtok; decision of the Project Appointment Committee (PAC) is final"}
+ ],
+ "exam_pattern": null,
+ "exam_duration": null,
+ "negative_marking": null,
+ "qualifying_marks": null,
+ "fee": null,
+ "key_dates": [
+  {"event": "Advertisement date", "date": "2026-12-11"},
+  {"event": "Last date to send application (post or e-mail)", "date": "2026-12-31"},
+  {"event": "Project duration", "date": "Till June 2028"}
+ ],
+ "documents": ["Application in the prescribed format attached to the advertisement (with passport size photograph)"],
+ "photo_signature": "Passport size photograph to be affixed on the application form",
+ "gotchas": [
+  "The application must be in the prescribed format attached to the advertisement.",
+  "Send by post or e-mail to Prof. Vikram Gupta (vgupta@cus.ac.in) by 31 December 2026.",
+  "No TA/DA is paid for attending the interview.",
+  "The selected candidate is expected to join immediately.",
+  "Initial appointment is for three months, extendable till project completion subject to satisfactory performance; purely temporary and co-terminus with the project."
+ ],
+ "page_errors": [
+  "Page says the project area is 'North Sikkim'; the notice says 'Northeast Sikkim' (notice page 1).",
+  "Quick summary/overview state 'Application Fee: Nil'; the notice says nothing about any fee (notice pages 1-2)."
+ ],
+ "evidence": [
+  {"fact": "Dated 11/12/2026, Department of Geology", "where": "notice page 1"},
+  {"fact": "Project Associate-I, one number, Rs 31,000 + HRA", "where": "notice page 1"},
+  {"fact": "Last date 31 December 2026, post or e-mail", "where": "notice page 1"},
+  {"fact": "Hybrid interview, no TA/DA, initial 3 months", "where": "notice page 1"},
+  {"fact": "PAC decision final", "where": "notice page 2 (application form declaration)"}
+ ],
+ "not_found": ["advertisement number", "age limit", "application fee", "interview date"]
+}

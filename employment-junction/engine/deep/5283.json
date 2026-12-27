@@ -1,0 +1,50 @@
+{
+ "id": 5283,
+ "source_url": "https://jkssb.nic.in/Pdf/Advertisement_11OF2026_27102026.pdf",
+ "org_full": "Jammu and Kashmir Services Selection Board",
+ "org_about": "The Jammu and Kashmir Services Selection Board (JKSSB) recruits for posts in departments of the Government of the Union Territory of Jammu and Kashmir on indents received from those departments. It has offices at Muthi, Akhnoor Road, Jammu and ZamZam Complex, Rambagh, Srinagar.",
+ "state": "Jammu and Kashmir",
+ "posting_area": "UT cadre posts in the Jal Shakti Department and Public Works (R&B) Department, Jammu & Kashmir",
+ "advt_no": "Advertisement Notification No. 11 of 2026 (No. JKSSB-PLAN/6/2025-03 (E-7661495))",
+ "advt_date": "2026-10-27",
+ "posts_total": 458,
+ "post_breakdown": [{"post": "Junior Engineer (Civil), Jal Shakti Department - Item No. 266", "count": 282}, {"post": "Junior Engineer (Civil), Public Works (R&B) Department - Item No. 267", "count": 176}],
+ "category_breakdown": [{"category": "OM", "count": 184}, {"category": "SC", "count": 37}, {"category": "ST-1", "count": 46}, {"category": "ST-2", "count": 46}, {"category": "OBC", "count": 36}, {"category": "ALC/IB", "count": 18}, {"category": "RBA", "count": 45}, {"category": "EWS", "count": 46}],
+ "pay": {"text": "Level-6 (35400-112400)", "level": "Level-6", "basic_min": 35400, "basic_max": 112400, "scale_type": "state_matrix"},
+ "age": {"cutoff_date": "2026-01-01", "min": 18, "max": [{"category": "OM", "max": 40}, {"category": "SC", "max": 43}, {"category": "ST-1", "max": 43}, {"category": "ST-2", "max": 43}, {"category": "RBA", "max": 43}, {"category": "ALC/IB", "max": 43}, {"category": "EWS", "max": 43}, {"category": "OBC", "max": 43}, {"category": "Physically Challenged", "max": 42}], "notes": "Age as on 01.01.2026; nobody born after 01.01.2008. Ex-Servicemen may deduct armed forces service from actual age; eligible if resultant age does not exceed the maximum by more than 3 years. Minimum age 18 derived from 'not born after 01.01.2008'.",
+  "dob_windows": [
+   {"course": "OM", "born_not_earlier_than": "1986-01-01", "born_not_later_than": "2008-01-01"},
+   {"course": "SC/ST-1/ST-2/RBA/ALC-IB/EWS/OBC", "born_not_earlier_than": "1983-01-01", "born_not_later_than": "2008-01-01"},
+   {"course": "Physically Challenged", "born_not_earlier_than": "1984-01-01", "born_not_later_than": "2008-01-01"}
+  ]},
+ "domicile_rule": "Only domiciles of the UT of Jammu & Kashmir with a valid Domicile Certificate in the prescribed format issued on or before the cut-off date 29.12.2026 can apply.",
+ "education": "03 years Diploma in Civil Engineering from a Government recognised Institute / Indian University Degree in Civil Engineering or AMIE Section (A&B) India; must be held on or before 29.12.2026. Degrees from universities outside J&K (other than Central Universities) need a Bonafide Certificate from the Controller/Registrar at DV.",
+ "physical_standards": null,
+ "selection_stages": [{"stage": "Written/OMR examination", "details": "Objective MCQ in English only; selection on merit in written/OMR exam only"}, {"stage": "Document Verification", "details": "Originals with self-attested copies; failure to appear means no selection"}],
+ "exam_pattern": [{"part": "Objective type MCQ written/OMR test (syllabus to be notified separately)", "questions": null, "marks": null}],
+ "exam_duration": null,
+ "negative_marking": "One-fourth of the marks assigned to the question for each wrong answer",
+ "qualifying_marks": null,
+ "fee": [{"category": "OM/others", "amount": "Rs 600"}, {"category": "SC, ST-1, ST-2, EWS, PwBD", "amount": "Rs 500"}],
+ "key_dates": [{"event": "Advertisement date", "date": "2026-10-27"}, {"event": "Online application starts", "date": "2026-11-30"}, {"event": "Last date / cut-off date", "date": "2026-12-29"}, {"event": "Exam date", "date": "To be notified separately on jkssb.nic.in"}, {"event": "Admit card", "date": "About one week before the exam"}],
+ "documents": ["Domicile Certificate (valid up to cut-off date)", "Category certificate in prescribed format (upload with form)", "Qualification certificates", "Birth certificate / Matriculation certificate", "Bonafide Certificate for degrees from universities outside J&K", "Ex-Servicemen Form-XIV certificate and affidavit before 1st Class Judicial Magistrate", "PwBD certificate, Annexure-B and Annexure-C for scribe", "Two recent colour passport photos (not older than 6 months, dated) and original photo ID", "Printout of online application form at DV"],
+ "photo_signature": "Live photograph; signature 10-20 KB; category and qualification certificates PDF max 200 KB each",
+ "gotchas": [
+  "Category certificate valid on the cut-off date must be uploaded with the form; no later opportunity to upload.",
+  "Name, DOB, father's and mother's names must exactly match the Matriculation certificate.",
+  "Only one application per item number; if you appear more than once for the same item, candidature is cancelled and you may be debarred.",
+  "Cadre/department preferences once filled cannot be changed; allotment is on merit-cum-preference.",
+  "Ex-Servicemen who already used ESM horizontal reservation for a job cannot use it again (affidavit needed).",
+  "Bring two dated colour photos (not older than 6 months) and an original photo ID to the exam."
+ ],
+ "page_errors": [],
+ "evidence": [
+  {"fact": "Advt 11 of 2026 dated 27.10.2026; 282+176=458; dates 30.11.2026-29.12.2026", "where": "notice p.1"},
+  {"fact": "Domicile rule; age table", "where": "notice p.2"},
+  {"fact": "Fee 600/500, online only", "where": "notice p.5"},
+  {"fact": "Objective English MCQ, 1/4 negative marking", "where": "notice p.5"},
+  {"fact": "Signature 10-20 KB, PDFs 200 KB; one application per item", "where": "notice p.10-11"},
+  {"fact": "Annexure-A category-wise break-up, Level-6, qualification, selection on written merit", "where": "notice p.14"}
+ ],
+ "not_found": ["Exam date", "Syllabus (to be notified separately)", "Number of questions / marks / duration", "Qualifying marks", "ESM/PwBD horizontal post counts"]
+}

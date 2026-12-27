@@ -1,0 +1,1 @@
+{"id": 6401, "skip": true, "reason": "Official notice https://d3t79nicn48uzj.cloudfront.net/bsf/custom/1796371639.pdf and all BSF sites (rectt.bsf.gov.in, bsf.gov.in, bsf.mha.gov.in, projects.bsf.gov.in) return HTTP 403 (CloudFront/nginx block) from this environment, also via WebFetch; no other official copy found. Not bypassed by header spoofing."}

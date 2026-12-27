@@ -1,0 +1,1302 @@
+{
+ "slug": "jee-main",
+ "name": "Joint Entrance Examination (Main) – JEE Main",
+ "short": "JEE Main",
+ "group": "Entrance Exams",
+ "order": 20,
+ "body": "National Testing Agency (NTA), Ministry of Education",
+ "website": "https://jeemain.nta.nic.in",
+ "tagline": "Gateway to NITs, IIITs and CFTIs and the qualifying test for JEE Advanced – free guide to the JEE Main pattern, syllabus, eligibility and strategy.",
+ "about": [
+  "JEE (Main) is the national engineering entrance test conducted by the National Testing Agency (NTA). Paper 1 is used for B.E./B.Tech admission to NITs, IIITs, other Centrally Funded Technical Institutions and many state and private colleges, and it is also the screening test for JEE (Advanced), the exam for the IITs. Paper 2A is for B.Arch and Paper 2B is for B.Planning.",
+  "The exam is held in two sessions every year – usually January and April. You can appear in one or both; if you take both, your better NTA score is used for the merit list. Paper 1 is a 3-hour computer-based test with 75 questions (25 each in Mathematics, Physics and Chemistry) for 300 marks, with +4 for a correct answer and −1 for a wrong one in both MCQ and numerical sections.",
+  "Seats at NITs, IIITs and CFTIs are allotted through JoSAA and CSAB counselling on the basis of the JEE Main rank. Because the papers are normalised across many shifts using percentiles, consistent accuracy across all three subjects matters more than brilliance in one."
+ ],
+ "posts": [
+  "B.E./B.Tech at NITs, IIITs and other Centrally Funded Technical Institutions (through JoSAA/CSAB)",
+  "B.E./B.Tech at state government and private colleges that accept JEE Main",
+  "B.Arch (Paper 2A) and B.Planning (Paper 2B)",
+  "Qualifying test for JEE (Advanced) – admission to IITs",
+  "Other programmes using the Paper 1 score – integrated M.Sc./M.Tech, B.Sc., B.Pharm, B.Des and more (as decided by institutes)"
+ ],
+ "calendar": [
+  [
+   "Session 1 application",
+   "usually late October – November (for 2027: 24 October to 22 November 2026)"
+  ],
+  [
+   "Session 1 exam",
+   "usually the second half of January (for 2027: 20, 21, 22, 23, 24 and 28 January 2027)"
+  ],
+  [
+   "Session 2 application",
+   "usually January – February (for 2027: 5 January to 3 February 2027)"
+  ],
+  [
+   "Session 2 exam",
+   "usually the first week of April (for 2027: 2 to 7 April 2027)"
+  ],
+  [
+   "Answer keys & results",
+   "provisional keys a few days after each session; Session 1 NTA scores usually in February, final All India Ranks after Session 2 (usually April)"
+  ],
+  [
+   "JEE Advanced registration & JoSAA counselling",
+   "usually late April – May (JEE Advanced) and June – July (JoSAA)"
+  ]
+ ],
+ "eligibility": {
+  "Age limit": "No age limit to appear in JEE Main; institutes may have their own age rules for admission.",
+  "Year of passing Class 12": "For JEE Main 2027, you must have passed Class 12 (or equivalent) in 2025 or 2026, or be appearing in 2027. Those who passed in 2024 or earlier are not eligible. The passing year is the year you were first declared 'pass'.",
+  "Qualifying examination": "Class 12 of any recognised Central/State board, Intermediate/Pre-University, NDA Joint Services Wing course, NIOS (minimum five subjects), BOSSE Sikkim, a 3-year AICTE/state-board diploma, GCE A-level, IB Diploma, or any examination recognised as equivalent by AIU.",
+  "Number of attempts": "No separate cap is stated; because only three consecutive Class 12 passing years are allowed and there are two sessions a year, a candidate can usually take JEE Main up to 6 times over three years.",
+  "75% criterion (for NITs, IIITs, CFTIs)": "For admission through JoSAA/CSAB you need at least 75% marks in Class 12 (65% for SC/ST) or a place in the top 20 percentile of your board, and a pass in each subject – as stated in the JEE Main 2025 bulletin. The 2027 bulletin refers candidates to JoSAA/CSAB for admission rules, so check their latest business rules.",
+  "For JEE Advanced": "You must be among the top 2,50,000 successful candidates (all categories) of the B.E./B.Tech paper of JEE Main.",
+  "State code of eligibility": "Decided by the State from where you passed Class 12, not by your native place or residence."
+ },
+ "stages": [
+  {
+   "name": "Paper 1 (B.E./B.Tech) – Computer Based Test",
+   "nature": "3 hours, 75 compulsory questions, 300 marks. Each subject has Section A (20 MCQs) and Section B (5 numerical-value questions, answer rounded to the nearest integer). +4 correct, −1 wrong in both sections. Raw marks are converted to percentile-based NTA scores",
+   "papers": [
+    {
+     "paper": "Mathematics",
+     "questions": 25,
+     "marks": 100,
+     "duration": "3 hours (whole paper)",
+     "negative": "−1 per wrong answer (Sections A and B)",
+     "note": "Section A: 20 MCQs · Section B: 5 numerical-value questions"
+    },
+    {
+     "paper": "Physics",
+     "questions": 25,
+     "marks": 100,
+     "negative": "−1 per wrong answer (Sections A and B)",
+     "note": "Section A: 20 MCQs · Section B: 5 numerical-value questions"
+    },
+    {
+     "paper": "Chemistry",
+     "questions": 25,
+     "marks": 100,
+     "negative": "−1 per wrong answer (Sections A and B)",
+     "note": "Section A: 20 MCQs · Section B: 5 numerical-value questions"
+    }
+   ]
+  },
+  {
+   "name": "Paper 2A (B.Arch)",
+   "nature": "3 hours; Mathematics and Aptitude in CBT mode, Drawing on an A4 sheet (pen and paper); 77 questions, 400 marks; −1 for wrong answers except in Drawing",
+   "papers": [
+    {
+     "paper": "Part I – Mathematics",
+     "questions": 25,
+     "marks": 100,
+     "duration": "3 hours (whole paper; 3½ hours if taking 2A and 2B together)",
+     "negative": "−1 per wrong answer",
+     "note": "20 MCQs + 5 numerical"
+    },
+    {
+     "paper": "Part II – Aptitude Test",
+     "questions": 50,
+     "marks": 200,
+     "negative": "−1 per wrong answer",
+     "note": "MCQs"
+    },
+    {
+     "paper": "Part III – Drawing Test",
+     "questions": 2,
+     "marks": 100,
+     "negative": "None",
+     "note": "Offline drawing on A4 sheet"
+    }
+   ]
+  },
+  {
+   "name": "Paper 2B (B.Planning)",
+   "nature": "3 hours, fully CBT; 100 questions, 400 marks; −1 for wrong answers",
+   "papers": [
+    {
+     "paper": "Part I – Mathematics",
+     "questions": 25,
+     "marks": 100,
+     "duration": "3 hours (whole paper)",
+     "negative": "−1 per wrong answer",
+     "note": "20 MCQs + 5 numerical"
+    },
+    {
+     "paper": "Part II – Aptitude Test",
+     "questions": 50,
+     "marks": 200,
+     "negative": "−1 per wrong answer",
+     "note": "MCQs"
+    },
+    {
+     "paper": "Part III – Planning-Based Questions",
+     "questions": 25,
+     "marks": 100,
+     "negative": "−1 per wrong answer",
+     "note": "MCQs"
+    }
+   ]
+  },
+  {
+   "name": "Counselling (JoSAA / CSAB) or JEE Advanced",
+   "nature": "Not an exam by NTA – NIT, IIIT and CFTI seats are allotted by JoSAA and CSAB on the basis of the Common Rank List; the top 2,50,000 Paper 1 candidates can register for JEE (Advanced) for the IITs",
+   "papers": []
+  }
+ ],
+ "syllabus": [
+  {
+   "paper": "Paper 1 – Mathematics",
+   "units": [
+    {
+     "title": "Unit 1: Sets, Relations and Functions",
+     "topics": [
+      "Sets, union, intersection, complement, power set",
+      "Types of relations, equivalence relations",
+      "One-one, onto functions and composition of functions"
+     ]
+    },
+    {
+     "title": "Unit 2: Complex Numbers and Quadratic Equations",
+     "topics": [
+      "Complex numbers in a + ib form, Argand plane, modulus and argument",
+      "Quadratic equations in real and complex systems",
+      "Relation between roots and coefficients, nature of roots, forming equations from given roots"
+     ]
+    },
+    {
+     "title": "Unit 3: Matrices and Determinants",
+     "topics": [
+      "Algebra and types of matrices; determinants of order 2 and 3",
+      "Area of a triangle using determinants; adjoint and inverse",
+      "Consistency and solution of linear equations using matrices"
+     ]
+    },
+    {
+     "title": "Unit 4: Permutations and Combinations",
+     "topics": [
+      "Fundamental principle of counting",
+      "Meaning of P(n, r) and C(n, r) and simple applications"
+     ]
+    },
+    {
+     "title": "Unit 5: Binomial Theorem",
+     "topics": [
+      "Binomial theorem for a positive integral index",
+      "General term, middle term and simple applications"
+     ]
+    },
+    {
+     "title": "Unit 6: Sequence and Series",
+     "topics": [
+      "Arithmetic and geometric progressions",
+      "Inserting AMs and GMs, relation between AM and GM"
+     ]
+    },
+    {
+     "title": "Unit 7: Limit, Continuity and Differentiability",
+     "topics": [
+      "Real functions, inverse functions and graphs of simple functions",
+      "Limits, continuity and differentiability",
+      "Derivatives of trigonometric, inverse trigonometric, log, exponential, composite and implicit functions (up to second order)",
+      "Applications: rate of change, increasing/decreasing functions, maxima and minima"
+     ]
+    },
+    {
+     "title": "Unit 8: Integral Calculus",
+     "topics": [
+      "Integration by substitution, by parts and by partial fractions",
+      "Standard integrals and integration using trigonometric identities",
+      "Fundamental theorem of calculus, properties of definite integrals, area under simple curves"
+     ]
+    },
+    {
+     "title": "Unit 9: Differential Equations",
+     "topics": [
+      "Order and degree",
+      "Variable separable, homogeneous and linear first-order equations"
+     ]
+    },
+    {
+     "title": "Unit 10: Coordinate Geometry",
+     "topics": [
+      "Distance and section formulae, locus, slope",
+      "Straight lines – forms, angle between lines, distance of a point from a line, centroid, orthocentre, circumcentre",
+      "Circle and conic sections (parabola, ellipse, hyperbola) in standard forms"
+     ]
+    },
+    {
+     "title": "Unit 11: Three-Dimensional Geometry",
+     "topics": [
+      "Distance and section formula in space, direction ratios and cosines",
+      "Equation of a line, skew lines and shortest distance"
+     ]
+    },
+    {
+     "title": "Unit 12: Vector Algebra",
+     "topics": [
+      "Addition of vectors, components in 2D and 3D",
+      "Scalar and vector products"
+     ]
+    },
+    {
+     "title": "Unit 13: Statistics and Probability",
+     "topics": [
+      "Mean, median, mode, standard deviation, variance and mean deviation",
+      "Addition and multiplication theorems, Bayes' theorem, probability distribution of a random variable"
+     ]
+    },
+    {
+     "title": "Unit 14: Trigonometry",
+     "topics": [
+      "Trigonometric identities and functions",
+      "Inverse trigonometric functions and their properties"
+     ]
+    }
+   ]
+  },
+  {
+   "paper": "Paper 1 – Physics",
+   "units": [
+    {
+     "title": "Unit 1: Units and Measurements",
+     "topics": [
+      "SI units, least count, significant figures, errors",
+      "Dimensions and dimensional analysis"
+     ]
+    },
+    {
+     "title": "Unit 2: Kinematics",
+     "topics": [
+      "Motion in a straight line and graphs",
+      "Vectors, relative velocity, projectile and uniform circular motion"
+     ]
+    },
+    {
+     "title": "Unit 3: Laws of Motion",
+     "topics": [
+      "Newton's laws, impulse, conservation of momentum",
+      "Friction; dynamics of circular motion, banked roads"
+     ]
+    },
+    {
+     "title": "Unit 4: Work, Energy and Power",
+     "topics": [
+      "Work–energy theorem, conservative forces, power",
+      "Vertical circle; elastic and inelastic collisions"
+     ]
+    },
+    {
+     "title": "Unit 5: Rotational Motion",
+     "topics": [
+      "Centre of mass, torque, angular momentum and its conservation",
+      "Moment of inertia, parallel and perpendicular axes theorems, rolling and rigid-body dynamics"
+     ]
+    },
+    {
+     "title": "Unit 6: Gravitation",
+     "topics": [
+      "Variation of g, Kepler's laws, gravitational potential",
+      "Escape and orbital velocity, satellite energy"
+     ]
+    },
+    {
+     "title": "Unit 7: Properties of Solids and Liquids",
+     "topics": [
+      "Elastic moduli, fluid pressure, viscosity, Bernoulli's principle",
+      "Surface tension; thermal expansion, calorimetry, heat transfer"
+     ]
+    },
+    {
+     "title": "Unit 8: Thermodynamics",
+     "topics": [
+      "Zeroth, first and second laws",
+      "Isothermal and adiabatic processes, reversible and irreversible processes"
+     ]
+    },
+    {
+     "title": "Unit 9: Kinetic Theory of Gases",
+     "topics": [
+      "Kinetic interpretation of pressure and temperature, RMS speed",
+      "Degrees of freedom, equipartition, specific heats, mean free path"
+     ]
+    },
+    {
+     "title": "Unit 10: Oscillations and Waves",
+     "topics": [
+      "SHM, spring and simple pendulum, energy in SHM",
+      "Wave motion, superposition, standing waves, beats"
+     ]
+    },
+    {
+     "title": "Unit 11: Electrostatics",
+     "topics": [
+      "Coulomb's law, field, dipole, Gauss's law",
+      "Potential, capacitors and dielectrics, energy stored"
+     ]
+    },
+    {
+     "title": "Unit 12: Current Electricity",
+     "topics": [
+      "Drift velocity, Ohm's law, resistivity, combinations of resistors and cells",
+      "Kirchhoff's laws, Wheatstone and metre bridge"
+     ]
+    },
+    {
+     "title": "Unit 13: Magnetic Effects of Current and Magnetism",
+     "topics": [
+      "Biot–Savart and Ampere's laws, forces on charges and conductors",
+      "Galvanometer, ammeter and voltmeter; magnetic dipole and magnetic materials"
+     ]
+    },
+    {
+     "title": "Unit 14: Electromagnetic Induction and Alternating Currents",
+     "topics": [
+      "Faraday's and Lenz's laws, self and mutual inductance",
+      "AC circuits, LCR resonance, power factor, generator and transformer"
+     ]
+    },
+    {
+     "title": "Unit 15: Electromagnetic Waves",
+     "topics": [
+      "Displacement current, characteristics of EM waves",
+      "Electromagnetic spectrum and uses"
+     ]
+    },
+    {
+     "title": "Unit 16: Optics",
+     "topics": [
+      "Ray optics – mirrors, lenses, prism, optical instruments",
+      "Wave optics – Huygens' principle, interference, diffraction, polarisation"
+     ]
+    },
+    {
+     "title": "Unit 17: Dual Nature of Matter and Radiation",
+     "topics": [
+      "Photoelectric effect and Einstein's equation",
+      "de Broglie wavelength"
+     ]
+    },
+    {
+     "title": "Unit 18: Atoms and Nuclei",
+     "topics": [
+      "Rutherford and Bohr models, hydrogen spectrum",
+      "Mass defect, binding energy, fission and fusion"
+     ]
+    },
+    {
+     "title": "Unit 19: Electronic Devices",
+     "topics": [
+      "Semiconductor diode, rectifier, LED, photodiode, solar cell, Zener diode",
+      "Logic gates"
+     ]
+    },
+    {
+     "title": "Unit 20: Experimental Skills",
+     "topics": [
+      "Vernier callipers, screw gauge, pendulum, Young's modulus, surface tension, viscosity",
+      "Resonance tube, specific heat, metre bridge, galvanometer, focal length, prism, diode characteristics"
+     ]
+    }
+   ]
+  },
+  {
+   "paper": "Paper 1 – Chemistry",
+   "units": [
+    {
+     "title": "Unit 1: Some Basic Concepts in Chemistry",
+     "topics": [
+      "Mole concept, molar mass, empirical and molecular formula",
+      "Stoichiometry"
+     ]
+    },
+    {
+     "title": "Unit 2: Atomic Structure",
+     "topics": [
+      "Bohr model, dual nature, uncertainty principle",
+      "Quantum numbers, orbitals, electronic configuration"
+     ]
+    },
+    {
+     "title": "Unit 3: Chemical Bonding and Molecular Structure",
+     "topics": [
+      "Ionic and covalent bonds, Fajan's rule, VSEPR",
+      "Hybridisation, resonance, molecular orbital theory, hydrogen bonding"
+     ]
+    },
+    {
+     "title": "Unit 4: Chemical Thermodynamics",
+     "topics": [
+      "First law, enthalpy, Hess's law",
+      "Entropy, Gibbs energy, spontaneity and equilibrium constant"
+     ]
+    },
+    {
+     "title": "Unit 5: Solutions",
+     "topics": [
+      "Concentration terms, Raoult's law",
+      "Colligative properties and van't Hoff factor"
+     ]
+    },
+    {
+     "title": "Unit 6: Equilibrium",
+     "topics": [
+      "Kp, Kc and Le Chatelier's principle",
+      "Ionic equilibrium, pH, buffers, solubility product"
+     ]
+    },
+    {
+     "title": "Unit 7: Redox Reactions and Electrochemistry",
+     "topics": [
+      "Oxidation number, balancing redox reactions",
+      "Conductance, Kohlrausch's law, electrode potential, Nernst equation, batteries and fuel cells"
+     ]
+    },
+    {
+     "title": "Unit 8: Chemical Kinetics",
+     "topics": [
+      "Rate law, order, molecularity, zero- and first-order reactions",
+      "Arrhenius equation and activation energy"
+     ]
+    },
+    {
+     "title": "Unit 9: Classification of Elements and Periodicity",
+     "topics": [
+      "Modern periodic table",
+      "Periodic trends in radius, ionisation enthalpy, electron gain enthalpy, oxidation states"
+     ]
+    },
+    {
+     "title": "Unit 10: p-Block Elements",
+     "topics": [
+      "Groups 13 to 18 – trends in physical and chemical properties",
+      "Anomalous behaviour of the first element"
+     ]
+    },
+    {
+     "title": "Unit 11: d- and f-Block Elements",
+     "topics": [
+      "Transition elements – properties and trends; K2Cr2O7 and KMnO4",
+      "Lanthanoids and actinoids"
+     ]
+    },
+    {
+     "title": "Unit 12: Coordination Compounds",
+     "topics": [
+      "Werner's theory, nomenclature, isomerism",
+      "Valence bond theory, crystal field theory, applications"
+     ]
+    },
+    {
+     "title": "Unit 13: Purification and Characterisation of Organic Compounds",
+     "topics": [
+      "Purification methods and chromatography",
+      "Qualitative and quantitative analysis of organic compounds"
+     ]
+    },
+    {
+     "title": "Unit 14: Some Basic Principles of Organic Chemistry",
+     "topics": [
+      "Nomenclature, isomerism, reactive intermediates",
+      "Electronic effects and types of organic reactions"
+     ]
+    },
+    {
+     "title": "Unit 15: Hydrocarbons",
+     "topics": [
+      "Alkanes, alkenes, alkynes – preparation and reactions",
+      "Benzene – aromaticity and electrophilic substitution"
+     ]
+    },
+    {
+     "title": "Unit 16: Organic Compounds Containing Halogens",
+     "topics": [
+      "Preparation, properties, SN mechanisms",
+      "Environmental effects of chloroform, iodoform, freons, DDT"
+     ]
+    },
+    {
+     "title": "Unit 17: Organic Compounds Containing Oxygen",
+     "topics": [
+      "Alcohols, phenols, ethers",
+      "Aldehydes, ketones and carboxylic acids – important named reactions"
+     ]
+    },
+    {
+     "title": "Unit 18: Organic Compounds Containing Nitrogen",
+     "topics": [
+      "Amines – basicity and identification",
+      "Diazonium salts"
+     ]
+    },
+    {
+     "title": "Unit 19: Biomolecules",
+     "topics": [
+      "Carbohydrates, proteins, enzymes",
+      "Vitamins, nucleic acids and hormones"
+     ]
+    },
+    {
+     "title": "Unit 20: Principles Related to Practical Chemistry",
+     "topics": [
+      "Detection of elements and functional groups; preparation of standard compounds",
+      "Titrations, salt analysis and other experiments"
+     ]
+    }
+   ]
+  },
+  {
+   "paper": "Paper 2A (B.Arch) – Aptitude and Drawing",
+   "units": [
+    {
+     "title": "Part I: Mathematics",
+     "topics": [
+      "Same 14 units as Paper 1 Mathematics"
+     ]
+    },
+    {
+     "title": "Part II: Aptitude Test",
+     "topics": [
+      "Awareness of persons, buildings, materials, objects and textures related to architecture",
+      "Visualising 3-D objects from 2-D drawings; analytical reasoning and mental ability (visual, numerical, verbal)",
+      "Three-dimensional perception: scale, proportion, colour, texture, harmony and contrast",
+      "Transformation of 2-D and 3-D forms, development of surfaces, plans, elevations and 3-D views"
+     ]
+    },
+    {
+     "title": "Part III: Drawing Test",
+     "topics": [
+      "Sketching from memory – urbanscape (public spaces, markets, festivals, street scenes, monuments)",
+      "Landscape (riverfronts, jungles, gardens, trees) and rural life"
+     ]
+    }
+   ]
+  },
+  {
+   "paper": "Paper 2B (B.Planning) – Planning",
+   "units": [
+    {
+     "title": "Part I & II: Mathematics and Aptitude",
+     "topics": [
+      "Same Mathematics units as Paper 1 and the Aptitude Test of Paper 2A"
+     ]
+    },
+    {
+     "title": "Part III Unit 1: General Awareness",
+     "topics": [
+      "General knowledge about prominent cities, development issues and government programmes"
+     ]
+    },
+    {
+     "title": "Part III Unit 2: Social Sciences",
+     "topics": [
+      "Nationalism, colonialism and colonial cities, industrialisation",
+      "Resources, agriculture, water, minerals, industries, national economy, human settlements",
+      "Power sharing, federalism, political parties, democracy, the Constitution",
+      "Economic development, globalisation, poverty, population, urbanisation, rural development"
+     ]
+    },
+    {
+     "title": "Part III Unit 3: Thinking Skills",
+     "topics": [
+      "Comprehension of unseen passages, map reading (scale, distance, direction, area)",
+      "Critical reasoning, charts, graphs and tables, basic statistics and quantitative reasoning"
+     ]
+    }
+   ]
+  }
+ ],
+ "strategy": {
+  "intro": "JEE Main is a test of speed with accuracy across three subjects. Most serious aspirants prepare over Class 11 and 12 alongside boards, then use Session 1 (January) as a real attempt and Session 2 (April) to improve. The plan below assumes about 12 months – shift the dates to your own start, but keep concepts → problems → mocks in that order.",
+  "phases": [
+   {
+    "title": "Months 1–4: Class 11 concepts",
+    "tasks": [
+     "Finish NCERT theory for each chapter first, then solve its exercise and exemplar",
+     "Mathematics: functions, quadratics, sequences, trigonometry, coordinate geometry",
+     "Physics: kinematics, laws of motion, work–energy, rotation, gravitation",
+     "Chemistry: mole concept, atomic structure, bonding, GOC, thermodynamics and equilibrium"
+    ]
+   },
+   {
+    "title": "Months 5–8: Class 12 concepts + problem practice",
+    "tasks": [
+     "Mathematics: calculus (limits to differential equations), vectors, 3D, matrices, probability",
+     "Physics: electrostatics, current, magnetism, EMI, optics, modern physics",
+     "Chemistry: electrochemistry, kinetics, coordination compounds, p/d-block, organic named reactions",
+     "Solve 40–60 problems daily, including numerical-value type questions"
+    ]
+   },
+   {
+    "title": "Months 9–10: Previous papers and Session 1",
+    "tasks": [
+     "Solve recent JEE Main shift papers in 3-hour sittings on a computer screen",
+     "Revise NCERT inorganic chemistry line by line – it gives easy marks",
+     "Take Session 1 seriously and analyse your NTA score subject-wise"
+    ]
+   },
+   {
+    "title": "Months 11–12: Mocks and Session 2",
+    "tasks": [
+     "Two full CBT mocks a week, with a detailed error analysis after each",
+     "Fix weak chapters found in Session 1 and the mocks",
+     "Balance board exam preparation – the 75% criterion matters for NITs/IIITs"
+    ]
+   }
+  ],
+  "tips": [
+   "Practise on a computer – JEE Main is a CBT, and reading questions on screen feels different from paper.",
+   "Numerical-value questions (Section B) also carry −1 now, so do not guess them blindly.",
+   "Chemistry is the fastest-scoring subject for most students; NCERT inorganic and organic named reactions are must-do.",
+   "Attempt the paper in rounds: first the easy questions in all three subjects, then the moderate ones.",
+   "Keep a formula notebook for Physics and Mathematics and revise it every week.",
+   "Do not ignore Class 12 boards – a weak board score can block NIT/IIIT admission even with a good rank."
+  ]
+ },
+ "books": [
+  {
+   "subject": "Foundation",
+   "items": [
+    [
+     "Mathematics, Physics and Chemistry textbooks for Classes 11 and 12",
+     "NCERT"
+    ],
+    [
+     "NCERT Exemplar Problems (PCM)",
+     "NCERT"
+    ]
+   ]
+  },
+  {
+   "subject": "Mathematics",
+   "items": [
+    [
+     "Objective Mathematics for JEE Main",
+     "R.D. Sharma (Dhanpat Rai)"
+    ],
+    [
+     "Cengage Mathematics for JEE Main & Advanced (Algebra, Calculus, Coordinate Geometry, Trigonometry, Vectors & 3D)",
+     "G. Tewani (Cengage)"
+    ],
+    [
+     "Skills in Mathematics for JEE Main & Advanced (series)",
+     "Amit M. Agarwal (Arihant)"
+    ],
+    [
+     "The Elements of Coordinate Geometry",
+     "S.L. Loney"
+    ],
+    [
+     "Plane Trigonometry",
+     "S.L. Loney"
+    ],
+    [
+     "Higher Algebra",
+     "Hall & Knight"
+    ]
+   ]
+  },
+  {
+   "subject": "Physics",
+   "items": [
+    [
+     "Concepts of Physics (Vol. 1 & 2)",
+     "H.C. Verma (Bharati Bhawan)"
+    ],
+    [
+     "Understanding Physics series for JEE Main & Advanced",
+     "D.C. Pandey (Arihant)"
+    ],
+    [
+     "Cengage Physics for JEE Main & Advanced (series)",
+     "B.M. Sharma (Cengage)"
+    ],
+    [
+     "Fundamentals of Physics",
+     "Halliday, Resnick & Walker (Wiley)"
+    ],
+    [
+     "Physics Galaxy (series)",
+     "Ashish Arora (GK Publications)"
+    ]
+   ]
+  },
+  {
+   "subject": "Physical Chemistry",
+   "items": [
+    [
+     "Physical Chemistry",
+     "O.P. Tandon (G.R. Bathla Publications)"
+    ],
+    [
+     "Problems in Physical Chemistry for JEE (Main & Advanced)",
+     "N. Awasthi (Sri Balaji Publications)"
+    ],
+    [
+     "Numerical Chemistry",
+     "P. Bahadur (Sri Balaji Publications)"
+    ],
+    [
+     "Modern Approach to Chemical Calculations",
+     "R.C. Mukherjee (Bharati Bhawan)"
+    ]
+   ]
+  },
+  {
+   "subject": "Organic Chemistry",
+   "items": [
+    [
+     "Advanced Problems in Organic Chemistry for JEE",
+     "M.S. Chouhan (Sri Balaji Publications)"
+    ],
+    [
+     "Organic Chemistry",
+     "Morrison, Boyd & Bhattacharjee (Pearson)"
+    ],
+    [
+     "GRB Problems in Organic Chemistry for JEE (Main & Advanced)",
+     "Himanshu Pandey (G.R. Bathla Publications)"
+    ],
+    [
+     "Organic Chemistry",
+     "Solomons, Fryhle & Snyder (Wiley)"
+    ]
+   ]
+  },
+  {
+   "subject": "Inorganic Chemistry",
+   "items": [
+    [
+     "Concise Inorganic Chemistry",
+     "J.D. Lee, adapted by Sudarsan Guha (Wiley)"
+    ],
+    [
+     "Problems in Inorganic Chemistry for JEE (Main & Advanced)",
+     "V.K. Jaiswal (Sri Balaji Publications)"
+    ],
+    [
+     "Inorganic Chemistry",
+     "O.P. Tandon (G.R. Bathla Publications)"
+    ]
+   ]
+  },
+  {
+   "subject": "Previous Year Papers",
+   "items": [
+    [
+     "JEE Main Chapterwise Topicwise Solved Papers – Physics, Chemistry, Mathematics",
+     "Arihant Experts (Arihant)"
+    ],
+    [
+     "JEE Main Chapter-wise & Topic-wise Solved Papers – Physics, Chemistry, Mathematics",
+     "Disha Experts (Disha Publication)"
+    ],
+    [
+     "JEE Main Chapterwise Solutions – Physics, Chemistry, Mathematics",
+     "MTG Editorial Board (MTG Learning Media)"
+    ],
+    [
+     "JEE Main Question Bank – Chapterwise & Topicwise Solved Papers",
+     "Oswaal Editorial Board (Oswaal Books)"
+    ]
+   ]
+  },
+  {
+   "subject": "Practice Sets / Mock Papers",
+   "items": [
+    [
+     "JEE Main Explorer",
+     "MTG Editorial Board (MTG Learning Media)"
+    ],
+    [
+     "JEE Main Mock Test Papers",
+     "Oswaal Editorial Board (Oswaal Books)"
+    ],
+    [
+     "40 Days Crash Course for JEE Main – Physics, Chemistry, Mathematics",
+     "Arihant Experts (Arihant)"
+    ]
+   ]
+  },
+  {
+   "subject": "Complete Guide",
+   "items": [
+    [
+     "Master Resource Book for JEE Main – Physics, Chemistry, Mathematics",
+     "Arihant Experts (Arihant)"
+    ],
+    [
+     "Objective Physics, Chemistry, Mathematics for JEE Main",
+     "Disha Experts (Disha Publication)"
+    ]
+   ]
+  }
+ ],
+ "notes": [],
+ "mock_exam_keys": [
+  "jee-main"
+ ],
+ "mock_topics": [
+  "Maths – Sets, Relations & Functions",
+  "Maths – Complex Numbers & Quadratic Equations",
+  "Maths – Sequences & Series",
+  "Maths – Permutations, Combinations & Binomial Theorem",
+  "Maths – Matrices & Determinants",
+  "Maths – Limits, Continuity & Differentiability",
+  "Maths – Differentiation & Applications",
+  "Maths – Integration & Differential Equations",
+  "Maths – Coordinate Geometry",
+  "Maths – Vectors & 3D Geometry",
+  "Maths – Trigonometry",
+  "Maths – Probability & Statistics",
+  "Physics – Units & Measurement",
+  "Physics – Kinematics",
+  "Physics – Laws of Motion",
+  "Physics – Work, Energy & Power",
+  "Physics – Rotational Motion",
+  "Physics – Gravitation",
+  "Physics – Properties of Matter",
+  "Physics – Thermodynamics & Kinetic Theory",
+  "Physics – Oscillations & Waves",
+  "Physics – Electrostatics",
+  "Physics – Current Electricity",
+  "Physics – Magnetism & EMI",
+  "Physics – AC & EM Waves",
+  "Physics – Optics",
+  "Physics – Modern Physics",
+  "Physics – Semiconductors",
+  "Chemistry – Basic Concepts & Mole Concept",
+  "Chemistry – Atomic Structure",
+  "Chemistry – Periodic Table & Chemical Bonding",
+  "Chemistry – Thermodynamics & Equilibrium",
+  "Chemistry – Redox & Electrochemistry",
+  "Chemistry – Solutions & Chemical Kinetics",
+  "Chemistry – s, p, d & f Block Elements",
+  "Chemistry – Coordination Compounds",
+  "Chemistry – GOC & Hydrocarbons",
+  "Chemistry – Haloalkanes, Alcohols & Ethers",
+  "Chemistry – Aldehydes, Ketones, Acids & Amines",
+  "Chemistry – Biomolecules"
+ ],
+ "pyq_keywords": [],
+ "job_search": "JEE",
+ "faqs": [
+  [
+   "What is the JEE Main Paper 1 exam pattern?",
+   "75 compulsory questions in 3 hours – 25 each in Mathematics, Physics and Chemistry (20 MCQs + 5 numerical-value questions per subject) – for 300 marks, as per the JEE (Main) 2027 bulletin."
+  ],
+  [
+   "Is there negative marking in JEE Main numerical questions?",
+   "Yes. Both Section A (MCQ) and Section B (numerical value) give +4 for a correct answer and −1 for a wrong answer."
+  ],
+  [
+   "How many times is JEE Main held in a year?",
+   "Twice – Session 1 in January and Session 2 in April. Your best NTA score of the two is used for ranking."
+  ],
+  [
+   "Is there an age limit for JEE Main?",
+   "No. But you must have passed Class 12 in the last two years or be appearing this year (for 2027: passed in 2025/2026 or appearing in 2027)."
+  ],
+  [
+   "What is the 75% criterion?",
+   "For NIT, IIIT and CFTI admission through JoSAA/CSAB you need 75% in Class 12 (65% for SC/ST) or a top-20-percentile position in your board. Check the latest JoSAA/CSAB rules."
+  ],
+  [
+   "How many candidates qualify for JEE Advanced from JEE Main?",
+   "The top 2,50,000 successful candidates (all categories) in the B.E./B.Tech paper, divided by category as per the JEE Advanced rules."
+  ],
+  [
+   "What is the NTA score / percentile?",
+   "Since the exam runs in many shifts, NTA converts raw marks into percentile scores for each shift (calculated to 7 decimal places). The percentile is not the same as percentage of marks."
+  ],
+  [
+   "Are the Employment Junction JEE Main resources free?",
+   "Yes – the syllabus, pattern, eligibility and strategy pages are completely free, with no login."
+  ]
+ ],
+ "sources": [
+  "https://jeemain.nta.nic.in/",
+  "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/10/202610241890224107.pdf",
+  "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2026/10/20261024683680768.pdf",
+  "https://cdnbbsr.s3waas.gov.in/s3f8e59f4b2fe7c5705bf878bbd494ccdf/uploads/2024/10/2024102824.pdf",
+  "https://josaa.nic.in/"
+ ],
+ "last_checked": "2026-11-29",
+ "linked_notes": [],
+ "deep": {
+  "syllabus": {
+   "intro": [
+    "JEE Main Paper 1 gives the same weight to Mathematics, Physics and Chemistry: 25 questions and 100 marks each. Inside each subject, though, a few units carry most of the questions across shifts. Calculus and coordinate geometry dominate Mathematics, electricity and modern physics are a large share of Physics, and Chemistry is split fairly evenly between physical, organic and inorganic, with inorganic set very close to NCERT lines.",
+    "The NTA syllabus was trimmed from the 2024 cycle, and the units on this page follow that revised list. Topics such as mathematical reasoning and mathematical induction in Mathematics, and surface chemistry, s-block elements, hydrogen, polymers, environmental chemistry and chemistry in everyday life in Chemistry, are no longer part of the Paper 1 syllabus. From 2025 the five Section B numerical questions per subject are also compulsory, with no internal choice."
+   ],
+   "sections": [
+    {
+     "h": "High-priority units",
+     "points": [
+      "Mathematics: limits, continuity and differentiability, applications of derivatives, definite integrals and area, differential equations, conics, vectors and 3D geometry, and matrices and determinants.",
+      "Physics: electrostatics, current electricity, magnetic effects and EMI, ray and wave optics, modern physics (photoelectric effect, Bohr model, nuclei) and rotational motion.",
+      "Chemistry: coordination compounds, p-block and d-block from NCERT, chemical bonding, thermodynamics and equilibrium, electrochemistry, and aldehydes, ketones and amines with named reactions.",
+      "These units together usually give more than half the questions in a shift, and they also overlap heavily with JEE Advanced."
+     ]
+    },
+    {
+     "h": "Medium and low priority",
+     "points": [
+      "Medium: sequences and series, binomial theorem, probability, complex numbers, kinematics, laws of motion, work–energy, gravitation, SHM and waves, mole concept, atomic structure, solutions and kinetics.",
+      "Medium: Physics experimental skills and semiconductor devices, which are short chapters with direct, formula-based questions.",
+      "Low but not to be skipped: sets and relations, statistics, units and dimensions, EM waves, and biomolecules in Chemistry. Each is small and usually asked in a direct way.",
+      "Paper 2A and 2B candidates share the Mathematics syllabus with Paper 1, so their maths preparation follows the same priorities."
+     ]
+    },
+    {
+     "h": "How Paper 1 overlaps with boards and JEE Advanced",
+     "points": [
+      "Almost every JEE Main unit is in the NCERT Class 11 and 12 books, so board preparation directly supports Main.",
+      "JEE Advanced uses a broader syllabus with more depth. Strong Main preparation in calculus, mechanics and organic mechanisms is the base for Advanced.",
+      "Inorganic Chemistry in Main is close to NCERT text and tables, while Advanced asks more reasoning; NCERT reading is needed for both.",
+      "Physics experimental skills in Main match practicals in the CBSE Class 11 and 12 lab manuals."
+     ]
+    },
+    {
+     "h": "Topics students skip and should not",
+     "points": [
+      "Experimental skills in Physics (vernier, screw gauge, metre bridge): one or two questions per shift, usually easy.",
+      "Principles related to practical chemistry and purification of organic compounds, which are short and often direct.",
+      "Statistics and the probability distribution of a random variable, which are quick marks for students who practise them.",
+      "Semiconductor devices and logic gates, among the most predictable questions in Physics."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "Which subject is the most scoring in JEE Main?",
+     "For most students, Chemistry, because NCERT-based inorganic and organic questions can be answered quickly. Mathematics usually takes the most time. All three subjects have 100 marks each, so the best plan is balanced scores rather than one strong subject."
+    ],
+    [
+     "Was the JEE Main syllabus reduced?",
+     "Yes. From the 2024 cycle NTA released a revised, shorter syllabus, and later bulletins follow it. Some topics were removed, such as mathematical reasoning and mathematical induction and several Chemistry units, so always use the syllabus in the latest JEE Main bulletin."
+    ],
+    [
+     "Is the JEE Main syllabus the same as boards?",
+     "Largely yes. The units are based on NCERT Class 11 and 12 content, but JEE questions need faster problem solving and combine concepts. A few board topics are not in JEE Main, and the reverse is also true in places."
+    ],
+    [
+     "Is there a choice in Section B of JEE Main now?",
+     "No. Since 2025, each subject has 20 MCQs in Section A and 5 compulsory numerical-value questions in Section B. All 75 questions must be treated as compulsory, and wrong answers in both sections lose 1 mark."
+    ]
+   ]
+  },
+  "exam-pattern": {
+   "intro": [
+    "Paper 1 is a 3-hour computer-based test with 75 questions and 300 marks: in each subject, Section A has 20 MCQs and Section B has 5 numerical-value questions. Each correct answer gets +4 and each wrong answer −1 in both sections. Section B answers are typed on an on-screen numeric keypad and must be rounded off to the nearest integer, as the JEE (Main) 2027 bulletin explains.",
+    "Since Paper 1 of JEE Main is held over many shifts in two sessions, NTA converts raw marks into percentile-based NTA scores for each shift. If you write both sessions, your better Total NTA score counts. The score is used for the merit list, for JoSAA and CSAB counselling and for selecting the top 2,50,000 candidates who can register for JEE Advanced conducted by the IITs."
+   ],
+   "sections": [
+    {
+     "h": "How marks become your rank",
+     "points": [
+      "Raw marks are converted to a percentile within your shift, calculated to 7 decimal places. A 99 percentile means you scored at or above 99 percent of your shift.",
+      "Session 1 and Session 2 scores are merged; only the better Total NTA score is kept, not the best subject scores from different sessions.",
+      "Ties in Total NTA score are broken by the NTA score in Mathematics, then Physics, then Chemistry, then by a lower ratio of wrong to correct answers overall and subject-wise. If still tied, candidates share the rank.",
+      "There is no sectional cut-off for the NTA merit list, but very low scores in one subject hurt because the tie-break and total both reward balance."
+     ]
+    },
+    {
+     "h": "Time management for 180 minutes",
+     "points": [
+      "A common plan: Chemistry first (about 45 minutes), then Physics (about 60 minutes), then Mathematics (about 65 minutes), keeping 10 minutes to review.",
+      "Use rounds within each subject: solve all one-step questions first, mark longer ones for review, and return only if time remains.",
+      "Do not get stuck on one Section B question; without options to check against, a calculation error costs both time and a mark.",
+      "Look at the question palette at the 90-minute mark. If you have attempted fewer than 35 questions, speed up on the easiest pending ones."
+     ]
+    },
+    {
+     "h": "Negative marking maths",
+     "points": [
+      "With +4 and −1, a guess between two options gives an expected gain of 1.5 marks; between four options it is only 0.25 marks.",
+      "Section B also has −1 now, so do not enter a random integer. Enter an answer only when your working is complete.",
+      "Ten wrong answers cost 10 marks, which at a mid-range score can mean a big percentile drop in a crowded shift.",
+      "Accuracy of 85–90 percent on attempted questions is a sensible target in mocks."
+     ]
+    },
+    {
+     "h": "Common CBT mistakes",
+     "points": [
+      "Typing a decimal in Section B when the bulletin asks you to round off to the nearest integer.",
+      "Clicking Mark for Review without saving an answer; check how marked-and-answered questions are treated in the instructions on the screen.",
+      "Not using the rough sheets given at the centre properly; number your work so you can recheck quickly.",
+      "Choosing an exam medium you are not comfortable reading at speed; questions in English can be checked against the regional version if you opted for one."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "How is the JEE Main percentile calculated?",
+     "For each shift, NTA computes the percentage of candidates who scored equal to or less than you, to 7 decimal places. This is done for each subject and the total. The detailed method is in the normalisation appendix of the JEE Main bulletin."
+    ],
+    [
+     "If I write both sessions, which score counts?",
+     "The better of your two Total NTA scores. NTA does not combine your best Physics from one session with your best Mathematics from another; it uses the complete score of the better session."
+    ],
+    [
+     "How are ties broken in JEE Main?",
+     "By NTA score in Mathematics, then Physics, then Chemistry. If still equal, the candidate with the lower ratio of incorrect to correct answers, overall and then subject-wise, ranks higher. After that, tied candidates get the same rank."
+    ],
+    [
+     "Is there negative marking for numerical questions in JEE Main?",
+     "Yes. Section B numerical-value questions carry +4 for a correct answer and −1 for a wrong one, the same as Section A MCQs. Answers must be entered as integers rounded off as per the instructions."
+    ]
+   ]
+  },
+  "eligibility": {
+   "intro": [
+    "JEE Main has no age limit, but it has a strict year-of-passing rule. For JEE Main 2027, you must have passed Class 12 or an equivalent examination in 2025 or 2026, or be appearing in 2027. Candidates who first passed in 2024 or earlier cannot apply, even if they later appeared for improvement. The passing year is the year in which you were first declared pass.",
+    "Separate rules apply at the next step. For NITs, IIITs and CFTIs through JoSAA and CSAB, the last published rule was 75 percent in Class 12 (65 percent for SC and ST) or a place in the top 20 percentile of your board. For JEE Advanced, you must be among the top 2,50,000 Paper 1 candidates and meet the IIT age and attempt rules too."
+   ],
+   "sections": [
+    {
+     "h": "Paper-wise and programme-wise differences",
+     "points": [
+      "Paper 1 (B.E./B.Tech): Class 12 with Physics and Mathematics, plus one of Chemistry, Biotechnology, Biology or a technical vocational subject, as per JoSAA rules for NITs and IIITs. Institutes may set more conditions.",
+      "Paper 2A (B.Arch): admission rules of the Council of Architecture and JoSAA usually require Physics, Chemistry and Mathematics in Class 12.",
+      "Paper 2B (B.Planning): Mathematics in Class 12 is usually required for admission.",
+      "Your state code of eligibility is the state from where you passed or are appearing in Class 12, not your native state. It decides home-state quota seats at NITs."
+     ]
+    },
+    {
+     "h": "Year of passing and attempts, with an example",
+     "points": [
+      "Worked example: a student who passed Class 12 in March 2025 can sit JEE Main 2026 and 2027 but not 2028.",
+      "A student appearing in Class 12 in 2027 can take both sessions of 2027, 2028 and 2029, so up to six sittings in total.",
+      "A student who failed Class 12 in 2025 and passed in 2026 counts 2026 as the passing year.",
+      "There is no age limit for JEE Main itself. JEE Advanced has its own age rule (for 2027, born on or after 1 October 2002, with five years' relaxation for SC, ST and PwD)."
+     ]
+    },
+    {
+     "h": "Documents checked",
+     "points": [
+      "During registration, identity verification through the national single sign-on with Aadhaar, PAN, Driving Licence or APAAR, as described in the 2027 bulletin.",
+      "At JoSAA or CSAB: JEE Main score card, Class 10 certificate for date of birth, and Class 12 mark sheet for the 75 percent or top 20 percentile rule.",
+      "Category certificates in the central format: OBC-NCL and GEN-EWS certificates issued on or after the date given in JoSAA rules, and SC, ST and PwD certificates.",
+      "Photo ID matching the name and photograph uploaded in the application."
+     ]
+    },
+    {
+     "h": "Common reasons for trouble",
+     "points": [
+      "Wrong year of passing or wrong state code of eligibility, which can affect home-state seats later.",
+      "OBC candidates choosing OBC-NCL when their caste is only in a state list, not the central list.",
+      "Mismatch between the name or date of birth in the form and the Class 10 certificate.",
+      "Low Class 12 marks: a good JEE Main rank cannot overcome failing the 75 percent or top 20 percentile rule at NITs and IIITs."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "Is there an age limit for JEE Main 2027?",
+     "No. There is no age limit to appear. The condition is the year of passing Class 12: you must have passed in 2025 or 2026, or be appearing in 2027. Institutes may have their own age rules for admission."
+    ],
+    [
+     "How many attempts are allowed in JEE Main?",
+     "No separate cap is stated, but the year-of-passing rule limits you to three consecutive years, with two sessions in each. So most candidates can sit JEE Main up to six times."
+    ],
+    [
+     "Is 75 percent in Class 12 compulsory for NITs?",
+     "The last published rule needs 75 percent in Class 12 (65 percent for SC and ST) or a top 20 percentile position in your board. The 2027 bulletin refers to JoSAA and CSAB for admission rules, so check their latest business rules."
+    ],
+    [
+     "What is the state code of eligibility in JEE Main?",
+     "It is the state from where you passed or are appearing in Class 12, not your native state or address. It decides your home-state quota at NITs. For students who studied abroad, the bulletin explains which state code applies."
+    ]
+   ]
+  },
+  "preparation-strategy": {
+   "intro": [
+    "JEE Main rewards students who are fast and accurate across all three subjects at once. Since the paper has 75 compulsory questions with negative marking in both sections, and the percentile is calculated within a crowded shift, the plan below for JEE Main aspirants focuses on NCERT-based concept building first, then problem speed, and finally full papers in the real 3-hour computer format.",
+    "Two sessions give you a natural checkpoint. Treat Session 1 in January as a real attempt, then use the gap before Session 2 in April to repair the weak chapters it exposed. NTA publishes the question paper and answer key of each shift, so by now there are dozens of recent shift papers, more than enough for chapter-wise practice and full mocks."
+   ],
+   "sections": [
+    {
+     "h": "Sample daily timetable",
+     "points": [
+      "Full-time or dropper (8–9 hours): 3 hours on a new topic, 3 hours of problems from the same topic, 1.5 hours revising an old chapter, 1 hour of NCERT inorganic chemistry reading.",
+      "Class 12 student with school (4–5 hours): 1.5 hours on the day's topic, 2 hours of mixed problems, 1 hour of board work or NCERT reading.",
+      "Weekly: one full 3-hour paper on a computer on Sunday at 9:00 AM or 3:00 PM, the usual JEE Main shift timings.",
+      "Keep one formula sheet for Mathematics and Physics and one NCERT-lines notebook for inorganic chemistry; revise both every week."
+     ]
+    },
+    {
+     "h": "First attempt vs repeat attempt",
+     "points": [
+      "First attempt (Class 12): do not skip boards. The 75 percent or top 20 percentile rule can block an NIT seat even with a good rank.",
+      "First attempt: if you plan to write JEE Advanced, keep the depth from Class 11 in mechanics and calculus, since they serve both exams.",
+      "Repeat attempt: use your Session 1 and Session 2 subject-wise percentiles to find the weakest subject, and give it 40 percent of study time.",
+      "Repeat attempt: check that your year of passing still allows the attempt you plan."
+     ]
+    },
+    {
+     "h": "Last 30 days before a session",
+     "points": [
+      "Days 30–16: one full shift paper every two days, alternating with chapter revision for the topics where you lost most marks.",
+      "Days 15–6: a full paper every day at your expected shift time, followed by a 2-hour review.",
+      "Days 5–1: formula sheets, NCERT inorganic tables and organic reaction maps only. No new chapters.",
+      "Before Session 2, spend the first week after Session 1 on the chapters that cost you marks, using that session's papers."
+     ]
+    },
+    {
+     "h": "How to use previous JEE Main papers",
+     "points": [
+      "Solve recent shift papers first; each session has many shifts, so recent years alone give a large question bank.",
+      "Use older shift papers chapter-wise during the concept phase, and recent full papers as timed mocks.",
+      "Check every answer against the final NTA key, not the provisional key, since some answers change after challenges.",
+      "Note repeated ideas in Chemistry (coordination isomerism counts, p-block structures, named reactions); they recur across shifts."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "How should I divide time between the three JEE Main subjects?",
+     "Give the most time to your weakest subject, but never drop any. Many students give about 40 percent to Mathematics, 35 percent to Physics and 25 percent to Chemistry, and use NCERT reading to make Chemistry quick to score."
+    ],
+    [
+     "Should I write both sessions of JEE Main?",
+     "Yes. Writing both gives two chances, and only the better Total NTA score is used. Session 1 also gives real exam experience and a subject-wise percentile that shows where to improve before April."
+    ],
+    [
+     "How many previous JEE Main papers should I solve?",
+     "Solve at least 30–40 recent shift papers as full timed tests and use older shifts chapter-wise during concept building. Recent papers best reflect the revised syllabus and the compulsory Section B format, so give them priority in the final months."
+    ],
+    [
+     "Can I prepare for JEE Main and boards together?",
+     "Yes. The syllabus overlaps heavily, especially in Chemistry. Keep about one hour a day for board-style writing in Class 12, and two to three weeks before boards focus mainly on board practice."
+    ]
+   ]
+  },
+  "books": {
+   "intro": [
+    "For JEE Main, NCERT Class 11 and 12 textbooks are the first books in all three subjects, and in inorganic chemistry they are nearly the whole syllabus. The listed reference books add problem practice: R.D. Sharma and S.L. Loney for Mathematics, H.C. Verma and D.C. Pandey for Physics, and O.P. Tandon, J.D. Lee and Morrison & Boyd for Chemistry. Use them selectively.",
+    "Free official material is unusually strong for JEE Main. NTA publishes the question paper of every shift with its answer key, the bulletin has the official syllabus, and NCERT textbooks and exemplar problems are free on the NCERT website. A student who truly masters NCERT, one problem book per subject and recent shift papers has covered everything this exam really needs."
+   ],
+   "sections": [
+    {
+     "h": "How to use each listed book",
+     "points": [
+      "NCERT and NCERT Exemplar: read theory and solve all exercises first. Exemplar MCQs are close to JEE Main level in Physics and Chemistry.",
+      "R.D. Sharma Objective Mathematics: use for chapter-wise MCQ practice after NCERT; do not try to finish every exercise.",
+      "S.L. Loney Coordinate Geometry and Trigonometry: use the straight lines, circles and conics chapters and trigonometric identities; skip very old-style long problems.",
+      "H.C. Verma: read the theory and solve the objective and exercise questions; D.C. Pandey for chapter-wise JEE Main level MCQs.",
+      "O.P. Tandon for physical chemistry numericals, J.D. Lee only for p-block and d-block understanding, and Morrison & Boyd only for mechanisms you find unclear."
+     ]
+    },
+    {
+     "h": "Reading order",
+     "points": [
+      "NCERT theory and exercises for a chapter.",
+      "One reference problem book per subject for that chapter.",
+      "Previous JEE Main questions of that chapter.",
+      "After the whole syllabus is covered, recent full shift papers in timed mode."
+     ]
+    },
+    {
+     "h": "What is enough",
+     "points": [
+      "One problem book per subject plus NCERT and exemplar is enough for JEE Main.",
+      "J.D. Lee and Morrison & Boyd are heavy university-style books; for JEE Main, use them only as reference, not cover to cover.",
+      "In inorganic chemistry, the NCERT text and tables give more marks than any extra book.",
+      "Stop adding new books after Class 12 half-yearly exams; spend the remaining time on papers and revision."
+     ]
+    },
+    {
+     "h": "Free official resources",
+     "points": [
+      "jeemain.nta.nic.in: the information bulletin with the official syllabus, public notices, and the question papers and keys for each shift.",
+      "NCERT textbooks and exemplar problems for Classes 11 and 12, free on the NCERT website.",
+      "The normalisation appendix in the bulletin, which explains how your percentile is calculated.",
+      "josaa.nic.in: previous years' opening and closing ranks, useful for setting a target rank."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "Is NCERT enough for JEE Main?",
+     "NCERT is enough for most inorganic chemistry and much of organic chemistry, and it is the base for all subjects. For Mathematics and Physics, you need one problem book per subject and previous shift papers to reach the speed JEE Main demands."
+    ],
+    [
+     "Is H.C. Verma enough for JEE Main Physics?",
+     "H.C. Verma with NCERT gives strong concepts. Add one MCQ book such as D.C. Pandey and recent JEE Main shift papers for exam-level practice. Irodov is not needed for JEE Main."
+    ],
+    [
+     "Which book is best for JEE Main Chemistry?",
+     "Start with NCERT, which is the most important book for inorganic and many organic questions. Use O.P. Tandon or a similar book for physical chemistry numericals, and J.D. Lee only to understand difficult inorganic topics."
+    ],
+    [
+     "Where can I get JEE Main previous papers for free?",
+     "NTA publishes question papers and final answer keys after each session on jeemain.nta.nic.in. Use older shifts for chapter-wise practice during the year and recent shifts as full timed tests on a computer in the last months."
+    ]
+   ]
+  },
+  "mock-tests": {
+   "intro": [
+    "JEE Main is a percentile game inside a shift, so mocks are about consistency: scoring well in all three subjects in one 3-hour sitting on a computer screen. A good mock routine also trains you to handle Section B numericals, which now carry −1 for a wrong answer, so they need the same care as MCQs instead of being treated as free guesses.",
+    "This page links our free JEE Main full mock and topic tests across Mathematics (from sets and functions to probability), Physics (from units and measurement to semiconductors) and Chemistry (from mole concept to biomolecules). Use the topic tests while finishing each chapter, and use the full mock along with recent NTA shift papers for timed practice in the final months."
+   ],
+   "sections": [
+    {
+     "h": "When to start and how many",
+     "points": [
+      "Start topic tests as soon as each chapter is complete, from Class 11.",
+      "Start full 3-hour mocks about four months before Session 1, once at least 70 percent of the syllabus is done.",
+      "Take 30–40 full mocks before Session 1, including recent shift papers, and 15–20 more before Session 2.",
+      "In the last month take a full mock every day or every second day."
+     ]
+    },
+    {
+     "h": "How to analyse a JEE Main mock",
+     "points": [
+      "Write subject-wise marks, attempts and wrong answers, and separate Section A and Section B.",
+      "Mark each wrong answer as concept gap, calculation error, misread question or guess. Calculation errors are the easiest marks to recover.",
+      "Note time spent per subject. If Mathematics regularly takes over 75 minutes, reorder subjects or skip long questions earlier.",
+      "Re-solve every wrong question without looking at the solution two days later."
+     ]
+    },
+    {
+     "h": "Attempt strategy for this pattern",
+     "points": [
+      "Attempt Section B only when you have a full solution; it carries −1 now.",
+      "In Section A, guess only after removing two options.",
+      "Aim to attempt 60–65 questions with 90 percent accuracy rather than all 75 with many errors.",
+      "Do not leave a subject for the end; a blank subject hurts the total and the tie-break, which starts with Mathematics."
+     ]
+    },
+    {
+     "h": "Using our free tests",
+     "points": [
+      "Take the free JEE Main full mock at your expected shift time on a computer, without breaks.",
+      "Use subject topic tests such as Electrostatics, Coordination Compounds or Integration & Differential Equations after finishing each chapter.",
+      "Repeat topic tests for weak chapters after a week to check improvement.",
+      "All our tests are free with no login, so you can retake them in the final weeks."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "How many mock tests are needed for JEE Main?",
+     "Most students do well with 30–40 full mocks before Session 1 and another 15–20 before Session 2, with careful analysis after each. Include recent NTA shift papers as part of this count."
+    ],
+    [
+     "Should I attempt all 75 questions in JEE Main?",
+     "Not if it means guessing. Every wrong answer in both sections costs 1 mark. Attempting 60–65 questions with high accuracy usually gives a better score and percentile than attempting all 75 carelessly."
+    ],
+    [
+     "What is a good mock score for JEE Main?",
+     "It depends on your target. Track your mock percentile trend rather than one score, and compare with NTA's past score-to-percentile data. Steady improvement in accuracy and subject balance matters more than one high mock."
+    ],
+    [
+     "Are the JEE Main mocks here free?",
+     "Yes. The full JEE Main mock and all subject topic tests listed on this page are free with no login. Use them alongside NTA's previous shift papers for complete practice."
+    ]
+   ]
+  }
+ }
+}

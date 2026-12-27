@@ -1,0 +1,46 @@
+{
+ "id": 7337,
+ "source_url": "https://mdu.ac.in/UpFiles/UpPdfFiles/2026/Dec/4_12-12-2026_17-31-00_Avertisement.pdf",
+ "org_full": "Goswami Ganesh Dutt Sanatan Dharma College, Palwal (Haryana)",
+ "org_about": "Goswami Ganesh Dutt Sanatan Dharma (GGDSD) College is a postgraduate co-educational college near the New Grain Market, Palwal, Haryana, affiliated with Maharshi Dayanand University (M.D. University), Rohtak. The college letterhead states it is accredited with 'A' grade (Cycle-2) by NAAC. The advertised posts are sanctioned under grant-in-aid by the Haryana State Government.",
+ "state": "Haryana",
+ "posting_area": "GGDSD College, Palwal, Haryana",
+ "advt_no": "Advertisement under DGHE Panchkula Letter No. 08/22-2017 C-4(1) dated 19.11.2026",
+ "advt_date": "2026-12-02",
+ "posts_total": 9,
+ "post_breakdown": [
+  {"post": "English", "count": 1},
+  {"post": "Hindi", "count": 3},
+  {"post": "History", "count": 1},
+  {"post": "Economics", "count": 2},
+  {"post": "Zoology", "count": 1},
+  {"post": "Commerce", "count": 1}
+ ],
+ "category_breakdown": [{"category": "PH-VH", "count": 1}, {"category": "PH-HH", "count": 1}, {"category": "DSC", "count": 1}, {"category": "OSC", "count": 3}, {"category": "EWS", "count": 2}, {"category": "BCA", "count": 1}],
+ "pay": {"text": "Pay scale as prescribed by the latest norms and guidelines of UGC/MDU/State Govt. and Directorate of Higher Education, Haryana, Panchkula", "level": null, "basic_min": null, "basic_max": null, "scale_type": "other"},
+ "age": {"cutoff_date": null, "min": null, "max": [], "notes": "Age and age relaxation as prescribed by the latest norms of UGC/MDU/State Govt./DHE Haryana (notifications dated 11.11.2022, 12.12.2022 and 18.04.2023)."},
+ "domicile_rule": "Not stated in the advertisement; reservation per Haryana DHE norms (categories DSC, OSC, BCA, EWS, PH).",
+ "education": "Eligibility, qualification and reservation as prescribed by the latest norms and guidelines of UGC/MDU/State Govt. and Directorate of Higher Education, Haryana, Panchkula vide notifications dated 11.11.2022, 12.12.2022 and 18.04.2023.",
+ "physical_standards": null,
+ "selection_stages": [{"stage": "Interview", "details": "No TA/DA paid for attending the interview"}],
+ "exam_pattern": [],
+ "exam_duration": null, "negative_marking": null, "qualifying_marks": null,
+ "fee": [{"category": "General/EWS", "amount": "Rs. 1000/- (non-refundable, online only)"}, {"category": "SC/BC", "amount": "Rs. 250/-"}, {"category": "PH", "amount": "Nil"}],
+ "key_dates": [{"event": "Advertisement published (The Tribune, Indian Express)", "date": "2026-12-02"}, {"event": "Portal opening", "date": "2026-12-02"}, {"event": "Portal closing", "date": "2026-12-22 11:59 PM"}],
+ "documents": ["Hard copy of online application", "Self-attested photocopies of certificates/documents/testimonials", "No Objection Certificate (NOC) from present employer (if applicable)"],
+ "photo_signature": null,
+ "gotchas": [
+  "Apply online only through the portal at www.ggdsdcollegepalwal.ac.in; offline applications are not accepted.",
+  "Hard copies of the online application with self-attested documents must be sent to both the Dean, College Development Council, MDU Rohtak and the Director General, Higher Education, Haryana, Shiksha Sadan, Sector-5, Panchkula within the prescribed time.",
+  "Fee must be paid online only.",
+  "NOC from the present employer must be attached, if applicable.",
+  "Incomplete or late applications are not considered; no TA/DA for interview."
+ ],
+ "page_errors": [],
+ "evidence": [
+  {"fact": "Ad in Indian Express and The Tribune on 02.12.2026; portal 02.12.2026-22.12.2026", "where": "notice page 1 (Principal's letter to MDU)"},
+  {"fact": "Vacancy breakdown, fee, eligibility norms, notes", "where": "notice page 3 (The Tribune clipping)"},
+  {"fact": "DGHE letter No. 08/22-2017 C-4(1) dated 19.11.2026", "where": "notice page 3"}
+ ],
+ "not_found": ["pay level/amount", "age limit figures", "advertisement number", "interview date"]
+}

@@ -1,0 +1,129 @@
+{
+ "id": 7611,
+ "source_url": "https://actrec.gov.in/sites/default/files/2026-12/Final%20Advt%20for%20Senior%20Resident%20in%20Nuclear%20Medicine%20-%208.1.27.pdf",
+ "org_full": "Tata Memorial Centre - Advanced Centre for Treatment, Research and Education in Cancer (ACTREC)",
+ "org_about": "ACTREC is part of Tata Memorial Centre, a Grant-in-Aid Institute of the Department of Atomic Energy, Government of India. It is located at Sector-22, Kharghar, Navi Mumbai 410210, Maharashtra.",
+ "state": "Maharashtra",
+ "posting_area": "Department of Nuclear Medicine, ACTREC, Kharghar, Navi Mumbai",
+ "advt_no": "ACTREC/Advt-245/2026",
+ "advt_date": "2026-12-14",
+ "posts_total": null,
+ "post_breakdown": [
+  {
+   "post": "Senior Resident (Nuclear Medicine)",
+   "count": null
+  }
+ ],
+ "category_breakdown": [],
+ "pay": {
+  "text": "MD/DNB: Rs.1,33,623/- p.m. (Gross Pay) - Rs.1,45,530/- p.m. (Gross Pay), subject to experience; DM/DrNB: Rs.1,45,530/- p.m. (Gross Pay)",
+  "level": "consolidated remuneration",
+  "basic_min": 133623,
+  "basic_max": 145530,
+  "scale_type": "other"
+ },
+ "age": {
+  "cutoff_date": "2026-12-14",
+  "min": null,
+  "max": [
+   {
+    "category": "General",
+    "max": 40
+   },
+   {
+    "category": "OBC",
+    "max": 43
+   },
+   {
+    "category": "SC/ST",
+    "max": 45
+   },
+   {
+    "category": "Physically Handicapped",
+    "max": 50
+   }
+  ],
+  "notes": "40 years as on Advt date; relaxable by 5 years SC/ST, 3 years OBC, 10 years PH."
+ },
+ "domicile_rule": "Indian Nationals only.",
+ "education": "MD/DNB in Nuclear Medicine recognized by NMC.",
+ "physical_standards": null,
+ "selection_stages": [
+  {
+   "stage": "Walk-in interview",
+   "details": "Reporting 02:00-02:20 PM on 08.01.2027, Meeting room 124, 1st Floor, RRU, ACTREC"
+  },
+  {
+   "stage": "Online interview (alternative)",
+   "details": "Only shortlisted e-mail applicants get the link"
+  },
+  {
+   "stage": "MCQ/Interview (reserved)",
+   "details": "TMC may restrict candidates called for MCQ/Interview and fix cut-offs"
+  }
+ ],
+ "exam_pattern": [],
+ "exam_duration": null,
+ "negative_marking": null,
+ "qualifying_marks": null,
+ "fee": [],
+ "key_dates": [
+  {
+   "event": "Advertisement date",
+   "date": "2026-12-14"
+  },
+  {
+   "event": "Online interview registration by e-mail",
+   "date": "2027-01-04 (till 05:00 PM)"
+  },
+  {
+   "event": "Walk-in interview",
+   "date": "2027-01-08 (reporting 02:00-02:20 PM)"
+  },
+  {
+   "event": "Tenure up to",
+   "date": "2027-07-31"
+  }
+ ],
+ "documents": [
+  "Recent CV",
+  "Passport size photograph",
+  "Original and Xerox copies of educational and work experience certificates",
+  "Aadhaar Card"
+ ],
+ "photo_signature": null,
+ "gotchas": [
+  "Reporting window is only 02:00-02:20 PM on 8 January 2027.",
+  "E-mail subject must be 'Application for the post of <Name of the post>' and documents in PDF to clinicalacademics@actrec.gov.in by 4 Jan 2027, 5 PM.",
+  "Security/caution deposit Rs.1,33,623 at joining or deducted in five instalments; refundable without interest.",
+  "Leaving without notice forfeits last month's salary; resignation allowed after five months with one month's notice.",
+  "Candidates must join immediately; tenure only up to 31 July 2027.",
+  "Counts as part of P.G. bond for Maharashtra Govt/Municipal medical college graduates (GR dated 07.06.2013)."
+ ],
+ "page_errors": [
+  "Page states 'Total Posts 1' / '1 post' (summary, overview, FAQ), but the advertisement does not state the number of Senior Resident posts (notice page 1)."
+ ],
+ "evidence": [
+  {
+   "fact": "Advt no and date",
+   "where": "notice page 1"
+  },
+  {
+   "fact": "Age 40 + relaxations",
+   "where": "notice page 1"
+  },
+  {
+   "fact": "Walk-in 08.01.2027 2:00-2:20 PM",
+   "where": "notice page 1"
+  },
+  {
+   "fact": "Pay and security deposit",
+   "where": "notice page 1"
+  }
+ ],
+ "not_found": [
+  "number of posts",
+  "application fee",
+  "category-wise vacancies"
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "id": 7891,
+ "source_url": "https://aiimskalyani.edu.in/aiimsapi/uploads/documents/general/faculty_recruitment_2026_27_20261212_225848_5495703e.pdf",
+ "org_full": "All India Institute of Medical Sciences (AIIMS) Kalyani",
+ "org_about": "AIIMS Kalyani is an Institute of National Importance and a statutory body under the aegis of the Ministry of Health and Family Welfare, Government of India, set up under the Pradhan Mantri Swasthya Suraksha Yojana (PMSSY) to correct regional imbalances in tertiary healthcare and medical education. It is located at NH-34 Connector, Basantapur, Saguna, Kalyani, District Nadia, West Bengal 741245.",
+ "state": "West Bengal",
+ "posting_area": "AIIMS Kalyani, District Nadia, West Bengal",
+ "advt_no": "ADMIN/RECT/FAC/2/2026-ADMIN/691 (Rolling Advertisement, 1st cut-off date)",
+ "advt_date": "2026-12-12",
+ "posts_total": 115,
+ "post_breakdown": [
+  {"post": "Professor (Level-14A)", "count": 20},
+  {"post": "Additional Professor (Level-13A2+)", "count": 9},
+  {"post": "Associate Professor (Level-13A1+)", "count": 14},
+  {"post": "Assistant Professor (Level-12)", "count": 72}
+ ],
+ "category_breakdown": [
+  {"category": "UR", "count": 41}, {"category": "OBC", "count": 34}, {"category": "SC", "count": 17}, {"category": "ST", "count": 12}, {"category": "EWS", "count": 11},
+  {"category": "PwBD (horizontal, included in above)", "count": 5}
+ ],
+ "pay": {"text": "7th CPC: Professor Level-14A (168900-220400); Additional Professor Level-13A2+ (148200-211400); Associate Professor Level-13A1+ (138300-209200); Assistant Professor Level-12 (101500-167400); plus usual allowances as per Institute norms including NPA (as applicable). Contractual Assistant Professor (downgraded): Rs. 1,98,534 p.m.", "level": "Level-12 to Level-14A", "basic_min": 101500, "basic_max": 220400, "scale_type": "central_7cpc"},
+ "age": {"cutoff_date": "2027-01-31", "min": null,
+  "max": [{"category": "Professor / Additional Professor (direct)", "max": 58}, {"category": "Associate / Assistant Professor (direct)", "max": 50}, {"category": "Professor on deputation", "max": 58}, {"category": "Additional Professor on deputation", "max": 56}, {"category": "Retired AFMS faculty under SRESTA (contract)", "max": 70}],
+  "notes": "Relaxation: SC/ST 5 years, OBC 3 years, PwBD 5 years, Government servants 5 years (DoPT), Ex-Servicemen 5 years; Annexure-VIII needed to claim. No relaxation for SC/ST/OBC applying against unreserved vacancies. Age counted on the relevant cut-off date (1st cut-off 31.01.2027)."},
+ "domicile_rule": "Open to Indian citizens and OCI cardholders registered under Section 7A of the Citizenship Act, 1955. Reservation as per Govt. of India policy; OBC as per Central List with NCL certificate issued after 01.04.2026.",
+ "education": "Medical (general): MBBS (IMC Act schedules) + MD/MS in the subject with teaching/research experience after MD/MS of 14 yrs (Prof), 10 (Addl Prof), 6 (Assoc Prof), 3 (Asst Prof). Super-speciality: MD/MS + DM/MCh; experience after 2/5-yr DM/MCh 12/8/4/1 yrs, after 3/6-yr DM/MCh 11/7/3 yrs (none for Asst Prof). Non-medical: Master's + Doctorate with 14/10/6/3 yrs experience after Doctorate. DNB holders need NMC equivalence proof. Trauma & Emergency Medicine Asst Prof: MD Emergency Medicine, MCh Trauma Surgery, MD General Medicine or MS General Surgery.",
+ "physical_standards": null,
+ "selection_stages": [
+  {"stage": "Screening/shortlisting", "details": "Screening Committee may shortlist on bio-data; Selection Committee decides methodology"},
+  {"stage": "Interview", "details": "At AIIMS Kalyani or another place decided by the Executive Director; originals verified; no TA/DA"}
+ ],
+ "exam_pattern": null,
+ "exam_duration": null,
+ "negative_marking": null,
+ "qualifying_marks": null,
+ "fee": [{"category": "General/OBC", "amount": "Rs. 3,000 + 18% GST = Rs. 3,540"}, {"category": "EWS", "amount": "Rs. 2,400 + 18% GST = Rs. 2,832"}, {"category": "SC/ST", "amount": "Rs. 2,400 + 18% GST = Rs. 2,832"}, {"category": "PwBD", "amount": "Exempted"}, {"category": "Deputation (all categories)", "amount": "Nil"}],
+ "key_dates": [
+  {"event": "Online application start", "date": "2026-12-12"},
+  {"event": "Last date / 1st cut-off date (age, qualification, experience)", "date": "2027-01-31"},
+  {"event": "Provisional eligibility list (tentative)", "date": "2027-02-06"},
+  {"event": "Interview (tentative)", "date": "2nd or 3rd week of February 2027"},
+  {"event": "Result and offer of appointment (tentative)", "date": "2027-02-25"},
+  {"event": "2nd and 3rd cut-off dates", "date": "Will be published on institute website"}
+ ],
+ "documents": ["Matriculation certificate", "MBBS/B.Sc. degree & mark sheets", "MD/MS/M.Sc./DM/MCh/PhD/DNB certificates & mark sheets", "Teaching/research experience certificates (from-to, nature of experience)", "Relieving/transfer orders, bond certificate/affidavit", "SBI Collect transaction slip", "Category certificate (OBC/SC/ST/EWS/PwBD)", "Annexure-VIII for age relaxation, Annexure-VI for OBC, Annexure-VII for EWS", "Deputation: vigilance clearance, integrity certificate (Annexure-I), APARs of last 5 years", "English transcript attested by a Gazetted officer for documents in other languages"],
+ "photo_signature": "Latest photo and signature must be clearly visible in the online form preview; otherwise the application is rejected. No size specification given.",
+ "gotchas": [
+  "Signed application and all certificates must also be uploaded as a single PDF through the Google Form, in the order of Annexure-III.",
+  "A separate online form, separate fee and separate document set are needed for each post; multiple applications for one post are prohibited.",
+  "OBC NCL certificate must be issued after 01.04.2026; older certificates are not valid and the candidate is treated as UR.",
+  "Fee paid once for a post is valid for later cut-off dates of the same rolling advertisement, but a fresh online application is needed each time using the same SBI Collect transaction.",
+  "Associate/Additional Professor applicants can opt for Assistant Professor (Downgraded) on contract by giving willingness in the online form.",
+  "Deputation applicants must send a hard copy through their employer by Speed Post with APARs of 5 years and vigilance clearance."
+ ],
+ "page_errors": [],
+ "evidence": [
+  {"fact": "Advt no., date, schedule", "where": "notice page 1"},
+  {"fact": "Pay levels and mode of filling", "where": "notice page 1"},
+  {"fact": "Department/category vacancy table, 5 PwBD posts", "where": "notice page 2"},
+  {"fact": "Trauma & Emergency Medicine streams", "where": "notice page 3"},
+  {"fact": "Qualifications and experience", "where": "notice pages 4-7"},
+  {"fact": "Rolling advertisement, Google Form, PwBD/EWS rules", "where": "notice pages 9-10"},
+  {"fact": "Cut-off dates, fee, SBI Collect", "where": "notice pages 11-12"},
+  {"fact": "Separate application per post, deputation age 58/56", "where": "notice pages 12-13"},
+  {"fact": "Age limits and relaxation, OBC certificate date", "where": "notice pages 14-15"},
+  {"fact": "Contract remuneration Rs. 1,98,534", "where": "notice page 16"}
+ ],
+ "not_found": ["Photo/signature size specifications", "Any written test pattern (selection by interview; methodology left to Selection Committee)"]
+}

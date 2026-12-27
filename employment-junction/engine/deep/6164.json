@@ -1,0 +1,1 @@
+{"id": 6164, "skip": true, "reason": "Official notice not reachable on retry (https://www.nlcindia.in/nlcilapi/cmp/static/downloadfile/99406): curl to www.nlcindia.in fails with 'Connection reset by peer' (curl rc 35) on two attempts, and WebFetch returns HTTP 503. D/pdfs/6164.txt does not exist."}

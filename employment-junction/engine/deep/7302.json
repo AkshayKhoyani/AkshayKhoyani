@@ -1,0 +1,57 @@
+{
+ "id": 7302,
+ "source_url": "https://nmet.gov.in/sites/default/files/whatnews/Vacancy_circular_for_various_posts_in_NMEDT_on_deputation_basis%20(1).pdf ; corrigendum: https://nmet.gov.in/sites/default/files/Document/extension%20of%20timeline%20for%20%20various%20post%20in%20NMEDT%20on%20deputaion.pdf",
+ "org_full": "National Mineral Exploration and Development Trust (NMEDT), Ministry of Mines, Government of India",
+ "org_about": "The National Mineral Exploration and Development Trust (NMEDT) is an autonomous body under the Ministry of Mines, Government of India. Its office is on the 9th Floor, Jeevan Prakash Building, 25, K.G. Marg, New Delhi-110001.",
+ "state": "Delhi",
+ "posting_area": "NMEDT, New Delhi (Project; Monitoring & Coordination; Finance and Accounts; Administration and Legal Divisions)",
+ "advt_no": "F.No.59/3/2021-NMET",
+ "advt_date": "2026-11-04",
+ "posts_total": 7,
+ "post_breakdown": [
+  {"post": "Director (Projects) - L-13, 05 years", "count": 1},
+  {"post": "Joint Director (Monitoring & Coordination) - L-12, 04 years", "count": 1},
+  {"post": "Sr. Geologist / Sr. Geophysicist - L-11, 04 years", "count": 1},
+  {"post": "Director (Finance and Accounts) - L-13, 05 years", "count": 1},
+  {"post": "Assistant Director (Finance and Accounts) - L-10, 03 years", "count": 1},
+  {"post": "Accountant - L-6, 03 years", "count": 1},
+  {"post": "Assistant (Administration and Legal) - L-6, 03 years", "count": 1}
+ ],
+ "category_breakdown": [],
+ "pay": {"text": "Level-13 (Rs 123100-215900), Level-12 (Rs 78800-209200), Level-11 (Rs 67700-208700), Level-10 (Rs 56100-177500), Level-06 (Rs 35400-112400) in the pay matrix; pay and Deputation (Duty) Allowance as per DoPT O.M. No. 6/8/2009-Estt.(Pay-II) dated 17.06.2010", "level": "Level-6 to Level-13 (7th CPC pay matrix)", "basic_min": 35400, "basic_max": 215900, "scale_type": "central_7cpc"},
+ "age": {"cutoff_date": "2027-01-04", "min": null, "max": [{"category": "All posts (deputation incl. short term contract)", "max": 56}], "notes": "Not exceeding 56 years as on the closing date of receipt of applications (closing date extended to 04.01.2027 by corrigendum dated 11.12.2026)."},
+ "domicile_rule": "Deputation/short-term contract only: officers of Central/State Govts, UTs, autonomous or statutory organizations, PSUs, universities or recognized research institutions. Candidates of non-Government organizations are eligible only for Short Term Contract (bio-data proforma item 17).",
+ "education": "Director (Projects): analogous post or 5 yrs regular in Level-12; Bachelor's degree; preference for Mines/Minerals/Geology experience. Joint Director (M&C): analogous or 5 yrs in Level-11; Bachelor's in Geosciences/Earth Sciences/Geophysics. Sr. Geologist/Geophysicist: analogous or 5 yrs in Level-10; Master's in Geosciences/Earth Sciences/Geophysics; desirable 3 yrs mineral exploration in Level-10. Director (F&A): analogous or 5 yrs in Level-12; Bachelor's + 5 yrs finance, accounts and budgeting; desirable M.Com/MBA (Finance)/CA/ICWA. Assistant Director (F&A): analogous or 2 yrs in Level-9; MBA (Finance)/B.Com + 2 yrs Finance & Accounts. Accountant: analogous or 6 yrs in Level-5; Commerce degree/BBA (Finance) + 2 yrs accounts handling. Assistant: analogous or 6 yrs in Level-5; degree + 2 yrs Establishment/Administration work.",
+ "physical_standards": null,
+ "selection_stages": [{"stage": "Search cum Selection Committee", "details": "Applications through proper channel assessed by the Selection Committee; qualifications relaxable at its discretion for some posts"}],
+ "exam_pattern": [],
+ "exam_duration": null,
+ "negative_marking": null,
+ "qualifying_marks": null,
+ "fee": [],
+ "key_dates": [
+  {"event": "Vacancy circular", "date": "2026-11-04"},
+  {"event": "Corrigendum extending last date", "date": "2026-12-11"},
+  {"event": "Last date for receipt of applications (extended)", "date": "2027-01-04"}
+ ],
+ "documents": ["Bio-data proforma (Annexure-I) in triplicate", "APARs/CR dossiers for preceding 5 years", "Integrity Certificate", "Vigilance Clearance Certificate", "Certificate of no major/minor penalty in preceding 10 years", "Educational qualification and experience certificates from parent organisation", "NOC from Cadre Controlling Authority/Parent Organisation", "Latest pay slip", "Employer/Cadre Controlling Authority certification"],
+ "photo_signature": "Passport size photo on bio-data proforma",
+ "gotchas": [
+  "Application must come through proper channel with all paragraph-5 documents; an advance copy alone is not considered.",
+  "Age limit 56 is counted on the closing date of receipt of applications.",
+  "Previous deputation in an ex-cadre post immediately before this one should ordinarily not exceed seven years in total.",
+  "Pay drawn under ACP/MACP/NFU must not be shown as the regular post's pay level in the bio-data.",
+  "Non-Government organisation candidates are eligible only for Short Term Contract.",
+  "Those who applied before the extension need not apply again."
+ ],
+ "page_errors": [],
+ "evidence": [
+  {"fact": "7 posts, levels, divisions, deputation periods (read from page image)", "where": "circular page 1"},
+  {"fact": "Eligibility and 56-year age limit", "where": "circular pages 1-6"},
+  {"fact": "DoPT OM, triplicate, address, email admin-nmedt@gov.in", "where": "circular page 6"},
+  {"fact": "Documents, advance copy rule", "where": "circular page 7"},
+  {"fact": "Non-Govt only STC", "where": "circular page 10, item 17"},
+  {"fact": "Last date extended to 04.01.2027", "where": "corrigendum dated 11.12.2026, page 1"}
+ ],
+ "not_found": ["application fee", "category-wise reservation", "interview details"]
+}

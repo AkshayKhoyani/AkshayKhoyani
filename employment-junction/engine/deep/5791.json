@@ -1,0 +1,101 @@
+{
+ "id": 5791,
+ "source_url": "https://www.ctcri.org/public/pdf/2026-12/filling-up-the-mts-posts-at-icar-ctcri-by-permanent-absorption-through (ej_notification_url; local copy D/pdfs/5791.pdf)",
+ "org_full": "ICAR - Central Tuber Crops Research Institute (ICAR-CTCRI)",
+ "org_about": "ICAR-CTCRI is an institute of the Indian Council of Agricultural Research, under the Ministry of Agriculture and Farmers Welfare, Government of India. It is located at Sreekariyam, Thiruvananthapuram - 695 017, Kerala, and has a Regional Station at Bhubaneswar.",
+ "state": "Kerala",
+ "posting_area": "ICAR-CTCRI, Thiruvananthapuram and ICAR-CTCRI Regional Station, Bhubaneswar. Selected candidates are liable to be posted anywhere in India as per ICAR/CTCRI rules (page 1).",
+ "advt_no": "F.No. 7-?/202?-Admn. (OCR unclear; page shows 7-1/2025-Admn.)",
+ "advt_date": "2026-11-30",
+ "posts_total": 21,
+ "post_breakdown": [
+  {
+   "post": "Multi-Tasking Staff (Group C, Non-ministerial, Non-Gazetted)",
+   "count": 21
+  }
+ ],
+ "category_breakdown": [
+  {
+   "category": "UR",
+   "count": 11
+  },
+  {
+   "category": "OBC",
+   "count": 5
+  },
+  {
+   "category": "SC",
+   "count": 3
+  },
+  {
+   "category": "ST",
+   "count": 2
+  }
+ ],
+ "pay": {
+  "text": "Pay Level- 1 (Rs.18000-58900)",
+  "level": "Level-1",
+  "basic_min": 18000,
+  "basic_max": 58900,
+  "scale_type": "central_7cpc"
+ },
+ "age": {
+  "cutoff_date": null,
+  "min": null,
+  "max": [],
+  "notes": "No age limit is stated. The posts are filled by permanent absorption through transfer."
+ },
+ "domicile_rule": "No domicile condition is stated. Only confirmed MTS employees of ICAR institutes/HQ, or of Central/State Government, UTs, Central autonomous or statutory bodies or PSUs, can apply.",
+ "education": "Matriculation from a recognized board or equivalent (for MTS from outside ICAR). ICAR MTS must have completed probation and be confirmed.",
+ "physical_standards": null,
+ "selection_stages": [
+  {
+   "stage": "Permanent absorption through transfer",
+   "details": "Based on applications forwarded with APAR dossiers; no test is stated"
+  }
+ ],
+ "exam_pattern": [],
+ "exam_duration": null,
+ "negative_marking": null,
+ "qualifying_marks": null,
+ "fee": [],
+ "key_dates": [
+  {
+   "event": "Notice date",
+   "date": "2026-11-30"
+  },
+  {
+   "event": "Forwarded application to reach ICAR-CTCRI",
+   "date": "2027-01-29"
+  }
+ ],
+ "documents": [
+  "Application in the prescribed proforma",
+  "Attested copies of ACR/APAR dossiers up to 31.03.2026 or for the last five years",
+  "Certificate that no disciplinary/vigilance case is pending or contemplated",
+  "Integrity certificate and vigilance clearance (Head of Office certificate)"
+ ],
+ "photo_signature": null,
+ "gotchas": [
+  "This is NOT open recruitment: only serving, confirmed MTS employees are eligible.",
+  "The application must be forwarded through your employer, and incomplete or late applications, or those without APAR dossiers, are rejected.",
+  "The proforma asks you to state whether you are applying for Thiruvananthapuram or the Bhubaneswar Regional Station.",
+  "Selected staff are liable to be posted anywhere in India."
+ ],
+ "page_errors": [],
+ "evidence": [
+  {
+   "fact": "21 posts UR11/OBC5/SC3/ST2, Level-1 18000-58900",
+   "where": "notice page 1"
+  },
+  {
+   "fact": "Last date 29.01.2027, APAR & vigilance certificate",
+   "where": "notice page 2"
+  }
+ ],
+ "not_found": [
+  "Age limit",
+  "Fee",
+  "Exact F.No. (OCR noisy; not verified against image)"
+ ]
+}

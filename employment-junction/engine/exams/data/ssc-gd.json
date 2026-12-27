@@ -1,0 +1,919 @@
+{
+ "slug": "ssc-gd",
+ "name": "SSC Constable (GD) in CAPFs, SSF, Rifleman (GD) in Assam Rifles and Sepoy in NCB Examination",
+ "short": "SSC GD",
+ "group": "SSC",
+ "order": 40,
+ "body": "Staff Selection Commission (SSC), with the Ministry of Home Affairs and the CAPFs",
+ "website": "https://ssc.gov.in",
+ "tagline": "Biggest 10th-pass force recruitment in India – free guide to the SSC GD Constable exam pattern, syllabus, PET/PST standards, strategy and mock tests.",
+ "about": [
+  "The SSC GD Constable examination recruits Constables (General Duty) in the Central Armed Police Forces – BSF, CISF, CRPF, ITBP and SSB – the Secretariat Security Force (SSF) and Riflemen (GD) in Assam Rifles. In some years (for example the 2025 cycle) it has also included Sepoy in the Narcotics Control Bureau (NCB); the 2026 notice covered only the CAPFs, SSF and Assam Rifles. The SSC runs the computer based test under an agreement with the Ministry of Home Affairs, while the forces conduct the physical tests and medical examination.",
+  "It is one of the largest recruitments in the country – the 2026 notice listed about 25,487 tentative vacancies – and needs only Class 10 pass. All posts are in Pay Level 3 (₹21,700–69,100). Vacancies are divided State/UT-wise (with separate quotas for border-guarding and militancy/Naxal-affected districts), so you compete with candidates of your own domicile State and category.",
+  "Selection has four steps: Computer Based Examination, Physical Efficiency Test (race) and Physical Standard Test (height, chest), Detailed Medical Examination with Document Verification, and final merit on CBE marks plus NCC bonus marks. Physical fitness is as important as the written test, so start running practice from day one."
+ ],
+ "posts": [
+  "Constable (GD) – Border Security Force (BSF)",
+  "Constable (GD) – Central Industrial Security Force (CISF)",
+  "Constable (GD) – Central Reserve Police Force (CRPF)",
+  "Constable (GD) – Indo-Tibetan Border Police (ITBP)",
+  "Constable (GD) – Sashastra Seema Bal (SSB)",
+  "Constable (GD) – Secretariat Security Force (SSF) – filled on an all-India basis",
+  "Rifleman (GD) – Assam Rifles (AR)",
+  "Sepoy – Narcotics Control Bureau (NCB) – only in cycles where it is notified (it was part of the 2025 exam, not of the 2026 notice)",
+  "All posts: Pay Level 3 (₹21,700–69,100)"
+ ],
+ "calendar": [
+  [
+   "Notification & online application",
+   "usually late in the year (the 2026 notice came on 1 December 2025; applications till 31 December 2025)"
+  ],
+  [
+   "Application correction window",
+   "usually about a week after the last date"
+  ],
+  [
+   "Computer Based Examination",
+   "usually early in the following year (2026 cycle: 27 April to end of May 2026)"
+  ],
+  [
+   "Answer key & CBE result",
+   "answer key a few weeks after the exam; result a few months later"
+  ],
+  [
+   "PET/PST",
+   "conducted by the CAPFs after the CBE result (2026 cycle: from about November 2026)"
+  ],
+  [
+   "DME/DV and final result",
+   "after PET/PST – check ssc.gov.in and the nodal CAPF (CRPF) website"
+  ]
+ ],
+ "eligibility": {
+  "Qualification": "Matriculation / Class 10 pass from a recognised board on or before the cut-off date (01-01-2026 in the 2026 notice). Candidates without the qualification on that date are not eligible.",
+  "Age limit": "18–23 years as on 1 January of the exam year (2026 notice: born between 02-01-2003 and 01-01-2008).",
+  "Age relaxation": "SC/ST 5 years, OBC 3 years, Ex-Servicemen 3 years after deducting military service; children/dependants of 1984 riot victims 5 years (UR/EWS), 8 years (OBC) and 10 years (SC/ST), and others as per the notice.",
+  "Nationality & domicile": "Citizen of India only. Vacancies are State/UT-wise, so you must produce a domicile / Permanent Resident Certificate of the State/UT you selected in the form – the State cannot be changed later.",
+  "Physical standards": "Height 170 cm for men and 157 cm for women, with relaxations for ST, hill and North-Eastern candidates; chest 80 cm unexpanded with 5 cm expansion for men (no chest measurement for women). Details in the exam pattern below.",
+  "NCC bonus": "NCC 'C' certificate: 5% of the maximum marks, 'B': 3%, 'A': 2% – added to normalised CBE marks.",
+  "Application fee": "₹100. No fee for women and for SC, ST and eligible Ex-Servicemen candidates."
+ },
+ "stages": [
+  {
+   "name": "Computer Based Examination (CBE)",
+   "nature": "One objective paper of Matriculation level in English, Hindi and 13 regional languages. Minimum to be shortlisted: UR 30%, OBC/EWS 25%, others 20% (without NCC bonus).",
+   "papers": [
+    {
+     "paper": "Part A – General Intelligence and Reasoning",
+     "questions": 20,
+     "marks": 40,
+     "duration": "60 minutes (whole paper)",
+     "negative": "0.25 per wrong answer",
+     "note": "2 marks per question"
+    },
+    {
+     "paper": "Part B – General Knowledge and General Awareness",
+     "questions": 20,
+     "marks": 40,
+     "duration": "60 minutes (whole paper)",
+     "negative": "0.25 per wrong answer",
+     "note": ""
+    },
+    {
+     "paper": "Part C – Elementary Mathematics",
+     "questions": 20,
+     "marks": 40,
+     "duration": "60 minutes (whole paper)",
+     "negative": "0.25 per wrong answer",
+     "note": ""
+    },
+    {
+     "paper": "Part D – English / Hindi",
+     "questions": 20,
+     "marks": 40,
+     "duration": "60 minutes (whole paper)",
+     "negative": "0.25 per wrong answer",
+     "note": "Attempt either English or Hindi; total 80 questions, 160 marks"
+    }
+   ]
+  },
+  {
+   "name": "Physical Efficiency Test (PET) – race",
+   "nature": "Qualifying; about 8 times the vacancies are called State-, area- and category-wise. Ex-Servicemen are exempt from PET (only measurements recorded). No appeal against the race result.",
+   "papers": [
+    {
+     "paper": "Male (other than Ladakh region)",
+     "duration": "5 km in 24 minutes",
+     "note": ""
+    },
+    {
+     "paper": "Female (other than Ladakh region)",
+     "duration": "1.6 km in 8½ minutes",
+     "note": ""
+    },
+    {
+     "paper": "Male – Ladakh region",
+     "duration": "1.6 km in 7 minutes",
+     "note": ""
+    },
+    {
+     "paper": "Female – Ladakh region",
+     "duration": "800 metres in 5 minutes",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "name": "Physical Standard Test (PST)",
+   "nature": "Qualifying; measured after the race. Relaxation needs the certificate in the notice's prescribed format (ST candidates: valid ST certificate). An appeal against height/chest can be made the same day.",
+   "papers": [
+    {
+     "paper": "Height – general",
+     "note": "Male 170 cm, Female 157 cm"
+    },
+    {
+     "paper": "Height – Scheduled Tribes",
+     "note": "Male 162.5 cm, Female 150 cm (ST of North-Eastern States: 157 / 147.5 cm; ST of LWE-affected districts: 160 / 147.5 cm)"
+    },
+    {
+     "paper": "Height – Garhwalis, Kumaonis, Dogras, Marathas and candidates of Assam, Himachal Pradesh, J&K and Ladakh",
+     "note": "Male 165 cm, Female 155 cm"
+    },
+    {
+     "paper": "Height – Arunachal Pradesh, Manipur, Meghalaya, Mizoram, Nagaland, Sikkim, Tripura",
+     "note": "Male 162.5 cm, Female 152.5 cm"
+    },
+    {
+     "paper": "Height – Gorkha Territorial Administration (Darjeeling, Kalimpong, Kurseong and listed mouzas)",
+     "note": "Male 157 cm, Female 152.5 cm"
+    },
+    {
+     "paper": "Chest – Male",
+     "note": "80 cm unexpanded with minimum 5 cm expansion (ST: 76 cm; Garhwali/Kumaoni/Dogra/Maratha, Assam, HP, J&K, Ladakh: 78 cm; NE States and GTA: 77 cm – all with 5 cm expansion). Not measured for women."
+    },
+    {
+     "paper": "Weight",
+     "note": "Proportionate to height and age as per medical standards"
+    }
+   ]
+  },
+  {
+   "name": "Detailed Medical Examination (DME) & Document Verification",
+   "nature": "About 2 times the vacancies are called from those who clear PET/PST. Conducted by the CAPFs; Review Medical Examination for those declared unfit. Domicile, age, qualification, category and NCC certificates are checked.",
+   "papers": []
+  },
+  {
+   "name": "Final merit & force allocation",
+   "nature": "On normalised CBE marks plus NCC bonus marks, State/area/category-wise, and the order of force preferences given in the application form (all seven forces must be ranked).",
+   "papers": []
+  }
+ ],
+ "syllabus": [
+  {
+   "paper": "Part A – General Intelligence and Reasoning",
+   "units": [
+    {
+     "title": "Analytical and pattern skills (mostly non-verbal)",
+     "topics": [
+      "Analogies",
+      "Similarities and differences (classification)",
+      "Spatial visualisation and spatial orientation",
+      "Visual memory, discrimination and observation",
+      "Relationship concepts (blood relations, directions)"
+     ]
+    },
+    {
+     "title": "Series & coding",
+     "topics": [
+      "Arithmetic number series",
+      "Non-verbal (figure) series",
+      "Coding and decoding",
+      "Arithmetical reasoning and figural classification"
+     ]
+    }
+   ]
+  },
+  {
+   "paper": "Part B – General Knowledge and General Awareness",
+   "units": [
+    {
+     "title": "Current events",
+     "topics": [
+      "Important national and international events",
+      "Sports, awards, appointments, schemes"
+     ]
+    },
+    {
+     "title": "India and its neighbours",
+     "topics": [
+      "History and culture",
+      "Geography",
+      "Economic scene"
+     ]
+    },
+    {
+     "title": "Polity",
+     "topics": [
+      "General polity and the Indian Constitution"
+     ]
+    },
+    {
+     "title": "Everyday science",
+     "topics": [
+      "Scientific aspects of daily-life observation",
+      "Scientific research in the news"
+     ]
+    }
+   ]
+  },
+  {
+   "paper": "Part C – Elementary Mathematics",
+   "units": [
+    {
+     "title": "Numbers",
+     "topics": [
+      "Number systems",
+      "Computation of whole numbers, decimals and fractions",
+      "Relationship between numbers",
+      "Fundamental arithmetical operations"
+     ]
+    },
+    {
+     "title": "Arithmetic",
+     "topics": [
+      "Percentages",
+      "Ratio and proportion",
+      "Averages",
+      "Interest",
+      "Profit and loss, discount",
+      "Time and distance",
+      "Time and work"
+     ]
+    },
+    {
+     "title": "Mensuration",
+     "topics": [
+      "Area and perimeter of plane figures",
+      "Surface area and volume of basic solids"
+     ]
+    }
+   ]
+  },
+  {
+   "paper": "Part D – English (or Hindi)",
+   "units": [
+    {
+     "title": "Basic English (types commonly asked)",
+     "topics": [
+      "Basic comprehension of a passage",
+      "Synonyms, antonyms and vocabulary",
+      "Error spotting and fill in the blanks",
+      "Idioms and one-word substitution"
+     ]
+    },
+    {
+     "title": "Basic Hindi, if chosen (types commonly asked)",
+     "topics": [
+      "गद्यांश (comprehension) पर प्रश्न",
+      "पर्यायवाची, विलोम शब्द",
+      "मुहावरे और लोकोक्तियाँ",
+      "संधि, समास, वाक्य शुद्धि"
+     ]
+    }
+   ]
+  }
+ ],
+ "strategy": {
+  "intro": "SSC GD has a short written paper (80 questions in 60 minutes) but a tough physical test, and both decide your chance. Plan 3–4 months: the written test at Class 10 level, plus daily running so you can finish 5 km in well under 24 minutes (men) or 1.6 km in under 8½ minutes (women).",
+  "phases": [
+   {
+    "title": "Month 1: Basics + start running",
+    "tasks": [
+     "Revise Class 6–10 arithmetic: number system, percentage, ratio, average, profit & loss, interest, time & work, mensuration",
+     "Cover reasoning basics – analogy, classification, series, coding, figures",
+     "Read NCERT Class 6–10 Social Science and Science for GK",
+     "Begin with 2–3 km jogging daily and build stamina slowly"
+    ]
+   },
+   {
+    "title": "Month 2: Full syllabus + timed running",
+    "tasks": [
+     "Finish all GK topics with Lucent GK; add current affairs of the last 6–12 months",
+     "Choose English or Hindi for Part D and practise its grammar and vocabulary daily",
+     "Take topic-wise tests on Employment Junction",
+     "Run the full PET distance 3–4 times a week with a stopwatch"
+    ]
+   },
+   {
+    "title": "Month 3: Mock tests",
+    "tasks": [
+     "Attempt full-length GD mocks (80 questions in 60 minutes) every alternate day",
+     "Solve SSC GD previous year papers shift-wise",
+     "Keep an error notebook for GK and maths"
+    ]
+   },
+   {
+    "title": "After the CBE: PET/PST and medical",
+    "tasks": [
+     "Continue running daily – PET is held a few months after the CBE",
+     "Keep domicile, caste, NCC and 10th certificates ready in the prescribed formats",
+     "Get a basic health check (eyes, teeth, flat foot, knock knee) before the DME"
+    ]
+   }
+  ],
+  "tips": [
+   "You get only 45 seconds per question – solve easy maths and reasoning first.",
+   "Negative marking is just 0.25 for a 2-mark question, so educated guesses are worth taking.",
+   "Part D can be taken in Hindi – choose the language you are strongest in.",
+   "Vacancies are State-wise; your competition is mostly with candidates of your own State and category.",
+   "An NCC certificate gives 2–5% bonus marks – make sure you claim it correctly in the form.",
+   "Train for the race on a proper track or road with good shoes; do not skip warm-up to avoid injuries."
+  ]
+ },
+ "books": [
+  {
+   "subject": "Elementary Mathematics",
+   "items": [
+    [
+     "Quantitative Aptitude for Competitive Examinations",
+     "R.S. Aggarwal (S. Chand)"
+    ],
+    [
+     "Fast Track Objective Arithmetic",
+     "Rajesh Verma (Arihant)"
+    ],
+    [
+     "Fast Track Objective Arithmetic (Hindi)",
+     "Rajesh Verma (Arihant)"
+    ],
+    [
+     "SSC Mathematics Chapterwise Solved Papers",
+     "Kiran Prakashan"
+    ],
+    [
+     "SSC Mathematics Chapterwise Solved Papers (Hindi)",
+     "Kiran Prakashan"
+    ]
+   ]
+  },
+  {
+   "subject": "General Intelligence and Reasoning",
+   "items": [
+    [
+     "A Modern Approach to Verbal & Non-Verbal Reasoning",
+     "R.S. Aggarwal (S. Chand)"
+    ],
+    [
+     "A New Approach to Reasoning Verbal & Non-Verbal",
+     "B.S. Sijwalii & Indu Sijwali (Arihant)"
+    ],
+    [
+     "A New Approach to Reasoning Verbal & Non-Verbal (Hindi)",
+     "B.S. Sijwalii & Indu Sijwali (Arihant)"
+    ],
+    [
+     "SSC Reasoning Chapterwise Solved Papers",
+     "Kiran Prakashan"
+    ]
+   ]
+  },
+  {
+   "subject": "General Knowledge and General Awareness",
+   "items": [
+    [
+     "Lucent's General Knowledge",
+     "Lucent Publications"
+    ],
+    [
+     "Samanya Gyan (Hindi)",
+     "Lucent Publications"
+    ],
+    [
+     "General Knowledge",
+     "Manohar Pandey (Arihant)"
+    ],
+    [
+     "Samanya Gyan (Hindi)",
+     "Manohar Pandey (Arihant)"
+    ],
+    [
+     "NCERT Social Science & Science (Classes 6–10)",
+     "NCERT"
+    ]
+   ]
+  },
+  {
+   "subject": "English",
+   "items": [
+    [
+     "Objective General English",
+     "S.P. Bakshi (Arihant)"
+    ],
+    [
+     "High School English Grammar and Composition",
+     "Wren & Martin (S. Chand)"
+    ],
+    [
+     "SSC English Chapterwise Solved Papers",
+     "Kiran Prakashan"
+    ]
+   ]
+  },
+  {
+   "subject": "Hindi",
+   "items": [
+    [
+     "Samanya Hindi",
+     "Lucent Publications"
+    ],
+    [
+     "Adhunik Hindi Vyakaran aur Rachna",
+     "Vasudevnandan Prasad (Bharati Bhawan)"
+    ],
+    [
+     "Sampoorna Hindi Vyakaran aur Rachna",
+     "Arvind Kumar (Lucent Publications)"
+    ]
+   ]
+  },
+  {
+   "subject": "Previous Year Papers",
+   "items": [
+    [
+     "SSC GD Constable Solved Papers",
+     "Kiran Prakashan"
+    ],
+    [
+     "SSC GD Constable Solved Papers (Hindi)",
+     "Kiran Prakashan"
+    ],
+    [
+     "SSC GD Constable Chapterwise Solved Papers (Hindi)",
+     "Youth Competition Times"
+    ]
+   ]
+  },
+  {
+   "subject": "Practice Sets / Mock Papers",
+   "items": [
+    [
+     "SSC GD Constable Practice Sets (Hindi)",
+     "Agrawal Examcart"
+    ],
+    [
+     "SSC GD Constable Practice Sets",
+     "Arihant"
+    ]
+   ]
+  },
+  {
+   "subject": "Complete Guide",
+   "items": [
+    [
+     "SSC GD Constable Guide",
+     "Arihant"
+    ],
+    [
+     "SSC GD Constable Guide (Hindi)",
+     "Arihant"
+    ]
+   ]
+  }
+ ],
+ "notes": [],
+ "mock_exam_keys": [
+  "ssc-gd-constable"
+ ],
+ "mock_topics": [
+  "Number System",
+  "Simplification",
+  "Percentage",
+  "Profit & Loss",
+  "Simple Interest",
+  "Ratio & Proportion",
+  "Average",
+  "Time & Work",
+  "Speed Time Distance",
+  "Mensuration",
+  "Analogy",
+  "Classification",
+  "Number Series",
+  "Coding-Decoding",
+  "Blood Relation",
+  "Direction",
+  "Order & Ranking",
+  "English Grammar",
+  "English Vocabulary",
+  "Ancient History",
+  "Medieval History",
+  "Modern History",
+  "Art & Culture",
+  "Constitution & Panchayati Raj",
+  "Indian Geography",
+  "World Geography",
+  "Economy",
+  "Physics",
+  "Chemistry",
+  "Biology",
+  "Static GK",
+  "Current Affairs"
+ ],
+ "pyq_keywords": [
+  "SSC GD",
+  "Constable (GD)",
+  "GD Constable"
+ ],
+ "job_search": "SSC GD",
+ "faqs": [
+  [
+   "What is the qualification for SSC GD Constable?",
+   "Matriculation (Class 10) pass from a recognised board on or before the cut-off date (1 January of the exam year in the 2026 notice)."
+  ],
+  [
+   "What is the age limit for SSC GD?",
+   "18 to 23 years as on 1 January of the exam year, with 5 years' relaxation for SC/ST and 3 years for OBC, plus other relaxations listed in the notice."
+  ],
+  [
+   "What is the SSC GD exam pattern?",
+   "One computer based paper of 80 questions (20 each from Reasoning, GK, Elementary Maths and English/Hindi), 2 marks each, total 160 marks, in 60 minutes, with 0.25 mark negative per wrong answer."
+  ],
+  [
+   "What is the running test in SSC GD?",
+   "Men must run 5 km in 24 minutes and women 1.6 km in 8½ minutes. For candidates of the Ladakh region it is 1.6 km in 7 minutes (men) and 800 m in 5 minutes (women)."
+  ],
+  [
+   "What is the height required for SSC GD?",
+   "170 cm for men and 157 cm for women in general, with lower standards for ST, hill-region, North-Eastern and GTA candidates (for example 162.5 cm / 150 cm for ST). Men also need 80 cm chest with 5 cm expansion."
+  ],
+  [
+   "Is there bonus for NCC in SSC GD?",
+   "Yes. NCC 'C' certificate holders get 5%, 'B' 3% and 'A' 2% of the maximum marks, added to their normalised CBE score."
+  ],
+  [
+   "Is NCB Sepoy included in SSC GD every year?",
+   "No. NCB Sepoy posts were part of the 2025 exam, but the 2026 notice covered only CAPFs, SSF and Assam Rifles. Check the latest notice for the posts of your cycle."
+  ],
+  [
+   "Are Employment Junction SSC GD mock tests free?",
+   "Yes. All SSC GD full mocks, topic tests and study pages on Employment Junction are free, with no login."
+  ]
+ ],
+ "sources": [
+  "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_CTGD_2026.pdf",
+  "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/CTGD_2026_Notice_11042026.pdf",
+  "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Final%20Result_CTGD2025_Write-up_15012026.pdf",
+  "https://ssc.gov.in"
+ ],
+ "last_checked": "2026-11-29",
+ "linked_notes": [
+  [
+   "ssc-cgl",
+   "quantitative-aptitude"
+  ],
+  [
+   "ssc-cgl",
+   "reasoning"
+  ],
+  [
+   "ssc-cgl",
+   "english-grammar"
+  ],
+  [
+   "ssc-cgl",
+   "general-awareness"
+  ],
+  [
+   "rrb-ntpc",
+   "general-science"
+  ]
+ ],
+ "deep": {
+  "syllabus": {
+   "intro": [
+    "The SSC GD written test is one 80-question paper with four equal parts: Reasoning, General Knowledge, Elementary Mathematics, and English or Hindi. Each part has 20 questions worth 40 marks. Unlike most SSC exams, there is no second tier, so this one paper, plus any NCC bonus, decides both your place in the PET/PST list and your final rank and force.",
+    "The level is Class 10, and the Maths list is short: number system, arithmetic and basic mensuration, with no algebra, geometry proofs or trigonometry. Reasoning leans towards analogies, figures and observation rather than long puzzles. Since all four parts carry equal marks, the scoring gain comes from making your weakest part as strong as your best, not from going deep into one subject."
+   ],
+   "sections": [
+    {
+     "h": "Topic priority for GD",
+     "points": [
+      "High: arithmetic (percentage, ratio, average, profit and loss, interest, time and work, time and distance). These make up most of Part C.",
+      "High: reasoning types that come in nearly every shift: analogy, classification, number series, coding-decoding, figure series and spatial questions.",
+      "High: your Part D language. English candidates need vocabulary, error spotting and simple comprehension; Hindi candidates need paryayvachi, vilom, muhavare and sandhi-samas.",
+      "Medium: static GK from NCERT Classes 6–10 (history, geography, polity, science) and 6–12 months of current affairs.",
+      "Low: higher Maths such as trigonometry and algebra, which are not in the GD syllabus. Do not waste time on them."
+     ]
+    },
+    {
+     "h": "How the written test links to the later stages",
+     "points": [
+      "The CBE score is used three times: to shortlist about 8 times the vacancies for PET/PST, about 2 times for DME/DV, and for the final merit.",
+      "No marks are given at PET/PST or the medical, so every extra mark in the CBE improves your position at every stage.",
+      "Part A (Reasoning) marks are the first tie-breaker, then Part B (GK), then Part C (Maths). Reasoning accuracy matters even when totals are equal.",
+      "Shortlisting is done State-wise, area-wise and category-wise, separately for men and women, so you compete within that group."
+     ]
+    },
+    {
+     "h": "Topics candidates skip but should not",
+     "points": [
+      "Mensuration (area, perimeter, volume of basic solids): it is in the GD syllabus, but many candidates skip it as hard, although the questions are formula-based.",
+      "Visual memory and observation in reasoning: figure-matching and odd-figure questions are fast to answer once practised.",
+      "Basic computation of decimals and fractions: simplification questions are easy marks that are lost through careless calculation.",
+      "Everyday science: questions on the human body, diseases and simple physics appear often in Part B.",
+      "Running: it is not a written subject, but the PET (5 km in 24 minutes for men) removes many candidates who have strong CBE scores."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "Is algebra or trigonometry asked in SSC GD?",
+     "No. The GD Elementary Mathematics syllabus covers number systems, arithmetic topics such as percentage, ratio, interest and time and work, and basic mensuration. Algebra, geometry proofs and trigonometry are not in the official list."
+    ],
+    [
+     "Which part of SSC GD is most important?",
+     "All four parts carry 40 marks each, so they are equal. But Part A (Reasoning) is the first tie-breaker, so a strong reasoning score helps if your total equals another candidate's."
+    ],
+    [
+     "Can I write the SSC GD exam in Hindi?",
+     "Yes. You can take Part D in Hindi instead of English. The question paper is also offered in Hindi and 13 regional languages, so choose the language you read fastest."
+    ],
+    [
+     "What level is the SSC GD syllabus?",
+     "Class 10 (matriculation) level. GK and science follow NCERT Classes 6–10, Maths is school arithmetic with basic mensuration, and English or Hindi is at a basic school level, without long passages."
+    ]
+   ]
+  },
+  "exam-pattern": {
+   "intro": [
+    "The GD written test is one Computer Based Examination of 80 questions in 60 minutes: 20 questions each from Reasoning, General Knowledge, Elementary Maths, and English or Hindi. Each question carries 2 marks, so the paper totals 160 marks. A wrong answer costs only 0.25 mark, an eighth of a question's value, which is the lowest penalty among the main SSC exams.",
+    "The CBE is followed by the Physical Efficiency Test (race) and Physical Standard Test (height and chest), then the Detailed Medical Examination with document verification. These later stages are qualifying only. The final merit list is made from normalised CBE marks plus NCC bonus marks, State-wise and category-wise, and forces are allotted using the preferences you gave in the application form."
+   ],
+   "sections": [
+    {
+     "h": "How the final merit is made",
+     "points": [
+      "Minimum CBE marks without the NCC bonus: 30% for UR, 25% for OBC/EWS and 20% for the other categories.",
+      "NCC bonus is added to the normalised CBE score: 5% of maximum marks for a C certificate, 3% for B and 2% for A. It is withdrawn if the certificate cannot be shown at DV.",
+      "About 8 times the vacancies are called for PET/PST and about 2 times for DME/DV; for SSF, more may be called.",
+      "Selection is made separately for men and women in each State/UT and category, with separate earmarked vacancies for border-guarding and militancy/Naxal-affected districts. SSF is filled on an all-India basis.",
+      "Ties are broken by Part A marks, then Part B, then Part C, then the older candidate, then alphabetical order."
+     ]
+    },
+    {
+     "h": "Time management",
+     "points": [
+      "There is no sectional timer, so you may move between parts. A typical split is 10 minutes for GK, 15 for Reasoning, 20 for Maths, 10 for Part D and 5 for review.",
+      "Do GK first: you either know the answer or you do not, and it banks marks quickly.",
+      "In Maths, skip any question that needs more than about a minute and come back to it later.",
+      "In the PET, men cover 5 km in 24 minutes (about 4 min 48 sec per km), and women 1.6 km in 8½ minutes. Practise even pacing, not a fast start."
+     ]
+    },
+    {
+     "h": "Common mistakes in the GD format",
+     "points": [
+      "Leaving questions blank out of fear: with only 0.25 off a 2-mark question, even a random guess among four options adds a little on average.",
+      "Choosing the wrong State in the form: vacancies and competition are State-wise, and the domicile certificate must match the State chosen.",
+      "Not ranking forces carefully: all seven preferences must be filled, and allocation follows that order with your merit.",
+      "Expecting an appeal after failing the race: the notice allows appeals on height and chest measurement, but not on the race result."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "Is there a sectional time limit in SSC GD?",
+     "No. The whole paper is 60 minutes for 80 questions, and you can move between parts freely. Plan your own split, giving Maths and Reasoning more time than GK, and practise that split in every mock."
+    ],
+    [
+     "How is a tie decided in SSC GD?",
+     "Candidates with equal CBE scores (including NCC bonus) are ranked by Part A (Reasoning) marks, then Part B (GK), then Part C (Maths), then date of birth with the older candidate first, then alphabetical order."
+    ],
+    [
+     "Are PET marks added in SSC GD merit?",
+     "No. PET and PST are qualifying only. The final merit is based on normalised CBE marks plus NCC bonus. Running faster than the standard gives no extra marks, but failing the standard ends your candidature."
+    ],
+    [
+     "Should I attempt all questions in SSC GD?",
+     "With 2 marks for a correct answer and only 0.25 off for a wrong one, attempting a question after ruling out even one option usually pays. Blind guessing still carries some risk, so answer the sure questions first."
+    ]
+   ]
+  },
+  "eligibility": {
+   "intro": [
+    "GD eligibility has three checks that many 10th-pass candidates miss: the State you choose and your domicile certificate must match, the physical standards are measured strictly on the ground, and the medical has rules about eyes, teeth, knees and feet. Age and Class 10 are the easy part. Most rejections at later stages come from certificates in the wrong format.",
+    "Age and qualification are counted on 1 January of the exam year in the 2026 notice, not 1 August as in most SSC exams. For the 2026 cycle, candidates had to be born between 02-01-2003 and 01-01-2008 (18–23 years) and have passed Class 10 by 01-01-2026. A Class 10 result declared after that date did not count. Check the dates again in your own cycle's notice, as they can change."
+   ],
+   "sections": [
+    {
+     "h": "Worked age example (2026 notice)",
+     "points": [
+      "A UR candidate born on 15-12-2002 was just over 23 on 1 January 2026 and could not apply.",
+      "The same candidate with an OBC certificate gets 3 years more, so they were eligible.",
+      "A candidate born on 05-01-2008 was under 18 on 1 January 2026 and could not apply in that cycle, but may apply in the next one.",
+      "SC/ST candidates get 5 years of relaxation. Ex-Servicemen get 3 years after deducting military service, and other relaxations are listed in the notice.",
+      "Age is checked against the date of birth in your Class 10 certificate."
+     ]
+    },
+    {
+     "h": "Domicile, physical and medical conditions",
+     "points": [
+      "Vacancies are State/UT-wise, so you must produce a domicile or Permanent Resident Certificate from the State/UT you chose. The State cannot be changed after applying.",
+      "Earmarked vacancies for border-guarding and militancy/Naxal-affected districts apply only to residents of those districts, with the required certificate.",
+      "Height and chest relaxations (for ST, hill, North-Eastern and GTA candidates) need certificates in the notice's format, shown at the PST.",
+      "In the race, men run 5 km in 24 minutes and women 1.6 km in 8½ minutes; the Ladakh region has shorter distances. Ex-Servicemen are exempt from the PET.",
+      "The DME is done by CAPF medical boards under the MHA Uniform Guidelines for CAPF and Assam Rifles recruitment, linked in the notice. Read them for eyesight and other standards before applying."
+     ]
+    },
+    {
+     "h": "Documents and common rejection reasons",
+     "points": [
+      "At DME/DV: Class 10 certificate, domicile or PRC, caste or EWS certificate in the central format, NCC certificate if claimed, and ex-servicemen papers if applicable.",
+      "A domicile certificate from a State other than the one chosen in the form leads to rejection.",
+      "An OBC or EWS certificate that is not in the central government format given in the notice can mean losing the reserved-category claim.",
+      "Live photo rules apply: no cap or spectacles, and no photo of an old photograph, unless you used Aadhaar-based authentication."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "What is the cut-off date for age in SSC GD?",
+     "As per the 2026 notice, age was counted on 1 January 2026, unlike most SSC exams, which use 1 August. Candidates born between 02-01-2003 and 01-01-2008 were eligible without relaxation."
+    ],
+    [
+     "Is a domicile certificate compulsory for SSC GD?",
+     "Yes. Vacancies are divided State/UT-wise, so you must produce a domicile or Permanent Resident Certificate of the State/UT you selected in the form. Without it, or with one from a different State, the candidature is rejected."
+    ],
+    [
+     "Can I change my State after applying for SSC GD?",
+     "No. The State/UT chosen in the application decides which vacancies you compete for and which domicile certificate you need. Check it carefully before final submission, and make sure you can get a domicile certificate from that State."
+    ],
+    [
+     "Can 12th pass or graduates apply for SSC GD?",
+     "Yes. The minimum qualification is Class 10, and a higher qualification does not bar you. The age limit, physical standards and exam level are the same for everyone, whatever their qualification."
+    ]
+   ]
+  },
+  "preparation-strategy": {
+   "intro": [
+    "GD preparation is half written and half physical. The written test is one hour at Class 10 level, but a strong CBE score is wasted if you cannot finish the 5 km run in 24 minutes (men) or 1.6 km in 8½ minutes (women). The PET usually comes several months after the CBE, so there is time to train, but only if you start running from the first week.",
+    "Since all four written parts have equal marks and there are no sectional timers, the plan should bring every part to a good level rather than perfecting one. Most GD candidates are strongest in GK or Hindi and weakest in Maths, so arithmetic usually needs the largest daily slot. Practising on a computer screen also matters, as the CBE is fully online."
+   ],
+   "sections": [
+    {
+     "h": "Sample daily timetable",
+     "points": [
+      "Full-time: 5:30–7:00 running and stretching, 8:00–10:00 Maths, 10:30–11:30 Reasoning, 2:00–3:00 GK, 3:30–4:30 English or Hindi, evening 1 hour of revision or a mock.",
+      "Working or studying: 40–50 minutes of running in the morning, and 2 hours of study in the evening, alternating Maths with Reasoning and GK with Part D.",
+      "Sunday: one full 80-question mock in 60 minutes, and a timed run of the full PET distance.",
+      "Rest one day a week from running to avoid injury; an injured leg on PET day ends the attempt."
+     ]
+    },
+    {
+     "h": "First attempt vs repeat attempt",
+     "points": [
+      "First attempt: finish the syllabus in two months and start full mocks in the third. Measure your PET time in the first week.",
+      "Repeaters who failed the race: run the full distance with a stopwatch three times a week, and add one interval session.",
+      "Repeaters who cleared PET but missed the final merit: the CBE score is all that counts, so increase mock practice and fix your weakest part.",
+      "Repeaters rejected at DV: get the correct domicile, caste and NCC certificates in the formats given in the notice before the next cycle."
+     ]
+    },
+    {
+     "h": "Last 30 days and previous papers",
+     "points": [
+      "Days 30–10: one full mock every other day, and revision of GK notes and Maths formulas on the days in between.",
+      "Last 10 days: short mocks, light running only, and sleep at the same time as your likely exam shift.",
+      "Solve GD previous papers shift-wise; GK and reasoning question types repeat across shifts of the same cycle.",
+      "Download the answer key and your response sheet from ssc.gov.in when they are released; they show exactly where you lost marks.",
+      "After the CBE, switch fully to PET training and get the domicile, caste and NCC certificates in the formats given in the notice."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "How long does it take to prepare for SSC GD?",
+     "Three to four months is usually enough for the written test at Class 10 level. Running stamina for 5 km in 24 minutes may take longer for beginners, so start training from the first week."
+    ],
+    [
+     "How should I train for the SSC GD 5 km race?",
+     "Start with 2–3 km of easy jogging and add distance each week. Run the full 5 km with a stopwatch two or three times a week once you can, aiming to finish well under 24 minutes with even pacing."
+    ],
+    [
+     "Can I prepare for SSC GD while working?",
+     "Yes. Run 40–50 minutes in the morning and study about two hours in the evening. Use Sunday for a full mock and a timed PET trial, and rest one day a week."
+    ],
+    [
+     "How should I use SSC GD previous papers?",
+     "Solve them as timed 60-minute papers. Note the GK topics and reasoning types that repeat across shifts, and revise those lists in the final month before the exam. Keep your own response sheet from SSC as well."
+    ]
+   ]
+  },
+  "books": {
+   "intro": [
+    "GD needs a small set of books, used at Class 10 depth. Most reference books listed for SSC are written for CGL-level exams too, so many chapters go beyond what GD asks. The safest guide is the GD syllabus itself: Maths has no algebra or trigonometry, so you can skip those chapters entirely, and reasoning is mainly analogies, series, coding and figures.",
+    "For GK, NCERT books for Classes 6–10 match the GD level better than any guide, because the exam is set at matriculation level. A Hindi-medium candidate can use Hindi versions of the same books, and should choose Part D in Hindi if that is their stronger language. Spending money on many guides is less useful than solving the previous GD papers well."
+   ],
+   "sections": [
+    {
+     "h": "How to use each book for GD",
+     "points": [
+      "R.S. Aggarwal Quantitative Aptitude: number system, simplification, percentage, ratio, average, interest, profit and loss, time and work, time and distance, and mensuration. Skip algebra, trigonometry and geometry theorems.",
+      "Rajesh Verma Fast Track Arithmetic: use its short methods for quicker arithmetic in a 60-minute paper.",
+      "R.S. Aggarwal Reasoning: verbal and non-verbal analogy, classification, series, coding and figure-based questions; skip long puzzles and seating arrangements.",
+      "Lucent GK: history, geography, polity and science chapters; use NCERT to understand the basics first.",
+      "S.P. Bakshi for English, or Lucent Samanya Hindi for Hindi: only the chapters on vocabulary, idioms, error spotting and comprehension."
+     ]
+    },
+    {
+     "h": "Reading order and what is enough",
+     "points": [
+      "Month 1: NCERT Science and Social Science for Classes 6–10, and the arithmetic chapters.",
+      "Month 2: Lucent GK, the reasoning book, and your Part D language book.",
+      "Month 3: Kiran GD solved papers as the main book, using the other books only to revise weak chapters.",
+      "Enough means you can solve most questions from the last two or three GD cycles without help, in under a minute each."
+     ]
+    },
+    {
+     "h": "Free official resources",
+     "points": [
+      "ssc.gov.in: the GD notice, with the syllabus, PET/PST tables, medical standards and certificate formats.",
+      "Answer keys and response sheets, released after the CBE for a limited time.",
+      "NCERT textbooks in Hindi and English (free on ncert.nic.in): the best match for the Class 10-level GK and science questions.",
+      "The nodal CAPF's recruitment website, which is used for PET/PST and DME admit cards; check it along with ssc.gov.in."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "Which books are enough for SSC GD?",
+     "R.S. Aggarwal for arithmetic and reasoning, Lucent GK with NCERT Classes 6–10, one English or Hindi book, and a GD solved-paper book. Use only the chapters in the GD syllabus."
+    ],
+    [
+     "Do I need advance Maths books for SSC GD?",
+     "No. GD Maths covers arithmetic and basic mensuration only. Algebra, trigonometry and geometry theorems are not in the GD syllabus, so advance Maths books add little. Spend that time on arithmetic speed."
+    ],
+    [
+     "Is NCERT useful for SSC GD GK?",
+     "Yes. The exam is set at Class 10 level, and NCERT Science and Social Science books for Classes 6–10 cover most static GK and science questions. They are free online in Hindi and English."
+    ],
+    [
+     "Which Hindi book is good for SSC GD Part D?",
+     "Lucent's Samanya Hindi covers paryayvachi, vilom, muhavare, sandhi, samas and vakya shuddhi, which are the common GD Hindi question types. Practise with previous GD Hindi papers alongside, and learn the words that repeat."
+    ]
+   ]
+  },
+  "mock-tests": {
+   "intro": [
+    "A GD mock should feel like the real thing: 80 questions in one 60-minute block with no sectional timer, on a screen, with 2 marks for right answers and 0.25 off for wrong ones. Because there is no sectional timer, mocks are where you find the best order and time split for the four parts, which is different for each candidate.",
+    "Start full mocks once you have covered arithmetic, the main reasoning types and basic GK, usually after six to eight weeks. Before that, topic tests are more useful. Since the CBE marks also decide who is called for the PET, the DME and the final list, every extra mark from mock practice helps at three stages. Keep a simple log of each mock's part-wise score."
+   ],
+   "sections": [
+    {
+     "h": "How many and when",
+     "points": [
+      "Weeks 6–8: one full mock a week, plus topic tests on chapters as you finish them.",
+      "Final month: a full mock every other day, about 15 to 20 in that month.",
+      "Overall, 30 to 40 well-analysed full mocks are usually enough for GD.",
+      "Pair each Sunday mock with a timed run of the full PET distance, and record both together."
+     ]
+    },
+    {
+     "h": "Part-wise analysis",
+     "points": [
+      "Part A (Reasoning): mark which types you got wrong. Since Part A is the first tie-breaker, aim for very high accuracy here.",
+      "Part B (GK): sort errors into history, geography, polity, science and current affairs, and revise the weakest area from NCERT or Lucent.",
+      "Part C (Maths): note questions where your method was right but the calculation was wrong; daily simplification drills fix this.",
+      "Part D: for English, separate vocabulary from grammar errors; for Hindi, list the muhavare and vilom words you missed.",
+      "Record the time spent on each part, and adjust the order if one part keeps running over."
+     ]
+    },
+    {
+     "h": "Attempt strategy and our free tests",
+     "points": [
+      "With 2 marks for correct and 0.25 off for wrong, a guess after ruling out one option is worth taking. Aim to attempt nearly all 80 questions.",
+      "Still answer sure questions first, then come back to the guesses in the last 5–10 minutes.",
+      "Our free SSC GD Constable full mock follows the 80-question, 160-mark, 60-minute pattern with 0.25 negative marking.",
+      "Use our free topic tests on number system, percentage, time and work, mensuration, analogy, coding, history and science to fix weak areas.",
+      "No login is needed, so keep your own score log with part-wise marks for each attempt."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "How many mock tests are enough for SSC GD?",
+     "About 30–40 full mocks, each followed by part-wise analysis, are usually enough. Take most of them in the last month before the CBE, along with regular topic tests on your weakest chapters."
+    ],
+    [
+     "Should I attempt all 80 questions in SSC GD?",
+     "Usually yes, once the sure questions are done. A wrong answer costs only 0.25 of a 2-mark question, so a guess after ruling out one option adds marks on average."
+    ],
+    [
+     "In which order should I attempt SSC GD sections?",
+     "There is no fixed order. Many candidates start with GK, then Part D, then Reasoning, and keep Maths for last. Use mocks to find the order that gives you the best score."
+    ],
+    [
+     "Is the Employment Junction SSC GD mock like the real exam?",
+     "Yes. Our free SSC GD Constable mock follows the 80-question pattern with 2 marks per question, 0.25 negative marking and a 60-minute timer, with no login needed, so you can practise as often as you like."
+    ]
+   ]
+  }
+ }
+}

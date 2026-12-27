@@ -1,0 +1,233 @@
+{
+ "id": 2011,
+ "source_url": "https://www.nhpcindia.com/assests/pzi_public/job/details_hi_1795520940_3588.pdf",
+ "org_full": "NHPC Limited (with NHDC Limited, a Joint Venture of NHPC Ltd & Govt. of M.P.)",
+ "org_about": "NHPC, established in 1975, is a Schedule-A Navratna enterprise of the Government of India and a leading hydropower developer; installed capacity 9582.90 MW (incl. 1681.70 MW in JV) from 24 hydro stations, six solar and one wind project. NHDC (formerly Narmada Hydroelectric Development Corporation Ltd.) was set up on 1 August 2000 with its corporate office at Bhopal.",
+ "state": "All India",
+ "posting_area": "Projects / Power Stations / Offices of NHPC including Joint Ventures and Subsidiary Companies, anywhere in India or abroad",
+ "advt_no": "NH/Talent Acquisition/07/2026",
+ "advt_date": "2026-11-24",
+ "posts_total": 205,
+ "post_breakdown": [
+  {
+   "post": "Trainee Engineer (Civil) - NHPC",
+   "count": 64
+  },
+  {
+   "post": "Trainee Engineer (Electrical) - NHPC",
+   "count": 76
+  },
+  {
+   "post": "Trainee Engineer (Electrical) - NHDC",
+   "count": 12
+  },
+  {
+   "post": "Trainee Engineer (Mechanical) - NHPC",
+   "count": 48
+  },
+  {
+   "post": "Trainee Engineer (Mechanical) - NHDC",
+   "count": 5
+  }
+ ],
+ "category_breakdown": [
+  {
+   "category": "UR",
+   "count": 89
+  },
+  {
+   "category": "EWS",
+   "count": 44
+  },
+  {
+   "category": "OBC (NCL)",
+   "count": 41
+  },
+  {
+   "category": "SC",
+   "count": 20
+  },
+  {
+   "category": "ST",
+   "count": 11
+  },
+  {
+   "category": "PwBD (horizontal, within the above)",
+   "count": 8
+  }
+ ],
+ "pay": {
+  "text": "E2 grade, Rs. 50,000-3%-1,60,000 (IDA) during one-year training; absorbed as Engineer in the same scale with one-year probation. Approx. annual emoluments for a new joinee Rs. 16 to 17 lakh.",
+  "level": "E2",
+  "basic_min": 50000,
+  "basic_max": 160000,
+  "scale_type": "other"
+ },
+ "age": {
+  "cutoff_date": "2026-12-26",
+  "min": null,
+  "max": [
+   {
+    "category": "UR/EWS",
+    "max": 30
+   },
+   {
+    "category": "OBC (NCL)",
+    "max": 33
+   },
+   {
+    "category": "SC/ST",
+    "max": 35
+   },
+   {
+    "category": "PwBD-General",
+    "max": 40
+   },
+   {
+    "category": "PwBD-OBC (NCL)",
+    "max": 43
+   },
+   {
+    "category": "PwBD-SC/ST",
+    "max": 45
+   }
+  ],
+  "notes": "Maximum 30 years as on the last date of online application (26.12.2026). +5 years for candidates ordinarily domiciled in J&K during 01.01.1980-31.12.1989; Ex-servicemen as per Govt guidelines."
+ },
+ "domicile_rule": "Open to Indian nationals from all over India; no state domicile required.",
+ "education": "Full-time regular B.E./B.Tech/B.Sc (Engg) from a recognised Indian University/AICTE-approved Institute, or AMIE (enrolled up to 31.05.2013), with minimum 60% marks or equivalent grade (50% for SC/ST/PwBD) in the specific discipline: Civil only for TE (Civil); Electrical, Electrical & Electronics, Power Systems & High Voltage, Power Engineering for TE (Electrical); Mechanical, Production, Thermal, Mechanical & Automation for TE (Mechanical). Plus a valid GATE-2025 or GATE-2026 score in the matching paper (CE / EE / ME). Final-year students are not eligible.",
+ "physical_standards": null,
+ "selection_stages": [
+  {
+   "stage": "Shortlisting",
+   "details": "On GATE-2025/2026 normalised marks out of 100 (best score) in CE/EE/ME, up to 5 times the vacancies; all candidates tied at the cut-off are called."
+  },
+  {
+   "stage": "Group Discussion & Personal Interview",
+   "details": "Consent form required; may include online/offline psychometric assessment used as input to the interview. No cut-off for GD alone; combined GD+PI minimum 40% UR/OBC(NCL)/EWS, 30% SC/ST/PwBD."
+  },
+  {
+   "stage": "Final merit",
+   "details": "Weightage: GATE 75%, Group Discussion 5%, Personal Interview 20%. Ties broken in favour of the older candidate."
+  },
+  {
+   "stage": "Medical fitness",
+   "details": "As per extant NHPC/NHDC guidelines."
+  }
+ ],
+ "exam_pattern": [
+  {
+   "part": "GATE-2025/2026 score (out of 100)",
+   "questions": null,
+   "marks": 75
+  },
+  {
+   "part": "Group Discussion",
+   "questions": null,
+   "marks": 5
+  },
+  {
+   "part": "Personal Interview",
+   "questions": null,
+   "marks": 20
+  }
+ ],
+ "exam_duration": null,
+ "negative_marking": null,
+ "qualifying_marks": "Combined GD + PI score: 40% for UR/OBC (NCL)/EWS, 30% for SC/ST/PwBD; no separate cut-off for GD.",
+ "fee": [
+  {
+   "category": "UR/EWS/OBC (NCL)",
+   "amount": "Rs. 708 (Rs. 600 + taxes), plus bank charges; non-refundable"
+  },
+  {
+   "category": "SC/ST/PwBD/Women/Ex-Servicemen",
+   "amount": "Nil"
+  }
+ ],
+ "key_dates": [
+  {
+   "event": "Advertisement date",
+   "date": "2026-11-24"
+  },
+  {
+   "event": "Online application opens",
+   "date": "2026-11-27 10:00"
+  },
+  {
+   "event": "Online application closes",
+   "date": "2026-12-26 17:00"
+  }
+ ],
+ "documents": [
+  "Matriculation/Secondary certificate as proof of date of birth",
+  "Mark sheets/certificates for XII, Graduation and PG (if applicable)",
+  "Caste certificate in GoI format (OBC certificate issued within 6 months)",
+  "Disability certificate (if applicable)",
+  "Principal's certificate that the degree was full-time/regular (except AMIE)",
+  "Grade/CGPA-to-percentage conversion certificate from the university/institution",
+  "GATE-2025/2026 score card",
+  "Declaration on medical ailments/unfit findings (if applicable)",
+  "Declaration on arrest/prosecution/conviction/debarment (if applicable)",
+  "Proof of change in name (if applicable)",
+  "Certificate for employed officials in Armed Forces (if applicable)",
+  "Undertaking for Ex-servicemen applying for civil posts (if applicable)",
+  "EWS income & asset certificate (if applicable)",
+  "NOC for Govt/PSU/Autonomous body employees (or produce at GD/PI)"
+ ],
+ "photo_signature": "Passport size colour photograph and signature in JPEG, less than 50 KB and 25 KB respectively; certificates as readable PDFs of 100-400 KB each.",
+ "gotchas": [
+  "Separate applications (and separate fees) are needed for NHPC and NHDC vacancies in TE (Electrical) and TE (Mechanical).",
+  "Only GATE-2025 or GATE-2026 normalised marks out of 100 count; if you took both, enter the better score - it cannot be changed later.",
+  "Electrical and Mechanical accept only the listed branches (e.g. Electrical & Electronics, Power Engg; Production, Thermal, Mechanical & Automation); Civil accepts Civil only.",
+  "Selected candidates sign a 4-year service bond: Rs. 4,00,000 + GST for UR/OBC(NCL)/EWS, Rs. 2,00,000 + GST for SC/ST/PwBD.",
+  "60% must be the average of all semesters/years; a principal's full-time certificate and a CGPA conversion certificate are required uploads.",
+  "Women candidates are fee-exempt, along with SC/ST/PwBD/Ex-SM; Third AC rail/bus fare is reimbursed for GD/PI if travel is 30 km or more."
+ ],
+ "page_errors": [
+  "Fee table lists only SC/ST/PwBD/Ex-Servicemen as exempt (Nil); the notice also exempts Women candidates from the registration fee (notice p2, How to Apply point 4 and Reservations point 2)."
+ ],
+ "evidence": [
+  {
+   "fact": "Advt no. NH/Talent Acquisition/07/2026 dated 24/11/2026",
+   "where": "notice p1 header"
+  },
+  {
+   "fact": "Pay E2 Rs.50,000-3%-1,60,000, CTC approx Rs.16-17 lakh",
+   "where": "notice p1 Table 1-A and Compensation Package"
+  },
+  {
+   "fact": "Vacancy split 64/76/12/48/5 = 205; UR 89 EWS 44 OBC 41 SC 20 ST 11",
+   "where": "notice p1 Table 1-B"
+  },
+  {
+   "fact": "PwBD 8 posts horizontal",
+   "where": "notice p1 Table 1-C"
+  },
+  {
+   "fact": "Selection weightage 75/5/20, GD+PI 40%/30%",
+   "where": "notice p1 Selection Process E"
+  },
+  {
+   "fact": "Fee Rs.708; exemption SC/ST/Women/PwBD/ExSM",
+   "where": "notice p2 How to Apply 3-4"
+  },
+  {
+   "fact": "Age relaxations incl. J&K 5 years",
+   "where": "notice p2 Reservations 5-7"
+  },
+  {
+   "fact": "Service bond Rs.4 lakh / 2 lakh, 4 years",
+   "where": "notice p2 Service Agreement"
+  },
+  {
+   "fact": "Dates 27.11.2026 10 AM to 26.12.2026 5 PM",
+   "where": "notice p3 Important Dates"
+  }
+ ],
+ "not_found": [
+  "GD/PI dates and venues",
+  "minimum age",
+  "exam duration (no written exam)"
+ ]
+}

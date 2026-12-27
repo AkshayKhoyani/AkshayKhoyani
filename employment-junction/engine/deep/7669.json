@@ -1,0 +1,48 @@
+{
+ "id": 7669,
+ "source_url": "https://recruitment.nhsrcindia.org/web/content/3024461?download=true",
+ "org_full": "National Health Systems Resource Centre (NHSRC)",
+ "org_about": "NHSRC is a technical support institution under the National Health Mission (NHM), Ministry of Health & Family Welfare. It works with the MoHFW and the States on health systems strengthening, organised in eight divisions including Information Technology. This post is based at the IT Division, NHSRC, New Delhi.",
+ "state": "Delhi",
+ "posting_area": "Information Technology Division, NHSRC, New Delhi",
+ "advt_no": null,
+ "advt_date": null,
+ "posts_total": 1,
+ "post_breakdown": [{"post": "Secretarial Executive - IT Division", "count": 1}],
+ "category_breakdown": null,
+ "pay": {"text": "Remuneration Range: Between Rs. 40,000/- to Rs. 70,000/- (Fee offered within the band will be commensurate with qualification and experience.)", "level": "consultancy fee band", "basic_min": 40000, "basic_max": 70000, "scale_type": "other"},
+ "age": {"cutoff_date": null, "min": null, "max": [{"category": "All", "max": 40}], "notes": "Up to 40 years as on the date of receiving the application. No relaxation stated."},
+ "domicile_rule": null,
+ "education": "Essential: Bachelor's degree (Regular Course) in Business Administration, Management, Commerce, or a closely related field; professional certifications in secretarial practice or office management are a strong plus. Experience: minimum 3 years post-qualification secretarial or administrative experience, preferably in an IT company, software development house or tech startup. Strong command of MS Office (Word, Excel, PowerPoint, SharePoint) and calendar software; Jira/Confluence highly desirable; preference for Government/Quasi Government/Government-funded autonomous institution experience; diploma/degree/certificate in secretarial practices desirable; written and verbal English and Hindi.",
+ "physical_standards": null,
+ "selection_stages": [
+  {"stage": "Online application and interview", "details": "The ToR refers to 'candidates selected in this interview'; no further selection details are given"}
+ ],
+ "exam_pattern": null,
+ "exam_duration": null,
+ "negative_marking": null,
+ "qualifying_marks": null,
+ "fee": null,
+ "key_dates": [
+  {"event": "Last date for receiving applications", "date": "2027-01-05"},
+  {"event": "Contract duration", "date": "Till 2029-03-31, extendable for similar duration subject to satisfactory performance"}
+ ],
+ "documents": [],
+ "photo_signature": null,
+ "gotchas": [
+  "The Bachelor's degree must be a regular course.",
+  "Experience counted is post-qualification - minimum 3 years secretarial/administrative.",
+  "Age limit 40 is reckoned on the date the application is received.",
+  "Only the prescribed online application format is accepted.",
+  "This is a consultancy position, contract till 31 March 2029; selected candidates may be considered for other similar vacant positions at NHSRC."
+ ],
+ "page_errors": [],
+ "evidence": [
+  {"fact": "NHSRC under NHM, MoHFW; 8 divisions", "where": "ToR page 1"},
+  {"fact": "Based at IT Division, NHSRC, New Delhi; consultancy", "where": "ToR, Duration and Location"},
+  {"fact": "Qualification, 3 yrs experience, age 40", "where": "ToR, Qualifications & Experience"},
+  {"fact": "Rs 40,000-70,000; benefits; contract till 31 Mar 2029", "where": "ToR, Remuneration/Other Benefits"},
+  {"fact": "Last date 5 January 2027, online only", "where": "ToR, How to apply"}
+ ],
+ "not_found": ["advertisement number", "advertisement date", "application fee", "interview date", "age relaxation"]
+}

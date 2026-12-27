@@ -1,0 +1,62 @@
+{
+ "id": 6547,
+ "source_url": "https://bpsc.bihar.gov.in/wp-content/uploads/BPSC_content/Notices/Advertisement-262026-District-Art-Culture-Officer-Art-Culture-Dept_BP",
+ "org_full": "Bihar Public Service Commission (BPSC), for the Art & Culture Department, Government of Bihar",
+ "org_about": "The Bihar Public Service Commission (BPSC) conducts recruitment for the Government of Bihar and is located at 15, Nehru Path (Bailey Road), Patna – 800001. This advertisement fills posts of District Art and Culture Officer (Bihar Kala Evam Sanskriti Sewa) under the Art & Culture Department, Bihar.",
+ "state": "Bihar",
+ "posting_area": null,
+ "advt_no": "26/2026",
+ "advt_date": "2026-12-07",
+ "posts_total": 4,
+ "post_breakdown": [{"post": "District Art and Culture Officer (Bihar Kala Evam Sanskriti Sewa)", "count": 4}],
+ "category_breakdown": [{"category": "UR", "count": 1}, {"category": "EWS", "count": 0}, {"category": "SC", "count": 2}, {"category": "ST", "count": 0}, {"category": "EBC", "count": 1}, {"category": "BC", "count": 0}, {"category": "BC Women", "count": 0}, {"category": "PwBD – Deaf & Hard of hearing (DD), within UR", "count": 1}],
+ "pay": {"text": "वेतन स्तर-6 पे मैट्रिक्स-35400-112400/- (Pay Level-6, Pay Matrix 35400-112400)", "level": "Level-6", "basic_min": 35400, "basic_max": 112400, "scale_type": "state_matrix"},
+ "age": {"cutoff_date": "2026-08-01", "min": 21, "max": [{"category": "UR (Male)", "max": 37}, {"category": "BC/EBC (Male & Female) and UR Female", "max": 40}, {"category": "SC/ST (Male & Female)", "max": 42}], "notes": "Candidates who fell within the maximum age limit at any time from 01.08.2021 to 01.08.2026 are also eligible. Bihar Govt regular employees: 5 years relaxation (only if they have not used 5 attempts). Divyang: 10 years. Ex-servicemen: 3 years plus period of defence service, actual age not above 57 on date of application."},
+ "domicile_rule": "Reservation benefits (including 35% horizontal reservation for women, 4% for divyang and the reduced 32% qualifying marks) are available only to native residents (mool niwasi) of Bihar; others apply as unreserved.",
+ "education": "Graduation from any recognised university, in addition to the post graduation Diploma in Dramatic Arts or P.G. in Theatre/Dramatics, post-graduation or equivalent degree in dance/music/fine arts/art history.",
+ "physical_standards": null,
+ "selection_stages": [
+  {"stage": "Preliminary Examination", "details": "Objective General Studies, 150 marks, 2 hours; screening only, marks not added; candidates 10 times the vacancies called for Mains"},
+  {"stage": "Mains (Written) Examination", "details": "General Hindi 100 (qualifying, 30%), General Studies Paper 1 and Paper 2 (100 each, 3 hours each), History of Art & Art Tradition of Bihar 100, Art Management 100"},
+  {"stage": "Interview", "details": "100 marks; candidates 2.5 times the vacancies called on Mains marks; final merit on Mains + Interview"}
+ ],
+ "exam_pattern": [
+  {"part": "Prelims – General Studies (objective, MCQ with 5 options A-E)", "questions": null, "marks": 150},
+  {"part": "Mains – General Hindi (qualifying)", "questions": null, "marks": 100},
+  {"part": "Mains – General Studies Paper 1", "questions": null, "marks": 100},
+  {"part": "Mains – General Studies Paper 2", "questions": null, "marks": 100},
+  {"part": "Mains – History of Art and Art Tradition of Bihar", "questions": null, "marks": 100},
+  {"part": "Mains – Art Management", "questions": null, "marks": 100},
+  {"part": "Interview", "questions": null, "marks": 100}
+ ],
+ "exam_duration": "Prelims 2 hours; Mains General Hindi 3 hours; GS Paper 1 and 2 – 3 hours each",
+ "negative_marking": "In Prelims each question has five options; option (E) must be marked if not answering. If none of the five options is marked, 1/3 mark is deducted for that unanswered question.",
+ "qualifying_marks": "Prelims and Mains: General 40%, EBC 34%, BC 36.5%, SC/ST, women and divyang 32% (reduced marks only for Bihar natives). General Hindi: 30% (not counted for merit).",
+ "fee": [{"category": "All candidates", "amount": "Rs. 100/- plus bank charges"}, {"category": "Candidates not entering Aadhaar No. as ID", "amount": "Additional Rs. 200/- biometric fee"}],
+ "key_dates": [
+  {"event": "Advertisement date", "date": "2026-12-07"},
+  {"event": "Fee payment / online application start", "date": "2026-12-23"},
+  {"event": "Last date of fee payment", "date": "2027-01-21"},
+  {"event": "Last date of online application", "date": "2027-01-22"}
+ ],
+ "documents": ["Matric certificate (DOB proof)", "Graduation certificate and marksheet", "Post-graduation certificate and marksheet", "EBC non-creamy layer certificate", "SC caste and permanent residence certificate", "Disability certificate in prescribed format", "Scribe: Annexure-I certificate and Annexure-II affidavit", "Age relaxation certificate for Bihar govt servants / ex-servicemen", "NOC if employed under Central/State Govt", "Photo ID", "4 recent passport size photographs", "Hard copy of Mains online application"],
+ "photo_signature": "Live photo captured by webcam during application; one Hindi and one English signature to be uploaded (pixel limits in notice); keep four copies of the same photograph.",
+ "gotchas": [
+  "One Time Registration (OTR) on bpsconline.bihar.gov.in is mandatory before applying.",
+  "Fee must be paid by 21.01.2027, one day before the application deadline of 22.01.2027.",
+  "All certificates must be issued on or before 22.01.2027; later certificates are not accepted.",
+  "Married women claiming reservation need caste/residence/non-creamy-layer certificates in father's name and address, not husband's.",
+  "In Prelims, leaving all five options blank costs 1/3 mark – mark option (E) instead.",
+  "No hard copy is to be sent to the Commission; Aadhaar, mobile, email and DOB cannot be corrected after OTR."
+ ],
+ "page_errors": [],
+ "evidence": [
+  {"fact": "Advt 26/2026 dated 07.12.2026, 4 posts UR1 SC2 EBC1; DD 1 in UR", "where": "notice page 1"},
+  {"fact": "Level-6 35400-112400; education; age as on 01.08.2026", "where": "notice page 1"},
+  {"fact": "Age relaxations; Prelims 150 marks 2 hrs; negative 1/3 for unanswered; 10x", "where": "notice page 2"},
+  {"fact": "Mains papers; interview 100; 2.5x; reservation only for Bihar natives", "where": "notice page 3"},
+  {"fact": "Certificates by 22.01.2027; DV documents", "where": "notice page 4"},
+  {"fact": "Fee Rs 100, Rs 200 biometric; dates 23.12.2026-22.01.2027; OTR", "where": "notice page 5"}
+ ],
+ "not_found": ["posting district", "exam date", "number of questions in Prelims"]
+}

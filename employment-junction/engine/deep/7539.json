@@ -1,0 +1,101 @@
+{
+ "id": 7539,
+ "source_url": "https://mnnit.ac.in/images/newstories/2026/Project_Project/upload_C2S_Project_Staff_(RA-I)_Advertisment_14_12_2026.pdf",
+ "org_full": "Motilal Nehru National Institute of Technology (MNNIT) Allahabad, Prayagraj - Department of Electronics & Communication Engineering",
+ "org_about": "MNNIT Allahabad is a National Institute of Technology at Prayagraj - 211004, Uttar Pradesh. This advertisement is issued by its Department of Electronics & Communication Engineering for a Chips to Start-up (C2S) project sponsored by the Ministry of Electronics & Information Technology, Govt. of India.",
+ "state": "Uttar Pradesh",
+ "posting_area": "ECE Department, MNNIT Allahabad, Prayagraj (C2S project)",
+ "advt_no": "07/ECED/C2S/Project Staff/2026",
+ "advt_date": "2026-12-14",
+ "posts_total": 1,
+ "post_breakdown": [
+  {
+   "post": "Research Associate-I (RA-I), C2S project 'Design and Fabrication of Digitally Assisted CMOS Transmitter Frontend for Indian Long Range (i-LoRa) Application'",
+   "count": 1
+  }
+ ],
+ "category_breakdown": null,
+ "pay": {
+  "text": "Rs. 58,000/- (consolidated) + Applicable HRA (for RA-I) per month",
+  "level": "Research Associate-I fellowship",
+  "basic_min": 58000,
+  "basic_max": 58000,
+  "scale_type": "stipend"
+ },
+ "age": {
+  "cutoff_date": null,
+  "min": null,
+  "max": [],
+  "notes": "No age limit stated."
+ },
+ "domicile_rule": null,
+ "education": "Ph.D. in Engineering (Digital/Analog/RF/Mixed-mode Circuit Design and related areas) OR M.E./M.Tech. in VLSI Design/Embedded Systems and related areas with 03 years of research, teaching and design & development experience and at least one research paper in an SCI journal. Desired: OS (Windows/Linux/CentOS/RHEL), server handling, network file system, Cadence/Synopsys/Mentor Graphics/Xilinx Vivado EDA tools; Digital/Analog/RF/Mixed-mode circuit design, HDL coding.",
+ "physical_standards": null,
+ "selection_stages": [
+  {
+   "stage": "Shortlisting",
+   "details": "CI may restrict candidates called for interview based on qualifications and experience higher than the minimum."
+  },
+  {
+   "stage": "Interview",
+   "details": "Only shortlisted candidates intimated by email; original certificates/mark-sheets/experience certificate verified at interview."
+  }
+ ],
+ "exam_pattern": [],
+ "exam_duration": null,
+ "negative_marking": null,
+ "qualifying_marks": null,
+ "fee": [],
+ "key_dates": [
+  {
+   "event": "Advertisement date",
+   "date": "2026-12-14"
+  },
+  {
+   "event": "Last date to apply (upload via Google Form)",
+   "date": "2026-12-31"
+  }
+ ],
+ "documents": [
+  "Filled application form (Annexure-B) printed and uploaded",
+  "Brief resume/CV/bio-data",
+  "Supporting documents",
+  "List of journal/conference publications with DOI (separate page)",
+  "Latest passport size photo on form",
+  "Original certificates/mark-sheets/experience certificate at interview"
+ ],
+ "photo_signature": "Latest passport size photo pasted on the form; candidate signature on declaration. No size specs given.",
+ "gotchas": [
+  "The M.Tech route needs both 3 years of experience AND at least one SCI-journal paper.",
+  "Application form (Annexure-B) must be printed, filled and uploaded with the CV - the Google Form alone is not the application.",
+  "Interview call only by email to shortlisted candidates.",
+  "No TA/DA for the interview.",
+  "Selected candidate is expected to join immediately.",
+  "Hostel/mess only on payment and subject to availability."
+ ],
+ "page_errors": [],
+ "evidence": [
+  {
+   "fact": "Advt no./date",
+   "where": "notice page 1"
+  },
+  {
+   "fact": "Rs 58,000 + HRA",
+   "where": "notice page 1"
+  },
+  {
+   "fact": "Last date 31 December 2026",
+   "where": "notice page 1 and 2"
+  },
+  {
+   "fact": "Terms 1-6",
+   "where": "notice page 1"
+  }
+ ],
+ "not_found": [
+  "age limit",
+  "application fee",
+  "interview date",
+  "category-wise reservation"
+ ]
+}

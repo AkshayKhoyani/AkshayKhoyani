@@ -1,0 +1,136 @@
+{
+ "id": 1906,
+ "source_url": "https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/11/20261117947374675.pdf (Advt 84, 17.11.2026); corrigendum 04.12.2026: https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/12/20261204656404950.pdf ; corrigendum 16.12.2026: https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/12/202612161817547785.pdf (all linked from sssc.uk.gov.in)",
+ "org_full": "Uttarakhand Subordinate Service Selection Commission (Uttarakhand Adhinasth Sewa Chayan Ayog)",
+ "org_about": "UKSSSC is the Uttarakhand state commission that selects candidates for Group 'C' posts outside the purview of the Uttarakhand Public Service Commission. Its office is at Thano Road / Raipur, near Maharana Pratap Sports College, Raipur, Dehradun-248008, with website www.sssc.uk.gov.in. This advertisement recruits uniformed constables (Group 'C') for the Uttarakhand Police, Forest, Prisons, Secretariat Administration, Excise and Transport departments.",
+ "state": "Uttarakhand",
+ "posting_area": "Posts under various Uttarakhand Government departments (Uttarakhand Police district police and PAC/IRB, Fire Service under Police, Forest Department, Prison Administration and Reform Services, Secretariat Administration-3, Excise, Transport). Post/department is allotted on merit and the candidate's post-wise preference (para 20(7)). No district-wise posting is stated.",
+ "advt_no": "84/UKSSSC/2026 (84/U0A0Se0Ch0Aa0/2026)",
+ "advt_date": "2026-11-17",
+ "posts_total": 1684,
+ "post_breakdown": [
+  {"post": "Constable, Uttarakhand District Police (Male)", "count": 464},
+  {"post": "Constable, Uttarakhand PAC/IRB (Male)", "count": 284},
+  {"post": "Constable, Uttarakhand District Police (Female)", "count": 238},
+  {"post": "Fireman (Agnishamak) (Male/Female), Uttarakhand Police", "count": 201},
+  {"post": "Forest Guard (Van Arakshi), Forest Department", "count": 171},
+  {"post": "Special Tiger Guards, Forest Department", "count": 75},
+  {"post": "Jail Warder (Bandirakshak), Prison Administration and Reform Services", "count": 117},
+  {"post": "Women Jail Warder (Mahila Bandirakshak)", "count": 27},
+  {"post": "Secretariat Guard (Sachivalaya Rakshak), Secretariat Administration-3 (revised from 54 by corrigendum 16.12.2026)", "count": 44},
+  {"post": "Excise Constable (Abkari Sipahi), Excise Department", "count": 45},
+  {"post": "Transport Constable (Parivahan Arakshi), Transport Department", "count": 18}
+ ],
+ "category_breakdown": [
+  {"category": "Unreserved (computed from post tables, after 16.12.2026 corrigendum)", "count": 994},
+  {"category": "SC (Uttarakhand)", "count": 282},
+  {"category": "ST (Uttarakhand)", "count": 52},
+  {"category": "OBC (Uttarakhand)", "count": 193},
+  {"category": "EWS", "count": 163}
+ ],
+ "pay": {"text": "Rs 21,700 - Rs 69,100 (Level-03) for all posts", "level": "Level-03", "basic_min": 21700, "basic_max": 69100, "scale_type": "state_matrix"},
+ "age": {"cutoff_date": "2026-07-01", "min": 18, "max": [
+   {"category": "District Police (M/F), PAC/IRB, Fireman - General (born 02.07.2001 to 01.07.2008)", "max": 25},
+   {"category": "Forest Guard, Special Tiger Guards - General (revised by corrigendum 04.12.2026; born 02.07.1998 to 01.07.2008)", "max": 28},
+   {"category": "Secretariat Guard, Transport Constable - General (born 02.07.1996 to 01.07.2008)", "max": 30},
+   {"category": "Excise Constable - General (born 02.07.1991 to 01.07.2008)", "max": 35},
+   {"category": "Jail Warder, Women Jail Warder - General (min age 21; born 02.07.1991 to 01.07.2005)", "max": 35}
+  ], "notes": "Minimum 18 years for all posts except Jail Warder/Women Jail Warder (21). Relaxations: Uttarakhand SC/ST/OBC +5 years; Uttarakhand divyang +10 years (Group C); dependants of Uttarakhand freedom fighters +5 years; Uttarakhand ex-servicemen may deduct armed-forces service, resulting age not more than 3 years above the limit; Home Guards with 3 years regular service on 01.07.2026 +5 years, only for District Police (M/F) and PAC/IRB."},
+ "domicile_rule": "Para 11: candidate must meet any one of: (a) registration at an employment office in Uttarakhand by the last date; (b) Uttarakhand domicile/permanent residence certificate; (c) High School and Intermediate passed from recognised institutions in Uttarakhand. Employees of Uttarakhand state services need no employment-office registration; ex-servicemen registered with a District Sainik Kalyan office are treated as registered. Reservation (vertical and horizontal) is not available to candidates who are not domiciles of Uttarakhand (para 17 xiv).",
+ "education": "Intermediate (12th) or equivalent. Exact wording varies by post: Police/PAC - Intermediate recognised by Uttarakhand School Education Board, Ramnagar; Fireman - Intermediate of UP Board/Uttarakhand Board or equivalent; Forest/Tiger Guard - Intermediate from a board established by law in India or recognised school in Uttarakhand; Jail Warder - Intermediate from Uttarakhand School Education Board or equivalent; Secretariat Guard/Excise/Transport - Intermediate (Uttarakhand/UP board) or government-recognised equivalent. Preferential: 2 years in Territorial Army, or NCC 'B' or 'C' certificate.",
+ "physical_standards": [
+  {"group": "Male Gen/SC/OBC (Police, PAC/IRB, Jail, Secretariat, Excise, Transport)", "height_cm": "165", "chest_cm": "78.8 unexpanded / 83.8 expanded", "run": "5 km: 32-34:00 min = 24 marks ... 21-23:59 min = 40 marks"},
+  {"group": "Male ST / Male Hill area (same posts)", "height_cm": "157.5 (ST), 160 (Hill)", "chest_cm": "76.5 / 81.5", "run": "same as above"},
+  {"group": "Female Gen/SC/OBC (same posts)", "height_cm": "152 (ST and Hill 147)", "chest_cm": "N/A; minimum weight 45 kg", "run": "2 km: 15-17:00 min = 15 marks ... 10-10:59 min = 30 marks; shuttle 25x4 m: 30 s = 15 ... 26 s = 30"},
+  {"group": "Fireman Male", "height_cm": "165 (ST 157.5, Hill 160)", "chest_cm": "78.8 / 84.3 (ST/Hill 76.5 / 82)", "run": "90 m with 65 kg weight: 65-69 s = 10 ... 40-44 s = 20; rope climb in 120 s: 10-11.99 ft = 10 ... 20 ft+ = 20"},
+  {"group": "Fireman Female", "height_cm": "152 (ST/Hill 147)", "chest_cm": "N/A; minimum weight 45 kg", "run": "90 m with 45 kg weight: 65-69 s = 10 ... 40-44 s = 20; rope climb 120 s: 8-9.99 ft = 5 ... 18 ft+ = 10; shuttle 25x4 m"},
+  {"group": "Forest Guard / Special Tiger Guard Male", "height_cm": "163 (ST 152, Hill 152)", "chest_cm": "78.8 / 83.8 (ST/Hill 76.5 / 81.5)", "run": "25 km within 4 hours (40 marks)"},
+  {"group": "Forest Guard / Special Tiger Guard Female", "height_cm": "150 (ST 145, Hill 145)", "chest_cm": "N/A; minimum weight 45 kg", "run": "14 km within maximum 4 hours (30 marks); shuttle 25x4 m"}
+ ],
+ "selection_stages": [
+  {"stage": "Physical Standard Test and Physical Efficiency Test", "details": "PET of 100 marks; events: cricket ball throw (M 50 m = 10 ... 70 m+ = 20; F 16 m = 10 ... 32 m+ = 20), long jump (M 13 ft = 10 ... 18 ft+ = 20; F 8 ft = 10 ... 13 ft+ = 20), chin-ups for men (5 = 10 ... 10 = 20), run/walk, shuttle race for women; minimum marks required in every event, else disqualified. Conducted under Uttarakhand Uniformed Constable Direct Recruitment Selection Procedure Rules 2025 as amended 2026."},
+  {"stage": "Written competitive exam", "details": "100 marks, objective MCQ, offline OMR, 2 hours, only for those who pass PST/PET"},
+  {"stage": "Final merit", "details": "PET 25% weight + written exam 75% weight; tie: higher written marks, then older candidate, then Territorial Army 2 years / NCC B or C"},
+  {"stage": "Document verification and medical exam", "details": "Document scrutiny after written exam; medical fitness incl. vision 6/6 and 6/9 without glasses"}
+ ],
+ "exam_pattern": [
+  {"part": "Written objective test on subjects related to the post's educational qualification (syllabus to be notified separately)", "questions": 100, "marks": 100}
+ ],
+ "exam_duration": "2 hours",
+ "negative_marking": "1/4 mark deducted per wrong answer; more than one answer marked counts as wrong; no penalty for unanswered questions; whitener/cutting on OMR also attracts negative marking.",
+ "qualifying_marks": "Written exam: 45% for Unreserved, EWS and OBC; 35% for SC and ST. PET: minimum marks in each event.",
+ "fee": [
+  {"category": "Unreserved / Uttarakhand OBC", "amount": "Rs 300"},
+  {"category": "Uttarakhand SC / Uttarakhand ST / EWS", "amount": "Rs 150"},
+  {"category": "Uttarakhand Divyang", "amount": "Rs 150"},
+  {"category": "Orphan", "amount": "Rs 0"}
+ ],
+ "key_dates": [
+  {"event": "Advertisement published", "date": "2026-11-17"},
+  {"event": "Original online application window (superseded)", "date": "2026-11-25 to 2026-12-25"},
+  {"event": "Corrigendum No. 2903 (age for Forest/Tiger Guard + new dates)", "date": "2026-12-04"},
+  {"event": "Online application start (revised)", "date": "2026-12-08"},
+  {"event": "Online application last date (revised)", "date": "2026-12-30"},
+  {"event": "Application correction window (revised)", "date": "2026-12-31 to 2027-01-02"},
+  {"event": "Corrigendum No. 3011 (Secretariat Guard 54 to 44)", "date": "2026-12-16"},
+  {"event": "Tentative date of written competitive exam", "date": "2027-04-04"}
+ ],
+ "documents": [
+  "High School certificate (for name and date of birth; no other DOB proof accepted)",
+  "Aadhaar card, both sides",
+  "Vertical/horizontal reservation category/sub-category certificates in the formats of Appendix 2(ka)-2(cha), 3",
+  "Hill area certificate (for physical relaxation) and ST certificate - upload with form and produce at physical test",
+  "EWS certificate issued between 01.04.2026 and the last date of application",
+  "OBC certificate valid (3 years from issue) on the last date",
+  "Home Guard service certificate from District Commandant Home Guards (age relaxation)",
+  "No Objection Certificate from employer for serving government/PSU employees",
+  "Employment office registration proof or Uttarakhand domicile certificate or 10th/12th from Uttarakhand",
+  "Affidavit for state-movement agitator quota about earlier use of the quota"
+ ],
+ "photo_signature": "Photo captured live by camera with face detection; signature and left thumb impression each 150w x 100H px in JPG/JPEG.",
+ "gotchas": [
+  "Physical test comes first and carries marks; failing the minimum in any single PET event disqualifies you (pages 4-16).",
+  "Jail Warder needs minimum age 21, unlike other posts (page 9; para 10 ii).",
+  "Hill-area and ST height/chest relaxation counts only if the certificate is uploaded in the online form and produced at the physical test (page 16, Note 1).",
+  "One Aadhaar can be used only once; multiple applications are all cancelled - to fix a mistake, cancel and reapply before the last date, losing the first fee (para 18 i; para 20(3)).",
+  "Selected police constables, PAC/IRB and firemen must sign a 5-year service bond; leaving earlier means repaying training cost and stipend/salary (para 07, page 17).",
+  "Wrong roll number or booklet series on the OMR sheet means the sheet is not evaluated; original and duplicate OMR copies must be handed in (para 08 iv, ix).",
+  "Name, parents' names, age and exam centre cannot be changed in the edit window (para 20(8))."
+ ],
+ "page_errors": [
+  "Meta SEO title and description say '1694 Posts'; after corrigendum 3011 dated 16.12.2026 the total is 1684 (Secretariat Guard reduced from 54 to 44). The page body already says 1,684.",
+  "Quick Summary shows 'Start Date 25 November 2026'; corrigendum 2903 dated 04.12.2026 sets the online application start as 08.12.2026 (the page's own header line says 08.12.2026).",
+  "Hindi summary says 1,694 posts and that applications started 25 November 2026; correct values are 1,684 posts and start 08.12.2026 (corrigenda 04.12.2026 and 16.12.2026).",
+  "Page says 'Register on ukssscrecruitment.in'; the advertisement itself (page 1, para 02) names www.sssc.uk.gov.in for online application. The official site sssc.uk.gov.in does link to ukssscrecruitment.in for this advertisement, so this is not wrong, only worth phrasing as 'via sssc.uk.gov.in (links to ukssscrecruitment.in)'."
+ ],
+ "evidence": [
+  {"fact": "Advt 84 dated 17.11.2026, 1694 posts, original dates 25.11-25.12.2026, correction 28-30.12.2026, exam by 04.04.2027", "where": "advertisement page 1"},
+  {"fact": "Post-wise vacancies and Level-03 pay Rs 21,700-69,100", "where": "advertisement pages 1-2"},
+  {"fact": "Two-stage selection: PST/PET then 100-mark offline objective exam", "where": "advertisement page 2, para 03"},
+  {"fact": "Police/PAC category tables, ages 18-25, physical standards", "where": "advertisement pages 2-4"},
+  {"fact": "Fireman table, chest 84.3/82, 90 m weighted run and rope climb", "where": "advertisement pages 5-6"},
+  {"fact": "Forest/Tiger Guard tables, height 163/150, 25 km and 14 km in 4 hours", "where": "advertisement pages 7-8"},
+  {"fact": "Jail Warder 21-35", "where": "advertisement page 9"},
+  {"fact": "Secretariat Guard 18-30 (original 54 posts)", "where": "advertisement page 11"},
+  {"fact": "Excise Constable 18-35, 45 posts (SC 8, UR 37)", "where": "advertisement page 13"},
+  {"fact": "Transport Constable 18 posts, 18-30", "where": "advertisement pages 14-15"},
+  {"fact": "PET 25% + written 75% merit; hill/ST certificate rule; vision 6/6, 6/9", "where": "advertisement page 16"},
+  {"fact": "5-year bond; written exam rules, 45%/35% qualifying, 1/4 negative", "where": "advertisement page 17"},
+  {"fact": "Tie-break order; age cutoff 01.07.2026 and birth-date windows; relaxations", "where": "advertisement page 18"},
+  {"fact": "Para 11 eligibility (employment exchange / domicile / 10th+12th in Uttarakhand)", "where": "advertisement pages 18-19"},
+  {"fact": "Reservation SC 19%, ST 4%, OBC 14%, EWS 10%; women 30%, ex-servicemen 5%, FF dependants 2%, divyang 4%, orphans 5%, sportspersons 4%, agitators 10%, home guards 5%", "where": "advertisement pages 20-21"},
+  {"fact": "EWS certificate 01.04.2026 to last date; OBC certificate valid 3 years", "where": "advertisement page 21"},
+  {"fact": "Non-domiciles get no reservation", "where": "advertisement page 23, para 17 xiv"},
+  {"fact": "Aadhaar once, live photo, signature/thumb 150x100 px, payment modes, 'Completed' status", "where": "advertisement page 24, para 18"},
+  {"fact": "Fee 300/150/150/0", "where": "advertisement pages 24-25, para 19"},
+  {"fact": "Answer-key objection Rs 50 per question", "where": "advertisement page 26-27, para 20(18)"},
+  {"fact": "Forest/Tiger Guard age 18-28; new dates 08.12-30.12.2026, correction 31.12.2026-02.01.2027", "where": "corrigendum No. 2903 dated 04.12.2026"},
+  {"fact": "Secretariat Guard 44 posts: SC 10, ST 1, OBC 6, EWS 6, UR 21", "where": "corrigendum No. 3011 dated 16.12.2026"}
+ ],
+ "not_found": [
+  "Detailed written exam syllabus (advertisement says it will be notified separately)",
+  "Exact dates of PST/PET",
+  "District-wise posting",
+  "Category-wise total for the whole advertisement (computed by summing post tables, not stated)"
+ ]
+}

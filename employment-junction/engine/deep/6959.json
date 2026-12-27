@@ -1,0 +1,42 @@
+{
+ "id": 6959,
+ "source_url": "https://iifm.ac.in/uploads/files/ADVTDEPU.pdf",
+ "org_full": "Indian Institute of Forest Management (IIFM), Bhopal",
+ "org_about": "The Indian Institute of Forest Management is an autonomous academic institution under the Ministry of Environment, Forest and Climate Change, Government of India. It is located at Post Box No. 01(357), Nehru Nagar, Bhopal - 462003, Madhya Pradesh.",
+ "state": "Madhya Pradesh",
+ "posting_area": "IIFM, Bhopal",
+ "advt_no": "IIFM/PERS/PSC-80/2026",
+ "advt_date": null,
+ "posts_total": 9,
+ "post_breakdown": [{"post": "Assistant Manager (Horticulture)", "count": 1}, {"post": "Sr. Library & Information Assistant", "count": 2}, {"post": "Assistant Gr. I", "count": 6}],
+ "category_breakdown": [],
+ "pay": {"text": "Assistant Manager (Horticulture) Level-8; Sr. Library & Information Assistant Level-6; Assistant Gr. I Level-6 (as per 7th CPC). Pay as per 7th CPC plus allowances and other facilities as per IIFM's rules.", "level": "Level-8 / Level-6 (7th CPC)", "basic_min": null, "basic_max": null, "scale_type": "central_7cpc"},
+ "age": {"cutoff_date": null, "min": null, "max": [{"category": "All posts", "max": 55}], "notes": "Maximum age 55 years as on the date of release of the advertisement."},
+ "domicile_rule": "Deputation only: open to officers under the Central Government, its autonomous organisations or State/UT Governments.",
+ "education": "Assistant Manager (Horticulture): officers with Master's degree in Horticulture or equivalent, holding analogous posts on regular basis or with 5 years regular service on a relevant post in Level 7 (pre-revised Rs.9300-34800 + GP 4600). Sr. Library & Information Assistant: officers holding analogous posts on regular basis. Assistant Gr. I: officers holding analogous posts on regular basis, or with 3 years regular service as Assistant in Level 5 (pre-revised Rs.5200-20200 + GP 2800).",
+ "physical_standards": null,
+ "selection_stages": [],
+ "exam_pattern": [],
+ "exam_duration": null, "negative_marking": null, "qualifying_marks": null,
+ "fee": [],
+ "key_dates": [{"event": "Start date shown on IIFM vacancies page", "date": "2026-10-23"}, {"event": "Original last date", "date": "30 days from the date of advertisement"}, {"event": "Last date extended (Corrigendum Notice-I)", "date": "2026-12-10"}, {"event": "Last date extended second time (Corrigendum Notice-II)", "date": "2026-12-26"}],
+ "documents": ["Application in prescribed format (from https://iifm.ac.in/vacancies) forwarded through proper channel", "ACRs of the preceding five years", "Vigilance Clearance certificate from the competent authority"],
+ "photo_signature": null,
+ "gotchas": [
+  "Deputation posts: only serving officers of Central/State/UT Governments or their autonomous organisations can apply; freshers cannot.",
+  "Application must be forwarded through proper channel, with ACRs of the preceding five years and vigilance clearance.",
+  "Hard copy only; last date extended twice, now 26.12.2026 (Corrigendum-II).",
+  "Write 'Application for the post of ---- on deputation' on the envelope.",
+  "Maximum age 55 years as on the date of release of the advertisement.",
+  "Deputation period is three years."
+ ],
+ "page_errors": [],
+ "evidence": [
+  {"fact": "Advt IIFM/PERS/PSC-80/2026; posts 1/2/6; Level 8/6; deputation 3 years", "where": "notice page 2 (English), page 1 (Hindi)"},
+  {"fact": "Eligibility, age 55, documents, address, 30-day deadline", "where": "notice page 2"},
+  {"fact": "Last date extended to 10/12/2026", "where": "https://iifm.ac.in/uploads/files/Corrigendum_Notice-I.pdf"},
+  {"fact": "Last date extended second time to 26.12.2026", "where": "https://iifm.ac.in/uploads/files/CorrigendumII.pdf"},
+  {"fact": "Listing start date 23-10-2026, last date 26-12-2026", "where": "https://iifm.ac.in/vacancies (listing)"}
+ ],
+ "not_found": ["printed advertisement date", "application fee", "selection procedure", "category reservation", "pay ranges in rupees (only levels given)"]
+}

@@ -1,0 +1,291 @@
+{
+ "id": 6580,
+ "source_url": "https://bankofbaroda.bank.in/-/media/Project/BOB/CountryWebsites/India/Career/2026/26-12/Detailed-Advertisement-07-25.pdf",
+ "org_full": "Bank of Baroda",
+ "org_about": "Bank of Baroda, a public sector bank; this advertisement recruits professionals on fixed-term contractual engagement for its IT, Baroda Cash Management Services, HRM, Information Security and Digital Banking departments.",
+ "state": "All India",
+ "posting_area": "Any office/branch of the Bank in India, as per Bank's requirement",
+ "advt_no": "BOB/HRM/REC/ADVT/2026/21",
+ "advt_date": null,
+ "posts_total": 138,
+ "post_breakdown": [
+  {
+   "post": "AVP I - AI Engineer (Information Technology) (age 25-35)",
+   "count": 15
+  },
+  {
+   "post": "AVP I - Acquisition & Relationship Manager (Baroda Cash Management Services) (age 23-35)",
+   "count": 9
+  },
+  {
+   "post": "Dy. Manager - PeopleSoft Technical Developer - HRMS (age 26-35)",
+   "count": 3
+  },
+  {
+   "post": "AVP I - Cybersecurity Risk Analyst (age 28-38)",
+   "count": 2
+  },
+  {
+   "post": "AVP I - Threat Hunting Expert (age 28-38)",
+   "count": 2
+  },
+  {
+   "post": "Dy. Vice President - Deputy SOC Head (age 35-45)",
+   "count": 1
+  },
+  {
+   "post": "Dy. Manager - Digital Support (age 25-40)",
+   "count": 13
+  },
+  {
+   "post": "Dy. Manager - Debit Card Support (age 25-40)",
+   "count": 13
+  },
+  {
+   "post": "Dy. Manager - Digital Sales (age 25-40)",
+   "count": 14
+  },
+  {
+   "post": "Dy. Manager - ATM / Kiosk Business Unit Manager (age 25-40)",
+   "count": 7
+  },
+  {
+   "post": "Dy. Manager - Business Manager - Payment Aggregator (age 25-40)",
+   "count": 4
+  },
+  {
+   "post": "Dy. Manager - Digital Fraud Prevention Specialist (age 25-40)",
+   "count": 5
+  },
+  {
+   "post": "Dy. Manager - Digital Marketing Specialist for Analytic Management Platforms (age 25-40)",
+   "count": 2
+  },
+  {
+   "post": "Dy. Manager - Digital Marketing Specialist for Personalization Management Platforms (age 25-40)",
+   "count": 2
+  },
+  {
+   "post": "Dy. Manager - Digital Marketing Specialist for Campaign Management Platforms (age 25-40)",
+   "count": 2
+  },
+  {
+   "post": "Dy. Vice President - Digital Partnership Lead - Fintechs (age 30-45)",
+   "count": 1
+  },
+  {
+   "post": "Dy. Manager - Digital Payment - International (age 25-40)",
+   "count": 3
+  },
+  {
+   "post": "Dy. Vice President - Head - Merchant Business Acquiring (age 33-50)",
+   "count": 1
+  },
+  {
+   "post": "Dy. Manager - Merchant Acquiring Ops Team (age 25-40)",
+   "count": 10
+  },
+  {
+   "post": "Dy. Manager - New Age Mobile Banking App Product Manager (age 30-40)",
+   "count": 10
+  },
+  {
+   "post": "Dy. Manager - Project Manager (age 28-40)",
+   "count": 4
+  },
+  {
+   "post": "Dy. Manager - Start Up Business Lead - Late-Stage Startups/Fintech Engagements (age 28-40)",
+   "count": 5
+  },
+  {
+   "post": "Dy. Manager - Testing Specialist (age 25-35)",
+   "count": 3
+  },
+  {
+   "post": "Dy. Manager - Testing Specialist for Digital Products (age 25-35)",
+   "count": 4
+  },
+  {
+   "post": "Deputy Manager: Product - ONDC (age 25-35)",
+   "count": 1
+  },
+  {
+   "post": "Deputy Manager: Digital Product - CBDC (age 26-36)",
+   "count": 1
+  },
+  {
+   "post": "Deputy Manager: Product - Mobile Business Application (age 26-36)",
+   "count": 1
+  }
+ ],
+ "category_breakdown": [
+  {
+   "category": "UR",
+   "count": 74
+  },
+  {
+   "category": "OBC",
+   "count": 31
+  },
+  {
+   "category": "SC",
+   "count": 15
+  },
+  {
+   "category": "EWS",
+   "count": 13
+  },
+  {
+   "category": "ST",
+   "count": 5
+  },
+  {
+   "category": "PwBD (out of above: LD 1, HI 1, VI 1)",
+   "count": 3
+  }
+ ],
+ "pay": {
+  "text": "Remuneration will be offered based on candidate's qualifications, experience, overall suitability, last drawn salary and market benchmark for the respective positions.",
+  "level": null,
+  "basic_min": null,
+  "basic_max": null,
+  "scale_type": "negotiable contractual remuneration"
+ },
+ "age": {
+  "cutoff_date": "2026-12-01",
+  "min": null,
+  "max": [
+   {
+    "category": "General (post-wise, see post_breakdown; overall range 23 min to 50 max)",
+    "max": null
+   },
+   {
+    "category": "SC/ST relaxation",
+    "max": "+5"
+   },
+   {
+    "category": "OBC (NCL) relaxation",
+    "max": "+3"
+   },
+   {
+    "category": "PwBD relaxation",
+    "max": "Gen/EWS +10, OBC +13, SC/ST +15"
+   },
+   {
+    "category": "Ex-servicemen/Commissioned officers (min 5 yrs service) relaxation",
+    "max": "Gen/EWS +5, OBC +8, SC/ST +10"
+   }
+  ],
+  "notes": "Age limits are post-wise (min and max given per post). Upper age relaxation applies only for posts where reservation roster points are available (Para 3). No reservation for ex-servicemen in officers' cadre. Engagement valid till max age 60 or end of contract, whichever earlier."
+ },
+ "domicile_rule": "Citizen of India, or subject of Nepal/Bhutan, Tibetan refugee (before 01.01.1962) or person of Indian origin migrated from listed countries with eligibility certificate (as on 01.12.2026). Must be willing to serve anywhere in India.",
+ "education": "Post-wise. IT/Information Security/HRMS/technical product posts: full-time B.E./B.Tech/M.Tech/M.E./MCA/M.Sc in Computer Science, IT, AI/Data Science, Cyber Security or related branches (some list MCA/PGDCA); Cybersecurity Risk Analyst needs CRISC, Threat Hunting Expert needs OSCP, Deputy SOC Head needs CISSP/CISA/CISM. Cash Management, most Digital Banking and Merchant posts: graduation in any discipline. Mandatory post-qualification experience ranges from 3 years (most Dy. Manager posts) to 12 years (Deputy SOC Head, of which 10 in Information Security). Experience under 6 months in any organisation, clerical experience and teaching/training experience are not counted.",
+ "physical_standards": null,
+ "selection_stages": [
+  {
+   "stage": "Application scrutiny / shortlisting",
+   "details": "Based on qualifications, experience, domain expertise; criteria internal and confidential"
+  },
+  {
+   "stage": "Online test (if conducted)",
+   "details": "Minimum score in each test/section and total required"
+  },
+  {
+   "stage": "Psychometric test and/or Personal Interview",
+   "details": "PI minimum qualifying 60% for General/EWS, 55% for other reserved categories"
+  },
+  {
+   "stage": "Document verification",
+   "details": "Originals at interview"
+  }
+ ],
+ "exam_pattern": [],
+ "exam_duration": null,
+ "negative_marking": null,
+ "qualifying_marks": "Personal Interview: 60% General/EWS, 55% other reserved categories (Bank may vary).",
+ "fee": [
+  {
+   "category": "UR / EWS / OBC",
+   "amount": "850 (incl. GST) + payment gateway charges"
+  },
+  {
+   "category": "SC / ST / PWD / ESM/DESM / Women",
+   "amount": "175 (incl. GST) + payment gateway charges"
+  }
+ ],
+ "key_dates": [
+  {
+   "event": "Online registration starts",
+   "date": "2026-12-08"
+  },
+  {
+   "event": "Last date for submission of application and payment of fees",
+   "date": "2026-12-28"
+  },
+  {
+   "event": "Eligibility cut-off date",
+   "date": "2026-12-01"
+  }
+ ],
+ "documents": [
+  "Interview call letter printout",
+  "Proof of date of birth (birth certificate or Std X marksheet/certificate)",
+  "Photo identity proof",
+  "Semester/year-wise marksheets and degree certificates",
+  "Caste certificate (SC/ST/OBC-NCL valid on interview date), EWS Income and Asset Certificate",
+  "PwBD certificate from District Medical Board",
+  "Experience letters, CTC break-up, latest salary slips",
+  "NOC from employer if employed in Govt/PSU",
+  "Ex-servicemen discharge/service documents"
+ ],
+ "photo_signature": "Photograph 200 x 230 pixels (preferred), 20-50 KB, jpg; signature 140 x 60 pixels (preferred), 10-20 KB; documents in PDF up to 500 KB (Annexure III).",
+ "gotchas": [
+  "A candidate may apply for only one position; for multiple applications only the latest completed one is kept and other fees are forfeited (p6).",
+  "Fee is non-refundable even if no online test is held or the candidate is not shortlisted (p9).",
+  "Post-qualification experience under six months in any organisation is not counted unless it is the current job; clerical and teaching/training experience are not counted (p6-7).",
+  "Upper age relaxation applies only to posts that have reservation roster points (p8).",
+  "Dy. Manager/AVP I contracts are for 5 years (extendable up to 5 more); DVP contracts are 3 years, extendable 1 year at a time to a total of 5 (p9).",
+  "Personal Interview qualifying marks are 60% (General/EWS) and 55% (other reserved categories) (p11)."
+ ],
+ "page_errors": [],
+ "evidence": [
+  {
+   "fact": "Advt no, dates 08-12-2026 to 28-12-2026",
+   "where": "p1 header"
+  },
+  {
+   "fact": "Post-wise vacancies, age, qualification, experience; cut-off 01-12-2026",
+   "where": "p1-p6 para 1"
+  },
+  {
+   "fact": "Category-wise table, total 138 (SC15 ST5 OBC31 EWS13 UR74, PwBD 3)",
+   "where": "p7 para 3"
+  },
+  {
+   "fact": "Age relaxation",
+   "where": "p8 para 3.1"
+  },
+  {
+   "fact": "Fee 850/175",
+   "where": "p9 para 4"
+  },
+  {
+   "fact": "Remuneration and contract period",
+   "where": "p9 paras 5-6"
+  },
+  {
+   "fact": "PI qualifying 60%/55%",
+   "where": "p11 para 9.2(v)"
+  },
+  {
+   "fact": "Photo/signature specs",
+   "where": "Annexure III"
+  }
+ ],
+ "not_found": [
+  "Advertisement issue date (only registration dates given)",
+  "Pay figures / CTC",
+  "Online test pattern, marks and negative marking",
+  "Exam/interview dates"
+ ]
+}

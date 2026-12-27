@@ -1,0 +1,93 @@
+{
+ "state": "Tamil Nadu",
+ "overview": [
+  "Tamil Nadu has separate boards for almost every type of job. The Tamil Nadu Public Service Commission (TNPSC) runs the Group 1, Group 2, Group 2A and Group 4 exams. Group 4 is one of the biggest exams in the country and covers posts like Village Administrative Officer, junior assistant and typist. Candidates register once through the TNPSC One Time Registration.",
+  "Police, prison and fire service jobs go through the Tamil Nadu Uniformed Services Recruitment Board (TNUSRB), set up in 1991. Teachers for government schools, polytechnic lecturers and assistant professors in government arts colleges are chosen by the Teachers Recruitment Board (TRB). The Medical Services Recruitment Board (MRB), working since 2012, fills doctor, nurse and paramedical posts in the Health Department. The Madras High Court recruits staff for itself and the district courts.",
+  "Tamil is the defining rule. TNPSC exams carry a compulsory Tamil eligibility paper that must be passed, and TNUSRB exams have a Tamil language test too. People who studied fully in Tamil medium get 20 percent preferential allotment under a state law."
+ ],
+ "bodies": [
+  {
+   "name": "Tamil Nadu Public Service Commission",
+   "short": "TNPSC",
+   "site": "https://www.tnpsc.gov.in",
+   "recruits": "Group 1, 2, 2A and 4 services (including VAO), engineering and other posts"
+  },
+  {
+   "name": "Tamil Nadu Uniformed Services Recruitment Board",
+   "short": "TNUSRB",
+   "site": "https://www.tnusrb.tn.gov.in",
+   "recruits": "Police constables, SIs, jail warders, firemen"
+  },
+  {
+   "name": "Teachers Recruitment Board",
+   "short": "TRB",
+   "site": "https://trb.tn.gov.in",
+   "recruits": "School teachers, polytechnic lecturers, assistant professors"
+  },
+  {
+   "name": "Medical Services Recruitment Board",
+   "short": "MRB",
+   "site": "https://www.mrb.tn.gov.in",
+   "recruits": "Assistant surgeons, nurses, pharmacists and other health posts"
+  },
+  {
+   "name": "Madras High Court",
+   "short": "MHC",
+   "site": "https://www.mhc.tn.gov.in",
+   "recruits": "High Court and district court staff"
+  }
+ ],
+ "local_rules": [
+  "TNPSC exams include a compulsory Tamil eligibility test (around SSLC standard) that must be passed; only then are your other marks counted.",
+  "Candidates who studied entirely in Tamil medium get 20 percent preferential allotment under the Tamil Nadu PSTM Act, 2010.",
+  "Reservation for BC, MBC, SC, ST and BC (Muslim) is only for those holding community certificates from Tamil Nadu.",
+  "TNPSC requires One Time Registration before applying; it is valid for five years after payment of the registration fee."
+ ],
+ "prep_tips": [
+  "Study the Sangam age, the Cholas, Pallavas and Pandyas, and Thirukkural, which TNPSC asks about often.",
+  "Learn the Dravidian movement: the Justice Party, Periyar and the Self-Respect Movement, and social reform in Tamil Nadu.",
+  "Prepare the TNPSC unit on development administration in Tamil Nadu, covering welfare schemes and social justice.",
+  "Practise Tamil grammar and literature for the eligibility paper; even strong candidates fail it without practice."
+ ],
+ "faq": [
+  [
+   "Can a candidate who does not know Tamil clear TNPSC?",
+   "It is very hard, because the Tamil eligibility paper must be passed and other papers are only evaluated if you clear it."
+  ],
+  [
+   "What is PSTM?",
+   "PSTM means Persons Studied in Tamil Medium. Those who studied fully in Tamil medium get 20 percent preferential allotment, with a certificate in the prescribed format."
+  ],
+  [
+   "Who recruits government school teachers in Tamil Nadu?",
+   "The Teachers Recruitment Board (TRB). It also recruits polytechnic lecturers and assistant professors in government colleges."
+  ]
+ ],
+ "verified_sites": [
+  {
+   "url": "https://www.tnpsc.gov.in",
+   "http_status": 0,
+   "note": "blocked for datacenter IPs (connection reset); official domain confirmed via web search"
+  },
+  {
+   "url": "https://www.tnusrb.tn.gov.in",
+   "http_status": 0,
+   "note": "blocked for datacenter IPs (connection reset); official domain confirmed via web search"
+  },
+  {
+   "url": "https://trb.tn.gov.in",
+   "http_status": 0,
+   "note": "blocked for datacenter IPs (connection reset); official domain confirmed via web search"
+  },
+  {
+   "url": "https://www.mrb.tn.gov.in",
+   "http_status": 0,
+   "note": "blocked for datacenter IPs (connection reset); official domain confirmed via web search"
+  },
+  {
+   "url": "https://www.mhc.tn.gov.in",
+   "http_status": 0,
+   "note": "blocked for datacenter IPs (connection reset); official domain confirmed via web search (not independently confirmed by search)"
+  }
+ ]
+}

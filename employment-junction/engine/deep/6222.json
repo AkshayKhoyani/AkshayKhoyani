@@ -1,0 +1,97 @@
+{
+ "id": 6222,
+ "source_url": "https://cihts.ac.in/wp-content/uploads/2026/12/Advertisement-03_2026.pdf",
+ "org_full": "Central Institute of Higher Tibetan Studies (CIHTS), Sarnath, Varanasi (Deemed to be University)",
+ "org_about": "The Central Institute of Higher Tibetan Studies is a Deemed to be University at Sarnath, Varanasi, Uttar Pradesh. This advertisement fills non-teaching posts in its Library, Administration and Publication departments under its Recruitment Rules 2026.",
+ "state": "Uttar Pradesh",
+ "posting_area": "CIHTS, Sarnath, Varanasi (Library, Administration and Publication departments)",
+ "advt_no": "CIHTS/Admn./Rectt./03/2026",
+ "advt_date": null,
+ "posts_total": 45,
+ "post_breakdown": [
+  {"post": "A26301 Librarian (AL-14)", "count": 1},
+  {"post": "A26302 Deputy Librarian (AL-12)", "count": 1},
+  {"post": "A26303 Editor (Publication) (L-12)", "count": 1},
+  {"post": "A26304 Deputy Registrar (L-12)", "count": 1},
+  {"post": "A26305 Assistant Librarian (AL-10)", "count": 2},
+  {"post": "A26306 Assistant Editor (Publication) (L-10)", "count": 1},
+  {"post": "A26307 Public Relation Officer (L-10)", "count": 1},
+  {"post": "B26308 Private Secretary (L-7)", "count": 1},
+  {"post": "B26309 Estate Officer (L-7)", "count": 1},
+  {"post": "B26310 Senior Assistant (L-6)", "count": 1},
+  {"post": "B26311 Senior Assistant (Special) (L-6)", "count": 1},
+  {"post": "B26312 Senior Computer Operator Grade-II (L-6)", "count": 1},
+  {"post": "B26313 Professional Assistant (L-6)", "count": 1},
+  {"post": "B26314 Professional Assistant (Special) (L-6)", "count": 2},
+  {"post": "C26315 Publication Assistant (L-5)", "count": 1},
+  {"post": "C26316 Semi Professional Assistant (L-5)", "count": 4},
+  {"post": "C26317 Semi Professional Assistant (Special) (L-5)", "count": 7},
+  {"post": "C26318 Upper Division Clerk (L-4)", "count": 1},
+  {"post": "C26319 Steno Typist (L-4)", "count": 1},
+  {"post": "C26320 Lower Division Clerk (L-2)", "count": 4},
+  {"post": "C26321 Lower Division Clerk (Special) (L-2)", "count": 5},
+  {"post": "C26322 Staff Car Driver (L-2)", "count": 2},
+  {"post": "C26323 Library Attendant (L-1)", "count": 4}
+ ],
+ "category_breakdown": [
+  {"category": "UR", "count": 34},
+  {"category": "SC", "count": 2},
+  {"category": "ST", "count": 0},
+  {"category": "OBC", "count": 6},
+  {"category": "EWS", "count": 1},
+  {"category": "PwBD", "count": 2}
+ ],
+ "pay": {"text": "7th CPC Pay Matrix: from Level-1 (Rs.18,000-56,900) for Library Attendant up to Academic Level-14 (Rs.1,44,200-2,18,200) for Librarian; allowances as admissible under GoI/Institute rules", "level": "Level-1 to Academic Level-14", "basic_min": 18000, "basic_max": 218200, "scale_type": "central_7cpc"},
+ "age": {"cutoff_date": "2027-01-04", "min": null, "max": [
+  {"category": "Librarian (preferably below)", "max": 57},
+  {"category": "Deputy Librarian", "max": 50},
+  {"category": "Editor (Publication) / Assistant Editor (Publication) (below)", "max": 60},
+  {"category": "Deputy Registrar", "max": 50},
+  {"category": "Assistant Librarian, PRO, Private Secretary, Estate Officer, Senior Assistant (incl. Special), Sr Computer Operator Gr-II, Professional Assistant (incl. Special)", "max": 40},
+  {"category": "Publication Assistant, Semi Professional Assistant (incl. Special), UDC, Steno Typist, LDC (incl. Special), Staff Car Driver", "max": 35},
+  {"category": "Library Attendant", "max": 32}
+ ], "notes": "Reckoned on the last date of online submission. Relaxation for SC/ST/OBC(NCL)/PwBD/Ex-Servicemen as per GoI/UGC instructions. Central Govt departmental candidates with 3 years' service: up to 40 years (45 SC/ST) for Group C, 5 years for Group A/B. One-time relaxation for CIHTS contract/ad-hoc/daily-wage staff per DoPT OM of 6 September 2022."},
+ "domicile_rule": "No domicile restriction stated; reservation for SC/ST/OBC (Central List NCL)/PwBD/EWS as per GoI/UGC instructions.",
+ "education": "Post-wise. Examples: LDC - Bachelor's degree + typing 35 wpm English or 30 wpm Hindi on computer; LDC (Special) - Graduate in Tibetan Buddhist Philosophy + same typing; UDC - Option I Bachelor's + 2 years as LDC in Level-2, or Option II Master's, both with typing; Steno Typist - Bachelor's + shorthand 80/70 wpm and typing 40/30 wpm; Staff Car Driver - 10+2 with valid LMV licence and 3 years' LMV driving experience; Library Attendant - 12th + Certificate in Library Science; Librarian - Master's in Library Science (55%) or Master's in Tibetan Buddhist Studies with B.Lib, 10 years' experience, Ph.D. in Tibetan Buddhist Studies, erudition in Bhoti/Sanskrit.",
+ "physical_standards": null,
+ "selection_stages": [
+  {"stage": "Written test and/or skill/typing test and/or interview", "details": "As prescribed for each post in the RR; scheme, syllabus and dates to be notified on the Institute website"},
+  {"stage": "Interview (where prescribed)", "details": "Candidates called on merit in written/skill test in the ratio 10:1 against vacancies"},
+  {"stage": "Document verification", "details": "Originals with self-attested copies; candidature provisional until verified"}
+ ],
+ "exam_pattern": null,
+ "exam_duration": null,
+ "negative_marking": null,
+ "qualifying_marks": null,
+ "fee": [
+  {"category": "UR/OBC/EWS", "amount": "Rs.1,000 (online only, non-refundable)"},
+  {"category": "Women and SC/ST/PwBD", "amount": "Exempt (SC/ST/PwBD must upload valid certificate)"}
+ ],
+ "key_dates": [
+  {"event": "Online registration opens (10 AM)", "date": "2026-12-05"},
+  {"event": "Last date for online registration and submission (11:59 PM)", "date": "2027-01-04"},
+  {"event": "Last date for receipt of hard copy (within 10 days of online last date)", "date": "2027-01-14"}
+ ],
+ "documents": ["Recent colour passport-size photograph and signature", "Proof of date of birth (Matriculation/Secondary certificate)", "Certificates and mark-sheets of all educational qualifications", "Experience certificates showing post, pay level, period and duties", "Caste/category/EWS/PwBD certificate as applicable (OBC: Central format + NCL certificate for the FY of the last date + self-declaration)", "NOC/proof of applying through proper channel for in-service candidates", "Certificates supporting age relaxation claims", "Documents supporting desirable qualifications", "Grade-to-percentage conversion chart where applicable", "English/Hindi translation of certificates in other languages"],
+ "photo_signature": "Recent colour passport-size photograph and signature to be uploaded in legible scanned form (no size specs given)",
+ "gotchas": [
+  "Online application is not enough: the printed form with self-attested enclosures must reach the Registrar, CIHTS, Sarnath, Varanasi-221007 by Registered/Speed Post by 14.01.2027, with Advt No., Post Code, Post Name and Category on the envelope (page 11).",
+  "Separate application and separate fee for each post code; test dates clashing for multiple posts will not be rescheduled (page 12).",
+  "Eligibility and age are counted on 04.01.2027 (last date of online submission), not the hard copy date (page 12).",
+  "'Special' posts need Tibetan/Buddhist qualifications, e.g. LDC (Special) needs graduation in Tibetan Buddhist Philosophy (page 9).",
+  "In-service candidates must apply through proper channel with an NOC stating no disciplinary/vigilance proceedings are pending (page 13).",
+  "OBC candidates need an NCL certificate for the financial year in which the last date falls, plus a self-declaration (page 14)."
+ ],
+ "page_errors": [],
+ "evidence": [
+  {"fact": "Advt no., 23 post codes, category table, totals 45 (UR 34, SC 2, OBC 6, EWS 1, PwBD 2)", "where": "notice pages 1-2 (OCR checked against page images)"},
+  {"fact": "Pay levels and scales", "where": "notice pages 2-3 and post-wise tables pages 4-10"},
+  {"fact": "Post-wise age limits and qualifications", "where": "notice pages 4-10 (read from page images)"},
+  {"fact": "Dates 05.12.2026, 04.01.2027, 14.01.2027; hard copy by Registered/Speed Post", "where": "notice page 11 (read from page image)"},
+  {"fact": "Fee Rs.1,000; women/SC/ST/PwBD exempt", "where": "notice page 11"},
+  {"fact": "Separate application per post; documents; crucial date", "where": "notice page 12"},
+  {"fact": "Age relaxation rules; NOC", "where": "notice page 13"},
+  {"fact": "Selection method, 10:1 ratio, tie rules", "where": "notice page 14"}
+ ],
+ "not_found": ["advertisement issue date", "exam pattern/syllabus (to be notified)", "exam dates", "photo/signature size specifications", "ST vacancies (none)"]
+}

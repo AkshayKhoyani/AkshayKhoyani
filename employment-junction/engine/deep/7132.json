@@ -1,0 +1,121 @@
+{
+ "id": 7132,
+ "source_url": "https://cdn.s3waas.gov.in/s31141938ba2c2b13f5505d7c424ebae5f/uploads/2026/12/17969777664228.pdf (listed on https://budgam.nic.in)",
+ "org_full": "Office of the Child Development Project Officer, POSHAN Project Chadoora, Government of Jammu and Kashmir",
+ "org_about": "The Child Development Project Officer (CDPO) Chadoora runs POSHAN Project Chadoora in District Budgam under the Government of Jammu and Kashmir. The advertisement was approved by the Joint Director Poshan (letter MD/Poshan/37691-95 dated 02-12-2026) under Government Orders 222-JK(SWD) of 2022 and 103-JK(SWD) of 2023.",
+ "state": "Jammu and Kashmir",
+ "posting_area": "Anganwadi Centres of POSHAN Project Chadoora (District Budgam); candidate must reside in the electoral ward of the centre",
+ "advt_no": "Advertisement Notice No. 02 of 2026 (No. CDPO/Poshan/Chd/2026/Adv/5-6)",
+ "advt_date": "2026-12-11",
+ "posts_total": 5,
+ "post_breakdown": [
+  {
+   "post": "Sanginis (Anganwadi Workers)",
+   "count": 3
+  },
+  {
+   "post": "Sahayikas (Anganwadi Helpers)",
+   "count": 2
+  }
+ ],
+ "category_breakdown": [],
+ "pay": {
+  "text": "Engagement on Honorarium basis (amount not stated)",
+  "level": "Honorarium",
+  "basic_min": null,
+  "basic_max": null,
+  "scale_type": "other"
+ },
+ "age": {
+  "cutoff_date": null,
+  "min": 18,
+  "max": [
+   {
+    "category": "Women candidates",
+    "max": 37
+   }
+  ],
+  "notes": "Women in the age group 18-37 years; no relaxation or cut-off date stated in the notice."
+ },
+ "domicile_rule": "Must be domicile of the UT of J&K and resident of the electoral ward where the Anganwadi Centre is situated (ward voter list is proof of residence). For Workers, a 10+2 candidate from an adjoining ward / nearest ward in the Panchayat may be considered only with prior approval of the Mission Director, Mission POSHAN, if none is available in the ward. Helper selection is restricted to the ward.",
+ "education": "Anganwadi Worker: minimum 10+2, maximum graduation (higher than graduation not considered). Anganwadi Helper: minimum matriculation; if no matriculate is available in the ward, not less than 8th standard.",
+ "physical_standards": null,
+ "selection_stages": [
+  {
+   "stage": "Worker merit",
+   "details": "Weightage on marks obtained in 10+2, purely merit; tie broken in favour of higher age"
+  },
+  {
+   "stage": "Helper selection",
+   "details": "Committee selects the most destitute/needy married woman of the ward from eligible candidates; unmarried considered if no married candidate"
+  },
+  {
+   "stage": "Family of retiring AWW/AWH",
+   "details": "Eligible candidate from family of retiring AWW/AWH gets additional two percent points"
+  },
+  {
+   "stage": "Document verification",
+   "details": "Shortlisted candidates bring originals and self-attested copies"
+  }
+ ],
+ "exam_pattern": [],
+ "exam_duration": null,
+ "negative_marking": null,
+ "qualifying_marks": null,
+ "fee": [],
+ "key_dates": [
+  {
+   "event": "Commencement of submission of applications",
+   "date": "2026-12-14"
+  },
+  {
+   "event": "Last date for submission of applications",
+   "date": "2027-01-03"
+  }
+ ],
+ "documents": [
+  "Application in prescribed proforma (Annexure A)",
+  "Mark sheets/Diploma/Degree of prescribed qualification",
+  "Date of Birth/Matriculation certificate",
+  "Domicile Certificate",
+  "Unmarried certificate from Tehsildar (where required)",
+  "Two recent passport size colour photographs",
+  "Original photo ID (Aadhaar or Voter ID)",
+  "Affidavit (Annexure C)"
+ ],
+ "photo_signature": "Two recent passport size colour photographs at document verification (no specs given)",
+ "gotchas": [
+  "Only women resident in the ward of the vacant Anganwadi Centre can apply; the ward voter list is the residence proof.",
+  "If your name is in the voter list with your parents, an un-married certificate from the Tehsildar is required.",
+  "Workers with a qualification higher than graduation are not considered.",
+  "Domicile certificate and qualification must be held on or before the last date of application.",
+  "An affidavit (Annexure C) is required from all applicants."
+ ],
+ "page_errors": [
+  "Page links all six project notices (Chadoora, Zaingeer, Narbal, Budgam, Uri Sangini, Uri Sahayika) to the same PDF, which is only the Chadoora notice No. 02 of 2026 (5 posts); the other projects' notices are separate files on budgam.nic.in / baramulla.nic.in (e.g. Narbal .../2026/12/17969017008198.pdf, Zaingeer .../s3884d247c6f65a96a7da4d1105d584ddd/uploads/2026/12/17969695683827.pdf, Uri .../17969705016934.pdf and .../17969703775681.pdf)."
+ ],
+ "evidence": [
+  {
+   "fact": "3 Worker + 2 Helper = 5 posts, honorarium basis",
+   "where": "Chadoora notice page 1"
+  },
+  {
+   "fact": "Applications 14-12-2026 to 03-01-2027",
+   "where": "Chadoora notice page 1"
+  },
+  {
+   "fact": "Eligibility, age 18-37, merit rules",
+   "where": "Chadoora notice page 2"
+  },
+  {
+   "fact": "Document verification and Annexure C affidavit",
+   "where": "Chadoora notice page 3"
+  }
+ ],
+ "not_found": [
+  "honorarium amount",
+  "application fee",
+  "age cut-off date",
+  "Zaingeer/Narbal/Budgam/Uri notices not verified: the official PDFs found are scanned images and were not OCR-read within the time limit; Budgam No. 03 of 2026 PDF not located"
+ ]
+}

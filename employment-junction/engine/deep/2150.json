@@ -1,0 +1,43 @@
+{
+ "id": 2150,
+ "source_url": null,
+ "org_full": "Border Security Force (BSF), Ministry of Home Affairs, Government of India",
+ "org_about": null,
+ "state": "All India",
+ "posting_area": null,
+ "advt_no": null, "advt_date": null,
+ "posts_total": null,
+ "post_breakdown": null,
+ "category_breakdown": null,
+ "pay": null,
+ "age": null,
+ "domicile_rule": null,
+ "education": null,
+ "physical_standards": null,
+ "selection_stages": null,
+ "exam_pattern": null,
+ "exam_duration": null, "negative_marking": null, "qualifying_marks": null,
+ "fee": null,
+ "key_dates": [
+  {"event": "Main notice 'Selection of Sub-Inspector (GD) in CAPFs (except CISF and AR) through Limited Departmental Competitive Exam, 2026' posted on bsf.gov.in", "date": "2026-11-11"},
+  {"event": "Corrigendum 1 posted on bsf.gov.in", "date": "2026-11-13"},
+  {"event": "Corrigendum 2 posted on bsf.gov.in", "date": "2026-12-01"}
+ ],
+ "documents": null,
+ "photo_signature": null,
+ "gotchas": [
+  "The exam covers SI (GD) in CAPFs except CISF and Assam Rifles (per the official notice title on bsf.gov.in).",
+  "BSF has issued two corrigenda to this LDCE notice (posted 13.11.2026 and 01.12.2026); their content could not be read, so the page should tell readers to check them."
+ ],
+ "page_errors": [],
+ "evidence": [
+  {"fact": "Main notice title and posting date 11.11.2026; PDF https://d3t79nicn48uzj.cloudfront.net/bsf/custom/1794383748.pdf", "where": "https://www.bsf.gov.in/announcement.html"},
+  {"fact": "Corrigendum posted 13.11.2026; PDF .../bsf/custom/1794581995.pdf", "where": "https://www.bsf.gov.in/announcement.html"},
+  {"fact": "Corrigendum posted 01.12.2026; PDF .../bsf/custom/1796110277.pdf", "where": "https://www.bsf.gov.in/announcement.html"}
+ ],
+ "not_found": [
+  "Could not read the official notice: all BSF PDFs on d3t79nicn48uzj.cloudfront.net return HTTP 403 (CloudFront block) from this environment, with curl, Referer header and WebFetch; rectt.bsf.gov.in also returns 403. Only the official announcement listing (titles, dates, PDF links) was readable.",
+  "Therefore unverified: total 1,167 vacancies, force-wise split, Level-6 pay, eligibility (rank, service length, education, age), exam pattern, application window 12.11.2026-31.12.2026, fee, and contents of both corrigenda.",
+  "CRPF/SSB/ITBP official sites checked (crpf.gov.in, recruitment.ssb.gov.in LDCE page); no copy of this notice found; ITBP site unreachable."
+ ]
+}

@@ -1,0 +1,75 @@
+{
+ "id": 5416,
+ "source_url": "https://www.rbi.org.in/scripts/Bs_viewcontent.aspx?Id=5241",
+ "org_full": "Reserve Bank of India Services Board (RBISB), for the Reserve Bank of India",
+ "org_about": "The Reserve Bank of India Services Board conducts recruitment for the Reserve Bank of India. This advertisement is for Officers in Grade 'A' (Direct Recruit) (General) in the CSG Cadre, Panel Year 2026.",
+ "state": "All India",
+ "posting_area": "Selected candidates are liable to be posted and transferred anywhere in India.",
+ "advt_no": "RBISB/DA/03/2026-27",
+ "advt_date": "2026-12-04",
+ "posts_total": 40,
+ "post_breakdown": [{"post": "Officers in Grade 'A' (DR) (General) in CSG Cadre - PY 2026", "count": 40}],
+ "category_breakdown": [
+  {"category": "GEN/UR", "count": 17},
+  {"category": "EWS", "count": 4},
+  {"category": "OBC", "count": 10},
+  {"category": "SC", "count": 6},
+  {"category": "ST", "count": 3},
+  {"category": "PwBD (within total): B", "count": 1},
+  {"category": "PwBD (within total): C", "count": 1}
+ ],
+ "pay": {"text": "Starting basic pay Rs 62,500 p.m. in the scale Rs 62500-3600(4)-76900-4050(7)-105250-EB-4050(4)-121450-4650(1)-126100 (17 years), plus Special Allowance, Grade Allowance, DA, Local Compensatory Allowance, Special Grade Allowance, Learning Allowance and HRA as per rules. Initial monthly gross emoluments (without HRA) about Rs 1,33,730. HRA 15% of pay only if Bank accommodation is not provided.", "level": "Officer Grade 'A'", "basic_min": 62500, "basic_max": 126100, "scale_type": "other"},
+ "age": {"cutoff_date": "2026-12-01", "min": 21, "max": [
+   {"category": "GEN/EWS", "max": 28},
+   {"category": "OBC", "max": 31},
+   {"category": "SC/ST", "max": 33},
+   {"category": "PwBD GEN/EWS", "max": 38},
+   {"category": "PwBD OBC", "max": 41},
+   {"category": "PwBD SC/ST", "max": 43}
+ ], "notes": "Must be 21 and under 28 on 2026-12-01, i.e. born between 1998-12-02 and 2005-12-01. Relaxation of up to 5 years for ex-servicemen/ECOs/SSCOs with at least 5 years of military service, and for retrenched bank/Government employees registered with an Employment Exchange. Staff candidates follow RBI circulars. Cumulative relaxation is allowed only for SC/ST/OBC candidates who are also ex-servicemen or PwBD."},
+ "domicile_rule": "Citizen of India, subject of Nepal or Bhutan, Tibetan refugee who came before 1962-01-01, or person of Indian origin migrated from listed countries (the last four need a Government of India eligibility certificate). No state domicile condition.",
+ "education": "Graduation in any discipline with minimum 55% (45% for SC/ST/PwBD if post reserved for them) in aggregate of all semesters/years, OR Post-Graduation in any discipline with pass class, as on 2026-12-01. Fractions ignored (54.99% is less than 55%). CGPA conversion where the university gives none: 6.25 = 55%, 5.25 = 45%.",
+ "physical_standards": null,
+ "selection_stages": [
+  {"stage": "Online/Computer-Based Test (CBT) mode examination", "details": "2027-01-18; detailed scheme in Appendix-II"},
+  {"stage": "Personal Interaction", "details": "Group Activities and Interview"}
+ ],
+ "exam_pattern": null,
+ "exam_duration": null,
+ "negative_marking": null,
+ "qualifying_marks": null,
+ "fee": [
+  {"category": "GEN/OBC/EWS", "amount": "Rs 850 + 18% GST (application fee including intimation charges)"},
+  {"category": "SC/ST/PwBD", "amount": "Rs 100 + 18% GST (intimation charges only)"},
+  {"category": "Eligible RBI staff", "amount": "Nil"}
+ ],
+ "key_dates": [
+  {"event": "Advertisement date / online application starts", "date": "2026-12-04"},
+  {"event": "Online application closes (6:00 PM)", "date": "2026-12-24"},
+  {"event": "Online/CBT examination", "date": "2027-01-18"},
+  {"event": "Age and eligibility cut-off date", "date": "2026-12-01"}
+ ],
+ "documents": ["No certificates are submitted with the application; age, education, SC/ST/OBC/PwBD/EWS claims are verified at Personal Interaction", "OBC (non-creamy layer) certificate issued on or after 2026-04-01", "EWS certificate for FY 2025-26", "SC/ST certificate in Appendix-VI format", "PwBD certificate", "Discharge certificate from Government/PSU employer at joining", "At the exam: valid original photo ID plus a photocopy, along with the Admit Card"],
+ "photo_signature": "Photograph, signature, left thumb impression and handwritten undertaking are uploaded in the online application (detailed specifications in Appendix-I). A recent photograph, preferably the same as uploaded, must be affixed on the Admit Card.",
+ "gotchas": [
+  "General/EWS candidates can take the CBT at most six times.",
+  "Candidates without a valid category certificate by the closing date must apply as General.",
+  "If you submit more than one application, only the completed one with the higher Registration ID counts, and fees are not transferred between Registration IDs.",
+  "The edit window after closing lasts 2 days and covers only exam centre, medium, father's name, mother's name and 10th/12th percentage.",
+  "Physical calculators are not allowed, and the name on the Admit Card must exactly match the photo ID.",
+  "Probation lasts 2 years and can be extended up to 4; selected candidates can be posted anywhere in India."
+ ],
+ "page_errors": [
+  {"field": "advt_no", "page_value": "RBISB/BA/03/2026-27", "correct_value": "RBISB/DA/03/2026-27", "notice_page": "1 (web advertisement, heading line 'Advt. No.' above the advertisement title)"}
+ ],
+ "evidence": {
+  "advt_no": "Advt. No. RBISB/DA/03/2026-27",
+  "vacancies": "GEN/UR 17, EWS 4, OBC 10, SC 6, ST 3, Total 40; PwBD B 1, C 1",
+  "closing": "The Online Applications can be filled up to December 24, 2026 till 06:00 PM.",
+  "exam": "Online/ Computer-Based Test (CBT) mode Examination | January 18, 2027 (Monday)",
+  "age": "must have attained the age of 21 years and must not have attained the age of 28 years on December 01, 2026",
+  "fee": "SC/ST/PwBD Intimation Charges only Rs100/- + 18% GST; GEN/OBC/EWS Rs850/- + 18% GST",
+  "pay": "starting basic pay of Rs62,500/-p.m. ... initial monthly gross emoluments (without HRA) are Rs1,33,730/- (approximately)"
+ },
+ "not_found": ["exam_pattern, negative marking, qualifying marks and shortlisting ratios (in Appendix-II, which is behind a captcha on rbidocs.rbi.org.in and could not be fetched, so the page's exam-pattern table was not verified)", "pre-exam training request deadline (in Appendix-III, not fetched)", "photo/signature size specifications (in Appendix-I, not fetched)", "physical standards"]
+}

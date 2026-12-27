@@ -1,0 +1,90 @@
+{
+ "id": 7905,
+ "source_url": "https://iimkashipur.ac.in/uploads/fo/179722409128.pdf",
+ "org_full": "Indian Institute of Management Kashipur",
+ "org_about": "Indian Institute of Management Kashipur is located at Kundeshwari, Kashipur, Udham Singh Nagar, Uttarakhand - 244713. The institute has a Health Centre, and this advertisement engages a part-time retainer Psychiatrist or Psychologist to attend its patients.",
+ "state": "Uttarakhand",
+ "posting_area": "IIM Kashipur campus (Health Centre), Kundeshwari, Kashipur, Udham Singh Nagar, Uttarakhand",
+ "advt_no": null,
+ "advt_date": "2026-12-14",
+ "posts_total": 1,
+ "post_breakdown": [
+  {
+   "post": "Retainer Psychiatrist / Psychologist",
+   "count": 1
+  }
+ ],
+ "category_breakdown": null,
+ "pay": {
+  "text": "Doctor (Psychiatrist) INR 3000/- per visit x 8 visits = INR 24000/-; Psychologist INR 2000/- per visit x 8 visits = INR 16000/-; payment as per actual number of visits; 5% annual increase on cumulative basis for subsequent years",
+  "level": "retainer fee per visit",
+  "basic_min": null,
+  "basic_max": null,
+  "scale_type": "other"
+ },
+ "age": {
+  "cutoff_date": null,
+  "min": null,
+  "max": [],
+  "notes": "No age limit stated; date of birth is asked in the application format."
+ },
+ "domicile_rule": "Only Indian Nationals are eligible to apply.",
+ "education": "Psychiatrist: MBBS with PG Degree in Psychiatry or equivalent from a recognized institution; valid medical license to practice psychiatry in the relevant jurisdiction; 05 years work/service experience in relevant field; experience with a wide range of psychiatric diagnoses and treatments including medication management, psychotherapy etc. OR Psychologist: Post Graduate Degree in clinical Psychology or equivalent from a recognized institution; 05 years work/service experience in relevant field.",
+ "physical_standards": null,
+ "selection_stages": null,
+ "exam_pattern": null,
+ "exam_duration": null,
+ "negative_marking": null,
+ "qualifying_marks": null,
+ "fee": null,
+ "key_dates": [
+  {
+   "event": "Advertisement date",
+   "date": "2026-12-14"
+  },
+  {
+   "event": "Last date to send application (post or email)",
+   "date": "2026-12-24"
+  }
+ ],
+ "documents": [
+  "Application in the given format: Name, Date of Birth, Qualification, Experience, Residence and clinic address with telephone no., cell no. and e-mail id"
+ ],
+ "photo_signature": null,
+ "gotchas": [
+  "The sealed cover must be superscribed 'Application for Retainer Psychiatrist/ Psychologist'.",
+  "Fees are paid per actual visit (8 visits listed), not as a fixed monthly salary.",
+  "Psychologist route needs a PG in clinical Psychology (or equivalent) plus 5 years experience; Psychiatrist needs a valid licence to practise psychiatry.",
+  "Only Indian nationals are eligible.",
+  "Notice gives two terms: contract of 3 years (extendable by 2) and, in General Information, part-time engagement for one year, extendable, terminable with one month's notice.",
+  "Visit weekdays are decided by the Chief Administrative Officer."
+ ],
+ "page_errors": [
+  "'How to Apply' tells applicants to 'Attach copies of qualification, registration and experience certificates'; the notice (page 1) only gives a 5-item application format and asks for no attachments."
+ ],
+ "evidence": [
+  {
+   "fact": "1 post, dated 14.12.2026",
+   "where": "notice page 1"
+  },
+  {
+   "fact": "Fees 3000/2000 per visit, 8 visits",
+   "where": "notice page 1 table"
+  },
+  {
+   "fact": "Last date 24.12.2026, email personneldept@iimkashipur.ac.in",
+   "where": "notice page 1"
+  },
+  {
+   "fact": "Indian nationals only; part-time",
+   "where": "notice page 1 General Information"
+  }
+ ],
+ "not_found": [
+  "Advertisement number",
+  "Age limit",
+  "Selection method",
+  "Application fee",
+  "Reservation"
+ ]
+}

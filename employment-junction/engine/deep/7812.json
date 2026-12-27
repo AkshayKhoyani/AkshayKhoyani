@@ -1,0 +1,53 @@
+{
+ "id": 7812,
+ "source_url": "https://cdn.s3waas.gov.in/s3c7e1249ffc03eb9ded908c236bd1996d/uploads/2026/12/17972253191137.pdf",
+ "org_full": "Office of the Assistant Director of Fisheries and Fishermen Welfare, Villupuram (Kallakurichi District), Government of Tamil Nadu - press release by the District Collector, Kallakurichi",
+ "org_about": "This is Press Release No. 31 issued by the Public Relations Office, Kallakurichi District, Tamil Nadu, on behalf of the District Collector. The vacancy is in the Fisheries Inspector office at Manimukta River Dam, under the control of the Assistant Director of Fisheries and Fishermen Welfare, Villupuram, in Kallakurichi district.",
+ "state": "Tamil Nadu",
+ "posting_area": "Manimukta Nadhi (river) Dam Fisheries Inspector office, Kallakurichi district; place of posting allotted by the selection committee",
+ "advt_no": "Press Release No. 31",
+ "advt_date": "2026-12-11",
+ "posts_total": 1,
+ "post_breakdown": [{"post": "Fisheries Assistant (Meenvala Udhaviyalar)", "count": 1}],
+ "category_breakdown": [{"category": "Adi Dravidar (SC) Women - Destitute Widow - Non-priority", "count": 1}],
+ "pay": {"text": "Pay scale: Level 2, Rs.15,900 to 58,500/-; pay Rs.15,900/-", "level": "Level 2", "basic_min": 15900, "basic_max": 58500, "scale_type": "state_matrix"},
+ "age": {"cutoff_date": null, "min": null, "max": [{"category": "Adi Dravidar (SC)", "max": 40}, {"category": "Backward Class / Most Backward Class", "max": 37}], "notes": "The press release does not give the date on which age is reckoned."},
+ "domicile_rule": "A residence (nativity) certificate copy must be attached; no other domicile rule is stated.",
+ "education": "No formal educational qualification is stated; an educational certificate copy must be attached. Must be able to read and write Tamil, know swimming (preliminary swimming test in a swimming pool or suitable water body), know making new fishing nets and mending damaged nets, and know how to operate a coracle (parisal). Preference to holders of a certificate for training conducted by the Fisheries Department.",
+ "physical_standards": null,
+ "selection_stages": [
+  {"stage": "Scrutiny of qualifications", "details": "Applicants' qualifications are verified"},
+  {"stage": "Interview", "details": "Selection by interview; place of work allotted on the basis of application details, marks obtained in the selection and number of vacancies, at the discretion of the appointment selection committee"}
+ ],
+ "exam_pattern": null,
+ "exam_duration": null,
+ "negative_marking": null,
+ "qualifying_marks": null,
+ "fee": null,
+ "key_dates": [
+  {"event": "Press release date", "date": "2026-12-11"},
+  {"event": "Last date for application to reach the office", "date": "2026-12-30 (5:00 PM)"}
+ ],
+ "documents": ["Educational certificate", "Family (ration) card copy", "Aadhaar card copy", "Age proof certificate copy", "Community (caste) certificate copy", "Residence certificate copy", "Two passport-size photographs"],
+ "photo_signature": "Two passport-size photographs",
+ "gotchas": [
+  "The application form must be collected in person from the office at No. 62/56A, TAHDCO Office Complex, Government Hospital Road, opposite Government Hospital, Villupuram 605602.",
+  "The vacancy is for Adi Dravidar (SC) Women - Destitute Widow (non-priority) turn as printed.",
+  "Preliminary swimming test competence, coracle operation and net making/mending are required.",
+  "The envelope must be superscribed 'Application for the post of Fisheries Assistant' (in Tamil).",
+  "The application must reach the office by 5 PM on 30.12.2026."
+ ],
+ "page_errors": [
+  "Quick summary and overview state 'Application Fee: Nil'; the press release says nothing about a fee (no 'Nil' is stated) (notice page 1).",
+  "Selection section says posting is based on 'interview marks'; the press release says posting is allotted based on application details, marks obtained in the selection and number of vacancies, at the selection committee's discretion (notice page 1, para 4).",
+  "Reservation is shown as 'SC (Adi Dravidar) Women - Destitute Widow'; the release reads 'Adi Dravidar Women Destitute Widow Non-priority' - the 'non-priority' part is omitted (notice page 1, para 3)."
+ ],
+ "evidence": [
+  {"fact": "Press release No. 31 dated 11.12.2026", "where": "notice page 1 (OCR, Tamil)"},
+  {"fact": "1 post at Manimukta dam Fisheries Inspector office", "where": "notice page 1 para 1"},
+  {"fact": "Age SC 40, BC/MBC 37; Level 2 Rs 15,900-58,500", "where": "notice page 1 para 3"},
+  {"fact": "Selection by interview after scrutiny", "where": "notice page 1 para 4"},
+  {"fact": "Last date 30.12.2026 5 PM, Villupuram address", "where": "notice page 1 para 5"}
+ ],
+ "not_found": ["educational qualification level", "application fee", "age cutoff date", "interview date", "general category age limit"]
+}

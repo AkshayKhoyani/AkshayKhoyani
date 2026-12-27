@@ -1,0 +1,51 @@
+{
+ "id": 6945,
+ "source_url": "https://gbpihed.gov.in/vacancy.php (Advertisement No. GBPI-1/2026 PDF linked there)",
+ "org_full": "G.B. Pant National Institute of Himalayan Environment (NIHE) (formerly G.B. Pant Institute of Himalayan Environment and Development)",
+ "org_about": "GBP-NIHE is an autonomous institute of the Ministry of Environment, Forest and Climate Change, Government of India, working on scientific knowledge, conservation of natural resources and environmentally sound development in the Indian Himalayan Region. Its headquarters is at Kosi-Katarmal, Almora (Uttarakhand), with regional centres at Srinagar-Garhwal, Kullu (HP), Pangthang near Gangtok (Sikkim), Itanagar (Arunachal Pradesh), Leh (Ladakh) and a Mountain Division unit at the Ministry in New Delhi.",
+ "state": "Uttarakhand",
+ "posting_area": "Headquarters (Kosi-Katarmal, Almora) or any regional centre; liable to be posted anywhere in India. LDC and MTS may initially be posted at the Himachal (Mohal, Kullu), Ladakh (Leh) or Sikkim (Pangthang) regional centre.",
+ "advt_no": "GBPI-1/2026",
+ "advt_date": "2026-12-10",
+ "posts_total": 8,
+ "post_breakdown": [
+  {"post": "Scientist-C (PC-S01)", "count": 1},
+  {"post": "Scientist-B (PC-S02, PC-S03)", "count": 2},
+  {"post": "Tech. Group IV(1) Technical Assistant (II) (PC-T01)", "count": 1},
+  {"post": "Administrative Officer (PC-A01)", "count": 1},
+  {"post": "Lower Division Clerk (PC-A02)", "count": 1},
+  {"post": "Group-C (MTS) (PC-A03)", "count": 2}
+ ],
+ "category_breakdown": [{"category": "UR", "count": 1}, {"category": "OBC", "count": 2}, {"category": "SC", "count": 1}, {"category": "ST", "count": 1}, {"category": "ST (PwD)", "count": 1}, {"category": "EWS", "count": 2}],
+ "pay": {"text": "Scientist-C and Administrative Officer: Pay Matrix Rs. 67700-208700 Level-11; Scientist-B: Rs. 56100-177500 Level-10; Technical Assistant (II): Rs. 35400-112400 Level-6; LDC: Rs. 19900-63200 Level-2; MTS: Rs. 18000-56900 Level-1", "level": "Level-1 to Level-11 (7th CPC Pay Matrix)", "basic_min": 18000, "basic_max": 208700, "scale_type": "central_7cpc"},
+ "age": {"cutoff_date": null, "min": 18, "max": [{"category": "Scientist-B / Scientist-C", "max": 35}, {"category": "Technical Assistant (II)", "max": 28}, {"category": "Administrative Officer", "max": 40}, {"category": "Lower Division Clerk (min 18)", "max": 27}, {"category": "Group-C MTS (min 18)", "max": 25}], "notes": "Cut-off for age, qualification and experience is the last date of receipt of online application. Technical Assistant: relaxation up to 50 years for 10+ years work experience in the Himalayan region. LDC/MTS: up to 50 years for those working in GBP-NIHE on contract for more than 10 years; casual labourers get relaxation equal to continuous service. Other relaxation as per GoI orders."},
+ "domicile_rule": "Open to Indian citizens willing to work in the Indian Himalayan Region; no state domicile rule.",
+ "education": "Scientist-C: Master's in Natural/Agricultural Science, or B.E./B.Tech in relevant discipline, or MBBS, with 3 years relevant experience; OR Doctorate in Natural/Agricultural Science/Technology/Engineering. Scientist-B: same degrees (freshers eligible) or Doctorate. Technical Assistant (II): 1st class B.Sc/B.Lib.Sc/bachelor's in Social Science or equivalent, OR 3-year full-time Diploma in Engg./Tech. Administrative Officer: degree + 5 years experience in accounts/administration/establishment in Govt office/PSU/autonomous/statutory body. LDC: 12th pass + typing 30 wpm English or 25 wpm Hindi. MTS: Matriculation or equivalent.",
+ "physical_standards": null,
+ "selection_stages": [{"stage": "Screening Committee short-listing", "details": "Institute may raise minimum eligibility if applications are many"}, {"stage": "Interview", "details": "Scientific posts and Administrative Officer"}, {"stage": "Test(s)", "details": "Technical Assistant-II, LDC and MTS"}, {"stage": "Medical fitness and antecedent/document verification", "details": "Appointment subject to medical fitness"}],
+ "exam_pattern": [],
+ "exam_duration": null, "negative_marking": null, "qualifying_marks": null,
+ "fee": [{"category": "Scientific posts and Administrative Officer", "amount": "Rs. 500/- (non-refundable) by Demand Draft"}, {"category": "Other posts (TA-II, LDC, MTS)", "amount": "Rs. 200/- (non-refundable) by Demand Draft"}, {"category": "SC/ST, PwD and female candidates", "amount": "No fee"}],
+ "key_dates": [{"event": "Advertisement date", "date": "2026-12-10"}, {"event": "Online portal opens", "date": "2026-12-10 05:00 PM"}, {"event": "Online closing (21 days from Employment News publication; institute vacancy page lists)", "date": "2026-12-30"}, {"event": "Hard copy to reach Director, NIHE Almora", "date": "Within 10 days of online closing"}],
+ "documents": ["Printout of online application", "Self-attested photocopies of all supporting documents", "Demand Draft (if applicable)", "OBC/SC/ST certificate in prescribed proforma (Appendix III & IV) and OBC declaration (Proforma I)", "EWS certificate issued in FY 2026-2027", "NOC with vigilance clearance or undertaking (for employed candidates)"],
+ "photo_signature": null,
+ "gotchas": [
+  "Hard copy with documents and DD must reach Almora by post within 10 days of online closing, with the post name written on the envelope.",
+  "Fee only by Demand Draft in favour of Director, GBP-NIHE payable at Almora; other modes not accepted.",
+  "EWS certificate must be issued during Financial Year 2026-2027.",
+  "Employed candidates must apply through proper channel or attach an undertaking to submit NOC with vigilance clearance at interview/test.",
+  "LDC post is against a lien vacancy, initially for 1 year.",
+  "Experience counts only from the date of acquiring the minimum qualification."
+ ],
+ "page_errors": [],
+ "evidence": [
+  {"fact": "Advt GBPI-1/2026, 8 posts, pay levels, categories", "where": "notice pages 1-3"},
+  {"fact": "Age relaxations, lien vacancy, place of work", "where": "notice page 4"},
+  {"fact": "Interview for Scientist/AO, test for TA/LDC/MTS", "where": "notice page 4, instruction 6"},
+  {"fact": "Fee Rs.500/Rs.200 by DD", "where": "notice page 5, instruction 14"},
+  {"fact": "Portal opens 5 PM 10.12.2026; hard copy within 10 days", "where": "notice page 6, instruction 27"},
+  {"fact": "Last date 30-Dec-2026", "where": "https://gbpihed.gov.in/vacancy.php"},
+  {"fact": "Scientist age limit 35", "where": "notice page 7, Appendix I"}
+ ],
+ "not_found": ["test syllabus/pattern", "Employment News publication date", "photo/signature specs"]
+}

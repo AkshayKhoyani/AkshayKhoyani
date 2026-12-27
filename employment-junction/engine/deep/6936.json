@@ -1,0 +1,69 @@
+{
+ "id": 6936,
+ "source_url": "https://portal.mpcz.in/upload_files/Advertisement_for_Graduate_and_Technical_Apprentice_Training.pdf",
+ "org_full": "Power Distribution Training & Excellence Centre (PDTEC), Madhya Pradesh Madhya Kshetra Vidyut Vitaran Company Limited (MPMKVVCL), Bhopal",
+ "org_about": "PDTEC is an autonomous training centre of Madhya Pradesh Madhya Kshetra Vidyut Vitaran Company Limited, Bhopal, the power distribution company for the central region of Madhya Pradesh. It is located at Deeksha Parisar, Govindpura, Bhopal (M.P.) 462023.",
+ "state": "Madhya Pradesh",
+ "posting_area": "One year field training in various offices of M.P. Madhya Kshetra Vidyut Vitaran Co. Ltd., Bhopal (subordinate offices of the company)",
+ "advt_no": "Director/P.D.T.E.C./1033",
+ "advt_date": "2026-12-09",
+ "posts_total": 79,
+ "post_breakdown": [
+  {"post": "Graduate Apprentice - Civil", "count": 4},
+  {"post": "Graduate Apprentice - Electricals / Electricals & Electronics", "count": 44},
+  {"post": "Graduate Apprentice - IT", "count": 4},
+  {"post": "Diploma/Technician Apprentice - Civil", "count": 4},
+  {"post": "Diploma/Technician Apprentice - Electricals / Electricals & Electronics", "count": 23},
+  {"post": "Diploma/Technician Apprentice - IT", "count": 0}
+ ],
+ "category_breakdown": [
+  {"category": "General (Graduate)", "count": 25},
+  {"category": "OBC (Graduate)", "count": 7},
+  {"category": "SC (Graduate)", "count": 9},
+  {"category": "ST (Graduate)", "count": 11},
+  {"category": "General (Diploma)", "count": 13},
+  {"category": "OBC (Diploma)", "count": 3},
+  {"category": "SC (Diploma)", "count": 5},
+  {"category": "ST (Diploma)", "count": 6}
+ ],
+ "pay": {"text": "Graduate Apprentice Rs. 12300/- per month; Diploma/Technician Apprentice Rs. 10900/- per month stipend", "level": "Stipend", "basic_min": 10900, "basic_max": 12300, "scale_type": "stipend"},
+ "age": {"cutoff_date": "2027-01-01", "min": 18, "max": [{"category": "General", "max": 25}, {"category": "SC/ST/OBC (non-creamy layer)", "max": 30}], "notes": "SC/ST/OBC (non-creamy layer) get 05 years relaxation in maximum age."},
+ "domicile_rule": "Notice does not state a domicile eligibility condition, but a domicile (mool niwasi) certificate is listed among mandatory documents.",
+ "education": "Graduate Apprentice: graduation in Electrical / Civil / IT / Computer Science / Electronics / Telecommunication engineering in 2022 or later. Technician Apprentice: Diploma in Electrical / Civil engineering in 2022 or later. Less than 5 years must have elapsed since obtaining the degree/diploma (declaration in prescribed format required). Must not have undergone apprenticeship earlier under the Apprentices Act 1961.",
+ "physical_standards": null,
+ "selection_stages": [
+  {"stage": "Merit list", "details": "Branch-wise merit list of marks obtained in degree/diploma; no written test"},
+  {"stage": "Medical fitness", "details": "Final selection based on medical fitness issued by Medical Board or Civil Surgeon"}
+ ],
+ "exam_pattern": [],
+ "exam_duration": null,
+ "negative_marking": null,
+ "qualifying_marks": null,
+ "fee": [],
+ "key_dates": [
+  {"event": "Notice date", "date": "2026-12-09"},
+  {"event": "Last date for application to reach PDTEC Bhopal (by post or in person)", "date": "2027-01-01 (5:30 PM)"},
+  {"event": "Age reckoning date", "date": "2027-01-01"}
+ ],
+ "documents": ["Degree/Diploma certificate", "Degree/Diploma marksheets of every semester/year", "Caste certificate (if applicable)", "Domicile certificate (mool niwasi)", "10th/SSC/matriculation marksheet", "12th marksheet", "Photo ID proof (Aadhaar/PAN/Voter card, any one)", "Copy of NATS enrolment number", "Disability certificate (if applicable)", "Passport size photos - 2", "Stamp size photos - 2", "Copy of bank passbook linked with Aadhaar", "Declaration that less than 5 years have passed since degree/diploma"],
+ "photo_signature": "Attested/self-attested photo to be pasted on the form; 2 passport size and 2 stamp size photos to be enclosed",
+ "gotchas": [
+  "Registration/enrolment on nats.education.gov.in is compulsory; otherwise the application is rejected.",
+  "The form must physically reach PDTEC, Deeksha Parisar, Govindpura, Bhopal by 5:30 PM on 01-01-2027 (by post or in person).",
+  "Only degree/diploma passed in 2022 or later, and less than 5 years old, is eligible.",
+  "Anyone who has already done apprenticeship under the Apprentices Act 1961 anywhere is not eligible.",
+  "No posts are reserved for divyang (PwD) candidates because electrical work is hazardous.",
+  "Category filled in the form cannot be changed later; no job obligation after the one-year training; apprentices arrange own boarding and lodging."
+ ],
+ "page_errors": [],
+ "evidence": [
+  {"fact": "Notice No. Director/PDTEC/1033 dated 09/12/26", "where": "notice page 1"},
+  {"fact": "Seat table: Graduate 52 (25/7/9/11), Diploma 27 (13/3/5/6), total 79", "where": "notice page 1"},
+  {"fact": "Age reckoning 01.01.2027, min 18, max 25 Gen, +5 SC/ST/OBC-NCL", "where": "notice page 1"},
+  {"fact": "Stipend Rs 12300 / Rs 10900", "where": "notice page 2, para 5"},
+  {"fact": "NATS enrolment compulsory; last date 01/01/2027 5:30 PM; document list", "where": "notice page 2, para 6"},
+  {"fact": "No PwD reservation", "where": "notice page 2, para 7(viii)"},
+  {"fact": "Medical fitness by Medical Board/Civil Surgeon; own boarding/lodging", "where": "notice page 3"}
+ ],
+ "not_found": ["Application fee", "Interview/written test", "Exact office-wise posting list"]
+}

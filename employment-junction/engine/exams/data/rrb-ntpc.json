@@ -1,0 +1,849 @@
+{
+ "slug": "rrb-ntpc",
+ "name": "RRB NTPC – Non-Technical Popular Categories (Graduate and Under Graduate) Recruitment",
+ "short": "RRB NTPC",
+ "group": "Railway",
+ "order": 10,
+ "body": "Railway Recruitment Boards (RRBs), Ministry of Railways",
+ "website": "https://www.rrbcdg.gov.in",
+ "tagline": "Railway clerk, ticket and goods train manager jobs for 12th pass and graduates – free RRB NTPC guide, syllabus, strategy and mock tests.",
+ "about": [
+  "RRB NTPC (Non-Technical Popular Categories) is the recruitment run by the 21 Railway Recruitment Boards through two Centralised Employment Notifications (CENs) – one for Graduate-level posts and one for Under Graduate (12th pass) posts. The latest cycle is CEN 06/2026 (Graduate, 3,548 posts) and CEN 07/2026 (Under Graduate, 1,688 posts).",
+  "Graduate posts in CEN 06/2026 are Chief Commercial cum Ticket Supervisor (Level 6), Goods Train Manager, Junior Accounts Assistant cum Typist and Senior Clerk cum Typist (Level 5). Under Graduate posts in CEN 07/2026 are Commercial cum Ticket Clerk (Level 3), Accounts Clerk cum Typist, Junior Clerk cum Typist and Trains Clerk (Level 2). Earlier cycles also included Station Master and Traffic Assistant, which need an extra Computer Based Aptitude Test (CBAT).",
+  "Selection is through a 1st stage CBT (screening), a 2nd stage CBT, and then Document Verification and Medical Examination. In CEN 06/2026 and 07/2026 the typing skill test has been dispensed with, and no CBAT post is notified – so the 2nd stage CBT decides the merit. You apply to only one RRB, and its vacancies are what you compete for."
+ ],
+ "posts": [
+  "Chief Commercial cum Ticket Supervisor – Level 6 (₹35,400), Graduate",
+  "Goods Train Manager – Level 5 (₹29,200), Graduate",
+  "Junior Accounts Assistant cum Typist – Level 5 (₹29,200), Graduate",
+  "Senior Clerk cum Typist – Level 5 (₹29,200), Graduate",
+  "Station Master – Level 6 (in some cycles; not in CEN 06/2026)",
+  "Commercial cum Ticket Clerk – Level 3 (₹21,700), Under Graduate",
+  "Accounts Clerk cum Typist – Level 2 (₹19,900), Under Graduate",
+  "Junior Clerk cum Typist – Level 2 (₹19,900), Under Graduate",
+  "Trains Clerk – Level 2 (₹19,900), Under Graduate"
+ ],
+ "calendar": [
+  [
+   "Indicative notice in Employment News",
+   "usually a few weeks before applications (2026 cycle: 26.09.2026)"
+  ],
+  [
+   "Online application – Graduate CEN",
+   "2026 cycle: 08.10.2026 to 06.11.2026"
+  ],
+  [
+   "Online application – Under Graduate CEN",
+   "2026 cycle: 15.10.2026 to 13.11.2026"
+  ],
+  [
+   "1st stage CBT",
+   "as notified by RRBs – usually some months after applications close"
+  ],
+  [
+   "2nd stage CBT",
+   "usually a few months after the CBT-1 result"
+  ],
+  [
+   "Document Verification & Medical Examination",
+   "after the CBT-2 result"
+  ]
+ ],
+ "eligibility": {
+  "Qualification – Graduate posts": "A degree from a recognised university or its equivalent (CEN 06/2026). You must already have it on the closing date; candidates awaiting results should not apply.",
+  "Qualification – Under Graduate posts": "12th (+2 stage) or equivalent with at least 50% marks in aggregate; the 50% condition does not apply to SC/ST, PwBD, ex-servicemen and candidates with qualifications higher than 12th (CEN 07/2026).",
+  "Age limit": "Graduate posts: 18 to 33 years; Under Graduate posts: 18 to 30 years – both as on 01.01.2027 in the 2026 cycle. Upper age relaxation: OBC (NCL) 3 years, SC/ST 5 years, PwBD 10/13/15 years (UR-EWS/OBC/SC-ST), ex-servicemen and serving railway staff as per the CEN.",
+  "Medical standard": "Post-wise: A2 for Goods Train Manager, B2 for Chief Commercial cum Ticket Supervisor and Commercial cum Ticket Clerk, C2 for clerk cum typist posts, A3 for Trains Clerk. Check the vision standards in the CEN before choosing posts.",
+  "Application fee": "₹500 (₹400 refunded after appearing in CBT-1); ₹250 for SC/ST/ex-servicemen/PwBD/female/transgender/minorities/EBC (refunded after appearing in CBT-1).",
+  "One RRB only": "You can apply to only one RRB; applying to more than one leads to rejection of all applications."
+ },
+ "stages": [
+  {
+   "name": "1st Stage CBT (CBT-1)",
+   "nature": "Screening – common for all posts; normalised marks used to shortlist about 15 times the vacancies (community-wise, RRB-wise) for CBT-2",
+   "papers": [
+    {
+     "paper": "CBT-1: General Awareness (40) + Mathematics (30) + General Intelligence & Reasoning (30)",
+     "questions": 100,
+     "marks": 100,
+     "duration": "90 minutes (120 minutes for eligible PwBD with scribe)",
+     "negative": "1/3 mark per wrong answer",
+     "note": "Minimum qualifying: UR/EWS 40%, OBC-NCL 30%, SC 30%, ST 25% (2 marks relaxation for PwBD if needed)"
+    }
+   ]
+  },
+  {
+   "name": "2nd Stage CBT (CBT-2)",
+   "nature": "Merit stage – normalised marks used to shortlist candidates for Document Verification (1:1 to vacancies)",
+   "papers": [
+    {
+     "paper": "CBT-2: General Awareness (50) + Mathematics (35) + General Intelligence & Reasoning (35)",
+     "questions": 120,
+     "marks": 120,
+     "duration": "90 minutes (120 minutes for eligible PwBD with scribe)",
+     "negative": "1/3 mark per wrong answer",
+     "note": "Same qualifying percentages as CBT-1; section-wise numbers are indicative"
+    }
+   ]
+  },
+  {
+   "name": "Typing Skill Test / CBAT (post-specific)",
+   "nature": "In CEN 06/2026 and 07/2026 the Computer Based Typing Skill Test has been dispensed with – typing proficiency is assessed after joining. No CBAT post (Station Master/Traffic Assistant) is in these CENs. In earlier cycles, typist posts had a qualifying typing test and CBAT posts had an aptitude test with a minimum T-score of 42 in each battery – check the CEN of your cycle.",
+   "papers": []
+  },
+  {
+   "name": "Document Verification & Medical Examination",
+   "nature": "Original documents checked; medical fitness as per the post's medical standard (A2/A3/B2/C2) under the Indian Railway Medical Manual",
+   "papers": []
+  }
+ ],
+ "syllabus": [
+  {
+   "paper": "CBT-1 and CBT-2 – Mathematics",
+   "units": [
+    {
+     "title": "Arithmetic",
+     "topics": [
+      "Number system, decimals, fractions, LCM and HCF",
+      "Ratio & proportion, percentage",
+      "Profit & loss, simple and compound interest",
+      "Time & work, time & distance"
+     ]
+    },
+    {
+     "title": "Algebra, geometry and statistics",
+     "topics": [
+      "Elementary algebra",
+      "Geometry and trigonometry",
+      "Mensuration",
+      "Elementary statistics (mean, median, mode)"
+     ]
+    }
+   ]
+  },
+  {
+   "paper": "CBT-1 and CBT-2 – General Intelligence & Reasoning",
+   "units": [
+    {
+     "title": "Verbal and non-verbal reasoning",
+     "topics": [
+      "Analogies, similarities and differences",
+      "Completion of number and alphabet series",
+      "Coding-decoding, mathematical operations",
+      "Relationships (blood relations), jumbling"
+     ]
+    },
+    {
+     "title": "Analytical reasoning",
+     "topics": [
+      "Syllogism, Venn diagrams",
+      "Puzzles and seating",
+      "Data sufficiency",
+      "Statement–conclusion and statement–course of action",
+      "Decision making, maps and interpretation of graphs"
+     ]
+    }
+   ]
+  },
+  {
+   "paper": "CBT-1 and CBT-2 – General Awareness",
+   "units": [
+    {
+     "title": "Current affairs and static GK",
+     "topics": [
+      "Current events of national and international importance",
+      "Games and sports",
+      "Famous personalities, common abbreviations",
+      "Flagship government programmes",
+      "Important government and public sector organisations",
+      "UN and other world organisations"
+     ]
+    },
+    {
+     "title": "History, culture and polity",
+     "topics": [
+      "History of India and the freedom struggle",
+      "Art and culture, Indian literature, monuments and places",
+      "Indian polity and governance – Constitution and political system"
+     ]
+    },
+    {
+     "title": "Geography, economy and environment",
+     "topics": [
+      "Physical, social and economic geography of India and the world",
+      "Indian economy",
+      "Flora and fauna of India",
+      "Environmental issues concerning India and the world",
+      "Transport systems in India"
+     ]
+    },
+    {
+     "title": "Science and technology",
+     "topics": [
+      "General science and life science up to Class 10 (CBSE)",
+      "Scientific and technological developments including India's space and nuclear programmes",
+      "Basics of computers and computer applications"
+     ]
+    }
+   ]
+  }
+ ],
+ "strategy": {
+  "intro": "RRB NTPC is a speed-and-coverage exam: 100–120 questions in 90 minutes with 1/3 negative marking. General Awareness has the most questions, so daily GK reading is as important as maths practice. Most aspirants need 4–6 months for CBT-1 and should keep preparing for CBT-2 without a break.",
+  "phases": [
+   {
+    "title": "Month 1–2: Foundation",
+    "tasks": [
+     "Cover all maths chapters from the CEN list with basic questions",
+     "Learn reasoning topics: analogy, series, coding, blood relation, syllogism, Venn diagrams",
+     "Read NCERT Science (Class 9–10) and make one-page notes per chapter",
+     "Start a daily current affairs habit (15–20 minutes)"
+    ]
+   },
+   {
+    "title": "Month 3: GK depth",
+    "tasks": [
+     "Study history, polity, geography and economy from one standard GK book",
+     "Revise static GK lists: sports, awards, organisations, monuments",
+     "Take topic-wise tests on Employment Junction after each chapter"
+    ]
+   },
+   {
+    "title": "Month 4–5: CBT-1 mocks",
+    "tasks": [
+     "Full CBT-1 mock (100 questions, 90 minutes) every 2–3 days",
+     "Analyse errors; revise weak topics the same day",
+     "Solve previous RRB NTPC shift papers – the question style repeats"
+    ]
+   },
+   {
+    "title": "After CBT-1: CBT-2 preparation",
+    "tasks": [
+     "Increase difficulty in maths and reasoning",
+     "Revise the last 12 months of current affairs",
+     "Practise 120-question mocks in 90 minutes to build speed"
+    ]
+   }
+  ],
+  "tips": [
+   "General Awareness is 40 of 100 questions in CBT-1 and 50 of 120 in CBT-2 – the single biggest section.",
+   "Science questions come from Class 10 (CBSE) level – NCERT books are enough for most of them.",
+   "With 1/3 negative marking, attempt only when you can eliminate options; blind guessing lowers your score.",
+   "Choose your RRB carefully – you compete only for that RRB's vacancies and cannot change it later.",
+   "Choose posts that match your eyesight: Goods Train Manager needs A2 vision standard without glasses.",
+   "Previous year shift papers are the best guide – RRB repeats topics and question styles."
+  ]
+ },
+ "books": [
+  {
+   "subject": "Complete Guide",
+   "items": [
+    [
+     "RRB NTPC Graduate & Undergraduate Level Guide",
+     "Arihant"
+    ],
+    [
+     "RRB NTPC Graduate & Undergraduate Level Guide (Hindi)",
+     "Arihant"
+    ]
+   ]
+  },
+  {
+   "subject": "Mathematics",
+   "items": [
+    [
+     "Quantitative Aptitude for Competitive Examinations",
+     "R.S. Aggarwal (S. Chand)"
+    ],
+    [
+     "Fast Track Objective Arithmetic",
+     "Rajesh Verma (Arihant)"
+    ],
+    [
+     "Class Notes Maths",
+     "Rakesh Yadav (Rakesh Yadav Readers Publication)"
+    ],
+    [
+     "Magical Book on Quicker Maths",
+     "M. Tyra (BSC Publishing)"
+    ],
+    [
+     "Quantitative Aptitude (Hindi)",
+     "R.S. Aggarwal (S. Chand)"
+    ],
+    [
+     "Class Notes Maths (Hindi)",
+     "Rakesh Yadav (Rakesh Yadav Readers Publication)"
+    ]
+   ]
+  },
+  {
+   "subject": "General Intelligence & Reasoning",
+   "items": [
+    [
+     "A Modern Approach to Verbal & Non-Verbal Reasoning",
+     "R.S. Aggarwal (S. Chand)"
+    ],
+    [
+     "A New Approach to Reasoning Verbal & Non-Verbal",
+     "B.S. Sijwali & Indu Sijwali (Arihant)"
+    ],
+    [
+     "Analytical Reasoning",
+     "M.K. Pandey (BSC Publishing)"
+    ],
+    [
+     "A Modern Approach to Verbal & Non-Verbal Reasoning (Hindi)",
+     "R.S. Aggarwal (S. Chand)"
+    ]
+   ]
+  },
+  {
+   "subject": "General Awareness",
+   "items": [
+    [
+     "Lucent's General Knowledge",
+     "Lucent Publications"
+    ],
+    [
+     "Lucent's Samanya Gyan (Hindi)",
+     "Lucent Publications"
+    ],
+    [
+     "General Knowledge",
+     "Manohar Pandey (Arihant)"
+    ],
+    [
+     "Samanya Gyan (Hindi)",
+     "Manohar Pandey (Arihant)"
+    ],
+    [
+     "NCERT Science (Classes 9–10)",
+     "NCERT"
+    ]
+   ]
+  },
+  {
+   "subject": "General Science (within General Awareness)",
+   "items": [
+    [
+     "Lucent's General Science",
+     "Lucent Publications"
+    ],
+    [
+     "Lucent's Samanya Vigyan (Hindi)",
+     "Lucent Publications"
+    ],
+    [
+     "Magbook General Science",
+     "Arihant"
+    ]
+   ]
+  },
+  {
+   "subject": "Previous Year Papers",
+   "items": [
+    [
+     "RRB NTPC Chapter-wise Solved Papers",
+     "Youth Competition Times"
+    ],
+    [
+     "RRB NTPC Chapter-wise Solved Papers (Hindi)",
+     "Youth Competition Times"
+    ],
+    [
+     "RRB NTPC Previous Year Solved Papers",
+     "Kiran Prakashan"
+    ]
+   ]
+  },
+  {
+   "subject": "Practice Sets / Mock Papers",
+   "items": [
+    [
+     "RRB NTPC Practice Sets",
+     "Arihant"
+    ],
+    [
+     "RRB NTPC Practice Sets (Hindi)",
+     "Agrawal Examcart"
+    ],
+    [
+     "RRB NTPC Practice Sets",
+     "Disha Publication"
+    ]
+   ]
+  }
+ ],
+ "notes": [],
+ "mock_exam_keys": [
+  "rrb-ntpc-graduate-cbt-1",
+  "rrb-ntpc-undergraduate-cbt-1"
+ ],
+ "mock_topics": [
+  "Ancient History",
+  "Medieval History",
+  "Modern History",
+  "Art & Culture",
+  "Constitution & Panchayati Raj",
+  "Indian Geography",
+  "World Geography",
+  "Economy",
+  "Environment",
+  "Physics",
+  "Chemistry",
+  "Biology",
+  "Static GK",
+  "Current Affairs",
+  "Number System",
+  "Simplification",
+  "Percentage",
+  "Profit & Loss",
+  "Simple Interest",
+  "Ratio & Proportion",
+  "Average",
+  "Time & Work",
+  "Speed Time Distance",
+  "Algebra",
+  "Geometry",
+  "Mensuration",
+  "Trigonometry",
+  "Analogy",
+  "Classification",
+  "Coding-Decoding",
+  "Blood Relation",
+  "Direction",
+  "Order & Ranking"
+ ],
+ "pyq_keywords": [
+  "RRB NTPC"
+ ],
+ "job_search": "RRB NTPC",
+ "faqs": [
+  [
+   "What is the age limit for RRB NTPC?",
+   "In the 2026 cycle: 18–33 years for Graduate posts and 18–30 years for Under Graduate posts, as on 01.01.2027, with 3 years' relaxation for OBC (NCL), 5 years for SC/ST and more for PwBD and ex-servicemen."
+  ],
+  [
+   "What is the qualification for RRB NTPC Under Graduate posts?",
+   "12th (+2) pass with at least 50% marks; the 50% rule does not apply to SC/ST, PwBD, ex-servicemen and those with higher qualifications."
+  ],
+  [
+   "Is there a typing test in RRB NTPC?",
+   "Not in CEN 06/2026 and CEN 07/2026 – the typing skill test has been dispensed with and typing proficiency will be assessed after joining. Earlier cycles had a qualifying typing test, so always check your CEN."
+  ],
+  [
+   "What is the negative marking in RRB NTPC?",
+   "1/3 mark is deducted for every wrong answer in both CBT-1 and CBT-2."
+  ],
+  [
+   "Is CBT-1 counted in the final merit?",
+   "No. CBT-1 is a screening test; shortlisting for Document Verification is based on CBT-2 normalised marks (plus CBAT/typing only where such posts are notified)."
+  ],
+  [
+   "What are the minimum qualifying marks in RRB NTPC?",
+   "UR and EWS 40%, OBC (NCL) 30%, SC 30% and ST 25%, with a possible 2-mark relaxation for PwBD candidates."
+  ],
+  [
+   "Can I apply to more than one RRB?",
+   "No. You can apply to only one RRB through one online application; multiple applications are rejected."
+  ],
+  [
+   "Are Employment Junction RRB NTPC mock tests free?",
+   "Yes – full CBT-1 mocks for both Graduate and Under Graduate levels and all topic-wise tests are free."
+  ]
+ ],
+ "sources": [
+  "https://rrb.indianrailways.gov.in",
+  "https://www.rrbcdg.gov.in",
+  "https://www.rrbapply.gov.in"
+ ],
+ "last_checked": "2026-11-29",
+ "official_verified": false,
+ "linked_notes": [
+  [
+   "ssc-cgl",
+   "quantitative-aptitude"
+  ],
+  [
+   "ssc-cgl",
+   "reasoning"
+  ],
+  [
+   "ssc-cgl",
+   "general-awareness"
+  ],
+  [
+   "ibps-po",
+   "computer-awareness"
+  ]
+ ],
+ "deep": {
+  "syllabus": {
+   "intro": [
+    "RRB NTPC has the same three subjects in both CBT-1 and CBT-2: General Awareness, Mathematics, and General Intelligence and Reasoning. What changes is the number of questions. CBT-1 has 40 GA, 30 maths and 30 reasoning questions out of 100, and CBT-2 has 50 GA, 35 maths and 35 reasoning out of 120. So one complete preparation serves both stages, and GA is always the largest block.",
+    "The GA syllabus in the CEN is very wide. It covers current events, history and freedom struggle, art and culture, polity, geography, economy, environment, science up to Class 10, space and nuclear programmes, computer basics, sports, abbreviations and world organisations. Since CBT-2 alone decides merit in CEN 06/2026 and 07/2026, the depth you build in GA after CBT-1 often decides the final rank."
+   ],
+   "sections": [
+    {
+     "h": "High priority topics",
+     "points": [
+      "General science up to Class 10 is the biggest single part of GA; physics, chemistry and biology facts together often form a large share of the GA questions.",
+      "Current affairs of the last 8 to 12 months, especially sports events, awards, appointments, government schemes and summits.",
+      "Maths: percentage, ratio, profit and loss, simple and compound interest, time and work, time and distance, and number system basics such as LCM, HCF and divisibility.",
+      "Reasoning: coding-decoding, analogy, series, blood relations, syllogism and Venn diagrams, which appear in nearly every shift."
+     ]
+    },
+    {
+     "h": "Medium and low priority topics",
+     "points": [
+      "Medium: Indian polity (Articles, amendments, constitutional bodies) and modern Indian history, which come in steady but smaller numbers.",
+      "Medium: geometry, mensuration, trigonometry and elementary statistics in maths.",
+      "Medium: puzzles, seating arrangement, statement-conclusion and data sufficiency in reasoning, which take longer per question.",
+      "Low but quick: computer basics, abbreviations, UN bodies and monuments, which need only a few hours of list-based revision."
+     ]
+    },
+    {
+     "h": "Topics candidates skip but should not",
+     "points": [
+      "Transport systems in India and flora and fauna are named in the CEN syllabus and often ignored.",
+      "Flagship government programmes and important public sector organisations are listed separately and are asked as direct questions.",
+      "Maps and interpretation of graphs in reasoning are listed but rarely practised, so they cost time in the exam.",
+      "India's space and nuclear programmes appear in the science and technology part and are easy to cover from official sources."
+     ]
+    },
+    {
+     "h": "How CBT-1 and CBT-2 overlap",
+     "points": [
+      "Both stages use the same topic list, so no new subject is added for CBT-2; only difficulty and question count rise.",
+      "Graduate-level and Under Graduate-level papers follow the same subjects, but Graduate-level questions are usually a little harder.",
+      "Because CBT-1 is only for screening in the 2026 cycle, use the gap after CBT-1 to deepen GA and practise harder maths.",
+      "No typing test applies in CEN 06/2026 and 07/2026, so there is no separate typing preparation for this cycle."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "Which section is most important in RRB NTPC?",
+     "General Awareness. It has 40 of 100 questions in CBT-1 and 50 of 120 in CBT-2. Within GA, general science up to Class 10 and current affairs carry the most questions, so they should get daily time throughout your preparation."
+    ],
+    [
+     "Is the CBT-2 syllabus different from CBT-1?",
+     "No. The CEN gives one syllabus for both stages. CBT-2 has more questions per section and is usually a bit harder, so preparation for CBT-1 directly carries forward. Use the time after CBT-1 for deeper GA and tougher maths practice."
+    ],
+    [
+     "Is computer knowledge asked in RRB NTPC?",
+     "Yes, but only as part of General Awareness. The CEN lists basics of computers and computer applications, so expect a few questions on hardware, software, memory, shortcuts, internet and MS Office basics."
+    ],
+    [
+     "Is the syllabus different for Graduate and Under Graduate posts?",
+     "The subjects and topics are the same. The Graduate-level CBT is usually set at a slightly higher difficulty than the Under Graduate CBT, but the subject list, question count and negative marking follow the same pattern."
+    ]
+   ]
+  },
+  "exam-pattern": {
+   "intro": [
+    "RRB NTPC has two computer based tests. CBT-1 has 100 questions in 90 minutes and CBT-2 has 120 questions in 90 minutes. Each question carries one mark and one-third of a mark is cut for every wrong answer. There is no sectional timing, and the time allowed is 120 minutes for eligible PwBD candidates using a scribe. Questions are shown in English and in the language you chose in the application form, and no calculator is allowed.",
+    "In CEN 06/2026 and 07/2026, CBT-1 is only for screening, the typing skill test is dropped, and no CBAT post is notified. This makes CBT-2 the single deciding test. Understanding this flow helps you decide where to push hard: clear CBT-1 safely, then aim for the highest possible CBT-2 normalised score in your chosen RRB. A safe CBT-1 score still matters, because only about 15 times the vacancies move on."
+   ],
+   "sections": [
+    {
+     "h": "How marks become the final merit",
+     "points": [
+      "CBT-1 normalised marks shortlist about 15 times the community-wise vacancies of each RRB for CBT-2.",
+      "Minimum marks to be considered are 40% for UR and EWS, 30% for OBC-NCL and SC, and 25% for ST, with up to 2 marks relaxation for PwBD if needed.",
+      "CBT-2 normalised marks decide the merit for document verification, which is held on a 1:1 basis against vacancies.",
+      "Your post preference order matters: a higher-ranked candidate gets the first preferred post for which they are eligible and medically fit.",
+      "RRB CENs usually break ties by age, with the older candidate placed higher, and then by the alphabetical order of the given name; confirm in your CEN."
+     ]
+    },
+    {
+     "h": "What each section tests",
+     "points": [
+      "General Awareness tests breadth: many questions can be answered in 10 to 20 seconds if you know the fact.",
+      "Mathematics tests arithmetic at about Class 10 level, with some algebra, geometry and statistics.",
+      "Reasoning tests logical patterns, and in CBT-2 the puzzles and statements tend to be longer.",
+      "Since all three are in one 90-minute window, the real skill being tested is time management across sections."
+     ]
+    },
+    {
+     "h": "Time plan per stage",
+     "points": [
+      "CBT-1: about 15 minutes for 40 GA questions, 30 minutes for maths, 25 minutes for reasoning, and 10 to 15 minutes for review.",
+      "CBT-2: about 18 minutes for 50 GA questions, 35 minutes for maths, 27 minutes for reasoning, and the rest for review.",
+      "Start with GA to bank quick marks, then reasoning, and keep lengthy maths for last.",
+      "In CBT-2 you get the same 90 minutes for 20 more questions, so speed practice with 120-question mocks is essential."
+     ]
+    },
+    {
+     "h": "Common format mistakes",
+     "points": [
+      "Guessing all unknown GA questions: with 1/3 negative marking, three wrong guesses wipe out one correct answer.",
+      "Treating CBT-1 as easy and scoring just above the minimum; you need a rank inside the 15-times shortlist, not just the qualifying percentage.",
+      "Choosing an RRB with the most vacancies without checking competition; you can apply to only one RRB and cannot change it later.",
+      "Ranking A2 posts like Goods Train Manager first without meeting the vision standard, which wastes the preference."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "Are CBT-1 marks added to CBT-2 for merit?",
+     "No. In CEN 06/2026 and 07/2026, CBT-1 is a screening test. Merit for document verification is based on CBT-2 normalised marks. CBT-1 only decides whether you are among about 15 times the vacancies called for CBT-2."
+    ],
+    [
+     "Is there a typing test in the 2026 NTPC cycle?",
+     "No. The CENs for 2026 state that the computer based typing skill test has been dispensed with for typist posts and typing proficiency will be assessed after joining. Older cycles did have a qualifying typing test, so always check the CEN of your cycle."
+    ],
+    [
+     "What is the minimum qualifying mark in NTPC CBT?",
+     "The minimum is 40% for UR and EWS, 30% for OBC-NCL and SC, and 25% for ST, with up to 2 marks relaxation for PwBD candidates if there is a shortage. Real cut-offs are usually much higher and vary by RRB."
+    ],
+    [
+     "Why are NTPC marks normalised?",
+     "Each CBT is held in many shifts with different papers. Normalisation adjusts raw scores so that candidates are not helped or harmed by an easier or tougher shift. All shortlisting uses normalised marks, so your final score may differ from the raw answer key score."
+    ]
+   ]
+  },
+  "eligibility": {
+   "intro": [
+    "RRB NTPC eligibility depends on which CEN you apply under. CEN 06/2026 is for Graduate posts and needs a degree by the closing date, with an age of 18 to 33 years. CEN 07/2026 is for Under Graduate posts and needs 12th pass with at least 50% marks for most categories, with an age of 18 to 30 years. Both ages are counted as on 01.01.2027.",
+    "Post choice is the second layer of eligibility. Each post has a medical standard, and some need strict vision without glasses. You also apply to only one RRB, so the choice of RRB and the order of post preferences must be made carefully at the time of applying, because they cannot be fixed later. Below are worked age examples, post-wise rules, the documents checked at verification and the usual reasons forms are rejected."
+   ],
+   "sections": [
+    {
+     "h": "How age is calculated",
+     "points": [
+      "Age is counted as on 01.01.2027 for both 2026 CENs.",
+      "Worked example for Graduate posts (UR): born between 02.01.1994 and 01.01.2009 is eligible, so a candidate born on 10.03.1994 qualifies and one born on 25.12.1993 does not.",
+      "Worked example for Under Graduate posts (UR): born between 02.01.1997 and 01.01.2009.",
+      "OBC-NCL get 3 extra years and SC/ST 5 extra years; PwBD get 10, 13 or 15 years depending on category, as per the CEN.",
+      "The date of birth must be the same as in the 10th certificate."
+     ]
+    },
+    {
+     "h": "Post-wise differences",
+     "points": [
+      "Goods Train Manager needs A2 medical standard, the strictest among NTPC posts in this cycle.",
+      "Trains Clerk needs A3; Chief Commercial cum Ticket Supervisor and Commercial cum Ticket Clerk need B2.",
+      "Clerk cum typist posts (Junior, Senior, Accounts) need C2, which allows candidates with glasses within limits.",
+      "Under Graduate posts need 50% in 12th for UR, OBC and EWS, but the 50% rule does not apply to SC, ST, PwBD, ex-servicemen and those with higher qualifications."
+     ]
+    },
+    {
+     "h": "Documents checked at verification",
+     "points": [
+      "10th certificate for date of birth, 12th marksheet for the 50% condition, and degree certificate or final marksheet for Graduate posts.",
+      "Community, OBC-NCL and EWS certificates in the central government format, valid as per the dates given in the CEN.",
+      "NOC from the employer if you are already in government service, and ex-servicemen or PwBD papers if claimed.",
+      "Identity proof that matches the Aadhaar used during registration."
+     ]
+    },
+    {
+     "h": "Common reasons for rejection",
+     "points": [
+      "Applying to more than one RRB, which rejects all applications.",
+      "Applying for Graduate posts while the final-year result is pending on the closing date.",
+      "Name or date of birth that does not match the 10th certificate.",
+      "Not meeting the 50% in 12th condition when applying in the UR, OBC or EWS category without a higher qualification."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "Can a final-year student apply for NTPC Graduate posts?",
+     "No. CEN 06/2026 requires the degree to be completed by the closing date of application. Candidates awaiting their final result should not apply, as their candidature will be rejected at verification."
+    ],
+    [
+     "Can a graduate apply for Under Graduate NTPC posts?",
+     "Yes. A graduate meets the 12th-level requirement, and the 50% in 12th condition does not apply to those with a higher qualification. You can apply under both CEN 06/2026 and CEN 07/2026 if you meet the age limit of each."
+    ],
+    [
+     "What is the age limit for NTPC Under Graduate posts?",
+     "18 to 30 years as on 01.01.2027 for CEN 07/2026. For UR candidates this means born between 02.01.1997 and 01.01.2009. OBC-NCL get 3 years and SC/ST 5 years of relaxation, with more for PwBD and ex-servicemen."
+    ],
+    [
+     "Which NTPC post can I choose if I wear glasses?",
+     "The clerk cum typist posts with C2 standard are the most suitable. Goods Train Manager (A2) and Trains Clerk (A3) need stricter vision. Read the medical standard table in the CEN before giving post preferences."
+    ]
+   ]
+  },
+  "preparation-strategy": {
+   "intro": [
+    "RRB NTPC preparation should be planned in two stages but studied as one. Everything you learn for CBT-1 is used again in CBT-2, so there is no reason to stop after CBT-1. The best results come from building strong GA and steady maths speed first, then increasing difficulty and question count as CBT-2 approaches. A fixed daily slot for current affairs and science one-liners keeps GA fresh, while maths and reasoning need steady practice rather than long weekend sessions.",
+    "Since you choose only one RRB and compete for its vacancies, your score must be strong enough for that region's competition. Previous NTPC shift papers from the 2019 and 2024 cycles are the best guide to question style, because the same types of GA facts and maths questions appear again and again across shifts. Below are timetables for full-time and working aspirants, plans for first and repeat attempts, a final-month schedule and a method to get the most from past papers."
+   ],
+   "sections": [
+    {
+     "h": "Sample daily timetable",
+     "points": [
+      "Full-time aspirant: 7:00 to 9:00 maths, 9:30 to 11:00 reasoning, 11:30 to 1:00 general science, 3:00 to 4:30 static GK (history, polity, geography), 5:00 to 5:45 current affairs, 7:00 to 8:30 a sectional or full mock with analysis.",
+      "Working aspirant: 45 minutes maths before work, 30 minutes current affairs during travel, and 90 minutes in the evening split between reasoning and GK.",
+      "Working aspirants should take one full mock on Saturday and analyse it on Sunday.",
+      "Keep one GA revision hour every day, since GA has the most questions and is the easiest to forget."
+     ]
+    },
+    {
+     "h": "First attempt vs repeat attempt",
+     "points": [
+      "First attempt: cover NCERT science and one GK book fully before moving to heavy mocks.",
+      "Repeat attempt: compare your previous CBT-1 and CBT-2 scores section-wise and spend extra time where you dropped most.",
+      "Many repeaters clear CBT-1 but fall short in CBT-2; practise 120-question mocks to build speed.",
+      "If you missed the Graduate CEN due to age, check whether you can still apply for Under Graduate posts within its age limit."
+     ]
+    },
+    {
+     "h": "Last 30 days plan",
+     "points": [
+      "Days 1 to 15: one full mock daily and revision of mistakes the same day.",
+      "Days 16 to 25: revise all science notes, polity articles and the last 12 months of current affairs.",
+      "Days 26 to 30: two light mocks, a quick formula sheet review and rest before the exam.",
+      "For CBT-2, use the gap after the CBT-1 result for deeper polity, economy and harder puzzles."
+     ]
+    },
+    {
+     "h": "Using previous year papers",
+     "points": [
+      "Solve at least 40 shift papers from the 2019 and 2024 NTPC cycles; each cycle has many shifts.",
+      "Make a list of GA facts that came in more than one shift and revise it in the last week.",
+      "Note the difficulty difference between Graduate and Under Graduate level papers and practise the right level.",
+      "Solve CBT-2 papers of earlier cycles at 120 questions in 90 minutes to test speed."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "How long does it take to prepare for RRB NTPC?",
+     "Most candidates need four to six months for CBT-1 if they start from basics. Keep preparing for CBT-2 right after CBT-1, as the gap is usually a few months. Daily GA revision across this whole time is the key to a high score."
+    ],
+    [
+     "Should I prepare for CBT-2 only after the CBT-1 result?",
+     "No. The syllabus is the same, so start harder practice right after CBT-1. If you wait for the result, you lose weeks that others use for revision. CBT-2 decides the merit in the 2026 cycle, so the extra preparation time pays off."
+    ],
+    [
+     "Can working people clear RRB NTPC?",
+     "Yes. Two to three focused hours on weekdays and a full mock on weekends is enough for many. Use travel time for current affairs and science one-liners, since GA has the most questions and fits short study slots well."
+    ],
+    [
+     "How should I use NTPC previous year papers?",
+     "Solve them under exam timing, then list repeated GA facts and maths question types. These lists become your last-month revision notes. Old CBT-2 papers are especially useful to test your speed at 120 questions in 90 minutes."
+    ]
+   ]
+  },
+  "books": {
+   "intro": [
+    "For RRB NTPC, a small set of books used thoroughly is better than many books read once. Lucent's General Knowledge and NCERT Science cover most of the 40 to 50 GA questions, and one maths and one reasoning book give enough theory. After that, previous year shift papers and mocks should take over most of your study time. Many candidates buy several GK guides and finish none of them; one book revised three times gives better recall in the exam hall.",
+    "Below is how to use each recommended book for NTPC, which chapters to focus on, what you can skip, and a reading order that leads from CBT-1 preparation into CBT-2. We also list free official sources for science, current affairs and past answer keys that match this exam well. These official sources are especially useful for science and technology questions, which NTPC often frames from recent missions and launches."
+   ],
+   "sections": [
+    {
+     "h": "How to use each listed book",
+     "points": [
+      "Lucent's General Knowledge: focus on modern history, polity, Indian geography and general science chapters; skip deep world history.",
+      "NCERT Science Class 9 and 10: read every chapter, since many NTPC GA questions on science are direct NCERT facts.",
+      "R.S. Aggarwal Quantitative Aptitude: complete arithmetic, mensuration and basic trigonometry; skip permutations, probability and logarithms.",
+      "M. Tyra Quicker Maths: use for shortcuts in percentage, ratio and simplification to save time in the 90-minute window.",
+      "R.S. Aggarwal Reasoning: do the verbal section fully; from the non-verbal section, practise only figure classification and mirror images."
+     ]
+    },
+    {
+     "h": "Reading order",
+     "points": [
+      "Month 1: NCERT Science with arithmetic chapters and basic reasoning.",
+      "Month 2: Lucent's history, polity and geography with advanced maths and puzzles.",
+      "Month 3: Lucent's economy and miscellaneous sections plus monthly current affairs.",
+      "Month 4 onwards: previous year shift papers and mocks, returning to books only for weak topics."
+     ]
+    },
+    {
+     "h": "Free official resources",
+     "points": [
+      "NCERT books are free at ncert.nic.in, covering the science part of GA.",
+      "RRB websites publish the CEN, answer keys after each CBT and mock test links before the exam.",
+      "Press Information Bureau releases and the official websites of ISRO and Indian Railways are useful for current affairs and science and technology.",
+      "Past NTPC answer keys from RRB websites give verified answers to shift questions."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "Is Lucent enough for RRB NTPC GA?",
+     "Lucent covers most static GK, but add NCERT Science for depth and a monthly current affairs source for the last 8 to 12 months. Together with previous year papers, this set covers most GA questions in both CBT-1 and CBT-2."
+    ],
+    [
+     "Do I need a separate book for computer awareness?",
+     "Not usually. The computer basics part of GA has only a few questions. A short chapter from any GK guide or a few pages of notes on hardware, software, memory, shortcuts and internet terms is enough for NTPC."
+    ],
+    [
+     "Which maths chapters can I skip for NTPC?",
+     "Permutations and combinations, probability, logarithms and advanced heights and distances are rarely asked. Focus on arithmetic, mensuration, basic geometry, trigonometry and statistics, which are listed in the CEN and appear in most shifts."
+    ],
+    [
+     "When should I stop reading books for NTPC?",
+     "Once you have read all chapters once and made notes, usually after three months, shift to mocks and shift papers. Return to books only to fix weak areas you find in mock analysis."
+    ]
+   ]
+  },
+  "mock-tests": {
+   "intro": [
+    "RRB NTPC mocks should match each stage: 100 questions in 90 minutes for CBT-1 and 120 questions in 90 minutes for CBT-2, with one-third negative marking in both. Speed and accuracy, especially in General Awareness, decide the score, so full timed mocks are the only real test of readiness. Sectional practice builds knowledge, but only a full 90-minute attempt shows whether you can hold speed and accuracy from the first question to the last.",
+    "Our free mocks include a full CBT-1 test for Graduate level and a separate one for Under Graduate level, plus topic-wise tests in history, polity, geography, science, maths and reasoning. Below is how to plan your mock schedule, how to analyse each attempt, and what a sensible attempt strategy looks like for this exam's negative marking. All of these tests are free, so use them as often as your schedule allows."
+   ],
+   "sections": [
+    {
+     "h": "When to start and how many",
+     "points": [
+      "Start topic-wise tests in month one, right after finishing each chapter.",
+      "Start full CBT-1 mocks after about three months, when the syllabus is covered once.",
+      "Take about 30 to 40 full CBT-1 mocks and 40 previous year shift papers.",
+      "After CBT-1, take 15 to 20 full CBT-2 style mocks with 120 questions."
+     ]
+    },
+    {
+     "h": "How to analyse an NTPC mock",
+     "points": [
+      "Check GA by type: science, history, polity, geography, current affairs, so you know which part needs revision.",
+      "In maths, separate silly calculation errors from concept gaps.",
+      "In reasoning, note any type where you took over a minute per question.",
+      "Count marks lost to negative marking and aim to keep it below 3 per mock."
+     ]
+    },
+    {
+     "h": "Attempt strategy",
+     "points": [
+      "GA: attempt only what you know or can narrow to two options; do not guess blindly.",
+      "Maths: aim for 22 to 26 correct in CBT-1 with accuracy above 90%.",
+      "Reasoning: aim for 25 to 28 correct in CBT-1, as it is the most predictable section.",
+      "CBT-2: keep the same order but move faster in GA to save time for 35 maths questions."
+     ]
+    },
+    {
+     "h": "Using our free tests",
+     "points": [
+      "Choose the Graduate or Under Graduate CBT-1 mock as per your CEN.",
+      "Take it once as a baseline and then every two weeks to check progress.",
+      "Use topic tests such as Modern History, Constitution, Physics and Percentage after each study block.",
+      "Use the Current Affairs and Static GK tests weekly to keep GA fresh."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "How many mock tests should I take for RRB NTPC?",
+     "About 30 to 40 full CBT-1 mocks plus 40 shift papers is a good target, and then 15 to 20 CBT-2 style mocks. More important than the count is analysing each mock and revising the mistakes before the next one."
+    ],
+    [
+     "Are there CBT-2 mocks on this site?",
+     "Our free full mocks currently cover CBT-1 at Graduate and Under Graduate level, along with topic-wise tests. For CBT-2 practice, combine two topic tests or use previous CBT-2 papers at 120 questions in 90 minutes."
+    ],
+    [
+     "What is a safe score in an NTPC mock?",
+     "There is no official safe score because cut-offs differ by RRB, community and cycle. As a working target, aim for 70 or more out of 100 in CBT-1 mocks with very few negative marks."
+    ],
+    [
+     "Should I use the official RRB mock link?",
+     "Yes. RRBs usually provide a practice link before the CBT that shows the real screen, palette and buttons. Try it at least once so that the exam interface does not cost you time."
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,63 @@
+{
+ "id": 6539,
+ "source_url": "https://bankofbaroda.bank.in/-/media/Project/BOB/CountryWebsites/India/Career/2026/26-12/Detailed-Advertisement-07-26.pdf",
+ "org_full": "Bank of Baroda",
+ "org_about": "Bank of Baroda describes itself in the notice as one of India's largest banks. This advertisement recruits officers on a regular basis for its Information Technology and Company Secretariat departments; selected candidates can be posted to any branch or office in India.",
+ "state": "All India",
+ "posting_area": "Any branch/office of the Bank or any place in India, at the Bank's absolute discretion",
+ "advt_no": "BOB/HRM/REC/ADVT/2026/22",
+ "advt_date": null,
+ "posts_total": 105,
+ "post_breakdown": [
+  {"post": "Manager - AI Engineer (MMG/S-II), Information Technology", "count": 103},
+  {"post": "Officer, Company Secretariat (JMG/S-I)", "count": 1},
+  {"post": "Manager, Company Secretariat (MMG/S-II)", "count": 1}
+ ],
+ "category_breakdown": [
+  {"category": "SC", "count": 16}, {"category": "ST", "count": 7}, {"category": "OBC", "count": 30}, {"category": "EWS", "count": 10}, {"category": "UR", "count": 42},
+  {"category": "PwBD (horizontal, AI Engineer: LD 1, HI 1, VI 1, d&e 1)", "count": 4}
+ ],
+ "pay": {"text": "JMG/S-I: 48480-2000/7-62480-2340/2-67160-2680/7-85920; MMG/S-II: 64820-2340/1-67160-2680/10-93960. Plus allowances as per bipartite settlement/Joint Note and Bank policy.", "level": "JMG/S-I and MMG/S-II", "basic_min": 48480, "basic_max": 93960, "scale_type": "other"},
+ "age": {"cutoff_date": "2026-12-01", "min": 23,
+  "max": [{"category": "Manager - AI Engineer (General)", "max": 33}, {"category": "Officer, Company Secretariat (General)", "max": 36}, {"category": "Manager, Company Secretariat (General)", "max": 37}],
+  "notes": "Minimum: AI Engineer 23, CS Officer 24, CS Manager 25. Relaxation: SC/ST 5, OBC-NCL 3, PwBD Gen/EWS 10, OBC 13, SC/ST 15; ESM/ECO/SSCO with 5 years service Gen/EWS 5, OBC 8, SC/ST 10. Relaxation applies only where roster points exist for that category (so not for the two Company Secretariat UR posts)."},
+ "domicile_rule": "Citizen of India, or subject of Nepal/Bhutan, Tibetan refugee (pre-1962) or specified persons of Indian origin with eligibility certificate. Must be willing to serve anywhere in India. No reservation for Ex-Servicemen in Officers' cadre.",
+ "education": "Manager - AI Engineer: full-time B.E./B.Tech/M.Tech/M.E. in CS/IT/AI/Data Science/Data Engineering or MCA (preferred M.Tech/MS in AI/ML/DS/CV/NLP or PG Diploma in AI & ML from IITs, IISc, IIITs, NITs) + minimum 3 years' experience in AI/ML/Gen AI/Data Science/analytics/NLP/Python or relevant IT/BFSI field. Company Secretariat: Associate Member of ICSI (ACS) (preferred Graduate with LLB/ICWA) + 2 years (Officer) / 3 years (Manager) experience in a listed bank/company.",
+ "physical_standards": null,
+ "selection_stages": [
+  {"stage": "Application scrutiny / shortlisting", "details": "Internal confidential shortlisting criteria"},
+  {"stage": "Online Test (if conducted)", "details": "Structure to be intimated on career page; sectional and total minimum scores"},
+  {"stage": "Psychometric Test", "details": "Assesses personality, communication, problem solving, etc."},
+  {"stage": "Group Discussion and/or Personal Interview", "details": "Minimum qualifying 60% (General/EWS), 55% (reserved)"}
+ ],
+ "exam_pattern": null,
+ "exam_duration": null,
+ "negative_marking": null,
+ "qualifying_marks": "Interview: 60% for General & EWS, 55% for other reserved categories (Bank may change)",
+ "fee": [{"category": "General, EWS, OBC", "amount": "Rs. 850 (incl. GST) + payment gateway charges"}, {"category": "SC, ST, PwBD, ESM, Women", "amount": "Rs. 175 (incl. GST) + payment gateway charges"}],
+ "key_dates": [
+  {"event": "Online registration starts", "date": "2026-12-08"},
+  {"event": "Last date for application & fee payment", "date": "2026-12-28"},
+  {"event": "Eligibility cut-off date", "date": "2026-12-01"},
+  {"event": "Online test (if conducted)", "date": "To be advised separately"}
+ ],
+ "documents": ["Resume (PDF)", "DOB proof - 10th marksheet/certificate", "All educational certificates in a single PDF", "Work experience certificates", "Document showing CTC break-up and latest salary slips", "Caste/category certificate (Govt of India format)", "EWS Income & Asset certificate", "PwBD certificate"],
+ "photo_signature": "Photo 4.5 x 3.5 cm, recent colour passport style, 20-50 KB jpg; signature 10-20 KB; live photograph also captured; documents in PDF, A4, max 500 KB each.",
+ "gotchas": [
+  "Only one position may be applied for; with multiple applications only the latest completed one is kept and other fees are forfeited.",
+  "Post-qualification experience of less than six months in any organisation is ignored (unless current employment); clerical, teaching and training experience do not count.",
+  "Percentage must be given to two decimals; fractions are ignored, so 59.99% is treated as less than 60%.",
+  "Category cannot be changed after registration; age relaxation applies only to posts with roster points for that category.",
+  "A 3-year service bond applies: up to Rs. 2 lakh (JMG/S-I) or Rs. 3 lakh (MMG/S-II) if leaving early.",
+  "Fee is non-refundable even if no online test is held or the candidate is not shortlisted."
+ ],
+ "page_errors": [],
+ "evidence": [
+  {"fact": "Advt no., dates, positions, eligibility, age", "where": "notice page 1"},
+  {"fact": "Reservation table, age relaxation", "where": "notice page 2"},
+  {"fact": "Fee, posting, pay scale, probation, bond", "where": "notice pages 3-4"},
+  {"fact": "Selection procedure, 60%/55% interview qualifying", "where": "notice pages 4-5"},
+  {"fact": "Upload/photo specifications", "where": "notice Annexure II"}
+ ],
+ "not_found": ["Advertisement issue date", "Online test pattern/duration", "Interview dates"]
+}

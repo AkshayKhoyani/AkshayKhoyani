@@ -1,0 +1,54 @@
+{
+ "id": 7360,
+ "source_url": "https://nmu.ac.in/portals/0/Job%20Openings/ADVT%20No%2007_2026.pdf",
+ "org_full": "Kavayitri Bahinabai Chaudhari North Maharashtra University (KBCNMU), Jalgaon",
+ "org_about": "Kavayitri Bahinabai Chaudhari North Maharashtra University is a university at Jalgaon (PIN 425001), Maharashtra, with affiliated colleges. This advertisement fills an IPR Chair under the SPRIHA scheme of the Ministry of Commerce & Industry, Government of India; appointment needs approval of the Department of Industrial Policy and Promotion (DPIIT).",
+ "state": "Maharashtra",
+ "posting_area": "KBCNMU, Jalgaon (IPR Chair under SPRIHA)",
+ "advt_no": "07/2026",
+ "advt_date": "2026-12-12",
+ "posts_total": 1,
+ "post_breakdown": [{"post": "IPR Chair", "count": 1}],
+ "category_breakdown": [{"category": "Isolated (reservation)", "count": 1}],
+ "pay": {"text": "Consolidated Rs.1.5 Lakh per month (For full time IPR Chair)", "level": "Consolidated", "basic_min": 150000, "basic_max": 150000, "scale_type": "other"},
+ "age": {"cutoff_date": "2026-12-28", "min": null, "max": [{"category": "All", "max": 70}], "notes": "Up to 70 years; age, qualifications and experience reckoned on last date of submission. Extension cannot exceed 70 years of age."},
+ "domicile_rule": "No domicile condition stated; form asks for nationality and category.",
+ "education": "(i) Has served as, or is eligible for, Professor/Associate Professor as prescribed by UGC with sufficient teaching and research experience in IPR; or (ii) IP attorney with minimum 10 years IPR law practice, or other professional with significant recognition in IPR and not less than 10 years' experience; or (iii) Retired officials of IP Offices under CGPDTM holding a doctorate with minimum 5 years at Level 12 or above (Controller of Patent & Design / Registrar of Trademark & GI / Registrar of Copyrights).",
+ "physical_standards": null,
+ "selection_stages": null,
+ "exam_pattern": null,
+ "exam_duration": null, "negative_marking": null, "qualifying_marks": null,
+ "fee": [{"category": "Open", "amount": "Rs 500 (non-refundable) by DD"}, {"category": "SC/ST (reserved category)", "amount": "Rs 250 (non-refundable) by DD"}, {"category": "Payment mode", "amount": "Demand Draft of a Nationalized Bank in favour of 'Finance & Accounts Officer, KBCNMU, Jalgaon', payable at Jalgaon"}],
+ "key_dates": [{"event": "Advertisement date", "date": "2026-12-12"}, {"event": "Last date for receipt of nominations (five copies)", "date": "2026-12-28 by 5.40 p.m."}],
+ "documents": [
+  "Self-attested degree/diploma certificates and mark statements",
+  "Approval letter (teachers of affiliated colleges/recognised institutions)",
+  "Appointment orders (University teachers)",
+  "Experience and/or postdoctoral research certificates",
+  "Birth/SSC certificate or other Government document as proof of date of birth",
+  "Government Gazette copy in case of change of name",
+  "Demand Draft (Rs 500 open / Rs 250 reserved)",
+  "Testimonials proving track record in IPR",
+  "NOC from present employer (if in service)",
+  "Form-A declaration on number of living children (small family)"
+ ],
+ "photo_signature": "Latest passport size photograph affixed on the form",
+ "gotchas": [
+  "Application must be in the University's prescribed format and in FIVE copies, each set with attested copies of certificates.",
+  "Candidates in service must apply through proper channel with NOC; nominations not through proper channel are not considered.",
+  "Nominations must REACH the Registrar by 28.12.2026, 5.40 p.m.; University not responsible for postal delay.",
+  "Appointment only after approval of DPIIT, Ministry of Commerce and Industry.",
+  "Form-A declaration: more than two living children due to children born after the cut-off date leads to disqualification.",
+  "Tenure up to 30 November 2028, extendable by five years subject to maximum 7 years and not beyond age 70."
+ ],
+ "page_errors": [
+  "Selection Process section claims 'Scrutiny of applications / nominations and track record in IPR. Selection by the University' - the notice does not describe any selection method (it only requires testimonials of IPR track record and says appointment follows DPIIT approval; notes 13-14, page 2-3).",
+  "Application mode says 'Offline (by post / in person, 5 copies)' - the notice only says apply in five copies to the Registrar and mentions postal delay; submission 'in person' is not stated (notes 5, 15, page 3)."
+ ],
+ "evidence": [
+  {"fact": "Advt 07/2026, 1 IPR Chair, isolated, SPRIHA, DD Rs 500/250, five copies", "where": "notice page 1"},
+  {"fact": "Qualifications, age up to 70, Rs 1.5 lakh, tenure to 30.11.2028, documents", "where": "notice page 2"},
+  {"fact": "Last date 28.12.2026 by 5.40 p.m., DPIIT approval, proper channel", "where": "notice page 3 (verified on page image)"}
+ ],
+ "not_found": ["selection method / interview", "age relaxation", "number of years for Professor eligibility beyond UGC norms"]
+}

@@ -1,0 +1,108 @@
+{
+ "id": 7438,
+ "source_url": "https://cdn.s3waas.gov.in/s3ce78d1da254c0843eb23951ae077ff5f/uploads/2026/12/17969855566610.pdf",
+ "org_full": "Office of the District Magistrate, Mahisagar - Lunawada (Government of Gujarat)",
+ "org_about": "The District Magistrate, Mahisagar at Lunawada, Gujarat issued this notice to prepare a panel for Additional Public Prosecutors in the District Court, Mahisagar. The panel is made under Section 18(4) of the Bharatiya Nagarik Suraksha Sanhita, 2023 and the Gujarat Prosecuting Officer (Appointment and Conditions of Service) and Conduct of Government Legal Work Rules, 2026, following Home Department circular HD/MIS/e-file/8/2026/3525/L-1 dated 17/07/2026.",
+ "state": "Gujarat",
+ "posting_area": "District Court, Mahisagar district",
+ "advt_no": null,
+ "advt_date": "2026-12-11",
+ "posts_total": 5,
+ "post_breakdown": [
+  {
+   "post": "Additional Public Prosecutor (panel, District Court Mahisagar)",
+   "count": 5
+  }
+ ],
+ "category_breakdown": null,
+ "pay": {
+  "text": "Fee and other allowances as per the Gujarat Prosecuting Officer (Appointment and Conditions of Service) and Conduct of Government Legal Work Rules - 2026",
+  "level": null,
+  "basic_min": null,
+  "basic_max": null,
+  "scale_type": "other"
+ },
+ "age": {
+  "cutoff_date": null,
+  "min": 30,
+  "max": [
+   {
+    "category": "All",
+    "max": 60
+   }
+  ],
+  "notes": "Not less than 30 and not more than 60 years; appointee can serve up to maximum age 60."
+ },
+ "domicile_rule": null,
+ "education": "Law graduate; active as an Advocate for at least 7 (seven) years; income-tax payer for at least 3 years preceding appointment. Form asks for date of enrolment under Section 17 of the Advocates Act, 1961 (copy of Sanad).",
+ "physical_standards": null,
+ "selection_stages": [
+  {
+   "stage": "Interview",
+   "details": "Candidates called attend at own cost with original certificates on the fixed date, time and place"
+  }
+ ],
+ "exam_pattern": null,
+ "exam_duration": null,
+ "negative_marking": null,
+ "qualifying_marks": null,
+ "fee": null,
+ "key_dates": [
+  {
+   "event": "Notice dated (Lunawada)",
+   "date": "2026-12-11"
+  },
+  {
+   "event": "Last date for application to reach office by Speed Post",
+   "date": "2026-12-26"
+  }
+ ],
+ "documents": [
+  "Application form (format from mahisagar.nic.in) with recent passport photo signed by candidate",
+  "Certified copies of date of birth, experience and educational qualification certificates",
+  "Income-tax returns of last three years",
+  "Copy of Sanad (Advocates Act 1961 s.17 enrolment)",
+  "Certificate from the court where practice began",
+  "Details of criminal cases conducted in last 3 years; police/court cases against applicant"
+ ],
+ "photo_signature": "Recent passport-size photograph affixed and signed by the candidate on the form",
+ "gotchas": [
+  "Application only by Speed Post, and it must REACH the office by 26/12/2026.",
+  "ITRs of the last three years must be attached; candidate must have been an income-tax payer for at least 3 years.",
+  "Minimum 7 years active practice as an Advocate; form asks total practice up to advertisement date.",
+  "Age 30-60; service only up to age 60.",
+  "Incomplete or late applications will not be considered; interview at own cost with originals."
+ ],
+ "page_errors": [
+  "Last date shown as 25 December 2026 (and meta last date 2026-12-25); the notice says the application must reach by 26/12/2026 (Gujarati '૨૬/૧૨/૨૦૨૬', same digit as in year 2026, read from page image) - notice p1."
+ ],
+ "evidence": [
+  {
+   "fact": "5 APP posts, BNSS s.18(4), Rules 2026",
+   "where": "notice p1"
+  },
+  {
+   "fact": "7 years practice, age 30-60, 3 yrs income-tax payer",
+   "where": "notice p1 points 1-4"
+  },
+  {
+   "fact": "Speed Post only, reach by 26/12/2026",
+   "where": "notice p1 (read from image)"
+  },
+  {
+   "fact": "Dated Lunawada 11/12/2026, signed Arpit Sagar IAS, District Magistrate",
+   "where": "notice p1"
+  },
+  {
+   "fact": "Application format",
+   "where": "notice p2-5"
+  }
+ ],
+ "not_found": [
+  "advertisement number",
+  "application fee",
+  "interview date",
+  "fee amount per case",
+  "category reservation"
+ ]
+}

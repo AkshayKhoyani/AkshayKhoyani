@@ -1,0 +1,119 @@
+{
+ "id": 7865,
+ "source_url": "https://ora.digitalindiacorporation.in/ (official ORA portal job listings for NHA positions, ids 1562-1574); advertisement PDF https://negd-media.digitalindiacorporation.in/wp-content/uploads/2026/12/NHA-Open-market-Positions13-Advertisement-1.pdf returned CloudFront 403 and was not read",
+ "org_full": "National e-Governance Division (NeGD), Digital India Corporation - positions for National Health Authority (NHA)",
+ "org_about": "NeGD is a division of Digital India Corporation under MeitY, Government of India. Its head office is on the 4th Floor of Electronics Niketan, 6, CGO Complex, Lodhi Road, New Delhi-110003 (negd.gov.in). These contractual positions are for National Health Authority (NHA) projects such as ABDM.",
+ "state": "Delhi",
+ "posting_area": "Delhi (ORA job listings)",
+ "advt_no": null,
+ "advt_date": null,
+ "posts_total": 13,
+ "post_breakdown": [
+  {
+   "post": "Developer \u2013 Java",
+   "count": 1
+  },
+  {
+   "post": "AI QA Engineer",
+   "count": 1
+  },
+  {
+   "post": "AI/ML Engineer",
+   "count": 1
+  },
+  {
+   "post": "Web Developer-Front End",
+   "count": 1
+  },
+  {
+   "post": "Security Operation Center Expert",
+   "count": 1
+  },
+  {
+   "post": "Expert for SDLC Related Compliance",
+   "count": 1
+  },
+  {
+   "post": "DevSecOps & AgentOps Expert",
+   "count": 1
+  },
+  {
+   "post": "Cloud Security Architect",
+   "count": 1
+  },
+  {
+   "post": "Cloud Performance Engineering Specialist",
+   "count": 1
+  },
+  {
+   "post": "Cloud Architect",
+   "count": 1
+  },
+  {
+   "post": "Application Security",
+   "count": 1
+  },
+  {
+   "post": "Test Lead",
+   "count": 1
+  },
+  {
+   "post": "Performance Test Engineering",
+   "count": 1
+  }
+ ],
+ "category_breakdown": [],
+ "pay": {
+  "text": null,
+  "level": null,
+  "basic_min": null,
+  "basic_max": null,
+  "scale_type": "other"
+ },
+ "age": {
+  "cutoff_date": null,
+  "min": null,
+  "max": [],
+  "notes": "Not stated in the ORA listings; the advertisement PDF could not be accessed."
+ },
+ "domicile_rule": null,
+ "education": "Post-wise per ORA listings: mostly B.E./B.Tech/MCA/M.Sc (CS/IT) or equivalent. Experience runs from 4+ years (Web Developer, SOC Expert) to 10 years (Cloud Architect, SDLC Compliance Expert) and 8+ years (Test Lead, Performance Test Engineering). SOC Expert and Application Security require a mandatory certificate (e.g. CEH/OSCP/CIPT/ISO 27001 LA/LI).",
+ "physical_standards": null,
+ "selection_stages": [],
+ "exam_pattern": [],
+ "exam_duration": null,
+ "negative_marking": null,
+ "qualifying_marks": null,
+ "fee": [],
+ "key_dates": [
+  {
+   "event": "Listed on ORA",
+   "date": "2026-12-10"
+  },
+  {
+   "event": "Last date (ORA)",
+   "date": "2026-12-25"
+  }
+ ],
+ "documents": [],
+ "photo_signature": null,
+ "gotchas": [
+  "Contractual, full-time positions; apply online via the ORA portal.",
+  "Security Operation Center Expert and Application Security posts list mandatory certifications.",
+  "Each of the 13 positions has 1 post."
+ ],
+ "page_errors": [],
+ "evidence": [
+  {
+   "fact": "13 NHA positions, 1 post each, Delhi, last date 2026-12-25",
+   "where": "ora.digitalindiacorporation.in job data"
+  }
+ ],
+ "not_found": [
+  "Advertisement PDF text (CloudFront 403; not bypassed)",
+  "Pay",
+  "Age limit",
+  "Selection process",
+  "Advt no/date"
+ ]
+}

@@ -1,0 +1,180 @@
+{
+  "id": "maths-formulas",
+  "order": 10,
+  "title": "JEE Maths Formula Sheet (Class 11–12)",
+  "intro": "This formula sheet covers the Class 11 and 12 Mathematics syllabus that JEE Main and JEE Advanced test, and most of it is equally useful for the NDA Mathematics paper. Each section groups the standard results of one chapter in short sentences, with a few worked examples to show how a formula is applied. Revise one section a day alongside NCERT exercises, and go through the quick revision list on the day before the exam.",
+  "sections": [
+    {
+      "h": "Sets, Functions and Quadratic Equations",
+      "points": [
+        "For two sets, n(A ∪ B) = n(A) + n(B) − n(A ∩ B); for three sets, n(A ∪ B ∪ C) = n(A) + n(B) + n(C) − n(A ∩ B) − n(B ∩ C) − n(C ∩ A) + n(A ∩ B ∩ C).",
+        "De Morgan's laws state that (A ∪ B)′ = A′ ∩ B′ and (A ∩ B)′ = A′ ∪ B′.",
+        "A set with n elements has 2ⁿ subsets, and if n(A) = m and n(B) = n there are 2ᵐⁿ relations from A to B and nᵐ functions from A to B.",
+        "A function f: A → B is one-one (injective) if f(x₁) = f(x₂) implies x₁ = x₂, onto (surjective) if its range is the whole of B, and it has an inverse only when it is both (bijective).",
+        "The roots of ax² + bx + c = 0 (a ≠ 0) are x = [−b ± √(b² − 4ac)] / 2a, where D = b² − 4ac is called the discriminant.",
+        "For real coefficients, D > 0 gives two distinct real roots, D = 0 gives two equal real roots, and D < 0 gives a pair of non-real complex conjugate roots.",
+        "If α and β are the roots, then α + β = −b/a and αβ = c/a, and the quadratic with roots α and β is x² − (α + β)x + αβ = 0.",
+        "Useful identities are α² + β² = (α + β)² − 2αβ and |α − β| = √D / |a|.",
+        "For the cubic ax³ + bx² + cx + d = 0 with roots α, β, γ: α + β + γ = −b/a, αβ + βγ + γα = c/a and αβγ = −d/a.",
+        "If a > 0, then ax² + bx + c > 0 for every real x exactly when D < 0, and the minimum value of ax² + bx + c is −D/4a, reached at x = −b/2a."
+      ]
+    },
+    {
+      "h": "Complex Numbers",
+      "points": [
+        "The imaginary unit satisfies i² = −1, so i³ = −i and i⁴ = 1, and the sum of any four consecutive powers of i is 0.",
+        "For z = x + iy, the modulus is |z| = √(x² + y²), the conjugate is z̄ = x − iy, and z·z̄ = |z|².",
+        "The argument θ of z satisfies cos θ = x/|z| and sin θ = y/|z|, and the principal argument is taken in the interval (−π, π].",
+        "The polar form is z = r(cos θ + i sin θ), which by Euler's formula can be written as z = r·e^(iθ), where r = |z|.",
+        "For products and quotients, |z₁z₂| = |z₁||z₂|, |z₁/z₂| = |z₁|/|z₂|, arg(z₁z₂) = arg z₁ + arg z₂ and arg(z₁/z₂) = arg z₁ − arg z₂ (up to adding multiples of 2π).",
+        "The triangle inequality gives |z₁ + z₂| ≤ |z₁| + |z₂|, and |z₁ − z₂| is the distance between the points z₁ and z₂ in the Argand plane.",
+        "De Moivre's theorem states that (cos θ + i sin θ)ⁿ = cos nθ + i sin nθ for every integer n.",
+        "The cube roots of unity are 1, ω and ω², where ω = (−1 + i√3)/2, and they satisfy ω³ = 1 and 1 + ω + ω² = 0.",
+        "The n-th roots of unity are e^(2πik/n) for k = 0, 1, …, n − 1; they lie on the unit circle at the vertices of a regular n-gon and their sum is 0 for n ≥ 2.",
+        "The equation |z − z₀| = r represents a circle with centre z₀ and radius r."
+      ]
+    },
+    {
+      "h": "Sequences and Series (AP, GP, HP)",
+      "points": [
+        "In an AP with first term a and common difference d, the n-th term is aₙ = a + (n − 1)d and the sum of n terms is Sₙ = (n/2)[2a + (n − 1)d] = (n/2)(a + l), where l is the last term.",
+        "Three numbers in AP are conveniently taken as a − d, a, a + d, and the arithmetic mean of a and b is (a + b)/2.",
+        "If n arithmetic means are inserted between a and b, the common difference is d = (b − a)/(n + 1).",
+        "In a GP with first term a and common ratio r, the n-th term is arⁿ⁻¹ and the sum of n terms is Sₙ = a(rⁿ − 1)/(r − 1) for r ≠ 1.",
+        "An infinite GP has a finite sum S∞ = a/(1 − r) only when |r| < 1.",
+        "The geometric mean of two positive numbers a and b is √(ab), and if n geometric means are inserted between a and b the common ratio is r = (b/a)^(1/(n + 1)).",
+        "Numbers are in HP when their reciprocals are in AP, and the harmonic mean of a and b is 2ab/(a + b).",
+        "For positive numbers a and b, AM ≥ GM ≥ HM with equality only when a = b, and GM² = AM × HM.",
+        "Standard sums: Σn = n(n + 1)/2, Σn² = n(n + 1)(2n + 1)/6 and Σn³ = [n(n + 1)/2]²; for example, 1 + 2 + … + 100 = 5050 and 1² + 2² + … + 20² = 2870.",
+        "For the arithmetico-geometric series a + (a + d)r + (a + 2d)r² + … with |r| < 1, the sum to infinity is a/(1 − r) + dr/(1 − r)²."
+      ]
+    },
+    {
+      "h": "Permutations, Combinations and Binomial Theorem",
+      "points": [
+        "By the fundamental principle of counting, if one task can be done in m ways and a second in n ways, both together can be done in m × n ways.",
+        "The number of arrangements of r objects from n distinct objects is ⁿPᵣ = n!/(n − r)!, and the number of selections is ⁿCᵣ = n!/[r!(n − r)!], with 0! = 1.",
+        "Key identities are ⁿCᵣ = ⁿCₙ₋ᵣ and ⁿCᵣ + ⁿCᵣ₋₁ = ⁿ⁺¹Cᵣ (Pascal's rule).",
+        "The number of arrangements of n objects of which p are alike of one kind, q of another and r of a third is n!/(p! q! r!).",
+        "If repetition is allowed, r places can be filled from n distinct objects in nʳ ways.",
+        "n distinct objects can be arranged in a circle in (n − 1)! ways, and in (n − 1)!/2 ways when clockwise and anticlockwise arrangements are the same, as in a necklace or garland.",
+        "The number of diagonals of a polygon with n sides is ⁿC₂ − n = n(n − 3)/2.",
+        "The binomial theorem gives (x + y)ⁿ = Σ ⁿCᵣ xⁿ⁻ʳ yʳ for r = 0 to n, which has n + 1 terms, and the general term is Tᵣ₊₁ = ⁿCᵣ xⁿ⁻ʳ yʳ.",
+        "If n is even the single middle term is the (n/2 + 1)-th term; if n is odd there are two middle terms, the ((n + 1)/2)-th and ((n + 3)/2)-th; for example, the middle term of (x + 1/x)⁶ is T₄ = ⁶C₃ = 20, which is also its term independent of x.",
+        "The sum of all binomial coefficients is ⁿC₀ + ⁿC₁ + … + ⁿCₙ = 2ⁿ, and the sum of the coefficients in odd positions equals the sum in even positions, each being 2ⁿ⁻¹."
+      ]
+    },
+    {
+      "h": "Matrices and Determinants",
+      "points": [
+        "The product AB is defined only when the number of columns of A equals the number of rows of B; in general AB ≠ BA, and (AB)ᵀ = BᵀAᵀ.",
+        "A square matrix is symmetric if Aᵀ = A and skew-symmetric if Aᵀ = −A (its diagonal elements are all zero), and every square matrix can be written as ½(A + Aᵀ) + ½(A − Aᵀ).",
+        "A 2 × 2 determinant |a b; c d| equals ad − bc, and a 3 × 3 determinant can be expanded along any row or column using cofactors Cᵢⱼ = (−1)^(i + j) Mᵢⱼ, where Mᵢⱼ is the minor.",
+        "Interchanging two rows (or columns) changes the sign of a determinant, two identical rows make it zero, multiplying one row by k multiplies it by k, and adding a multiple of one row to another leaves it unchanged.",
+        "For n × n matrices, |Aᵀ| = |A|, |AB| = |A||B| and |kA| = kⁿ|A|.",
+        "A square matrix is invertible exactly when |A| ≠ 0, and then A⁻¹ = (adj A)/|A|, using the identity A(adj A) = (adj A)A = |A|I.",
+        "For an n × n matrix, |adj A| = |A|ⁿ⁻¹, and for invertible matrices (AB)⁻¹ = B⁻¹A⁻¹.",
+        "For a 2 × 2 matrix, the inverse of [a b; c d] is (1/(ad − bc))[d −b; −c a]; for example, [2 3; 1 4] has determinant 5 and inverse (1/5)[4 −3; −1 2].",
+        "The area of a triangle with vertices (x₁, y₁), (x₂, y₂), (x₃, y₃) is half the absolute value of the determinant with rows (x₁, y₁, 1), (x₂, y₂, 1), (x₃, y₃, 1), and the three points are collinear when this determinant is zero.",
+        "For the system AX = B: if |A| ≠ 0 there is a unique solution X = A⁻¹B; if |A| = 0 and (adj A)B ≠ O the system is inconsistent; if |A| = 0 and (adj A)B = O it has either infinitely many solutions or none and needs further checking."
+      ]
+    },
+    {
+      "h": "Limits, Differentiation and Applications of Derivatives",
+      "points": [
+        "Standard limits as x → 0: sin x/x → 1, tan x/x → 1, (1 − cos x)/x² → 1/2, (eˣ − 1)/x → 1, (aˣ − 1)/x → ln a and ln(1 + x)/x → 1.",
+        "As x → a, (xⁿ − aⁿ)/(x − a) → naⁿ⁻¹, and the number e is the limit of (1 + x)^(1/x) as x → 0, or of (1 + 1/n)ⁿ as n → ∞.",
+        "For 0/0 or ∞/∞ forms, L'Hôpital's rule allows the limit of f(x)/g(x) to be replaced by the limit of f′(x)/g′(x), provided the latter exists.",
+        "The basic rules are (uv)′ = u′v + uv′, (u/v)′ = (u′v − uv′)/v² and the chain rule dy/dx = (dy/du)(du/dx).",
+        "Standard derivatives: d(xⁿ)/dx = nxⁿ⁻¹, d(eˣ)/dx = eˣ, d(aˣ)/dx = aˣ ln a and d(ln x)/dx = 1/x.",
+        "Trigonometric derivatives: (sin x)′ = cos x, (cos x)′ = −sin x, (tan x)′ = sec²x, (cot x)′ = −cosec²x, (sec x)′ = sec x tan x and (cosec x)′ = −cosec x cot x.",
+        "Inverse trigonometric derivatives: (sin⁻¹x)′ = 1/√(1 − x²), (cos⁻¹x)′ = −1/√(1 − x²) and (tan⁻¹x)′ = 1/(1 + x²).",
+        "The tangent to y = f(x) at (x₁, y₁) is y − y₁ = f′(x₁)(x − x₁), and the normal is y − y₁ = −[1/f′(x₁)](x − x₁).",
+        "A function is increasing where f′(x) > 0 and decreasing where f′(x) < 0; at a critical point where f′(c) = 0, f″(c) < 0 gives a local maximum and f″(c) > 0 gives a local minimum.",
+        "Lagrange's mean value theorem says that if f is continuous on [a, b] and differentiable on (a, b), there is some c in (a, b) with f′(c) = [f(b) − f(a)]/(b − a); Rolle's theorem is the special case f(a) = f(b), giving f′(c) = 0."
+      ]
+    },
+    {
+      "h": "Integration and Differential Equations",
+      "points": [
+        "Basic integrals: ∫xⁿ dx = xⁿ⁺¹/(n + 1) + C for n ≠ −1, ∫(1/x) dx = ln|x| + C, ∫eˣ dx = eˣ + C and ∫aˣ dx = aˣ/ln a + C.",
+        "Trigonometric integrals: ∫sin x dx = −cos x, ∫cos x dx = sin x, ∫sec²x dx = tan x, ∫cosec²x dx = −cot x, ∫tan x dx = ln|sec x| and ∫sec x dx = ln|sec x + tan x| (each + C).",
+        "Special integrals: ∫dx/(x² + a²) = (1/a) tan⁻¹(x/a), ∫dx/√(a² − x²) = sin⁻¹(x/a), ∫dx/(x² − a²) = (1/2a) ln|(x − a)/(x + a)| and ∫dx/√(x² ± a²) = ln|x + √(x² ± a²)| (each + C).",
+        "Integration by parts is ∫u·v dx = u∫v dx − ∫[u′ ∫v dx] dx, with u chosen by the ILATE order (Inverse trig, Log, Algebraic, Trig, Exponential), and ∫eˣ[f(x) + f′(x)] dx = eˣ f(x) + C.",
+        "By the fundamental theorem of calculus, ∫ₐᵇ f(x) dx = F(b) − F(a), where F is any antiderivative of f, and the area under y = f(x) ≥ 0 from x = a to x = b is ∫ₐᵇ f(x) dx.",
+        "Key properties of definite integrals: ∫ₐᵇ f(x) dx = ∫ₐᵇ f(a + b − x) dx and ∫₀ᵃ f(x) dx = ∫₀ᵃ f(a − x) dx; for example, ∫₀^(π/2) sin x/(sin x + cos x) dx = π/4.",
+        "Over a symmetric interval, ∫₋ₐᵃ f(x) dx = 2∫₀ᵃ f(x) dx if f is even and 0 if f is odd; also ∫₀²ᵃ f(x) dx = 2∫₀ᵃ f(x) dx if f(2a − x) = f(x) and 0 if f(2a − x) = −f(x).",
+        "The order of a differential equation is the order of its highest derivative, and its degree is the power of that highest derivative when the equation is a polynomial in the derivatives.",
+        "In the variable separable method, the equation is rearranged as f(y) dy = g(x) dx and both sides are integrated; a homogeneous equation dy/dx = F(y/x) is solved by putting y = vx.",
+        "The linear equation dy/dx + Py = Q (P, Q functions of x) has integrating factor IF = e^(∫P dx), and its solution is y·IF = ∫Q·IF dx + C."
+      ]
+    },
+    {
+      "h": "Coordinate Geometry: Straight Line, Circle and Conics",
+      "points": [
+        "The point dividing the join of (x₁, y₁) and (x₂, y₂) internally in the ratio m : n is ((mx₂ + nx₁)/(m + n), (my₂ + ny₁)/(m + n)), and the centroid of a triangle is the average of its three vertices.",
+        "Slope is m = (y₂ − y₁)/(x₂ − x₁) = tan θ; lines are parallel if m₁ = m₂ and perpendicular if m₁m₂ = −1, and the acute angle between them satisfies tan θ = |(m₁ − m₂)/(1 + m₁m₂)|.",
+        "Forms of a line: point-slope y − y₁ = m(x − x₁), slope-intercept y = mx + c, intercept x/a + y/b = 1 and normal form x cos α + y sin α = p.",
+        "The distance of (x₁, y₁) from ax + by + c = 0 is |ax₁ + by₁ + c|/√(a² + b²), and the distance between parallel lines ax + by + c₁ = 0 and ax + by + c₂ = 0 is |c₁ − c₂|/√(a² + b²).",
+        "A circle with centre (h, k) and radius r is (x − h)² + (y − k)² = r²; the general form x² + y² + 2gx + 2fy + c = 0 has centre (−g, −f) and radius √(g² + f² − c).",
+        "The line y = mx + c touches the circle x² + y² = a² when c² = a²(1 + m²).",
+        "The parabola y² = 4ax has focus (a, 0), directrix x = −a, latus rectum of length 4a, eccentricity 1 and parametric point (at², 2at); the line y = mx + c touches it when c = a/m.",
+        "The ellipse x²/a² + y²/b² = 1 (a > b) has b² = a²(1 − e²), foci (±ae, 0), directrices x = ±a/e and latus rectum 2b²/a, and the sum of the focal distances of any point on it is 2a; y = mx + c is a tangent when c² = a²m² + b².",
+        "The hyperbola x²/a² − y²/b² = 1 has b² = a²(e² − 1), foci (±ae, 0), latus rectum 2b²/a and asymptotes y = ±(b/a)x, and the difference of focal distances of any point on it is 2a; y = mx + c is a tangent when c² = a²m² − b².",
+        "A rectangular hyperbola (a = b) has eccentricity √2, and for any conic the eccentricity is e < 1 for an ellipse, e = 1 for a parabola and e > 1 for a hyperbola."
+      ]
+    },
+    {
+      "h": "Vectors and Three-Dimensional Geometry",
+      "points": [
+        "For a = a₁i + a₂j + a₃k, the magnitude is |a| = √(a₁² + a₂² + a₃²) and the unit vector along a is a/|a|; for example, i + 2j + 2k has magnitude 3.",
+        "The dot product is a·b = |a||b| cos θ = a₁b₁ + a₂b₂ + a₃b₃; two non-zero vectors are perpendicular when a·b = 0, and the projection of a on b is (a·b)/|b|.",
+        "The cross product a × b has magnitude |a||b| sin θ and direction perpendicular to both; a × b = −(b × a), a × b = 0 for parallel vectors, and |a × b| is the area of the parallelogram with sides a and b (half of it for the triangle).",
+        "The scalar triple product [a b c] = a·(b × c) equals the determinant of the components, gives the volume of the parallelepiped, and is zero exactly when the three vectors are coplanar.",
+        "Direction cosines l, m, n of a line satisfy l² + m² + n² = 1, and from direction ratios a, b, c they are l = a/√(a² + b² + c²) and similarly for m and n.",
+        "The angle θ between two lines with direction cosines (l₁, m₁, n₁) and (l₂, m₂, n₂) is given by cos θ = |l₁l₂ + m₁m₂ + n₁n₂|.",
+        "A line through the point a parallel to b is r = a + λb, or in Cartesian form (x − x₁)/a = (y − y₁)/b = (z − z₁)/c.",
+        "The shortest distance between the skew lines r = a₁ + λb₁ and r = a₂ + μb₂ is |(a₂ − a₁)·(b₁ × b₂)|/|b₁ × b₂|.",
+        "A plane can be written as r·n̂ = d, as ax + by + cz + d = 0 with normal (a, b, c), or in intercept form x/a + y/b + z/c = 1; the angle between two planes is the angle between their normals.",
+        "The distance of the point (x₁, y₁, z₁) from the plane ax + by + cz + d = 0 is |ax₁ + by₁ + cz₁ + d|/√(a² + b² + c²)."
+      ]
+    },
+    {
+      "h": "Trigonometry, Probability and Statistics",
+      "points": [
+        "The Pythagorean identities are sin²θ + cos²θ = 1, 1 + tan²θ = sec²θ and 1 + cot²θ = cosec²θ.",
+        "Compound angles: sin(A ± B) = sin A cos B ± cos A sin B, cos(A ± B) = cos A cos B ∓ sin A sin B and tan(A + B) = (tan A + tan B)/(1 − tan A tan B).",
+        "Multiple angles: sin 2A = 2 sin A cos A = 2 tan A/(1 + tan²A), cos 2A = cos²A − sin²A = 1 − 2 sin²A = 2 cos²A − 1, tan 2A = 2 tan A/(1 − tan²A), sin 3A = 3 sin A − 4 sin³A and cos 3A = 4 cos³A − 3 cos A.",
+        "Sum-to-product: sin C + sin D = 2 sin[(C + D)/2] cos[(C − D)/2] and cos C + cos D = 2 cos[(C + D)/2] cos[(C − D)/2].",
+        "General solutions (n any integer): sin θ = sin α gives θ = nπ + (−1)ⁿα, cos θ = cos α gives θ = 2nπ ± α, and tan θ = tan α gives θ = nπ + α.",
+        "In any triangle, the sine rule is a/sin A = b/sin B = c/sin C = 2R (R the circumradius) and the cosine rule is cos A = (b² + c² − a²)/2bc.",
+        "In probability, P(A ∪ B) = P(A) + P(B) − P(A ∩ B), the conditional probability is P(A|B) = P(A ∩ B)/P(B), and A and B are independent exactly when P(A ∩ B) = P(A)P(B).",
+        "If E₁, E₂, …, Eₙ partition the sample space, the total probability is P(A) = Σ P(Eⱼ)P(A|Eⱼ), and Bayes' theorem gives P(Eᵢ|A) = P(Eᵢ)P(A|Eᵢ) / Σ P(Eⱼ)P(A|Eⱼ).",
+        "In a binomial distribution with n trials and success probability p (q = 1 − p), P(X = r) = ⁿCᵣ pʳ qⁿ⁻ʳ, the mean is np and the variance is npq; for example, the probability of exactly 2 heads in 4 tosses of a fair coin is ⁴C₂/2⁴ = 6/16 = 3/8.",
+        "The mean is x̄ = Σfᵢxᵢ/Σfᵢ and the variance is σ² = Σ(xᵢ − x̄)²/n = (Σxᵢ²/n) − x̄²; adding a constant to every value does not change the variance, multiplying every value by k multiplies the variance by k², and the coefficient of variation is (σ/x̄) × 100."
+      ]
+    }
+  ],
+  "quick_revision": [
+    "Roots of ax² + bx + c = 0: sum −b/a, product c/a, discriminant b² − 4ac.",
+    "Number of subsets of an n-element set is 2ⁿ.",
+    "ω = (−1 + i√3)/2; 1 + ω + ω² = 0 and ω³ = 1.",
+    "De Moivre: (cos θ + i sin θ)ⁿ = cos nθ + i sin nθ.",
+    "AP sum Sₙ = (n/2)[2a + (n − 1)d]; infinite GP sum a/(1 − r) for |r| < 1.",
+    "AM ≥ GM ≥ HM, and GM² = AM × HM for two positive numbers.",
+    "Σn² = n(n + 1)(2n + 1)/6 and Σn³ = [n(n + 1)/2]².",
+    "ⁿCᵣ = ⁿCₙ₋ᵣ and ⁿCᵣ + ⁿCᵣ₋₁ = ⁿ⁺¹Cᵣ.",
+    "General term of (x + y)ⁿ is Tᵣ₊₁ = ⁿCᵣ xⁿ⁻ʳ yʳ.",
+    "A⁻¹ = adj A/|A|; |adj A| = |A|ⁿ⁻¹; |kA| = kⁿ|A|.",
+    "lim (x → 0) sin x/x = 1 and lim (x → 0) (1 − cos x)/x² = 1/2.",
+    "d(tan⁻¹x)/dx = 1/(1 + x²) and d(sin⁻¹x)/dx = 1/√(1 − x²).",
+    "∫ₐᵇ f(x) dx = ∫ₐᵇ f(a + b − x) dx.",
+    "Linear DE dy/dx + Py = Q: IF = e^(∫P dx).",
+    "Perpendicular lines: m₁m₂ = −1; distance of point from line |ax₁ + by₁ + c|/√(a² + b²).",
+    "Parabola y² = 4ax: focus (a, 0), latus rectum 4a.",
+    "Ellipse b² = a²(1 − e²); hyperbola b² = a²(e² − 1).",
+    "Coplanar vectors: scalar triple product [a b c] = 0.",
+    "cos θ = cos α ⇒ θ = 2nπ ± α; tan θ = tan α ⇒ θ = nπ + α.",
+    "Binomial distribution: mean np, variance npq."
+  ]
+}

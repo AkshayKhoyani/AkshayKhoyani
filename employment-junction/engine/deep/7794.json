@@ -1,0 +1,107 @@
+{
+ "id": 7794,
+ "source_url": "https://nitc.ac.in/imgserver/uploads/attachments/Ed__23b2c35e-08ee-4a2e-b63b-7a73187be8ca_.pdf",
+ "org_full": "National Institute of Technology Calicut - Office of Research and Consultancy (Department of Materials Science and Engineering)",
+ "org_about": "National Institute of Technology Calicut is a technical institute in Kerala; this notice is issued by its Office of Research and Consultancy for a research project in the Department of Materials Science and Engineering, sponsored by ANRF.",
+ "state": "Kerala",
+ "posting_area": "Department of Materials Science and Engineering, NIT Calicut (research project)",
+ "advt_no": null,
+ "advt_date": null,
+ "posts_total": 1,
+ "post_breakdown": [
+  {
+   "post": "Junior Research Fellow / Project Associate II (one position)",
+   "count": 1
+  }
+ ],
+ "category_breakdown": null,
+ "pay": {
+  "text": "Consolidated monthly pay: 37,000/- +20% HRA (for JRF); 33,000/- +20% HRA (for PA II). The salary will be released based on the fund availability.",
+  "level": "project fellowship (consolidated)",
+  "basic_min": 33000,
+  "basic_max": 37000,
+  "scale_type": "stipend"
+ },
+ "age": {
+  "cutoff_date": null,
+  "min": null,
+  "max": [
+   {
+    "category": "All",
+    "max": 30
+   }
+  ],
+  "notes": "Age Limit: 30. No relaxation or cut-off date stated."
+ },
+ "domicile_rule": null,
+ "education": "Essential: JRF: M.Sc. in Chemistry with First Class (60% or 6.5 CGPA), CSIR/UGC-NET/GATE Qualified; Or PA II: M.Sc. in Chemistry with First Class (60% or 6.5 CGPA) with 2 years of research experience in R&D organization or Academic Institution. Desirable: experience in nanomaterial synthesis, biosensors, electrochemistry.",
+ "physical_standards": null,
+ "selection_stages": [
+  {
+   "stage": "Shortlisting",
+   "details": "Eligible shortlisted candidates notified by email"
+  },
+  {
+   "stage": "Hybrid interview",
+   "details": "29th December 2026"
+  }
+ ],
+ "exam_pattern": null,
+ "exam_duration": null,
+ "negative_marking": null,
+ "qualifying_marks": null,
+ "fee": null,
+ "key_dates": [
+  {
+   "event": "Last date for application submission",
+   "date": "2026-12-24"
+  },
+  {
+   "event": "Interview (Hybrid)",
+   "date": "2026-12-29"
+  },
+  {
+   "event": "Duration of engagement",
+   "date": "Till 2027-03-31, extendable till 2029-03-15 subject to performance"
+  }
+ ],
+ "documents": [
+  "Duly filled registration form (as annexed)",
+  "Most recent CV",
+  "Soft copies of mark sheets/certificates supporting qualification/experience, consolidated into a single PDF",
+  "No Objection Certificate from employer at the time of interview (for employed applicants)"
+ ],
+ "photo_signature": null,
+ "gotchas": [
+  "Email to sandhya@nitc.ac.in with copy to officesmse@nitc.ac.in, subject line 'Application for JRF/PA II'.",
+  "All soft copies may be combined into a single PDF.",
+  "JRF needs CSIR/UGC-NET/GATE; without it you qualify only as PA II with 2 years research experience.",
+  "Salary release depends on fund availability.",
+  "Employed applicants must produce an NOC at interview; no TA/DA."
+ ],
+ "page_errors": [],
+ "evidence": [
+  {
+   "fact": "1 position, ANRF project, hybrid interview 29.12.2026",
+   "where": "notice page 1"
+  },
+  {
+   "fact": "Pay 37,000+20% HRA JRF; 33,000+20% HRA PA II",
+   "where": "notice page 1 table"
+  },
+  {
+   "fact": "Age 30, last date 24.12.2026",
+   "where": "notice page 1 table"
+  },
+  {
+   "fact": "Till 31.03.2027 extendable to 15.03.2029",
+   "where": "notice page 1 table"
+  }
+ ],
+ "not_found": [
+  "Advertisement number and date",
+  "Age relaxation",
+  "Application fee",
+  "Registration form (referred to as annexed, not in the 1-page PDF)"
+ ]
+}

@@ -1,0 +1,100 @@
+{
+ "id": 7763,
+ "source_url": "https://aera.gov.in/uploads/topics/17972482649877.pdf",
+ "org_full": "Airports Economic Regulatory Authority of India (AERA)",
+ "org_about": "AERA is a statutory body constituted under the Airports Economic Regulatory Authority of India Act, 2008, responsible for determining aeronautical tariffs at major airports and monitoring service performance standards. Its office is at 3rd Floor, Block-A, Udaan Bhawan, Safdarjung Airport, New Delhi-110003.",
+ "state": "Delhi",
+ "posting_area": "AERA, New Delhi (Tariff division)",
+ "advt_no": "F.No. A-12026/1/2022-Estt./25226",
+ "advt_date": "2026-12-14",
+ "posts_total": 1,
+ "post_breakdown": [
+  {
+   "post": "Director (Policy and Statistics - Tariff)",
+   "count": 1
+  }
+ ],
+ "category_breakdown": [],
+ "pay": {
+  "text": "Level-13 (Rs 123100-215900); Pre-revised PB4 (Rs 37400-67000; with Grade Pay Rs. 8,700)",
+  "level": "Level-13",
+  "basic_min": 123100,
+  "basic_max": 215900,
+  "scale_type": "central_7cpc"
+ },
+ "age": {
+  "cutoff_date": "2027-01-11",
+  "min": null,
+  "max": [
+   {
+    "category": "All",
+    "max": 56
+   }
+  ],
+  "notes": "Not more than 56 years on the last date of receipt of applications."
+ },
+ "domicile_rule": "Deputation only: officers of Central/State Govt, UT Administration, PSU, recognised research institutes, universities, semi-government, statutory or autonomous organisations.",
+ "education": "Post graduate degree in Economics or Statistics or Commerce or Business Administration with Finance and Accountancy, or Chartered Accountant or Cost Accountancy, or any other qualification considered useful by the Authority. Desirable: 3 years' experience in regulatory economics/economics administration/financial modeling/cost analysis/tariff work. Service: analogous post, or 3 years in Level-12, or 8 years in Level-11.",
+ "physical_standards": null,
+ "selection_stages": [
+  {
+   "stage": "Deputation selection",
+   "details": "CV and documents assessed by Selection Committee"
+  }
+ ],
+ "exam_pattern": [],
+ "exam_duration": null,
+ "negative_marking": null,
+ "qualifying_marks": null,
+ "fee": [],
+ "key_dates": [
+  {
+   "event": "Circular date",
+   "date": "2026-12-14"
+  },
+  {
+   "event": "Last date of receipt",
+   "date": "2027-01-11 (5:30 PM)"
+  }
+ ],
+ "documents": [
+  "Application in proforma (Annexure-II), post name on envelope",
+  "Updated APAR dossiers of last five years",
+  "Vigilance clearance",
+  "Cadre clearance",
+  "Certification of particulars and relieving assurance by forwarding authority"
+ ],
+ "photo_signature": "Photograph on CV proforma (Annexure-II).",
+ "gotchas": [
+  "Applications without APAR dossiers are not considered.",
+  "Must be forwarded by the employer, with vigilance and cadre clearance.",
+  "Deputation for 3 years, extendable to 7 years as per DoPT OM.",
+  "AERA is not eligible for General Pool residential accommodation.",
+  "Eligibility counted on the last date of application."
+ ],
+ "page_errors": [
+  "Page says 'APAR dossiers of the last 5 years (attested)'; the notice asks for 'updated' (adyatan) APAR dossiers of the last five years, not attested ones (notice page 2, para 4(i))."
+ ],
+ "evidence": [
+  {
+   "fact": "1 post, PB4/Level 13",
+   "where": "notice page 1"
+  },
+  {
+   "fact": "Age 56, pay rules 2011, no GPRA",
+   "where": "notice page 2 para 3"
+  },
+  {
+   "fact": "Last date 11.01.2027 5:30 PM, email/post",
+   "where": "notice page 2 para 4"
+  },
+  {
+   "fact": "Eligibility",
+   "where": "Annexure I, page 3"
+  }
+ ],
+ "not_found": [
+  "application fee",
+  "interview details"
+ ]
+}

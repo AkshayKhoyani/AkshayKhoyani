@@ -1,0 +1,49 @@
+{
+ "id": 7196,
+ "source_url": "https://iimamritsar.ac.in/storage/files/2322.pdf",
+ "org_full": "Indian Institute of Management Amritsar (IIM Amritsar)",
+ "org_about": "IIM Amritsar is the 15th IIM, established by the then Ministry of Human Resource Development (now Ministry of Education) with the support of the Government of Punjab, and is an institute of national importance. It offers MBA (General, Business Analytics, HRM), IPM, Ph.D., hybrid Executive MBA and MDPs, and a joint M.Sc. in Data Science and Management with IIT Ropar. Disputes fall under the courts of Amritsar, Punjab.",
+ "state": "Punjab",
+ "posting_area": "IIM Amritsar; the Institute may transfer faculty to any campus/centre it opens elsewhere in India or abroad in future (Service Condition 1)",
+ "advt_no": "IIM ASR/DIR OFF/FRS - 2322",
+ "advt_date": "2026-12-11",
+ "posts_total": null,
+ "post_breakdown": [
+  {"post": "Professor / Professor (HAG), Academic Level 14/15", "count": null},
+  {"post": "Associate Professor, Academic Level 13A2", "count": null},
+  {"post": "Assistant Professor Grade I, Academic Level 12", "count": null},
+  {"post": "Assistant Professor Grade II, Academic Level 11", "count": null},
+  {"post": "Assistant Professor Grade II, Academic Level 10", "count": null},
+  {"post": "Professor / Associate Professor of Practice", "count": null}
+ ],
+ "category_breakdown": null,
+ "pay": {"text": "Pay and allowances shall be as per the 7th CPC and IIM Amritsar regulations. (Academic Levels per post: 14/15, 13A2, 12, 11, 10; Professor of Practice compensation equivalent to regular Associate or Full Professors.)", "level": "Academic Level 10 to 14/15 (7th CPC)", "basic_min": null, "basic_max": null, "scale_type": "central_7cpc"},
+ "age": {"cutoff_date": null, "min": null, "max": [], "notes": "The advertisement does not prescribe an age limit."},
+ "domicile_rule": "Applications from academicians in India/abroad (Overseas Citizens of India); GoI reservation policy applies to SC/ST/OBC-NCL/EWS/PWD.",
+ "education": "Ph.D. from a recognized institute/university (except Professor/Associate Professor of Practice), with First Class (min 60%) or equivalent in Master's and Bachelor's and consistently good record. Post-Ph.D. experience: Professor 10 yrs (4 as Associate Professor); Associate Professor 6 yrs (3 as Asst Prof Grade I); Asst Prof Grade I 3 yrs; Grade II Level 11 1 yr; Grade II Level 10 less than 1 yr or provisional Ph.D. Professor of Practice: minimum 15 years industry/government experience; Ph.D. not required.",
+ "physical_standards": null,
+ "selection_stages": [{"stage": "Screening committee shortlisting", "details": "Considers academic credentials, teaching, research, administrative performance, service to profession and institute needs"}, {"stage": "Research seminar", "details": "Only shortlisted applicants"}, {"stage": "Interview", "details": "Only shortlisted applicants"}],
+ "exam_pattern": [],
+ "exam_duration": null, "negative_marking": null, "qualifying_marks": null,
+ "fee": [],
+ "key_dates": [{"event": "Advertisement date", "date": "2026-12-11"}, {"event": "Last date for first round of processing (online)", "date": "2027-01-15 (5:30 PM)"}],
+ "documents": ["Online faculty recruitment application on the Faculty Recruitment Portal", "Valid supporting certificates for reserved categories", "Deputation applicants: application forwarded through proper channel"],
+ "photo_signature": null,
+ "gotchas": [
+  "Applicants who applied earlier must submit a fresh application against this advertisement (T&C 16).",
+  "Online only; hard copies are not accepted. Apply by 15 January 2027, 5:30 PM for the first round of this rolling advertisement.",
+  "Ph.D. duration and experience gained before/during the Ph.D. do not count towards experience (except Professor of Practice).",
+  "For Asst Prof Grade II (Level 10), doctoral students without a provisional Ph.D. certificate by the closing date need not apply.",
+  "First class is determined by the university's own CGPA-to-percentage conversion (T&C 17).",
+  "Regular appointment carries a 2-year probation; deputation tenure is ordinarily at least 3 years via proper channel."
+ ],
+ "page_errors": [],
+ "evidence": [
+  {"fact": "IIM ASR/DIR OFF/FRS - 2322 dated 11 December 2026; rolling advertisement", "where": "notice page 1"},
+  {"fact": "9 areas of recruitment", "where": "notice page 1"},
+  {"fact": "Academic levels and experience per post", "where": "notice pages 2-4"},
+  {"fact": "Pay as per 7th CPC and IIM Amritsar regulations", "where": "notice page 5"},
+  {"fact": "Online by 15 Jan 2027 5:30 PM; screening, research seminar, interview", "where": "notice page 6"}
+ ],
+ "not_found": ["number of vacancies", "age limit", "application fee", "category-wise vacancies", "interview dates"]
+}

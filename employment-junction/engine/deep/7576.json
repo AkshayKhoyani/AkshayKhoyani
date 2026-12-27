@@ -1,0 +1,42 @@
+{
+ "id": 7576,
+ "source_url": "https://iiits.ac.in/iiits-content/uploads/2026/12/IT-SUPPORT-ADVERTISEMENT.pdf",
+ "org_full": "Indian Institute of Information Technology Sri City, Chittoor (IIIT Sri City)",
+ "org_about": "IIIT Sri City, Chittoor is an Institute of National Importance under an Act of Parliament. It is located at Sri City, Chittoor, Andhra Pradesh. This advertisement engages IT support personnel through an outsourcing agency for its campus IT support team.",
+ "state": "Andhra Pradesh",
+ "posting_area": "IIIT Sri City, Chittoor, Andhra Pradesh (deployed through the outsourcing agency/service provider)",
+ "advt_no": "IIITS/Recruitment/Staff-OS/IT SUPPORT PERSONNEL/2026/05",
+ "advt_date": "2026-12-11",
+ "posts_total": null,
+ "post_breakdown": [{"post": "IT Support Engineer / Senior IT Support Engineer", "count": null}],
+ "category_breakdown": null,
+ "pay": {"text": null, "level": null, "basic_min": null, "basic_max": null, "scale_type": null},
+ "age": {"cutoff_date": null, "min": null, "max": [], "notes": "The advertisement does not state any age limit."},
+ "domicile_rule": null,
+ "education": "Diploma / Bachelor's Degree in Engineering/Technology in Computer Science & Engineering, Information Technology, Electronics & Communication Engineering or a related discipline; 5+ years of relevant full-time experience in IT systems, networking and hardware; hands-on experience in LAN/WAN, Wi-Fi, switches, routers, firewalls, servers, LDAP, CCTV, biometric systems and IT infrastructure; experience in troubleshooting and maintaining campus-wide IT infrastructure. Experience in an educational institution or university is an added advantage.",
+ "physical_standards": null,
+ "selection_stages": [{"stage": "Written test / skill test / interview / document verification", "details": "The Institute/Outsourcing Agency reserves the right to conduct written tests, skill tests, interviews, document verification or any other process as deemed appropriate (Note 2); shortlisting may be limited (Note 5). No marks or pattern given."}],
+ "exam_pattern": [],
+ "exam_duration": null, "negative_marking": null, "qualifying_marks": null,
+ "fee": [],
+ "key_dates": [{"event": "Advertisement date", "date": "2026-12-11"}, {"event": "Last date to submit Google Form", "date": "2026-12-26"}],
+ "documents": [],
+ "photo_signature": null,
+ "gotchas": [
+  "Engagement is only through an outsourcing agency/service provider engaged by IIIT Sri City; it confers no right or claim to regular appointment or absorption (Nature of Engagement; Note 9).",
+  "Applications are only by the Google Form titled 'Senior IT Support Engineer', to be submitted on or before 26 December 2026.",
+  "Shortlisted candidates must attend the interview at their own expense.",
+  "Meeting the minimum qualification and 5+ years' full-time experience does not by itself give a right to selection (Note 1).",
+  "Deployment happens only after the agency completes prescribed verification and formalities; the Institute may assess suitability before deployment (Note 10).",
+  "Canvassing in any form is a disqualification (Note 8)."
+ ],
+ "page_errors": [],
+ "evidence": [
+  {"fact": "Ref. No. IIITS/Recruitment/Staff-OS/IT SUPPORT PERSONNEL/2026/05 dt. 11.12.2026", "where": "notice page 1"},
+  {"fact": "Qualification Diploma/Bachelor's in CSE/IT/ECE or related; 5+ years experience", "where": "notice page 1"},
+  {"fact": "Outsourcing only; deployed at IIIT Sri City, Chittoor, Andhra Pradesh", "where": "notice page 2"},
+  {"fact": "Google Form on or before 26th December 2026; interview at own expense", "where": "notice page 2"},
+  {"fact": "Written test/skill test/interview/document verification may be held", "where": "notice page 2, Note 2"}
+ ],
+ "not_found": ["number of vacancies", "salary/remuneration", "age limit", "application fee", "category-wise reservation", "documents list", "interview date"]
+}

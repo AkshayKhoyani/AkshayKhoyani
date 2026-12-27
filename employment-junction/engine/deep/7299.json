@@ -1,0 +1,89 @@
+{
+ "id": 7299,
+ "source_url": "https://www.iust.ac.in/Notifications/Jobs/261029155914.pdf",
+ "org_full": "Islamic University of Science & Technology (IUST), Kashmir",
+ "org_about": "The Islamic University of Science & Technology is a university in Kashmir, in the Union Territory of Jammu & Kashmir. Reservation in its recruitment follows the rules of the Government of the UT of Jammu & Kashmir, and where it has no service rules of its own, UT Government rules apply.",
+ "state": "Jammu and Kashmir",
+ "posting_area": "Departments/Centres of IUST, Kashmir (as advertised)",
+ "advt_no": "Detailed Advertisement Notice No. 09 of 2026 (No: IUST/Reg/Adm/ADV/26/592)",
+ "advt_date": "2026-10-29",
+ "posts_total": 48,
+ "post_breakdown": [
+  {"post": "Assistant Professor - English Language & Literature", "count": 3},
+  {"post": "Assistant Professor - Centre for Promotion of Urdu Language & Literature", "count": 1},
+  {"post": "Assistant Professor - Journalism & Mass Communication", "count": 1},
+  {"post": "Assistant Professor - Education", "count": 3},
+  {"post": "Assistant Professor - Mathematical Sciences", "count": 3},
+  {"post": "Assistant Professor - Zoology", "count": 2},
+  {"post": "Assistant Professor - Physics", "count": 3},
+  {"post": "Assistant Professor - Chemistry", "count": 3},
+  {"post": "Assistant Professor - Food Technology", "count": 2},
+  {"post": "Assistant Professor - Civil Engineering", "count": 2},
+  {"post": "Assistant Professor - Electronics & Communication Engineering", "count": 1},
+  {"post": "Assistant Professor - Computer Science & Engineering", "count": 2},
+  {"post": "Assistant Professor - Mechanical Engineering", "count": 3},
+  {"post": "Assistant Professor - Management Studies", "count": 3},
+  {"post": "Assistant Professor - Computer Science", "count": 2},
+  {"post": "Assistant Professor - Centre for AYUSH Sciences", "count": 2},
+  {"post": "Assistant Professor - Planning", "count": 1},
+  {"post": "Assistant Professor - Geomatics", "count": 2},
+  {"post": "Assistant Professor - Watson-Crick Centre for Molecular Medicines", "count": 2},
+  {"post": "Assistant Professor - Kalam Academy of Skill Development & Training (KAST): Software Engg 2, Solar PV 2, Food Tech 1, Mechanical 1, E&CE 1", "count": 7}
+ ],
+ "category_breakdown": [
+  {"category": "UR", "count": 19},
+  {"category": "SC", "count": 5},
+  {"category": "ST-1", "count": 5},
+  {"category": "ST-2", "count": 3},
+  {"category": "RBA", "count": 6},
+  {"category": "EWS", "count": 6},
+  {"category": "OBC", "count": 3},
+  {"category": "ALC/IB", "count": 1}
+ ],
+ "pay": {"text": null, "level": null, "basic_min": null, "basic_max": null, "scale_type": null},
+ "age": {"cutoff_date": null, "min": null, "max": [], "notes": "The advertisement does not state an age limit."},
+ "domicile_rule": "No domicile restriction stated; reservation as per Government of UT of J&K rules, with 4% horizontal PwD reservation across vertical categories. UR candidates may apply against EWS posts at their own risk (considered only if no suitable EWS candidate).",
+ "education": "Languages, Journalism, Education, Zoology, Physics, Chemistry, Computer Science, Molecular Medicines: Master's with at least 55% (50% SC/ST/OBC-NCL) in the subject; Mathematical Sciences: Master's 55% in Mathematics/Applied Mathematics (asterisk posts: Data Sciences/Actuarial Sciences/Statistics/Applied Statistics); Engineering & Food Technology: B.E./B.Tech./B.S. and M.E./M.Tech./M.S. or Integrated M.Tech. with first class in either degree; Management: Bachelor's + MBA/PGDM/CA/ICWA/M.Com with first class; AYUSH: MD/MS in AYUSH with 55%; Planning: Master's in Planning with 60% (as specified); Geomatics: Master's 55%; KAST posts: Ph.D. with first class in all preceding degrees. Plus NET (UGC/CSIR) or SLET/SET; Ph.D. as per UGC Regulations 2009 exempts from NET/SET/SLET.",
+ "physical_standards": null,
+ "selection_stages": [
+  {"stage": "Shortlisting", "details": "If many applications: ordinarily 20 candidates for one post and 5 for every additional post, on a 100-point score (Academic 80, Research publications 10, Teaching/Post-doctoral experience 10)"},
+  {"stage": "Interview", "details": "Date and place intimated via University website/e-mail; original documents to be produced; no TA/DA"}
+ ],
+ "exam_pattern": null,
+ "exam_duration": null,
+ "negative_marking": null,
+ "qualifying_marks": null,
+ "fee": [
+  {"category": "All candidates", "amount": "Rs.1,000 (non-refundable, online)"},
+  {"category": "PwD", "amount": "Exempted"}
+ ],
+ "key_dates": [
+  {"event": "Advertisement date", "date": "2026-10-29"},
+  {"event": "Online application forms available", "date": "2026-11-02"},
+  {"event": "Original last date for online application", "date": "2026-12-02"},
+  {"event": "Original last date for hard copy", "date": "2026-12-07 (4:00 PM)"},
+  {"event": "Extended last date for online application (notice dated 11-12-2026)", "date": "2026-12-25"},
+  {"event": "Extended last date for hard copy (notice dated 11-12-2026)", "date": "2027-01-01 (4:00 PM)"}
+ ],
+ "documents": ["Print-out of the online application form", "Self-attested copies of all relevant documents, certificates and testimonials, arranged in the order of serial numbers generated", "Detailed CV with full publication details (journal, volume, pages, year, ISSN/ISBN, authorship, indexing)", "Valid EWS certificate in J&K prescribed format (if claiming EWS)", "Category certificate(s) from competent authority", "Experience certificates from competent authority", "Ph.D. compliance certificate per UGC Regulations 2009 (Annexure format)", "Equivalence certificate for foreign degrees (AIU)", "Registrar's certificate for research done simultaneously with teaching (if claimed)"],
+ "photo_signature": null,
+ "gotchas": [
+  "The online form alone is not enough: a hard copy with self-attested enclosures must reach the Registrar's office by the hard-copy deadline, or the online application is liable to rejection (page 5).",
+  "Ph.D. holders must submit the university certificate (Annexure) confirming UGC 2009 Regulations compliance; without it the Ph.D. is not considered (page 6).",
+  "Candidates already in employment must forward applications through their employers (page 5).",
+  "Time taken to acquire PG/M.Phil./Ph.D. is not counted as teaching/research experience (page 6).",
+  "CV publication details must be complete, since they are used to verify the research score claim (page 5).",
+  "No editing is allowed after online submission (page 5)."
+ ],
+ "page_errors": [],
+ "evidence": [
+  {"fact": "48 posts with department and category totals", "where": "notice page 1"},
+  {"fact": "KAST break-up and 4% PwD horizontal reservation", "where": "notice page 2"},
+  {"fact": "Original dates 02-11-2026 / 02-12-2026 / 07-12-2026", "where": "notice page 2"},
+  {"fact": "Essential qualifications", "where": "notice pages 2-4"},
+  {"fact": "Fee Rs.1,000, PwD exempt; hard copy requirement", "where": "notice page 5"},
+  {"fact": "Shortlisting criteria", "where": "notice pages 7-8"},
+  {"fact": "Extension to 25-12-2026 online and 01-01-2027 (4 PM) hard copy", "where": "https://www.iust.ac.in/Notifications/Jobs/261211201103.pdf (No: IUST/Reg/Adm/E/26/640 dated 11/12/2026)"}
+ ],
+ "not_found": ["pay scale / academic level", "age limit", "interview date", "photo/signature specifications", "department-wise category split in machine-readable form (table layout garbled)"]
+}

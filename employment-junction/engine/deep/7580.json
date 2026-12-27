@@ -1,0 +1,100 @@
+{
+ "id": 7580,
+ "source_url": "https://iitgoa.ac.in/wp-content/uploads/Advt_SRF_098.pdf",
+ "org_full": "Indian Institute of Technology Goa (Office of the Dean of R&D)",
+ "org_about": "IIT Goa is an Indian Institute of Technology. This advertisement is issued by its Office of the Dean of Research & Development for a sponsored project at the School of Electrical Sciences, IIT Goa.",
+ "state": "Goa",
+ "posting_area": "School of Electrical Sciences, IIT Goa (project HealthDost)",
+ "advt_no": "IITGOA/DoRD/023/REC/2026",
+ "advt_date": "2026-12-11",
+ "posts_total": 1,
+ "post_breakdown": [
+  {
+   "post": "Senior Research Fellow (project 'HealthDost: An IoT-enabled Health Monitoring System', sponsored by IITI DRISHTI CPS Foundation)",
+   "count": 1
+  }
+ ],
+ "category_breakdown": null,
+ "pay": {
+  "text": "Basic Salary Rs. 42,000/- Per Month; HRA as per the funding agency norms; Leave & Medical Benefits as per the institute's norms",
+  "level": "Project fellowship",
+  "basic_min": 42000,
+  "basic_max": 42000,
+  "scale_type": "stipend"
+ },
+ "age": {
+  "cutoff_date": null,
+  "min": null,
+  "max": [],
+  "notes": "The advertisement does not state any age limit."
+ },
+ "domicile_rule": null,
+ "education": "Essential: M.E./M.Tech. in CS/EC/EI with a qualified GATE score, and 2 years of research experience. Desirable: knowledge of Python and IoT; knowledge in instrumentation.",
+ "physical_standards": null,
+ "selection_stages": [
+  {
+   "stage": "Screening/shortlisting",
+   "details": "If applications are many, the selection committee may restrict the number called for selection using desirable qualification, academic record and/or any other benchmark decided by a screening committee."
+  },
+  {
+   "stage": "Selection",
+   "details": "Mode of selection (test/interview) is not specified in the notice."
+  }
+ ],
+ "exam_pattern": [],
+ "exam_duration": null,
+ "negative_marking": null,
+ "qualifying_marks": null,
+ "fee": [],
+ "key_dates": [
+  {
+   "event": "Advertisement date",
+   "date": "2026-12-11"
+  },
+  {
+   "event": "Last date of application (Google form)",
+   "date": "2026-12-28 5:00 PM"
+  }
+ ],
+ "documents": [],
+ "photo_signature": null,
+ "gotchas": [
+  "A qualified GATE score is essential in addition to the M.E./M.Tech. in CS/EC/EI.",
+  "2 years of research experience is an essential requirement, not desirable.",
+  "Queries to res-staff-rect@iitgoa.ac.in must quote the project number 2026/EMR/BP/098 in the subject line.",
+  "Candidates not called for selection will not be contacted.",
+  "Any change to the last date is posted only at https://iitgoa.ac.in/project-position/.",
+  "Appointment is for 1 year, purely temporary, and ends with the project."
+ ],
+ "page_errors": [],
+ "evidence": [
+  {
+   "fact": "Advt no. and date 11.12.2026",
+   "where": "notice page 1"
+  },
+  {
+   "fact": "One position, 1 year",
+   "where": "notice page 1"
+  },
+  {
+   "fact": "Rs 42,000 + HRA",
+   "where": "notice page 1"
+  },
+  {
+   "fact": "Last date 28.12.2026 5 PM",
+   "where": "notice page 1"
+  },
+  {
+   "fact": "Essential M.E./M.Tech + GATE + 2 yrs research",
+   "where": "notice page 1"
+  }
+ ],
+ "not_found": [
+  "age limit",
+  "application fee",
+  "category-wise reservation",
+  "selection test/interview details",
+  "documents list",
+  "interview date"
+ ]
+}

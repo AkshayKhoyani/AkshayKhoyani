@@ -1,0 +1,73 @@
+{
+ "id": 7732,
+ "source_url": "https://cdn.s3waas.gov.in/s39778d5d219c5080b9a6a17bef029331c/uploads/2026/12/17972437119124.pdf",
+ "org_full": "Rural Development and Panchayat Raj Department, District Collector, Chengalpattu District, Government of Tamil Nadu",
+ "org_about": "District-level notice of the Tamil Nadu Rural Development and Panchayat Raj Department inviting applications for Village Panchayat Secretary vacancies in Chengalpattu district, issued by the District Collector, Chengalpattu.",
+ "state": "Tamil Nadu",
+ "posting_area": "Village panchayats of Chengalpattu district",
+ "advt_no": null,
+ "advt_date": null,
+ "posts_total": 73,
+ "post_breakdown": [
+  {"post": "Village Panchayat Secretary - vacancies already notified (10.10.2025 notification)", "count": 52},
+  {"post": "Village Panchayat Secretary - newly added vacancies", "count": 21}
+ ],
+ "category_breakdown": [
+  {"category": "General (incl. Women)", "count": 22},
+  {"category": "BC (General & Women)", "count": 19},
+  {"category": "BC (Muslim)", "count": 2},
+  {"category": "MBC & DNC", "count": 15},
+  {"category": "SC", "count": 11},
+  {"category": "SC (Arunthathiyar)", "count": 3},
+  {"category": "ST", "count": 1}
+ ],
+ "pay": {"text": "Level 2 (15900-58500)", "level": "Level 2", "basic_min": 15900, "basic_max": 58500, "scale_type": "state_matrix"},
+ "age": {"cutoff_date": "2026-07-01", "min": 18, "max": [
+   {"category": "General", "max": 35},
+   {"category": "BC / BC (Muslim) / MBC / DNC", "max": 37},
+   {"category": "SC / SC (Arunthathiyar) / ST / Destitute Widow", "max": 40},
+   {"category": "Ex-servicemen (General)", "max": 50},
+   {"category": "Ex-servicemen (BC / BCM / MBC / DNC / SC / ST)", "max": 55}
+  ], "notes": "Age limits fixed as per G.O.(Ms) No.68, Human Resource Management (S) Department dated 30.10.2026. Differently abled: up to 10 years over the upper limit. Ex-servicemen already selected to any other government post cannot get the ex-servicemen age concession."},
+ "domicile_rule": "Not explicitly stated; residence certificate must be uploaded and the candidate must have studied Tamil at least up to 8th standard.",
+ "education": "Pass in 10th standard; must have studied Tamil language at least up to 8th standard.",
+ "physical_standards": null,
+ "selection_stages": [
+  {"stage": "Scrutiny of applications", "details": "Only applications from persons eligible by community, age and educational qualification will be accepted."}
+ ],
+ "exam_pattern": [],
+ "exam_duration": null,
+ "negative_marking": null,
+ "qualifying_marks": null,
+ "fee": [
+  {"category": "General / BC / MBC", "amount": 100},
+  {"category": "SC / ST / Differently Abled", "amount": 50}
+ ],
+ "key_dates": [
+  {"event": "Online application opens", "date": "2026-12-12"},
+  {"event": "Last date for online submission (11:59 PM)", "date": "2026-12-26"}
+ ],
+ "documents": ["Educational qualification certificate", "Community (caste) certificate", "Residence (nativity) certificate", "Priority certificate (if claimed)", "Computer knowledge certificate from a government institution (if any)"],
+ "photo_signature": null,
+ "gotchas": [
+  "Each vacancy is tied to a specific community and priority/non-priority slot (PSTM, destitute widow, ex-servicemen, differently abled etc.) - check the turn-wise table before applying.",
+  "Tamil must have been studied at least up to 8th standard in addition to the 10th pass.",
+  "Ex-servicemen already selected to any other government post cannot claim the ex-servicemen age concession.",
+  "Corrigendum to the 10.10.2025 notification: turn nos. 2, 11, 14, 17, 22, 32, 35, 39, 47, 49 and 50 corrected for the Tamil-medium (up to 10th) quota, and turn nos. 18, 19, 23, 26, 31, 38, 46 and 48 changed to Non-Priority.",
+  "Candidates already in the 2025-26 direct-interview list will also be considered.",
+  "Age is reckoned as on 01.07.2026, not the application date."
+ ],
+ "page_errors": [],
+ "evidence": [
+  {"fact": "Pay Level 2 (15900-58500)", "where": "notice page 1, item 1"},
+  {"fact": "Age limits and G.O.(Ms) No.68 dated 30.10.2026", "where": "notice page 1, item 2"},
+  {"fact": "Total 73 vacancies; 52 already notified", "where": "notice page 1, items 3-4(a)"},
+  {"fact": "Turn-wise rows of 52 vacancies, tallied General 16, BC 13, BCM 2, MBC 10, SC 8, SCA 2, ST 1", "where": "notice pages 1-3"},
+  {"fact": "21 newly added vacancies, tallied General 6, BC 6, MBC 5, SC 3, SCA 1", "where": "notice pages 3-4, item 4(b)"},
+  {"fact": "10th pass, Tamil up to 8th standard", "where": "notice page 4, item 5"},
+  {"fact": "Fee Rs 100 / Rs 50", "where": "notice page 4, item 6"},
+  {"fact": "Online 12.12.2026 to 26.12.2026 11.59 PM", "where": "notice page 4, items 7-8"},
+  {"fact": "Corrigendum turn numbers", "where": "notice page 4"}
+ ],
+ "not_found": ["notice number", "notice date", "selection method (interview/exam) for this notice", "photo/signature specifications"]
+}

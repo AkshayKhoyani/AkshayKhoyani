@@ -1,0 +1,118 @@
+{
+ "id": 7083,
+ "source_url": "https://kpesrb.kerala.gov.in/wp-content/uploads/2026/11/044-2026-Deputy-Engineer-Mechanical-Kerala-State-Electronics-Development-Corporation-Limited.pdf",
+ "org_full": "Kerala State Electronics Development Corporation Limited (KELTRON); recruitment by Kerala Public Enterprises (Selection & Recruitment) Board (KPESRB)",
+ "org_about": "Kerala State Electronics Development Corporation Limited is a company incorporated under the Companies Act, 1956 and fully owned by the Government of Kerala. The KELTRON Group comprises the holding company and ten subsidiary and associate companies making more than a hundred types of products. Recruitment is conducted by the Kerala Public Enterprises (Selection & Recruitment) Board, Vikas Bhavan P.O., Thiruvananthapuram.",
+ "state": "Kerala",
+ "posting_area": "Any unit of KELTRON",
+ "advt_no": "Category No: 044/2026",
+ "advt_date": null,
+ "posts_total": 2,
+ "post_breakdown": [
+  {
+   "post": "Deputy Engineer (Mechanical)",
+   "count": 2
+  }
+ ],
+ "category_breakdown": null,
+ "pay": {
+  "text": "30,800 - 62,500",
+  "level": "PSU Category B, permanent post",
+  "basic_min": 30800,
+  "basic_max": 62500,
+  "scale_type": "state_matrix"
+ },
+ "age": {
+  "cutoff_date": null,
+  "min": null,
+  "max": [
+   {
+    "category": "General",
+    "max": 40
+   }
+  ],
+  "notes": "Maximum age 40 years as on the date of Notification; relaxation in upper age limit for eligible candidates as per rules. The notice prints only the opening date (10-12-2026), not a separate notification date."
+ },
+ "domicile_rule": null,
+ "education": "Diploma in Mechanical Engineering in regular course with minimum 60% marks from a recognised University/Institution. Experience: Minimum 07 years in mechanical designing for electronics industry/systems conforming to MIL/Industry standards; experience in AutoCAD/SolidWorks for 2D & 3D modelling. Desirable: Conduct of qualification tests as per MIL Standard; supervising installation, erection & commissioning of SONAR/underwater electronics systems on ships/submarines most preferred.",
+ "physical_standards": null,
+ "selection_stages": [
+  {
+   "stage": "Written examination / skill test / interview",
+   "details": "Notice mentions admittance to 'written examination/skill test/interview' as provisional; it does not say which of these will be held or give marks."
+  }
+ ],
+ "exam_pattern": null,
+ "exam_duration": null,
+ "negative_marking": null,
+ "qualifying_marks": null,
+ "fee": [
+  {
+   "category": "General (all except SC/ST)",
+   "amount": "Rs. 600/-"
+  },
+  {
+   "category": "SC/ST",
+   "amount": "Rs. 150/-"
+  }
+ ],
+ "key_dates": [
+  {
+   "event": "Opening date",
+   "date": "2026-12-10"
+  },
+  {
+   "event": "Closing date",
+   "date": "2027-01-10"
+  }
+ ],
+ "documents": [
+  "Essential qualification certificates",
+  "Essential experience certificate specifying the relevant experience",
+  "Caste/Community/Non-Creamy Layer/EWS certificate (for reservation)"
+ ],
+ "photo_signature": null,
+ "gotchas": [
+  "Applications only through online mode; any other medium is summarily rejected (notice p2, Note 3).",
+  "Essential qualification AND essential experience certificates must be uploaded while applying, else summarily rejected (p2, Note 4).",
+  "Experience certificate must SPECIFY the experience in the relevant field stated in the notification (p1-2, Special Note).",
+  "Reservation benefits only if valid and updated Caste/Community/Non-Creamy Layer/EWS certificate is uploaded (p2, Note 7).",
+  "Work location can be any unit of KELTRON (Special Note).",
+  "Admission to written exam/skill test/interview is only provisional (p2, Note 2)."
+ ],
+ "page_errors": [
+  "Selection Process lists 'Verification of qualification and experience certificates' as a separate selection stage; the notice only says the Board may reject candidature if discrepancies are found at any stage (p2, Note 2) - not a defined stage.",
+  "How to Apply says 'Pay the fee online'; the notice states the fee amount only and does not state the payment mode (p1)."
+ ],
+ "evidence": [
+  {
+   "fact": "Category No 044/2026, 2 vacancies, pay 30,800 - 62,500",
+   "where": "notice p1"
+  },
+  {
+   "fact": "Opening 10-12-2026, closing 10-01-2027",
+   "where": "notice p1"
+  },
+  {
+   "fact": "Fee Rs. 600/-; SC/ST Rs. 150/-",
+   "where": "notice p1-2, item 6"
+  },
+  {
+   "fact": "Max age 40 as on date of notification",
+   "where": "notice p1, III.2"
+  },
+  {
+   "fact": "Job: Generating mechanical designs, drawings for fulfilment of systems on ships/submarines.",
+   "where": "notice p1, II"
+  }
+ ],
+ "not_found": [
+  "category-wise vacancy split",
+  "exam pattern / syllabus",
+  "exam date",
+  "age relaxation years",
+  "fee payment mode",
+  "photo/signature specs",
+  "separate notification date"
+ ]
+}

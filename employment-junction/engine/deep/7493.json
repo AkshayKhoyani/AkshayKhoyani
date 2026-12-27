@@ -1,0 +1,44 @@
+{
+ "id": 7493,
+ "source_url": "https://plone.allianceair.in/allianceair/en/assets/careers/company-secretary-advertisment-final.pdf",
+ "org_full": "Alliance Air Aviation Limited (AAAL)",
+ "org_about": "Alliance Air Aviation Limited is a wholly owned subsidiary of AIAHL, operating the Alliance Air network. Its Personnel Department is at Alliance Bhawan, Domestic Terminal-1, I.G.I. Airport, New Delhi-110037.",
+ "state": "Delhi",
+ "posting_area": "New Delhi; can be transferred to any other location within India due to operational requirement",
+ "advt_no": "AAAL/Pers/2026/1058",
+ "advt_date": null,
+ "posts_total": 1,
+ "post_breakdown": [{"post": "Company Secretary - AAAL", "count": 1}],
+ "category_breakdown": null,
+ "pay": {"text": "INR Salary 80,000/- Gross Salary Per Month", "level": "Fixed term (5 years)", "basic_min": null, "basic_max": null, "scale_type": "other"},
+ "age": {"cutoff_date": "2026-12-14", "min": null, "max": [{"category": "All", "max": 50}, {"category": "Serving/retired employees of Central/State PSUs", "max": 62}], "notes": "Maximum 50 years as on 14th December 2026; relaxable up to 62 years for serving/retired employees of Central/State PSUs."},
+ "domicile_rule": null,
+ "education": "Graduate from a recognised University and Associate/Fellow Member of the Institute of Company Secretaries of India (ICSI), with valid and active ICSI membership. Experience: mandatory 5 years' post-qualification experience in the Secretarial Department of a public/private limited company; proficient in company secretarial functions of a listed company; strong knowledge of corporate governance and statutory compliance. Preference for working knowledge of aviation/airline industry.",
+ "physical_standards": null,
+ "selection_stages": [{"stage": "Interview", "details": "Original certificates required at the time of interview; no marks or shortlisting criteria stated"}],
+ "exam_pattern": [],
+ "exam_duration": null, "negative_marking": null, "qualifying_marks": null,
+ "fee": [{"category": "General/OBC/EWS (all except SC/ST)", "amount": "Rs. 1500/- by Demand Draft payable to Alliance Air Aviation Limited, payable at New Delhi"}, {"category": "SC/ST", "amount": "Not applicable"}],
+ "key_dates": [{"event": "Age reckoning date", "date": "2026-12-14"}, {"event": "Last date of receipt of applications", "date": "2027-01-04 (1700 hrs)"}],
+ "documents": ["Duly filled Application Form in the prescribed format (Careers page of www.allianceair.in)", "Recent passport size photograph pasted on the form", "One set of photocopies of supporting testimonials for date of birth, caste, qualification, experience, salary etc.", "Demand Draft of Rs. 1500/- (not for SC/ST)", "Caste certificate in prescribed proforma for SC/ST/OBC/EWS; OBC Non-Creamy Layer certificate in Central Government format, not older than 6 months from the date of eligibility criteria", "EWS: Income & Assets Certificate as per annexure", "Curriculum vitae (CV)"],
+ "photo_signature": "Recent passport size photograph pasted in the space on the application format (do not staple)",
+ "gotchas": [
+  "Application must REACH Alliance Air, Personnel Department, Alliance Bhawan, Domestic Terminal-1, IGI Airport, New Delhi-110037 by 1700 hrs on 04.01.2027; postal delay is the candidate's risk.",
+  "Envelope must be superscribed 'Post Applied For: Company Secretary'.",
+  "ICSI membership must be valid and active; 5 years' experience is counted post-qualification.",
+  "Applications without supporting documents or the Demand Draft (where applicable) will be rejected.",
+  "OBC Non-Creamy Layer certificate must be in the Central Government format and not older than 6 months.",
+  "Government/Semi-Government/PSU employees must apply through proper channel."
+ ],
+ "page_errors": [
+  "Page lists 'Notice Date / Age Reckoning Date: 14 December 2026'. The notice gives no issue date; 14 December 2026 is only the age reckoning date (notice page 1, Age row; application format item f)."
+ ],
+ "evidence": [
+  {"fact": "Ref.No. AAAL/Pers/2026/1058; 01 post; New Delhi", "where": "notice page 1"},
+  {"fact": "Max 50 as on 14 Dec 2026, up to 62 for PSU serving/retired", "where": "notice page 1"},
+  {"fact": "INR 80,000 gross per month; 5-year FTE agreement", "where": "notice page 1"},
+  {"fact": "Last receipt 1700 hrs 04.01.2027", "where": "notice page 2"},
+  {"fact": "DD Rs 1500, not for SC/ST", "where": "notice page 2, item iv"}
+ ],
+ "not_found": ["advertisement issue date", "selection marks / written test", "interview date", "minimum age"]
+}

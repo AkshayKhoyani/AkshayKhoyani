@@ -1,0 +1,1 @@
+{"id": 6046, "skip": true, "reason": "Official notice not reachable. jkb.bank.in (Annexure-B.pdf) resets the connection (curl exit 35, twice) and WebFetch gets HTTP 503. D/pdfs/6046.txt does not exist."}

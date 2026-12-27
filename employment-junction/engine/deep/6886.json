@@ -1,0 +1,71 @@
+{
+ "id": 6886,
+ "source_url": "https://recruitment.ngu.ac.in/download/2026/ADV_15_2026/Adv_15_2026.pdf",
+ "org_full": "Hemchandracharya North Gujarat University (HNGU), Patan",
+ "org_about": "Hemchandracharya North Gujarat University is a NAAC 'B' (2.21) State University in Gujarat. It is located at University Road, Post Box No. 21, Patan - 384265, Gujarat. Its official language is Gujarati.",
+ "state": "Gujarat",
+ "posting_area": "Hemchandracharya North Gujarat University, Patan",
+ "advt_no": "Employment Notice No. 15/2026",
+ "advt_date": "2026-12-10",
+ "posts_total": 8,
+ "post_breakdown": [
+  {"post": "Chief Account Officer (Level-11, Rs.67,700)", "count": 1},
+  {"post": "Placement Officer (Level-11, Rs.67,700)", "count": 1},
+  {"post": "System Analyst (Level-11, Rs.67,700)", "count": 1},
+  {"post": "Account Officer (Level-10, Rs.56,100)", "count": 1},
+  {"post": "Assistant Engineer (Civil) (Level-08, Rs.44,900)", "count": 1},
+  {"post": "Laboratory Assistant (Life Science) (Level-02)", "count": 1},
+  {"post": "Laboratory Assistant (Chemistry) (Level-02)", "count": 1},
+  {"post": "Accountant (Level-07)", "count": 1}
+ ],
+ "category_breakdown": [
+  {"category": "UR", "count": 6},
+  {"category": "PwD (LV) - Laboratory Assistant (Life Science), first attempt", "count": 1},
+  {"category": "PwD - Accountant, third attempt", "count": 1}
+ ],
+ "pay": {"text": "Chief Account Officer, Placement Officer, System Analyst: Level-11 Rs.67,700/-; Account Officer: Level-10 Rs.56,100/-; Assistant Engineer (Civil): Level-08 Rs.44,900/-; Accountant: Level-07 Rs.39,900/- (Fix pay Rs.49,600/- per month for first five years); Laboratory Assistant: Level-02 Rs.19,900/- (Fix pay Rs.26,000/- per month for first five years)", "level": "Level-2 to Level-11 (Gujarat pay matrix)", "basic_min": 19900, "basic_max": 67700, "scale_type": "state_matrix"},
+ "age": {"cutoff_date": "2026-12-31", "min": null, "max": [
+   {"category": "Placement Officer / System Analyst / Account Officer / Assistant Engineer (Civil) / Accountant", "max": 40},
+   {"category": "Laboratory Assistant", "max": 35}],
+  "notes": "Relaxation for SC, ST, SEBC, EWS, PwD and Female candidates as per Government of Gujarat norms (not more than 45 years). No age limit is printed for Chief Account Officer. Age, qualification and experience counted on the last date of online application."},
+ "domicile_rule": "Reservation and relaxations as per Government of Gujarat norms; reserved-category certificates must be issued by Government of Gujarat authorities. Knowledge of Gujarati is essential; non-Gujarati mother tongue candidates must attain proficiency during probation.",
+ "education": "CAO: M.Com/MBA (Finance)/CA/CMA with 55% + 15 years as Asst Professor (Academic Level 10+) or 8 years Level 12+, or comparable experience, or 15 years administrative experience incl. 8 years as Deputy Registrar/Accounts Officer. Placement Officer: MBA/MHRD/M.Com with HRM (55%) + 5 years as Asst Prof or 5 years in placement/HR. System Analyst: M.E./M.Tech CSE/MCA/M.Sc CS + 5 years programming/system administration. Account Officer: M.Com/MBA (Finance)/CA/ICWA/CMA/CS + 5 years as deputy accountant/accountant preparing annual accounts in computerised software. AE (Civil): B.E./B.Tech Civil + 5 years supervision/maintenance of civil works. Accountant: M.Com or B.Com with 50% + 5 years supervisory accounts work. Lab Assistant: B.Sc. in concerned/allied subject. Basic computer knowledge (Gujarat CCS Rules 1967) and Gujarati/Hindi knowledge where specified.",
+ "physical_standards": null,
+ "selection_stages": [
+  {"stage": "Shortlisting", "details": "University may restrict candidates called on the basis of higher qualifications and experience"},
+  {"stage": "Written test / computer test / typing test / stenography test / interview", "details": "Wherever necessary; syllabus and schedule on www.ngu.ac.in; call letters by e-mail only"},
+  {"stage": "Document verification", "details": "Original documents at the time of test/interview"}
+ ],
+ "exam_pattern": [],
+ "exam_duration": null, "negative_marking": null, "qualifying_marks": null,
+ "fee": [
+  {"category": "General (Unreserved)", "amount": "Rs. 1500/-"},
+  {"category": "ST/SC/SEBC/EWS/PwD", "amount": "Rs. 750/-"}
+ ],
+ "key_dates": [
+  {"event": "Notice date", "date": "2026-12-10"},
+  {"event": "Online application opens (01:00 PM)", "date": "2026-12-10"},
+  {"event": "Last date of online application (05:00 PM)", "date": "2026-12-31"},
+  {"event": "Two printed copies with documents to reach Registrar (06:00 PM)", "date": "2027-01-11"}
+ ],
+ "documents": ["Two printouts of online form", "Self-attested certificates of age, qualification, caste, disability, experience", "Payment receipt", "Category certificate from Govt. of Gujarat authorities; SEBC non-creamy layer certificate", "Disability certificate in prescribed format (40% or more)", "Name change documents if applicable", "NOC for those in Govt/Semi-Govt/PSU"],
+ "photo_signature": null,
+ "gotchas": [
+  "Separate online application and hard copy for each post.",
+  "Hard copy must reach HNGU Patan by 11/01/2027, 6 PM in sealed cover superscribed with post name and registration number.",
+  "Disability certificate not attached with the application will not be accepted later.",
+  "Knowledge of Gujarati is essential.",
+  "Employed candidates must apply through proper channel.",
+  "Fee only online and non-refundable."
+ ],
+ "page_errors": [],
+ "evidence": [
+  {"fact": "Dates 10/12/2026-31/12/2026, hard copy 11/01/2027", "where": "notice page 1 (Employment Notice)"},
+  {"fact": "Posts and reservation (6 UR, 2 PwD)", "where": "notice Page 2 of 9 (read from image)"},
+  {"fact": "Qualifications, pay levels, age limits", "where": "notice Pages 3-5 of 9"},
+  {"fact": "Fee Rs.1500/750", "where": "notice Page 6 of 9, item 4"},
+  {"fact": "Age relaxation max 45", "where": "notice Page 7 of 9, item 25"},
+  {"fact": "Tests and call letters by e-mail", "where": "notice Pages 7-8 of 9"}
+ ],
+ "not_found": ["age limit for Chief Account Officer", "exam pattern", "photo/signature specs"]
+}

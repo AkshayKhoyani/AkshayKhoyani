@@ -1,0 +1,66 @@
+{
+ "id": 6493,
+ "source_url": "https://bel-india.in/wp-content/uploads/2026/12/ADV_FINAL_07122026.pdf",
+ "org_full": "Bharat Electronics Limited (BEL), Navi Mumbai Unit",
+ "org_about": "Bharat Electronics Limited is a Navratna professional electronics, multi-unit, multi-product Public Sector Company under the Ministry of Defence, Government of India. This notice is from its Navi Mumbai unit at L1, MIDC Industrial Area, Taloja, Navi Mumbai, Maharashtra.",
+ "state": "Maharashtra",
+ "posting_area": "BEL Navi Mumbai unit (Taloja)",
+ "advt_no": "170004/2026/NAMU/APP",
+ "advt_date": "2026-12-07",
+ "posts_total": 38,
+ "post_breakdown": [
+  {"post": "Graduate Apprentice - B.Tech/B.E. Electronics and Communication Engineering", "count": 3},
+  {"post": "Graduate Apprentice - B.Tech/B.E. Mechanical Engineering", "count": 3},
+  {"post": "Graduate Apprentice - B.Sc, B.Com, B.A., BBA, BMS", "count": 7},
+  {"post": "Diploma Apprentice - Electronics and Communication Engineering", "count": 3},
+  {"post": "Diploma Apprentice - Electrical Engineering", "count": 3},
+  {"post": "Diploma Apprentice - Mechanical Engineering", "count": 3},
+  {"post": "ITI Apprentice - Fitter", "count": 4},
+  {"post": "ITI Apprentice - Turner", "count": 2},
+  {"post": "ITI Apprentice - Machinist", "count": 2},
+  {"post": "ITI Apprentice - Electrician", "count": 1},
+  {"post": "ITI Apprentice - Draughtsman (Mechanical)", "count": 1},
+  {"post": "ITI Apprentice - Computer Operator & Programming Assistant (COPA)", "count": 4},
+  {"post": "ITI Apprentice - Welder (G & E)", "count": 2}
+ ],
+ "category_breakdown": null,
+ "pay": {"text": "Monthly stipend: B.Tech/B.E. graduates Rs.17,500; B.Sc/B.Com/B.A./BBA/BMS graduates Rs.12500; Diploma Rs.12,500; ITI Fitter/Turner/Machinist/Electrician/Draughtsman (Mech) Rs.11,040; ITI COPA/Welder Rs.10,560", "level": "apprentice stipend", "basic_min": 10560, "basic_max": 17500, "scale_type": "stipend"},
+ "age": {"cutoff_date": "2026-12-21", "min": null, "max": [
+   {"category": "Graduate/Diploma Apprentices (General)", "max": 25},
+   {"category": "ITI Apprentices (General)", "max": 23}
+ ], "notes": "Relaxation: SC/ST 5 years, OBC 3 years, Persons with Benchmark Disabilities 10 years."},
+ "domicile_rule": "Only Indian nationals are eligible; no state domicile condition stated. Statutory reservation as per Government norms.",
+ "education": "Graduate (Engg): 4-year B.E/B.Tech in ECE or Mechanical (AICTE/GOI recognised) passed on or after 01.01.2024. Graduate (Non-Engg): 3-year B.Sc/B.Com/B.A./BBA/BMS (GOI recognised) passed on or after 01.01.2024. Diploma: respective discipline from AICTE/GOI approved institute passed on or after 01.01.2024. ITI: certificate of completion in respective trade issued by NCVT/SCVT. Those who have undergone or are undergoing apprenticeship under NATS/NAPS elsewhere are not eligible.",
+ "physical_standards": null,
+ "selection_stages": [
+  {"stage": "Walk-in interview by BEL Navi Mumbai", "details": "Selection on interview marks; minimum qualifying 35% (General/EWS/OBC-NCL), 30% (SC/ST/PwBD). Shortlisted candidates informed by e-mail; selected list published on BEL website."}
+ ],
+ "exam_pattern": null,
+ "exam_duration": null, "negative_marking": null,
+ "qualifying_marks": "35% for General/EWS/OBC-NCL; 30% for SC/ST/PwBD (table column is headed 'Written Test' though the text refers to the interview)",
+ "fee": null,
+ "key_dates": [
+  {"event": "Advertisement date", "date": "2026-12-07"},
+  {"event": "Walk-in interview, all categories (1000 hrs)", "date": "2026-12-21"},
+  {"event": "Age reference date", "date": "2026-12-21"}
+ ],
+ "documents": ["SSLC/10th marks card", "12th marks card", "Graduation/Diploma/ITI mark sheets of all semesters/years", "Provisional degree/diploma certificate or ITI completion certificate (NCVT/SCVT)", "SC/ST/OBC/EWS/PwBD certificate (if applicable)", "NATS/NAPS registration number / enrolment mail", "Aadhaar card", "PAN card", "Application form (attached to notice)"],
+ "photo_signature": null,
+ "gotchas": [
+  "Graduates and diploma holders must have passed on or after 01.01.2024.",
+  "Anyone who has done or is doing apprenticeship under NATS/NAPS elsewhere is not eligible.",
+  "Graduate/Diploma candidates register on NATS 2.0; ITI candidates on NAPS with 100% profile and mandatory Aadhaar authentication (direct registration on walk-in day is also allowed).",
+  "Original documents must be brought for verification; a copy of each is submitted at joining.",
+  "No TA/DA and no accommodation; BEL has no obligation to give regular employment after apprenticeship."
+ ],
+ "page_errors": [],
+ "evidence": [
+  {"fact": "Adv No 170004/2026/NAMU/APP dated 07/12/2026; seats and stipend table", "where": "notice page 1"},
+  {"fact": "Passing on/after 01.01.2024; age limits as on 21.12.2026 with relaxations", "where": "notice pages 1-2"},
+  {"fact": "Qualifying marks 35%/30%", "where": "notice page 2"},
+  {"fact": "NATS/NAPS registration steps; no TA/DA, no accommodation", "where": "notice pages 2-3"},
+  {"fact": "Documents list; walk-in 21.12.2026 1000 hrs at L1, MIDC Taloja 410208; email namuhr@bel.co.in", "where": "notice pages 3-4"},
+  {"fact": "Application form", "where": "notice page 5"}
+ ],
+ "not_found": ["category-wise vacancy break-up", "application fee", "minimum age", "photo/signature specifications"]
+}

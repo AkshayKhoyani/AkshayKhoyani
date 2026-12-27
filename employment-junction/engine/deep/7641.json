@@ -1,0 +1,111 @@
+{
+ "id": 7641,
+ "source_url": "https://www.vnmkv.ac.in/uploads/advertise/6b1fc0d884e7a_1797243096.pdf",
+ "org_full": "Vasantrao Naik Marathwada Krishi Vidyapeeth (VNMKV) - College of Agriculture, Dharashiv",
+ "org_about": "The notice is issued by the College of Agriculture, Dharashiv, of Vasantrao Naik Marathwada Krishi Vidyapeeth, Parbhani. The college is at Post Kini, Tq. & Dist. Dharashiv - 413501, Maharashtra.",
+ "state": "Maharashtra",
+ "posting_area": "Soil Science department and Central Instrumental Cell, College of Agriculture, Dharashiv",
+ "advt_no": "GXO/2006/2026 (number handwritten)",
+ "advt_date": "2026-12-11",
+ "posts_total": 1,
+ "post_breakdown": [
+  {
+   "post": "Technical Assistant (contractual)",
+   "count": 1
+  }
+ ],
+ "category_breakdown": [],
+ "pay": {
+  "text": "Fixed pay of Rs. 15000/- per month",
+  "level": "fixed pay",
+  "basic_min": 15000,
+  "basic_max": 15000,
+  "scale_type": "other"
+ },
+ "age": {
+  "cutoff_date": null,
+  "min": 21,
+  "max": [
+   {
+    "category": "Men",
+    "max": 40
+   },
+   {
+    "category": "OBC",
+    "max": 43
+   },
+   {
+    "category": "Women/SC/ST/Physically challenged",
+    "max": 45
+   }
+  ],
+  "notes": "Age counted on the date of interview."
+ },
+ "domicile_rule": "Not stated.",
+ "education": "Essential: M.Sc. (Agri) Soil Science / B.Sc. (Agri.) and allied subject / B.Sc. (having analytical work in course curriculum) from a recognised university. Desirable: higher qualification, experience in soil/plant/water/fertilizer lab analysis, MS Office.",
+ "physical_standards": null,
+ "selection_stages": [
+  {
+   "stage": "Shortlisting on merit",
+   "details": "If many applications, based on academic performance/experience"
+  },
+  {
+   "stage": "Interview",
+   "details": "By selection committee; original documents verified"
+  }
+ ],
+ "exam_pattern": [],
+ "exam_duration": null,
+ "negative_marking": null,
+ "qualifying_marks": null,
+ "fee": [],
+ "key_dates": [
+  {
+   "event": "Notification date",
+   "date": "2026-12-11"
+  },
+  {
+   "event": "Last date for hard copy",
+   "date": "2026-12-22 (up to 5:30 pm)"
+  }
+ ],
+ "documents": [
+  "Application in prescribed format with biodata and academic performance",
+  "Self-attested photocopies of essential certificates",
+  "Passport-size photo",
+  "Proofs of age, qualification, experience",
+  "NOC from present employer (if working)",
+  "Rs. 100 stamp-paper undertaking (selected candidate)"
+ ],
+ "photo_signature": "Passport size photograph on the application form.",
+ "gotchas": [
+  "Candidates must not be a registered student of any University/Institute.",
+  "Join within seven days of the order or it is cancelled.",
+  "Selected candidate must give Rs. 100 stamp-paper undertaking; leaving midway needs one month's notice or one month's salary deposit.",
+  "Age is counted on the date of interview.",
+  "No TA/DA for interview."
+ ],
+ "page_errors": [],
+ "evidence": [
+  {
+   "fact": "1 post, Rs 15000 fixed, qualifications",
+   "where": "notice page 1"
+  },
+  {
+   "fact": "Last date 22.12.2026 up to 5:30 pm",
+   "where": "notice page 1"
+  },
+  {
+   "fact": "Age 21-40/43/45 on interview date",
+   "where": "notice page 1, term 6"
+  },
+  {
+   "fact": "Stamp paper undertaking, one month notice",
+   "where": "notice page 2, term 12"
+  }
+ ],
+ "not_found": [
+  "application fee",
+  "interview date"
+ ]
+}

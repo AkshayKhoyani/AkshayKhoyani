@@ -1,0 +1,56 @@
+{
+ "id": 7322,
+ "source_url": "https://cdn.s3waas.gov.in/s3eb163727917cbba1eea208541a643e74/uploads/2026/12/17970725381683.pdf",
+ "org_full": "Office of the Child Development Project Officer, POSHAN (ICDS) Project Basohli, Government of Jammu and Kashmir",
+ "org_about": "The Office of the Child Development Project Officer (CDPO), POSHAN Project Basohli runs the Anganwadi Centres of the Basohli ICDS project in Kathua district, Jammu and Kashmir. The recruitment follows Social Welfare Department (J&K) orders and Mission Directorate POSHAN, J&K instructions.",
+ "state": "Jammu and Kashmir",
+ "posting_area": "Anganwadi Centres of POSHAN Project Basohli: AWW - Nowshera B (Nowshera, Ward 2), Kangote (Patti, Ward 6), Plassi A (Plassi, Ward 3), W.No.12A Basohli (MC Basohli, Ward 12), W.No.9 Basohli (MC Basohli, Ward 9); AWH - Nowshera B (Nowshera, Ward 2), Pathiara (Plahi, Ward 4), Prehta A (Prehta, Ward 4)",
+ "advt_no": "Advertisement Notice No. 8 of 2026",
+ "advt_date": "2026-12-08",
+ "posts_total": 8,
+ "post_breakdown": [
+  {"post": "Sangini (Anganwadi Worker)", "count": 5},
+  {"post": "Sahayika (Anganwadi Helper)", "count": 3}
+ ],
+ "category_breakdown": [],
+ "pay": {"text": "Engagement on Honorarium basis (amount not stated)", "level": "Honorarium", "basic_min": null, "basic_max": null, "scale_type": "other"},
+ "age": {"cutoff_date": "2026-01-01", "min": 18, "max": [{"category": "Women (AWW and AWH)", "max": 37}], "notes": "Women candidates aged 18-37 years as on 01.01.2026."},
+ "domicile_rule": "Only women domiciles of UT of J&K; must be resident of the electoral ward of the Anganwadi Centre (name in ward voter list is proof). AWW: adjoining ward/nearest ward in Panchayat only if no 10+2 candidate in the ward, with prior approval of MD Mission POSHAN. AWH: restricted to the ward; adjoining ward only if no 10th pass candidate, with MD approval.",
+ "education": "AWW: minimum 10+2, maximum graduation (higher than graduation not considered). AWH: minimum 10th; if no matriculate in the ward, not less than 8th standard.",
+ "physical_standards": null,
+ "selection_stages": [
+  {"stage": "Merit", "details": "AWW: weightage on 10+2 marks, purely on merit; tie goes to older candidate; +2 percent points for eligible AWW candidate from family of retiring AWW/AWH (with proof). AWH: weightage on class 10 marks, purely on merit; in rarest cases with all else equal, preference to widow-headed household with no income or a completely destitute lady"},
+  {"stage": "Document verification", "details": "Original documents with self-attested copies, two passport-size colour photographs, one original photo ID (Aadhaar or Voter ID)"}
+ ],
+ "exam_pattern": [],
+ "exam_duration": null,
+ "negative_marking": null,
+ "qualifying_marks": null,
+ "fee": [],
+ "key_dates": [
+  {"event": "Advertisement notice", "date": "2026-12-08"},
+  {"event": "Submission of applications begins", "date": "2026-12-14"},
+  {"event": "Last date for applications (office hours)", "date": "2026-12-28 (4:30 PM)"}
+ ],
+ "documents": ["Application in Annexure A format", "Domicile certificate", "Academic qualification certificates", "Aadhaar card", "Ration card", "Date of birth certificate / 10th class certificate or marksheet", "Ward certificate and certified copy of latest Panchayat voter list (certified by BDO) or Municipality roll (certified by EO Municipality)", "Unmarried certificate from Tehsildar (if unmarried)", "Affidavit (Annexure C) attested by Judicial Magistrate", "Appointment/relieving order of retired AWW/AWH and proof of relationship (for family preference)"],
+ "photo_signature": "Two passport size recent colour photographs at document verification",
+ "gotchas": [
+  "Candidates with qualification higher than graduation are not considered for AWW, and the affidavit says engagement can be cancelled if this is found later.",
+  "Voter list copy must be certified by the BDO (Panchayat) or EO Municipality (MC ward).",
+  "Unmarried candidates whose name appears in the voter list with parents need an unmarried certificate from the Tehsildar; for AWH, unmarried candidates are considered only if no married candidate is available.",
+  "Affidavit must be attested by a Judicial Magistrate.",
+  "Incomplete forms are not accepted; no forms after 4:30 PM on 28-12-2026.",
+  "Moving residence outside the ward after selection allows the department to terminate service."
+ ],
+ "page_errors": [],
+ "evidence": [
+  {"fact": "Forwarding letter dated 08.12.2026", "where": "notice page 1"},
+  {"fact": "5 AWW + 3 AWH; dates 14-12-2026 to 28-12-2026 4:30 PM; honorarium basis", "where": "notice page 2"},
+  {"fact": "Documents list", "where": "notice page 4"},
+  {"fact": "Centre-wise vacancies (read from page image)", "where": "notice page 5, Annexure B"},
+  {"fact": "Eligibility and merit rules; 8th standard fallback", "where": "notice page 6"},
+  {"fact": "Document verification", "where": "notice page 7"},
+  {"fact": "Affidavit", "where": "notice page 8, Annexure C"}
+ ],
+ "not_found": ["honorarium amount", "application fee", "category-wise reservation", "age relaxation"]
+}

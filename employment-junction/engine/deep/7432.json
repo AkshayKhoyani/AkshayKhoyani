@@ -1,0 +1,51 @@
+{
+ "id": 7432,
+ "source_url": "https://culture.gov.in/files/vacancies_documents/OS.pdf",
+ "org_full": "Anthropological Survey of India (AnSI), Ministry of Culture, Government of India",
+ "org_about": "The Anthropological Survey of India is a subordinate office under the Ministry of Culture, Government of India. Its head office is at E.N-7-9, Sector-V, Salt Lake City, Kolkata - 700091, and it has regional centres including Udaipur, Nagpur, Mysore and a sub-regional centre at Jagdalpur.",
+ "state": "All India",
+ "posting_area": "Initially one post each at Western Regional Centre Udaipur, Central Regional Centre Nagpur, Southern Regional Centre Mysore, Sub-Regional Centre Jagdalpur, and three posts at Head Office Kolkata",
+ "advt_no": "File No. 24-57/2014/Estt.",
+ "advt_date": "2026-11-26",
+ "posts_total": 7,
+ "post_breakdown": [
+  {"post": "Office Superintendent - Western Regional Centre, Udaipur", "count": 1},
+  {"post": "Office Superintendent - Central Regional Centre, Nagpur", "count": 1},
+  {"post": "Office Superintendent - Southern Regional Centre, Mysore", "count": 1},
+  {"post": "Office Superintendent - Sub-Regional Centre, Jagdalpur", "count": 1},
+  {"post": "Office Superintendent - Head Office, Kolkata", "count": 3}
+ ],
+ "category_breakdown": [],
+ "pay": {"text": "LEVEL-06 (Rs.35400 - 112400/-) in the 7th CPC Pay Matrix", "level": "Level-6", "basic_min": 35400, "basic_max": 112400, "scale_type": "central_7cpc"},
+ "age": {"cutoff_date": null, "min": null, "max": [{"category": "All (deputation)", "max": 56}], "notes": "Maximum age for deputation not exceeding 56 years as on the last date of receipt of applications."},
+ "domicile_rule": "Open to officers of Central/State Governments, UT Administrations, autonomous bodies, statutory organisations, PSUs, universities or recognised research institutes; no domicile condition.",
+ "education": "Bachelor's degree from a recognised university or institute and two years experience in administration or establishment and accounts work; plus (i) analogous post on regular basis, or (ii) 6 years regular service in Level-5 (Rs.29200-92300), or (iii) 10 years regular service in Level-4 (Rs.25500-81100).",
+ "physical_standards": null,
+ "selection_stages": [],
+ "exam_pattern": [],
+ "exam_duration": null, "negative_marking": null, "qualifying_marks": null,
+ "fee": [],
+ "key_dates": [
+  {"event": "Notice date", "date": "2026-11-26"},
+  {"event": "Last date for receipt", "date": "Within sixty days from the date of publication of the advertisement in the Employment News"}
+ ],
+ "documents": ["Bio-Data in the given proforma (Annexure-I)", "Complete and up-to-date APARs of last five years attested on each page", "Cadre Clearance", "Vigilance Clearance", "Integrity Certificate", "Statement of major/minor penalties imposed during last ten years", "Certification by employer/cadre controlling authority"],
+ "photo_signature": null,
+ "gotchas": [
+  "Application must be forwarded through proper channel; incomplete or late applications are rejected.",
+  "Departmental officers in the feeder category in the direct line of promotion are not eligible for deputation.",
+  "Once nominated, a candidate cannot withdraw and must join immediately.",
+  "Officers already on deputation must have applications forwarded by the parent cadre with cadre clearance, vigilance clearance and integrity certificate.",
+  "Age limit 56 is counted on the last date of receipt of applications."
+ ],
+ "page_errors": [],
+ "evidence": [
+  {"fact": "7 posts, Level-06, deputation incl. short term contract, Group B Non-Gazetted", "where": "notice page 1"},
+  {"fact": "Eligibility A(i)-(iii) and B", "where": "notice page 1"},
+  {"fact": "Max age 56", "where": "notice page 1, Note 3"},
+  {"fact": "Posting places", "where": "notice page 1"},
+  {"fact": "Documents and address, 60 days from Employment News", "where": "notice page 1"},
+  {"fact": "Dated 26 NOV 2026", "where": "notice page 1 (stamp, read from image)"}
+ ],
+ "not_found": ["exact last date (depends on Employment News publication date)", "selection method", "application fee", "desirable qualifications"]
+}

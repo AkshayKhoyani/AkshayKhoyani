@@ -1,0 +1,58 @@
+{
+ "id": 6949,
+ "source_url": "https://ircon.org/sites/default/files/2026-12/CS_Advt_13_2026.pdf",
+ "org_full": "IRCON International Limited",
+ "org_about": "IRCON International Limited is a Navratna CPSE under the Ministry of Railways, Government of India, engaged in construction of turnkey infrastructure projects in Railways, Highways, Buildings, Power sector, etc. Its registered office is at C-4, District Centre, Saket, New Delhi - 110017. The notice states a turnover of more than 8500 crores in 2025-26 and projects in India and abroad.",
+ "state": "All India",
+ "posting_area": "IRCON's SPVs (wholly owned subsidiaries/joint ventures) in India; appointment is co-terminus with the project for which the candidate is selected",
+ "advt_no": "C-13/2026",
+ "advt_date": "2026-12-11",
+ "posts_total": 3,
+ "post_breakdown": [{"post": "Company Secretary on Contract Basis for IRCON's SPV", "count": 3}],
+ "category_breakdown": [{"category": "UR", "count": 3}],
+ "pay": {"text": "Fixed Consolidated Pay: Rs. 50,000/- per month (0 to less than 2 years Exp.); Rs. 55,000/- per month (02 years and above Exp.); annual increment @5% after each completed year of service", "level": "Fixed consolidated (contract)", "basic_min": 50000, "basic_max": 55000, "scale_type": "other"},
+ "age": {"cutoff_date": "2026-12-01", "min": null, "max": [{"category": "0 to less than 2 years experience", "max": 30}, {"category": "02 years and above experience", "max": 35}], "notes": "Age relaxations as per Government of India guidelines subject to fulfilment of requisite qualification & experience."},
+ "domicile_rule": null,
+ "education": "Associate Member of the Institute of Company Secretaries of India (ICSI) as on 01.12.2026. Teaching/training/consultancy/freelancing experience is not treated as relevant experience.",
+ "physical_standards": null,
+ "selection_stages": [
+  {"stage": "Shortlisting", "details": "List of shortlisted candidates displayed on website; interview call letters by e-mail only"},
+  {"stage": "Written Exam and/or Interview", "details": "Selection through written exam and/or interview of shortlisted candidates; documents verified with originals at interview"}
+ ],
+ "exam_pattern": [],
+ "exam_duration": null,
+ "negative_marking": null,
+ "qualifying_marks": null,
+ "fee": [],
+ "key_dates": [
+  {"event": "Advertisement date", "date": "2026-12-11"},
+  {"event": "Cut-off date for qualification, experience and age", "date": "2026-12-01"},
+  {"event": "Last date for receipt of application at Corporate Office", "date": "2027-01-04"}
+ ],
+ "documents": [
+  "Experience certificates in chronological order; for present employment, last two months' salary slips (offer letter alone not accepted)",
+  "Date of Birth / Class X passing certificate",
+  "Caste/EWS/age relaxation certificate in GoI prescribed format",
+  "Qualification degree/diploma, all semester/year mark sheets, and ICSI Associate Membership certificate",
+  "CGPA-to-percentage conversion proof where applicable",
+  "Termination letter (ex-contract employees of IRCON)",
+  "Self-attested passport size photograph affixed on the application format"
+ ],
+ "photo_signature": "Affix self-attested passport size photograph on the application format; signature of candidate on form and declaration",
+ "gotchas": [
+  "Teaching/training/consultancy/freelancing experience does not count as relevant experience.",
+  "For present employment, the offer letter alone is not accepted - last two months' salary slips are required.",
+  "Application must REACH the Corporate Office by 04.01.2027 (receipt date, not posting date).",
+  "Envelope must be super-scribed 'Application for the post of <name of post> - Advt. No.- C-13/2026'.",
+  "Percentages must be entered without rounding off; 6 on a 10-point CGPA scale = 60% where no university conversion exists.",
+  "Posts are for IRCON's SPVs, not the regular establishment; no claim to absorption, co-terminus with the project."
+ ],
+ "page_errors": [],
+ "evidence": [
+  {"fact": "Advt C-13/2026 dated 11.12.2026; 3 UR posts; Rs 50,000/55,000; age 30/35 as on 01.12.2026", "where": "notice page 1"},
+  {"fact": "Contract terms: 1 year, insurance Rs 3 lakh, PF, leave", "where": "notice pages 1-2"},
+  {"fact": "Documents and offline application to Saket, New Delhi", "where": "notice page 2"},
+  {"fact": "Last date for receipt 04.01.2027; envelope superscription", "where": "notice page 3"}
+ ],
+ "not_found": ["application fee", "exam pattern", "specific SPV names/locations", "minimum age"]
+}

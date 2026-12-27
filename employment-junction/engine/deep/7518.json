@@ -1,0 +1,44 @@
+{
+ "id": 7518,
+ "source_url": "http://www.csir.res.in/sites/default/files/2026-12/advt_no_06-2026_eng.pdf",
+ "org_full": "Council of Scientific and Industrial Research (CSIR)",
+ "org_about": "The Council of Scientific and Industrial Research (CSIR), established in 1942, is an autonomous R&D organisation under the Department of Scientific and Industrial Research (DSIR), Ministry of Science and Technology. It has 37 constituent laboratories and is headquartered at Anusandhan Bhawan, 2 Rafi Marg, New Delhi. The Prime Minister of India is the President of the CSIR Society.",
+ "state": "All India",
+ "posting_area": "One Director each for CSIR-SERC Chennai, CSIR-CCMB Hyderabad and CSIR-NPL New Delhi",
+ "advt_no": "06/2026",
+ "advt_date": null,
+ "posts_total": 3,
+ "post_breakdown": [
+  {"post": "Director, CSIR-Structural Engineering Research Centre (SERC), Chennai – Engineering Sciences", "count": 1},
+  {"post": "Director, CSIR-Centre for Cellular and Molecular Biology (CCMB), Hyderabad – Biological Sciences", "count": 1},
+  {"post": "Director, CSIR-National Physical Laboratory (NPL), New Delhi – Physical Sciences", "count": 1}
+ ],
+ "category_breakdown": null,
+ "pay": {"text": "level 15 of Pay Matrix (Rs.1,82,200- 2,24,100) with allowances as admissible", "level": "Level-15", "basic_min": 182200, "basic_max": 224100, "scale_type": "central_7cpc"},
+ "age": {"cutoff_date": null, "min": 45, "max": [{"category": "All", "max": 56}], "notes": "45 years or above but not exceeding 56 years; qualifications, age and experience can be relaxed for exceptionally meritorious candidates with the approval of DG, CSIR. No age-reckoning date is stated."},
+ "domicile_rule": null,
+ "education": "Engineering Sciences and Physical Sciences: Ph.D. in Natural Sciences or Master's Degree in Engineering (for Engineering, Ph.D. desirable). Biological Sciences: Ph.D. in Natural Sciences or Master's Degree in Engineering/Health/Medical Sciences (Ph.D. desirable for these). Experience: at least 16 years in R&D (focus on translational research) in the laboratory's areas with demonstrated leadership, counted from the beginning of the research career.",
+ "physical_standards": null,
+ "selection_stages": null,
+ "exam_pattern": null,
+ "exam_duration": null, "negative_marking": null, "qualifying_marks": null,
+ "fee": null,
+ "key_dates": [{"event": "Last date of receipt of applications/nominations", "date": "2027-01-31"}],
+ "documents": ["Detailed bio-data highlighting scientific and translational contributions", "List of publications/patents", "Brief bio-data in the prescribed proforma (incl. 1-2 page vision summary and 5 referees)", "Additional pro-forma table in Word file format"],
+ "photo_signature": null,
+ "gotchas": [
+  "Applications and nominations are both accepted, by e-mail to drc.hqrs@csir.res.in or by post to Director Recruitment Cell, CSIR, Anusandhan Bhawan, 2 Rafi Marg, New Delhi-110001.",
+  "The bio-data must name the laboratory applied/nominated for and include a 1-2 page summary of vision as leader of that laboratory.",
+  "A list of 5 professional referees of high repute is required.",
+  "An additional pro-forma must be sent in Word file format along with the application.",
+  "16 years' experience is counted from the beginning of the research career.",
+  "Tenure is six years or till superannuation, whichever is earlier; renewable only in exceptional cases."
+ ],
+ "page_errors": [],
+ "evidence": [
+  {"fact": "Advt 06/2026; three labs; Level 15 Rs.1,82,200-2,24,100", "where": "notice page 1"},
+  {"fact": "Qualifications, age 45-56, 16 years experience, relaxation by DG CSIR", "where": "notice page 3"},
+  {"fact": "Tenure, benefits, how to apply, last date 31 Jan 2027", "where": "notice page 4"}
+ ],
+ "not_found": ["advertisement date", "selection procedure", "application fee", "age reckoning date"]
+}

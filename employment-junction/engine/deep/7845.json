@@ -1,0 +1,52 @@
+{
+ "id": 7845,
+ "source_url": "https://chemicals.gov.in/sites/default/files/recruitment-documents/JIA%20vacancy%20circular%20dated%2010.12.2026.pdf ; https://chemicals.gov.in/sites/default/files/recruitment-documents/DIA%20vacancy%20circular%20dated%2010.12.2026.pdf",
+ "org_full": "Department of Chemicals and Petrochemicals, Ministry of Chemicals and Fertilizers, Government of India",
+ "org_about": "The Department of Chemicals and Petrochemicals is a department of the Ministry of Chemicals and Fertilizers, Government of India. Its office is at Kartavya Bhavan-02, New Delhi. The Industrial Advisor posts advise on technical, trade, licensing and policy matters relating to the chemicals and petrochemicals sector.",
+ "state": "All India",
+ "posting_area": null,
+ "advt_no": "A-12011/3/2019-ESTT.-CPC (two vacancy circulars: JIA and DIA)",
+ "advt_date": "2026-12-10",
+ "posts_total": 3,
+ "post_breakdown": [
+  {"post": "Joint Industrial Advisor (General Central Service, Group 'A' Gazetted, Non-ministerial), Level 12", "count": 1},
+  {"post": "Deputy Industrial Advisor (General Central Service, Group 'A' Gazetted, Non-ministerial), Level 11", "count": 2}
+ ],
+ "category_breakdown": [],
+ "pay": {"text": "Joint Industrial Advisor: Level 12 (Rs.78,800-Rs.2,09,200); Deputy Industrial Advisor: Level 11 (Rs.67,700-Rs.2,08,700); pay regulated under DoP&T OM No. 6/8/2009-Estt.(Pay II) dated 17th June, 2010", "level": "Level 12 / Level 11 (7th CPC Pay Matrix)", "basic_min": 67700, "basic_max": 209200, "scale_type": "central_7cpc"},
+ "age": {"cutoff_date": null, "min": null, "max": [{"category": "All (deputation incl. short-term contract)", "max": 56}], "notes": "Not exceeding 56 years as on the closing date of receipt of applications (closing date = 30 days from publication in Employment News/Rozgar Samachar)."},
+ "domicile_rule": "Open only to officers of Central/State Governments, UT administrations, PSUs, universities, recognised research institutions, semi-Government, autonomous or statutory organisations (deputation).",
+ "education": "JIA: (a) analogous post on regular basis, or 5 years' regular service in Level-11 (Rs.67,700-2,08,700); and (b) Master's in any branch of Chemistry (excluding bio-chemistry) + 8 years' experience in chemicals/petrochemicals, or Bachelor's in Chemical Engineering/Chemical Technology + 9 years. Departmental DIAs in Level-11 with 5 years' regular service also considered (deemed promotion). DIA: (a) analogous post, or 5 years' regular service in Level-10 (Rs.56,100-1,77,500); and (b) Master's in Chemistry (excluding bio-chemistry) + 3 years, or Bachelor's in Chemical Engineering/Technology + 4 years experience in chemicals/petrochemicals in Govt/PSU/university/research/autonomous/statutory bodies.",
+ "physical_standards": null,
+ "selection_stages": [{"stage": "Deputation selection on applications forwarded through proper channel", "details": null}],
+ "exam_pattern": [],
+ "exam_duration": null,
+ "negative_marking": null,
+ "qualifying_marks": null,
+ "fee": [],
+ "key_dates": [
+  {"event": "Vacancy circulars dated", "date": "2026-12-10"},
+  {"event": "Last date", "date": "Within 30 days of publication of the advertisement in Employment News/Rozgar Samachar"}
+ ],
+ "documents": ["Application in duplicate in prescribed proforma (Annexure-I)", "Certificate from Forwarding Authority (Annexure-II)", "Cadre clearance", "Integrity certificate", "List of major/minor penalties in last 10 years or 'Nil' certificate", "Vigilance clearance certificate", "Photocopy of ACRs for last five years attested on each page by an officer not below Under Secretary"],
+ "photo_signature": "Self-attested passport size photograph on the bio-data proforma",
+ "gotchas": [
+  "Application must be forwarded through proper channel with all certificates; otherwise not entertained.",
+  "Candidates cannot withdraw candidature once applied.",
+  "Master's in Chemistry route excludes Bio-chemistry.",
+  "Age limit 56 is counted on the closing date of receipt of applications.",
+  "Deputation period ordinarily not to exceed four years including any immediately preceding ex-cadre deputation.",
+  "Only candidates whose services can be spared immediately on selection should be forwarded."
+ ],
+ "page_errors": [
+  "Page states 'Last Date 09 January 2027' (summary, overview, FAQ; meta ej_last_date/ej_valid_through 2027-01-09) - neither circular gives this date; both say applications must be forwarded within 30 days of publication in Employment News/Rozgar Samachar (JIA circular page 2, para 8; DIA circular page 2, para 8), so the date cannot be counted from the 10.12.2026 circular date."
+ ],
+ "evidence": [
+  {"fact": "JIA: 1 post, Level 12, feeder Level-11, 8/9 years experience", "where": "JIA circular page 1"},
+  {"fact": "DIA: 2 posts, Level 11, feeder Level-10, 3/4 years experience", "where": "DIA circular page 1"},
+  {"fact": "Age 56 on closing date; deputation max 4 years; documents; 30 days from Employment News", "where": "JIA & DIA circulars page 2"},
+  {"fact": "Both circulars dated 10 December 2026", "where": "page 1 of each circular"},
+  {"fact": "DIA circular listed on official recruitment page", "where": "https://chemicals.gov.in/recruitments"}
+ ],
+ "not_found": ["exact closing date / Employment News issue date", "selection method (interview etc.)", "application fee", "age cut-off calendar date"]
+}

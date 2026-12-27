@@ -1,0 +1,49 @@
+{
+ "id": 7507,
+ "source_url": "https://www.indianspices.com/sites/default/files/Notification%20for%20PR%20trainees(3)(1)(1)(1).pdf",
+ "org_full": "Spices Board (Ministry of Commerce & Industry, Govt. of India)",
+ "org_about": "Spices Board is a body under the Ministry of Commerce & Industry, Government of India. Its office is at Sugandha Bhavan, N.H. By Pass, Palarivattom P.O., Cochin - 682025, Kerala. This notification is for Publicity Trainees at the Board in Kochi.",
+ "state": "Kerala",
+ "posting_area": "Spices Board, Kochi, Kerala",
+ "advt_no": "Notification No.21/2026 (ADM/APP/2/PRTrainees/2016)",
+ "advt_date": "2026-12-14",
+ "posts_total": 2,
+ "post_breakdown": [{"post": "Publicity Trainee", "count": 2}],
+ "category_breakdown": [],
+ "pay": {"text": "Stipend Rs 21,000 per month", "level": "stipend", "basic_min": 21000, "basic_max": 21000, "scale_type": "stipend"},
+ "age": {"cutoff_date": null, "min": null, "max": [{"category": "All", "max": 30}], "notes": "Upper age limit should not exceed 30 years as on the last date of receiving applications; instruction 2 says age, qualification and experience are counted as on the date of the written test (21-01-2027). No relaxation mentioned."},
+ "domicile_rule": null,
+ "education": "Post Graduate Degree with first class or 60% marks in Communicative English/English Literature/Journalism & Public Relations/Business Administration/International Business with good command over English.",
+ "physical_standards": null,
+ "selection_stages": [
+  {"stage": "Certificate verification", "details": "21-01-2027 at 11.00 am (reporting 10.30 am)"},
+  {"stage": "Written test", "details": "21-01-2027 at 11.30 am; rank list valid up to one year from publication of results"}
+ ],
+ "exam_pattern": [],
+ "exam_duration": null,
+ "negative_marking": null,
+ "qualifying_marks": null,
+ "fee": [],
+ "key_dates": [
+  {"event": "Notification date", "date": "2026-12-14"},
+  {"event": "Online application - must be submitted before the written test", "date": "before 2027-01-21"},
+  {"event": "Reporting / certificate verification / written test (10.30 am / 11.00 am / 11.30 am)", "date": "2027-01-21"}
+ ],
+ "documents": ["All original documents and certificates with one set of self-attested copies: identity, age, educational qualifications, experience", "Certificate from local government body if name/address differs across documents"],
+ "photo_signature": null,
+ "gotchas": [
+  "Anyone trained or undergoing training in any office of Spices Board is not eligible, whether or not training was completed.",
+  "Online application must be submitted before the written test; late reporters are not permitted.",
+  "Original degree certificate must have been obtained within two years of the provisional certificate, otherwise ineligible.",
+  "Report at least 30 minutes before certificate verification with originals and self-attested copies.",
+  "Traineeship is not linked to regular appointment and cannot be regularised.",
+  "Leave eligibility is only one day per month."
+ ],
+ "page_errors": [],
+ "evidence": [
+  {"fact": "Notification No.21/2026; 2 trainees; PG 60%; age 30; tenure 2 years; stipend Rs 21,000; written test 21-01-2027", "where": "notice page 1"},
+  {"fact": "Instructions 1-12: ineligibility of past trainees, rank list, degree certificate rule, no regularisation", "where": "notice pages 1-2"},
+  {"fact": "Dated 14th December 2026", "where": "notice page 2"}
+ ],
+ "not_found": ["application fee", "age relaxation", "category-wise reservation", "exam pattern/syllabus"]
+}

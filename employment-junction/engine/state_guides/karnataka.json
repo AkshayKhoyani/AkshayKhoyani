@@ -1,0 +1,92 @@
+{
+ "state": "Karnataka",
+ "overview": [
+  "Karnataka recruits most of its state officers and clerks through the Karnataka Public Service Commission (KPSC). It conducts the Gazetted Probationers exam (often called KAS) for Group A and B posts, and the First Division Assistant (FDA) and Second Division Assistant (SDA) exams for clerical work, along with many technical posts.",
+  "The Karnataka Examinations Authority (KEA), better known for CET, also runs recruitment exams for boards, corporations, universities and some departments, so watch both KPSC and KEA. Police jobs are on the Karnataka State Police recruitment portal, covering civil police constables, PSIs and KSRP. School teachers are hired by the School Education Department through the Graduate Primary Teacher process, with KARTET as eligibility. The High Court of Karnataka handles its own staff.",
+  "Kannada is central. Candidates who did not study Kannada as a language at SSLC level usually must pass a Kannada language test. Karnataka also has special reservation for the Kalyana Karnataka region under Article 371-J, plus quotas linked to rural background and Kannada-medium study in many notices."
+ ],
+ "bodies": [
+  {
+   "name": "Karnataka Public Service Commission",
+   "short": "KPSC",
+   "site": "https://kpsc.karnataka.gov.in",
+   "recruits": "Gazetted Probationers (KAS), FDA, SDA and technical posts"
+  },
+  {
+   "name": "Karnataka Examinations Authority",
+   "short": "KEA",
+   "site": "https://cetonline.karnataka.gov.in/kea",
+   "recruits": "Recruitment exams for boards, corporations, universities and some departments"
+  },
+  {
+   "name": "Karnataka State Police",
+   "short": "KSP",
+   "site": "https://ksp-recruitment.in",
+   "recruits": "Civil police constables, PSI, KSRP and other police posts"
+  },
+  {
+   "name": "High Court of Karnataka",
+   "short": "HCK",
+   "site": "https://karnatakajudiciary.kar.nic.in",
+   "recruits": "High Court and district court staff"
+  },
+  {
+   "name": "Department of School Education, Karnataka",
+   "short": "DSEL",
+   "site": "https://schooleducation.karnataka.gov.in",
+   "recruits": "Graduate primary teachers and other school posts"
+  }
+ ],
+ "local_rules": [
+  "Candidates who have not passed Kannada as a language at SSLC or above usually must pass the compulsory Kannada language test.",
+  "Under Article 371-J, posts in the Kalyana Karnataka (Hyderabad-Karnataka) region have local reservation, and region candidates also get a share of state-level posts.",
+  "Many notifications have horizontal quotas for rural candidates and for those who studied in Kannada medium; check the reservation table in each notice.",
+  "Caste and income certificates must be issued by Karnataka authorities to claim state reservation."
+ ],
+ "prep_tips": [
+  "Study Karnataka dynasties: Kadambas of Banavasi, Chalukyas of Badami, Rashtrakutas, Hoysalas (Belur, Halebidu) and the Vijayanagara empire at Hampi.",
+  "Know the unification of Karnataka in 1956 and the renaming as Karnataka in 1973.",
+  "Learn the Kaveri and Krishna river systems, the Western Ghats and major dams like KRS and Almatti.",
+  "Practise Kannada grammar and comprehension, which appear in KPSC exams and the Kannada language test."
+ ],
+ "faq": [
+  [
+   "Do I need to know Kannada for Karnataka government jobs?",
+   "Usually yes. If you did not study Kannada at SSLC or above, you normally have to pass the Kannada language test."
+  ],
+  [
+   "What is the Kalyana Karnataka reservation?",
+   "Under Article 371-J, people from the Kalyana Karnataka districts get local reservation in posts there and a share in state-level posts. You need a valid 371-J eligibility certificate."
+  ],
+  [
+   "Is KEA only for CET?",
+   "No. KEA also conducts recruitment exams for many boards, corporations, universities and some departments."
+  ]
+ ],
+ "verified_sites": [
+  {
+   "url": "https://kpsc.karnataka.gov.in",
+   "http_status": 0,
+   "note": "blocked for datacenter IPs (connection reset); official domain confirmed via web search; redirects to kpsc.karnataka.gov.in"
+  },
+  {
+   "url": "https://cetonline.karnataka.gov.in/kea",
+   "http_status": 0,
+   "note": "blocked for datacenter IPs (connection reset); official domain confirmed via web search"
+  },
+  {
+   "url": "https://ksp-recruitment.in",
+   "http_status": 200
+  },
+  {
+   "url": "https://karnatakajudiciary.kar.nic.in",
+   "http_status": 0,
+   "note": "blocked for datacenter IPs (connection reset); official domain confirmed via web search (not independently confirmed by search)"
+  },
+  {
+   "url": "https://schooleducation.karnataka.gov.in",
+   "http_status": 0,
+   "note": "blocked for datacenter IPs (connection reset); official domain confirmed via web search (not independently confirmed by search)"
+  }
+ ]
+}

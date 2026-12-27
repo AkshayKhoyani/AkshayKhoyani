@@ -1,0 +1,72 @@
+{
+ "id": 7386,
+ "source_url": "https://cdnbbsr.s3waas.gov.in/s3ec02d9896106ca98d3d05b8cbdf4fd8b/uploads/2026/12/2026121142.pdf",
+ "org_full": "Civil Court (Vyavahar Nyayalaya), Ramgarh, Jharkhand",
+ "org_about": "The Civil Court, Ramgarh is the district court of Ramgarh district in Jharkhand, headed by the Principal District & Sessions Judge. Its address is Chhattarmandu, Ramgarh, Jharkhand - 825101.",
+ "state": "Jharkhand",
+ "posting_area": "Civil Court, Ramgarh (Jharkhand)",
+ "advt_no": "01/2026",
+ "advt_date": "2026-12-14",
+ "posts_total": 13,
+ "post_breakdown": [
+  {"post": "Anusevak / Adeshpal (Peon / Orderly)", "count": 12},
+  {"post": "Sweeper", "count": 1}
+ ],
+ "category_breakdown": [
+  {"category": "General (UR)", "count": 8},
+  {"category": "SC", "count": 2},
+  {"category": "ST", "count": 1},
+  {"category": "BC (Pichhda Varg)", "count": 1},
+  {"category": "EBC (Atyant Pichhda Varg)", "count": 1},
+  {"category": "EWS", "count": 0}
+ ],
+ "pay": {"text": "18000-56900, Level-1 (both posts)", "level": "Level-1", "basic_min": 18000, "basic_max": 56900, "scale_type": "state_matrix"},
+ "age": {"cutoff_date": "2026-12-14", "min": 18, "max": [
+   {"category": "General", "max": 35},
+   {"category": "BC / EBC", "max": 37},
+   {"category": "Women", "max": 38},
+   {"category": "SC / ST (male/female)", "max": 40}],
+   "notes": "Age limit and reservation as per rules of the State of Jharkhand."},
+ "domicile_rule": "Candidate must be a citizen of India. Reservation (SC/ST/BC/EBC/PwBD/EWS) as per current Jharkhand Government rules; horizontal reservation for women, PwBD and sports quota as per rules. Reservation certificates must be issued by the competent authority.",
+ "education": "Anusevak/Adeshpal: 10th (Matric) pass or equivalent. Sweeper: 10th (Matric) pass or equivalent and 02 years' work experience. Qualification must be held by the last date of receipt of applications.",
+ "physical_standards": null,
+ "selection_stages": [
+  {"stage": "Screening test", "details": "Venue and date on admit card sent by post"},
+  {"stage": "Interview", "details": "Marks not stated"}
+ ],
+ "exam_pattern": [],
+ "exam_duration": null,
+ "negative_marking": null,
+ "qualifying_marks": null,
+ "fee": [],
+ "key_dates": [
+  {"event": "Advertisement date", "date": "2026-12-14"},
+  {"event": "Application submission (by hand / registered post / speed post, working days 10:30 AM to 5:00 PM)", "date": "2026-12-14 to 2027-01-13"}
+ ],
+ "documents": [
+  "Self-handwritten application in prescribed format (Prapatra Ka, in Hindi) and admit card (Prapatra Kha)",
+  "Self-attested copies of age, educational and qualification certificates",
+  "Self-attested reservation certificate (reserved categories)",
+  "3 recent passport-size photographs",
+  "Self-addressed envelope 25 cm x 11 cm with Rs. 56 postage stamp",
+  "NOC if employed in a government institution/corporation; disability certificate if applicable"
+ ],
+ "photo_signature": "3 recent passport-size photos: one on the application, one on the admit card, one extra",
+ "gotchas": [
+  "The application must be handwritten by the candidate, in Devanagari script, in the prescribed format.",
+  "One application can be for only one post.",
+  "Write the advertisement number, post name and category in large clear letters on the envelope.",
+  "Attach a self-addressed 25 x 11 cm envelope with a Rs. 56 stamp for the admit card.",
+  "Applications received after 13.01.2027 will not be accepted; no travel allowance for the test/interview.",
+  "Married candidates must not have more than one living spouse."
+ ],
+ "page_errors": [],
+ "evidence": [
+  {"fact": "Advt 01/2026 dated 14/12/2026; vacancy table 13 posts", "where": "notice page 1"},
+  {"fact": "Pay 18000-56900 Level-1; qualifications; screening test and interview", "where": "notice page 1, para 3"},
+  {"fact": "Age limits as on 14/12/2026", "where": "notice page 1, para 7"},
+  {"fact": "Submission 14/12/2026 to 13/01/2027, 10:30-5:00", "where": "notice page 2, para 9"},
+  {"fact": "Photos, Rs 56 envelope, one post per application", "where": "notice page 2, paras 10-11"}
+ ],
+ "not_found": ["Application fee", "Screening test pattern/marks", "Exam date", "Age relaxation for PwBD/ex-servicemen"]
+}

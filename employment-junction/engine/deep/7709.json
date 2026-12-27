@@ -1,0 +1,64 @@
+{
+ "id": 7709,
+ "source_url": "https://cdn.s3waas.gov.in/s3beb22fb694d513edcf5533cf006dfeae/uploads/2026/12/17972373972916.pdf",
+ "org_full": "Office of the Health Officer, Health Department Diu, UT Administration of Dadra & Nagar Haveli & Daman & Diu",
+ "org_about": "The Office of the Health Officer at Ghoghla, Diu (362520) runs the Health Department of Diu under the UT Administration of Dadra & Nagar Haveli and Daman & Diu. These posts are under the National Health Mission (NHM) scheme.",
+ "state": "Dadra and Nagar Haveli and Daman and Diu",
+ "posting_area": "Health Department, Diu (UT); Specialists must reside at headquarters",
+ "advt_no": "A-12034/1/2018-CHC GHO-Diu/561",
+ "advt_date": "2026-12-14",
+ "posts_total": 8,
+ "post_breakdown": [
+  {"post": "Gen. Surgeon", "count": 1},
+  {"post": "Dermatologist", "count": 1},
+  {"post": "Orthopedic", "count": 1},
+  {"post": "Epidemiologist (IDSP)", "count": 1},
+  {"post": "Microbiologist (IDSP)", "count": 1},
+  {"post": "Data Manager (IDSP)", "count": 1},
+  {"post": "Counsellor (ARSH)", "count": 1},
+  {"post": "Radiographer/X-Ray Technician", "count": 1}
+ ],
+ "category_breakdown": [],
+ "pay": {"text": "Remuneration per month: Gen. Surgeon/Dermatologist/Orthopedic Rs. 2,00,000/- pm; Epidemiologist Rs. 45,000/-; Microbiologist Rs. 40,000/-; Data Manager Rs. 18,000/-; Counsellor Rs. 25,000/-; Radiographer/X-Ray Technician Rs. 15,600/-", "level": "Fixed monthly remuneration (NHM contract)", "basic_min": 15600, "basic_max": 200000, "scale_type": "other"},
+ "age": {"cutoff_date": null, "min": null, "max": [
+   {"category": "Gen. Surgeon / Dermatologist / Orthopedic", "max": 62},
+   {"category": "Epidemiologist / Microbiologist", "max": 45},
+   {"category": "Data Manager", "max": 40},
+   {"category": "Counsellor / Radiographer", "max": 35}],
+  "notes": "Age relaxation may be considered for Specialists by the Competent Authority. No age reckoning date stated."},
+ "domicile_rule": "Open; candidates with domicile certificate of UT of DNH, Daman & Diu will be given preference.",
+ "education": "Specialists: MBBS with PG Degree/Diploma & 3 years experience with valid registration (less experienced may also attend). Epidemiologist: MBBS with PG Degree/Diploma in PSM/Public Health/Epidemiology (MD, MPH, DPH, MAE etc.) or any Medical Graduate with 2 years experience in Public Health or M.Sc. Life Sciences with 2 years MPH or M.Sc. (Epidemiology) with 2 years Public Health experience. Microbiologist: M.Sc (Medical Micro.) with minimum 2 years relevant experience. Data Manager: PG in Computer Science with 1 year experience or BE in IT/Electronics. Counsellor: PG Degree/Diploma or Graduate in Psychology/Social Work/Sociology/Anthropology/Human Development/Nursing, 1 year after PG or 3 years after graduation counselling experience in health sector, working knowledge of computer. Radiographer: HSSC with Science and X-ray Technician/Radiographer course from recognised institution.",
+ "physical_standards": null,
+ "selection_stages": [
+  {"stage": "Registration and document verification", "details": "10:00 am to 11:00 am at the venue on 28/12/2026"},
+  {"stage": "Walk-in interview", "details": "28/12/2026 sharp at 11:00 am, Office of the Collector, Collectorate, Diu (UT)"}
+ ],
+ "exam_pattern": [],
+ "exam_duration": null, "negative_marking": null, "qualifying_marks": null,
+ "fee": [],
+ "key_dates": [
+  {"event": "Advertisement date", "date": "2026-12-14"},
+  {"event": "Walk-in interview (registration 10-11 am)", "date": "2026-12-28"},
+  {"event": "Contract period up to", "date": "2027-03-31 (last digit of year is hand-corrected in the notice)"}
+ ],
+ "documents": ["Copy of bio-data", "Original and Xerox certificates of educational qualification and experience", "Valid registration"],
+ "photo_signature": null,
+ "gotchas": [
+  "Registration and document verification only between 10:00 and 11:00 am; interview starts sharp at 11:00 am.",
+  "Valid registration is compulsory.",
+  "Specialists must stay at headquarters, be available on call, and give an undertaking of no private practice.",
+  "Domicile of UT of DNH, Daman & Diu only gives preference, not exclusive eligibility.",
+  "No TA/DA or any other claim for attending the interview."
+ ],
+ "page_errors": [
+  "Eligibility says Epidemiologist option 'any medical graduate with 1 year public health experience'; notice says 'Any Medical Graduate with 2 years' experience in Public Health' (notice page 1)."
+ ],
+ "evidence": [
+  {"fact": "Advt no, date 14/12/2026", "where": "notice page 1"},
+  {"fact": "8 posts, pay, qualifications, age limits", "where": "notice page 1 table"},
+  {"fact": "Walk-in 28/12/2026 11 am, registration 10-11 am, Collectorate Diu", "where": "notice page 1, condition 1"},
+  {"fact": "Contract up to 31/03/2027 under NHM", "where": "notice page 1, condition 2"},
+  {"fact": "Domicile preference; age relaxation for specialists; no TA/DA", "where": "notice page 1, conditions 4,5,7"}
+ ],
+ "not_found": ["application fee", "category reservation", "age reckoning date", "application form"]
+}

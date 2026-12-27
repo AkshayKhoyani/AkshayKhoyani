@@ -1,0 +1,69 @@
+{
+ "id": 7911,
+ "source_url": "https://www.echs.gov.in/assets/advertisement/Advt%20of%20joshimath.pdf",
+ "org_full": "Ex-Servicemen Contributory Health Scheme (ECHS), Station HQ (ECHS Cell) Joshimath-900298, Ministry of Defence, Government of India",
+ "org_about": "ECHS is the Ex-Servicemen Contributory Health Scheme under the Ministry of Defence, Government of India. This notice is issued by the ECHS Cell at Station HQ Joshimath (PIN 900298) for its polyclinics at Karanprayag, Rudraprayag, Uttarkashi and Joshimath.",
+ "state": "Uttarakhand",
+ "posting_area": "ECHS Polyclinics Karanprayag, Rudraprayag, Uttarkashi and Joshimath",
+ "advt_no": null,
+ "advt_date": null,
+ "posts_total": 33,
+ "post_breakdown": [
+  {"post": "OIC Polyclinic (Rudraprayag 1, Uttarkashi 1) - ESM only", "count": 2},
+  {"post": "Medical Specialist (Karanprayag; 1 ESM-only + 1 open)", "count": 2},
+  {"post": "Medical Officer (Karanprayag 1, Rudraprayag 1, Joshimath 1)", "count": 3},
+  {"post": "Dental Officer (Karanprayag 1, Rudraprayag 1, Uttarkashi 1)", "count": 3},
+  {"post": "Nursing Assistant (Karanprayag)", "count": 1},
+  {"post": "Lab Technician (Karanprayag 1, Rudraprayag 1, Uttarkashi 1)", "count": 3},
+  {"post": "Pharmacist (Karanprayag 1, Rudraprayag 1, Uttarkashi 1)", "count": 3},
+  {"post": "Dental Tech/Asst/Hygienist (Karanprayag 1, Rudraprayag 1, Uttarkashi 1)", "count": 3},
+  {"post": "Clerk (Karanprayag)", "count": 1},
+  {"post": "Driver (Karanprayag 1, Rudraprayag 1, Joshimath 1)", "count": 3},
+  {"post": "Female Attendant (Karanprayag 1, Rudraprayag 1, Uttarkashi 1)", "count": 3},
+  {"post": "Peon (Karanprayag 1, Rudraprayag 1)", "count": 2},
+  {"post": "Housekeeper / Safaiwala (Karanprayag 1, Rudraprayag 1, Uttarkashi 1)", "count": 3},
+  {"post": "Chowkidar (Karanprayag)", "count": 1}
+ ],
+ "category_breakdown": [
+  {"category": "Reserved for ESM only", "count": 3},
+  {"category": "Open (both ESM and civil)", "count": 30}
+ ],
+ "pay": {"text": "Fixed remuneration per month: OIC Rs 95,000/-; Medical Specialist Rs 1,30,000/-; Medical Officer and Dental Officer Rs 95,000/-; Nur Asst, Lab Tech, Pharmacist, Dental Tech/Asst/Hygienist Rs 36,500/-; Clerk Rs 29,200/-; Driver Rs 25,600/-; Female Attendant, Peon, Housekeeper, Chowkidar Rs 21,800/-", "level": "fixed contractual remuneration", "basic_min": 21800, "basic_max": 130000, "scale_type": "other"},
+ "age": {"cutoff_date": null, "min": null, "max": [], "notes": "No age limits printed. Contract renewable till attaining the maximum age. Medical Specialists/MOs who are overage or lacking experience can also apply, but will be called for interview subject to approval of the competent authority."},
+ "domicile_rule": "No domicile rule stated. ESM reservation: OIC 100%, Medical Specialist/MO/DO 60%, paramedical and non-medical posts 70%. Preference to ESM, Veer Naris and widows.",
+ "education": "OIC: Graduate + 5 yrs in health care institution or management positions. Medical Specialist: MD/MS in specialty/DNB + 3 yrs after PG. MO: MBBS + 3 yrs after internship (addl qualification in medicine/surgery preferable). DO: BDS + 3 yrs. Nur Asst: GNM Diploma/Class-1 Nursing Assistants Course (Armed Forces) + 5 yrs. Lab Tech: B.Sc (MLT) or 10+2 Science + Diploma in MLT, 3 yrs as Lab Assistant. Pharmacist: B Pharmacy, or 10+2 Science (PCB) and D.Pharm (PCI-recognised) with registration under Pharmacy Act 1948, 3 yrs. Dental Tech/Asst/Hygienist: Diploma in Dental Hygiene/Class-1 DH/DORA course (Armed Forces), 5 yrs (English text). Clerk: Graduate/Class-1 Clerical trade (Armed Forces), 5 yrs. Driver: 8th Class & Class-I MT Driver (Armed Forces) with civil driving licence, 5 yrs. Female Attendant: literate 8th class, 5 yrs in civil/army health institutions. Peon: 8th class GD trade (Armed Forces), 5 yrs. Housekeeper: literate 8th class, 5 yrs. Chowkidar: 8th class General Duty trade (Armed Forces personnel).",
+ "physical_standards": null,
+ "selection_stages": [
+  {"stage": "Interview", "details": "Tentatively second week of January 2027 through Google Meet; firm date by telephone/e-mail"},
+  {"stage": "On-job training (Med Spl, MO, DO)", "details": "10 days without remuneration before assuming charge, unless post already vacant"}
+ ],
+ "exam_pattern": null,
+ "exam_duration": null, "negative_marking": null, "qualifying_marks": null,
+ "fee": null,
+ "key_dates": [
+  {"event": "Last date of receipt of application at OIC ECHS Cell, Stn HQ Joshimath (1700 hrs)", "date": "2026-12-31"},
+  {"event": "Interview (tentative, Google Meet)", "date": "Second week of January 2027"}
+ ],
+ "documents": ["Application in format given on www.echs.gov.in", "Self-attested photocopies of educational qualification and work experience testimonials", "At interview: originals of 10th/12th/Graduation/Diploma/Computer Course certificates and mark sheets, work experience, Discharge Book, PPO, Service Records, affidavit regarding rendering services after retirement, Aadhaar, PAN, NOC from present employer (if applicable), medical fitness certificate signed by CMO/SEMO of MH, 2 passport-size colour photographs"],
+ "photo_signature": "02 passport size colour photographs (at interview)",
+ "gotchas": [
+  "Application must reach OIC ECHS Cell, Stn HQ Joshimath by 31 Dec 2026, 1700 hrs; late applications are not accepted.",
+  "OIC posts and one Medical Specialist post are reserved for ESM only.",
+  "A medical fitness certificate signed by CMO/SEMO of a Military Hospital is required at interview.",
+  "Selected Med Spl/MO/DO must complete 10 days unpaid on-job training before joining (unless post already vacant).",
+  "No TA/DA is admissible; only candidates meeting the QR may apply.",
+  "ESM may opt for revision of remuneration per Central Org ECHS letter B/49760/AG/ECHS/R/2025 dated 08 Oct 2025."
+ ],
+ "page_errors": [
+  "Page 'How to Apply' says to attach discharge book, PPO, service records, Aadhaar, PAN and NOC to the application; the notice asks only for self-attested copies of educational and experience testimonials with the application, and lists those other documents (plus medical fitness certificate from CMO/SEMO of MH and 2 photos) as originals to be produced at interview (notice page 2, paras 3 and 5)."
+ ],
+ "evidence": [
+  {"fact": "Posts, qualifications, ESM %, remuneration table; totals 03 ESM + 30 open", "where": "notice pages 1-2 (English), page 3 (Hindi)"},
+  {"fact": "Contact 01389299049, 7456073989, stnhqjoshimath2023@gmail.com; preference to ESM, Veer Naris & Widows", "where": "notice page 2, para 2"},
+  {"fact": "Last date 31 Dec 2026 1700 hrs", "where": "notice page 2, para 3"},
+  {"fact": "10 days unpaid OJT", "where": "notice page 2, para 4"},
+  {"fact": "Interview 2nd week Jan 2027 via Google Meet; documents list", "where": "notice page 2, para 5"},
+  {"fact": "No TA/DA; ESM remuneration option", "where": "notice page 2, para 6"}
+ ],
+ "not_found": ["advertisement number", "advertisement date", "age limits", "application fee", "category (SC/ST/OBC) reservation"]
+}

@@ -1,0 +1,50 @@
+{
+ "id": 7630,
+ "source_url": "https://recruitment.nhsrcindia.org/web/content/2987138?download=true ; ToR HCT https://recruitment.nhsrcindia.org/web/content/2987136?download=true ; corrigenda https://recruitment.nhsrcindia.org/web/content/3024891?download=true and https://recruitment.nhsrcindia.org/web/content/3024890?download=true",
+ "org_full": "National Health Systems Resource Centre (NHSRC)",
+ "org_about": "The National Health Systems Resource Centre (NHSRC) has been set up under the National Health Mission (NHM) as an autonomous registered society to give technical assistance and capacity-building support to States and UTs for strengthening the public health system. It works with the Ministry of Health and Family Welfare and is organised into eight technical divisions; the work location for these posts is New Delhi.",
+ "state": "Delhi",
+ "posting_area": "New Delhi; travel to States and Districts is involved",
+ "advt_no": "NHSRC Vacancy Advertisement (job codes A-CP and A-HCT)",
+ "advt_date": "2026-11-24",
+ "posts_total": 2,
+ "post_breakdown": [
+  {"post": "Advisor – Community Processes / Comprehensive Primary Health Care (CP/CPHC)", "count": 1},
+  {"post": "Advisor – Healthcare Technology (head of the division)", "count": 1}
+ ],
+ "category_breakdown": null,
+ "pay": {"text": "Indicative Consultancy Fee Band between Rs. 2,20,000/- to Rs. 2,60,000/-; negotiable, commensurate with experience and qualifications; plus dedicated Sedan car, free accidental insurance, subsidised medical insurance, mobile and laptop reimbursement, 30 days consolidated leave, maternity leave, annual increments, TA/DA and per diem", "level": "Consultancy fee band (contractual)", "basic_min": 220000, "basic_max": 260000, "scale_type": "other"},
+ "age": {"cutoff_date": null, "min": null, "max": [{"category": "All", "max": 60}], "notes": "60 years as on the date of applying. For Advisor-HCT, formal qualification, experience and age could be relaxed for exceptional candidates."},
+ "domicile_rule": null,
+ "education": "Advisor CP/CPHC (regular courses only): MBBS with PG degree/MD in Community Medicine (PSM), Community Health Administration (CHA), or Master's in Public Health (MPH); minimum 15 years post-qualification experience with at least 5-7 years in senior leadership of large-scale public health programmes at National/State level. Advisor HCT: MBBS with 15 years post-qualification experience in administration/programme management including 5 years in procurement of equipment/supply chain management, OR BE/B.Tech in Biomedical Engineering with 15 years post-qualification relevant experience.",
+ "physical_standards": null,
+ "selection_stages": null,
+ "exam_pattern": null,
+ "exam_duration": null, "negative_marking": null, "qualifying_marks": null,
+ "fee": null,
+ "key_dates": [
+  {"event": "Vacancy advertisement uploaded", "date": "2026-11-24"},
+  {"event": "Original last date", "date": "2026-12-15"},
+  {"event": "Extended last date (corrigendum, both posts)", "date": "2026-12-25"}
+ ],
+ "documents": ["NOC from controlling department (Government officials applying on deputation)"],
+ "photo_signature": null,
+ "gotchas": [
+  "Applications are accepted only in the prescribed online format on the NHSRC recruitment portal.",
+  "Qualifications for Advisor CP/CPHC must be from regular courses only.",
+  "Government officials may apply on deputation only with an NOC from their controlling department (per corrigenda).",
+  "Initial contract is only till 31 March 2028, extendable subject to performance and extension of NHM.",
+  "Age limit of 60 is counted as on the date of applying.",
+  "Advisor CP/CPHC requires excellent English and Hindi; for HCT, Hindi is only desirable."
+ ],
+ "page_errors": [
+  "Selection Process section says 'Shortlisting of online applications. Interview of shortlisted candidates.' – neither ToR nor the corrigenda describe any selection procedure (no shortlisting or interview is mentioned); the page should say the selection method is not stated."
+ ],
+ "evidence": [
+  {"fact": "CP/CPHC ToR: qualification, 15 yrs exp, age 60, fee band, contract till 31.03.2028, last date 15 Dec 2026", "where": "CP/CPHC ToR pages 1-3"},
+  {"fact": "HCT ToR: MBBS+15 yrs incl 5 yrs procurement OR BE/BTech Biomedical +15 yrs; relaxation for exceptional candidates; head of division", "where": "HCT ToR (2987136) pages 1-3"},
+  {"fact": "Last date extended to 25 Dec 2026; deputation with NOC", "where": "Corrigenda 3024891 (CP) and 3024890 (HCT)"},
+  {"fact": "Both posts published 24/11/2026, last date 25/12/2026", "where": "https://recruitment.nhsrcindia.org/ listing"}
+ ],
+ "not_found": ["selection procedure", "application fee", "advertisement number", "category reservation"]
+}

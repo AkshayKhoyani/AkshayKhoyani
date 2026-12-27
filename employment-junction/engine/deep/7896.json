@@ -1,0 +1,47 @@
+{
+ "id": 7896,
+ "source_url": "https://moef.gov.in/storage/tender/1797233457.pdf",
+ "org_full": "Wildlife Crime Control Bureau (WCCB), Ministry of Environment, Forest and Climate Change, Government of India",
+ "org_about": "The Wildlife Crime Control Bureau is under the Ministry of Environment, Forest and Climate Change, Government of India. Its headquarters is at 2nd Floor, Trikoot-I, Bhikaji Cama Place, New Delhi-110066, and it has regional offices.",
+ "state": "All India",
+ "posting_area": "WCCB Headquarters New Delhi and regional offices at Moreh (Manipur), Kolkata, Mumbai, Bhopal and Chennai, as per post",
+ "advt_no": "2-8/WCCB/2022-23/GroupA&B",
+ "advt_date": null,
+ "posts_total": 14,
+ "post_breakdown": [
+  {"post": "Assistant Director / Dy.SP / ACF (New Delhi)", "count": 2},
+  {"post": "Public Prosecutor (New Delhi)", "count": 1},
+  {"post": "Inspector / Rangers / Customs Superintendent (Moreh 1; New Delhi 1 anticipated January 2026)", "count": 2},
+  {"post": "Stenographer Grade-I / Personal Assistant (New Delhi 2; Kolkata 1)", "count": 3},
+  {"post": "Stenographer Grade-III (New Delhi 1; Mumbai 1)", "count": 2},
+  {"post": "Head Constable / Guards (Bhopal 1 anticipated December 2026; Chennai 1)", "count": 2},
+  {"post": "Driver (Kolkata 1; Chennai 1)", "count": 2}
+ ],
+ "category_breakdown": [],
+ "pay": {"text": "Assistant Director and Public Prosecutor: PB-3 Rs. 15600-39100 with GP Rs. 5400 (Level-10); Inspector: PB-2 Rs. 9300-34800 with GP Rs. 4600 (Level-7); Stenographer Grade-I/PA: PB-2 Rs. 9300-34800 with GP Rs. 4200 (Level 6); Stenographer Grade-III and Head Constable: Level-4 (Rs. 25,500-81,100); Driver: Level-2 (Rs. 19900-63200), 7th CPC", "level": "Level-2 to Level-10 (7th CPC)", "basic_min": 19900, "basic_max": null, "scale_type": "central_7cpc"},
+ "age": {"cutoff_date": null, "min": null, "max": [], "notes": "Not extracted (Annexure-I not reviewed in the time available)."},
+ "domicile_rule": "Deputation only: for officers of Central/State/UT governments and organisations to which the circular is distributed, per Annexure-I.",
+ "education": null,
+ "physical_standards": null,
+ "selection_stages": [{"stage": "Deputation selection", "details": "Terms per DoPT OM No. 6/8/2009-Estt.(Pay II) dated 17.06.2010 and No. 2/6/2016-Estt.(Pay-II) dated 17.02.2016"}],
+ "exam_pattern": [],
+ "exam_duration": null,
+ "negative_marking": null,
+ "qualifying_marks": null,
+ "fee": [],
+ "key_dates": [{"event": "Last date for application by post and e-mail (adadm@wccb.gov.in)", "date": "2027-01-24"}],
+ "documents": ["Application form with self-declaration and employer certification (Annexure II)"],
+ "photo_signature": null,
+ "gotchas": [
+  "These are deputation posts, not direct recruitment.",
+  "Deputation is ordinarily three years, counting any immediately preceding ex-cadre/deputation post, extendable up to seven years; no further extension.",
+  "Send the application both by post to Assistant Director (Admin), WCCB, Trikoot-I, Bhikaji Cama Place, New Delhi-110066 and by e-mail, by 24.01.2027.",
+  "Two vacancies are anticipated (Inspector New Delhi and Head Constable Bhopal), not existing."
+ ],
+ "page_errors": [],
+ "evidence": [
+  {"fact": "Vacancy table, 14 posts, pay and posting", "where": "notice page 1"},
+  {"fact": "Deputation terms and period; last date 24.01.2027; address", "where": "notice page 2"}
+ ],
+ "not_found": ["Exact circular date (day handwritten, illegible in scan)", "Age limit and eligibility (Annexure-I not reviewed due to time limit)", "Category reservation"]
+}

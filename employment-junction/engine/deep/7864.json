@@ -1,0 +1,101 @@
+{
+ "id": 7864,
+ "source_url": "https://py.gov.in/sites/default/files/dswbc14122026rect.pdf",
+ "org_full": "Directorate for the Welfare of Backward Classes and Minorities, Government of Puducherry",
+ "org_about": "The Directorate for the Welfare of Backward Classes and Minorities is a directorate of the Government of Puducherry. This notification engages a consultant for the State Level Commission for Backward Classes and Minorities, Puducherry.",
+ "state": "Puducherry",
+ "posting_area": "State Level Commission for Backward Classes and Minorities (SLCBC), Puducherry",
+ "advt_no": "No.5099/DSW/BC-1/2026/165",
+ "advt_date": "2026-12-14",
+ "posts_total": null,
+ "post_breakdown": [
+  {
+   "post": "Consultant (retired Superintendent/Junior Accounts Officer) on contract, SLCBC",
+   "count": null
+  }
+ ],
+ "category_breakdown": null,
+ "pay": {
+  "text": "Fee shall be equal to Last Pay Drawn minus pension. No allowances admissible except TA on official tour at rates applicable to Govt. officer holding equivalent post on regular basis.",
+  "level": "Consultant fee (last pay minus pension)",
+  "basic_min": null,
+  "basic_max": null,
+  "scale_type": "other"
+ },
+ "age": {
+  "cutoff_date": null,
+  "min": null,
+  "max": [
+   {
+    "category": "All",
+    "max": 65
+   }
+  ],
+  "notes": "Must be below 65 years; engagement till attaining 65 at most."
+ },
+ "domicile_rule": null,
+ "education": "Should be a retired Govt. official in the grade of JAO/Superintendent with 5 years of service in that grade; experience in all aspects of Establishment, Accounts and Schemes related works. Desirable: computer knowledge.",
+ "physical_standards": null,
+ "selection_stages": [
+  {
+   "stage": "Shortlisting by Evaluation Committee",
+   "details": "As per guidelines in Finance Department I.D. Note/Memorandum No. 46324/FD/F3/2026 dated 27.08.2026; subject to approval of the Government."
+  }
+ ],
+ "exam_pattern": [],
+ "exam_duration": null,
+ "negative_marking": null,
+ "qualifying_marks": null,
+ "fee": [],
+ "key_dates": [
+  {
+   "event": "Notification date",
+   "date": "2026-12-14"
+  },
+  {
+   "event": "Last date for submission of application",
+   "date": "2026-12-30"
+  }
+ ],
+ "documents": [
+  "Application in Annexure-I proforma with recent passport size photo pasted",
+  "Copy of PPO (for last pay drawn)",
+  "Declaration including clearance from vigilance angle at retirement"
+ ],
+ "photo_signature": "Recent passport size photo pasted on the proforma; signature of applicant.",
+ "gotchas": [
+  "Envelope must be superscribed 'APPLICATION FOR THE POST OF CONSULTANT IN SLCBC'.",
+  "Only retired JAO/Superintendent-grade officials with 5 years in that grade are eligible.",
+  "Copy of PPO must be enclosed to show last pay drawn.",
+  "Applicant must declare being clear from vigilance angle at retirement.",
+  "Selected official must execute an agreement; stamp duty is borne by the individual.",
+  "Engagement is six months at a time and can be cancelled anytime without reasons."
+ ],
+ "page_errors": [
+  "Page gives the application mode as 'Offline (by post / in person)'; the notice only says the filled form may be submitted to the Director in a superscribed envelope by 30.12.2026 and does not specify post or in-person delivery - notice page 1, para 3."
+ ],
+ "evidence": [
+  {
+   "fact": "No.5099/DSW/BC-1/2026 dt 14.12.2026",
+   "where": "notice page 1"
+  },
+  {
+   "fact": "Last date 30.12.2026, envelope text",
+   "where": "notice page 1 para 3"
+  },
+  {
+   "fact": "Terms: qualification, fee, leave, selection",
+   "where": "notice page 2 Annexure"
+  },
+  {
+   "fact": "PPO copy",
+   "where": "notice page 3 Annexure-I item 6.4"
+  }
+ ],
+ "not_found": [
+  "number of posts",
+  "application fee",
+  "exact pay amount",
+  "mode of delivery (post/in person)"
+ ]
+}

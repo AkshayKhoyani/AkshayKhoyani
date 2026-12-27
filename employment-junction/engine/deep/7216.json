@@ -1,0 +1,141 @@
+{
+ "id": 7216,
+ "source_url": "https://beta.nfsu.ac.in/data/pdfs/Contarctual_Recruitment/NFSU%20Chennai%20Contractual%20Advertisment%20No-2-2026.pdf",
+ "org_full": "National Forensic Sciences University (NFSU), Chennai Campus",
+ "org_about": "National Forensic Sciences University is an Institute of National Importance. This recruitment is for its Chennai Campus at Sri Devi Kuppam, Sri Lakshmi Nagar 1st Main Rd, Valasaravakkam, Chennai, Tamil Nadu 600087, headed by the Campus Director.",
+ "state": "Tamil Nadu",
+ "posting_area": "NFSU Chennai Campus, Valasaravakkam, Chennai",
+ "advt_no": "Contractual-2/2026-27",
+ "advt_date": null,
+ "posts_total": 4,
+ "post_breakdown": [
+  {
+   "post": "Junior Scientific Officer (Digital Forensics)",
+   "count": 1
+  },
+  {
+   "post": "Senior Scientific Assistant (DNA Forensics)",
+   "count": 1
+  },
+  {
+   "post": "Laboratory Assistant (Cyber Security and Digital Forensics)",
+   "count": 1
+  },
+  {
+   "post": "Laboratory Assistant (Biology/Chemistry/Toxicology)",
+   "count": 1
+  }
+ ],
+ "category_breakdown": null,
+ "pay": {
+  "text": "Consolidated fixed monthly: JSO Rs. 60,200/-; SSA Rs. 47,400/-; LA Rs. 34,200/- (each LA post)",
+  "level": "consolidated contractual pay",
+  "basic_min": 34200,
+  "basic_max": 60200,
+  "scale_type": "other"
+ },
+ "age": {
+  "cutoff_date": null,
+  "min": null,
+  "max": [
+   {
+    "category": "JSO",
+    "max": 35
+   },
+   {
+    "category": "SSA",
+    "max": 30
+   },
+   {
+    "category": "Laboratory Assistant (both)",
+    "max": 30
+   }
+  ],
+  "notes": "'Not be more than' the stated age. Notice does not state the date for reckoning age or any relaxation years; reservation as per Government of India norms."
+ },
+ "domicile_rule": null,
+ "education": "JSO: Master's in Digital Forensics/Forensic Science (Cyber Forensics/Information Security/CS/IT/Cyber Security/Electronics/Multimedia Forensics/ICT/AI/Data Science etc.) with 3 years' experience, OR BE/B.Tech CSE/ECE/IT/EEE/CSE (Cyber Security)/ICT with 5 years' experience in analysis/research in Govt organisation/recognised research institute or equivalent industry. SSA: Master's in Forensic Science (with min 4 subjects from listed disciplines at Masters level)/Biochemistry/Biotechnology/Botany/Zoology/Microbiology/Genetics/Human Genetics/Molecular Biology/Forensic Biotechnology, OR BE/B.Tech Biotechnology. LA (Cyber): Bachelor's in Cyber Security/Digital Forensics/CS/IT/ECE or equivalent with good academic record. LA (Bio/Chem/Tox): B.Sc in Botany/Zoology/Microbiology/Biotechnology/Physical Anthropology/Genetics/Chemistry/Biochemistry/Pharmacology/Pharmacy/Forensic Science or equivalent. All: adequate knowledge of English.",
+ "physical_standards": null,
+ "selection_stages": [
+  {
+   "stage": "Screening Test / Skill Test",
+   "details": "Only if a large number of candidates appear (Important Note 2)"
+  },
+  {
+   "stage": "Interview",
+   "details": "Originals must be shown; one set of self-certified documents submitted at interview. Schedule to be intimated."
+  }
+ ],
+ "exam_pattern": null,
+ "exam_duration": null,
+ "negative_marking": null,
+ "qualifying_marks": null,
+ "fee": [
+  {
+   "category": "General (others)",
+   "amount": "Rs 500 + GST 18% via https://rzp.io/rzp/RDaYKIQ"
+  },
+  {
+   "category": "SC/ST/PwD",
+   "amount": "Exempted (upload certificate proof in Google Form and bring original)"
+  }
+ ],
+ "key_dates": [
+  {
+   "event": "Last date of application",
+   "date": "2026-12-24 6:00 PM"
+  },
+  {
+   "event": "Examination/Interview schedule",
+   "date": "to be intimated"
+  }
+ ],
+ "documents": [
+  "Payment confirmation receipt (screenshot/image/JPEG/PDF) attached to the Google Form",
+  "Degree/marksheet/experience certificates - one self-certified set at interview, originals to be shown",
+  "SC/ST/PwD certificate proof (for fee exemption)",
+  "Change of name documents if applicable (marriage certificate, gazette, Aadhaar)"
+ ],
+ "photo_signature": null,
+ "gotchas": [
+  "Each post has its own Google Form link - apply through the correct one (General Instructions 29).",
+  "Fee payment receipt must be attached to the application form AND the online transaction receipt brought to the interview (items 23, 27).",
+  "Qualification and experience are reckoned as on the last date of application, 24/12/2026 (General Instruction 1).",
+  "Failing to produce original documents at the interview cancels candidature (item 7).",
+  "All documents must be serially numbered and indexed (item 19); no TA/DA for interview (item 13).",
+  "Contract is only for 11 months (Important Note 1); communication is by email only (item 14)."
+ ],
+ "page_errors": [
+  "Page labels the job type as 'Central University (Institute of National Importance)'; the notice only calls NFSU 'an Institute of National Importance' and never 'Central University' (notice p1)."
+ ],
+ "evidence": [
+  {
+   "fact": "4 posts and consolidated pay",
+   "where": "notice p1 table"
+  },
+  {
+   "fact": "Age limits 35/30",
+   "where": "notice p1-2"
+  },
+  {
+   "fact": "11-month contract, screening test if many candidates",
+   "where": "notice p3 Important Note 1-2"
+  },
+  {
+   "fact": "Fee Rs 500 + 18% GST, SC/ST/PwD exempt, rzp link",
+   "where": "notice p5 items 23,24,27"
+  },
+  {
+   "fact": "Last date 24/12/2026 6:00 PM, Google Form links",
+   "where": "notice p5 items 28,29"
+  }
+ ],
+ "not_found": [
+  "advertisement date / application start date",
+  "age cutoff date",
+  "age relaxation years",
+  "category-wise reservation of posts",
+  "exam pattern",
+  "interview date"
+ ]
+}

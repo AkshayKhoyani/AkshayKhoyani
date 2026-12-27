@@ -1,0 +1,50 @@
+{
+ "id": 7790,
+ "source_url": "https://www.sainikschoolkorukonda.org/wp-content/uploads/2026/12/Advt-1.pdf",
+ "org_full": "Sainik School Korukonda (under Ministry of Defence)",
+ "org_about": "Sainik School Korukonda is a Sainik School functioning under the Ministry of Defence, located in District Vizianagaram, Andhra Pradesh (PIN 535214). Its staff benefits are governed by the Sainik Schools Society Rules & Regulations, 1997.",
+ "state": "Andhra Pradesh",
+ "posting_area": "Sainik School Korukonda, District Vizianagaram (A.P.)",
+ "advt_no": null,
+ "advt_date": null,
+ "posts_total": 2,
+ "post_breakdown": [
+  {"post": "Craft & Workshop Instructor (Regular)", "count": 1},
+  {"post": "LDC (Regular)", "count": 1}
+ ],
+ "category_breakdown": [{"category": "OBC (NCL)", "count": 2}],
+ "pay": {"text": "Craft & Workshop Instructor: Basic Pay Rs 29,200/- Level-5 & Index-1 as per 7th CPC; LDC: Basic Pay Rs 19,000/- Level-2 & Index-1 as per 7th CPC", "level": "Level-5 (Instructor) / Level-2 (LDC), 7th CPC", "basic_min": 19000, "basic_max": 29200, "scale_type": "central_7cpc"},
+ "age": {"cutoff_date": null, "min": 21, "max": [{"category": "Craft & Workshop Instructor", "max": 35}, {"category": "LDC (below 50 years)", "max": 50}], "notes": "Instructor 21 to 35 years; LDC below 50 years; age relaxation as per govt norms will be applicable. Cut-off date for age not stated."},
+ "domicile_rule": null,
+ "education": "Craft & Workshop Instructor: Matriculation or equivalent; two years trade certificate from a recognised Industrial Training Centre; ability to teach through English medium (desirable: basic computer knowledge). LDC: Matriculation; typing speed of at least 40 wpm; knowledge of shorthand and ability to correspond in English is an additional qualification (desirable: higher qualification, accounts/book-keeping, MS Office, typing in Hindi/Telugu using online tools).",
+ "physical_standards": null,
+ "selection_stages": [
+  {"stage": "Shortlisting", "details": "Shortlisted candidates called for written test/interview"},
+  {"stage": "Written test/Interview", "details": "No TA/DA admissible"}
+ ],
+ "exam_pattern": [],
+ "exam_duration": null,
+ "negative_marking": null,
+ "qualifying_marks": null,
+ "fee": [{"category": "All candidates", "amount": "Rs 500/- Demand Draft in favour of 'Principal, Sainik School Korukonda', payable at State Bank of India, Sainik School Korukonda Branch"}],
+ "key_dates": [
+  {"event": "Last date for receipt of application (notice: within 21 days of publication in Employment News; school website News & Updates: 08 Jan 2027)", "date": "2027-01-08"}
+ ],
+ "documents": ["Application in prescribed format (from school website)", "Self-attested copies of mark sheets, degree certificates, experience certificates", "Demand Draft for Rs 500"],
+ "photo_signature": null,
+ "gotchas": [
+  "Both posts are reserved for OBC (NCL) only.",
+  "Application with DD must REACH the Principal within 21 days of the Employment News advertisement (website: 08 Jan 2027); school not responsible for postal delays.",
+  "LDC requires a typing speed of at least 40 words per minute.",
+  "Instructor needs a TWO-year trade certificate from a recognised ITI plus ability to teach in English medium.",
+  "DD must be payable at State Bank of India, Sainik School Korukonda Branch.",
+  "No TA/DA for written test/interview."
+ ],
+ "page_errors": [],
+ "evidence": [
+  {"fact": "Posts, OBC(NCL) 1 each, age, qualification, pay Rs 29,200 L5 / Rs 19,000 L2", "where": "notice page 1"},
+  {"fact": "Benefits, rent-free accommodation, Rs 500 DD, 21 days from Employment News", "where": "notice page 2"},
+  {"fact": "Last date for receipt 08 JAN 2027", "where": "https://www.sainikschoolkorukonda.org/ News & Updates"}
+ ],
+ "not_found": ["advertisement number/date", "Employment News issue date", "age cut-off date", "exam pattern"]
+}

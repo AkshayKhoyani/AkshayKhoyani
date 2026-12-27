@@ -1,0 +1,49 @@
+{
+ "id": 7757,
+ "source_url": "https://erp.iitkgp.ac.in/SricWeb/showAdvtFilePdf.htm?ref_no=IIT/SRIC/R/AGR/2026/103",
+ "org_full": "Indian Institute of Technology Kharagpur - Sponsored Research and Industrial Consultancy (SRIC)",
+ "org_about": "IIT Kharagpur is at Kharagpur - 721 302, West Bengal. Its Sponsored Research and Industrial Consultancy (SRIC) cell issues advertisements for temporary posts in research projects. This post is in the Department of Agricultural and Food Engineering, in a project sponsored by the Department of Agriculture, Government of West Bengal.",
+ "state": "West Bengal",
+ "posting_area": "Department of Agricultural and Food Engineering, IIT Kharagpur (project ANNAPURNA-Bengal)",
+ "advt_no": "IIT/SRIC/R/AGR/2026/103",
+ "advt_date": "2026-12-14",
+ "posts_total": 1,
+ "post_breakdown": [{"post": "Project Associate - Research", "count": 1}],
+ "category_breakdown": null,
+ "pay": {"text": "Consolidated Compensation (per month): upto 35000 (depending on qualification and experience)", "level": "consolidated project compensation", "basic_min": null, "basic_max": 35000, "scale_type": "other"},
+ "age": {"cutoff_date": "2026-12-28", "min": null, "max": [{"category": "All", "max": 35}], "notes": "Age as on last date of advertisement. Age rules may be relaxed upon fulfilling sponsor agency rules if any."},
+ "domicile_rule": null,
+ "education": "Essential: B.Tech. / B.E. / B.S. / M.Sc / MCA. Desired: research experience in soil chemistry, proximal soil sensing, soil spectroscopy, hyperspectral imaging, UAV-based remote sensing, digital soil mapping and precision agriculture; hands-on soil and plant analysis, spectral data acquisition/processing, ML/DL for soil and crop characterisation; Python/R, GIS and remote sensing software, IoT agricultural sensors, sensor data fusion and geospatial modelling.",
+ "physical_standards": null,
+ "selection_stages": [
+  {"stage": "Shortlisting", "details": "Prescribed qualifications/experience are minimum; mere possession does not entitle a candidate to be called for interview"},
+  {"stage": "Interview", "details": "Details not given in the advertisement"}
+ ],
+ "exam_pattern": null,
+ "exam_duration": null,
+ "negative_marking": null,
+ "qualifying_marks": null,
+ "fee": null,
+ "key_dates": [
+  {"event": "Advertisement date", "date": "2026-12-14"},
+  {"event": "Last date of application", "date": "2026-12-28"}
+ ],
+ "documents": [],
+ "photo_signature": null,
+ "gotchas": [
+  "Applications are accepted only online.",
+  "Age (max 35) is counted as on the last date of the advertisement.",
+  "Pay is 'up to' Rs 35,000, fixed according to qualification and experience - not a flat amount.",
+  "Tenure is 36 months or termination of the project, whichever is earlier.",
+  "Meeting the minimum qualification does not guarantee an interview call."
+ ],
+ "page_errors": [],
+ "evidence": [
+  {"fact": "Advt IIT/SRIC/R/AGR/2026/103 dated 2026-12-14", "where": "notice page 1"},
+  {"fact": "1 Project Associate - Research, up to 35000/month", "where": "notice page 1"},
+  {"fact": "Last date December 28, 2026", "where": "notice page 1"},
+  {"fact": "Age 35, tenure 36 months", "where": "notice page 1"},
+  {"fact": "Sponsor Department of Agriculture, Govt of West Bengal; PI Somsubhra Chakraborty", "where": "notice page 1"}
+ ],
+ "not_found": ["application fee", "interview date/mode", "category-wise reservation", "documents list"]
+}

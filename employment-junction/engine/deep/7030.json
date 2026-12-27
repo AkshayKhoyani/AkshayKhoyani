@@ -1,0 +1,53 @@
+{
+ "id": 7030,
+ "source_url": "https://career.rajyasainikboard.in/jobs/7",
+ "org_full": "Office of the Commissioner of Police, Kolkata (Ex-Servicemen Recruitment Cell) - Kolkata Police; notified through Rajya Sainik Board, West Bengal (Home & Hill Affairs Department, Government of West Bengal)",
+ "org_about": "The Rajya Sainik Board, West Bengal is the apex state-level body for the post-retirement documentation, welfare, resettlement and rehabilitation of Ex-Servicemen, war widows and their dependents in West Bengal; it is a Directorate under the Department of Home & Hill Affairs, Govt of West Bengal, and oversees Zila Sainik Boards in 14 districts. Its origin dates back to 22 March 1945 (Bengal Provincial Sailors', Soldiers' and Airmen's Board). Its office is at Home and Hill Affairs Department (Defence Branch), Block-IV, First Floor, Writers' Buildings, Kolkata - 700 001; this recruitment itself is conducted by the Ex-Servicemen Recruitment Cell, Office of the Commissioner of Police, Kolkata.",
+ "state": "West Bengal",
+ "posting_area": "Kolkata Police, Kolkata, West Bengal (portal job location: Kolkata, West Bengal)",
+ "advt_no": "Memo No. 19/2026-1011/RSB (issued by the Office of the Commissioner of Police, Kolkata)",
+ "advt_date": "2026-12-02",
+ "posts_total": 880,
+ "post_breakdown": [{"post": "Constable, Kolkata Police (contractual, Ex-Servicemen)", "count": 880}],
+ "category_breakdown": null,
+ "pay": {"text": "31509 Per Month", "level": "fixed contractual remuneration", "basic_min": 31509, "basic_max": 31509, "scale_type": "other"},
+ "age": {"cutoff_date": "2027-01-01", "min": 18, "max": [{"category": "All (after relaxation)", "max": 45}], "notes": "Upper age limit relaxed by the total number of years of completed service, subject to a maximum age of 45 years as on 01.01.2027. Portal 'Age requirement' shows 18 - 45 years."},
+ "domicile_rule": "Only eligible retired Army personnel (Ex-Servicemen) belonging to the State of West Bengal are invited; must be able to read, write and speak Bengali.",
+ "education": "Passed the Madhyamik Examination from the West Bengal Board of Secondary Education or its equivalent (portal: 10th Pass).",
+ "physical_standards": null,
+ "selection_stages": null,
+ "exam_pattern": null,
+ "exam_duration": null, "negative_marking": null, "qualifying_marks": null,
+ "fee": null,
+ "key_dates": [
+  {"event": "Memo issued", "date": "2026-12-02"},
+  {"event": "Online application opens", "date": "2026-12-10"},
+  {"event": "Application closes", "date": "2026-12-21 (11:59 PM)"},
+  {"event": "Recruitment process expected to start", "date": "First week of January 2027"}
+ ],
+ "documents": ["Pension Payment Order (PPO)", "Discharge Book", "Age Proof Certificate", "Educational Qualification Certificate"],
+ "photo_signature": null,
+ "gotchas": [
+  "Engagement is purely contractual - not a regular Kolkata Police Constable appointment.",
+  "Job description says the candidate must be a retired Army personnel (Ex-Serviceman) belonging to West Bengal, although the portal's 'Preferred service' field lists Army, Navy, Air Force.",
+  "Bengali reading, writing and speaking ability is mandatory.",
+  "Age relaxation equals years of completed service but the hard ceiling is 45 years as on 01.01.2027.",
+  "Postal address and contact number must be provided, and copies of PPO, Discharge Book, age proof and education certificate must be attached - incomplete documents risk non-consideration.",
+  "Applications close at 11:59 PM on 21 December 2026 on the RSB Careers portal."
+ ],
+ "page_errors": [
+  "Selection Process section says documents 'are checked' - the portal only says copies must be submitted; it does not describe any verification stage (minor wording, source: career.rajyasainikboard.in/jobs/7).",
+  "Skills list on page omits 'Sower', which the portal lists among required skills (minor)."
+ ],
+ "evidence": [
+  {"fact": "Portal is official: rsb.wb.gov.in (Govt of West Bengal) links 'Contractual Engagement of Ex-Servicemen as Constable in Kolkata Police - 21st Dec 2026' to career.rajyasainikboard.in/jobs/7; rajyasainikboard.in redirects to rsb.wb.gov.in", "where": "https://rsb.wb.gov.in/ (Latest Programs)"},
+  {"fact": "Memo No. 19/2026-1011/RSB dated 02/12/2026, Office of the Commissioner of Police, Kolkata", "where": "https://career.rajyasainikboard.in/jobs/7"},
+  {"fact": "880 positions, 31509 per month, 10 Dec 2026 - 21 Dec 2026 11:59 PM, Kolkata, age 18-45", "where": "https://career.rajyasainikboard.in/jobs/7 (Job at a glance)"},
+  {"fact": "Madhyamik from WBBSE or equivalent; Bengali; retired Army personnel; max 45 on 01.01.2027", "where": "https://career.rajyasainikboard.in/jobs/7 (Eligibility Criteria)"},
+  {"fact": "Recruitment expected to start first week of January 2027", "where": "https://career.rajyasainikboard.in/jobs/7 (Important Information)"},
+  {"fact": "RSB history, Directorate under Home & Hill Affairs, 14 districts", "where": "https://rsb.wb.gov.in/about/"},
+  {"fact": "RSB office address Writers' Buildings, Kolkata-700001; email rsb-wb@gov.in; Tel 033-22141347", "where": "https://career.rajyasainikboard.in/contact"},
+  {"fact": "Official logo images", "where": "https://rsb.wb.gov.in/wp-content/uploads/2026/06/cropped-rsb-wb-logo-192x192.png ; https://career.rajyasainikboard.in/dgrprog/public/images/rsb.png"}
+ ],
+ "not_found": ["Signed memo PDF itself (portal shows only its text)", "category/reservation breakdown", "selection stages / test / physical standards", "application fee", "contract tenure", "photo/signature specs"]
+}

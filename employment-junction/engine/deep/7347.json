@@ -1,0 +1,106 @@
+{
+ "id": 7347,
+ "source_url": "https://www.ssvv.ac.in/download/advt/advt-2026/%E0%A4%B6%E0%A5%8D%E0%A4%B0%E0%A5%80%20%E0%A4%B8%E0%A4%BE%E0%A4%AE%E0%A4%B5%E0%A5%87%E0%A4%A6%20%E0%A4%86%E0%A4%A6%E0%A4%B0%E0%A5%8D%E0%A4%B6%20%E0%A4%B8%E0%A4%82%E0%A4%B8%E0%A5%8D%E0%A4%95%E0%A5%83%E0%A4%A4%20%E0%A4%AE%E0%A4%B9%E0%A4%BE%E0%A4%B5%E0%A4%BF%E0%A4%A6%E0%A5%8D%E0%A4%AF%E0%A4%BE%E0%A4%B2%E0%A4%AF%20%E0%A4%B8%E0%A4%82%E0%A4%A4%20%E0%A4%95%E0%A4%AC%E0%A5%80%E0%A4%B0%20%E0%A4%A8%E0%A4%97%E0%A4%B0.pdf",
+ "org_full": "Shri Sangved Adarsh Sanskrit Mahavidyalaya, Tameshwarnath-Deoria, District Sant Kabir Nagar",
+ "org_about": "Shri Sangved Adarsh Sanskrit Mahavidyalaya is a Sanskrit college at Tameshwarnath-Deoria in Sant Kabir Nagar district, Uttar Pradesh (PIN 272175). Its Manager forwarded this advertisement to the Registrar of Sampurnanand Sanskrit Vishwavidyalaya, Varanasi for upload on the university website, after confirmation of the vacancies from the District Inspector of Schools.",
+ "state": "Uttar Pradesh",
+ "posting_area": "Shri Sangved Adarsh Sanskrit Mahavidyalaya, Tameshwarnath-Deoria, Sant Kabir Nagar",
+ "advt_no": "Forwarding letter No. S.S.V.V/Pra.1.72/2026-27 (newspaper advertisement R.N.-14346; advertisement dates left blank)",
+ "advt_date": null,
+ "posts_total": 3,
+ "post_breakdown": [
+  {
+   "post": "Assistant Head of Department - Sahitya (Sahayak Sahitya Vibhagadhyaksh)",
+   "count": 1
+  },
+  {
+   "post": "Assistant Teacher - Sahitya",
+   "count": 1
+  },
+  {
+   "post": "Assistant Teacher - Modern (Hindi)",
+   "count": 1
+  }
+ ],
+ "category_breakdown": [
+  {
+   "category": "Unreserved",
+   "count": 3
+  }
+ ],
+ "pay": {
+  "text": "Full-time and aided posts in the admissible pay scale (anumanya vetanman) under the reservation rules in force by the UP Government",
+  "level": null,
+  "basic_min": null,
+  "basic_max": null,
+  "scale_type": "state_matrix"
+ },
+ "age": null,
+ "domicile_rule": null,
+ "education": "Postgraduate in the relevant subject passed with at least second division. Preference to traditional (Sanskrit) degree.",
+ "physical_standards": null,
+ "selection_stages": null,
+ "exam_pattern": null,
+ "exam_duration": null,
+ "negative_marking": null,
+ "qualifying_marks": null,
+ "fee": [
+  {
+   "category": "All",
+   "amount": "Rs 1000 bank draft from any nationalised bank, payable in favour of the Manager (Prabandhak)"
+  }
+ ],
+ "key_dates": [
+  {
+   "event": "Forwarding letter to SSVV Registrar",
+   "date": "2026-12-12"
+  },
+  {
+   "event": "Last date",
+   "date": "Application must reach within 21 days from the date of issue of the advertisement (advertisement date not printed)"
+  }
+ ],
+ "documents": [
+  "Rs 1000 bank draft",
+  "Two sets of self-attested photocopies of all educational mark sheets and certificates",
+  "Self-attested photocopy of Aadhaar card (two sets)"
+ ],
+ "photo_signature": null,
+ "gotchas": [
+  "Application must be sent by registered post (panjikrit patra) and must REACH the Manager within 21 days of the advertisement's issue.",
+  "Each application needs its own Rs 1000 bank draft from a nationalised bank in favour of the Manager.",
+  "Two self-attested copies of all mark sheets, certificates and Aadhaar required.",
+  "Incomplete, erroneous or late applications will not be considered.",
+  "Minimum second division in PG; traditional degree holders get preference."
+ ],
+ "page_errors": [
+  "Important Dates says the 21-day window 'ends on or before about 2 January 2027' and the page meta last date is 2027-01-02; the notice gives no advertisement date, only 'within 21 days from the date of issue of this advertisement' (notice p2-3).",
+  "Important Dates says 'Uploaded on ssvv.ac.in 13 December 2026'; 13/12/26 is only a handwritten receipt note on the forwarding letter, the notice does not state an upload date (p1).",
+  "How to Apply says 'Prepare an application on plain paper'; the notice does not specify plain paper or any format (p2-3)."
+ ],
+ "evidence": [
+  {
+   "fact": "Letter No S.S.V.V/Pra.1.72/2026-27 dated 12-12-2026 (read from image)",
+   "where": "notice p1"
+  },
+  {
+   "fact": "3 posts, 01 each, all unreserved (read from image)",
+   "where": "notice p2 and p3"
+  },
+  {
+   "fact": "PG second division, traditional degree preference, Rs 1000 DD, registered post, 21 days",
+   "where": "notice p2-3"
+  },
+  {
+   "fact": "PIN 272175, R.N.-14346",
+   "where": "notice p2"
+  }
+ ],
+ "not_found": [
+  "age limit",
+  "newspaper advertisement date",
+  "selection method",
+  "pay amount",
+  "application form format"
+ ]
+}

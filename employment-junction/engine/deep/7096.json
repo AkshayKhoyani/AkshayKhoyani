@@ -1,0 +1,47 @@
+{
+ "id": 7096,
+ "source_url": "https://www.indianspices.com/sites/default/files/Notification%20clerical%20Ass.pdf",
+ "org_full": "Spices Board (Ministry of Commerce & Industry, Govt. of India)",
+ "org_about": "The Spices Board functions under the Ministry of Commerce & Industry, Government of India. Its Head Office is at Sugandha Bhavan, N.H. By Pass, Palarivattom P.O., Kochi – 682025, Kerala.",
+ "state": "Kerala",
+ "posting_area": "Spices Board, Head Office, Kochi",
+ "advt_no": "ADM/ENGA/02/2022-23 (Notification No.23/2026)",
+ "advt_date": "2026-12-11",
+ "posts_total": 3,
+ "post_breakdown": [{"post": "Clerical Assistant (contract, retired persons)", "count": 3}],
+ "category_breakdown": [{"category": "SC", "count": 1}, {"category": "OBC", "count": 2}],
+ "pay": {"text": "Rs.25,000/- per month (consolidated); total remuneration plus pension shall not exceed last pay drawn at current DA rates", "level": "Consolidated contractual remuneration", "basic_min": 25000, "basic_max": 25000, "scale_type": "other"},
+ "age": {"cutoff_date": "2027-01-10", "min": null, "max": [{"category": "All", "max": 63}], "notes": "Below 64 years as on the last date of receiving applications; engagement for two years or till 65 years of age, whichever is earlier."},
+ "domicile_rule": null,
+ "education": "Degree from a recognised University/Institution; must be a retired employee of Central/State Govt Departments/PSUs/Autonomous Bodies/preferably Commodity Boards with considerable clerical experience; computer working experience with MS Office/Open Office, Email & Internet.",
+ "physical_standards": null,
+ "selection_stages": [
+  {"stage": "Shortlisting", "details": "Of online applications"},
+  {"stage": "Interview", "details": "Panel of qualified candidates; separate panels/rank list for each reservation category; rank list valid up to one year from publication of results"}
+ ],
+ "exam_pattern": null,
+ "exam_duration": null, "negative_marking": null, "qualifying_marks": null,
+ "fee": null,
+ "key_dates": [
+  {"event": "Notification date", "date": "2026-12-11"},
+  {"event": "Last date for online application", "date": "2027-01-10"},
+  {"event": "Interview", "date": "Venue, date and time to be informed in due course"}
+ ],
+ "documents": null,
+ "photo_signature": null,
+ "gotchas": [
+  "Only retired Government/PSU/Autonomous Body/Commodity Board employees can apply.",
+  "Persons already engaged on contract in Spices Board earlier, whether or not they completed the tenure, need not apply.",
+  "Age must be below 64 years as on the last date of applications (10.01.2027).",
+  "Remuneration plus pension cannot exceed last pay drawn at current DA rates.",
+  "Only 8 days' leave per calendar year; unavailed leave lapses; no DA, transport, accommodation, CGHS or medical reimbursement.",
+  "Online application only; if reserved candidates are unavailable, General category candidates will be considered."
+ ],
+ "page_errors": [],
+ "evidence": [
+  {"fact": "Notification No.23/2026, 03 posts SC 1 OBC 2, Rs.25,000, age below 64", "where": "notice page 1"},
+  {"fact": "Last date 10.01.2027; online at spicesboard.in/recruitment", "where": "notice page 1-2"},
+  {"fact": "Terms: pension cap, 8 days leave, 15 days notice", "where": "Annexure-I"}
+ ],
+ "not_found": ["application fee", "interview date", "documents list"]
+}

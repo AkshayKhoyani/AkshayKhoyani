@@ -1,0 +1,47 @@
+{
+ "id": 7706,
+ "source_url": "https://cdn.s3waas.gov.in/s3be3159ad04564bfb90db9e32851ebf9c/uploads/2026/11/17972508562808.pdf",
+ "org_full": "Office of the Collector and District Magistrate, Bharuch (Extra Chitnis Branch), Government of Gujarat",
+ "org_about": "The Office of the Collector and District Magistrate, Bharuch is the district administration office of Bharuch district in Gujarat, located at Jilla Seva Sadan, Bharuch-392001. It is preparing this panel of Additional Public Prosecutors on the basis of Gujarat Home Department instructions.",
+ "state": "Gujarat",
+ "posting_area": "District Court (District Judiciary courts), Bharuch district",
+ "advt_no": "MAG-2/Nimnuk/Vashi/920/2026 (Letter No. BHR/0278/12/2026)",
+ "advt_date": "2026-12-12",
+ "posts_total": 9,
+ "post_breakdown": [{"post": "Additional Public Prosecutor (panel)", "count": 9}],
+ "category_breakdown": [],
+ "pay": {"text": "Fees and other allowances as per the Gujarat Prosecuting Officer (Appointment and Service Conditions) and Government Legal Affairs Conduct Rules-2026", "level": "Fee-based (as per rules)", "basic_min": null, "basic_max": null, "scale_type": "other"},
+ "age": {"cutoff_date": null, "min": 30, "max": [{"category": "All", "max": 60}], "notes": "Not less than 30 and not more than 60 years; can serve up to a maximum age of 60 years. Application form asks for age as on the date of application."},
+ "domicile_rule": null,
+ "education": "Law graduate; active as an Advocate for at least seven years; income-tax payer for at least 3 years before appointment. Form asks for registration as Advocate under Section 17 of the Advocates Act, 1961 (copy of Sanad).",
+ "physical_standards": null,
+ "selection_stages": [{"stage": "Interview", "details": "Candidates called for interview must attend at their own cost with original certificates at the fixed date, time and place"}],
+ "exam_pattern": [],
+ "exam_duration": null,
+ "negative_marking": null,
+ "qualifying_marks": null,
+ "fee": [],
+ "key_dates": [
+  {"event": "Notice e-signed / approved", "date": "2026-12-12"},
+  {"event": "Last date for receipt of application by Speed Post", "date": "2026-12-31"},
+  {"event": "Interview", "date": "To be intimated"}
+ ],
+ "documents": ["Application form (from bharuch.nic.in) with recent passport-size photograph signed by the candidate", "Attested copies of proof of date of birth, experience and educational qualifications", "Income-tax returns of the last three years", "Copy of Sanad (Advocate registration under Section 17, Advocates Act 1961)", "Certificate from the court where practice started", "List of attested copies enclosed (annexure table)"],
+ "photo_signature": "Recent passport size photograph pasted on the form and signed by the candidate",
+ "gotchas": [
+  "Application must be sent only by Speed Post and must reach by 31/12/2026.",
+  "Copies of the last three years' income-tax returns are compulsory; you must have been an income-tax payer for at least 3 years.",
+  "Incomplete applications and late applications are not considered.",
+  "Form asks for details of criminal cases conducted in the last three years and how many succeeded or went to appeal.",
+  "Form asks whether any police case or court case is pending against the applicant.",
+  "Interview is at the candidate's own cost, with original certificates."
+ ],
+ "page_errors": [],
+ "evidence": [
+  {"fact": "9 APP posts for Bharuch district court, BNSS 2023 Sec 18(4), Home Dept circular HD/MIS/e-file/8/2026/3525/L-1 dated 27/10/2026 and 05/12/2026", "where": "notice page 1 (Gujarati)"},
+  {"fact": "Eligibility: 7 years advocate, age 30-60, 3 years income tax payer", "where": "notice page 1"},
+  {"fact": "Speed Post only, reach by 31/12/2026 (checked on page image)", "where": "notice page 1"},
+  {"fact": "Application form fields", "where": "notice pages 3-5"}
+ ],
+ "not_found": ["exact fee amount / remuneration", "category-wise reservation", "application fee", "age cut-off date", "interview date"]
+}

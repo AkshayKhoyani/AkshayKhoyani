@@ -1,0 +1,173 @@
+{
+ "id": "child-development-pedagogy",
+ "order": 10,
+ "title": "Child Development & Pedagogy Notes for CTET & TET",
+ "intro": "Child Development and Pedagogy (CDP) carries 30 marks in both CTET Paper I and Paper II, and the same ideas are tested in every state TET and in KVS/NVS teacher recruitment. These notes cover the theorists, learning theories, inclusive education, assessment, RTE Act 2009 and NCF 2005 in short, exam-ready sentences. Read one section at a time, link each idea to a real classroom situation (most questions are application-based), and use the quick revision list in the final week.",
+ "sections": [
+  {
+   "h": "Growth, Development and Their Principles",
+   "points": [
+    "Growth means quantitative physical change such as increase in height, weight and size, and it largely stops after maturity.",
+    "Development is a wider, qualitative and continuous process that includes physical, cognitive, emotional, social and moral change, and it continues throughout life.",
+    "Development is continuous and gradual: it does not happen in sudden jumps, even though some periods show faster change than others.",
+    "Development follows a fixed and predictable sequence; for example, a child sits before standing and stands before walking, though the rate differs from child to child.",
+    "The cephalocaudal principle says development proceeds from head to toe, so control of the head comes before control of the legs.",
+    "The proximodistal principle says development proceeds from the centre of the body outwards, so control of the arms comes before control of the fingers.",
+    "Development moves from general to specific responses; a baby first waves the whole arm and only later picks up objects with fingers.",
+    "Every child develops at an individual rate, which is the principle of individual differences and the reason teachers must not compare children rigidly.",
+    "The different domains of development are interrelated, so a child's physical health affects learning and emotions affect social behaviour.",
+    "Maturation is the natural unfolding of abilities due to biological readiness, while learning is change in behaviour due to experience and practice; both work together."
+   ]
+  },
+  {
+   "h": "Heredity, Environment and Socialisation",
+   "points": [
+    "Heredity is the transmission of traits from parents to offspring through genes, and it sets the potential for characteristics such as eye colour, body build and some aspects of temperament.",
+    "Environment includes everything outside the person – family, nutrition, school, culture, peers and media – that influences how hereditary potential is realised.",
+    "Modern psychology holds that development is the result of the interaction of heredity and environment, not of either one alone; this is the nature–nurture debate.",
+    "Studies of identical twins raised apart are used to estimate the relative influence of heredity and environment on traits like intelligence.",
+    "Socialisation is the process through which a child learns the values, norms, language and behaviour expected by society.",
+    "Primary socialisation takes place in the family in early childhood, while secondary socialisation takes place through school, peers, community and media.",
+    "Teachers and peers are powerful agents of socialisation; peer groups strongly shape attitudes, behaviour and self-concept in later childhood and adolescence.",
+    "A teacher should respect the social and cultural background of each child and use it as a resource rather than treating it as a deficit."
+   ]
+  },
+  {
+   "h": "Jean Piaget – Cognitive Development",
+   "points": [
+    "Jean Piaget, a Swiss psychologist, described children as active constructors of knowledge who learn by interacting with the environment, which makes him a key figure in constructivism.",
+    "A schema is an organised pattern of thought or action that a child uses to understand the world.",
+    "Assimilation means fitting new information into an existing schema, while accommodation means changing an existing schema or creating a new one to fit new information.",
+    "Equilibration is the process of balancing assimilation and accommodation; disequilibrium (cognitive conflict) motivates the child to learn.",
+    "Sensorimotor stage (birth to about 2 years): the child learns through senses and motor actions and develops object permanence – knowing an object exists even when it is out of sight.",
+    "Preoperational stage (about 2 to 7 years): symbolic thought and language grow, but thinking shows egocentrism, animism (believing objects are alive), centration and irreversibility.",
+    "Concrete operational stage (about 7 to 11 years): the child understands conservation, reversibility, classification and seriation, but logical thinking is limited to concrete objects and situations.",
+    "Formal operational stage (about 11 years onwards): the adolescent can think abstractly, form hypotheses and use hypothetico-deductive reasoning.",
+    "Piaget's 'three mountains task' tests egocentrism, and tasks with equal amounts of water in glasses of different shapes test conservation.",
+    "Common criticisms are that Piaget underestimated young children's abilities and gave too little importance to social and cultural factors in learning."
+   ]
+  },
+  {
+   "h": "Lev Vygotsky and Jerome Bruner",
+   "points": [
+    "Lev Vygotsky, a Russian psychologist, gave the sociocultural theory, which says learning first happens through social interaction and is then internalised by the child.",
+    "The Zone of Proximal Development (ZPD) is the gap between what a child can do alone and what the child can do with the help of a more capable person.",
+    "The More Knowledgeable Other (MKO) is anyone – teacher, parent or peer – who has more skill or understanding for a particular task.",
+    "Scaffolding is temporary, adjustable support given within the ZPD and gradually withdrawn as the child becomes independent; the term was introduced by Wood, Bruner and Ross, building on Vygotsky's ideas.",
+    "Vygotsky saw private speech (children talking to themselves) as a tool for guiding their own thinking that later becomes inner speech, whereas Piaget saw such egocentric speech as a sign of immature thought.",
+    "For Vygotsky, language and culture play a central role in cognitive development, which supports group work, peer learning and discussion in classrooms.",
+    "Jerome Bruner described three modes of representation: enactive (through action), iconic (through images) and symbolic (through language and symbols).",
+    "Bruner promoted discovery learning, in which learners find principles for themselves through guided exploration.",
+    "Bruner proposed the spiral curriculum, in which key ideas are revisited at increasing levels of complexity as the child grows.",
+    "Bruner held that any subject can be taught in some honest form to any child at any stage of development if it is presented suitably."
+   ]
+  },
+  {
+   "h": "Lawrence Kohlberg – Moral Development",
+   "points": [
+    "Lawrence Kohlberg, an American psychologist, extended Piaget's work on moral reasoning and studied it by presenting moral dilemmas such as the Heinz dilemma.",
+    "Kohlberg was interested in the reasoning behind a moral decision, not simply whether the answer was 'right' or 'wrong'.",
+    "His theory has three levels with two stages each, giving six stages in all.",
+    "Level 1, Pre-conventional: Stage 1 is obedience and punishment orientation, and Stage 2 is individualism and exchange (self-interest, 'you help me, I help you').",
+    "Level 2, Conventional: Stage 3 is good interpersonal relationships (the 'good boy–good girl' orientation), and Stage 4 is maintaining social order (law and order orientation).",
+    "Level 3, Post-conventional: Stage 5 is social contract and individual rights, and Stage 6 is universal ethical principles.",
+    "Kohlberg believed the stages occur in a fixed order and that not everyone reaches the post-conventional level.",
+    "Carol Gilligan criticised Kohlberg's theory as biased towards male reasoning based on justice, and she proposed an 'ethics of care' perspective."
+   ]
+  },
+  {
+   "h": "Intelligence, Multiple Intelligences and Bloom's Taxonomy",
+   "points": [
+    "Alfred Binet, with Theodore Simon, developed the first practical intelligence test in 1905 in France to identify children who needed extra help in school.",
+    "Intelligence Quotient is calculated as IQ = (Mental Age ÷ Chronological Age) × 100; a child with mental age 12 and chronological age 10 has an IQ of 120.",
+    "Charles Spearman gave the two-factor theory with a general factor (g) and specific factors (s), and L.L. Thurstone proposed primary mental abilities.",
+    "Robert Sternberg's triarchic theory describes analytical, creative and practical intelligence.",
+    "Howard Gardner proposed the theory of multiple intelligences in his book Frames of Mind (1983), rejecting the idea of a single general intelligence.",
+    "Gardner's original seven intelligences are linguistic, logical-mathematical, spatial, musical, bodily-kinaesthetic, interpersonal and intrapersonal; naturalist intelligence was added later, making eight.",
+    "The CTET syllabus asks for a critical view of intelligence: a single IQ score cannot capture a child's abilities, and tests can be culturally biased.",
+    "Benjamin Bloom's taxonomy (1956) classifies educational objectives into three domains: cognitive (thinking), affective (feelings and attitudes) and psychomotor (physical skills).",
+    "The original cognitive levels are knowledge, comprehension, application, analysis, synthesis and evaluation, moving from lower-order to higher-order thinking.",
+    "In the revised taxonomy (Anderson and Krathwohl, 2001) the levels are remember, understand, apply, analyse, evaluate and create, with 'create' at the top."
+   ]
+  },
+  {
+   "h": "Learning Theories – Behaviourism and Constructivism",
+   "points": [
+    "Ivan Pavlov, a Russian physiologist, explained classical conditioning through experiments on dogs, in which a neutral stimulus (bell) paired with food came to produce salivation.",
+    "Key terms of classical conditioning are unconditioned stimulus, conditioned stimulus, conditioned response, extinction, spontaneous recovery, generalisation and discrimination.",
+    "Edward Thorndike gave the trial-and-error theory (connectionism) using cats in a puzzle box, and stated the laws of readiness, exercise and effect.",
+    "Thorndike's law of effect says that responses followed by satisfying results are strengthened and those followed by annoying results are weakened.",
+    "B.F. Skinner developed operant conditioning using rats and pigeons in the 'Skinner box', where behaviour is shaped by its consequences.",
+    "In Skinner's terms, positive reinforcement adds something pleasant and negative reinforcement removes something unpleasant – both increase a behaviour, while punishment decreases it.",
+    "Skinner's ideas led to programmed instruction, in which material is broken into small steps with immediate feedback.",
+    "Constructivism holds that learners actively build knowledge from experience; Piaget stressed individual construction and Vygotsky stressed social construction.",
+    "A constructivist classroom uses activities, questions, discussion and problem solving, treats children's errors as windows into their thinking, and casts the teacher as a facilitator.",
+    "Wolfgang Köhler's experiments with chimpanzees led to the idea of insight learning, a sudden understanding of the whole problem, associated with Gestalt psychology."
+   ]
+  },
+  {
+   "h": "Motivation, Emotions and Factors Affecting Learning",
+   "points": [
+    "Motivation is the inner drive that starts, directs and sustains behaviour towards a goal.",
+    "Intrinsic motivation comes from interest and enjoyment in the task itself, while extrinsic motivation comes from outside rewards such as marks, prizes or praise.",
+    "Teachers should try to build intrinsic motivation, because learning driven by curiosity lasts longer than learning driven only by rewards or fear.",
+    "Abraham Maslow's hierarchy of needs places physiological needs at the base, followed by safety, love and belonging, esteem, and self-actualisation at the top.",
+    "A hungry, frightened or insulted child cannot learn well, which is why mid-day meals, a safe environment and respect matter for learning.",
+    "Cognition and emotion are linked: anxiety and fear block learning, while a supportive and joyful classroom helps it.",
+    "Personal factors affecting learning include health, interest, attitude, prior knowledge and readiness; environmental factors include family, school climate, teaching methods and peers.",
+    "Children often 'fail' in school because of uninteresting rote methods, a curriculum far from their lives, fear and labelling, rather than a lack of ability."
+   ]
+  },
+  {
+   "h": "Inclusive Education, Learning Disabilities and Gender",
+   "points": [
+    "Inclusive education means educating all children, including those with disabilities and from disadvantaged groups, together in regular classrooms with suitable support.",
+    "Dyslexia is a learning disability related to reading, such as difficulty in recognising words, decoding and spelling.",
+    "Dysgraphia is a learning disability related to writing, seen as poor handwriting, spacing and difficulty putting thoughts on paper.",
+    "Dyscalculia is a learning disability related to understanding numbers and doing calculations.",
+    "Dyspraxia is a difficulty with motor coordination and planning movements.",
+    "ADHD (Attention Deficit Hyperactivity Disorder) is marked by inattention, hyperactivity and impulsivity, and such children benefit from short tasks, clear routines and frequent breaks.",
+    "Learning disabilities are not related to low intelligence, and children with them need early identification, multi-sensory teaching and individual support.",
+    "Gifted and creative children need enrichment, open-ended tasks and challenge, while children from deprived backgrounds need the teacher to build on their experiences.",
+    "Sex is biological, while gender is a social construct – the roles and behaviour society expects from boys and girls.",
+    "Teachers must avoid gender stereotypes in examples, seating, tasks and expectations, and should challenge bias found in textbooks and the hidden curriculum."
+   ]
+  },
+  {
+   "h": "Assessment, RTE Act 2009 and NCF 2005",
+   "points": [
+    "Formative assessment happens during teaching to improve learning, while summative assessment happens at the end of a unit or term to judge achievement.",
+    "Assessment for learning is formative and guides teaching, assessment of learning is summative, and assessment as learning means students reflect on and monitor their own learning.",
+    "Continuous and Comprehensive Evaluation (CCE) means assessment spread throughout the year (continuous) and covering both scholastic and co-scholastic areas (comprehensive).",
+    "The 86th Constitutional Amendment Act, 2002 inserted Article 21A, making free and compulsory education for children aged 6 to 14 years a Fundamental Right.",
+    "The Right of Children to Free and Compulsory Education (RTE) Act, 2009 came into force on 1 April 2010 to give effect to Article 21A.",
+    "Section 12(1)(c) of the RTE Act requires private unaided schools to admit at least 25% of children in the entry class from weaker sections and disadvantaged groups.",
+    "The RTE Act bans capitation fees and screening procedures for admission (Section 13) and prohibits physical punishment and mental harassment of children (Section 17).",
+    "The RTE schedule sets a pupil–teacher ratio of 30:1 at the primary level and 35:1 at the upper primary level, and Section 21 provides for School Management Committees with at least three-fourths members from parents or guardians.",
+    "The National Curriculum Framework 2005 was prepared by NCERT under the chairmanship of Prof. Yash Pal and built on the 1993 report 'Learning Without Burden'.",
+    "NCF 2005's guiding principles include connecting knowledge to life outside school, moving away from rote learning, enriching the curriculum beyond textbooks, making examinations flexible and linked to classroom life, and nurturing a caring democratic identity."
+   ]
+  }
+ ],
+ "quick_revision": [
+  "Growth = quantitative; development = qualitative and lifelong.",
+  "Cephalocaudal = head to toe; proximodistal = centre to outwards.",
+  "Piaget's stages: sensorimotor (0–2), preoperational (2–7), concrete operational (7–11), formal operational (11+).",
+  "Object permanence – sensorimotor; egocentrism and animism – preoperational; conservation – concrete operational.",
+  "Assimilation = fit into old schema; accommodation = change the schema.",
+  "Vygotsky: ZPD, MKO, scaffolding, private speech, sociocultural theory.",
+  "Bruner: enactive–iconic–symbolic, discovery learning, spiral curriculum.",
+  "Kohlberg: 3 levels (pre-conventional, conventional, post-conventional), 6 stages; Heinz dilemma.",
+  "Carol Gilligan criticised Kohlberg and proposed the ethics of care.",
+  "IQ = (MA ÷ CA) × 100; first intelligence test by Binet and Simon (1905).",
+  "Gardner: Frames of Mind (1983), 7 intelligences, naturalist added later = 8.",
+  "Bloom's revised order: remember, understand, apply, analyse, evaluate, create.",
+  "Pavlov – classical conditioning (dogs); Thorndike – trial and error (cats); Skinner – operant conditioning (rats, pigeons); Köhler – insight (chimpanzees).",
+  "Negative reinforcement increases behaviour; punishment decreases it.",
+  "Dyslexia – reading; dysgraphia – writing; dyscalculia – maths; dyspraxia – motor coordination.",
+  "Assessment for learning = formative; of learning = summative; as learning = self-assessment.",
+  "Article 21A by the 86th Amendment (2002); RTE Act in force from 1 April 2010; ages 6–14.",
+  "RTE: 25% seats in private unaided schools (Sec 12(1)(c)); no corporal punishment (Sec 17); PTR 30:1 and 35:1.",
+  "NCF 2005 – NCERT, chaired by Prof. Yash Pal; based on 'Learning Without Burden' (1993)."
+ ]
+}

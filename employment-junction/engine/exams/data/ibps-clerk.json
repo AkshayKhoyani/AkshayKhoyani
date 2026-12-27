@@ -1,0 +1,932 @@
+{
+ "slug": "ibps-clerk",
+ "name": "IBPS Clerk – Common Recruitment Process for Customer Service Associates (CRP CSA)",
+ "short": "IBPS Clerk",
+ "group": "Banking",
+ "order": 20,
+ "body": "Institute of Banking Personnel Selection (IBPS)",
+ "website": "https://www.ibps.in",
+ "tagline": "State-wise clerk jobs in 11 public sector banks – free IBPS Clerk guide: pattern, syllabus, strategy, books and mock tests.",
+ "about": [
+  "IBPS Clerk, officially the Common Recruitment Process for Customer Service Associates (CRP CSA), is held once a year by the Institute of Banking Personnel Selection to fill clerical posts in the participating public sector banks – Bank of Baroda, Bank of India, Bank of Maharashtra, Canara Bank, Central Bank of India, Indian Bank, Indian Overseas Bank, Punjab National Bank, Punjab & Sind Bank, UCO Bank and Union Bank of India.",
+  "Recruitment is State/UT-wise: you apply for the vacancies of one State/UT only and must know its local language. The process has an online Preliminary exam, an online Main exam and a Local Language Proficiency Test (LLPT). There is no interview – provisional allotment is made only on the Main exam marks (200 marks converted to 100), merit-cum-preference.",
+  "A Customer Service Associate works at the bank counter, handles accounts, deposits, loans paperwork and digital banking, on the pay scale ₹24,050–64,480 plus allowances. Because the exam is graduate-level but has no interview, steady practice of mocks for speed and accuracy is the key to selection."
+ ],
+ "posts": [
+  "Customer Service Associate (CSA) – clerical cadre in the participating public sector banks"
+ ],
+ "calendar": [
+  [
+   "Notification & online registration",
+   "usually August (CRP CSA-XVI: 1–21 August 2026)"
+  ],
+  [
+   "Pre-Exam Training (if opted)",
+   "usually September"
+  ],
+  [
+   "Preliminary exam",
+   "usually October"
+  ],
+  [
+   "Main exam",
+   "usually November – December"
+  ],
+  [
+   "Provisional allotment",
+   "usually March – April of the next year"
+  ]
+ ],
+ "eligibility": {
+  "Qualification": "A degree (graduation) in any discipline from a recognised university or an equivalent qualification, held on the day of registration (result declared by the last date of registration).",
+  "Computer literacy": "Working knowledge of computers is mandatory – a certificate/diploma/degree in computer operations or language, or computer/IT studied as a subject in high school, college or institute.",
+  "Local language": "You must be proficient (read, write, speak, understand) in the official/local language of the State/UT you apply for; this is tested in the LLPT unless your 10th or higher mark sheet shows you studied that language.",
+  "Age limit": "20 to 28 years (CRP CSA-XVI: as on 01.08.2026). Upper age relaxation: SC/ST 5 years, OBC (NCL) 3 years, PwBD 10 years, ex-servicemen as per rules (maximum 50 years), and widows/divorced women up to 35 (Gen/EWS), 38 (OBC) and 40 (SC/ST) years.",
+  "Nationality": "Citizen of India, or a subject of Nepal/Bhutan, or other categories listed in the notification.",
+  "Application fee": "₹175 for SC/ST/PwBD/ESM/DESM and ₹850 for all others (CRP CSA-XVI) – check the latest notification."
+ },
+ "stages": [
+  {
+   "name": "Preliminary Examination (online)",
+   "nature": "Objective, screening only – separately timed tests; you must clear the cut-off in each test",
+   "papers": [
+    {
+     "paper": "English Language",
+     "questions": 30,
+     "marks": 30,
+     "duration": "20 minutes",
+     "negative": "1/4 of the marks of the question",
+     "note": "Medium: English"
+    },
+    {
+     "paper": "Numerical Ability",
+     "questions": 35,
+     "marks": 35,
+     "duration": "20 minutes",
+     "negative": "1/4 of the marks of the question",
+     "note": "English, Hindi and the regional language(s) listed for your State/UT"
+    },
+    {
+     "paper": "Reasoning Ability",
+     "questions": 35,
+     "marks": 35,
+     "duration": "20 minutes",
+     "negative": "1/4 of the marks of the question",
+     "note": "English, Hindi and the regional language(s) listed for your State/UT"
+    }
+   ]
+  },
+  {
+   "name": "Main Examination (online)",
+   "nature": "Objective – 160 questions, 200 marks, 125 minutes, separately timed tests; minimum score in each test and in total. Only Main marks decide the final merit.",
+   "papers": [
+    {
+     "paper": "General / Financial Awareness",
+     "questions": 40,
+     "marks": 50,
+     "duration": "20 minutes",
+     "negative": "1/4 of the marks of the question",
+     "note": ""
+    },
+    {
+     "paper": "General English",
+     "questions": 40,
+     "marks": 40,
+     "duration": "35 minutes",
+     "negative": "1/4 of the marks of the question",
+     "note": "Medium: English"
+    },
+    {
+     "paper": "Reasoning Ability",
+     "questions": 40,
+     "marks": 60,
+     "duration": "35 minutes",
+     "negative": "1/4 of the marks of the question",
+     "note": ""
+    },
+    {
+     "paper": "Quantitative Aptitude",
+     "questions": 40,
+     "marks": 50,
+     "duration": "35 minutes",
+     "negative": "1/4 of the marks of the question",
+     "note": ""
+    }
+   ]
+  },
+  {
+   "name": "Local Language Proficiency Test (LLPT)",
+   "nature": "Qualifying, marks-based; held after the Main exam / provisional allotment and before joining. Exempt if your 10th-standard or higher mark sheet shows the opted local language.",
+   "papers": []
+  }
+ ],
+ "syllabus": [
+  {
+   "paper": "Prelims – English Language",
+   "units": [
+    {
+     "title": "Reading Comprehension",
+     "topics": [
+      "Short and medium passages",
+      "Main idea, inference, synonyms/antonyms from the passage"
+     ]
+    },
+    {
+     "title": "Grammar",
+     "topics": [
+      "Error spotting",
+      "Sentence improvement",
+      "Fill in the blanks"
+     ]
+    },
+    {
+     "title": "Verbal ability",
+     "topics": [
+      "Cloze test",
+      "Para jumbles",
+      "Word usage / word swap"
+     ]
+    }
+   ]
+  },
+  {
+   "paper": "Prelims – Numerical Ability",
+   "units": [
+    {
+     "title": "Calculation",
+     "topics": [
+      "Simplification (BODMAS, square roots, cube roots, fractions)",
+      "Approximation",
+      "Number series"
+     ]
+    },
+    {
+     "title": "Data Interpretation",
+     "topics": [
+      "Table, bar graph, line graph and pie chart DI"
+     ]
+    },
+    {
+     "title": "Arithmetic",
+     "topics": [
+      "Percentage, ratio, average, ages",
+      "Profit & loss, simple & compound interest",
+      "Time & work, speed, time & distance",
+      "Mixture & alligation, partnership, mensuration basics"
+     ]
+    }
+   ]
+  },
+  {
+   "paper": "Prelims – Reasoning Ability",
+   "units": [
+    {
+     "title": "Puzzles and arrangements",
+     "topics": [
+      "Linear and circular seating",
+      "Floor, box and scheduling puzzles"
+     ]
+    },
+    {
+     "title": "Other topics",
+     "topics": [
+      "Syllogism",
+      "Inequality",
+      "Blood relations",
+      "Direction sense",
+      "Order & ranking",
+      "Coding-decoding",
+      "Alphanumeric series"
+     ]
+    }
+   ]
+  },
+  {
+   "paper": "Mains – General / Financial Awareness",
+   "units": [
+    {
+     "title": "Current affairs",
+     "topics": [
+      "National and international events of the last 6 months",
+      "Appointments, awards, sports, summits"
+     ]
+    },
+    {
+     "title": "Banking and financial awareness",
+     "topics": [
+      "RBI and its monetary policy tools",
+      "Banking terms, types of accounts, digital payments (UPI, NEFT, RTGS)",
+      "Financial inclusion and government schemes",
+      "Regulators and financial institutions"
+     ]
+    },
+    {
+     "title": "Static GK",
+     "topics": [
+      "Bank headquarters and taglines",
+      "Capitals, currencies, national parks, important days"
+     ]
+    }
+   ]
+  },
+  {
+   "paper": "Mains – General English",
+   "units": [
+    {
+     "title": "Reading and vocabulary",
+     "topics": [
+      "RC passages",
+      "Cloze test, fillers, word usage"
+     ]
+    },
+    {
+     "title": "Grammar and structure",
+     "topics": [
+      "Error detection, sentence correction",
+      "Para jumbles, sentence connectors"
+     ]
+    }
+   ]
+  },
+  {
+   "paper": "Mains – Reasoning Ability",
+   "units": [
+    {
+     "title": "Puzzles and arrangements",
+     "topics": [
+      "Higher-level seating and multi-variable puzzles"
+     ]
+    },
+    {
+     "title": "Logical reasoning",
+     "topics": [
+      "Syllogism, inequality, coding-decoding",
+      "Input-output, data sufficiency",
+      "Statement and conclusion / assumption"
+     ]
+    }
+   ]
+  },
+  {
+   "paper": "Mains – Quantitative Aptitude",
+   "units": [
+    {
+     "title": "Data Interpretation",
+     "topics": [
+      "Mixed graphs, caselet DI"
+     ]
+    },
+    {
+     "title": "Arithmetic and calculation",
+     "topics": [
+      "All arithmetic chapters at a higher level",
+      "Number series, approximation, quadratic equations",
+      "Probability, permutation & combination basics"
+     ]
+    }
+   ]
+  },
+  {
+   "paper": "Local Language Proficiency Test",
+   "units": [
+    {
+     "title": "Opted local language of the State/UT",
+     "topics": [
+      "Reading, writing, speaking and understanding the language chosen in the application"
+     ]
+    }
+   ]
+  }
+ ],
+ "strategy": {
+  "intro": "IBPS Clerk is a speed test. A focused 4–5 month plan works for most graduates: master calculation and puzzles first, then practise daily mocks. Since there is no interview, every mark in Mains counts directly towards allotment.",
+  "phases": [
+   {
+    "title": "Month 1: Calculation and basics",
+    "tasks": [
+     "Learn tables, squares, cubes and percentage–fraction values",
+     "Practise 20–30 simplification/approximation questions daily",
+     "Cover basic reasoning topics: inequality, syllogism, coding, direction, blood relation"
+    ]
+   },
+   {
+    "title": "Month 2: Puzzles, DI and English",
+    "tasks": [
+     "Solve 3 puzzles/seating sets daily",
+     "Practise 2 DI sets daily",
+     "Read one editorial daily; practise cloze test and error spotting"
+    ]
+   },
+   {
+    "title": "Month 3: Prelims mocks",
+    "tasks": [
+     "Take a full Prelims mock every day or alternate day with sectional timers",
+     "Analyse errors and revise weak chapters",
+     "Start daily current affairs and banking awareness notes"
+    ]
+   },
+   {
+    "title": "Month 4–5: Mains level",
+    "tasks": [
+     "Practise Mains-level reasoning and quant sets",
+     "Revise financial awareness, RBI updates and static GK weekly",
+     "Attempt full Mains mocks and track section-wise accuracy"
+    ]
+   }
+  ],
+  "tips": [
+   "Simplification and number series give quick marks in Numerical Ability – aim to finish them in the first 8–10 minutes.",
+   "Apply for the State/UT whose local language you know well; the LLPT is compulsory if you did not study that language in school.",
+   "In Mains, General/Financial Awareness has 40 questions for 50 marks in only 20 minutes – revise current affairs daily, not just in the last week.",
+   "Keep one notebook for formulas and shortcuts and one for mistakes from mocks.",
+   "Do not guess blindly – 0.25 of the question's marks is deducted for each wrong answer.",
+   "Practise on a computer screen; reading DI and puzzles on a screen is different from paper."
+  ]
+ },
+ "books": [
+  {
+   "subject": "Numerical Ability / Quantitative Aptitude",
+   "items": [
+    [
+     "Quantitative Aptitude for Competitive Examinations",
+     "R.S. Aggarwal (S. Chand)"
+    ],
+    [
+     "Fast Track Objective Arithmetic",
+     "Rajesh Verma (Arihant)"
+    ],
+    [
+     "Fast Track Objective Arithmetic (Hindi)",
+     "Rajesh Verma (Arihant)"
+    ],
+    [
+     "Magical Book on Quicker Maths",
+     "M. Tyra (BSC Publishing)"
+    ],
+    [
+     "Practice Book on Quicker Maths",
+     "M. Tyra & K. Kundan (BSC Publishing)"
+    ]
+   ]
+  },
+  {
+   "subject": "Reasoning Ability",
+   "items": [
+    [
+     "A Modern Approach to Verbal & Non-Verbal Reasoning",
+     "R.S. Aggarwal (S. Chand)"
+    ],
+    [
+     "Analytical Reasoning",
+     "M.K. Pandey (BSC Publishing)"
+    ],
+    [
+     "A New Approach to Reasoning Verbal & Non-Verbal",
+     "B.S. Sijwali & Indu Sijwali (Arihant)"
+    ],
+    [
+     "A New Approach to Reasoning Verbal & Non-Verbal (Hindi)",
+     "B.S. Sijwali & Indu Sijwali (Arihant)"
+    ]
+   ]
+  },
+  {
+   "subject": "English Language",
+   "items": [
+    [
+     "Objective General English",
+     "S.P. Bakshi (Arihant)"
+    ],
+    [
+     "High School English Grammar & Composition",
+     "Wren & Martin (S. Chand)"
+    ],
+    [
+     "Word Power Made Easy",
+     "Norman Lewis"
+    ],
+    [
+     "Objective English for Competitive Examinations",
+     "Hari Mohan Prasad & Uma Rani Sinha (McGraw Hill)"
+    ]
+   ]
+  },
+  {
+   "subject": "General / Financial Awareness",
+   "items": [
+    [
+     "Lucent's General Knowledge",
+     "Lucent Publications"
+    ],
+    [
+     "Banking Awareness",
+     "Arihant Experts (Arihant)"
+    ],
+    [
+     "Banking Awareness",
+     "Disha Experts (Disha Publication)"
+    ],
+    [
+     "Indian Economy",
+     "Ramesh Singh (McGraw Hill)"
+    ],
+    [
+     "RBI press releases and monetary policy statements",
+     "Reserve Bank of India (rbi.org.in)"
+    ]
+   ]
+  },
+  {
+   "subject": "Complete Guide",
+   "items": [
+    [
+     "IBPS Clerk Preliminary & Main Exam Guide",
+     "Arihant"
+    ],
+    [
+     "Guide to IBPS & SBI Bank Clerk Exam",
+     "Disha Experts (Disha Publication)"
+    ]
+   ]
+  },
+  {
+   "subject": "Previous Year Papers",
+   "items": [
+    [
+     "IBPS Clerk Prelims & Mains Previous Year Solved Papers",
+     "Disha Experts (Disha Publication)"
+    ],
+    [
+     "IBPS Clerk Preliminary & Main Exam Solved Papers",
+     "Kiran Prakashan"
+    ],
+    [
+     "IBPS Clerk Prelims & Mains Solved Papers",
+     "Arihant"
+    ]
+   ]
+  },
+  {
+   "subject": "Practice Sets / Mock Papers",
+   "items": [
+    [
+     "IBPS Clerk Prelims Practice Sets",
+     "Arihant"
+    ],
+    [
+     "IBPS Clerk Prelims & Mains Practice Sets",
+     "Disha Experts (Disha Publication)"
+    ]
+   ]
+  }
+ ],
+ "notes": [],
+ "mock_exam_keys": [
+  "ibps-clerk-prelims"
+ ],
+ "mock_topics": [
+  "English Grammar",
+  "English Vocabulary",
+  "Simplification",
+  "Number Series",
+  "Data Interpretation",
+  "Percentage",
+  "Profit & Loss",
+  "Simple Interest",
+  "Ratio & Proportion",
+  "Average",
+  "Time & Work",
+  "Speed Time Distance",
+  "Coding-Decoding",
+  "Blood Relation",
+  "Direction",
+  "Order & Ranking",
+  "Inequality",
+  "Banking",
+  "Current Affairs",
+  "Static GK"
+ ],
+ "pyq_keywords": [
+  "IBPS Clerk"
+ ],
+ "job_search": "IBPS Clerk",
+ "faqs": [
+  [
+   "What is the age limit for IBPS Clerk?",
+   "20 to 28 years (as on 1 August for CRP CSA-XVI), with 5 years' relaxation for SC/ST, 3 years for OBC (NCL) and 10 years for PwBD, plus other relaxations in the notification."
+  ],
+  [
+   "Is there an interview in IBPS Clerk?",
+   "No. Selection is based on the Main exam score (200 marks, converted to 100 for allotment) and passing the Local Language Proficiency Test."
+  ],
+  [
+   "Can I apply for more than one state in IBPS Clerk?",
+   "No. You can apply for the vacancies of only one State/UT, and you must know its local language."
+  ],
+  [
+   "Who is exempt from the language test?",
+   "Candidates whose 10th-standard or higher mark sheet/certificate shows that they studied the opted local language do not have to take the LLPT."
+  ],
+  [
+   "What is the negative marking in IBPS Clerk?",
+   "One-fourth (0.25) of the marks assigned to a question is deducted for each wrong answer in both Prelims and Mains. No penalty for unattempted questions."
+  ],
+  [
+   "Is there sectional timing in IBPS Clerk?",
+   "Yes. Each Prelims test has 20 minutes, and each Mains test has its own separate time (20 or 35 minutes)."
+  ],
+  [
+   "Can final-year students apply for IBPS Clerk?",
+   "No. You must already be a graduate (result declared) by the last date of registration."
+  ],
+  [
+   "Are Employment Junction IBPS Clerk mock tests free?",
+   "Yes – the full IBPS Clerk Prelims mock and all topic-wise tests are completely free."
+  ]
+ ],
+ "sources": [
+  "https://www.ibps.in/wp-content/uploads/Notification_CRP_CSA_XVI-Final.pdf",
+  "https://www.ibps.in/wp-content/uploads/Corrigendum-CRP-CSA_XVI_29.09.2026.pdf",
+  "https://www.ibps.in/index.php/clerical-cadre-xvi/"
+ ],
+ "last_checked": "2026-11-29",
+ "linked_notes": [
+  [
+   "ibps-po",
+   "banking-awareness"
+  ],
+  [
+   "ibps-po",
+   "reasoning-puzzles-di"
+  ],
+  [
+   "ibps-po",
+   "computer-awareness"
+  ],
+  [
+   "ssc-cgl",
+   "quantitative-aptitude"
+  ],
+  [
+   "ssc-cgl",
+   "english-grammar"
+  ]
+ ],
+ "deep": {
+  "syllabus": {
+   "intro": [
+    "The IBPS Clerk (CRP CSA) syllabus looks short, but its weight is uneven. Prelims has only three tests – English Language (30 marks), Numerical Ability (35) and Reasoning Ability (35) – and each must be cleared separately, so no subject can be dropped. Mains repeats the same three subjects at a higher level and adds General/Financial Awareness, which alone carries 50 of the 200 Mains marks. Because only Mains marks decide allotment, awareness and Mains-level reasoning deserve far more time than most first-time aspirants give them.",
+    "A useful way to read the syllabus is by overlap. Most of what you study for Prelims – calculation, arithmetic, puzzles, inequality, syllogism, grammar and reading – is reused in Mains. The new Mains material is financial awareness, current affairs of roughly the last six months, input-output, data sufficiency, caselet DI and statement-based reasoning. The CRP CSA-XVI notification kept the same test structure as the previous cycle; its 29.09.2026 corrigendum only updated the indicative vacancies."
+   ],
+   "sections": [
+    {
+     "h": "High priority: topics that carry the most marks",
+     "points": [
+      "Puzzles and seating arrangement: in recent Prelims papers they usually take around 12–15 of the 35 reasoning questions, and in Mains, where Reasoning gives 60 marks for 40 questions, their share is even higher.",
+      "Simplification and approximation: Prelims Numerical Ability usually has one or two blocks of these, and they are the fastest marks in the whole paper.",
+      "Data Interpretation: one or two sets in Prelims, and caselet or mixed-graph DI in Mains Quantitative Aptitude (50 marks).",
+      "Reading comprehension and cloze test: together they usually decide most of the English score in both Prelims (30 marks) and Mains (40 marks).",
+      "Banking and financial awareness: RBI policy tools, digital payments, financial inclusion schemes and regulators feed the 40-question, 50-mark awareness test of Mains."
+     ]
+    },
+    {
+     "h": "Medium and low priority",
+     "points": [
+      "Medium: number series, quadratic equations, inequality (direct and coded), syllogism, error spotting and para jumbles – each usually gives a fixed block of 3–5 questions.",
+      "Medium: arithmetic word problems (percentage, profit and loss, SI/CI, time and work, speed) – a handful in Prelims and more in Mains, mostly of moderate level.",
+      "Low: alphanumeric series, order and ranking, direction sense and blood relation come as small 1–3 question blocks; learn the method once and revise through mocks.",
+      "Low: static GK such as bank headquarters, taglines, national parks and currencies – only a few awareness questions, so keep it to a weekly revision list."
+     ]
+    },
+    {
+     "h": "Topics candidates skip but should not",
+     "points": [
+      "Financial awareness before Prelims: many candidates start it only after the Prelims result, which leaves a few weeks for six months of banking news.",
+      "Input-output and data sufficiency: rare in Prelims but regular in Mains Reasoning, where each question is worth 1.5 marks.",
+      "Computer and digital banking terms: IBPS Clerk has no separate computer test, but UPI, NEFT, RTGS and cyber-safety terms appear inside the awareness questions.",
+      "The opted local language: the LLPT is qualifying, and failing it after provisional allotment means no appointment, so revise reading and writing if your mark sheet does not show that language."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "Is the IBPS Clerk Mains syllabus different from Prelims?",
+     "Mostly it is the same subjects at a higher level. Mains adds General/Financial Awareness (50 marks) and harder reasoning types such as input-output, data sufficiency and statement-based questions. Unlike SBI Clerk, IBPS Clerk Mains has no separate computer aptitude section."
+    ],
+    [
+     "Which part of the syllabus should a beginner start with?",
+     "Start with calculation (tables, squares, simplification) and basic reasoning, because they serve both Prelims and Mains and improve fastest. Add English reading from the first week and begin daily banking news by the second month instead of waiting for the Prelims result."
+    ],
+    [
+     "How many months of current affairs are needed for IBPS Clerk Mains?",
+     "Plan for roughly the six months before the Main exam, with extra focus on RBI announcements, government schemes, appointments and banking news. Static banking facts such as bank headquarters and RBI policy tools need one careful reading plus weekly revision."
+    ],
+    [
+     "Is there a syllabus for the Local Language Proficiency Test?",
+     "No detailed syllabus is published. The notification says the test checks reading, writing, speaking and understanding of the opted language, is marks-based and qualifying, and is held after provisional allotment. It is skipped if your 10th or higher mark sheet shows that language."
+    ]
+   ]
+  },
+  "exam-pattern": {
+   "intro": [
+    "IBPS Clerk is a two-tier online exam with separately timed tests. Prelims is 100 questions in 60 minutes – English Language 30, Numerical Ability 35 and Reasoning Ability 35, each with its own 20-minute window – and you must clear the cut-off in each test and also be high enough in your category to be called for Mains. Mains is 160 questions for 200 marks in 125 minutes, and these marks decide your final rank.",
+    "As per the CRP CSA-XVI notification, the 200 Mains marks are converted to 100 for provisional allotment, and Prelims marks are not added. There is no interview. You need a minimum score in each Mains test and in total, with cut-offs fixed State/UT-wise. When the exam runs in several sessions, scores are normalised by the equi-percentile method, and ties are broken by date of birth, with the older candidate placed higher."
+   ],
+   "sections": [
+    {
+     "h": "What each test really checks",
+     "points": [
+      "Prelims English (30 questions, 20 minutes): reading speed and grammar; a typical paper has one RC passage, a cloze test and short grammar blocks.",
+      "Prelims Numerical Ability (35 questions, 20 minutes): calculation speed first, then DI and arithmetic; well-prepared candidates gain the most marks here.",
+      "Prelims Reasoning (35 questions, 20 minutes): puzzles under time pressure plus quick inequality, syllogism and coding blocks.",
+      "Mains General/Financial Awareness (40 questions, 50 marks, 20 minutes): pure recall – each question is worth 1.25 marks and gets about 30 seconds, the best marks-per-minute test in the exam.",
+      "Mains Reasoning (40 questions, 60 marks, 35 minutes) and Quantitative Aptitude (40 questions, 50 marks, 35 minutes): fewer but heavier questions, so accuracy matters more than attempts."
+     ]
+    },
+    {
+     "h": "How marks become the final merit",
+     "points": [
+      "Prelims is screening only: you need the cut-off in each of the three tests, and the marks are not carried forward.",
+      "Mains needs a minimum score in every test and a minimum total; IBPS decides these minimums and does not publish them in advance.",
+      "Final merit is the Mains score out of 200 converted to 100; allotment to a bank is merit-cum-preference within your State/UT and category.",
+      "Equal scores are broken by age: the candidate senior in age is placed higher."
+     ]
+    },
+    {
+     "h": "Time plan per section",
+     "points": [
+      "Prelims Numerical Ability: about 6–7 minutes for simplification or approximation, 4–5 minutes for number series, and the rest for one DI set and chosen arithmetic questions.",
+      "Prelims Reasoning: clear inequality, syllogism, coding and direction in the first 8–9 minutes, then spend the rest on two or three puzzles you can finish.",
+      "Prelims English: grammar and fillers first, then the RC passage; skip long para jumbles.",
+      "Mains Awareness: one pass in 12–14 minutes answering what you know, then a second look at doubtful questions."
+     ]
+    },
+    {
+     "h": "Common mistakes in this format",
+     "points": [
+      "Treating Prelims as a total-score test: a weak English score can fail you even with a high total, because every test has a cut-off.",
+      "Ignoring the penalty value: one-fourth of the question's marks means a wrong answer costs 0.375 in Mains Reasoning and about 0.31 in Awareness.",
+      "Choosing the wrong medium: Numerical Ability and Reasoning can be taken in English, Hindi or a listed regional language of your State/UT, so pick the one you read fastest.",
+      "Forgetting the stamped Prelims call letter and ID copy, which Mains candidates must bring."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "Are Prelims marks added in the IBPS Clerk final merit?",
+     "No. Prelims only screens candidates for Mains. The notification states that only Online Main examination marks are used for final merit listing, with the 200 Mains marks converted to 100 for provisional allotment."
+    ],
+    [
+     "How is a tie broken in IBPS Clerk?",
+     "If two or more candidates have the same score, the candidate senior in age (earlier date of birth) is placed higher in the merit list, as per the prevailing practice stated in the CRP CSA-XVI notification."
+    ],
+    [
+     "How much is deducted for a wrong answer in IBPS Clerk Mains Reasoning?",
+     "One-fourth of the marks of that question. Mains Reasoning gives 60 marks for 40 questions, so each question is worth 1.5 marks and a wrong answer costs 0.375. Unanswered questions carry no penalty."
+    ],
+    [
+     "Is there normalisation in IBPS Clerk?",
+     "Yes. If the exam is held in more than one session, corrected scores are normalised using the equi-percentile method and calculated up to two decimal points. Your scorecard may therefore differ slightly from a simple count of right answers minus penalty."
+    ]
+   ]
+  },
+  "eligibility": {
+   "intro": [
+    "IBPS Clerk has only one post – Customer Service Associate – so eligibility does not change by post or branch. What changes is the State/UT: you apply for one State/UT only, your exam medium options depend on it, and you must be proficient in its specified language. Graduation in any discipline is required, with the result declared on or before 21.08.2026 for CRP CSA-XVI, and you must enter your graduation percentage, calculated to two decimals, in the form.",
+    "Age is counted on the date fixed in the notification – 01.08.2026 for CRP CSA-XVI. The limit is 20 to 28 years, which IBPS writes as born not earlier than 02.08.1998 and not later than 01.08.2006, both dates inclusive. Example: a candidate born on 15.03.1998 is outside the general limit, but an OBC (NCL) candidate with the same birth date is eligible, because the 3-year relaxation moves the earliest date back to 02.08.1995."
+   ],
+   "sections": [
+    {
+     "h": "Qualification details that cause trouble",
+     "points": [
+      "Percentage rule: IBPS takes total marks of all subjects in all years, and fractions are ignored, so 59.99 percent counts as below 60 percent.",
+      "CGPA holders must convert the grade to percentage by their university's own rule and carry the university's conversion certificate at verification.",
+      "Computer literacy is compulsory: a certificate, diploma or degree in computer operations or a language, or computer/IT studied as a subject in school or college.",
+      "Ex-servicemen without a degree qualify with matriculation plus the Army Special Certificate of Education (or Navy/Air Force equivalent) after at least 15 years of service."
+     ]
+    },
+    {
+     "h": "Age relaxation and categories",
+     "points": [
+      "SC/ST 5 years, OBC (NCL) 3 years, PwBD 10 years over the category limit, ex-servicemen as per rules up to 50 years, and widowed/divorced women up to 35, 38 or 40 years by category.",
+      "OBC candidates in the creamy layer, or whose caste is not in the Central list, must apply as General.",
+      "PwBD reservation is for benchmark disabilities (40 percent or more); scribe and compensatory time follow the Government guidelines quoted in the notification.",
+      "IBPS fixes no limit on the number of attempts for Clerk; you can apply in every cycle while within the age limit."
+     ]
+    },
+    {
+     "h": "Documents checked by the allotted bank",
+     "points": [
+      "Proof of date of birth (birth certificate or Class 10 certificate), graduation mark sheets and degree, and the printout of the online application.",
+      "Caste, EWS or disability certificate in the prescribed format, and the discharge book or service certificate for ex-servicemen.",
+      "A Class 10 or higher mark sheet showing the opted local language, which exempts you from the LLPT.",
+      "An original photo ID with the same name as on the call letter, at every stage.",
+      "Verification is done by the allotted bank, not by IBPS, and a mismatch found at any stage forfeits the candidature."
+     ]
+    },
+    {
+     "h": "Common reasons applications fail",
+     "points": [
+      "Choosing a State/UT whose language you cannot read and write, and then failing the LLPT after allotment.",
+      "Graduation result declared after the last date of registration given in the notification.",
+      "Wrong category, or an OBC certificate not in the Central Government format.",
+      "Unclear photo, signature, left thumb impression or handwritten declaration; the declaration must be in your own handwriting and in English."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "Can I apply for IBPS Clerk in a State other than my home State?",
+     "The notification's condition is language proficiency, not residence. You may choose any one State/UT, but you must read, write, speak and understand its specified language. If your 10th or higher mark sheet does not show that language, you must pass the LLPT after provisional allotment."
+    ],
+    [
+     "Is there an attempt limit for IBPS Clerk?",
+     "No. The notification does not fix a number of attempts. You can appear in every cycle as long as you meet the age limit on the cut-off date and the qualification, computer literacy and language conditions."
+    ],
+    [
+     "How is my age calculated for CRP CSA-XVI?",
+     "As on 01.08.2026. For the general limit of 20–28 years you must be born between 02.08.1998 and 01.08.2006, both dates included. Relaxed categories add their years to the upper limit, so the earliest allowed birth date moves back accordingly."
+    ],
+    [
+     "My university gives CGPA. What do I write in the form?",
+     "Convert the CGPA into percentage using your university's official conversion rule, to two decimals, and enter that figure. At document verification you must show a university certificate stating the conversion norm and your resulting percentage."
+    ]
+   ]
+  },
+  "preparation-strategy": {
+   "intro": [
+    "IBPS Clerk rewards speed in Prelims and recall in Mains, and the gap between the two is short – Prelims usually falls in October and Mains in November or December. So the plan cannot be Prelims first and Mains later. From the start, give a fixed daily slot to financial awareness and treat Prelims as the gate, not the goal. Since allotment is made only on Mains marks, the awareness test (50 marks in 20 minutes) is where serious candidates pull ahead.",
+    "Previous year papers of IBPS Clerk are the best guide to the level. Memory-based papers from the last three cycles show which puzzle types, DI formats and grammar blocks repeat. Use them twice: once early, untimed, to understand the level, and once in the last month, with the 20-minute sectional timers, as a mock. Note every question type you could not start; that list decides your revision."
+   ],
+   "sections": [
+    {
+     "h": "Sample daily timetable",
+     "points": [
+      "Full-time (8–9 hours): 2 hours quant (1 hour calculation drill, 1 hour DI/arithmetic), 2 hours reasoning puzzles, 1.5 hours English reading and grammar, 1 hour banking and current affairs, 1.5 hours mock or sectional test with analysis.",
+      "Working aspirant (3–4 hours): 45 minutes before work for calculation and one puzzle; commute time for current affairs notes; 2 hours in the evening alternating quant and reasoning sets, plus 20 minutes of English.",
+      "Weekends for working aspirants: one full Prelims mock on Saturday, one Mains-level sectional set on Sunday, and weekly awareness revision.",
+      "Keep the 30-minute awareness slot daily even in the Prelims phase."
+     ]
+    },
+    {
+     "h": "First attempt vs repeat attempt",
+     "points": [
+      "First attempt: spend the first 6–8 weeks on basics – tables to 30, squares to 50, every puzzle type and the core grammar rules – before taking full mocks.",
+      "First attempt: practise on a computer screen from the start; reading puzzles and DI on screen is slower than on paper.",
+      "Repeat attempt: start from your last scorecard – if you missed the Mains cut-off, the weak test is usually Awareness or Reasoning, so rebuild that first.",
+      "Repeat attempt: move straight to sectional tests and Mains-level puzzles; repeaters usually lose marks to accuracy, not to unfamiliar topics."
+     ]
+    },
+    {
+     "h": "Last 30 days plan",
+     "points": [
+      "Days 1–15: a full Prelims mock every day or every second day, with section-wise analysis the same evening.",
+      "Keep two short daily drills: 15 minutes simplification and one inequality/syllogism block, the two most predictable scoring areas.",
+      "Days 16–30: alternate Prelims mocks with Mains sectional tests in Awareness and Reasoning.",
+      "Revise banking awareness from your own notes: RBI repo and other policy rates, recent schemes, heads and headquarters of banks and regulators."
+     ]
+    },
+    {
+     "h": "How to use IBPS Clerk previous year papers",
+     "points": [
+      "Make a table of the last three cycles: number of puzzles, DI sets, series and grammar questions in each Prelims section.",
+      "Mark which puzzle types (floor, box, linear, circular) appeared, and give the most time to the types that repeat.",
+      "Compare awareness questions with the news of the six months before that exam to see how far back IBPS usually goes.",
+      "Re-solve the papers in the last month under the real sectional timing, without looking at earlier answers."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "How many months are enough for IBPS Clerk?",
+     "Most graduates need about 4–5 months of steady work: 6–8 weeks for basics, then daily sectional tests and mocks. Working aspirants usually need 6 months. The key is to start financial awareness early, because the gap between Prelims and Mains is short."
+    ],
+    [
+     "Should I prepare for Mains before clearing Prelims?",
+     "Yes, partly. Quant, reasoning and English are common to both stages, so only financial awareness and a few Mains reasoning types are extra. Thirty to forty-five minutes of awareness daily from the start avoids the rush that comes after the Prelims result."
+    ],
+    [
+     "Can I prepare for IBPS Clerk while working?",
+     "Yes. Use the morning for calculation and one puzzle, the commute for current affairs, and evenings for quant and reasoning sets. Take a full mock every weekend. With 3–4 focused hours a day, many working candidates clear the exam."
+    ],
+    [
+     "Where can I find IBPS Clerk previous papers?",
+     "IBPS does not publish full question papers, but it releases scorecards and cut-off information on ibps.in after each stage. Memory-based papers shared by candidates give a fair idea of the pattern; use them for the type and level of questions."
+    ]
+   ]
+  },
+  "books": {
+   "intro": [
+    "For IBPS Clerk you do not need many books; you need the right chapters of a few. The quant and reasoning books on this page are written for many exams, including SSC, so a large part of them goes beyond what IBPS Clerk asks. Use them to learn methods, then shift to IBPS-style sectional practice. English improves more from daily reading than from grammar books, and financial awareness has to come from current sources, not from a single book.",
+    "A sensible reading order is: calculation tricks first (M. Tyra's quicker maths chapters on squares, multiplication and percentages), then arithmetic chapters of R.S. Aggarwal, then puzzle practice from M.K. Pandey, and grammar from S.P. Bakshi alongside. Lucent's General Knowledge is useful only for its static banking and economy parts. Free official material – RBI press releases, the PIB website and IBPS notifications – covers most of the Mains awareness test."
+   ],
+   "sections": [
+    {
+     "h": "How to use each listed book for IBPS Clerk",
+     "points": [
+      "R.S. Aggarwal, Quantitative Aptitude: do percentage, ratio, average, ages, profit and loss, SI/CI, time and work, speed, mixture and partnership; skip heights and distances, logarithms and most higher geometry, which IBPS Clerk does not ask.",
+      "M. Tyra, Magical Book on Quicker Maths: use the chapters on fast multiplication, squares, percentage-fraction values and approximation; they directly raise your simplification speed.",
+      "R.S. Aggarwal, Verbal & Non-Verbal Reasoning: use only the verbal part (coding, blood relation, direction, series, syllogism, ranking); the non-verbal figure section is not asked in IBPS Clerk.",
+      "M.K. Pandey, Analytical Reasoning: puzzles, seating arrangement, input-output and inequality chapters – the core of both Prelims and Mains reasoning.",
+      "S.P. Bakshi and Wren & Martin: error spotting, tenses, subject-verb agreement, prepositions and articles; skip long composition and letter-writing chapters.",
+      "Norman Lewis, Word Power Made Easy: helpful for vocabulary in RC and cloze, but 20–30 minutes a day is enough."
+     ]
+    },
+    {
+     "h": "Financial awareness sources",
+     "points": [
+      "Lucent's General Knowledge: read the economy and static GK parts only (national parks, capitals, currencies, important days).",
+      "RBI press releases and the monetary policy statement on rbi.org.in: note policy rates, new directions and payment-system updates.",
+      "PIB releases on government schemes, appointments and financial inclusion, read as weekly summaries.",
+      "A monthly current affairs compilation of your choice for revision, checked against official sources where possible.",
+      "Annual Union Budget highlights for the year of the exam."
+     ]
+    },
+    {
+     "h": "What is enough",
+     "points": [
+      "One quant book, one reasoning book and one grammar book, finished selectively, is enough; a second book in the same subject usually adds little.",
+      "In quant you are ready when you solve a 35-question Prelims section with at least 25 attempts and 90 percent accuracy.",
+      "In reasoning you are ready when you can finish a moderate 5-person-by-2-variable puzzle within about 5 minutes.",
+      "In awareness, about six months of your own short notes revised three times is usually more useful than any thick capsule.",
+      "Official free resources: the CRP CSA notification and information handouts on ibps.in, RBI and PIB websites, and previous scorecards for your own trend."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "Is R.S. Aggarwal enough for IBPS Clerk quant?",
+     "It is enough to learn the arithmetic methods, but not for the speed IBPS Clerk demands. After each chapter, solve timed bank-level sets and DI from mocks. Add a calculation book such as M. Tyra for simplification and approximation speed."
+    ],
+    [
+     "Do I need a separate book for banking awareness?",
+     "No single book stays current. Use RBI and PIB websites, a monthly current affairs compilation and your own notes. Read Lucent only for static topics. Banking terms and RBI tools can be learnt from free RBI explainer pages."
+    ],
+    [
+     "Which English book is best for IBPS Clerk?",
+     "Use S.P. Bakshi or Wren & Martin for the grammar rules behind error spotting and fillers, but most marks come from reading speed. Read one newspaper editorial daily and practise RC and cloze tests in a timed format."
+    ],
+    [
+     "Are NCERT books needed for IBPS Clerk?",
+     "Not really. IBPS Clerk has no general science or history section. Class 11–12 NCERT Economics can help you understand banking and economy terms, but it is optional. Focus on aptitude books and current financial news instead."
+    ]
+   ]
+  },
+  "mock-tests": {
+   "intro": [
+    "Mocks matter more in IBPS Clerk than in most exams because each Prelims test has its own 20-minute window and its own cut-off. Your knowledge counts only if you can convert it inside that window. Start full Prelims mocks once you have covered calculation, all puzzle types and the main grammar topics – usually after 6–8 weeks of basics – and do sectional tests for weak areas before that.",
+    "On this page you will find three free full-length IBPS Clerk Prelims mocks (100 questions each, built on the syllabus) and topic-wise tests in simplification, number series, DI, arithmetic chapters, coding, blood relation, direction, ranking, inequality, grammar, vocabulary, banking, current affairs and static GK. Use the topic tests to fix a weak area, and the full mocks to practise section switching and timing."
+   ],
+   "sections": [
+    {
+     "h": "When to start and how many",
+     "points": [
+      "Weeks 1–8: topic tests only, 2–3 a day, to build accuracy in each chapter.",
+      "Weeks 9–14: two or three full Prelims mocks a week, with the remaining days for sectional practice.",
+      "Final month before Prelims: a full mock daily or on alternate days; around 30–40 Prelims mocks in total is a common target for serious aspirants.",
+      "After Prelims: switch to Mains mocks (160 questions, 125 minutes), roughly 10–15, plus daily awareness quizzes.",
+      "Always take mocks on a computer, at the same time of day as your exam slot if you know it."
+     ]
+    },
+    {
+     "h": "How to analyse an IBPS Clerk mock",
+     "points": [
+      "Record attempts, accuracy and score for each of the three sections separately, because each has its own cut-off.",
+      "In Numerical Ability, list the questions that took over 60 seconds; most time loss is in calculation, not concept.",
+      "In Reasoning, note which puzzle you started and abandoned; starting the wrong puzzle is the most common time waster.",
+      "In English, separate errors into grammar, vocabulary and RC inference, and practise only the weakest type next day.",
+      "Spend at least as long on analysis as on the mock, and copy each new mistake into an error notebook."
+     ]
+    },
+    {
+     "h": "Attempt strategy with negative marking",
+     "points": [
+      "With a penalty of one-fourth, a guess between two options still has positive expected value, but a guess among five does not.",
+      "Prelims Numerical Ability: target 25–30 attempts at 90 percent accuracy; skip lengthy DI with heavy calculation.",
+      "Prelims Reasoning: target 25–30 attempts; finish small topics first so a hard puzzle does not eat your time.",
+      "Prelims English: 20–25 careful attempts are usually safer than 28 rushed ones, because RC inference questions are easy to get wrong.",
+      "Mains Awareness: attempt what you know quickly; avoid wild guesses, since each wrong answer costs about 0.31 marks."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "Are the IBPS Clerk mock tests on this page free?",
+     "Yes. The three full-length IBPS Clerk Prelims mocks and all topic-wise tests listed on this page are free to attempt, with no registration fee. They follow the Prelims structure of English 30, Numerical Ability 35 and Reasoning 35 questions."
+    ],
+    [
+     "How many mocks should I take before IBPS Clerk Prelims?",
+     "There is no fixed number, but serious aspirants usually take 30–40 full Prelims mocks plus many sectional tests. More important than the count is analysing each one and fixing the weak section before the next mock."
+    ],
+    [
+     "What is a good score in an IBPS Clerk Prelims mock?",
+     "It depends on the difficulty of the mock and your State's competition, so compare yourself with the toppers of the same mock rather than a fixed number. Make sure every section is safely above its expected sectional cut-off, not only your total."
+    ],
+    [
+     "Should I attempt Mains mocks before Prelims?",
+     "Take a few Mains sectional tests in Awareness and Reasoning before Prelims, but focus on full Prelims mocks until the Prelims exam. Move to full Mains mocks right after Prelims, because the gap between the two stages is short."
+    ]
+   ]
+  }
+ }
+}

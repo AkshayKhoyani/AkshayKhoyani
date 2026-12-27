@@ -1,0 +1,88 @@
+{
+ "state": "Meghalaya",
+ "overview": [
+  "The Meghalaya Public Service Commission (MPSC) in Shillong recruits for the Meghalaya Civil Service, Police Service and other gazetted posts, and also runs exams for many non-gazetted posts such as typists, assistants and sub-inspectors. Applications now go through the state Recruitment Portal (rpa.meghalaya.gov.in), which replaced the older megrecruitment portal.",
+  "Not every job goes through the Commission. District Selection Committees, chaired at the district level, hire for posts that stay inside one district, such as LDC and grade IV posts. Meghalaya Police notifies its own constable recruitment, the High Court of Meghalaya hires its staff, and NHM Meghalaya hires contract health workers.",
+  "What makes Meghalaya different is its 1972 job reservation policy: 40% of state posts are reserved for Khasi-Jaintia candidates, 40% for Garo candidates, and 5% for other STs and SCs. This policy has been under review since 2023, so watch for changes in how the roster is applied. Candidates from Garo Hills and from Khasi-Jaintia Hills should read the vacancy break-up in each advertisement, since it shows how many posts fall in each quota."
+ ],
+ "bodies": [
+  {
+   "name": "Meghalaya Public Service Commission",
+   "short": "MPSC",
+   "site": "https://mpsc.meghalaya.gov.in",
+   "recruits": "Civil Service, Police Service, gazetted posts and many non-gazetted state-level posts"
+  },
+  {
+   "name": "Personnel & AR Department, Meghalaya",
+   "short": "Personnel Dept",
+   "site": "https://personnel.meghalaya.gov.in",
+   "recruits": "Reservation roster rules, recruitment rules and notifications"
+  },
+  {
+   "name": "Meghalaya Police",
+   "short": "Meg Police",
+   "site": "https://megpolice.gov.in",
+   "recruits": "Constables, sub-inspectors, Meghalaya Police Battalion posts"
+  },
+  {
+   "name": "High Court of Meghalaya",
+   "short": "HC Meghalaya",
+   "site": "https://meghalayahighcourt.nic.in",
+   "recruits": "High Court and district court staff"
+  },
+  {
+   "name": "National Health Mission, Meghalaya",
+   "short": "NHM Meghalaya",
+   "site": "https://nhmmeghalaya.nic.in",
+   "recruits": "Contract doctors, nurses, programme staff"
+  }
+ ],
+ "local_rules": [
+  "State job reservation (1972 policy): 40% for Khasi-Jaintia, 40% for Garo, and 5% for other STs and SCs; the policy has been under review, so check the latest roster in each notice.",
+  "District-level posts are filled by District Selection Committees, so watch your district's website as well as the MPSC.",
+  "Online applications for MPSC posts are filed on the Recruitment Portal (rpa.meghalaya.gov.in) after registering there.",
+  "Tribe certificates issued by the competent authority in Meghalaya are needed to claim Khasi-Jaintia or Garo reserved seats."
+ ],
+ "prep_tips": [
+  "Know Meghalaya's three hill regions (Khasi, Jaintia, Garo), the autonomous district councils under the Sixth Schedule, and the 1972 statehood.",
+  "Prepare culture and geography: Shad Suk Mynsiem and Wangala festivals, living root bridges, Mawsynram and Cherrapunji rainfall, Nokrek and Balpakram national parks.",
+  "MPSC uses objective prelims plus a written mains for civil service posts; past question papers are on the MPSC site under the 'previous question papers' section.",
+  "Read up on matrilineal society in Khasi and Garo communities and the role of traditional institutions (Syiem, Nokma, Dolloi), which appear in state GK."
+ ],
+ "faq": [
+  [
+   "What is the job reservation policy in Meghalaya?",
+   "Under the 1972 policy, 40% of state posts go to Khasi-Jaintia candidates, 40% to Garo candidates and 5% to other STs and SCs. The policy has been under review since 2023, so check the current roster in each advertisement."
+  ],
+  [
+   "Where do I apply for MPSC Meghalaya posts?",
+   "You apply online on the state Recruitment Portal (rpa.meghalaya.gov.in). Notices and admit cards are published on mpsc.meghalaya.gov.in."
+  ],
+  [
+   "Who fills district-level jobs in Meghalaya?",
+   "District Selection Committees fill posts that are not transferable outside the district, and they post notices on the district website."
+  ]
+ ],
+ "verified_sites": [
+  {
+   "url": "https://mpsc.meghalaya.gov.in",
+   "http_status": 200
+  },
+  {
+   "url": "https://personnel.meghalaya.gov.in",
+   "http_status": 200
+  },
+  {
+   "url": "https://megpolice.gov.in",
+   "http_status": 200
+  },
+  {
+   "url": "https://meghalayahighcourt.nic.in",
+   "http_status": 200
+  },
+  {
+   "url": "https://nhmmeghalaya.nic.in",
+   "http_status": 200
+  }
+ ]
+}

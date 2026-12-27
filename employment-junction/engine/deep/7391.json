@@ -1,0 +1,42 @@
+{
+ "id": 7391,
+ "source_url": "https://www.niperhyd.ac.in/PDFFiles/Non-Faculty%20Notification_2026_Final.pdf",
+ "org_full": "National Institute of Pharmaceutical Education and Research (NIPER), Hyderabad",
+ "org_about": "NIPER Hyderabad is an Institute of National Importance established by an Act of Parliament under the aegis of the Department of Pharmaceuticals, Ministry of Chemicals & Fertilizers, Government of India. It is located at Balanagar, Hyderabad - 500 037, Telangana.",
+ "state": "Telangana",
+ "posting_area": "NIPER Hyderabad, Balanagar; may be assigned any duty within or outside the Institute",
+ "advt_no": "NIPER-HYD/2026/ADM/NON-FAC/01",
+ "advt_date": "2026-12-12",
+ "posts_total": 7,
+ "post_breakdown": [{"post": "Registrar (NT-001, Level 13)", "count": 1}, {"post": "Finance & Accounts Officer (NT-002, Level 12)", "count": 1}, {"post": "Guest House & Hostel Supervisor (NT-003, Level 9)", "count": 1}, {"post": "Receptionist cum Telephone Operator (NT-004, Level 7)", "count": 1}, {"post": "Assistant Grade II (NT-005, Level 5)", "count": 1}, {"post": "Junior Technical Assistant (NT-006, Level 4)", "count": 2}],
+ "category_breakdown": [{"category": "UR", "count": 4}, {"category": "OBC", "count": 1}, {"category": "SC", "count": 2}],
+ "pay": {"text": "Pay Level (7th CPC): Registrar 13; Finance & Accounts Officer 12; Guest House & Hostel Supervisor 9; Receptionist cum Telephone Operator 7; Assistant Grade II 5; Junior Technical Assistant 4", "level": "Level-4 to Level-13 (7th CPC)", "basic_min": null, "basic_max": null, "scale_type": "central_7cpc"},
+ "age": {"cutoff_date": "2027-01-10", "min": null, "max": [{"category": "Registrar", "max": 45}, {"category": "Finance & Accounts Officer", "max": 45}, {"category": "Guest House & Hostel Supervisor", "max": 35}, {"category": "Receptionist cum Telephone Operator", "max": 35}, {"category": "Assistant Grade II", "max": 35}, {"category": "Junior Technical Assistant", "max": 27}], "notes": "Counted on closing date of online applications. Relaxation: OBC 3 years and SC/ST 5 years against reserved posts only (none for UR posts); PwBD (40%+) 15 SC/ST, 13 OBC, 10 others, max 56 years; Ex-Servicemen per GoI norms; Central Govt/autonomous employees up to 5 years with 3 years regular continuous service."},
+ "domicile_rule": "Only Indian nationals; open competition, no domicile restriction stated.",
+ "education": "Registrar: Master's degree in any discipline with at least 55% + 5 years as Assistant Professor in Level-12 or 12 years administrative experience of which 8 years as Assistant Registrar or equivalent. F&AO: PG in Commerce/Economics + 10 years finance & accounts experience; MBA Finance desirable. Guest House & Hostel Supervisor: Bachelor's degree + 5 years relevant experience; catering/hotel management desirable. Receptionist cum Telephone Operator: Graduation + 3 years relevant experience, good communication skills; computer proficiency desirable. Assistant Grade II: Bachelor's degree in any discipline; noting and drafting experience desirable. Junior Technical Assistant: Senior Secondary (10+2) with Science; computer knowledge desirable.",
+ "physical_standards": null,
+ "selection_stages": [{"stage": "Shortlisting", "details": "May be on desirable qualifications, academic records or higher benchmark"}, {"stage": "Written / skill test / presentation and/or interview", "details": "As decided by the competent authority"}, {"stage": "Document verification and medical certificate", "details": "Originals at test/interview; medical certificate from authorised Govt Medical Officer at joining"}],
+ "exam_pattern": [],
+ "exam_duration": null, "negative_marking": null, "qualifying_marks": null,
+ "fee": [{"category": "Posts in Pay Level 10 and above", "amount": "Rs. 1000/-"}, {"category": "Posts in Pay Level 9 and below", "amount": "Rs. 500/-"}, {"category": "SC/ST/PwBD/Ex-Servicemen/Women", "amount": "Exempted"}],
+ "key_dates": [{"event": "Notification date", "date": "2026-12-12"}, {"event": "Last date for online application", "date": "2027-01-10"}, {"event": "Last date for receipt of hard copy", "date": "2027-01-20"}],
+ "documents": ["Printout of online application with self-attested copies of date of birth proof, degrees, certificates, mark sheets, experience certificates", "SB Collect e-receipt uploaded with online form", "Caste certificate in GoI format (OBC certificate not older than one year, with creamy-layer exclusion)", "PwBD certificate (40%+)", "NOC and Vigilance Clearance for in-service candidates (through proper channel)", "Medical certificate at joining"],
+ "photo_signature": null,
+ "gotchas": [
+  "Two deadlines: online by 10.01.2027 and hard copy by Speed/Registered Post to reach by 20.01.2027.",
+  "Fee via State Bank Collect only; upload the e-receipt; separate application and fee for each post.",
+  "No age relaxation for SC/ST/OBC candidates applying to UR posts.",
+  "OBC certificate must not be older than one year.",
+  "In-service candidates must apply through proper channel with vigilance clearance and NOC.",
+  "Multiple applications for the same post lead to cancellation; no changes after submission."
+ ],
+ "page_errors": [],
+ "evidence": [
+  {"fact": "Notification no., date 12.12.2026, vacancy table with levels, posts, category, age", "where": "notice page 1"},
+  {"fact": "Post-wise qualifications and probation", "where": "notice pages 2-4"},
+  {"fact": "Online by 10.01.2027, hard copy by 20.01.2027; age on closing date; relaxations", "where": "notice page 5 (General Instructions 2, 3, 8, 9)"},
+  {"fact": "Fee Rs 1000/500 via SB Collect, exemptions", "where": "General Instruction 24"},
+  {"fact": "Hard copy by Speed/Registered Post to Registrar", "where": "General Instructions 37-39"}
+ ],
+ "not_found": ["pay range in rupees (only levels)", "exam pattern", "test/interview dates", "photo/signature specs"]
+}

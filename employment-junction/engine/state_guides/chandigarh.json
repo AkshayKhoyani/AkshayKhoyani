@@ -1,0 +1,97 @@
+{
+ "state": "Chandigarh",
+ "overview": [
+  "Chandigarh is a Union Territory and the shared capital of Punjab and Haryana, so its recruitment looks different from a state. There is no Chandigarh public service commission. Officer posts in the UT come mostly through UPSC (for example DANICS and central services) or deputation from Punjab and Haryana, while departments of the Chandigarh Administration advertise their own Group B and C posts such as teachers, clerks and technical staff.",
+  "Chandigarh Police runs its own constable and SI recruitment, and the Punjab and Haryana High Court sits in Chandigarh. Clerk and other staff posts in Chandigarh's district courts have been filled through the Society for Centralized Recruitment of Staff in Subordinate Courts (SSSC). Big institutions like PGIMER, GMCH-32 and Panjab University also recruit independently.",
+  "Since 2022, Chandigarh's UT employees have been brought under central civil service rules, so service conditions follow the central pattern. Most posts are open to all Indian citizens without a domicile condition, though category certificates must follow UT rules."
+ ],
+ "bodies": [
+  {
+   "name": "Chandigarh Police",
+   "short": "Chandigarh Police",
+   "site": "https://portal.chandigarhpolice.gov.in",
+   "recruits": "Constables (executive, IT, wireless), SI and other police posts"
+  },
+  {
+   "name": "Punjab and Haryana High Court",
+   "short": "P&H HC",
+   "site": "https://highcourtchd.gov.in",
+   "recruits": "High Court staff"
+  },
+  {
+   "name": "Society for Centralized Recruitment of Staff in Subordinate Courts",
+   "short": "SSSC",
+   "site": "https://www.sssc.gov.in",
+   "recruits": "Clerks and staff for district courts in Punjab, Haryana and Chandigarh"
+  },
+  {
+   "name": "Government Medical College and Hospital, Sector 32",
+   "short": "GMCH-32",
+   "site": "https://gmch.gov.in",
+   "recruits": "Doctors, nursing and paramedical staff"
+  },
+  {
+   "name": "Panjab University",
+   "short": "PU",
+   "site": "https://puchd.ac.in",
+   "recruits": "Teaching and non-teaching university posts"
+  },
+  {
+   "name": "Union Public Service Commission",
+   "short": "UPSC",
+   "site": "https://upsc.gov.in",
+   "recruits": "DANICS and central Group A/B posts used in the UT"
+  }
+ ],
+ "local_rules": [
+  "Most Chandigarh Administration posts are open to all Indian citizens; reservation certificates must be valid under UT/central rules.",
+  "Since 2022 UT employees follow central civil service rules, so pay and service conditions are on the central pattern."
+ ],
+ "prep_tips": [
+  "Know Chandigarh GK: Le Corbusier's planned city, the sector system, Capitol Complex (UNESCO site), Rock Garden by Nek Chand, Sukhna Lake.",
+  "Read about Chandigarh's status: Union Territory since 1966, shared capital, administered by the Punjab Governor as Administrator.",
+  "For Chandigarh Police and SSSC clerk exams, practise computer awareness and typing, which often form a separate test.",
+  "Teacher aspirants should read the Education Department notice for the exact eligibility test asked (such as CTET) and prepare pedagogy along with subject content."
+ ],
+ "faq": [
+  [
+   "Does Chandigarh have its own PSC?",
+   "No. Chandigarh is a Union Territory. Officer posts come through UPSC or deputation, and departments recruit their own lower posts."
+  ],
+  [
+   "Do I need a Chandigarh domicile?",
+   "Most posts do not need a domicile. Reservation certificates must be valid under UT or central rules."
+  ],
+  [
+   "Who recruits district court clerks in Chandigarh?",
+   "Clerk posts in Chandigarh's district courts have been recruited through the SSSC (sssc.gov.in), under the Punjab and Haryana High Court."
+  ]
+ ],
+ "verified_sites": [
+  {
+   "url": "https://portal.chandigarhpolice.gov.in",
+   "http_status": 200
+  },
+  {
+   "url": "https://highcourtchd.gov.in",
+   "http_status": null,
+   "note": "curl reset; domain hosts High Court recruitment PDFs (confirmed via search)"
+  },
+  {
+   "url": "https://www.sssc.gov.in",
+   "http_status": 200
+  },
+  {
+   "url": "https://gmch.gov.in",
+   "http_status": 200
+  },
+  {
+   "url": "https://puchd.ac.in",
+   "http_status": 200
+  },
+  {
+   "url": "https://upsc.gov.in",
+   "http_status": 200
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "id": 7149,
+ "source_url": "https://recruit.cusat.ac.in/files/NOTIFICATION_494.pdf",
+ "org_full": "Cochin University of Science and Technology (CUSAT) - Department of Ship Technology",
+ "org_about": "Cochin University of Science and Technology is a university at Kochi - 682 022, Kerala. Its service conditions are governed by KSR, KS&SSR and the CUSAT Act/Statutes/Ordinances and Syndicate decisions. This vacancy is in its Department of Ship Technology.",
+ "state": "Kerala",
+ "posting_area": "Department of Ship Technology, Cochin University of Science and Technology, Kochi",
+ "advt_no": "Ad.D3/12168/03/S T Vol. II",
+ "advt_date": "2026-12-09",
+ "posts_total": 2,
+ "post_breakdown": [{"post": "Assistant Professor (on Contract basis) - Naval Architecture", "count": 2}],
+ "category_breakdown": [],
+ "pay": {"text": "Consolidated salary per month: For Ph.D holder - Rs 47,000/-; For rest of the contract teachers - Rs 45,000/-", "level": "Consolidated (contract teacher)", "basic_min": 45000, "basic_max": 47000, "scale_type": "other"},
+ "age": {"cutoff_date": null, "min": null, "max": [], "notes": "The notification does not state an age limit."},
+ "domicile_rule": "Communal Reservation Policy will be followed at the time of appointment treating University Departments/Centres as a single unit.",
+ "education": "B.Tech in Naval Architecture/Ocean Engineering/Marine Engineering or related areas with M.Tech in any branch; OR B.Tech in Mechanical Engineering/Civil Engineering or related areas with M.Tech in Naval Architecture/Ocean Engineering/CASAD/Marine Engineering or related areas. Desirable: Ph.D.",
+ "physical_standards": null,
+ "selection_stages": [],
+ "exam_pattern": [],
+ "exam_duration": null,
+ "negative_marking": null,
+ "qualifying_marks": null,
+ "fee": [
+  {"category": "General", "amount": "Rs 950/-"},
+  {"category": "SC/ST", "amount": "Rs 195/-"},
+  {"category": "Mode", "amount": "Online only (Net banking / Credit / Debit card); cash, cheque, DD not accepted; non-refundable"}
+ ],
+ "key_dates": [
+  {"event": "Notification date", "date": "2026-12-09"},
+  {"event": "Last date for online application", "date": "2027-01-09"},
+  {"event": "Last date for receiving hard copy at the Registrar's office", "date": "2027-01-16"}
+ ],
+ "documents": ["Hard copy of the online application downloaded from the website", "Self-attested copies of documents in proof of all claims: qualification, date of birth, reservation etc."],
+ "photo_signature": null,
+ "gotchas": [
+  "Online application alone is not enough - the downloaded hard copy with self-attested documents must REACH the Registrar, CUSAT, Kochi-682022 by 16.01.2027.",
+  "Claims without supporting documents, or not mentioned in the original application, will not be considered later.",
+  "Fee only online; cash/cheque/DD not accepted and fee is non-refundable.",
+  "Appointment lasts till a regular teacher joins OR one year, with break during May-June vacation, whichever is earlier.",
+  "Ph.D holders get Rs 47,000; others Rs 45,000."
+ ],
+ "page_errors": [
+  "Selection Process section says 'Scrutiny of applications as per CUSAT norms / Selection as per University rules' - the notification (pages 1-2) does not describe any selection process (no scrutiny, test or interview is mentioned); only communal reservation at appointment is stated."
+ ],
+ "evidence": [
+  {"fact": "2 vacancies Naval Architecture; qualifications; Rs 47,000/45,000; fee Rs 950/195", "where": "notice page 1"},
+  {"fact": "Last dates 09.01.2027 online, 16.01.2027 hard copy; Registrar address", "where": "notice page 2"},
+  {"fact": "Communal Reservation Policy; KSR/KS&SSR", "where": "notice page 2"}
+ ],
+ "not_found": ["age limit", "selection procedure / interview date", "category-wise vacancy", "OBC/other category fee"]
+}

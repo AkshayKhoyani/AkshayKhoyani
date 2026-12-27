@@ -1,0 +1,93 @@
+{
+ "id": 7207,
+ "source_url": "https://cdn.s3waas.gov.in/s339461a19e9eddfb385ea76b26521ea48/uploads/2026/12/17969738676738.pdf",
+ "org_full": "District Child Protection Unit, Office of the District Collector, The Nilgiris District",
+ "org_about": "The press release is issued by the District Collector, The Nilgiris District (Tamil Nadu). Applications go to the District Child Protection Officer, 2nd Floor, Additional Collectorate Building, Finger Post, The Nilgiris.",
+ "state": "Tamil Nadu",
+ "posting_area": "The Nilgiris District (support to child victims under the POCSO Act, 2012 during investigation and trial)",
+ "advt_no": null,
+ "advt_date": null,
+ "posts_total": 20,
+ "post_breakdown": [
+  {
+   "post": "Support Person (POCSO Act, 2012)",
+   "count": 20
+  }
+ ],
+ "category_breakdown": [],
+ "pay": {
+  "text": "Rs. 10,000/- per case, released in 4 instalments of Rs. 2,500/- each; purely temporary, honorarium basis",
+  "level": "Honorarium per case",
+  "basic_min": null,
+  "basic_max": null,
+  "scale_type": "other"
+ },
+ "age": {
+  "cutoff_date": null,
+  "min": 25,
+  "max": [],
+  "notes": "Minimum age 25 years; no upper limit stated."
+ },
+ "domicile_rule": null,
+ "education": "Persons/organisations working for child rights or child protection; or a post-graduate degree in Social Work, Sociology, Law, Psychology, Child Development, Health or Education; or graduates with 3 years experience in child protection/development.",
+ "physical_standards": null,
+ "selection_stages": [
+  {
+   "stage": "Scrutiny of applications",
+   "details": "Incomplete applications or those without certificates are rejected without notice"
+  }
+ ],
+ "exam_pattern": [],
+ "exam_duration": null,
+ "negative_marking": null,
+ "qualifying_marks": null,
+ "fee": [],
+ "key_dates": [
+  {
+   "event": "Applications open",
+   "date": "2026-12-08"
+  },
+  {
+   "event": "Last date for applications to reach the office (5.45 PM)",
+   "date": "2026-12-24"
+  }
+ ],
+ "documents": [
+  "Filled application form (downloadable from http://nilgiris.nic.in)",
+  "Copies of all educational qualification certificates",
+  "Photograph",
+  "Experience certificates"
+ ],
+ "photo_signature": null,
+ "gotchas": [
+  "Persons with child-rights violation or other criminal cases against them cannot apply.",
+  "Application must physically reach the DCPO office by 5.45 PM on 24.12.2026; sending by post/courier is allowed but must arrive in time.",
+  "Incomplete applications or those without certificates are rejected without notice and no correspondence is entertained.",
+  "Honorarium is per case (Rs 10,000 in four Rs 2,500 instalments), not a monthly salary."
+ ],
+ "page_errors": [],
+ "evidence": [
+  {
+   "fact": "20 Support Persons, honorarium Rs 10,000 per case in 4 x Rs 2,500",
+   "where": "press release page 1"
+  },
+  {
+   "fact": "Minimum age 25",
+   "where": "press release page 1"
+  },
+  {
+   "fact": "Applications 08.12.2026 to 24.12.2026 by 5.45 PM; phone 0423-02445529",
+   "where": "press release page 1"
+  },
+  {
+   "fact": "Post/courier allowed; incomplete applications rejected",
+   "where": "press release page 2"
+  }
+ ],
+ "not_found": [
+  "advertisement number and date",
+  "upper age limit",
+  "fee",
+  "selection method beyond scrutiny"
+ ]
+}

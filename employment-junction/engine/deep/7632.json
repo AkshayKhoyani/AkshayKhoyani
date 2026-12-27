@@ -1,0 +1,50 @@
+{
+ "id": 7632,
+ "source_url": "https://aiimsrishikesh.edu.in/images/upload_documents/Advertisement%20_0003.pdf",
+ "org_full": "All India Institute of Medical Sciences (AIIMS), Rishikesh - Department of Pathology",
+ "org_about": "AIIMS Rishikesh is located at Rishikesh 249203, Uttarakhand. This post is under the extramural research project 'Hospital Base Cancer Registries in India', a joint collaboration of AIIMS Rishikesh and ICMR-NCDIR, run from the Department of Pathology.",
+ "state": "Uttarakhand",
+ "posting_area": "Department of Pathology, AIIMS Rishikesh (project 'Hospital Base Cancer Registries in India')",
+ "advt_no": null,
+ "advt_date": "2026-12-11",
+ "posts_total": 1,
+ "post_breakdown": [{"post": "Data Entry Operator", "count": 1}],
+ "category_breakdown": null,
+ "pay": {"text": "Pay: 21,000/-; no other allowance/facilities other than consolidated salary shall be admissible", "level": "consolidated project salary", "basic_min": 21000, "basic_max": 21000, "scale_type": "other"},
+ "age": {"cutoff_date": null, "min": null, "max": [{"category": "All", "max": 25}], "notes": "Upper age limit 25 years; no cutoff date or category relaxation printed. Qualification, experience and other terms may be relaxed/altered at the discretion of Director AIIMS Rishikesh / Recruitment Committee."},
+ "domicile_rule": null,
+ "education": "Essential: Graduate or equivalent; speed of not less than 15000 key depressions per hour for data entry work. Desirable: certification in computer application and data management; good communication skills and ability to converse in Hindi & English. Experience should have been gained after acquiring the minimum essential qualification.",
+ "physical_standards": null,
+ "selection_stages": [
+  {"stage": "Written exam / Interview or both", "details": "Method of recruitment may be written exam, interview or both; venue Department of Pathology, AIIMS Rishikesh; date communicated through official website; decision of Recruitment Committee final"}
+ ],
+ "exam_pattern": null,
+ "exam_duration": null,
+ "negative_marking": null,
+ "qualifying_marks": null,
+ "fee": null,
+ "key_dates": [
+  {"event": "Advertisement date", "date": "2026-12-11"},
+  {"event": "Last date of application", "date": "Not printed in the notice"},
+  {"event": "Date of interview", "date": "To be communicated through official website"}
+ ],
+ "documents": ["Completely filled and signed application form with enclosures, as a single/consolidated scanned PDF"],
+ "photo_signature": null,
+ "gotchas": [
+  "Send ONE consolidated scanned PDF of the signed application with all enclosures to path@aiimsrishikesh.edu.in.",
+  "Typing speed requirement is 15000 key depressions per hour.",
+  "Upper age limit is only 25 years.",
+  "The selected candidate must join within 5 days of declaration of results.",
+  "Leaving needs one month's notice, or deposit of one month's salary to get a relieving certificate.",
+  "No TA/DA for the interview; contract for one year or project completion, whichever is earlier."
+ ],
+ "page_errors": [],
+ "evidence": [
+  {"fact": "Dated 11.12.2026; project with ICMR-NCDIR", "where": "notice page 1"},
+  {"fact": "01 DEO, Rs 21,000, age 25, 15000 KDPH", "where": "notice page 1 table (read from image)"},
+  {"fact": "Written exam/interview or both; join within 5 days", "where": "notice page 1, Terms"},
+  {"fact": "Email path@aiimsrishikesh.edu.in, single scanned PDF", "where": "notice page 2 (read from image)"},
+  {"fact": "One month notice or salary deposit", "where": "notice page 2"}
+ ],
+ "not_found": ["last date of application", "advertisement number", "application fee", "interview date", "age cutoff date and relaxation"]
+}

@@ -1,0 +1,41 @@
+{
+ "id": 7778,
+ "source_url": "https://keralauniversity.ac.in/pdfs/jobNoti/utyhostel1797246778.pdf (listed on https://www.keralauniversity.ac.in/jobs as 'University Hostel for Women, Kariavattom - Notification for the post of Women Casual labourer', posted 14/12/2026)",
+ "org_full": "University of Kerala (Kerala University), Thiruvananthapuram",
+ "org_about": "The University of Kerala is a university in Thiruvananthapuram, Kerala, re-accredited by NAAC with A++ grade. Its Kariavattom campus houses the University Women's Hostel, for which this daily-wage engagement is notified.",
+ "state": "Kerala",
+ "posting_area": "Women's Hostel, Kariavattom Campus, University of Kerala, Thiruvananthapuram",
+ "advt_no": "P.R. 264/2026",
+ "advt_date": "2026-12-12",
+ "posts_total": null,
+ "post_breakdown": [{"post": "Women Casual Labourer (daily wage, contract basis)", "count": null}],
+ "category_breakdown": null,
+ "pay": {"text": "Daily wage basis (amount not stated)", "level": null, "basic_min": null, "basic_max": null, "scale_type": "other"},
+ "age": {"cutoff_date": null, "min": null, "max": [{"category": "All (women only)", "max": 55}], "notes": "Age limit 55 years; no reckoning date stated."},
+ "domicile_rule": null,
+ "education": null,
+ "physical_standards": null,
+ "selection_stages": [],
+ "exam_pattern": [],
+ "exam_duration": null, "negative_marking": null, "qualifying_marks": null,
+ "fee": [],
+ "key_dates": [{"event": "Press release date", "date": "2026-12-12"}, {"event": "Posted on University jobs page", "date": "2026-12-14"}, {"event": "Last date for receipt of applications", "date": "2026-12-22 (04:00 PM)"}],
+ "documents": ["Application on plain white paper with photo affixed", "Copy of Aadhaar", "Copy of document proving reservation category (for those belonging to one)", "Phone number"],
+ "photo_signature": "Photograph to be affixed on the plain-paper application",
+ "gotchas": [
+  "Only women can apply.",
+  "Application must be on plain white paper with a photo affixed, plus Aadhaar copy and phone number.",
+  "Must be sent to the Warden, Women's Hostel, University of Kerala, Kariavattom Campus, Kariavattom (PO), Thiruvananthapuram-695581.",
+  "Applications received after 4:00 PM on 22.12.2026 will not be accepted.",
+  "Age limit is 55 years; for details call 0471-2308808."
+ ],
+ "page_errors": [
+  "Page states Application Mode 'Offline (by post / in person)' and 'Send/submit it to'. The notice only says applications are to be sent (അയക്കേണ്ടതാണ്) to the Warden's address; in-person submission is not mentioned (notice page 1, para 1)."
+ ],
+ "evidence": [
+  {"fact": "No. P.R. 264/2026 dated 12/12/2026", "where": "notice page 1 (Malayalam, read from page image)"},
+  {"fact": "Women Casual Labourer, daily wage, Women's Hostel Kariavattom; women only", "where": "notice page 1 para 1"},
+  {"fact": "Last date 22.12.2026 4:00 PM; age 55; phone 0471-2308808", "where": "notice page 1 para 2"}
+ ],
+ "not_found": ["number of vacancies", "daily wage amount", "educational qualification", "selection method", "application fee", "age reckoning date"]
+}

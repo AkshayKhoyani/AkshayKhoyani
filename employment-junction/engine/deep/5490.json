@@ -1,0 +1,326 @@
+{
+ "id": 5490,
+ "source_url": "https://cdnbbsr.s3waas.gov.in/s34ffd0e19d2069412274bd3025b0e176c/uploads/2026/12/202612011736894850.pdf",
+ "org_full": "Uttarakhand Subordinate Service Selection Commission (UKSSSC)",
+ "org_about": "The Uttarakhand Subordinate Service Selection Commission recruits for Group 'C' posts in Uttarakhand state government departments and bodies. Its office is at Thano Road, near Maharana Pratap Sports College, Raipur, Dehradun - 248008 (website www.sssc.uk.gov.in).",
+ "state": "Uttarakhand",
+ "posting_area": "Various Uttarakhand departments/bodies: Raj Bhawan Secretariat, Uttarakhand State Information Commission (Dehradun), District Magistrate offices of Chamoli, Bageshwar, Pithoragarh, Pauri and Nainital, Social Welfare, Minority Welfare, Panchayati Raj (various districts), UJVN Ltd., PTCUL, Uttarakhand Khadi & Village Industries Board, Women Empowerment & Child Development Department",
+ "advt_no": "87/UKSSSC/2026",
+ "advt_date": "2026-12-01",
+ "posts_total": 293,
+ "post_breakdown": [
+  {
+   "post": "Assistant Review Officer (Uttarakhand Raj Bhawan/Governor's Secretariat) - Level-7",
+   "count": 1
+  },
+  {
+   "post": "Assistant Review Officer (Uttarakhand Lok Soochna Aayog / State Information Commission, Dehradun) - Level-5",
+   "count": 1
+  },
+  {
+   "post": "Revenue Sub Inspector (Patwari) - DM Chamoli",
+   "count": 21
+  },
+  {
+   "post": "Revenue Sub Inspector (Patwari) - DM Bageshwar",
+   "count": 21
+  },
+  {
+   "post": "Revenue Sub Inspector (Patwari) - DM Pithoragarh",
+   "count": 8
+  },
+  {
+   "post": "Revenue Sub Inspector (Patwari) - DM Pauri",
+   "count": 6
+  },
+  {
+   "post": "Revenue Sub Inspector (Patwari) - DM Nainital",
+   "count": 4
+  },
+  {
+   "post": "Revenue Sub Inspector (Lekhpal) - DM Pauri",
+   "count": 1
+  },
+  {
+   "post": "Revenue Sub Inspector (Lekhpal) - DM Nainital",
+   "count": 1
+  },
+  {
+   "post": "Assistant Social Welfare Officer (Social Welfare Dept.)",
+   "count": 18
+  },
+  {
+   "post": "Assistant Minority Welfare Officer (Minority Welfare Dept.)",
+   "count": 4
+  },
+  {
+   "post": "Hostel Superintendent (Social Welfare Dept.)",
+   "count": 2
+  },
+  {
+   "post": "Office Assistant-III (UJVN Ltd.)",
+   "count": 20
+  },
+  {
+   "post": "Office Assistant-III (Power Transmission Corporation of Uttarakhand Ltd.)",
+   "count": 10
+  },
+  {
+   "post": "Gram Panchayat Vikas Adhikari / Village Panchayat Development Officer (various districts, Panchayati Raj Dept.)",
+   "count": 91
+  },
+  {
+   "post": "Weaving Teacher (Uttarakhand Khadi & Village Industries Board)",
+   "count": 5
+  },
+  {
+   "post": "Bikri Karta / Salesman (Uttarakhand Khadi & Village Industries Board)",
+   "count": 3
+  },
+  {
+   "post": "Supervisor - women only (Women Empowerment & Child Development Dept.)",
+   "count": 76
+  }
+ ],
+ "category_breakdown": [
+  {
+   "category": "Patwari (all 5 districts) - Uttarakhand women horizontal",
+   "count": 15
+  },
+  {
+   "category": "Supervisor - SC",
+   "count": 18
+  },
+  {
+   "category": "Supervisor - ST",
+   "count": 2
+  },
+  {
+   "category": "Supervisor - OBC",
+   "count": 8
+  },
+  {
+   "category": "Supervisor - EWS",
+   "count": 4
+  },
+  {
+   "category": "Supervisor - Unreserved",
+   "count": 44
+  },
+  {
+   "category": "Assistant Social Welfare Officer - SC/OBC/EWS/UR",
+   "count": 18
+  }
+ ],
+ "pay": {
+  "text": "Rs.19,900-63,200 (Level-02) to Rs.44,900-1,42,400 (Level-07), post-wise: ARO Raj Bhawan Level-07; ARO Info Commission, Patwari, Lekhpal, ASWO, AMWO, Hostel Superintendent, Supervisor Rs.29,200-92,300 (Level-05); Office Assistant-III Rs.27,200-86,100 (Level-04); GPVA Rs.25,500-81,100 (Level-04); Weaving Teacher Rs.21,700-69,100 (Level-03); Bikri Karta Rs.19,900-63,200 (Level-02)",
+  "level": "Level-2 to Level-7",
+  "basic_min": 19900,
+  "basic_max": 142400,
+  "scale_type": "state_matrix"
+ },
+ "age": {
+  "cutoff_date": "2026-07-01",
+  "min": 21,
+  "max": [
+   {
+    "category": "Revenue Sub Inspector (Patwari)",
+    "max": 28
+   },
+   {
+    "category": "Revenue Sub Inspector (Lekhpal)",
+    "max": 35
+   },
+   {
+    "category": "All other posts",
+    "max": 42
+   }
+  ],
+  "notes": "Upper age relaxation: 5 years for SC/ST/OBC of Uttarakhand (GO 1399 dt 21.05.2005); 10 years for Divyang of Uttarakhand for Group C; 5 years for dependants of freedom fighters of Uttarakhand; ex-servicemen of Uttarakhand may deduct armed forces service and must then be within 3 years of the upper limit.",
+  "dob_windows": [
+   {
+    "post": "Revenue Sub Inspector (Patwari)",
+    "born_from": "1998-07-02",
+    "born_to": "2005-07-01"
+   },
+   {
+    "post": "Revenue Sub Inspector (Lekhpal)",
+    "born_from": "1991-07-02",
+    "born_to": "2005-07-01"
+   },
+   {
+    "post": "All other posts",
+    "born_from": "1984-07-02",
+    "born_to": "2005-07-01"
+   }
+  ]
+ },
+ "domicile_rule": "For Group C posts outside UKPSC purview the candidate must meet one of: (a) registered at an employment office in Uttarakhand up to the last date; (b) holds Uttarakhand domicile/permanent resident certificate; (c) passed High School and Intermediate (or equivalent) from recognised institutions in Uttarakhand (with exceptions for certain serving employees and permanent residents living outside for livelihood/study); (d) ex-servicemen registered with a District Sainik Kalyan office in Uttarakhand. Reservation (SC/ST/OBC/EWS and horizontal) is only for Uttarakhand categories.",
+ "education": "Graduation is the base. ARO (Raj Bhawan): graduation + Diploma in Computer Science or DOACC 'O' level + Hindi computer typing 4000 key depressions/hour. ARO (Information Commission): graduation + Hindi typing 4000 KDPH on computer (English typing preferred). Patwari/Lekhpal, ASWO, Hostel Superintendent: graduation. AMWO: graduation + computer application certificate, and name registered at an employment office in Uttarakhand. Office Assistant-III (UJVN): graduation, Devanagari knowledge, typing 25 wpm Hindi and 30 wpm English, MS Office. Office Assistant-III (PTCUL): graduation, Hindi 6000 and English 7000 KDPH on computer, one-year computer diploma/certificate. GPVA: graduation + minimum CCC computer certificate. Weaving Teacher: graduation + Khadi weaving training certificate. Bikri Karta: graduation + sales experience certificate from KVIC/Khadi Board-recognised institution. Supervisor (women only): graduation with Sociology/Social Work/Home Science/Nutrition & Child Development/Psychology as a subject. Preference: 2 years Territorial Army or NCC 'B'/'C' certificate.",
+ "physical_standards": [
+  {
+   "group": "Patwari - Male",
+   "height_cm": "168 (5 cm relaxation for hill-origin candidates)",
+   "chest_cm": "84 with minimum 5 cm expansion (5 cm relaxation for hill-origin)",
+   "run": "7 km in 60 minutes"
+  },
+  {
+   "group": "Patwari - Female",
+   "height_cm": "152 (5 cm relaxation for hill-origin candidates); weight minimum 45 kg",
+   "chest_cm": null,
+   "run": "3.5 km in 35 minutes"
+  },
+  {
+   "group": "Lekhpal - Male / Female",
+   "height_cm": null,
+   "chest_cm": null,
+   "run": "Male 7 km in 60 min; Female 3.5 km in 35 min"
+  }
+ ],
+ "selection_stages": [
+  {
+   "stage": "Offline OMR written competitive exam",
+   "details": "100 marks, objective multiple choice, 2 hours, questions related to the post's educational qualification; syllabus Appendix-1 on the Commission website"
+  },
+  {
+   "stage": "Qualifying typing test",
+   "details": "For ARO (Raj Bhawan / Information Commission) and Office Assistant-III (UJVN / PTCUL): 4 times the vacancies on written merit"
+  },
+  {
+   "stage": "Physical standard and physical efficiency test",
+   "details": "For Revenue Sub Inspector (Patwari/Lekhpal) candidates successful in the written exam"
+  },
+  {
+   "stage": "Merit list",
+   "details": "On written exam marks; ties broken by age (older first), then English alphabetical order"
+  }
+ ],
+ "exam_pattern": [
+  {
+   "part": "Objective written exam (post qualification related)",
+   "questions": null,
+   "marks": 100
+  }
+ ],
+ "exam_duration": "2 hours",
+ "negative_marking": "One-fourth of the marks assigned to the question for each wrong answer; multiple answers treated as wrong; whitener/scratching also attracts negative marking; no penalty for unattempted questions",
+ "qualifying_marks": "45% for Unreserved, EWS and OBC; 35% for SC and ST",
+ "fee": [
+  {
+   "category": "Unreserved / Uttarakhand OBC",
+   "amount": "Rs.300"
+  },
+  {
+   "category": "Uttarakhand SC / ST / EWS",
+   "amount": "Rs.150"
+  },
+  {
+   "category": "Uttarakhand Divyang",
+   "amount": "Rs.150"
+  },
+  {
+   "category": "Orphan",
+   "amount": "Nil"
+  }
+ ],
+ "key_dates": [
+  {
+   "event": "Advertisement published",
+   "date": "2026-12-01"
+  },
+  {
+   "event": "Online application starts",
+   "date": "2026-12-11"
+  },
+  {
+   "event": "Online application last date",
+   "date": "2027-01-10"
+  },
+  {
+   "event": "Correction window",
+   "date": "13 to 15 January 2027"
+  },
+  {
+   "event": "Written exam (tentative)",
+   "date": "2027-05-23"
+  }
+ ],
+ "documents": [
+  "High School certificate (name and date of birth verification) - upload",
+  "Aadhaar card, both sides - upload",
+  "Vertical and horizontal reservation category/sub-category certificates in the formats of Appendix 2(a)-(f), 3, 3(a), 3(b)",
+  "Hill-area certificate for relaxation in physical measurement (Patwari/Lekhpal)",
+  "Employment office registration / domicile / Uttarakhand schooling proof as per para 08",
+  "No-objection certificate from employer for serving government/PSU employees (at document verification)",
+  "Thumb impression and signature images (JPG/JPEG)"
+ ],
+ "photo_signature": "Photo is captured as a live photo with face detection (face clearly visible, good light, within frame); signature and left-hand thumb impression uploaded as JPG/JPEG of specified pixel dimensions.",
+ "gotchas": [
+  "Registration uses Aadhaar number, and one Aadhaar can be used only once.",
+  "Only one online application per post - multiple applications for the same post are all cancelled; a cancelled application's fee is not refunded or adjusted.",
+  "Supervisor (76 posts) is for women only; Patwari age limit is just 21-28 years and Lekhpal 21-35.",
+  "Patwari/Lekhpal selected candidates must complete one-year training at their own expense.",
+  "Both the original and second copy of the triplicate OMR sheet must be handed to the invigilator, otherwise the result is made zero.",
+  "Application is complete only when status shows 'Completed' and fee reaches the Commission; reservation and qualification certificates must be held by the last date."
+ ],
+ "page_errors": [
+  "Post #2 and the eligibility line call it 'Assistant Review Officer (Uttarakhand Public Service Commission / UKPSC)'; the notice says Uttarakhand Lok Soochna Aayog (State Information Commission), Dehradun (notice pages 1, 4, 15).",
+  "Page says Assistant Social Welfare Officer needs graduation with Sociology/Social Work/Home Science/Nutrition/Rural Development/Psychology; the notice requires only a graduate degree from a university/deemed university/recognised foreign university (notice page 7). The subject list (without 'Rural Development') belongs to the Supervisor post (notice page 15)."
+ ],
+ "evidence": [
+  {
+   "fact": "Advt 87/UKSSSC/2026 dated 01.12.2026; dates table",
+   "where": "notice page 1"
+  },
+  {
+   "fact": "Post/pay table totalling 293",
+   "where": "notice pages 1-2"
+  },
+  {
+   "fact": "ARO posts, Info Commission, qualifications",
+   "where": "notice pages 3-4"
+  },
+  {
+   "fact": "Patwari 60 posts, 15 women horizontal, age 21-28",
+   "where": "notice pages 4-5"
+  },
+  {
+   "fact": "Patwari physical standards & 7 km run",
+   "where": "notice page 6"
+  },
+  {
+   "fact": "Lekhpal age 21-35; ASWO 18 posts, graduation",
+   "where": "notice pages 6-7"
+  },
+  {
+   "fact": "Supervisor women only 76 posts",
+   "where": "notice pages 14-15"
+  },
+  {
+   "fact": "Exam 100 marks 2 hours, qualifying 45%/35%, typing 4x",
+   "where": "notice page 15"
+  },
+  {
+   "fact": "1/4 negative marking; age cutoff 01.07.2026 and DOB windows",
+   "where": "notice page 16"
+  },
+  {
+   "fact": "Para 08 eligibility (employment office/domicile/schooling)",
+   "where": "notice page 17"
+  },
+  {
+   "fact": "Aadhaar-based registration, live photo",
+   "where": "notice page 22"
+  },
+  {
+   "fact": "Fee table",
+   "where": "notice page 23"
+  }
+ ],
+ "not_found": [
+  "number of questions in written exam",
+  "exam centres",
+  "exact photo/signature pixel sizes (OCR unclear)",
+  "overall category-wise totals for all posts"
+ ]
+}

@@ -1,0 +1,979 @@
+{
+ "slug": "ibps-po",
+ "name": "IBPS PO – Common Recruitment Process for Probationary Officers / Management Trainees",
+ "short": "IBPS PO",
+ "group": "Banking",
+ "order": 10,
+ "body": "Institute of Banking Personnel Selection (IBPS)",
+ "website": "https://www.ibps.in",
+ "tagline": "Become an officer in a public sector bank – free IBPS PO guide: pattern, syllabus, strategy, books and mock tests.",
+ "about": [
+  "IBPS PO is the Common Recruitment Process (CRP PO/MT) run once a year by the Institute of Banking Personnel Selection to select Probationary Officers / Management Trainees for the participating public sector banks – Bank of Baroda, Bank of India, Bank of Maharashtra, Canara Bank, Central Bank of India, Indian Bank, Indian Overseas Bank, Punjab National Bank, Punjab & Sind Bank, UCO Bank and Union Bank of India.",
+  "Selection has four steps: an online Preliminary exam (screening), an online Main exam with objective tests and a descriptive paper, a Personality Test (self-report, mandatory but non-qualifying) and an Interview. The final merit is made from the Main exam and the Interview in the ratio 80:20; Prelims marks are not counted. Selected candidates are provisionally allotted to one of the banks.",
+  "A PO joins in the officer cadre (Junior Management Grade Scale-I) on the pay scale ₹48,480–85,920 (starting basic ₹48,480) plus allowances and perquisites as per the bank's rules, and can rise to senior management through internal promotions. Because one exam opens doors to eleven banks, IBPS PO is among the most popular exams for graduates – speed, accuracy and regular mock practice decide the result."
+ ],
+ "posts": [
+  "Probationary Officer (PO) / Management Trainee (MT) – Junior Management Grade Scale-I in the participating public sector banks"
+ ],
+ "calendar": [
+  [
+   "Notification & online registration",
+   "usually July (CRP PO/MT-XVI: 1–21 July 2026)"
+  ],
+  [
+   "Pre-Exam Training (SC/ST/OBC/minority, if opted)",
+   "usually August"
+  ],
+  [
+   "Preliminary exam",
+   "usually August"
+  ],
+  [
+   "Main exam",
+   "usually October"
+  ],
+  [
+   "Personality Test & Interview",
+   "usually November – December"
+  ],
+  [
+   "Provisional allotment",
+   "usually January of the next year"
+  ]
+ ],
+ "eligibility": {
+  "Qualification": "A degree (graduation) in any discipline from a recognised university or an equivalent qualification. You must already be a graduate (result declared) on the day you register and must state your graduation percentage in the online form.",
+  "Age limit": "20 to 30 years (CRP PO/MT-XVI: as on 01.07.2026). Upper age relaxation: SC/ST 5 years, OBC (Non-Creamy Layer) 3 years, PwBD 10 years, ex-servicemen / commissioned officers with at least 5 years military service 5 years, as per the notification.",
+  "Nationality": "Citizen of India, or a subject of Nepal/Bhutan, or other categories listed in the notification (with an eligibility certificate from the Government of India where required).",
+  "Number of attempts": "IBPS does not fix a limit on attempts for PO; you can apply every year while you meet the age and qualification rules.",
+  "Application fee": "₹175 for SC/ST/PwBD and ₹850 for all others (CRP PO/MT-XVI) – check the latest notification."
+ },
+ "stages": [
+  {
+   "name": "Preliminary Examination (online)",
+   "nature": "Objective, screening only – each test is separately timed and you must clear the cut-off in each test; marks are not counted in the final merit",
+   "papers": [
+    {
+     "paper": "English Language",
+     "questions": 30,
+     "marks": 30,
+     "duration": "20 minutes",
+     "negative": "1/4 of the marks of the question",
+     "note": "Medium: English"
+    },
+    {
+     "paper": "Quantitative Aptitude",
+     "questions": 35,
+     "marks": 30,
+     "duration": "20 minutes",
+     "negative": "1/4 of the marks of the question",
+     "note": "English & Hindi"
+    },
+    {
+     "paper": "Reasoning Ability",
+     "questions": 35,
+     "marks": 40,
+     "duration": "20 minutes",
+     "negative": "1/4 of the marks of the question",
+     "note": "English & Hindi"
+    }
+   ]
+  },
+  {
+   "name": "Main Examination (online)",
+   "nature": "Objective tests (200 marks, 160 minutes) + Descriptive paper (25 marks, 30 minutes) – total 3 hours 10 minutes; minimum score needed in each test and in total",
+   "papers": [
+    {
+     "paper": "Reasoning",
+     "questions": 40,
+     "marks": 60,
+     "duration": "45 minutes",
+     "negative": "1/4 of the marks of the question",
+     "note": "English & Hindi"
+    },
+    {
+     "paper": "General / Economy / Banking Awareness / Digital / Financial Awareness including RBI circulars",
+     "questions": 50,
+     "marks": 60,
+     "duration": "35 minutes",
+     "negative": "1/4 of the marks of the question",
+     "note": "English & Hindi"
+    },
+    {
+     "paper": "English Language",
+     "questions": 40,
+     "marks": 20,
+     "duration": "35 minutes",
+     "negative": "1/4 of the marks of the question",
+     "note": "Medium: English"
+    },
+    {
+     "paper": "Data Analysis & Interpretation",
+     "questions": 40,
+     "marks": 60,
+     "duration": "45 minutes",
+     "negative": "1/4 of the marks of the question",
+     "note": "English & Hindi"
+    },
+    {
+     "paper": "Descriptive Paper (Essay and Comprehension)",
+     "questions": 2,
+     "marks": 25,
+     "duration": "30 minutes",
+     "negative": "Not applicable",
+     "note": "Typed in English; may be based on economic and social issues, banking and technology trends, current events, ethics; may be scored by an automated mechanism"
+    }
+   ]
+  },
+  {
+   "name": "Personality Test (self-report)",
+   "nature": "Non-qualifying but mandatory – your personality profile is placed before the interview panel. May be held in proctored mode or at exam centres.",
+   "papers": []
+  },
+  {
+   "name": "Interview",
+   "nature": "100 marks; minimum 40% (35% for SC/ST/OBC/PwBD). Final score = Main exam : Interview in the ratio 80:20. Conducted by participating banks, coordinated by a nodal bank in each State/UT.",
+   "papers": []
+  }
+ ],
+ "syllabus": [
+  {
+   "paper": "Prelims – English Language",
+   "units": [
+    {
+     "title": "Reading Comprehension",
+     "topics": [
+      "Passages on economy, banking, social issues and science",
+      "Inference, main idea, tone and vocabulary-in-context questions"
+     ]
+    },
+    {
+     "title": "Grammar and usage",
+     "topics": [
+      "Error spotting",
+      "Sentence improvement / phrase replacement",
+      "Fill in the blanks (single and double)",
+      "Word usage and correct sentence selection"
+     ]
+    },
+    {
+     "title": "Verbal ability",
+     "topics": [
+      "Cloze test",
+      "Para jumbles / sentence rearrangement",
+      "Odd sentence out, connectors and word swap"
+     ]
+    }
+   ]
+  },
+  {
+   "paper": "Prelims – Quantitative Aptitude",
+   "units": [
+    {
+     "title": "Calculation-based questions",
+     "topics": [
+      "Simplification and approximation",
+      "Number series (missing and wrong number)",
+      "Quadratic equations – comparing two quantities"
+     ]
+    },
+    {
+     "title": "Data Interpretation",
+     "topics": [
+      "Tables, bar graphs, line graphs and pie charts",
+      "Caselet (paragraph) DI",
+      "Missing-data DI"
+     ]
+    },
+    {
+     "title": "Arithmetic",
+     "topics": [
+      "Percentage, ratio & proportion, averages",
+      "Profit, loss & discount",
+      "Simple and compound interest",
+      "Time & work, pipes & cisterns",
+      "Speed, time & distance, boats & streams",
+      "Mixtures & alligation, ages, partnership",
+      "Mensuration basics, probability, permutation & combination"
+     ]
+    }
+   ]
+  },
+  {
+   "paper": "Prelims – Reasoning Ability",
+   "units": [
+    {
+     "title": "Puzzles and seating arrangement",
+     "topics": [
+      "Linear, circular and square seating",
+      "Floor, box, month/day and scheduling puzzles"
+     ]
+    },
+    {
+     "title": "Other reasoning topics",
+     "topics": [
+      "Syllogism",
+      "Inequality (direct and coded)",
+      "Blood relations",
+      "Direction sense",
+      "Order & ranking",
+      "Coding-decoding",
+      "Alphanumeric series"
+     ]
+    }
+   ]
+  },
+  {
+   "paper": "Mains – Reasoning",
+   "units": [
+    {
+     "title": "Higher-level puzzles and arrangement",
+     "topics": [
+      "Multi-variable and uncertain-number puzzles",
+      "Arrangements combined with blood relation or direction"
+     ]
+    },
+    {
+     "title": "Logical reasoning",
+     "topics": [
+      "Statement and assumption / conclusion / course of action",
+      "Strengthening and weakening arguments, cause and effect",
+      "Syllogism, inequality, coding-decoding",
+      "Data sufficiency",
+      "Input-output (machine input)"
+     ]
+    }
+   ]
+  },
+  {
+   "paper": "Mains – General / Economy / Banking Awareness",
+   "units": [
+    {
+     "title": "Current affairs",
+     "topics": [
+      "National and international news of the last 6–8 months",
+      "Appointments, awards, sports, summits, reports and indices",
+      "Government schemes and budget highlights"
+     ]
+    },
+    {
+     "title": "Banking and financial awareness",
+     "topics": [
+      "RBI – functions, monetary policy tools and recent circulars",
+      "Types of banks, banking terms, NPAs, Basel norms",
+      "Digital payments: UPI, NEFT, RTGS, IMPS, CBDC",
+      "Financial inclusion schemes",
+      "SEBI, IRDAI, PFRDA, NABARD, SIDBI and other regulators"
+     ]
+    },
+    {
+     "title": "Economy",
+     "topics": [
+      "Inflation, GDP, fiscal and monetary policy",
+      "Union Budget and Economic Survey basics",
+      "International bodies: IMF, World Bank, WTO, ADB, NDB"
+     ]
+    },
+    {
+     "title": "Static GK",
+     "topics": [
+      "Headquarters and heads of banks and organisations",
+      "Important national parks, dams, capitals and currencies"
+     ]
+    }
+   ]
+  },
+  {
+   "paper": "Mains – English Language",
+   "units": [
+    {
+     "title": "Reading and vocabulary",
+     "topics": [
+      "Long RC passages with vocabulary",
+      "Cloze test and fillers",
+      "Column-based sentence connection"
+     ]
+    },
+    {
+     "title": "Grammar and sentence structure",
+     "topics": [
+      "Error detection and sentence correction",
+      "Para jumbles, paragraph completion and odd one out",
+      "Phrase replacement and word usage"
+     ]
+    }
+   ]
+  },
+  {
+   "paper": "Mains – Data Analysis & Interpretation",
+   "units": [
+    {
+     "title": "Data Interpretation",
+     "topics": [
+      "Tabular, bar, line, pie and radar charts",
+      "Caselet and arithmetic-based DI",
+      "Data sufficiency"
+     ]
+    },
+    {
+     "title": "Advanced arithmetic",
+     "topics": [
+      "Arithmetic word problems",
+      "Probability, permutation & combination",
+      "Quantity-based comparisons",
+      "Number series and approximation"
+     ]
+    }
+   ]
+  },
+  {
+   "paper": "Mains – Descriptive Paper (Essay and Comprehension)",
+   "units": [
+    {
+     "title": "Essay",
+     "topics": [
+      "Essay on economic, social, banking, technology or ethical issues",
+      "Clear structure: introduction, main points with facts, conclusion"
+     ]
+    },
+    {
+     "title": "Comprehension / précis",
+     "topics": [
+      "Reading a passage and summarising or answering in your own words",
+      "Correct grammar, word limit and typing speed"
+     ]
+    }
+   ]
+  }
+ ],
+ "strategy": {
+  "intro": "IBPS PO rewards speed with accuracy. Most serious aspirants need 5–7 months: build basics first, then shift to sectional and full mocks. Prepare for Prelims and Mains together, because Mains has the same subjects at a higher level plus awareness and a descriptive paper.",
+  "phases": [
+   {
+    "title": "Month 1–2: Basics and speed",
+    "tasks": [
+     "Learn tables up to 30, squares up to 50, cubes up to 25 and fraction–percentage values for fast calculation",
+     "Cover all arithmetic chapters and practise 2 DI sets daily",
+     "Learn every puzzle type and basic reasoning topics",
+     "Read one English editorial daily and note 10 new words"
+    ]
+   },
+   {
+    "title": "Month 3–4: Prelims level practice",
+    "tasks": [
+     "Take one sectional test per subject daily with a strict 20-minute timer",
+     "Attempt a full Prelims mock every 2–3 days and analyse mistakes",
+     "Start daily banking and current affairs reading (last 6 months)"
+    ]
+   },
+   {
+    "title": "Month 5: Mains level",
+    "tasks": [
+     "Practise high-level puzzles, input-output, data sufficiency and arguments",
+     "Solve caselet and missing-data DI daily",
+     "Revise RBI circulars, schemes and financial awareness weekly"
+    ]
+   },
+   {
+    "title": "Final 4–6 weeks: Mocks and descriptive",
+    "tasks": [
+     "Alternate full Prelims and full Mains mocks",
+     "Type one essay and one précis every alternate day within 30 minutes",
+     "Revise your error notebook and current affairs capsules"
+    ]
+   },
+   {
+    "title": "After Mains: Interview",
+    "tasks": [
+     "Prepare introduction, graduation subject, home state and banking basics",
+     "Read about the participating banks, recent banking news and government schemes",
+     "Give at least two mock interviews"
+    ]
+   }
+  ],
+  "tips": [
+   "Each Prelims section has its own 20-minute timer – decide in mocks which question types you will attempt first in every section.",
+   "Reasoning carries 40 marks for 35 questions in Prelims, so puzzles and arrangements deserve the most practice.",
+   "Mains General/Banking Awareness has 50 questions for 60 marks – six months of regular current affairs can make it your highest-scoring section.",
+   "Negative marking is 1/4 of the question's marks; attempt only when you can eliminate at least two options.",
+   "Practise typing the descriptive answers on a computer, since the essay and comprehension are typed, not hand-written.",
+   "Analyse each mock for at least as long as you take to write it; track accuracy section by section."
+  ]
+ },
+ "books": [
+  {
+   "subject": "Quantitative Aptitude",
+   "items": [
+    [
+     "Quantitative Aptitude for Competitive Examinations",
+     "R.S. Aggarwal (S. Chand)"
+    ],
+    [
+     "Fast Track Objective Arithmetic",
+     "Rajesh Verma (Arihant)"
+    ],
+    [
+     "Magical Book on Quicker Maths",
+     "M. Tyra (BSC Publishing)"
+    ],
+    [
+     "Practice Book on Quicker Maths",
+     "M. Tyra & K. Kundan (BSC Publishing)"
+    ]
+   ]
+  },
+  {
+   "subject": "Data Analysis & Interpretation (Mains)",
+   "items": [
+    [
+     "How to Prepare for Data Interpretation for the CAT",
+     "Arun Sharma (McGraw Hill)"
+    ],
+    [
+     "Data Interpretation",
+     "R.S. Aggarwal (S. Chand)"
+    ]
+   ]
+  },
+  {
+   "subject": "Reasoning Ability",
+   "items": [
+    [
+     "A Modern Approach to Verbal & Non-Verbal Reasoning",
+     "R.S. Aggarwal (S. Chand)"
+    ],
+    [
+     "Analytical Reasoning",
+     "M.K. Pandey (BSC Publishing)"
+    ],
+    [
+     "A New Approach to Reasoning Verbal & Non-Verbal",
+     "B.S. Sijwali & Indu Sijwali (Arihant)"
+    ],
+    [
+     "How to Crack Test of Reasoning",
+     "Jaikishan & Premkishan (Arihant)"
+    ]
+   ]
+  },
+  {
+   "subject": "English Language",
+   "items": [
+    [
+     "Objective General English",
+     "S.P. Bakshi (Arihant)"
+    ],
+    [
+     "High School English Grammar & Composition",
+     "Wren & Martin (S. Chand)"
+    ],
+    [
+     "Word Power Made Easy",
+     "Norman Lewis"
+    ],
+    [
+     "Objective English for Competitive Examinations",
+     "Hari Mohan Prasad & Uma Rani Sinha (McGraw Hill)"
+    ],
+    [
+     "English is Easy",
+     "Chetananand Singh (BSC Publishing)"
+    ]
+   ]
+  },
+  {
+   "subject": "Descriptive Paper (Essay & Comprehension)",
+   "items": [
+    [
+     "Descriptive English",
+     "S.P. Bakshi & Richa Sharma (Arihant)"
+    ]
+   ]
+  },
+  {
+   "subject": "General / Economy / Banking Awareness",
+   "items": [
+    [
+     "Banking Awareness",
+     "Arihant Experts (Arihant)"
+    ],
+    [
+     "Banking Awareness",
+     "Disha Experts (Disha Publication)"
+    ],
+    [
+     "Indian Economy",
+     "Ramesh Singh (McGraw Hill)"
+    ],
+    [
+     "Lucent's General Knowledge",
+     "Lucent Publications"
+    ],
+    [
+     "Union Budget and Economic Survey (latest)",
+     "Government of India"
+    ],
+    [
+     "RBI press releases and monetary policy statements",
+     "Reserve Bank of India (rbi.org.in)"
+    ]
+   ]
+  },
+  {
+   "subject": "Complete Guide",
+   "items": [
+    [
+     "IBPS Bank PO/MT Preliminary & Main Exam Guide",
+     "Arihant"
+    ],
+    [
+     "Guide to IBPS & SBI Bank PO Exam",
+     "Disha Experts (Disha Publication)"
+    ]
+   ]
+  },
+  {
+   "subject": "Previous Year Papers",
+   "items": [
+    [
+     "IBPS PO Prelims & Mains Previous Year Solved Papers",
+     "Disha Experts (Disha Publication)"
+    ],
+    [
+     "IBPS Bank PO Preliminary & Main Exam Solved Papers",
+     "Kiran Prakashan"
+    ],
+    [
+     "IBPS PO Prelims & Mains Solved Papers",
+     "Oswaal Books"
+    ]
+   ]
+  },
+  {
+   "subject": "Practice Sets / Mock Papers",
+   "items": [
+    [
+     "IBPS PO Prelims Practice Sets",
+     "Arihant"
+    ],
+    [
+     "IBPS PO Prelims & Mains Practice Sets",
+     "Disha Experts (Disha Publication)"
+    ]
+   ]
+  }
+ ],
+ "notes": [],
+ "mock_exam_keys": [
+  "ibps-po-prelims"
+ ],
+ "mock_topics": [
+  "English Grammar",
+  "English Vocabulary",
+  "Data Interpretation",
+  "Number Series",
+  "Simplification",
+  "Percentage",
+  "Profit & Loss",
+  "Simple Interest",
+  "Ratio & Proportion",
+  "Average",
+  "Time & Work",
+  "Speed Time Distance",
+  "Coding-Decoding",
+  "Blood Relation",
+  "Direction",
+  "Order & Ranking",
+  "Inequality",
+  "Banking",
+  "Economy",
+  "Current Affairs"
+ ],
+ "pyq_keywords": [
+  "IBPS PO"
+ ],
+ "job_search": "IBPS PO",
+ "faqs": [
+  [
+   "What is the age limit for IBPS PO?",
+   "20 to 30 years (as on 1 July for CRP PO/MT-XVI), with 5 years' relaxation for SC/ST, 3 years for OBC (NCL) and 10 years for PwBD, as per the notification."
+  ],
+  [
+   "Can final-year students apply for IBPS PO?",
+   "No. You must already be a graduate with your result declared on the day you register, and you must enter your graduation percentage in the form."
+  ],
+  [
+   "Are Prelims marks counted in the IBPS PO final merit?",
+   "No. Prelims is only a screening test. Final merit is made from the Main exam and the Interview in the ratio 80:20."
+  ],
+  [
+   "Is there sectional cut-off in IBPS PO Prelims?",
+   "Yes. You must clear the minimum cut-off in each of the three tests, and in Mains you need a minimum in each test and in total."
+  ],
+  [
+   "What is the negative marking in IBPS PO?",
+   "One-fourth (0.25) of the marks assigned to the question is deducted for every wrong answer in both Prelims and Mains objective tests. Unanswered questions have no penalty."
+  ],
+  [
+   "What is the Personality Test in IBPS PO?",
+   "A self-report test taken after Mains. It is not qualifying, but appearing in it is compulsory to be called for the interview; your profile is shown to the interview panel."
+  ],
+  [
+   "How many attempts are allowed in IBPS PO?",
+   "IBPS does not set an attempt limit for PO. You can appear every year as long as you meet the age and qualification conditions."
+  ],
+  [
+   "Are Employment Junction IBPS PO mock tests free?",
+   "Yes – the full IBPS PO Prelims mock, topic-wise tests, syllabus and strategy pages are completely free."
+  ]
+ ],
+ "sources": [
+  "https://www.ibps.in/wp-content/uploads/Detailed-Notification_CRP-PO-XVI_Final_V1_30.06.2026.pdf",
+  "https://www.ibps.in"
+ ],
+ "last_checked": "2026-11-29",
+ "linked_notes": [
+  [
+   "ssc-cgl",
+   "quantitative-aptitude"
+  ],
+  [
+   "ssc-cgl",
+   "english-grammar"
+  ]
+ ],
+ "deep": {
+  "syllabus": {
+   "intro": [
+    "The IBPS PO syllabus has the same subject names in Prelims and Mains, but the marks are spread very differently. In Prelims (CRP PO/MT-XVI) Reasoning gives 40 marks for 35 questions while Quantitative Aptitude gives only 30 marks for 35 questions. In Mains, Reasoning, Data Analysis & Interpretation and General/Economy/Banking Awareness carry 60 marks each, while English has 40 questions for only 20 marks. Your study hours should follow these marks, not the length of the syllabus list.",
+    "Prelims topics are a subset of Mains topics, so one preparation serves both. What Mains adds is the awareness test (including RBI circulars and digital banking), higher-level puzzles, logical reasoning such as arguments and courses of action, data sufficiency, radar and missing-data DI, and a typed Descriptive Paper with an essay and a comprehension. The descriptive topics, as per the notification, may come from economic and social issues, banking and technology trends, current events and ethics."
+   ],
+   "sections": [
+    {
+     "h": "Topic priority for IBPS PO",
+     "points": [
+      "High: puzzles and seating arrangement – they usually make up most of Prelims Reasoning and a large share of the 60-mark Mains Reasoning test.",
+      "High: Data Interpretation in all forms – tables, bar, line, pie, caselet, missing-data and radar – which drives both Prelims Quant and the 60-mark Mains DAI test.",
+      "High: banking and economy – RBI policy, recent circulars, NPAs, Basel norms, digital payments and government schemes – for the 50-question, 60-mark awareness test.",
+      "Medium: number series, quadratic equations or quantity comparison, simplification and arithmetic word problems.",
+      "Medium: reading comprehension, cloze test, para jumbles and error detection – English is low on Mains marks but has a sectional minimum.",
+      "Low: small reasoning blocks such as direction, blood relation and order and ranking, usually asked inside puzzles rather than alone."
+     ]
+    },
+    {
+     "h": "How Prelims and Mains overlap",
+     "points": [
+      "Arithmetic and DI from Prelims grow into lengthy caselets and data sufficiency in Mains DAI.",
+      "Prelims puzzles become multi-variable and uncertain-number puzzles in Mains, often combined with blood relation or direction.",
+      "Syllogism and inequality move from direct to coded or 'only a few' forms in Mains.",
+      "English topics stay the same, but Mains passages are longer and often based on economy or technology – useful reading for the essay too.",
+      "Awareness and the descriptive paper share the same base: the economy and banking news you read daily gives you content for essay points."
+     ]
+    },
+    {
+     "h": "Topics candidates skip but should not",
+     "points": [
+      "RBI circulars: the awareness test name itself mentions them; read the RBI press releases page weekly.",
+      "Logical reasoning (assumptions, arguments, courses of action, cause and effect): asked in Mains and harder to rush in the last month.",
+      "Data sufficiency in both Reasoning and DAI: regular in Mains and quick to learn with a fixed method.",
+      "Typing practice for the descriptive paper: the essay and comprehension are typed in English within 30 minutes."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "Is the IBPS PO syllabus the same as IBPS Clerk?",
+     "The base topics are similar, but IBPS PO is set at a higher level. PO Mains adds Data Analysis & Interpretation, logical reasoning such as arguments, a wider economy syllabus with RBI circulars, a descriptive paper, a personality test and an interview, none of which IBPS Clerk has."
+    ],
+    [
+     "Is computer awareness part of IBPS PO?",
+     "IBPS PO Mains has no separate computer test in CRP PO/MT-XVI. However, the awareness test includes digital and financial awareness, so topics like UPI, CBDC, cyber security in banking and digital lending guidelines can appear there."
+    ],
+    [
+     "What topics come in the IBPS PO descriptive paper?",
+     "The notification says the essay and comprehension may be broadly based on economic and social issues, emerging trends in banking and technology, current events and ethics. Typical themes include digital banking, financial inclusion, climate finance and AI in finance, but no fixed list is given."
+    ],
+    [
+     "Which subject should I start with for IBPS PO?",
+     "Start with quant basics and puzzles together, as they need the longest practice. Begin reading banking news and an editorial from week one. Leave the descriptive paper for the last two months, but begin typing practice early if your typing is slow."
+    ]
+   ]
+  },
+  "exam-pattern": {
+   "intro": [
+    "IBPS PO has four steps: online Prelims, online Mains, a self-report Personality Test and an Interview. Prelims (100 questions, 60 minutes) has English 30 questions/30 marks, Quantitative Aptitude 35/30 and Reasoning 35/40, each in its own 20-minute window with its own cut-off. Mains has four objective tests – Reasoning 40/60 in 45 minutes, Awareness 50/60 in 35 minutes, English 40/20 in 35 minutes and DAI 40/60 in 45 minutes – plus a 25-mark Descriptive Paper of 30 minutes.",
+    "Only Mains and Interview marks build the final merit, in the ratio 80:20. The interview is out of 100 with a minimum of 40 percent (35 percent for SC/ST/OBC/PwBD). The Personality Test is not qualifying but you must take it to be interviewed, and your profile is shown to the panel. Mains needs a minimum in each test and in total. Session scores are normalised by the equi-percentile method, and equal scores are ranked by age, the older candidate first."
+   ],
+   "sections": [
+    {
+     "h": "What each Mains test really checks",
+     "points": [
+      "Reasoning (60 marks): long puzzles and logical reasoning; it rewards picking the right sets more than raw speed.",
+      "General/Economy/Banking Awareness (60 marks, 35 minutes): recall of six to eight months of banking and economy news; about 40 seconds per question.",
+      "English (20 marks): long RC and verbal ability, but each question is worth only 0.5 mark; aim for the sectional minimum safely rather than maximum marks.",
+      "Data Analysis & Interpretation (60 marks, 45 minutes): calculation-heavy DI and data sufficiency; 1.5 marks per question.",
+      "Descriptive Paper (25 marks): an essay and a comprehension, typed in English, and it may be scored by a validated automated mechanism."
+     ]
+    },
+    {
+     "h": "Negative marking values per section",
+     "points": [
+      "The penalty is one-fourth of the marks of the question, so it differs by section.",
+      "Prelims Quant: about 0.86 mark per question, so a wrong answer costs about 0.21.",
+      "Prelims Reasoning: about 1.14 marks per question, so a wrong answer costs about 0.29.",
+      "Mains Reasoning and DAI: 1.5 marks per question, so a wrong answer costs 0.375.",
+      "Mains Awareness: 1.2 marks per question, wrong answer costs 0.3; Mains English: 0.5 per question, wrong answer costs 0.125."
+     ]
+    },
+    {
+     "h": "Time management per section",
+     "points": [
+      "Prelims Reasoning: do inequality, syllogism and coding in the first 7–8 minutes, then two puzzles; this test has the most marks.",
+      "Prelims Quant: quadratic equations and series first, then one DI set; leave lengthy arithmetic.",
+      "Mains Awareness: one fast pass in about 25 minutes, then review marked questions.",
+      "Mains DAI: read all DI sets first and start with the one having the simplest numbers.",
+      "Descriptive: about 18 minutes for the essay and 12 for the comprehension, with 2 minutes to check spelling."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "Are IBPS PO Prelims marks counted in the final result?",
+     "No. Prelims only screens candidates for Mains. The notification states that only Online Main examination marks are used for shortlisting for the personality test and interview and for final merit, combined with interview marks in the ratio 80:20."
+    ],
+    [
+     "Is the IBPS PO Personality Test qualifying?",
+     "No, it is non-qualifying, but appearing in it is mandatory to be eligible for the interview. It is a self-report test and the resulting profile is placed before the interview panel. It may be held in proctored mode or at exam centres."
+    ],
+    [
+     "What is the minimum qualifying mark in the IBPS PO interview?",
+     "The interview is of 100 marks. The minimum qualifying mark is not less than 40 percent, and 35 percent for SC/ST/OBC/PwBD candidates. Interview scores of candidates who fail to qualify are not disclosed."
+    ],
+    [
+     "Why does IBPS PO Mains English carry only 20 marks?",
+     "IBPS fixed 20 marks for 40 English questions in CRP PO/MT-XVI, so each question is worth half a mark. You still need the sectional minimum, so attempt carefully, but spend more preparation time on the 60-mark tests."
+    ]
+   ]
+  },
+  "eligibility": {
+   "intro": [
+    "IBPS PO has one post – Probationary Officer / Management Trainee in Scale-I – so the conditions are the same for every bank and there is no branch-wise difference. You need a degree in any discipline, with the result declared on or before 21.07.2026 for CRP PO/MT-XVI, and you must enter your graduation percentage in the form. There is no minimum percentage and no State/UT language condition, unlike IBPS Clerk.",
+    "Age is counted as on 01.07.2026 for CRP PO/MT-XVI. The range is 20 to 30 years, meaning you must be born not earlier than 02.07.1996 and not later than 01.07.2006, both dates included. Example: a candidate born on 10.11.1995 is over-age as General, but an SC candidate with the same date of birth is eligible, because the 5-year relaxation moves the earliest allowed birth date back to 02.07.1991."
+   ],
+   "sections": [
+    {
+     "h": "Age relaxation and attempts",
+     "points": [
+      "SC/ST 5 years, OBC (Non-Creamy Layer) 3 years, PwBD 10 years, and ex-servicemen or commissioned officers with at least 5 years of military service 5 years.",
+      "The SC/ST/OBC (NCL) relaxation can be added to only one other relaxation, such as PwBD or ex-servicemen, as per the notification.",
+      "IBPS fixes no attempt limit for PO, so the age limit is the only real cap.",
+      "Serving defence personnel must give a certificate that they will be released on or before the date in the notification (20.07.2027 for this cycle)."
+     ]
+    },
+    {
+     "h": "Qualification points that cause rejection",
+     "points": [
+      "Final-year students cannot apply; a result declared after 21.07.2026 makes you ineligible even if you pass later.",
+      "Percentage is calculated on all subjects of all years, and fractions are ignored, so 59.99 percent is treated as below 60.",
+      "CGPA must be converted to percentage by the university's own norm, with its certificate shown at the interview.",
+      "OBC creamy-layer candidates, or those whose caste is not in the Central list, must apply as General.",
+      "EWS needs a valid Income and Asset Certificate from a notified authority in the Government format."
+     ]
+    },
+    {
+     "h": "Documents needed at the interview",
+     "points": [
+      "Interview call letter and the system-generated printout of the online application.",
+      "Proof of date of birth (birth certificate or Class 10 certificate) and graduation mark sheets or certificates with result date.",
+      "Caste, EWS or disability certificate in the prescribed format, and scribe details if a scribe was used.",
+      "Photo ID in original; ex-servicemen need the discharge book and pension payment order.",
+      "Soft copies of these documents must also be uploaded through the link given on ibps.in before the interview."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "Is there an attempt limit in IBPS PO?",
+     "No. IBPS has not fixed any number of attempts for PO. You can apply in every cycle while you are within the age limit on the cut-off date and meet the other conditions. SBI PO, by contrast, does limit attempts."
+    ],
+    [
+     "How do I check my age eligibility for IBPS PO?",
+     "Use the cut-off date in the latest notification – 01.07.2026 for CRP PO/MT-XVI. General candidates must be born between 02.07.1996 and 01.07.2006. Subtract the relaxation years of your category from the earlier date to get your own range."
+    ],
+    [
+     "Is there a minimum graduation percentage for IBPS PO?",
+     "No minimum percentage is required. You only need to be a graduate with the result declared by the last date of registration and to state your percentage correctly in the form, because it is checked against your mark sheets."
+    ],
+    [
+     "Do I need to know a local language for IBPS PO?",
+     "No. Unlike IBPS Clerk, the PO notification has no State/UT-wise language test. The notification describes PO as an all-India cadre, so the allotted bank may post you anywhere in India or abroad at its discretion."
+    ]
+   ]
+  },
+  "preparation-strategy": {
+   "intro": [
+    "IBPS PO preparation has three layers that need different methods: speed for Prelims, depth for Mains (DAI, logical reasoning, awareness) and expression for the descriptive paper and interview. Prelims is usually in August and Mains in October, so after the Prelims result there is very little time. Build all three layers together from the start, giving the largest share to DI and puzzles, which together carry 120 of the 200 objective Mains marks.",
+    "Use previous papers of IBPS PO to judge level, not to memorise questions. Memory-based papers of the last three cycles show how far puzzle difficulty and DI calculation have moved, and which logical reasoning types appear. Solve one old Prelims paper in the first month to see your gap, and re-solve all of them under real timing in the last month. For Mains, note how many awareness questions came from RBI circulars and schemes."
+   ],
+   "sections": [
+    {
+     "h": "Sample daily timetable",
+     "points": [
+      "Full-time (8–9 hours): 2.5 hours DI and quant, 2.5 hours puzzles and logical reasoning, 1 hour English reading, 1.5 hours banking and economy, 30 minutes typing an essay or précis on alternate days.",
+      "Working aspirant (3–4 hours): 1 hour DI or puzzles before work, 30–40 minutes of banking news during the commute, 2 hours in the evening for one sectional test and its analysis.",
+      "Weekends: one full Prelims mock and one Mains section (DAI or Reasoning), plus a weekly awareness revision.",
+      "Keep one fixed day for typing a 250-word essay in 18–20 minutes on a banking or economy topic."
+     ]
+    },
+    {
+     "h": "First attempt vs repeat attempt",
+     "points": [
+      "First attempt: two months of basics before full mocks – all arithmetic, every puzzle type and calculation speed.",
+      "First attempt: start banking awareness on day one; it is the test most first-timers under-prepare.",
+      "Repeat attempt: if you cleared Mains but not the final list, raise your Mains score in the 60-mark tests and prepare the interview seriously, since it is 20 percent of the merit.",
+      "Repeat attempt: if you failed a sectional cut-off, train that section daily with timed sets, even if it is your favourite subject.",
+      "Both: IBPS PO, SBI PO and RRB PO share most of the syllabus, so one plan can cover all with exam-specific mocks."
+     ]
+    },
+    {
+     "h": "Last 30 days plan",
+     "points": [
+      "Days 1–15: a full Prelims mock daily or on alternate days, with analysis.",
+      "Days 16–30: alternate Prelims mocks with Mains sectionals in DAI and Reasoning.",
+      "Revise six to eight months of banking news, RBI announcements and schemes from your own notes twice.",
+      "Type three essays and three comprehension answers in the last two weeks."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "How many months are needed for IBPS PO?",
+     "Most serious aspirants need 5–7 months, and working aspirants often 8–9. Basics take about two months; after that, sectional tests, full mocks, banking news and descriptive practice run together until the exam."
+    ],
+    [
+     "When should I start preparing for the IBPS PO interview?",
+     "Start soon after Mains, as the interview usually comes within one to two months. Prepare your introduction, graduation subject, home state, the participating banks and current banking issues, and give at least two mock interviews."
+    ],
+    [
+     "How do I prepare for the IBPS PO descriptive paper?",
+     "Read one economy or banking editorial daily and note points. From two months before Mains, type an essay and a comprehension answer twice a week within 30 minutes, then check grammar and structure. Keep sentences simple and paragraphs short."
+    ],
+    [
+     "Can I prepare for IBPS PO and SBI PO together?",
+     "Yes. The subjects overlap heavily, but the patterns differ: SBI PO Prelims has 40 English questions, and SBI PO Mains has computer aptitude and a different descriptive test. Take exam-specific mocks for each in the final month."
+    ]
+   ]
+  },
+  "books": {
+   "intro": [
+    "IBPS PO needs fewer books than many people buy. R.S. Aggarwal and Rajesh Verma are good for arithmetic methods, but they are not enough for the DI level of IBPS PO Mains, which comes mostly from practice sets and mocks. M.K. Pandey is the most useful reasoning book because of its puzzle and logical reasoning chapters. For English, daily reading of editorials helps both RC and the descriptive paper.",
+    "Read in this order: calculation methods (M. Tyra's speed chapters), arithmetic from R.S. Aggarwal or Rajesh Verma, puzzles and logical reasoning from M.K. Pandey, grammar from S.P. Bakshi, then vocabulary from Norman Lewis. Banking and economy should come from official sources – the Union Budget, Economic Survey highlights and RBI press releases – which match the CRP PO/MT-XVI awareness test that names RBI circulars directly."
+   ],
+   "sections": [
+    {
+     "h": "How to use each book for IBPS PO",
+     "points": [
+      "R.S. Aggarwal, Quantitative Aptitude: arithmetic chapters, probability and permutation-combination; skip trigonometry, heights and distances and logarithms.",
+      "Rajesh Verma, Fast Track Objective Arithmetic: good for word problems and short methods; solve the exercises after each chapter in a timed way.",
+      "M. Tyra: use the calculation and approximation chapters for speed; leave the rest.",
+      "M.K. Pandey, Analytical Reasoning: puzzles, seating arrangement, input-output, data sufficiency, statements and arguments.",
+      "R.S. Aggarwal Reasoning: verbal chapters only for basic topics; skip non-verbal figure series.",
+      "S.P. Bakshi and Wren & Martin: grammar rules for error detection and phrase replacement; skip composition."
+     ]
+    },
+    {
+     "h": "Free official resources",
+     "points": [
+      "rbi.org.in: monetary policy statements, press releases and notifications – the source of 'RBI circulars' questions.",
+      "indiabudget.gov.in: Budget speech highlights and the Economic Survey summary chapter.",
+      "pib.gov.in: scheme launches, appointments and summits.",
+      "ibps.in: the CRP PO/MT notification, information handouts and your scorecard.",
+      "NCERT Class 11–12 Economics (Indian Economic Development and Macroeconomics) for basic terms used in essays."
+     ]
+    },
+    {
+     "h": "What is enough",
+     "points": [
+      "One arithmetic book, one reasoning book, one grammar book and your own banking notes are enough for most candidates.",
+      "For DI, books are only the start; real DI preparation is 2–3 timed sets a day from mocks.",
+      "For awareness, six to eight months of short notes revised three times is enough; do not chase every capsule.",
+      "For the descriptive paper, 15–20 typed essays and comprehensions checked carefully are enough."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "Which is the best book for IBPS PO DI?",
+     "No single book covers Mains DI well. Learn basic DI and percentage from R.S. Aggarwal or Rajesh Verma, then practise daily DI sets from mocks and sectional tests, including caselet, missing-data and radar charts, under a timer."
+    ],
+    [
+     "Do I need a separate book for the IBPS PO descriptive paper?",
+     "Not necessarily. Reading economy editorials and typing your own answers is more useful than a book of model essays. Wren & Martin can help with grammar if you make frequent errors."
+    ],
+    [
+     "Is Lucent's General Knowledge useful for IBPS PO?",
+     "Only a little. IBPS PO awareness is mostly banking, economy and current news. Lucent helps with static facts like headquarters and important days, but RBI, PIB and Budget sources matter much more."
+    ],
+    [
+     "Should I read NCERT books for IBPS PO?",
+     "They are optional. NCERT Class 11–12 Economics helps you understand terms like inflation, fiscal deficit and repo rate, which are useful for awareness and essays. You do not need history, geography or science NCERTs."
+    ]
+   ]
+  },
+  "mock-tests": {
+   "intro": [
+    "Start IBPS PO full mocks after about two months of basics, once you can solve all puzzle types and simple DI sets. Before that, use topic tests to build accuracy. The separate 20-minute timers mean every Prelims section is a mini exam, and Reasoning carries 40 marks, so mocks are mainly about learning which sets to start and which to leave.",
+    "On this page you get three free full-length IBPS PO Prelims mocks of 100 questions in the CRP PO/MT-XVI pattern, and topic-wise tests in DI, number series, simplification, arithmetic, coding, blood relation, direction, ranking, inequality, grammar, vocabulary, banking, economy and current affairs. Take the full mocks in the last six to eight weeks and use topic tests to fix weak areas found in analysis."
+   ],
+   "sections": [
+    {
+     "h": "How many mocks and when",
+     "points": [
+      "Months 3–4: two or three full Prelims mocks a week, sectional tests on other days.",
+      "Final month before Prelims: a full mock daily or on alternate days; many aspirants take 40–50 Prelims mocks in total.",
+      "From Prelims to Mains: 10–15 full Mains mocks of 3 hours 10 minutes, including the descriptive part, for stamina.",
+      "Weekly awareness quizzes from about the third month."
+     ]
+    },
+    {
+     "h": "How to analyse an IBPS PO mock",
+     "points": [
+      "Note attempts, accuracy and time for each section separately, as every section has a cut-off.",
+      "In Reasoning, list puzzles that took more than 8 minutes and find the step where you lost time.",
+      "In Quant, separate DI errors (calculation) from arithmetic errors (concept).",
+      "In English, note which question types cost you the most negative marks.",
+      "Re-solve the questions you left, without the timer, the next day."
+     ]
+    },
+    {
+     "h": "Attempt strategy for this pattern",
+     "points": [
+      "Prelims Reasoning (40 marks): target 25–30 attempts with high accuracy; it often decides selection to Mains.",
+      "Prelims Quant: aim for 22–28 attempts; skip DI sets with large numbers.",
+      "Prelims English: 22–26 attempts; avoid guessing in long RC inference questions.",
+      "Mains English is only 0.5 mark per question, so do not over-spend time there.",
+      "Mains Awareness: a guess between two options is reasonable; among five, skip."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "Are the IBPS PO mock tests here free?",
+     "Yes. The three full-length IBPS PO Prelims mocks and all topic-wise tests on this page are free. The full mocks follow the CRP PO/MT-XVI Prelims structure of English 30, Quantitative Aptitude 35 and Reasoning 35 questions."
+    ],
+    [
+     "When should I start full IBPS PO mocks?",
+     "After about two months of basics, when you have covered all puzzle types, basic DI and grammar. Taking full mocks too early only shows a low score without helping you improve. Use topic tests until then."
+    ],
+    [
+     "What should I do if I keep failing the English section in mocks?",
+     "Read one editorial daily, practise RC with a timer, and learn the common grammar rules behind error detection. Attempt fewer questions with higher accuracy, since every Prelims section has its own cut-off."
+    ],
+    [
+     "Do you have IBPS PO Mains mocks?",
+     "This page lists the free Prelims full mocks and topic tests. For Mains, combine the free banking, economy and DI topic tests with timed Mains-level reasoning and DAI sets from your books and previous papers."
+    ]
+   ]
+  }
+ }
+}

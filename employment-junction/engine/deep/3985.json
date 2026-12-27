@@ -1,0 +1,244 @@
+{
+ "id": 3985,
+ "source_url": "https://npcrecruitments.in/Home/Final%20Detailed%20Advertisement%20(English,%20v7%20of%2027.11.2026)%20%E2%80%93%20PDF%20to%20be%20sent%20by%20NPC.pdf",
+ "org_full": "National Productivity Council (NPC)",
+ "org_about": "National Productivity Council, established in 1958, is an autonomous organization under the Department for Promotion of Industry & Internal Trade (DPIIT), Ministry of Commerce and Industry, Government of India. It provides consultancy, research and training in productivity and is a constituent of the Asian Productivity Organization (APO), Tokyo. Its headquarters is Utpadakta Bhavan, Lodhi Road, New Delhi.",
+ "state": "All India",
+ "posting_area": "NPC Headquarters (New Delhi) or any of its offices anywhere in India",
+ "advt_no": "NPC/TA/1/2026",
+ "advt_date": "2026-11-28",
+ "posts_total": 15,
+ "post_breakdown": [
+  {
+   "post": "Technical Assistant (Accounts)",
+   "count": 10
+  },
+  {
+   "post": "Technical Assistant",
+   "count": 5
+  }
+ ],
+ "category_breakdown": [
+  {
+   "category": "UR",
+   "count": 10
+  },
+  {
+   "category": "OBC (NCL)",
+   "count": 3
+  },
+  {
+   "category": "SC",
+   "count": 1
+  },
+  {
+   "category": "EWS",
+   "count": 1
+  },
+  {
+   "category": "PwBD (OA/OL) earmarked, horizontal (1 in each post)",
+   "count": 2
+  }
+ ],
+ "pay": {
+  "text": "Group 'B', Pay Level-6 of the 7th CPC Pay Matrix: Rs. 35,400-1,12,400, plus allowances as admissible under NPC rules; National Pension System",
+  "level": "Level-6",
+  "basic_min": 35400,
+  "basic_max": 112400,
+  "scale_type": "central_7cpc"
+ },
+ "age": {
+  "cutoff_date": "2026-12-28",
+  "min": null,
+  "max": [
+   {
+    "category": "UR/EWS",
+    "max": 30
+   },
+   {
+    "category": "OBC (NCL) (reserved vacancies only)",
+    "max": 33
+   },
+   {
+    "category": "SC (reserved vacancies only)",
+    "max": 35
+   },
+   {
+    "category": "PwBD UR",
+    "max": 40
+   },
+   {
+    "category": "PwBD OBC (NCL)",
+    "max": 43
+   },
+   {
+    "category": "PwBD SC",
+    "max": 45
+   },
+   {
+    "category": "Departmental (regular NPC, 3 yrs service)",
+    "max": 35
+   },
+   {
+    "category": "NPC contractual employees",
+    "max": 35
+   }
+  ],
+  "notes": "Born not before 29 December 1996. Contractual NPC relaxation equals qualifying contract years (180+ days each) between 29.12.2021 and 28.12.2026, max 5; one-time, not added to any other relaxation. No relaxation for EWS."
+ },
+ "domicile_rule": "Indian nationals only; no domicile restriction. Categories with no reserved vacancy (ST for both posts; SC and EWS for Technical Assistant) may apply against UR vacancies without age relaxation. No Ex-Servicemen reservation.",
+ "education": "Technical Assistant (Accounts): Degree in Commerce + 5 years in accounts/finance/audit/taxation/budget work in Central/State Govt, PSU or autonomous body; desirable PG in Commerce or CA/CMA Intermediate. Technical Assistant: Degree in Arts/Science/Commerce/Management + 5 years administrative/office work (noting & drafting, establishment, procurement, records) in Central/State Govt, PSU or autonomous body; desirable PG in any discipline. Only full-time paid experience after the essential qualification counts.",
+ "physical_standards": null,
+ "selection_stages": [
+  {
+   "stage": "Phase-I (Preliminary) CBT",
+   "details": "120 MCQs, 120 marks, 120 minutes, separate paper per post; screening only; shortlist 1:12 (120 for TA (Accounts), 60 for TA)"
+  },
+  {
+   "stage": "Phase-II (a) Descriptive Examination",
+   "details": "Pen-and-paper, 100 marks, 120 minutes, separate per post; final merit; no re-evaluation"
+  },
+  {
+   "stage": "Phase-II (b) Digital Competency (IT Practical) Test",
+   "details": "100 marks, 60 minutes, qualifying: MS-Word 20/40, MS-Excel 20/40, MS-PowerPoint 10/20"
+  },
+  {
+   "stage": "Document verification and medical fitness",
+   "details": "Before offer of appointment; no interview"
+  }
+ ],
+ "exam_pattern": [
+  {
+   "part": "General Awareness",
+   "questions": 20,
+   "marks": 20
+  },
+  {
+   "part": "Mental Ability & Reasoning",
+   "questions": 20,
+   "marks": 20
+  },
+  {
+   "part": "Numerical Ability, Data Interpretation & Basic Computer Knowledge",
+   "questions": 20,
+   "marks": 20
+  },
+  {
+   "part": "English Language",
+   "questions": 20,
+   "marks": 20
+  },
+  {
+   "part": "Domain Knowledge of the post",
+   "questions": 40,
+   "marks": 40
+  }
+ ],
+ "exam_duration": "Phase-I 120 minutes; Phase-II descriptive 120 minutes; IT test 60 minutes",
+ "negative_marking": "0.25 mark per wrong answer in Phase-I; none for unanswered",
+ "qualifying_marks": "IT test: MS-Word 20/40, MS-Excel 20/40, MS-PowerPoint 10/20 (each package)",
+ "fee": [
+  {
+   "category": "UR/OBC (NCL)/EWS male - one post",
+   "amount": "Rs. 1,000"
+  },
+  {
+   "category": "UR/OBC (NCL)/EWS male - both posts",
+   "amount": "Rs. 2,000"
+  },
+  {
+   "category": "Women (all categories), SC, ST, PwBD",
+   "amount": "Exempted"
+  }
+ ],
+ "key_dates": [
+  {
+   "event": "Advertisement date",
+   "date": "2026-11-28"
+  },
+  {
+   "event": "Online registration opens (10:00 hrs)",
+   "date": "2026-11-28"
+  },
+  {
+   "event": "Closing of registration and fee payment (17:00 hrs)",
+   "date": "2026-12-28"
+  },
+  {
+   "event": "Phase-I examination (tentative)",
+   "date": "2027-01-24"
+  },
+  {
+   "event": "Phase-II descriptive paper(s) and IT test (tentative)",
+   "date": "March 2027"
+  }
+ ],
+ "documents": [
+  "Colour passport photo (not older than 3 months)",
+  "Signature",
+  "DOB proof (Birth certificate or Class X)",
+  "Class XII certificate and mark sheet",
+  "Graduation degree and mark sheets (single file, chronological)",
+  "PG / CA or CMA Intermediate certificate (if any)",
+  "All experience certificates (single file, chronological)",
+  "SC/ST/OBC (NCL)/EWS certificate (if applicable)",
+  "PwBD certificate/UDID and Annexure-II limitation-to-write certificate (if scribe)",
+  "Identity proof (Aadhaar/Voter ID/Passport/Driving Licence)",
+  "NOC from present employer (or proof employer informed)",
+  "NPC contract service certificate (if claiming contractual relaxation)"
+ ],
+ "photo_signature": "Photo: colour, light/white background, 139x179 pixels, 200 dpi, max 500 KB, taken within 3 months. Signature: dark blue/black ink on white paper, 140x60 pixels, 200 dpi, max 500 KB.",
+ "gotchas": [
+  "Experience must be 5 years in a Central/State Govt, PSU or autonomous body; internship, articleship, apprenticeship, part-time or honorary work does not count.",
+  "Name, date of birth and gender must match the Class X certificate at registration.",
+  "No correction window after Final Submit; if multiple applications for the same post, only the last complete one counts.",
+  "Applying for both posts requires choosing a first-preference post; declining the offered post forfeits both.",
+  "OBC certificate and EWS Income & Asset Certificate (FY 2026-27) must be issued on or before 28.12.2026.",
+  "Phase-I marks are screening only; final merit is on the Phase-II descriptive paper among those who pass all three IT packages."
+ ],
+ "page_errors": [
+  "Page gives Phase-II Descriptive + Digital Competency Test date as '13-14 March 2027 (tentative)' - the notice only says 'March 2027 (tentative)' for both (notice page 10, para 7.8)."
+ ],
+ "evidence": [
+  {
+   "fact": "Advt NPC/TA/1/2026 dated 28.11.2026",
+   "where": "notice page 1"
+  },
+  {
+   "fact": "Vacancies 10 + 5 with category split; PwBD OA/OL",
+   "where": "notice page 1"
+  },
+  {
+   "fact": "Qualification and experience",
+   "where": "notice page 2"
+  },
+  {
+   "fact": "Age 30 on 28.12.2026 and relaxations",
+   "where": "notice pages 2-4"
+  },
+  {
+   "fact": "Fee table",
+   "where": "notice pages 5-6"
+  },
+  {
+   "fact": "Photo/signature specs",
+   "where": "notice page 7"
+  },
+  {
+   "fact": "Scheme of exam, sections, negative marking, 1:12 shortlist",
+   "where": "notice pages 7-8"
+  },
+  {
+   "fact": "IT test qualifying marks; tie-break",
+   "where": "notice page 9"
+  },
+  {
+   "fact": "Pay, probation 2 yrs, posting anywhere in India, dates",
+   "where": "notice page 10"
+  }
+ ],
+ "not_found": [
+  "Exact Phase-II dates",
+  "Number of ST posts (none advertised)"
+ ]
+}

@@ -1,0 +1,102 @@
+{
+ "id": 7368,
+ "source_url": "https://iitmandi.ac.in/recruitment/Advertisement_2026_Assistant%20Professor_SCEE.pdf",
+ "org_full": "Indian Institute of Technology Mandi",
+ "org_about": "IIT Mandi is an Indian Institute of Technology at Mandi 175 075, Himachal Pradesh. Recruitment policies for IITs as stipulated by the Government of India apply. This advertisement is for faculty in its School of Computing and Electrical Engineering (SCEE).",
+ "state": "Himachal Pradesh",
+ "posting_area": "School of Computing and Electrical Engineering, IIT Mandi, Himachal Pradesh",
+ "advt_no": "IIT Mandi/Fac./Recruit./Specific/SCEE/2026/01",
+ "advt_date": "2026-12-09",
+ "posts_total": null,
+ "post_breakdown": [
+  {
+   "post": "Assistant Professor (Grade-I/Grade-II), SCEE - areas: Quantum Computing; Foundations of AI, Applied AI (NLP, Agentic Systems, Computer Vision), HCI; Electric Transportation; VLSI; Mathematical Control Theory; Signal Processing and Optical Communications",
+   "count": null
+  }
+ ],
+ "category_breakdown": null,
+ "pay": {
+  "text": "Starting Basic Pay Range Rs. 84,700/- to Rs.1,01,500/- (Pay structure as per 7th CPC; basic pay fixed based on relevant post-Ph.D. experience)",
+  "level": "7th CPC Assistant Professor Grade-I/Grade-II",
+  "basic_min": 84700,
+  "basic_max": 101500,
+  "scale_type": "central_7cpc"
+ },
+ "age": {
+  "cutoff_date": null,
+  "min": null,
+  "max": [],
+  "notes": "Age should preferably be below 35 years (not a hard limit)."
+ },
+ "domicile_rule": "No domicile rule; reservation for SC/ST/OBC(NCL)/PWD as per Ministry of Education norms.",
+ "education": "Ph.D. in appropriate branch/discipline and first class in the preceding degree with a very good academic record throughout. Fresh Ph.D. holders may apply; post-Ph.D. relevant industrial/research/teaching experience (excluding experience while pursuing Ph.D.) is considered.",
+ "physical_standards": null,
+ "selection_stages": [
+  {
+   "stage": "Shortlisting",
+   "details": "As per school-specific (possibly higher) norms; only shortlisted applicants contacted by email."
+  },
+  {
+   "stage": "Presentation/interview",
+   "details": "Interview may be held in selected specializations only."
+  }
+ ],
+ "exam_pattern": [],
+ "exam_duration": null,
+ "negative_marking": null,
+ "qualifying_marks": null,
+ "fee": [],
+ "key_dates": [
+  {
+   "event": "Advertisement date",
+   "date": "2026-12-09"
+  },
+  {
+   "event": "Opening date",
+   "date": "2026-12-10"
+  },
+  {
+   "event": "Closing date",
+   "date": "2026-12-30"
+  }
+ ],
+ "documents": [
+  "All relevant documents uploaded with online application",
+  "SC/ST/OBC(NCL)/PWD certificate in GoI format from competent authority (for reservation)",
+  "NOC from current employer at interview, or application through proper channel (for Govt/PSU/university employees)"
+ ],
+ "photo_signature": null,
+ "gotchas": [
+  "Apply only online at https://fap.iitmandi.ac.in/; no hard copy needed.",
+  "Experience gained while pursuing the Ph.D. is not counted.",
+  "First class is required in the degree preceding the Ph.D.",
+  "Employed applicants need proper channel or NOC at interview, otherwise not allowed to attend.",
+  "Air tickets for interview travel must be bought only through IRCTC, Balmer Lawrie or Ashoka Tours & Travels for reimbursement.",
+  "Upload category certificates with the application to claim reservation."
+ ],
+ "page_errors": [],
+ "evidence": [
+  {
+   "fact": "Advt no., dates 09/10/30.12.2026",
+   "where": "notice page 1"
+  },
+  {
+   "fact": "Pay 84,700-1,01,500",
+   "where": "notice page 1 table"
+  },
+  {
+   "fact": "Age preferably below 35",
+   "where": "notice Important Information"
+  },
+  {
+   "fact": "No hard copy; apply at fap.iitmandi.ac.in",
+   "where": "notice page 1-2"
+  }
+ ],
+ "not_found": [
+  "number of posts",
+  "application fee",
+  "interview dates",
+  "category-wise vacancies"
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "id": 7374,
+ "source_url": "https://tmc.gov.in/postmaster/DownloadFile.aspx?FileId=2785",
+ "org_full": "Homi Bhabha Cancer Hospital & Research Centre, Punjab (HBCH & RC), a unit of Tata Memorial Centre, Department of Atomic Energy, Govt. of India",
+ "org_about": "Homi Bhabha Cancer Hospital & Research Centre, Punjab is a unit of Tata Memorial Centre under the Department of Atomic Energy, Government of India. It is located at New Chandigarh, Medicity, Mohali, Punjab, and has a second unit, HBCH, at Sangrur. This walk-in is issued by its HRD Department.",
+ "state": "Punjab",
+ "posting_area": "HBCH & RC, New Chandigarh; selected candidates can be rotated between HBCH & RC, New Chandigarh and HBCH, Sangrur as per requirements",
+ "advt_no": "TMC/HBCHRC/M/HRD/RECT/39/26",
+ "advt_date": "2026-12-12",
+ "posts_total": 1,
+ "post_breakdown": [{"post": "Medical Officer (project: Comprehensive Palliative Care Services with Cipla Foundation - CIPLA Palliative Care)", "count": 1}],
+ "category_breakdown": null,
+ "pay": {"text": "Rs. 1,00,000/- salary per month (Gross)", "level": "Project post (consolidated gross)", "basic_min": null, "basic_max": null, "scale_type": "other"},
+ "age": {"cutoff_date": null, "min": null, "max": [], "notes": "The notice does not state any age limit."},
+ "domicile_rule": null,
+ "education": "MBBS Graduate with successful completion of internship from a recognized university. Candidates with work experience in cancer hospital will be preferred.",
+ "physical_standards": null,
+ "selection_stages": [{"stage": "Walk-in interview", "details": "22.12.2026, reporting 09.30 A.M. to 11.30 A.M. at HBCH & RC, New Chandigarh, Medicity, Mohali"}],
+ "exam_pattern": [],
+ "exam_duration": null, "negative_marking": null, "qualifying_marks": null,
+ "fee": [],
+ "key_dates": [{"event": "Advertisement date", "date": "2026-12-12"}, {"event": "Walk-in interview", "date": "2026-12-22 (reporting 09:30 AM to 11:30 AM)"}, {"event": "Tenure ends (extendable)", "date": "2027-03-31"}],
+ "documents": ["Bio-data (Resume)", "Recent passport size photograph", "Photocopy of PAN card and Aadhaar card", "Original certificates", "One set of attested copies of all certificates"],
+ "photo_signature": "Recent passport size photograph",
+ "gotchas": [
+  "Walk-in only: report on 22.12.2026 between 09.30 AM and 11.30 AM; no online application is mentioned.",
+  "Carry PAN card and Aadhaar card photocopies along with originals and one attested set of all certificates.",
+  "Post is purely temporary from joining till 31/03/2027, extendable only subject to funds and project need.",
+  "Selected candidate can be rotated between HBCH & RC New Chandigarh and HBCH Sangrur.",
+  "Internship must be completed by the walk-in."
+ ],
+ "page_errors": [],
+ "evidence": [
+  {"fact": "Advt. No. TMC/HBCHRC/M/HRD/RECT/39/26 dated 12.12.2026", "where": "notice page 1"},
+  {"fact": "1 Medical Officer, Rs 1,00,000 gross, interview 22.12.2026, 09.30-11.30 AM", "where": "notice page 1"},
+  {"fact": "Temporary till 31/03/2027; rotation New Chandigarh/Sangrur", "where": "notice page 1, NOTE"}
+ ],
+ "not_found": ["age limit", "application fee", "category reservation", "selection marks"]
+}

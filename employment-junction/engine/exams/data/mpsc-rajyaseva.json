@@ -1,0 +1,1168 @@
+{
+ "slug": "mpsc-rajyaseva",
+ "name": "MPSC State Services Examination (Rajyaseva) – Maharashtra",
+ "short": "MPSC Rajyaseva",
+ "group": "UPSC & State PSC",
+ "order": 70,
+ "body": "Maharashtra Public Service Commission (MPSC)",
+ "website": "https://mpsc.gov.in",
+ "tagline": "Maharashtra's state civil services exam – free guide to the new descriptive Mains (no optional from 2027), full syllabus, strategy, PYQs and mock tests.",
+ "about": [
+  "Rajyaseva (State Services Examination) is conducted by the Maharashtra Public Service Commission (MPSC) to recruit Group A and Group B gazetted officers of the Maharashtra government – Deputy Collector, Deputy Superintendent of Police, Assistant Commissioner of State Tax, Tahsildar, Block Development Officer, Chief Officer of municipal councils, Naib Tahsildar and many more.",
+  "Under the reform MPSC announced on 1 August 2022, Rajyaseva candidates first take the common 'Maharashtra Civil Services Gazetted Group A & Group B Combined Preliminary Examination' (one Prelims for State Services, engineering, agriculture, forest and other gazetted services). Those who qualify for State Services then write the separate State Services Main Examination, followed by an interview.",
+  "The State Services Mains became descriptive (UPSC-like) from 2025, as confirmed by MPSC's corrigendum of 10 January 2025. MPSC then decided (notice of 25 June 2026 and corrigendum of 22 July 2026) that from the State Services Main Examination 2027 onwards the two optional-subject papers are removed and the interview carries 175 marks – so the final merit for 2027 onwards is 1250 (written) + 175 (interview) = 1425 marks."
+ ],
+ "posts": [
+  "Deputy Collector, Group A",
+  "Deputy Superintendent of Police / Assistant Commissioner of Police, Group A",
+  "Assistant Commissioner of State Tax, Group A",
+  "Deputy Registrar, Cooperative Societies, Group A",
+  "Deputy Chief Executive Officer / Block Development Officer (Senior), Group A",
+  "Assistant Director, Maharashtra Finance & Accounts Service, Group A",
+  "Tahsildar, Group A",
+  "Chief Officer, Municipal Council / Nagar Panchayat (Group A and Group B)",
+  "Superintendent, State Excise, Group A",
+  "Assistant Regional Transport Officer, Group A",
+  "Assistant Block Development Officer, Group B",
+  "Naib Tahsildar, Group B",
+  "Deputy Superintendent of State Excise and other Group B gazetted posts listed in the scheme"
+ ],
+ "calendar": [
+  [
+   "Advertisement for the Combined Preliminary Exam",
+   "as per MPSC's tentative schedule of competitive examinations – usually once a year"
+  ],
+  [
+   "Combined Preliminary Examination (Group A & B)",
+   "date as per the advertisement / MPSC tentative schedule"
+  ],
+  [
+   "State Services Main Examination",
+   "usually a few months after the Prelims result"
+  ],
+  [
+   "Interview",
+   "after the Mains result"
+  ],
+  [
+   "Final recommendation list",
+   "after the interviews and the preference / opting-out process"
+  ]
+ ],
+ "eligibility": {
+  "Qualification": "A degree from a recognised university (or a qualification declared equivalent by the Maharashtra government). Some posts need a specific degree – e.g. Assistant Director (Finance & Accounts): commerce degree with at least 55% / CA / ICWA / MBA (Finance); Assistant RTO: degree in mechanical or automobile engineering plus driving licences; Deputy Director of Industries (Technical): engineering/technology or science degree. Final-year students can take the Prelims but must pass the degree before the last date of the Mains application.",
+  "Age limit": "19 to 38 years for open category; up to 43 years for backward classes, EWS and orphans; up to 43 years for eligible sportspersons and ex-servicemen; up to 45 years for persons with disabilities. Age is counted on the date given in the advertisement.",
+  "Language": "Knowledge of Marathi is compulsory.",
+  "Physical standards": "Some posts (e.g. DySP/ACP, State Excise, Assistant RTO) have height, chest and eyesight standards given in the scheme.",
+  "Nationality": "Citizen of India."
+ },
+ "stages": [
+  {
+   "name": "Maharashtra Civil Services Gazetted Group A & B Combined Preliminary Examination",
+   "nature": "Objective (MCQ) – 400 marks; screening only, marks not counted in the final merit. About 12 times the posts (category-wise) are called for Mains.",
+   "papers": [
+    {
+     "paper": "Paper 1 – General Studies",
+     "questions": 100,
+     "marks": 200,
+     "duration": "2 hours",
+     "negative": "1/4 of the marks of the question",
+     "note": "Degree level; Marathi and English. The cut-off for Mains is decided on this paper. Number of questions as seen in recent papers."
+    },
+    {
+     "paper": "Paper 2 – CSAT (Aptitude)",
+     "questions": 80,
+     "marks": 200,
+     "duration": "2 hours",
+     "negative": "1/4 of the marks of the question – except the 'decision making and problem solving' questions",
+     "note": "Qualifying – minimum 33%. Number of questions as seen in recent papers."
+    }
+   ]
+  },
+  {
+   "name": "State Services Main Examination (from 2027 onwards)",
+   "nature": "Descriptive (conventional) – 7 compulsory papers; 5 papers (1250 marks) count for merit. Optional subjects removed from 2027 (MPSC notice of 25 June 2026).",
+   "papers": [
+    {
+     "paper": "Paper 1 – Marathi (language)",
+     "marks": 300,
+     "duration": "3 hours",
+     "note": "Qualifying – minimum 25%; Class X standard; answered in Marathi"
+    },
+    {
+     "paper": "Paper 2 – English (language)",
+     "marks": 300,
+     "duration": "3 hours",
+     "note": "Qualifying – minimum 25%; essay, comprehension, precis, usage and vocabulary"
+    },
+    {
+     "paper": "Paper 3 – Essay",
+     "marks": 250,
+     "duration": "3 hours",
+     "note": "Marathi or English; one topic from each of two sections"
+    },
+    {
+     "paper": "Paper 4 – General Studies I",
+     "marks": 250,
+     "duration": "3 hours",
+     "note": "Heritage, history, society and geography"
+    },
+    {
+     "paper": "Paper 5 – General Studies II",
+     "marks": 250,
+     "duration": "3 hours",
+     "note": "Polity, governance, social justice, international relations"
+    },
+    {
+     "paper": "Paper 6 – General Studies III",
+     "marks": 250,
+     "duration": "3 hours",
+     "note": "Economy, agriculture, science & technology, environment, disaster management, security"
+    },
+    {
+     "paper": "Paper 7 – General Studies IV",
+     "marks": 250,
+     "duration": "3 hours",
+     "note": "Ethics, integrity and aptitude, with case studies"
+    }
+   ]
+  },
+  {
+   "name": "Interview",
+   "nature": "175 marks from the State Services Main Exam 2027 onwards (MPSC corrigendum of 22 July 2026). About 3 times the posts are called; candidates also need a minimum percentile in the written exam (open 35, backward classes 30, orphans 30, PwD and eligible sportspersons 20). Final merit = 1250 + 175 = 1425 marks.",
+   "papers": []
+  }
+ ],
+ "syllabus": [
+  {
+   "paper": "Prelims – Paper 1: General Studies (200 marks)",
+   "units": [
+    {
+     "title": "Current events of state, national and international importance",
+     "topics": [
+      "Maharashtra government schemes, budget and appointments",
+      "National policies, Acts and judgments",
+      "International events, organisations and India's relations"
+     ]
+    },
+    {
+     "title": "History of India (with special reference to Maharashtra) and the Indian National Movement",
+     "topics": [
+      "Ancient and medieval India – including Satavahanas, Yadavas and the Maratha state",
+      "Modern India – British rule, 1857, social and religious reform movements (Phule, Shahu Maharaj, Ambedkar, Agarkar, Ranade)",
+      "Freedom struggle – national and in Maharashtra; Samyukta Maharashtra movement"
+     ]
+    },
+    {
+     "title": "Maharashtra, India and World Geography – physical, social and economic",
+     "topics": [
+      "Physiography, rivers, climate, soils and natural vegetation",
+      "Agriculture, irrigation, minerals, industries and transport",
+      "Population, migration and urbanisation",
+      "World geography basics and maps"
+     ]
+    },
+    {
+     "title": "Maharashtra and India – Polity and Governance",
+     "topics": [
+      "Constitution, political system and federalism",
+      "Panchayati Raj and urban local bodies (with Maharashtra's structure)",
+      "Public policy and rights issues"
+     ]
+    },
+    {
+     "title": "Economic and Social Development",
+     "topics": [
+      "Sustainable development, poverty and inclusion",
+      "Demographics and social sector initiatives",
+      "Basic macroeconomics, banking, budget and the Maharashtra economy"
+     ]
+    },
+    {
+     "title": "Environmental ecology, biodiversity and climate change",
+     "topics": [
+      "General issues – no subject specialisation required",
+      "Protected areas and biodiversity of Maharashtra"
+     ]
+    },
+    {
+     "title": "General Science",
+     "topics": [
+      "Physics, chemistry, biology and everyday science",
+      "Health, technology and space"
+     ]
+    }
+   ]
+  },
+  {
+   "paper": "Prelims – Paper 2: CSAT (200 marks, qualifying 33%)",
+   "units": [
+    {
+     "title": "Comprehension",
+     "topics": []
+    },
+    {
+     "title": "Interpersonal skills including communication skills",
+     "topics": []
+    },
+    {
+     "title": "Logical reasoning and analytical ability",
+     "topics": []
+    },
+    {
+     "title": "Decision making and problem solving",
+     "topics": [
+      "No negative marking for these questions"
+     ]
+    },
+    {
+     "title": "General mental ability",
+     "topics": []
+    },
+    {
+     "title": "Basic numeracy and data interpretation (Class X level)",
+     "topics": [
+      "Numbers, orders of magnitude, charts, graphs, tables and data sufficiency"
+     ]
+    },
+    {
+     "title": "Marathi and English language comprehension (Class X/XII level)",
+     "topics": []
+    }
+   ]
+  },
+  {
+   "paper": "Mains – Paper 1: Marathi and Paper 2: English (qualifying, 300 marks each)",
+   "units": [
+    {
+     "title": "Marathi",
+     "topics": [
+      "Essay, comprehension and precis in Marathi",
+      "Grammar, usage, vocabulary and translation"
+     ]
+    },
+    {
+     "title": "English",
+     "topics": [
+      "Essay (100 marks)",
+      "Comprehension of a given passage (75 marks)",
+      "Precis writing (75 marks)",
+      "Usage and vocabulary (2 × 25 marks)"
+     ]
+    }
+   ]
+  },
+  {
+   "paper": "Mains – Paper 3: Essay (250 marks)",
+   "units": [
+    {
+     "title": "Two essays",
+     "topics": [
+      "The paper has two sections with four topics each; one essay is written from each section",
+      "Tests structure, clarity of argument and expression"
+     ]
+    }
+   ]
+  },
+  {
+   "paper": "Mains – General Studies I",
+   "units": [
+    {
+     "title": "Indian heritage and culture",
+     "topics": [
+      "Art forms, literature and architecture from ancient to modern times",
+      "Cultural heritage of Maharashtra – forts, caves, saints and the Bhakti movement"
+     ]
+    },
+    {
+     "title": "History",
+     "topics": [
+      "Modern Indian history from the mid-18th century and the freedom struggle",
+      "Social reformers and reform movements in Maharashtra",
+      "Post-independence consolidation and the formation of Maharashtra",
+      "World history – revolutions, world wars, colonisation and decolonisation"
+     ]
+    },
+    {
+     "title": "Indian society",
+     "topics": [
+      "Diversity, role of women, population and poverty",
+      "Urbanisation, globalisation, communalism, regionalism and secularism"
+     ]
+    },
+    {
+     "title": "Geography",
+     "topics": [
+      "World physical geography and distribution of resources",
+      "Geography of India and Maharashtra – physiography, climate, rivers, agriculture, industries",
+      "Earthquakes, cyclones, floods, droughts and other phenomena"
+     ]
+    }
+   ]
+  },
+  {
+   "paper": "Mains – General Studies II",
+   "units": [
+    {
+     "title": "Constitution and polity",
+     "topics": [
+      "Evolution, features, amendments and basic structure",
+      "Union and State legislature, executive and judiciary",
+      "Federalism and devolution to local bodies – Maharashtra's Panchayati Raj and urban bodies",
+      "Constitutional, statutory and regulatory bodies"
+     ]
+    },
+    {
+     "title": "Governance",
+     "topics": [
+      "Government policies and their design",
+      "Transparency, accountability, e-governance and citizen charters",
+      "Role of civil services; NGOs, SHGs and civil society"
+     ]
+    },
+    {
+     "title": "Social justice",
+     "topics": [
+      "Welfare schemes for vulnerable sections",
+      "Health, education and human resources",
+      "Poverty and hunger"
+     ]
+    },
+    {
+     "title": "International relations",
+     "topics": [
+      "India and its neighbours",
+      "Bilateral, regional and global groupings",
+      "Indian diaspora and international institutions"
+     ]
+    }
+   ]
+  },
+  {
+   "paper": "Mains – General Studies III",
+   "units": [
+    {
+     "title": "Economy",
+     "topics": [
+      "Growth, planning, employment and inclusive growth",
+      "Budgeting and taxation",
+      "Economy of Maharashtra",
+      "Infrastructure and investment models"
+     ]
+    },
+    {
+     "title": "Agriculture",
+     "topics": [
+      "Cropping patterns, irrigation, MSP, PDS and food processing",
+      "Land reforms and agricultural marketing"
+     ]
+    },
+    {
+     "title": "Science and technology",
+     "topics": [
+      "Developments and everyday applications",
+      "IT, space, biotechnology and IPR"
+     ]
+    },
+    {
+     "title": "Environment and disaster management",
+     "topics": [
+      "Conservation, pollution and environmental impact assessment",
+      "Disaster management with Maharashtra examples (droughts, floods)"
+     ]
+    },
+    {
+     "title": "Internal security",
+     "topics": [
+      "Extremism, cyber security, money laundering and border management",
+      "Security forces and their mandates"
+     ]
+    }
+   ]
+  },
+  {
+   "paper": "Mains – General Studies IV (Ethics, Integrity and Aptitude)",
+   "units": [
+    {
+     "title": "Ethics and human interface",
+     "topics": [
+      "Determinants and consequences of ethics",
+      "Lessons from leaders, reformers and administrators"
+     ]
+    },
+    {
+     "title": "Attitude, aptitude and emotional intelligence",
+     "topics": [
+      "Foundational values for civil service",
+      "Emotional intelligence in administration"
+     ]
+    },
+    {
+     "title": "Thinkers, public service values and probity",
+     "topics": [
+      "Indian and world moral thinkers",
+      "Ethical dilemmas, accountability, codes of conduct, RTI and corruption"
+     ]
+    },
+    {
+     "title": "Case studies",
+     "topics": [
+      "Section B of the paper has case studies (6 × 20 marks as per MPSC's paper structure)"
+     ]
+    }
+   ]
+  }
+ ],
+ "strategy": {
+  "intro": "Rajyaseva is now very close to UPSC in structure, but with a heavy Maharashtra flavour and a qualifying Marathi paper. With optional subjects removed from 2027, your rank depends on the Essay and four GS papers plus the 175-mark interview – so plan 12 months of integrated Prelims + Mains preparation with daily answer writing.",
+  "phases": [
+   {
+    "title": "Months 1–3: Foundation",
+    "tasks": [
+     "Read NCERTs (classes 6–12) for history, geography, polity, economy and science",
+     "Read Maharashtra state board history and geography textbooks for state-specific basics",
+     "Start daily newspaper reading (one Marathi + one English) and note Maharashtra news",
+     "Solve the last 5 years' Rajyaseva Prelims papers to understand the level"
+    ]
+   },
+   {
+    "title": "Months 4–7: Standard books + Maharashtra focus",
+    "tasks": [
+     "Cover one standard book per subject – polity, modern history, economy, geography, environment",
+     "Make separate notes on Maharashtra's history, reformers, geography, economy and local self-government",
+     "Begin writing 2 GS answers daily (150 and 250 words)",
+     "Take topic-wise mock tests after each subject"
+    ]
+   },
+   {
+    "title": "Months 8–10: Mains integration",
+    "tasks": [
+     "Revise GS I–III with current affairs links; prepare Ethics theory and case studies",
+     "Write one full essay every week in your chosen medium",
+     "Practise Marathi and English papers – essay, precis and comprehension – to clear the 25% bar safely",
+     "Read the Maharashtra Economic Survey and state budget"
+    ]
+   },
+   {
+    "title": "Last 2 months before Prelims",
+    "tasks": [
+     "Stop new reading; revise notes 2–3 times",
+     "Attempt full-length Prelims mocks twice a week and analyse mistakes",
+     "Practise CSAT – the 33% qualifying mark is compulsory"
+    ]
+   },
+   {
+    "title": "After Prelims: Mains and Interview",
+    "tasks": [
+     "Write full-length GS and Essay mocks in 3 hours",
+     "After Mains, prepare your profile, Maharashtra issues and current affairs for the 175-mark interview"
+    ]
+   }
+  ],
+  "tips": [
+   "Use the official MPSC syllabus and scheme as your checklist – the State Services Mains pattern changed in 2025 and again from 2027.",
+   "From 2027 there is no optional, so GS and Essay decide your rank – invest in answer writing early.",
+   "Maharashtra-specific history, social reformers, geography and economy appear in both Prelims and Mains.",
+   "Prelims has 1/4 negative marking (except decision-making questions in CSAT); avoid wild guesses.",
+   "Choose one medium (Marathi or English) for Essay and GS – all five merit papers must be written in the same medium.",
+   "Keep revision notes short and revise current affairs of the last 12–18 months before each stage."
+  ]
+ },
+ "books": [
+  {
+   "subject": "Foundation",
+   "items": [
+    [
+     "NCERT History, Geography, Polity & Economics (Classes 6–12)",
+     "NCERT"
+    ],
+    [
+     "Maharashtra State Board History & Geography textbooks",
+     "Maharashtra State Bureau of Textbook Production (Balbharati)"
+    ]
+   ]
+  },
+  {
+   "subject": "History (India & Maharashtra)",
+   "items": [
+    [
+     "A Brief History of Modern India",
+     "Rajiv Ahir (Spectrum)"
+    ],
+    [
+     "Adhunik Bharatacha Itihas: Ek Navin Mulyankan (Marathi)",
+     "B.L. Grover & N.K. Belhekar (S. Chand)"
+    ],
+    [
+     "MPSC UPSC Adhunik Bharatacha Itihas (Marathi)",
+     "Ranjan Kolambe"
+    ],
+    [
+     "India's Struggle for Independence",
+     "Bipan Chandra (Penguin)"
+    ],
+    [
+     "Indian Art and Culture",
+     "Nitin Singhania (McGraw Hill)"
+    ]
+   ]
+  },
+  {
+   "subject": "Geography (Maharashtra, India & World)",
+   "items": [
+    [
+     "Maharashtra Geography",
+     "A.B. Savadi"
+    ],
+    [
+     "Certificate Physical and Human Geography",
+     "G.C. Leong (Oxford)"
+    ],
+    [
+     "Geography of India",
+     "Majid Husain (McGraw Hill)"
+    ],
+    [
+     "School Atlas",
+     "Oxford"
+    ]
+   ]
+  },
+  {
+   "subject": "Polity & Governance",
+   "items": [
+    [
+     "Indian Polity",
+     "M. Laxmikanth (McGraw Hill)"
+    ],
+    [
+     "Indian Polity (Marathi)",
+     "M. Laxmikanth (McGraw Hill / K'Sagar)"
+    ],
+    [
+     "Bharatiya Sanvidhan Aani Rajkaran (Marathi)",
+     "The Unique Academy"
+    ],
+    [
+     "Governance in India",
+     "M. Laxmikanth (McGraw Hill)"
+    ]
+   ]
+  },
+  {
+   "subject": "Economic & Social Development",
+   "items": [
+    [
+     "Indian Economy",
+     "Ramesh Singh (McGraw Hill)"
+    ],
+    [
+     "Bharatiya Arthavyavastha (Marathi)",
+     "Ranjan Kolambe"
+    ],
+    [
+     "Economic Survey of Maharashtra (latest)",
+     "Government of Maharashtra"
+    ]
+   ]
+  },
+  {
+   "subject": "Environment & General Science",
+   "items": [
+    [
+     "Environment",
+     "Shankar IAS Academy"
+    ],
+    [
+     "Lucent's General Science",
+     "Lucent Publications"
+    ],
+    [
+     "Science and Technology",
+     "Ravi P. Agrahari (McGraw Hill)"
+    ]
+   ]
+  },
+  {
+   "subject": "Complete Guide (Prelims)",
+   "items": [
+    [
+     "Rajyaseva Purvapariksha Margdarshak (Marathi)",
+     "The Unique Academy"
+    ],
+    [
+     "Lucent's General Knowledge",
+     "Lucent Publications"
+    ]
+   ]
+  },
+  {
+   "subject": "CSAT (Paper 2)",
+   "items": [
+    [
+     "Quantitative Aptitude for Competitive Examinations",
+     "R.S. Aggarwal (S. Chand)"
+    ],
+    [
+     "A Modern Approach to Verbal & Non-Verbal Reasoning",
+     "R.S. Aggarwal (S. Chand)"
+    ],
+    [
+     "CSAT Manual (General Studies Paper II)",
+     "McGraw Hill"
+    ],
+    [
+     "MPSC CSAT PYQ Paper 2 (Marathi)",
+     "The Unique Academy"
+    ]
+   ]
+  },
+  {
+   "subject": "Marathi & English (Mains)",
+   "items": [
+    [
+     "Sugam Marathi Vyakaran va Lekhan (Marathi)",
+     "M.R. Walimbe (Nitin Prakashan)"
+    ],
+    [
+     "Paripurna Marathi Vyakaran (Marathi)",
+     "Balasaheb Shinde"
+    ],
+    [
+     "High School English Grammar and Composition",
+     "Wren & Martin (S. Chand)"
+    ],
+    [
+     "Objective General English",
+     "S.P. Bakshi (Arihant)"
+    ]
+   ]
+  },
+  {
+   "subject": "Essay (Mains)",
+   "items": [
+    [
+     "151 Essays",
+     "Disha Experts (Disha Publication)"
+    ]
+   ]
+  },
+  {
+   "subject": "GS I – Indian Society",
+   "items": [
+    [
+     "Indian Society",
+     "Ram Ahuja (Rawat Publications)"
+    ],
+    [
+     "Social Problems in India",
+     "Ram Ahuja (Rawat Publications)"
+    ]
+   ]
+  },
+  {
+   "subject": "GS III – Internal Security",
+   "items": [
+    [
+     "Challenges to Internal Security of India",
+     "Ashok Kumar & Vipul Anekant (McGraw Hill)"
+    ]
+   ]
+  },
+  {
+   "subject": "Ethics (GS IV)",
+   "items": [
+    [
+     "Lexicon for Ethics, Integrity & Aptitude",
+     "Chronicle"
+    ],
+    [
+     "Ethics, Integrity and Aptitude",
+     "G. Subba Rao & P.N. Roy Chowdhury (Access Publishing)"
+    ]
+   ]
+  }
+ ],
+ "notes": [],
+ "mock_exam_keys": [
+  "upsc-cse-prelims-gs-1"
+ ],
+ "mock_topics": [
+  "Maharashtra GK",
+  "Constitution & Panchayati Raj",
+  "Ancient History",
+  "Medieval History",
+  "Modern History",
+  "Art & Culture",
+  "Indian Geography",
+  "World Geography",
+  "Economy",
+  "Environment",
+  "Physics",
+  "Chemistry",
+  "Biology",
+  "Current Affairs",
+  "Static GK",
+  "Data Interpretation",
+  "Percentage",
+  "Coding-Decoding",
+  "Blood Relation"
+ ],
+ "pyq_keywords": [
+  "MPSC Rajyaseva",
+  "Rajyaseva",
+  "MPSC State Service"
+ ],
+ "job_search": "MPSC",
+ "faqs": [
+  [
+   "Is the MPSC Rajyaseva Mains descriptive now?",
+   "Yes. MPSC confirmed (corrigendum dated 10 January 2025) that the State Services Main Examination is conducted in the conventional/descriptive format from 2025, on the lines of UPSC."
+  ],
+  [
+   "Has MPSC removed the optional subject from Rajyaseva Mains?",
+   "Yes. By its notice of 25 June 2026, MPSC removed both optional papers from the State Services Main Examination from 2027 onwards. Mains now has 7 compulsory papers: Marathi and English (qualifying, 300 each), Essay (250) and GS I–IV (250 each). Only Essay and GS (1250 marks) count for merit."
+  ],
+  [
+   "What are the interview marks in MPSC Rajyaseva from 2027?",
+   "175 marks. MPSC's corrigendum of 22 July 2026 fixed the interview at 175 marks for the State Services Main Exam 2027 and later, so the final merit total is 1425 (1250 + 175). Earlier it was 275."
+  ],
+  [
+   "What is the age limit for MPSC Rajyaseva?",
+   "19 to 38 years for the open category, up to 43 years for backward classes/EWS/orphans, eligible sportspersons and ex-servicemen, and up to 45 years for persons with disabilities – counted on the date given in the advertisement."
+  ],
+  [
+   "Is there negative marking in MPSC Prelims?",
+   "Yes – 1/4 of the marks of the question for each wrong answer, except the decision-making and problem-solving questions in Paper 2 (CSAT)."
+  ],
+  [
+   "Is MPSC CSAT (Paper 2) qualifying?",
+   "Yes. You need at least 33% in Paper 2; the cut-off for Mains is decided on Paper 1 marks."
+  ],
+  [
+   "Is Rajyaseva Prelims separate from other gazetted exams?",
+   "No. Under the reform announced by MPSC in August 2022 there is one 'Maharashtra Civil Services Gazetted Group A & B Combined Preliminary Examination' for State Services and other gazetted services; separate Mains are then held for each service based on the options you give."
+  ],
+  [
+   "Are Employment Junction MPSC mock tests free?",
+   "Yes – syllabus pages, notes, previous year papers and mock tests, including Maharashtra GK tests, are 100% free with no login."
+  ]
+ ],
+ "sources": [
+  "https://mpsc.gov.in/examination_scheme/17",
+  "https://mpsc.gov.in/announcement_and_circular/4",
+  "https://mpsc.gov.in/home"
+ ],
+ "last_checked": "2026-11-29",
+ "linked_notes": [
+  [
+   "upsc-cse",
+   "indian-polity"
+  ],
+  [
+   "upsc-cse",
+   "modern-history"
+  ],
+  [
+   "upsc-cse",
+   "ancient-medieval-history"
+  ],
+  [
+   "upsc-cse",
+   "art-culture"
+  ],
+  [
+   "upsc-cse",
+   "indian-geography"
+  ],
+  [
+   "upsc-cse",
+   "indian-economy"
+  ],
+  [
+   "upsc-cse",
+   "environment-ecology"
+  ],
+  [
+   "upsc-cse",
+   "science-technology"
+  ]
+ ],
+ "deep": {
+  "syllabus": {
+   "intro": [
+    "The Rajyaseva syllabus now has two very different parts. The first is the common Maharashtra Civil Services Gazetted Group A and B Combined Preliminary Examination, an objective test shared with other gazetted services. The second is the State Services Main Examination, which has been descriptive since 2025 and, from 2027, has no optional papers. Its Essay and four GS papers follow a UPSC-like structure with a strong Maharashtra layer.",
+    "This means the syllabus you must master is mostly General Studies, but with Maharashtra's history, social reformers, geography, economy and local government in every paper. This page ranks the units by weight, explains how Prelims and Mains overlap, and points out the parts that candidates skip. The confirmed changes are the descriptive Mains from 2025 and the removal of optional subjects from 2027 as per MPSC's notices."
+   ],
+   "sections": [
+    {
+     "h": "High-priority units",
+     "points": [
+      "History of India with special reference to Maharashtra – Satavahanas, Yadavas, the Maratha state, social reformers such as Phule, Shahu Maharaj, Ambedkar, Agarkar and Ranade, and the Samyukta Maharashtra movement – is asked in Prelims and GS I.",
+      "Polity and governance with Maharashtra's Panchayati Raj and urban local bodies is a steady Prelims unit and a large part of GS II.",
+      "Economy, including the Economy of Maharashtra, and agriculture (cropping patterns, irrigation, MSP, PDS) make up much of GS III.",
+      "Ethics, integrity and aptitude (GS IV) is a full 250-mark paper with case studies in Section B.",
+      "Current events of state, national and international importance carry a large share of Prelims Paper 1."
+     ]
+    },
+    {
+     "h": "Medium and lower priority",
+     "points": [
+      "Medium: geography of Maharashtra, India and the world – physiography, rivers, climate, soils, droughts and floods.",
+      "Medium: environment, biodiversity and climate change, including Maharashtra's protected areas.",
+      "Medium: science and technology, IPR and internal security in GS III.",
+      "Lower in Prelims but needed in Mains: world history (revolutions, world wars, decolonisation) and international relations."
+     ]
+    },
+    {
+     "h": "How Prelims and Mains overlap",
+     "points": [
+      "Prelims Paper 1 units – history, geography, polity, economic and social development, environment and science – are covered again in depth in GS I to GS III.",
+      "Maharashtra notes made for Prelims (reformers, rivers, districts, schemes) become examples for Mains answers and essays.",
+      "Prelims CSAT comprehension in Marathi and English supports the qualifying Marathi and English Mains papers.",
+      "GS IV (Ethics) and the Essay have no direct Prelims counterpart and need separate practice."
+     ]
+    },
+    {
+     "h": "Units candidates skip but should not",
+     "points": [
+      "Internal security – extremism, cyber security, money laundering and border management – in GS III.",
+      "Indian society topics such as communalism, regionalism and secularism in GS I.",
+      "The usage and vocabulary part of the English paper, which still needs the 25% qualifying mark.",
+      "Disaster management with Maharashtra examples such as droughts and floods."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "What is the biggest syllabus change in MPSC Rajyaseva?",
+     "Two confirmed changes: the State Services Mains became descriptive from 2025, and MPSC's notice of 25 June 2026 removed both optional papers from the 2027 Mains onwards. Merit now depends on the Essay and GS I to GS IV."
+    ],
+    [
+     "Is the Rajyaseva Mains syllabus like UPSC?",
+     "The structure of Essay and GS I–IV is close to UPSC, but each paper adds Maharashtra content – the state's history, reformers, geography, economy, local government and disaster examples. Use the official MPSC scheme as your checklist."
+    ],
+    [
+     "How much Maharashtra content is there in Rajyaseva?",
+     "Maharashtra appears in Prelims history, geography, polity and current events, and in every Mains GS paper. Marathi is also a qualifying Mains paper. Keeping separate Maharashtra notes from the first month is therefore essential."
+    ],
+    [
+     "Is the Prelims syllabus only for Rajyaseva?",
+     "No. The Combined Preliminary Examination is common for State Services and other gazetted Group A and B services. After it, separate Mains exams are held for each service based on the options you give."
+    ]
+   ]
+  },
+  "exam-pattern": {
+   "intro": [
+    "Rajyaseva selection has three stages. The Combined Prelims has Paper 1 (General Studies, 200 marks) and Paper 2 (CSAT, 200 marks, qualifying at 33%), and about 12 times the category-wise posts are called for Mains. The State Services Mains from 2027 has seven papers: Marathi and English (300 each, qualifying at 25%), Essay (250) and GS I to GS IV (250 each).",
+    "Only the Essay and GS papers count for merit – 1250 marks – and the interview carries 175 marks, giving a final total of 1425. To reach the interview you also need a minimum percentile in the written exam. The points below explain what each paper tests, the negative-marking maths and the common mistakes, as per MPSC's scheme and notices."
+   ],
+   "sections": [
+    {
+     "h": "What each paper tests",
+     "points": [
+      "Prelims Paper 1 (about 100 questions, 2 hours): current events, history with Maharashtra, geography, polity, economic and social development, environment and science, at degree level.",
+      "Prelims Paper 2, CSAT (about 80 questions, 2 hours): comprehension, reasoning, decision making, numeracy and Marathi and English comprehension.",
+      "English Mains paper: essay (100), comprehension (75), precis (75) and usage and vocabulary (2 × 25); the Marathi paper tests similar skills at Class X standard.",
+      "Essay: two sections of four topics each, one essay from each; GS IV: ethics theory plus case studies in Section B."
+     ]
+    },
+    {
+     "h": "How marks become the final merit",
+     "points": [
+      "Prelims marks only decide who reaches Mains; the Mains cut-off is based on Paper 1 alone.",
+      "Failing Marathi or English (below 25%) ends the attempt, though their marks are not added to merit.",
+      "Interview eligibility needs a minimum percentile in the written exam: open 35, backward classes 30, orphans 30, PwD and eligible sportspersons 20.",
+      "Final recommendation follows merit and a preference or opting-out process for posts, as per MPSC's procedure."
+     ]
+    },
+    {
+     "h": "Negative-marking maths and time",
+     "points": [
+      "In Paper 1, each question is worth 2 marks and a wrong answer costs 0.5; a guess between two options gives an expected gain of +0.75.",
+      "In CSAT, each question is worth 2.5 marks and a wrong answer costs 0.625, except decision-making questions, which have no negative marking – always attempt those.",
+      "Paper 1 gives about 72 seconds per question; CSAT gives about 90 seconds, so solve comprehension passages early.",
+      "In Mains GS, divide time by marks; in the Essay, give about 80–85 minutes to each essay with planning."
+     ]
+    },
+    {
+     "h": "Common mistakes in this format",
+     "points": [
+      "Changing medium between papers – all five merit papers must be written in the same medium, Marathi or English.",
+      "Taking the English paper lightly because it is qualifying; precis and usage still need practice.",
+      "Writing GS answers without Maharashtra examples, data or schemes.",
+      "Skipping decision-making questions in CSAT, which carry no negative marking."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "What is the negative marking in MPSC Combined Prelims?",
+     "One-fourth of the marks of the question is deducted for each wrong answer. In Paper 1 that is 0.5 of 2 marks. In CSAT it is 0.625 of 2.5 marks, but decision-making and problem-solving questions have no negative marking."
+    ],
+    [
+     "What is the Rajyaseva final merit total from 2027?",
+     "The Essay and GS I–IV give 1250 marks and the interview 175 marks, so the final merit is out of 1425. Marathi and English are qualifying and not added. Prelims is only for screening."
+    ],
+    [
+     "How many candidates are called for Rajyaseva Mains and interview?",
+     "About 12 times the category-wise posts are called for Mains, and about 3 times the posts for the interview, provided they also meet the minimum written percentile for their category."
+    ],
+    [
+     "Can I write Rajyaseva Mains in English?",
+     "Yes. You can choose Marathi or English for the Essay and GS papers, but all five merit papers must be written in the same medium. The Marathi paper is written in Marathi and the English paper in English."
+    ]
+   ]
+  },
+  "eligibility": {
+   "intro": [
+    "Rajyaseva eligibility starts with a degree from a recognised university and knowledge of Marathi, but several posts have extra requirements. Assistant Director (Finance and Accounts) needs a commerce degree with at least 55% or CA, ICWA or MBA (Finance); Assistant RTO needs a mechanical or automobile engineering degree and driving licences; and uniformed posts have physical standards. Choose your post preferences with these rules in mind.",
+    "Age limits are 19 to 38 years for the open category, with higher limits for backward classes, EWS, orphans, sportspersons, ex-servicemen and persons with disabilities. Age is counted on the date fixed in the advertisement. This page gives a worked example with real dates, lists the documents MPSC checks at verification, and explains the common reasons forms are rejected. Read the advertisement of your own cycle, since limits and dates are fixed there."
+   ],
+   "sections": [
+    {
+     "h": "Post-wise differences",
+     "points": [
+      "Most posts, such as Deputy Collector, Tahsildar and BDO, need any degree.",
+      "Assistant Director (Finance and Accounts), Assistant RTO and Deputy Director of Industries (Technical) need specific degrees as listed in the scheme.",
+      "DySP/ACP, State Excise and Assistant RTO posts have height, chest and eyesight standards.",
+      "Final-year students can take Prelims but must pass the degree before the last date of the Mains application."
+     ]
+    },
+    {
+     "h": "How age is calculated – worked example",
+     "points": [
+      "Rule: age is counted on the date given in the advertisement for that cycle.",
+      "Example: if the date is 1 January 2027, an open-category candidate born on 2 January 1988 is 38 on that date and is within the 19–38 limit.",
+      "A backward-class candidate born on 15 May 1984 is 42 on 1 January 2027 and is within the 43-year limit for backward classes.",
+      "At the lower end, a candidate born on 2 January 2008 is only 18 on that date and is too young.",
+      "Persons with disabilities can be up to 45; sportspersons and ex-servicemen up to 43, as per the advertisement."
+     ]
+    },
+    {
+     "h": "Documents checked",
+     "points": [
+      "Degree certificate and marksheets showing the result date.",
+      "SSC (Class 10) certificate for date of birth and proof of Marathi knowledge as required.",
+      "Maharashtra domicile certificate, caste certificate and caste validity certificate where needed, and non-creamy layer certificate for backward classes.",
+      "EWS, orphan, sports, ex-servicemen and PwD certificates in the formats named in the advertisement."
+     ]
+    },
+    {
+     "h": "Common reasons for rejection",
+     "points": [
+      "Claiming reserved category or women's reservation without a valid non-creamy layer certificate where MPSC requires one.",
+      "Certificates issued after the cut-off date or in an old format.",
+      "Not meeting the specific degree for posts chosen in preferences.",
+      "Other-state candidates claiming Maharashtra reservation."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "What is the age limit for MPSC Rajyaseva?",
+     "19 to 38 years for the open category; up to 43 years for backward classes, EWS, orphans, eligible sportspersons and ex-servicemen; and up to 45 years for persons with disabilities, counted on the date in the advertisement."
+    ],
+    [
+     "Is Marathi compulsory for MPSC Rajyaseva?",
+     "Yes. Knowledge of Marathi is a condition of eligibility, and the Mains has a qualifying Marathi paper of 300 marks with a 25% minimum. CSAT in the Combined Prelims also includes Marathi comprehension passages."
+    ],
+    [
+     "Can candidates from other states apply for Rajyaseva?",
+     "They can apply if they meet the conditions, including Marathi knowledge, but reservation benefits are only for Maharashtra domiciles in the reserved categories. Others compete in the open category and follow the open-category age limit."
+    ],
+    [
+     "Can final-year students apply for MPSC Prelims?",
+     "Yes. Final-year students can appear in the Combined Prelims, but they must have passed the degree by the last date of the Mains application, as stated in the scheme, and keep proof ready for verification."
+    ]
+   ]
+  },
+  "preparation-strategy": {
+   "intro": [
+    "With the optional subject gone from 2027, Rajyaseva preparation is now about General Studies, the Essay and Maharashtra-specific depth, plus enough Marathi and English to clear the 25% bars. Since Mains is descriptive, answer writing must begin long before Prelims. The common Prelims also means you compete with candidates aiming at other gazetted services, so Prelims accuracy remains just as important as Mains writing.",
+    "The timetables below show how to divide the day between GS, Maharashtra topics, answer writing and CSAT. They also show how repeaters from the old optional-based pattern should adjust, how to use the last 30 days before Prelims, and how to use MPSC's previous papers and answer keys. Adjust the hours to your situation, but keep writing practice in every week."
+   ],
+   "sections": [
+    {
+     "h": "Sample daily timetable",
+     "points": [
+      "Full-time (8–9 hours): 2.5 hours GS subject, 1.5 hours Maharashtra topics, 1 hour newspapers (one Marathi, one English), 1.5 hours answer writing, 1 hour MCQs or CSAT, 30 minutes Ethics case study.",
+      "Working aspirant (4–5 hours): 45 minutes of news before work; in the evening 1.5 hours GS or Maharashtra topics, 45 minutes writing and 30 minutes CSAT or MCQs.",
+      "Weekend: one essay from each section type, one GS IV case-study set and one Prelims test.",
+      "Revise Maharashtra notes every week."
+     ]
+    },
+    {
+     "h": "First attempt vs repeat attempt",
+     "points": [
+      "First attempt: NCERTs and Balbharati textbooks first, then standard books; begin daily answers by the fourth month.",
+      "Repeaters from the old pattern: move optional-subject time to GS IV, Essay and Maharashtra economy.",
+      "Failed Prelims: check how many marks were lost to wrong answers and whether CSAT was close to 33%.",
+      "Failed Mains or interview: improve answer structure and Maharashtra examples, and prepare for the 175-mark interview."
+     ]
+    },
+    {
+     "h": "Last 30 days before Prelims",
+     "points": [
+      "Days 1–10: revise history with Maharashtra, polity and Maharashtra local government; mock every two days.",
+      "Days 11–20: revise geography, economy, environment, science and 12–18 months of current events.",
+      "Days 21–27: solve the last three Combined Prelims papers, both GS and CSAT, under time.",
+      "Days 28–30: short notes and rest; attempt all decision-making questions in practice."
+     ]
+    },
+    {
+     "h": "Using MPSC previous papers",
+     "points": [
+      "Classify Prelims Paper 1 questions by unit to see the share of Maharashtra history, reformers and current events.",
+      "Use old CSAT papers to fix your safe attempt number for the 33% qualifying mark.",
+      "Use the 2025 descriptive Mains papers to learn the new question style and length.",
+      "Check MPSC's final answer keys for changes after objections."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "How should I prepare for Rajyaseva without the optional?",
+     "Shift the time you would give to an optional into GS IV (Ethics), the Essay and Maharashtra-specific GS topics. Start daily answer writing early, since all five merit papers are descriptive and carry 250 marks each."
+    ],
+    [
+     "Should I prepare for UPSC and MPSC together?",
+     "Many topics overlap, since Rajyaseva Mains follows a UPSC-like structure with Essay and four GS papers. But Rajyaseva needs Maharashtra depth, Marathi, and a different Prelims pattern, so add these separately to any UPSC plan."
+    ],
+    [
+     "How can working candidates prepare for Rajyaseva?",
+     "Plan 4–5 hours a day: news before work, one GS or Maharashtra topic in the evening, and a few answers. Use weekends for essays, case studies and tests. Keep one source per subject and revise it often."
+    ],
+    [
+     "What should Rajyaseva repeaters change?",
+     "If you failed Prelims, improve accuracy and CSAT safety. If you failed Mains, get answers reviewed and add Maharashtra data. Repeaters who prepared an optional should move that time to the Essay, Ethics and GS."
+    ]
+   ]
+  },
+  "books": {
+   "intro": [
+    "The Rajyaseva book list mixes national standard books with Maharashtra sources. NCERTs and Balbharati textbooks build the base in the first months, Laxmikanth, Spectrum, Bipan Chandra, Leong and Ramesh Singh cover the national GS part, and A.B. Savadi's geography and the Economic Survey of Maharashtra cover the state part in depth. Lexicon covers Ethics, and R.S. Aggarwal covers CSAT. Shankar IAS covers environment.",
+    "This page explains which parts of each book matter for Rajyaseva, the reading order, what is enough, and the free official resources to use. Since the optional is removed from 2027, avoid buying optional-subject books for the State Services Mains. Put that money and time into the Maharashtra sources and answer writing instead, because they now decide the written merit."
+   ],
+   "sections": [
+    {
+     "h": "How to use each book for Rajyaseva",
+     "points": [
+      "Balbharati history and geography textbooks: read for Maharashtra's history, reformers and geography in simple language – very useful for Prelims.",
+      "Spectrum and Bipan Chandra: Spectrum for facts; Bipan Chandra for analysis in GS I answers, especially the freedom movement.",
+      "A.B. Savadi: Maharashtra's physiography, rivers, climate, agriculture, irrigation, industries and districts.",
+      "Laxmikanth: all polity chapters for GS II; add Maharashtra's local government structure.",
+      "Lexicon: definitions and thinkers for GS IV; practise case studies separately."
+     ]
+    },
+    {
+     "h": "Reading order",
+     "points": [
+      "Months 1–2: NCERTs and Balbharati textbooks.",
+      "Months 3–4: Laxmikanth, Spectrum and Savadi with Leong.",
+      "Months 5–6: Ramesh Singh with the Economic Survey of Maharashtra, Shankar IAS and Bipan Chandra.",
+      "From month 4: Lexicon for Ethics and R.S. Aggarwal for CSAT, a little every week."
+     ]
+    },
+    {
+     "h": "What is enough",
+     "points": [
+      "One book per subject plus the Maharashtra sources, revised three times, is enough.",
+      "For Maharashtra economy, the latest Economic Survey and state budget are enough.",
+      "For Ethics, one theory book plus 40–50 practised case studies is enough.",
+      "For Marathi and English, regular essay, precis and grammar practice is enough to clear 25%."
+     ]
+    },
+    {
+     "h": "Free official resources",
+     "points": [
+      "mpsc.gov.in: examination scheme, syllabus, previous papers, answer keys and notices.",
+      "Government of Maharashtra: Economic Survey of Maharashtra and budget documents.",
+      "Balbharati e-textbooks and NCERT e-books.",
+      "Lokrajya, the state government's magazine, for schemes and policies."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "Which book is best for Maharashtra geography?",
+     "A.B. Savadi's Maharashtra Geography is widely used for physiography, rivers, climate, agriculture and districts. Pair it with Balbharati textbooks for basics and the Economic Survey of Maharashtra for current data."
+    ],
+    [
+     "Do I still need optional books for Rajyaseva?",
+     "No, not for the State Services Mains from 2027 onwards, since MPSC removed the optional papers by its notice of 25 June 2026. Use that time for GS, Essay and Ethics, which together decide the 1250 written merit marks."
+    ],
+    [
+     "Are Balbharati textbooks useful for MPSC?",
+     "Yes. They explain Maharashtra's history, social reformers and geography simply and are a good base for Prelims and for Maharashtra examples in Mains. Read them along with NCERTs in the first two months, before moving to standard books."
+    ],
+    [
+     "Where can I find MPSC previous papers?",
+     "MPSC publishes question papers and answer keys for its examinations on mpsc.gov.in. Employment Junction also lists Rajyaseva previous year papers for free with no login. Check answers against MPSC's final key."
+    ]
+   ]
+  },
+  "mock-tests": {
+   "intro": [
+    "Rajyaseva mocks need to prepare you for the Combined Prelims – a 200-mark GS paper and a 200-mark CSAT paper with one-fourth negative marking – and for a descriptive Mains where all merit papers carry 250 marks. Since CSAT is qualifying at 33% and decision-making questions carry no negative marking, mocks are the right place to decide your safe attempt plan.",
+    "Employment Junction offers free tests in Maharashtra GK, polity, history, geography, economy, environment, science, current affairs and CSAT topics such as data interpretation, percentage, coding-decoding and blood relation, along with a full-length GS mock. The sections below explain when to start, how many tests to take, how to analyse each one section by section, and how to use our tests alongside MPSC's own papers."
+   ],
+   "sections": [
+    {
+     "h": "When to start and how many",
+     "points": [
+      "Start topic-wise tests in the third month, after each subject.",
+      "Start full-length Prelims mocks (GS and CSAT) 3–4 months before the exam; 20–25 sets are enough.",
+      "In the last month, take a full set every two days.",
+      "For Mains, write 5–6 full tests per GS paper, 5 essays and 2–3 English and Marathi papers."
+     ]
+    },
+    {
+     "h": "Section-wise analysis",
+     "points": [
+      "Split Paper 1 into Maharashtra-specific questions and national questions.",
+      "For CSAT, track comprehension, numeracy, reasoning and decision making separately.",
+      "Count wrong answers per section; each costs 0.5 in Paper 1 and 0.625 in CSAT.",
+      "Add every wrong fact to your Maharashtra or subject notes."
+     ]
+    },
+    {
+     "h": "Attempt strategy",
+     "points": [
+      "In Paper 1, attempt when you can remove at least one option.",
+      "In CSAT, always attempt decision-making questions, since they carry no negative marking.",
+      "In CSAT, secure 33% first with passages and easy numeracy, then attempt harder questions.",
+      "Keep the last 10 minutes of each paper for checking the OMR."
+     ]
+    },
+    {
+     "h": "Using our free tests",
+     "points": [
+      "Start with the Maharashtra GK test to find state-level gaps.",
+      "Use CSAT topic tests weekly for Paper 2.",
+      "Use the full-length GS mock for timing practice.",
+      "Repeat tests after two weeks; they are free with no login."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "How many mock tests are needed for MPSC Combined Prelims?",
+     "About 20–25 full sets of GS and CSAT, plus topic-wise tests, are enough for most candidates. Analyse each mock by section and track how many marks you lose to wrong answers."
+    ],
+    [
+     "Should I attempt all CSAT questions?",
+     "Attempt all decision-making and problem-solving questions, since they have no negative marking in CSAT. For others, attempt only when confident, because a wrong answer costs 0.625 mark out of 2.5."
+    ],
+    [
+     "Are Employment Junction MPSC mocks free?",
+     "Yes. All topic-wise tests, including Maharashtra GK and CSAT topics, and the full-length GS mock are free with no login. You can repeat them as many times as you like on any device."
+    ],
+    [
+     "When should I start Rajyaseva Mains tests?",
+     "Write a few GS answers and essays every week from the fourth month, and start full-length Mains tests right after Prelims. All merit papers are descriptive, so writing practice cannot wait until after Prelims."
+    ]
+   ]
+  }
+ }
+}

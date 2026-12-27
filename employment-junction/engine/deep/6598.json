@@ -1,0 +1,41 @@
+{
+ "id": 6598,
+ "source_url": "https://crda.ap.gov.in/apcrdacommuni/Media/APCRDADOCS/Careers/Notifications/91de08f8e465432e918084c5ede5e617.pdf",
+ "org_full": "Andhra Pradesh Capital Region Development Authority (APCRDA), Amaravati",
+ "org_about": "The Andhra Pradesh Capital Region Development Authority (APCRDA) is an authority of the Government of Andhra Pradesh responsible for the Amaravati capital city programme. Its project office is on the 2nd, 3rd and 5th floors of the APCRDA Project Office, Rayapudi Post, Tulluru Mandal, Amaravati, Guntur District - 522237. These posts are in its Digital & AI Technology Team, Information Systems Division.",
+ "state": "Andhra Pradesh",
+ "posting_area": "Onsite at Rayapudi, Amaravati, Guntur District",
+ "advt_no": "Employment Notification No.12/2026 (Rc.No.MAU61-OPCS0CNTE(APPT)/22/2026-HR)",
+ "advt_date": "2026-12-06",
+ "posts_total": 10,
+ "post_breakdown": [{"post": "Technology Officer", "count": 1}, {"post": "Senior Full Stack Engineer", "count": 1}, {"post": "Front-End Engineer", "count": 1}, {"post": "Data Engineer", "count": 2}, {"post": "AI/ML Engineer", "count": 2}, {"post": "Junior Full Stack Engineer", "count": 2}, {"post": "Senior QA/QC Engineer", "count": 1}],
+ "category_breakdown": [],
+ "pay": {"text": "Consolidated remuneration per month: Technology Officer Rs.2,00,000 - Rs.2,50,000; Senior Full Stack / Front-End / Data / AI-ML Engineer Rs.1,25,000 - Rs.1,50,000; Junior Full Stack Engineer Rs.50,000 - Rs.75,000; Senior QA/QC Engineer Rs.1,00,000 - Rs.1,25,000", "level": "Consolidated contract remuneration", "basic_min": 50000, "basic_max": 250000, "scale_type": "other"},
+ "age": {"cutoff_date": null, "min": null, "max": [{"category": "Technology Officer", "max": 50}, {"category": "Senior Full Stack / Front-End / Data / AI-ML / Senior QA-QC Engineer", "max": 40}, {"category": "Junior Full Stack Engineer", "max": 30}], "notes": "Post-wise upper age only; no cut-off date or relaxation stated."},
+ "domicile_rule": null,
+ "education": "Common to all posts: B.E., B.Tech, M.E., M.Tech, M.S., MCA or M.Sc. in Computer Science, IT, Electronics or a related discipline from a recognized university. Essential experience: Technology Officer 10 years in software engineering incl. 3 years as tech lead/architect; Senior Full Stack 5 years full-stack with production apps; Front-End 4 years; Data Engineer 4 years incl. running a production data platform; AI/ML 4 years with at least one ML/LLM app in production; Junior Full Stack at least 1 year professional experience (internships do not count); Senior QA/QC 5 years incl. 2 years test automation and lead testing of a major release or vendor acceptance.",
+ "physical_standards": null,
+ "selection_stages": [{"stage": "Screening", "details": "20 marks"}, {"stage": "AI-assisted practical", "details": "30 marks; on synthetic data only, no APCRDA data shared"}, {"stage": "Technical interview", "details": "30 marks"}, {"stage": "Committee interview", "details": "20 marks"}],
+ "exam_pattern": [{"part": "Screening", "questions": null, "marks": 20}, {"part": "AI-assisted practical", "questions": null, "marks": 30}, {"part": "Technical interview", "questions": null, "marks": 30}, {"part": "Committee interview", "questions": null, "marks": 20}],
+ "exam_duration": null, "negative_marking": null, "qualifying_marks": null,
+ "fee": [],
+ "key_dates": [{"event": "Notification (Rc. date)", "date": "2026-12-06"}, {"event": "Online application opens", "date": "2026-12-08"}, {"event": "Online application closes", "date": "2026-12-28"}],
+ "documents": [],
+ "photo_signature": null,
+ "gotchas": [
+  "Junior Full Stack Engineer needs at least 1 year of professional experience; internships do not count.",
+  "Apply only through https://crda.ap.gov.in (Careers tab); applications through any other mode will not be processed.",
+  "Contract for one year, extendable up to 3 years subject to performance review; first three months are probation, then one month's notice.",
+  "Work is onsite at Rayapudi, Amaravati; requirement is immediate.",
+  "Desirable qualifications earn marks in screening but are not required.",
+  "Number of posts may vary with project requirements."
+ ],
+ "page_errors": [],
+ "evidence": [
+  {"fact": "Notification No.12/2026, Rc dated 06-12-2026, apply 08.12.2026 to 28.12.2026, 10 posts with pay and age", "where": "notice page 1"},
+  {"fact": "Common qualification and 4-stage selection 20+30+30+20", "where": "notice page 1"},
+  {"fact": "Post-wise experience", "where": "notice pages 1-6"},
+  {"fact": "Place of work, tenure, probation, apply only on website", "where": "notice page 6"}
+ ],
+ "not_found": ["application fee", "age cut-off date", "age relaxation", "category-wise reservation", "documents list"]
+}

@@ -1,0 +1,50 @@
+{
+ "id": 7553,
+ "source_url": "https://portal.igntu.ac.in/upload/notices/Recruitment_Notice/461cc641-6428-4a5d-872e-260507b51708.pdf",
+ "org_full": "Indira Gandhi National Tribal University, Department of Sociology",
+ "org_about": "Indira Gandhi National Tribal University (IGNTU) is a Central University established by an Act of Parliament, located at Amarkantak, District Anuppur, Madhya Pradesh. These posts are under a research project of its Department of Sociology sponsored by the Tribal Research and Development Institute (TRDI), Bhopal, Government of Madhya Pradesh.",
+ "state": "Madhya Pradesh",
+ "posting_area": "Department of Sociology, IGNTU, Amarkantak, with extensive fieldwork in the Baiga, Bharia and Saharia inhabited areas of Madhya Pradesh",
+ "advt_no": "IGNTU/2026/A&R/55",
+ "advt_date": "2026-12-11",
+ "posts_total": 5,
+ "post_breakdown": [{"post": "Research Assistant", "count": 2}, {"post": "Field Investigator", "count": 3}],
+ "category_breakdown": null,
+ "pay": {"text": "Research Assistant: Rs. 37,000/- per month (consolidated); Field Investigator: Rs. 20,000/- per month (consolidated)", "level": "Consolidated project emoluments", "basic_min": 20000, "basic_max": 37000, "scale_type": "other"},
+ "age": {"cutoff_date": null, "min": null, "max": [], "notes": "The notification does not prescribe any age limit (the application form asks for age as on last date)."},
+ "domicile_rule": null,
+ "education": "Research Assistant: Post-Graduate degree in Sociology / Social Work / Anthropology / Demography / other Social Sciences / Humanities / Media Studies / Tribal Studies or a related discipline with minimum 55% marks (or equivalent grade), AND Ph.D. / M.Phil. / UGC-NET / JRF in a relevant subject. Field Investigator: the same Post-Graduate degree with minimum 55% marks. Relaxation in minimum marks for SC/ST/OBC (NCL)/PwD as per Government of India / University norms.",
+ "physical_standards": null,
+ "selection_stages": [
+  {"stage": "Screening of applications", "details": "Only shortlisted candidates are invited for interview"},
+  {"stage": "Interview", "details": "Offline at the Department of Sociology, IGNTU Amarkantak, or online; date, time and mode communicated by e-mail only"},
+  {"stage": "Verification of original certificates", "details": "At the time of interview (or displayed during an online interview)"}
+ ],
+ "exam_pattern": null,
+ "exam_duration": null, "negative_marking": null, "qualifying_marks": null,
+ "fee": null,
+ "key_dates": [
+  {"event": "Notification date", "date": "2026-12-11"},
+  {"event": "Last date for receipt of applications by e-mail", "date": "2027-01-06 (5:00 PM)"},
+  {"event": "Interview", "date": "To be communicated to shortlisted candidates by e-mail"}
+ ],
+ "documents": ["Application form in Annexure-I format", "Detailed CV", "Self-attested copies of all mark sheets and certificates (Class X onwards)", "UGC-NET / JRF / Ph.D. / M.Phil. certificate (if applicable)", "Experience certificates (if any)", "Caste / EWS / PwD certificate (if applicable)", "Government-issued photo identity proof", "NOC / relieving letter from employer at the time of joining (employed candidates)"],
+ "photo_signature": "Recent passport-size photograph, self-attested, affixed on the form",
+ "gotchas": [
+  "Everything must be sent as a single PDF file by e-mail to charles.varghese@igntu.ac.in.",
+  "E-mail subject must read 'Application for the post of Research Assistant / Field Investigator – TRDI PVTG Project' with the post applied for.",
+  "Candidates applying for both posts must submit separate applications.",
+  "Research Assistant needs Ph.D. / M.Phil. / UGC-NET / JRF in addition to PG with 55%.",
+  "The Annexure-I form itself prints 'Last date for submission: 25 December 2026' but the notification's How to Apply and Important Dates say 06 January 2027 (5:00 PM).",
+  "No TA/DA for interview; performance reviewed every two months; posts co-terminus with the project."
+ ],
+ "page_errors": [],
+ "evidence": [
+  {"fact": "Ref. No. IGNTU/2026/A&R/55 dated 11/12/2026", "where": "notice page 1"},
+  {"fact": "RA 02 posts Rs 37,000; FI 03 posts Rs 20,000 consolidated", "where": "notice pages 1-2"},
+  {"fact": "Last date 06 January 2027, 5:00 PM", "where": "notice pages 2-3"},
+  {"fact": "Annexure-I says last date 25 December 2026", "where": "notice page 4"},
+  {"fact": "Selection: screening + interview", "where": "notice page 2"}
+ ],
+ "not_found": ["age limit", "application fee", "category-wise vacancy", "interview date"]
+}

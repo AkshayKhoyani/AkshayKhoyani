@@ -1,0 +1,833 @@
+{
+ "slug": "rrb-group-d",
+ "name": "RRB Group D – Recruitment for Various Posts in Level 1 of the 7th CPC Pay Matrix",
+ "short": "RRB Group D",
+ "group": "Railway",
+ "order": 20,
+ "body": "Railway Recruitment Boards (RRBs) / Railway Recruitment Cells, Ministry of Railways",
+ "website": "https://www.rrbcdg.gov.in",
+ "tagline": "Lakhs of 10th/ITI pass candidates aim for Railway Level 1 jobs – free RRB Group D guide: CBT pattern, PET, syllabus and mock tests.",
+ "about": [
+  "RRB Group D is the Railway recruitment for posts in Level 1 of the 7th CPC Pay Matrix (initial pay ₹18,000), done through a Centralised Employment Notification. The latest is CEN 09/2025, with 22,195 vacancies across railway zones and production units; applications ran from 31.01.2026 to 02.03.2026.",
+  "Posts include Track Maintainer Grade-IV, Pointsman-B, and Assistants in Bridge, P.Way, Track Machine, Carriage & Wagon, Loco Shed, Operations (Electrical), TRD, TL & AC, and Signal & Telecommunication departments. The minimum qualification is only 10th pass or ITI or NCVT's National Apprenticeship Certificate, which makes it one of the largest exams in India.",
+  "Selection is a single-stage Computer Based Test (CBT), followed by a qualifying Physical Efficiency Test (PET), Document Verification and Medical Examination. PET shortlisting is about three times the vacancies on CBT merit, and the final merit is on CBT marks for those who pass the PET."
+ ],
+ "posts": [
+  "Track Maintainer Grade-IV (Engineering)",
+  "Pointsman-B (Traffic)",
+  "Assistant Bridge, Assistant P.Way and Assistant Track Machine (Engineering)",
+  "Assistant Carriage & Wagon (Mechanical)",
+  "Assistant Loco Shed (Electrical / Diesel), Assistant Operations (Electrical), Assistant TRD, Assistant TL & AC (Electrical)",
+  "Assistant (S&T) – Signal & Telecommunication"
+ ],
+ "calendar": [
+  [
+   "Indicative notice in Employment News",
+   "CEN 09/2025: 27.12.2025"
+  ],
+  [
+   "Online application",
+   "CEN 09/2025: 31.01.2026 to 02.03.2026"
+  ],
+  [
+   "Computer Based Test",
+   "as notified by RRBs – usually some months after applications close"
+  ],
+  [
+   "Physical Efficiency Test (PET)",
+   "after the CBT result"
+  ],
+  [
+   "Document Verification & Medical Examination",
+   "after the PET"
+  ]
+ ],
+ "eligibility": {
+  "Qualification": "10th pass, or ITI, or equivalent, or National Apprenticeship Certificate (NAC) granted by NCVT (CEN 09/2025). You must hold it by the closing date. Diploma/Degree in Engineering is not accepted in place of ITI/CCAA unless specified.",
+  "Age limit": "18 to 33 years as on 01.01.2026 (CEN 09/2025). Upper age relaxation: OBC (NCL) 3 years, SC/ST 5 years, PwBD 10 years (UR/EWS) with more for OBC/SC/ST, ex-servicemen after deducting service, and others as per the CEN.",
+  "Medical standard": "Post-wise – A2 (Pointsman-B), A3 (Assistant Track Machine), B1 for most field posts, C1 for some workshop posts. Check Annexure A of the CEN.",
+  "Application fee": "₹500 (₹400 refunded after appearing in the CBT); ₹250 for SC/ST/ex-servicemen/PwBD/female/transgender/minorities/EBC (refunded after appearing in the CBT).",
+  "One application": "Only one online application is allowed; multiple applications are rejected."
+ },
+ "stages": [
+  {
+   "name": "Computer Based Test (CBT)",
+   "nature": "Single stage (Railways may hold more stages if needed); merit decides PET shortlisting at about 3 times the community-wise vacancies",
+   "papers": [
+    {
+     "paper": "General Science (25) + Mathematics (25) + General Intelligence & Reasoning (30) + General Awareness & Current Affairs (20)",
+     "questions": 100,
+     "marks": 100,
+     "duration": "90 minutes (120 minutes for scribe-eligible candidates)",
+     "negative": "1/3 mark per wrong answer",
+     "note": "Minimum for shortlisting: UR 40%, EWS 40%, OBC-NCL 30%, SC 30%, ST 30% (2 marks relaxation for PwBD if needed)"
+    }
+   ]
+  },
+  {
+   "name": "Physical Efficiency Test (PET)",
+   "nature": "Qualifying. Male: lift and carry 35 kg for 100 m in 2 minutes in one chance, then run 1000 m in 4 min 15 s in one chance. Female (and transgender): lift and carry 20 kg for 100 m in 2 minutes, then run 1000 m in 5 min 40 s. Weight test comes first; failing it ends the PET. PwBD, ex-servicemen and Course Completed Act Apprentices are exempt (CEN 09/2025).",
+   "papers": []
+  },
+  {
+   "name": "Document Verification & Medical Examination",
+   "nature": "Candidates equal to the vacancies (1:1) are called on CBT merit after qualifying PET; medical fitness as per the post's standard",
+   "papers": []
+  }
+ ],
+ "syllabus": [
+  {
+   "paper": "Mathematics",
+   "units": [
+    {
+     "title": "Arithmetic",
+     "topics": [
+      "Number system, BODMAS, decimals, fractions, square root",
+      "LCM and HCF",
+      "Ratio & proportion, percentage",
+      "Profit & loss, simple and compound interest",
+      "Time & work, pipes & cistern, time & distance",
+      "Age calculations, calendar & clock"
+     ]
+    },
+    {
+     "title": "Algebra, geometry and statistics",
+     "topics": [
+      "Algebra",
+      "Geometry and trigonometry",
+      "Mensuration",
+      "Elementary statistics"
+     ]
+    }
+   ]
+  },
+  {
+   "paper": "General Intelligence & Reasoning",
+   "units": [
+    {
+     "title": "Verbal reasoning",
+     "topics": [
+      "Analogies, classification, similarities and differences",
+      "Alphabetical and number series",
+      "Coding-decoding, mathematical operations",
+      "Relationships, directions, jumbling"
+     ]
+    },
+    {
+     "title": "Analytical reasoning",
+     "topics": [
+      "Syllogism, Venn diagram",
+      "Data interpretation and sufficiency",
+      "Conclusions and decision making",
+      "Statement – arguments and assumptions",
+      "Analytical reasoning puzzles"
+     ]
+    }
+   ]
+  },
+  {
+   "paper": "General Science",
+   "units": [
+    {
+     "title": "Physics (Class 10 CBSE level)",
+     "topics": [
+      "Motion, force, work, energy and power",
+      "Gravitation, pressure, sound",
+      "Light – reflection and refraction",
+      "Electricity and magnetic effects of current"
+     ]
+    },
+    {
+     "title": "Chemistry (Class 10 CBSE level)",
+     "topics": [
+      "Matter, atoms and molecules, structure of atom",
+      "Chemical reactions, acids, bases and salts",
+      "Metals and non-metals, carbon compounds",
+      "Periodic classification of elements"
+     ]
+    },
+    {
+     "title": "Life Sciences (Class 10 CBSE level)",
+     "topics": [
+      "Cell and tissues",
+      "Life processes, control and coordination",
+      "Reproduction, heredity and evolution",
+      "Human health and diseases, nutrition",
+      "Environment and natural resources"
+     ]
+    }
+   ]
+  },
+  {
+   "paper": "General Awareness & Current Affairs",
+   "units": [
+    {
+     "title": "Current affairs",
+     "topics": [
+      "Science & technology",
+      "Sports",
+      "Culture",
+      "Personalities",
+      "Economics",
+      "Politics and any other subject of importance"
+     ]
+    },
+    {
+     "title": "Static GK (useful background)",
+     "topics": [
+      "Indian history, polity and geography basics",
+      "Important days, awards and organisations",
+      "Government schemes"
+     ]
+    }
+   ]
+  }
+ ],
+ "strategy": {
+  "intro": "RRB Group D needs balanced preparation: 30 reasoning, 25 maths, 25 science and 20 GK questions in 90 minutes, followed by a tough PET. Start physical practice from day one alongside study – a 3–5 month plan works for most candidates.",
+  "phases": [
+   {
+    "title": "Month 1: Basics",
+    "tasks": [
+     "Cover maths basics: number system, percentage, ratio, profit-loss, interest",
+     "Learn reasoning basics: analogy, series, coding, blood relation, direction",
+     "Read NCERT Class 9–10 science, one chapter a day",
+     "Start jogging 2–3 km daily"
+    ]
+   },
+   {
+    "title": "Month 2: Full syllabus",
+    "tasks": [
+     "Finish time & work, speed-distance, mensuration, geometry, trigonometry",
+     "Revise science with short notes and diagrams",
+     "Read current affairs daily and revise static GK weekly",
+     "Build towards 1000 m run within the time limit; start weight-carry practice"
+    ]
+   },
+   {
+    "title": "Month 3–4: Mocks",
+    "tasks": [
+     "Full CBT mock every 2–3 days with analysis",
+     "Solve previous Group D shift papers",
+     "Topic-wise tests for weak chapters"
+    ]
+   },
+   {
+    "title": "After CBT: PET focus",
+    "tasks": [
+     "Practise the 1000 m run 4–5 days a week with timing",
+     "Practise carrying a sandbag of the required weight for 100 m",
+     "Keep documents and certificates ready for DV"
+    ]
+   }
+  ],
+  "tips": [
+   "Reasoning has 30 questions – the highest – and is quick to score with practice.",
+   "Science is from Class 10 CBSE level; NCERT books cover almost everything.",
+   "Each wrong answer costs 1/3 mark – do not guess blindly.",
+   "PET is qualifying but eliminates many candidates; train for both the weight carry and the run well before the CBT result.",
+   "Weight carrying comes first in the PET – if you drop the sandbag or exceed time, you will not get the running test.",
+   "Choose your railway/RRB and posts after checking the medical (vision) standard of each post."
+  ]
+ },
+ "books": [
+  {
+   "subject": "Complete Guide",
+   "items": [
+    [
+     "RRB Group D Guide",
+     "Arihant"
+    ],
+    [
+     "RRB Group D Guide (Hindi)",
+     "Arihant"
+    ]
+   ]
+  },
+  {
+   "subject": "Mathematics",
+   "items": [
+    [
+     "Quantitative Aptitude for Competitive Examinations",
+     "R.S. Aggarwal (S. Chand)"
+    ],
+    [
+     "Fast Track Objective Arithmetic",
+     "Rajesh Verma (Arihant)"
+    ],
+    [
+     "Class Notes Maths",
+     "Rakesh Yadav (Rakesh Yadav Readers Publication)"
+    ],
+    [
+     "Magical Book on Quicker Maths",
+     "M. Tyra (BSC Publishing)"
+    ],
+    [
+     "Fast Track Objective Arithmetic (Hindi)",
+     "Rajesh Verma (Arihant)"
+    ],
+    [
+     "Class Notes Maths (Hindi)",
+     "Rakesh Yadav (Rakesh Yadav Readers Publication)"
+    ]
+   ]
+  },
+  {
+   "subject": "General Intelligence & Reasoning",
+   "items": [
+    [
+     "A Modern Approach to Verbal & Non-Verbal Reasoning",
+     "R.S. Aggarwal (S. Chand)"
+    ],
+    [
+     "A New Approach to Reasoning Verbal & Non-Verbal",
+     "B.S. Sijwali & Indu Sijwali (Arihant)"
+    ],
+    [
+     "A Modern Approach to Verbal & Non-Verbal Reasoning (Hindi)",
+     "R.S. Aggarwal (S. Chand)"
+    ]
+   ]
+  },
+  {
+   "subject": "General Science",
+   "items": [
+    [
+     "Lucent's General Science",
+     "Lucent Publications"
+    ],
+    [
+     "Lucent's Samanya Vigyan (Hindi)",
+     "Lucent Publications"
+    ],
+    [
+     "NCERT Science (Classes 9–10)",
+     "NCERT"
+    ],
+    [
+     "Magbook General Science",
+     "Arihant"
+    ],
+    [
+     "Railway General Science Chapter-wise Solved Papers",
+     "Youth Competition Times"
+    ]
+   ]
+  },
+  {
+   "subject": "General Awareness & Current Affairs",
+   "items": [
+    [
+     "Lucent's General Knowledge",
+     "Lucent Publications"
+    ],
+    [
+     "Lucent's Samanya Gyan (Hindi)",
+     "Lucent Publications"
+    ],
+    [
+     "General Knowledge",
+     "Manohar Pandey (Arihant)"
+    ],
+    [
+     "Samanya Gyan (Hindi)",
+     "Manohar Pandey (Arihant)"
+    ]
+   ]
+  },
+  {
+   "subject": "Previous Year Papers",
+   "items": [
+    [
+     "RRB Group D Chapter-wise Solved Papers",
+     "Youth Competition Times"
+    ],
+    [
+     "RRB Group D Chapter-wise Solved Papers (Hindi)",
+     "Youth Competition Times"
+    ],
+    [
+     "RRB Group D Previous Year Solved Papers",
+     "Kiran Prakashan"
+    ]
+   ]
+  },
+  {
+   "subject": "Practice Sets / Mock Papers",
+   "items": [
+    [
+     "RRB Group D Practice Sets",
+     "Arihant"
+    ],
+    [
+     "RRB Group D Practice Sets (Hindi)",
+     "Agrawal Examcart"
+    ]
+   ]
+  }
+ ],
+ "notes": [],
+ "mock_exam_keys": [
+  "rrb-group-d"
+ ],
+ "mock_topics": [
+  "Physics",
+  "Chemistry",
+  "Biology",
+  "Number System",
+  "Simplification",
+  "Percentage",
+  "Profit & Loss",
+  "Simple Interest",
+  "Ratio & Proportion",
+  "Average",
+  "Time & Work",
+  "Speed Time Distance",
+  "Algebra",
+  "Geometry",
+  "Mensuration",
+  "Trigonometry",
+  "Analogy",
+  "Classification",
+  "Coding-Decoding",
+  "Blood Relation",
+  "Direction",
+  "Order & Ranking",
+  "Current Affairs",
+  "Static GK",
+  "Modern History",
+  "Indian Geography",
+  "Economy"
+ ],
+ "pyq_keywords": [
+  "RRB Group D"
+ ],
+ "job_search": "RRB Group D",
+ "faqs": [
+  [
+   "What is the qualification for RRB Group D?",
+   "10th pass, or ITI, or equivalent, or National Apprenticeship Certificate (NAC) from NCVT, as per CEN 09/2025."
+  ],
+  [
+   "What is the age limit for RRB Group D?",
+   "18 to 33 years as on 01.01.2026 for CEN 09/2025, with 3 years' relaxation for OBC (NCL), 5 years for SC/ST and more for PwBD and ex-servicemen."
+  ],
+  [
+   "What is the RRB Group D exam pattern?",
+   "One CBT of 100 questions in 90 minutes: General Science 25, Mathematics 25, General Intelligence & Reasoning 30 and General Awareness & Current Affairs 20, with 1/3 negative marking."
+  ],
+  [
+   "What are the PET standards for RRB Group D?",
+   "Men: carry 35 kg for 100 m in 2 minutes and run 1000 m in 4 min 15 s. Women: carry 20 kg for 100 m in 2 minutes and run 1000 m in 5 min 40 s – each in one chance (CEN 09/2025)."
+  ],
+  [
+   "Who is exempt from the Group D PET?",
+   "PwBD candidates, ex-servicemen and Course Completed Act Apprentices are exempt, as per CEN 09/2025."
+  ],
+  [
+   "How many candidates are called for PET?",
+   "About three times the community-wise vacancies, on CBT merit; Railways may change this ratio."
+  ],
+  [
+   "What are the minimum qualifying marks in the Group D CBT?",
+   "UR and EWS 40%, OBC (NCL) 30%, SC 30% and ST 30% for CEN 09/2025, with a possible 2-mark relaxation for PwBD."
+  ],
+  [
+   "Are Employment Junction RRB Group D mock tests free?",
+   "Yes – the full Group D CBT mock and topic-wise tests are completely free."
+  ]
+ ],
+ "sources": [
+  "https://www.rrbcdg.gov.in/uploads/2025/09-LVL1/092025-CEN.pdf",
+  "https://rrcjaipur.in/storeWebFiles/1020_18183101.PDF",
+  "https://rrb.indianrailways.gov.in"
+ ],
+ "last_checked": "2026-11-29",
+ "official_verified": false,
+ "linked_notes": [
+  [
+   "ssc-cgl",
+   "quantitative-aptitude"
+  ],
+  [
+   "ssc-cgl",
+   "reasoning"
+  ],
+  [
+   "ssc-cgl",
+   "general-awareness"
+  ],
+  [
+   "rrb-ntpc",
+   "general-science"
+  ]
+ ],
+ "deep": {
+  "syllabus": {
+   "intro": [
+    "The Group D CBT syllabus in CEN 09/2025 is short and printed in one paragraph per subject, but the weight is uneven. Reasoning has 30 of the 100 questions, Mathematics and General Science have 25 each, and General Awareness has only 20. The CEN also says this split is indicative, so a shift can move a few questions from one section to another.",
+    "Because the whole selection rests on one CBT, there is no second stage to make up for a weak subject. The smart way is to rank topics by how often they appear in previous Group D shift papers and to finish the high-yield ones before touching rare topics. Science is fixed at Class 10 CBSE level, which makes it the most predictable part of the paper."
+   ],
+   "sections": [
+    {
+     "h": "High priority topics",
+     "points": [
+      "Reasoning: coding-decoding, analogy, classification, alphabet and number series, mathematical operations and direction sense together give most of the 30 reasoning questions.",
+      "Mathematics: simplification with BODMAS, percentage, ratio, profit and loss, simple and compound interest, time and work, and time and distance appear in almost every shift.",
+      "General Science: Class 10 physics numericals on electricity, light (mirror and lens formula) and motion, and chemistry chapters on acids, bases, salts and the periodic table.",
+      "Life science: human body systems, nutrition, diseases and heredity are asked as direct one-line facts from the NCERT Class 10 text."
+     ]
+    },
+    {
+     "h": "Medium and low priority topics",
+     "points": [
+      "Medium: mensuration, basic geometry, trigonometric ratios and identities, average, age problems, pipes and cisterns, and calendar and clock questions.",
+      "Medium: syllogism, Venn diagrams, statement-argument and statement-assumption, which take more time per question in reasoning.",
+      "Low: data sufficiency and data interpretation sets, which come rarely and in small numbers in Group D shifts.",
+      "Low for time spent but not to skip: elementary statistics (mean, median, mode), which usually needs only formula practice."
+     ]
+    },
+    {
+     "h": "Topics candidates skip but should not",
+     "points": [
+      "Calendar and clock are listed by name in the CEN and are quick marks once the odd-days method is learnt.",
+      "Carbon compounds and metallurgy from Class 10 chemistry are often skipped because they feel hard, yet direct naming and property questions keep appearing.",
+      "Science and technology current affairs (ISRO missions, defence tests, new railway technology) are part of the 20 GA questions as per the CEN wording.",
+      "Square roots and approximation look basic but are used inside many arithmetic questions, so slow calculation costs time across the whole maths section."
+     ]
+    },
+    {
+     "h": "How the syllabus links to other exams",
+     "points": [
+      "The maths and reasoning lists are almost the same as RRB NTPC, so a Group D aspirant can also apply for NTPC Under Graduate posts if 12th pass.",
+      "Unlike NTPC, Group D has a separate General Science section of 25 questions, so science deserves more hours here than in NTPC.",
+      "General Awareness in Group D is only 20 questions, so do not spend as many hours on static GK as an NTPC or SSC aspirant would.",
+      "No major syllabus change was made in CEN 09/2025 compared with the previous Group D notice; the topic list remains illustrative and not exhaustive."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "Which subject has the most questions in RRB Group D?",
+     "General Intelligence and Reasoning, with about 30 of the 100 questions as per CEN 09/2025. Mathematics and General Science follow with 25 each, and General Awareness has 20. The CEN says this distribution is indicative, so expect small changes between shifts."
+    ],
+    [
+     "Is the Group D science syllabus only up to Class 10?",
+     "Yes. The CEN says General Science covers Physics, Chemistry and Life Sciences of Class 10 standard (CBSE). Questions are usually direct facts, definitions and simple numericals, so NCERT Class 9 and 10 books cover nearly all of it."
+    ],
+    [
+     "Is the Group D syllabus the same as RRB NTPC?",
+     "Maths and reasoning topics are very similar. The difference is that Group D has a separate 25-question General Science section and only 20 GA questions, while NTPC has a larger General Awareness section that includes science within it."
+    ],
+    [
+     "Which topics can I leave in RRB Group D?",
+     "No topic is fully safe to leave because the list is short. If time is limited, keep data interpretation and heavy geometry for last, but finish all arithmetic, Class 10 science and the main reasoning types first, since they carry most of the questions."
+    ]
+   ]
+  },
+  "exam-pattern": {
+   "intro": [
+    "RRB Group D has a single Computer Based Test of 100 one-mark questions in 90 minutes (120 minutes for candidates eligible for a scribe), with one-third of a mark deducted for every wrong answer. There is no sectional time limit, so you can move between Science, Maths, Reasoning and General Awareness freely during the test. Questions appear in English plus the language you opted for in the application form (Hindi or one of the listed regional languages). Calculators are not allowed, so all maths must be done on the rough sheet provided at the centre.",
+    "The CBT is the only scored stage. The Physical Efficiency Test, document verification and medical test are qualifying. Since the CBT runs in many shifts across several weeks, RRBs normalise marks, and these normalised marks decide who is called for PET and who is finally empanelled. Understanding how each stage filters candidates helps you decide how much risk to take in the CBT and how seriously to train for the physical test before the result is out."
+   ],
+   "sections": [
+    {
+     "h": "How CBT marks become the final merit",
+     "points": [
+      "Candidates must first reach the minimum percentage: 40% for UR and EWS, 30% for OBC-NCL, SC and ST, with up to 2 marks relaxation for PwBD if needed.",
+      "On normalised CBT marks, about three times the community-wise vacancies are called for PET; Railways may change this ratio.",
+      "After PET, candidates equal to the number of vacancies (1:1) are called for document verification on CBT merit and their post and railway preferences.",
+      "If two candidates have the same marks, the older candidate ranks higher; if age is also the same, the given name in A to Z order decides, as per the CEN."
+     ]
+    },
+    {
+     "h": "What each section really tests",
+     "points": [
+      "Mathematics checks speed in arithmetic more than depth, so most questions can be solved in under a minute with shortcuts.",
+      "Reasoning tests pattern spotting through coding, series, analogies and puzzles, and is the fastest section for a well-practised candidate.",
+      "General Science tests recall of NCERT Class 10 facts plus a few formula-based physics questions.",
+      "General Awareness tests recent events in science, sports, culture, economy and politics, plus some static facts."
+     ]
+    },
+    {
+     "h": "Time plan for 90 minutes",
+     "points": [
+      "Start with Reasoning (about 20 minutes for 30 questions) to build marks early with high accuracy.",
+      "Then General Awareness (about 8 to 10 minutes), because you either know these answers or you do not.",
+      "Then General Science (about 15 minutes) and finally Mathematics (about 30 minutes), keeping 5 to 7 minutes to revisit marked questions.",
+      "Use the Mark for Review button only for questions where you have narrowed down to two options."
+     ]
+    },
+    {
+     "h": "Common mistakes in this format",
+     "points": [
+      "With 1/3 negative marking, three wrong guesses cancel one correct answer, so random guessing in the last minute usually lowers the score.",
+      "Some candidates take the PET lightly because it is qualifying; failing the 35 kg (men) or 20 kg (women) carry ends the PET before the run even starts.",
+      "Not practising on the official RRB mock link means losing time learning the screen layout, palette and review buttons on exam day.",
+      "Filling a different date of birth or name than in the 10th certificate leads to rejection at DV even after a good CBT score."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "Is there a sectional cut-off in RRB Group D?",
+     "No sectional cut-off is mentioned in CEN 09/2025. Only an overall minimum percentage applies: 40% for UR and EWS and 30% for OBC-NCL, SC and ST. The actual cut-off for PET shortlisting is decided by competition and vacancies in each RRB and community."
+    ],
+    [
+     "How is the Group D tie broken?",
+     "When candidates have equal marks, the CEN places the older candidate higher. If the date of birth is also the same, the alphabetical order of the given name (not the surname) from A to Z is used to break the tie."
+    ],
+    [
+     "Are PET marks added to the final merit?",
+     "No. The PET is pass or fail. Final empanelment is based on CBT normalised marks of candidates who qualify the PET, subject to document verification, medical fitness, and their post and railway preferences."
+    ],
+    [
+     "How does normalisation affect my Group D score?",
+     "Because the CBT is held in many shifts, raw marks are adjusted so that candidates in a tougher shift are not at a loss. Shortlisting for PET and the final panel uses these normalised marks, so your raw score in the answer key may differ from the final one."
+    ]
+   ]
+  },
+  "eligibility": {
+   "intro": [
+    "Eligibility for Group D is simple on paper: 10th pass, ITI or NCVT National Apprenticeship Certificate, and an age of 18 to 33 years as on 01.01.2026 for CEN 09/2025. Indian nationality is required, with the usual exceptions for certain Nepal, Bhutan and Tibetan refugee categories as listed in the CEN. The real differences come from the post you choose, because each post has its own medical standard, and from the documents you must show at verification.",
+    "You can apply to only one RRB or railway zone and then give an order of preference for posts. Many candidates lose a selection not because of marks but because their eyesight did not meet the post's standard or a certificate was in the wrong format, so check these early. Also remember that PwBD candidates, ex-servicemen and Course Completed Act Apprentices are exempt from the PET, but they still need the CBT score and the medical standard of the post they choose."
+   ],
+   "sections": [
+    {
+     "h": "How age is calculated",
+     "points": [
+      "Age is counted as on 01.01.2026 for CEN 09/2025, and both boundary dates are inclusive.",
+      "Worked example: a UR or EWS candidate must be born between 02.01.1993 and 01.01.2008, so someone born on 15.06.1993 is eligible, but someone born on 01.01.1993 is not.",
+      "OBC-NCL candidates may be born from 02.01.1990 and SC/ST candidates from 02.01.1988, as these limits already include community relaxation.",
+      "The date of birth must match the 10th certificate exactly; the CEN says any difference leads to disqualification."
+     ]
+    },
+    {
+     "h": "Post-wise differences",
+     "points": [
+      "Pointsman-B needs medical standard A2, which includes strict distance vision without glasses, colour vision and night vision.",
+      "Assistant Track Machine needs A3, while most field posts such as Track Maintainer Grade-IV need B1.",
+      "Some workshop and shed posts need only C1, which suits candidates who wear glasses; choose post preferences after reading Annexure A of the CEN.",
+      "ITI holders compete for the same posts as 10th pass candidates; there is no separate list for ITI."
+     ]
+    },
+    {
+     "h": "Documents checked at DV",
+     "points": [
+      "10th certificate for date of birth, and the ITI or NAC certificate where it is the qualification you are using.",
+      "Community certificate in the central government format; OBC-NCL and EWS certificates must be valid as per the dates given in the CEN.",
+      "PwBD certificate, ex-servicemen discharge papers or CCAA certificate if you claim exemption from PET or relaxation.",
+      "Aadhaar-linked identity, as the CEN uses Aadhaar authentication and fee refunds go only to an Aadhaar-seeded bank account."
+     ]
+    },
+    {
+     "h": "Common reasons for rejection",
+     "points": [
+      "Submitting more than one application, even to different RRBs, which leads to rejection of all applications.",
+      "Uploading a photo or signature that does not meet the CEN specifications.",
+      "Applying while awaiting the 10th or ITI result; the qualification must be held by the closing date.",
+      "Claiming SC/ST free travel or a category benefit and failing to produce the matching certificate in original at DV."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "Can a graduate apply for RRB Group D?",
+     "Yes. The minimum qualification is 10th pass, ITI or NAC, and a higher qualification does not disqualify you. However, an engineering diploma or degree is not accepted in place of ITI where ITI is specifically needed. All candidates compete on the same CBT merit."
+    ],
+    [
+     "What is the date of birth range for UR in CEN 09/2025?",
+     "For UR and EWS, the candidate must be born between 02.01.1993 and 01.01.2008, both dates inclusive. OBC-NCL may be born from 02.01.1990 and SC/ST from 02.01.1988, as these already include community relaxation."
+    ],
+    [
+     "Is there a limit on attempts in RRB Group D?",
+     "No attempt limit is mentioned in the CEN. You can apply in every Group D notification as long as you meet the age and qualification conditions as on the cut-off date of that notice."
+    ],
+    [
+     "Can I wear glasses and still get a Group D job?",
+     "It depends on the post. A2 standard posts like Pointsman-B do not allow glasses for distance vision, while C1 posts allow them. Read the vision table in the CEN and give preference only to posts whose medical standard you meet."
+    ]
+   ]
+  },
+  "preparation-strategy": {
+   "intro": [
+    "Group D has one CBT and then a physical test, so your plan has two tracks running together: study for the 100-question paper and train your body for the 35 kg (men) or 20 kg (women) carry and the 1000 m run. The gap between CBT result and PET is often short, so fitness cannot wait until the result. A plan that combines morning running with evening study, and that moves from basics to mocks in clear phases, works for both full-time students and those holding a job.",
+    "The paper rewards speed in reasoning and maths and recall in Class 10 science. Previous Group D shift papers are the most reliable guide because RRB repeats question styles from earlier cycles very closely. Below are timetables for full-time and working aspirants, separate advice for first and repeat attempts, a 30-day final plan, and a method to use shift papers well. Adjust hours to your weak sections, but keep the daily running slot fixed."
+   ],
+   "sections": [
+    {
+     "h": "Sample daily timetable",
+     "points": [
+      "Full-time aspirant: 6:00 to 7:00 run and weight-carry practice, 8:00 to 10:00 maths, 10:30 to 12:00 reasoning, 2:00 to 3:30 NCERT science, 4:00 to 4:30 current affairs, 7:00 to 8:00 one sectional test with analysis.",
+      "Working aspirant: 30 minutes running before work, 45 minutes reasoning or maths in the evening, 30 minutes science, and 15 minutes current affairs while travelling.",
+      "Working aspirants should use weekends for one full 90-minute mock and a long run.",
+      "Keep one day a week for revision of formulas and science notes only."
+     ]
+    },
+    {
+     "h": "First attempt vs repeat attempt",
+     "points": [
+      "First attempt: start with arithmetic basics and NCERT Class 9 and 10 science, and give reasoning daily practice from week one.",
+      "Repeat attempt: check your last scorecard, find the section where you lost most marks, and spend half your study time there.",
+      "Repeat candidates often know the syllabus but lose marks to negative marking, so focus on accuracy above 90% in mocks.",
+      "If you failed PET last time, start the 1000 m run and sandbag carry training three months before the CBT."
+     ]
+    },
+    {
+     "h": "Last 30 days plan",
+     "points": [
+      "Days 1 to 20: one full mock every alternate day and two previous year shift papers in between.",
+      "Revise science one-liners and physics formulas daily for 45 minutes.",
+      "Revise current affairs of the last six to eight months once, focusing on science, sports and awards.",
+      "Last 10 days: no new topics; only mocks, error notebook and formula revision, and keep running every morning."
+     ]
+    },
+    {
+     "h": "Using previous year papers",
+     "points": [
+      "Solve at least 30 to 40 Group D shift papers from the last cycles, since one cycle has many shifts with fresh questions.",
+      "Make a list of science questions that repeated across shifts; they form your final revision sheet.",
+      "Time each paper at 90 minutes and mark your score with 1/3 negative marking to see realistic results.",
+      "Note which reasoning types came most often in your RRB region's shifts and practise those first."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "How many months are needed for RRB Group D preparation?",
+     "Most candidates with a 10th-level base need three to five months for the CBT. Begin physical training on day one, as PET preparation for the 1000 m run and the weight carry needs at least eight to ten weeks of regular practice."
+    ],
+    [
+     "Should I prepare for PET before the CBT result?",
+     "Yes. The time between the CBT result and PET can be just a few weeks. If you fail the weight-carry test, you are not allowed to attempt the run, so practise both events in the same session regularly."
+    ],
+    [
+     "How many previous year papers should I solve?",
+     "Aim for at least 30 shift papers from earlier Group D cycles. Since questions repeat in style and sometimes in content, a larger number of solved papers directly improves your science and GA accuracy."
+    ],
+    [
+     "Can a working person crack Group D?",
+     "Yes, with about two to three hours a day. Use mornings for running practice, evenings for maths and reasoning, and short breaks for science one-liners and current affairs. Weekend full mocks are essential to build exam stamina."
+    ]
+   ]
+  },
+  "books": {
+   "intro": [
+    "Group D needs few books, but using them correctly matters more than buying more. NCERT Science is the main source for 25 questions, and a set of previous year shift papers does more for maths and reasoning speed than a second theory book. Most toppers use one book per subject and then switch fully to practice papers and mocks. Buying many guides often leads to half-finished books and weak revision before the CBT.",
+    "The books listed on this page are standard choices. Below is how to use each one for this exam, in what order, and what to skip so that you do not spend weeks on chapters Group D rarely asks. We also list free official resources, which cost nothing and match the exam better than many paid guides, especially for science and for checking past answer keys."
+   ],
+   "sections": [
+    {
+     "h": "How to use each listed book",
+     "points": [
+      "NCERT Science Class 9 and 10: read every chapter, but give most time to Class 10 Light, Electricity, Acids Bases and Salts, Periodic Classification, Life Processes and Heredity.",
+      "R.S. Aggarwal Quantitative Aptitude: do the arithmetic chapters fully; skip permutation, probability, logarithm and heights and distances, which Group D rarely asks.",
+      "M. Tyra Quicker Maths: use only for shortcuts in percentage, simplification and squares, not as a main textbook.",
+      "R.S. Aggarwal Reasoning: verbal part is more important; from the non-verbal part, only mirror image, paper folding and figure counting are needed.",
+      "Lucent's General Knowledge: read the general science and important facts sections; history and polity can be done lightly given only 20 GA questions."
+     ]
+    },
+    {
+     "h": "Reading order",
+     "points": [
+      "Month 1: NCERT Class 9 science with arithmetic chapters from R.S. Aggarwal and basic reasoning chapters.",
+      "Month 2: NCERT Class 10 science, advanced arithmetic, algebra and trigonometry basics, and syllogism and puzzles.",
+      "Month 3: Lucent's selected sections plus a monthly current affairs booklet.",
+      "Month 4 onwards: previous year shift papers and mocks, returning to the books only for weak chapters."
+     ]
+    },
+    {
+     "h": "Free official resources",
+     "points": [
+      "NCERT textbooks are free at ncert.nic.in, which covers the whole General Science section.",
+      "RRB websites publish the CEN, answer keys with response sheets after each CBT, and practice mock links before the exam.",
+      "Official answer keys of past Group D CBTs are the most reliable question bank because answers are verified after objections.",
+      "Press Information Bureau releases are a free source for science, defence and government scheme current affairs."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "Is NCERT enough for Group D science?",
+     "For most questions, yes. The CEN fixes science at Class 10 CBSE level, so NCERT Class 9 and 10 books cover the concepts. Add previous year shift papers to learn the style and the facts that repeat often."
+    ],
+    [
+     "Do I need both R.S. Aggarwal and Quicker Maths?",
+     "Not necessarily. Use R.S. Aggarwal as your main practice book for arithmetic. Quicker Maths is useful only if your calculation speed is slow; read its shortcut chapters and skip the rest."
+    ],
+    [
+     "Which chapters of Lucent are useful for Group D?",
+     "General science, important days, awards, sports and books-authors sections are most useful. Since there are only 20 GA questions, read history, geography and polity once lightly and give more time to current affairs."
+    ],
+    [
+     "When should I stop reading books and start mocks?",
+     "Once you have finished all arithmetic chapters, NCERT Class 10 science and the main reasoning types, usually after two to three months. After that, books are only for fixing weak areas found in mocks."
+    ]
+   ]
+  },
+  "mock-tests": {
+   "intro": [
+    "Mocks for RRB Group D should copy the real CBT: 100 questions, 90 minutes, 1/3 negative marking and free movement between sections. The goal is not just practice but finding out which section gives you safe marks and where guessing costs you. With lakhs of candidates and small gaps between ranks, two or three marks saved from negative marking can decide whether you are called for PET. Mocks also train you to stay focused for the full 90 minutes without rushing the last section.",
+    "Our free RRB Group D full mock follows the CEN pattern of Science 25, Maths 25, Reasoning 30 and GA 20. The topic-wise tests for physics, chemistry, biology, arithmetic, reasoning and GK help you fix one weak area at a time. All tests are free. Below is when to start, how many to take, how to analyse each attempt section by section, and a practical attempt plan for this exam's negative marking."
+   ],
+   "sections": [
+    {
+     "h": "When to start and how many",
+     "points": [
+      "Start topic-wise tests from week two, right after you finish each chapter.",
+      "Start full mocks after about eight to ten weeks, when the full syllabus has been covered once.",
+      "Take 25 to 35 full mocks plus 30 or more previous year shift papers before the exam.",
+      "In the last month, take a full mock at the same time of day as your exam shift."
+     ]
+    },
+    {
+     "h": "How to analyse a Group D mock",
+     "points": [
+      "Note four numbers per section: attempted, correct, wrong and time taken.",
+      "In science, list every wrong fact and add it to a one-page revision sheet.",
+      "In maths, check whether errors came from concept gaps or calculation slips; slips need speed drills, not theory.",
+      "In reasoning, if any question took over 90 seconds, practise that type separately.",
+      "Calculate how many marks were lost to negative marking; if it is more than 4, you are guessing too much."
+     ]
+    },
+    {
+     "h": "Attempt strategy for this pattern",
+     "points": [
+      "A realistic target is 25 to 28 in reasoning, 18 to 22 in maths, 18 to 21 in science and 12 to 15 in GA with high accuracy.",
+      "Attempt a question if you can remove two options; skip it if you cannot remove any.",
+      "Do not leave easy science and GA one-liners for the end, because they need only seconds.",
+      "Keep the last five minutes to check marked questions rather than making new guesses."
+     ]
+    },
+    {
+     "h": "Using our free tests",
+     "points": [
+      "Take the full RRB Group D mock once at the start as a baseline, then again every two to three weeks to measure progress.",
+      "Use topic tests such as Physics, Chemistry, Biology, Coding-Decoding and Percentage right after studying each topic.",
+      "Use the Current Affairs and Static GK tests weekly to keep the 20 GA questions fresh.",
+      "Compare your topic test results to pick the next week's study topics."
+     ]
+    }
+   ],
+   "faqs": [
+    [
+     "How many mock tests are enough for RRB Group D?",
+     "About 25 to 35 full mocks plus 30 previous year shift papers is a good target. More important than the count is analysing each mock and revising the mistakes before taking the next one."
+    ],
+    [
+     "What is a good score in a Group D mock?",
+     "There is no fixed safe score because cut-offs differ by RRB, community and cycle. As a working goal, aim to cross 70 out of 100 with low negative marks in mocks, which gives a buffer over the minimum qualifying marks."
+    ],
+    [
+     "Are the free Group D mocks on this site like the real exam?",
+     "Yes, the full mock follows the CEN 09/2025 pattern of 100 questions with the same section split and 1/3 negative marking. Use it with a 90-minute timer and no breaks to get the real feel."
+    ],
+    [
+     "Should I also use the official RRB mock link?",
+     "Yes. RRBs usually provide a practice mock link before the CBT. It shows the exact screen layout, question palette and review buttons, so try it at least once to avoid confusion on exam day."
+    ]
+   ]
+  }
+ }
+}

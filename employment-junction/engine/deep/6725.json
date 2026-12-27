@@ -1,0 +1,69 @@
+{
+ "id": 6725,
+ "source_url": "https://cdn.s3waas.gov.in/s32b44928ae11fb9384c4cf38708677c48/uploads/2026/12/17967290644016.pdf",
+ "org_full": "Office of the District Magistrate (Karyalaya Jiladhikari), Ballia, Uttar Pradesh",
+ "org_about": "This is a letter from the District Magistrate of Ballia district, Uttar Pradesh, to all Block Development Officers and Assistant Development Officers (Panchayat) of the district. It orders the selection of Panchayat Sahayak / Accountant cum Data Entry Operators in gram panchayats under the Panchayati Raj Directorate, Lucknow office memo dated 17.12.2024 and Government Order dated 25.07.2021.",
+ "state": "Uttar Pradesh",
+ "posting_area": "44 listed gram panchayats in 14 development blocks of Ballia district",
+ "advt_no": "Patrank 3067/Saat-Pan./Panchayat Sahayak/2026-27",
+ "advt_date": "2026-12-08",
+ "posts_total": 44,
+ "post_breakdown": [
+  {"post": "Panchayat Sahayak / Accountant cum Data Entry Operator - Garhwar block (Narayanpali, Haripur, Tapni)", "count": 3},
+  {"post": "Panchayat Sahayak - Rasra block (Chandrawar Dugauli, Bharatpur urf Madhopur, Kurem)", "count": 3},
+  {"post": "Panchayat Sahayak - Sohaon block (Saraykota, Nasirpur Kala, Sikandarpur, Badhwaliya, Salempur, Mahrenv)", "count": 6},
+  {"post": "Panchayat Sahayak - Siyar block (Mubarakpur, Sonadih, Shahpur Titiha, Ibrahimpatti)", "count": 4},
+  {"post": "Panchayat Sahayak - Nawanagar block (Lilkar)", "count": 1},
+  {"post": "Panchayat Sahayak - Reoti block (Pachrukha, Khanpur, Naina)", "count": 3},
+  {"post": "Panchayat Sahayak - Murlichhapra block (Shivpur urf Karn Chhapra)", "count": 1},
+  {"post": "Panchayat Sahayak - Dubahad block (Chhapra, Vishunpura)", "count": 2},
+  {"post": "Panchayat Sahayak - Nagra block (Kasaundar, Devalvir, Inamipur, Parsiya Ruppur)", "count": 4},
+  {"post": "Panchayat Sahayak - Chilkahar block (Badsari)", "count": 1},
+  {"post": "Panchayat Sahayak - Bansdih block (Maharajpur, Shahpur)", "count": 2},
+  {"post": "Panchayat Sahayak - Belhari block (Rohua, Bajrahan, Sultanpur)", "count": 3},
+  {"post": "Panchayat Sahayak - Beruarbari block (Durgipur, Badsari, Midhha, Sahodih, Narayanpur)", "count": 5},
+  {"post": "Panchayat Sahayak - Pandah block (Badsari, Baheri, Chak Usraila, Gauri, Masumpur, Mujhai)", "count": 6}
+ ],
+ "category_breakdown": null,
+ "pay": {"text": null, "level": null, "basic_min": null, "basic_max": null, "scale_type": "other"},
+ "age": {"cutoff_date": null, "min": null, "max": [], "notes": "Not stated in this letter; selection is to follow Government Order No. 42/2021/1235/33-3-2021-989/2021 dated 25.07.2021 (attached to the letter, not included in the PDF)."},
+ "domicile_rule": null,
+ "education": null,
+ "physical_standards": null,
+ "selection_stages": [
+  {"stage": "Merit list at gram panchayat", "details": "Merit list (shreshtha suchi) of received applications prepared and placed before the gram panchayat's administrative committee, 01-03 January 2027"},
+  {"stage": "District-level scrutiny", "details": "Examination (scrutiny) and recommendation by committee chaired by the District Magistrate, 04-05 January 2027; member secretary is the District Panchayat Raj Officer"},
+  {"stage": "Appointment", "details": "Appointment letter issued by the gram panchayat, 06-07 January 2027"}
+ ],
+ "exam_pattern": null,
+ "exam_duration": null, "negative_marking": null, "qualifying_marks": null,
+ "fee": null,
+ "key_dates": [
+  {"event": "Letter dated", "date": "2026-12-08"},
+  {"event": "Vacancy position as on", "date": "2026-12-03"},
+  {"event": "Gram panchayats announce posts via notice board and munadi", "date": "09-12 December 2026"},
+  {"event": "Submission of applications at DPRO office, block office and gram panchayat office", "date": "13-28 December 2026"},
+  {"event": "Applications forwarded to gram panchayats", "date": "29-31 December 2026"},
+  {"event": "Merit list prepared and approved by gram panchayat committee", "date": "01-03 January 2027"},
+  {"event": "Scrutiny and recommendation by DM-chaired committee", "date": "04-05 January 2027"},
+  {"event": "Appointment letters issued by gram panchayat", "date": "06-07 January 2027"}
+ ],
+ "documents": null,
+ "photo_signature": null,
+ "gotchas": [
+  "Only the 44 gram panchayats listed in the letter have vacancies; there is one post per listed gram panchayat.",
+  "Applications are submitted offline at the District Panchayat Raj Officer office, development block office or gram panchayat office between 13 and 28 December 2026.",
+  "The vacancy is first announced by each gram panchayat on its notice board and by munadi (09-12 December 2026).",
+  "Selection is by merit list prepared at gram panchayat level, then scrutinised by a committee chaired by the District Magistrate.",
+  "Eligibility conditions are in Government Order dated 25.07.2021, not in this letter."
+ ],
+ "page_errors": [],
+ "evidence": [
+  {"fact": "Patrank 3067 dated 08 December 2026", "where": "notice page 1"},
+  {"fact": "44 posts vacant as on 03.12.2026; GO dated 25.07.2021; Directorate memo 17.12.2024", "where": "notice page 1"},
+  {"fact": "Block-wise list of 44 gram panchayats with vacancy reason (vacant / resignation)", "where": "notice pages 1-3"},
+  {"fact": "Selection timetable 09.12.2026 to 07.01.2027", "where": "notice page 3"},
+  {"fact": "Signed by Gyanendra Singh, District Magistrate, Ballia", "where": "notice page 3"}
+ ],
+ "not_found": ["pay/honorarium", "age limit", "educational qualification", "application fee", "documents list", "category reservation", "application form format"]
+}

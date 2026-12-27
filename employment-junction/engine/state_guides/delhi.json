@@ -1,0 +1,100 @@
+{
+ "state": "Delhi",
+ "overview": [
+  "Delhi is a Union Territory with an elected government, so its recruitment mixes central and local bodies. The Delhi Subordinate Services Selection Board (DSSSB) is the main local recruiter. It fills Group B and Group C posts for the Delhi government, Delhi's municipal bodies such as MCD and NDMC, and some autonomous bodies. Its notices cover teachers (PRT, TGT, PGT), nurses, patwaris, junior assistants, junior engineers and many more. Applications go through DSSSB's online system called OARS.",
+  "Several big Delhi employers do not use DSSSB at all. Delhi Police constables, head constables and SIs are recruited through SSC, and DANICS officers come through UPSC. The Delhi High Court runs the Delhi Judicial Service and recruits its own staff. Delhi Metro Rail Corporation hires engineers and station staff through its own exams, and AIIMS New Delhi conducts nursing and other staff recruitment.",
+  "Because Delhi has no state language test and no domicile bar on most posts, applicants come from all over India, which makes competition for DSSSB posts tough."
+ ],
+ "bodies": [
+  {
+   "name": "Delhi Subordinate Services Selection Board",
+   "short": "DSSSB",
+   "site": "https://dsssb.delhi.gov.in",
+   "recruits": "Teachers, nurses, clerks, patwaris, JEs and other Group B/C posts of GNCTD, MCD and NDMC"
+  },
+  {
+   "name": "DSSSB Online Application (OARS)",
+   "short": "OARS",
+   "site": "https://dsssbonline.nic.in",
+   "recruits": "Online registration and application system for DSSSB exams"
+  },
+  {
+   "name": "Delhi High Court",
+   "short": "DHC",
+   "site": "https://delhihighcourt.nic.in",
+   "recruits": "Delhi Judicial Service and High Court staff"
+  },
+  {
+   "name": "Delhi Metro Rail Corporation",
+   "short": "DMRC",
+   "site": "https://www.delhimetrorail.com",
+   "recruits": "Engineers, station controllers, maintainers"
+  },
+  {
+   "name": "AIIMS Recruitment",
+   "short": "AIIMS",
+   "site": "https://www.aiimsexams.ac.in",
+   "recruits": "Nursing officers and other staff at AIIMS New Delhi and other AIIMS"
+  },
+  {
+   "name": "Staff Selection Commission",
+   "short": "SSC",
+   "site": "https://ssc.gov.in",
+   "recruits": "Delhi Police constable, head constable and SI exams"
+  }
+ ],
+ "local_rules": [
+  "OBC reservation in DSSSB posts is given only to candidates whose OBC certificate is issued by the Delhi government (GNCTD); a certificate from another state does not count.",
+  "There is no domicile requirement for most DSSSB posts and no state language test, so candidates from any state can apply in the General category.",
+  "DSSSB requires registration on the OARS portal before applying; the same login is used for admit cards and results.",
+  "Teacher posts in DSSSB usually require CTET qualification along with the subject degree and B.Ed or D.El.Ed as set out in the recruitment rules."
+ ],
+ "prep_tips": [
+  "DSSSB tier-1 papers have a general awareness section with Delhi-specific topics: Delhi's history (Delhi Sultanate, Mughal monuments), administration of the NCT, and districts.",
+  "Teacher aspirants should prepare subject knowledge for the PRT, TGT or PGT post along with child pedagogy, as DSSSB tests both.",
+  "Hindi and English language sections both appear in DSSSB papers, so revise grammar in both.",
+  "For Delhi Police, follow the SSC pattern: reasoning, GK, maths and computer basics, along with the physical endurance test."
+ ],
+ "faq": [
+  [
+   "Who recruits Delhi Police constables?",
+   "Delhi Police constable and SI exams are conducted by the Staff Selection Commission (SSC), not DSSSB."
+  ],
+  [
+   "Can I get OBC reservation in DSSSB with my UP or Bihar OBC certificate?",
+   "No. DSSSB gives OBC reservation only on an OBC certificate issued by the Government of NCT of Delhi."
+  ],
+  [
+   "Do I need to live in Delhi to apply for DSSSB jobs?",
+   "No. Most DSSSB posts have no domicile condition, but reservation benefits depend on Delhi-issued certificates."
+  ]
+ ],
+ "verified_sites": [
+  {
+   "url": "https://dsssb.delhi.gov.in",
+   "http_status": 200
+  },
+  {
+   "url": "https://dsssbonline.nic.in",
+   "http_status": 0,
+   "note": "no response from our server (site blocks datacenter IPs); official domain confirmed by web search / official references"
+  },
+  {
+   "url": "https://delhihighcourt.nic.in",
+   "http_status": 200
+  },
+  {
+   "url": "https://www.delhimetrorail.com",
+   "http_status": 200
+  },
+  {
+   "url": "https://www.aiimsexams.ac.in",
+   "http_status": 200
+  },
+  {
+   "url": "https://ssc.gov.in",
+   "http_status": 0,
+   "note": "no response from our server (site blocks datacenter IPs); official domain confirmed by web search / official references"
+  }
+ ]
+}

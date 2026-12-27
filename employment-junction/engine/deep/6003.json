@@ -1,0 +1,343 @@
+{
+ "id": 6003,
+ "source_url": "https://uppbpb.gov.in/FilesUploaded/Notice/1-%20Application%20Form%20Vigyapti%20Dated-04.12.20261e36f29e-6d40-44e1-afef-f0d3ddc6d69f.pdf",
+ "org_full": "Uttar Pradesh Police Recruitment and Promotion Board (UPPRPB), Lucknow",
+ "org_about": "Uttar Pradesh Police Recruitment and Promotion Board (UPPRPB) is the Uttar Pradesh Government board that conducts recruitment for the UP Police; it runs this recruitment on requisitions received from Police Headquarters / the Director General of Police. Its office is at Tulsi Ganga Complex, 19-C, Vidhan Sabha Marg, Lucknow-226001, and its website is uppbpb.gov.in. The notice header names the issuing authority as Government of Uttar Pradesh.",
+ "state": "Uttar Pradesh",
+ "posting_area": "Uttar Pradesh Police - Sub Inspector Civil Police, Platoon Commander PAC / SI Armed Police, or Platoon Commander / SI UP Special Security Force; the notice names no district-level posting.",
+ "advt_no": "PRPB-B (Sub Inspector Cadre)-25/2026",
+ "advt_date": "2026-12-04",
+ "posts_total": 1668,
+ "post_breakdown": [
+  {
+   "post": "Sub Inspector Civil Police (Male/Female)",
+   "count": 115
+  },
+  {
+   "post": "Platoon Commander PAC / Sub Inspector Armed Police (Male only)",
+   "count": 1513
+  },
+  {
+   "post": "Platoon Commander / Sub Inspector, Special Security Force (Male only)",
+   "count": 40
+  }
+ ],
+ "category_breakdown": [
+  {
+   "category": "SI Civil Police - Unreserved",
+   "count": 47
+  },
+  {
+   "category": "SI Civil Police - EWS",
+   "count": 11
+  },
+  {
+   "category": "SI Civil Police - OBC",
+   "count": 31
+  },
+  {
+   "category": "SI Civil Police - SC",
+   "count": 24
+  },
+  {
+   "category": "SI Civil Police - ST",
+   "count": 2
+  },
+  {
+   "category": "PC PAC / SI Armed Police - Unreserved",
+   "count": 607
+  },
+  {
+   "category": "PC PAC / SI Armed Police - EWS",
+   "count": 151
+  },
+  {
+   "category": "PC PAC / SI Armed Police - OBC",
+   "count": 408
+  },
+  {
+   "category": "PC PAC / SI Armed Police - SC",
+   "count": 317
+  },
+  {
+   "category": "PC PAC / SI Armed Police - ST",
+   "count": 30
+  },
+  {
+   "category": "PC/SI SSF - Unreserved",
+   "count": 18
+  },
+  {
+   "category": "PC/SI SSF - EWS",
+   "count": 4
+  },
+  {
+   "category": "PC/SI SSF - OBC",
+   "count": 10
+  },
+  {
+   "category": "PC/SI SSF - SC",
+   "count": 8
+  },
+  {
+   "category": "PC/SI SSF - ST",
+   "count": 0
+  }
+ ],
+ "pay": {
+  "text": "Pay Band 9300-34800 and Grade Pay 4200; in new pay scale Pay Matrix Rs 35400 to 112400, Pay Level-6",
+  "level": "Pay Level-6",
+  "basic_min": 35400,
+  "basic_max": 112400,
+  "scale_type": "state_matrix"
+ },
+ "age": {
+  "cutoff_date": "2026-07-01",
+  "min": 21,
+  "max": [
+   {
+    "category": "General/EWS",
+    "max": 28
+   },
+   {
+    "category": "SC/ST/OBC/UP State Govt employee (UP domicile)",
+    "max": 33
+   },
+   {
+    "category": "UP ex-servicemen (age minus service)",
+    "max": 31
+   }
+  ],
+  "notes": "UP ex-servicemen: age minus service is checked against 31 years. Only one relaxation is allowed even if you qualify under several categories (OBC + UP govt servant = 5 years only).",
+  "dob_windows": [
+   {
+    "category": "SI Civil Police – General / EWS",
+    "from": "1998-07-02",
+    "to": "2005-07-01"
+   },
+   {
+    "category": "SI Civil Police – SC / ST / OBC / UP State Govt employee",
+    "from": "1993-07-02",
+    "to": "2005-07-01"
+   },
+   {
+    "category": "PC PAC / SI Armed Police, PC / SI SSF – General / EWS",
+    "from": "1998-07-01",
+    "to": "2005-07-01"
+   },
+   {
+    "category": "PC PAC / SI Armed Police, PC / SI SSF – SC / ST / OBC / UP State Govt employee",
+    "from": "1993-07-01",
+    "to": "2005-07-01"
+   }
+  ]
+ },
+ "domicile_rule": "Vertical and horizontal reservation only for domiciles of Uttar Pradesh. For seats reserved for women, women from any state/UT are considered (Karmik order 39 Rit-Ka-2/2019 dated 26-06-2019), subject to the final decision in Special Appeal (D) No. 475/2019 filed by the UP Government against the High Court order dated 16-01-2019. UP domicile certificate required; address on caste certificate not accepted as domicile proof.",
+ "education": "Graduate degree from a university established by law in India, or equivalent recognised by the Government; must be held at the time of applying (appeared/appearing not eligible). Preferential (tie-break only): NIELIT/DOEACC 'O' Level, 2 years Territorial Army, or NCC 'B' certificate - only one counted.",
+ "physical_standards": [
+  {
+   "group": "Male Gen/OBC/SC",
+   "height_cm": "168",
+   "chest_cm": "79 unexpanded / 84 expanded (min 5 cm expansion)",
+   "run": "4.8 km in 28 minutes"
+  },
+  {
+   "group": "Male ST",
+   "height_cm": "160",
+   "chest_cm": "77 unexpanded / 82 expanded (min 5 cm expansion)",
+   "run": "4.8 km in 28 minutes"
+  },
+  {
+   "group": "Female Gen/OBC/SC",
+   "height_cm": "152",
+   "chest_cm": "N/A (min weight 40 kg)",
+   "run": "2.4 km in 16 minutes"
+  },
+  {
+   "group": "Female ST",
+   "height_cm": "147",
+   "chest_cm": "N/A (min weight 40 kg)",
+   "run": "2.4 km in 16 minutes"
+  }
+ ],
+ "selection_stages": [
+  {
+   "stage": "Written examination",
+   "details": "Offline OMR, objective, 400 marks, 160 questions, 2 hours (120 minutes); need 35% in each section and 50% overall."
+  },
+  {
+   "stage": "Document verification and Physical Standard Test (PST)",
+   "details": "Qualifying."
+  },
+  {
+   "stage": "Physical Efficiency Test (PET)",
+   "details": "Qualifying run: men 4.8 km in 28 min, women 2.4 km in 16 min."
+  },
+  {
+   "stage": "Final selection list",
+   "details": "Category-wise on written marks and post preference; no waiting list; subject to medical examination and character verification."
+  }
+ ],
+ "exam_pattern": [
+  {
+   "part": "Section 1 - General Hindi",
+   "questions": 40,
+   "marks": 100
+  },
+  {
+   "part": "Section 2 - Basic Law / Constitution / General Knowledge",
+   "questions": 40,
+   "marks": 100
+  },
+  {
+   "part": "Section 3 - Numerical and Mental Ability Test",
+   "questions": 40,
+   "marks": 100
+  },
+  {
+   "part": "Section 4 - Mental Aptitude / Intelligence / Reasoning Test",
+   "questions": 40,
+   "marks": 100
+  }
+ ],
+ "exam_duration": "2 hours (120 minutes)",
+ "negative_marking": null,
+ "qualifying_marks": "35% in each section and 50% in aggregate (all categories)",
+ "fee": [
+  {
+   "category": "General/EWS/OBC",
+   "amount": "Rs 500"
+  },
+  {
+   "category": "SC/ST",
+   "amount": "Rs 400"
+  }
+ ],
+ "key_dates": [
+  {
+   "event": "Notice date",
+   "date": "2026-12-04"
+  },
+  {
+   "event": "Online application",
+   "date": "2026-12-05 to 2027-01-04"
+  },
+  {
+   "event": "Fee payment",
+   "date": "2026-12-05 to 2027-01-04"
+  },
+  {
+   "event": "Adjustment of fee already deposited",
+   "date": "2026-12-05 to 2027-01-07"
+  },
+  {
+   "event": "Written exam, DV/PST, PET dates",
+   "date": "to be announced on uppbpb.gov.in"
+  },
+  {
+   "event": "Helpline 1800 9110 005 working (10 AM-7 PM)",
+   "date": "until last date of application"
+  }
+ ],
+ "documents": [
+  "Graduation degree/marksheet",
+  "SC/ST caste certificate (Prarup-1) issued by last date",
+  "OBC caste certificate (Prarup-2) for FY 2026-27, issued 01.04.2026 to last date",
+  "EWS certificate (Prarup-3) valid for FY 2026-27, issued 01.04.2026 to last date",
+  "Freedom fighter dependant certificate (Prarup-4)",
+  "Ex-serviceman discharge certificate",
+  "UP State employee certificate (Prarup-5)",
+  "UP domicile certificate",
+  "Preferential qualification certificate, if any",
+  "No Objection Certificate for candidates in government service"
+ ],
+ "photo_signature": "Real-time (live) photo during the form (no cap, face uncovered, no uniform). Signature: black ink on white paper in 50mm x 20mm box, running letters, 50mm x 20mm or 140 x 60 pixels, 30 KB to 50 KB.",
+ "gotchas": [
+  "Birth-date window for General candidates differs by one day between posts: SI Civil Police from 02.07.1998, PAC/SSF Platoon Commander from 01.07.1998 (para 2.10).",
+  "Must clear 35% in each of the four sections and 50% overall - a high total does not compensate a weak section (para 3.1(i)).",
+  "Marking more than one option always gets zero, even where more than one option is correct (para 3.1 note 14).",
+  "Women may apply only for SI Civil Police (115 posts); PAC and SSF posts are men only; preference order is compulsory and final (paras 1.2, 2.4, 5.9).",
+  "OBC/EWS certificates must be for FY 2026-27 (issued 01.04.2026 to the last date) in UP state format (para 4.2).",
+  "No later PET date for any reason, including pregnancy (para 3.3)."
+ ],
+ "page_errors": [
+  "Page says the women's reservation 'rests on the final decision of the Supreme Court in the State's appeal (SLP 475/2019)'. The notice says it is subject to the final decision in Special Appeal (D) No. 475/2019 filed by the UP Government against the Hon'ble High Court order dated 16-01-2019; it does not mention the Supreme Court or an SLP (notice page 16, para 4.1 horizontal table, row 3).",
+  "UNSOURCED (not a contradiction, but not in the notice): 'UP Civil Police is the largest state police force in India', 'PAC raised in 1948', 'UPSSF set up in 2020' and the list of places SSF guards. The notice itself cites the 'Uttar Pradesh Special Security Force Niyamavali, 2021' (page 7). These claims should be removed or sourced."
+ ],
+ "evidence": [
+  {
+   "fact": "Advt PRPB-B (SI Cadre)-25/2026 dated 04 Dec 2026",
+   "where": "notice page 1"
+  },
+  {
+   "fact": "Pay Level-6 Rs 35400-112400 (PB 9300-34800, GP 4200)",
+   "where": "notice page 1, para 1.1"
+  },
+  {
+   "fact": "Vacancy tables 115 / 1513 / 40",
+   "where": "notice pages 1-2, para 1.2"
+  },
+  {
+   "fact": "Dates 05-12-2026 to 04-01-2027, adjustment till 07-01-2027",
+   "where": "notice page 2, para 2"
+  },
+  {
+   "fact": "Fee Rs 500 / Rs 400",
+   "where": "notice page 3, para 2.5"
+  },
+  {
+   "fact": "Graduation; appearing not eligible",
+   "where": "notice page 4, para 2.7"
+  },
+  {
+   "fact": "Age 21-28 and birth-date windows per post",
+   "where": "notice pages 4-5, paras 2.9-2.10"
+  },
+  {
+   "fact": "Exam table 4 x 40 Q x 100 marks; 35% per section, 50% total",
+   "where": "notice page 7, para 3.1"
+  },
+  {
+   "fact": "2 hours, 160 questions; bilingual except Hindi, English prevails; section-wise normalisation",
+   "where": "notice pages 8-9, para 3.1 notes"
+  },
+  {
+   "fact": "Multiple-correct-option and cancelled-question rules",
+   "where": "notice page 9, para 3.1 notes 13-14"
+  },
+  {
+   "fact": "PST",
+   "where": "notice pages 10-11, para 3.2"
+  },
+  {
+   "fact": "PET 4.8 km/28 min, 2.4 km/16 min",
+   "where": "notice page 12, para 3.3"
+  },
+  {
+   "fact": "No waiting list, tie-break order",
+   "where": "notice pages 13-14, para 3.4"
+  },
+  {
+   "fact": "Reservation SC 21, ST 2, OBC 27, EWS 10; horizontal FF dependants 2, ex-servicemen 5, women 20",
+   "where": "notice pages 15-16, para 4.1"
+  },
+  {
+   "fact": "Certificate validity table",
+   "where": "notice pages 17-18, para 4.2"
+  },
+  {
+   "fact": "Signature specs and preference options",
+   "where": "notice page 24, paras 5.8-5.9"
+  },
+  {
+   "fact": "Helpline 1800 9110 005, 10 AM-7 PM",
+   "where": "notice page 27, para 7"
+  }
+ ],
+ "not_found": [
+  "Negative marking (not mentioned)",
+  "Exam/PST/PET dates",
+  "Posting district/zone",
+  "Details on history of PAC/UPSSF or size of UP Police (not in notice)"
+ ]
+}

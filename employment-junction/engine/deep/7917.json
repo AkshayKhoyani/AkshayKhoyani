@@ -1,0 +1,133 @@
+{
+ "id": 7917,
+ "source_url": "https://cdn.s3waas.gov.in/s358d4d1e7b1e97b258c9ed0b37e02d087/uploads/2026/12/17972386248684.pdf",
+ "org_full": "Office of the Janpad Panchayat Sukma, District Sukma (Chhattisgarh) - Viksit Bharat Rozgar aur Aajeevika ke liye Guarantee Mission (Gramin) (VB-G RAM G)",
+ "org_about": "Janpad Panchayat Sukma is the block-level panchayat body in Sukma district, Chhattisgarh, under the Panchayat and Rural Development Department of the Government of Chhattisgarh. It engages Rozgar Sahayaks on honorarium in gram panchayats under the Viksit Bharat Rozgar aur Aajeevika Guarantee Mission (Gramin), on the instructions of the VB-G RAM G Commissioner at Vikas Bhawan, Nava Raipur and Zila Panchayat Sukma.",
+ "state": "Chhattisgarh",
+ "posting_area": "Gram Panchayats Chingavaram, Gufdi, Golabekur, Kokarpal, Keralapal, Pongabhezi, Puspalli and Rampuram of Janpad Panchayat Sukma",
+ "advt_no": "2821/VB-GRAM G/Stha./2026-2027",
+ "advt_date": "2026-12-14",
+ "posts_total": 8,
+ "post_breakdown": [
+  {
+   "post": "Rozgar Sahayak (honorarium)",
+   "count": 8
+  }
+ ],
+ "category_breakdown": [
+  {
+   "category": "ST (open)",
+   "count": 5
+  },
+  {
+   "category": "ST (women)",
+   "count": 2
+  },
+  {
+   "category": "SC (open)",
+   "count": 1
+  }
+ ],
+ "pay": {
+  "text": "Lump-sum monthly honorarium Rs. 9960/-",
+  "level": "Fixed honorarium",
+  "basic_min": 9960,
+  "basic_max": 9960,
+  "scale_type": "other"
+ },
+ "age": {
+  "cutoff_date": "2026-01-01",
+  "min": 18,
+  "max": [
+   {
+    "category": "All",
+    "max": 45
+   }
+  ],
+  "notes": "Chhattisgarh GAD relaxation orders apply, but the maximum age cannot exceed 45 years in any circumstance."
+ },
+ "domicile_rule": "Candidate must be an original resident (mool niwasi) of the same gram panchayat; self-attested domicile certificate from competent authority required. If no eligible applicant comes from a panchayat, a candidate of the same category from the same Janpad Panchayat is selected on merit.",
+ "education": "12th pass; 10th pass for ST and SC candidates. For Bastar and Surguja divisions the priority order is (1) 12th pass, (2) 10th pass, (3) 8th pass.",
+ "physical_standards": null,
+ "selection_stages": [
+  {
+   "stage": "Merit list (100 marks)",
+   "details": "70 marks weightage of minimum qualification marks; 15 marks for experience in Govt rural development schemes on at least equal honorarium (5 marks for 6 months + 1 mark per further 6 months, max 15); 15 marks for one-year diploma/certificate (PGDCA/DCA/ITI) or at least 6 months as Panchayat-cum-Data Entry Operator"
+  },
+  {
+   "stage": "Claims and objections",
+   "details": "List after scrutiny pasted on Janpad Panchayat notice board"
+  }
+ ],
+ "exam_pattern": [],
+ "exam_duration": null,
+ "negative_marking": null,
+ "qualifying_marks": null,
+ "fee": [],
+ "key_dates": [
+  {
+   "event": "Advertisement date",
+   "date": "2026-12-14"
+  },
+  {
+   "event": "Applications by registered/speed post",
+   "date": "2026-12-14 to 2026-12-28, office days up to 05:30 PM"
+  },
+  {
+   "event": "Appointment valid up to",
+   "date": "2027-02-28"
+  }
+ ],
+ "documents": [
+  "Application in prescribed format",
+  "Self-attested latest passport-size photo",
+  "Mark sheets/degree/provisional degree (both sides of mark sheet if only grade given)",
+  "Permanent caste certificate and permanent residence certificate (reserved posts)",
+  "Domicile certificate of the gram panchayat",
+  "Experience certificate with appointment order",
+  "Diploma/certificate",
+  "NOC through proper channel (if employed)",
+  "Medical board certificate (divyang)",
+  "Two self-addressed envelopes with Rs.5 stamps each"
+ ],
+ "photo_signature": "Latest passport-size photograph, self-attested.",
+ "gotchas": [
+  "Applications accepted only by closed registered post/speed post addressed to the CEO, Janpad Panchayat Sukma; no other mode.",
+  "Post name/category must be written clearly on the envelope, with two self-addressed Rs.5-stamped envelopes enclosed.",
+  "Ineligible: anyone with more than two living children where one was born on or after 28 February 2001, anyone married before the legal minimum age, or anyone removed from Govt service for indiscipline.",
+  "Experience marks only for work on an equal post/equal pay in Govt rural development schemes, with the appointment order attached.",
+  "Tie on marks is broken in favour of the older candidate; waiting list of 10 names valid for 1 year.",
+  "Post is field work; 100% disability is not accepted."
+ ],
+ "page_errors": [],
+ "evidence": [
+  {
+   "fact": "Advt No. 2821, date 14/12/2026, last date 28/12/2026 5:30 PM, 8 GP vacancies",
+   "where": "notice page 1"
+  },
+  {
+   "fact": "Age 18-45 on 01.01.2026; qualification; merit marks; Rs.9960",
+   "where": "notice page 2"
+  },
+  {
+   "fact": "Registered/speed post 14.12.2026-28.12.2026",
+   "where": "notice page 2, rule 1"
+  },
+  {
+   "fact": "Max 45 in any case; domicile of same GP; waiting list",
+   "where": "notice page 3, rules 5-7, 17"
+  },
+  {
+   "fact": "Tie by age; two-children rule 28 Feb 2001; appointment till 28 Feb 2027",
+   "where": "notice page 4, rules 21, 28, 29"
+  },
+  {
+   "fact": "Application form",
+   "where": "notice pages 6-9"
+  }
+ ],
+ "not_found": [
+  "application fee",
+  "merit list date"
+ ]
+}

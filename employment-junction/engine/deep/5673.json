@@ -1,0 +1,72 @@
+{
+ "id": 5673,
+ "source_url": "https://www.du.ac.in/index.php?mact=News,cntnt01,detail,0&cntnt01articleid=19321&cntnt01returnid=219 (files: https://www.du.ac.in/uploads/new-web/02122026-Advt.%20No.%20328.pdf, 02122026-2Advt.%20328%20Vacancy.pdf, 02122026-3Advt.%20328%20Qualifications.pdf, 02122026-4Advt.%20328%20Scheme%20of%20Examination.pdf, 02122026-5Advt.%20328%20General%20Instructions.pdf)",
+ "org_full": "University of Delhi",
+ "org_about": "The University of Delhi is a central university in Delhi. This advertisement by the Registrar fills permanent non-teaching technical posts in various University departments, centres and the University Science Instrumentation Centre (USIC). The notice does not describe the university further.",
+ "state": "Delhi",
+ "posting_area": "Departments of the University of Delhi (e.g. Botany, Chemistry, Physics & Astrophysics, Zoology, USIC, ACBR, Health Centre, Geography, Music and others listed in the qualification section)",
+ "advt_no": "R&P/328/2026",
+ "advt_date": "2026-12-02",
+ "posts_total": 112,
+ "post_breakdown": [
+  {"post": "Senior Technical Assistant (ND0601), Pay Level 6", "count": 19},
+  {"post": "Senior Technical Assistant (Computers) (ND0602), Pay Level 6", "count": 3},
+  {"post": "Technical Assistant (ND0501), Pay Level 5", "count": 33},
+  {"post": "Technical Assistant (Computers) (ND0502), Pay Level 5", "count": 30},
+  {"post": "Laboratory Assistant (ND0401), Pay Level 4", "count": 27}
+ ],
+ "category_breakdown": [
+  {"category": "UR", "count": 53}, {"category": "SC", "count": 16}, {"category": "ST", "count": 6}, {"category": "OBC", "count": 28}, {"category": "EWS", "count": 9},
+  {"category": "PwBD (horizontal, included: TA 1 VI + 1 LD, TA Computers 1 OBD, Lab Asst 1 OBD)", "count": 4}
+ ],
+ "pay": {"text": "Pay Level-06 (STA, STA Computers), Pay Level-05 (TA, TA Computers), Pay Level-04 (Laboratory Assistant) as per VII CPC, plus admissible allowances", "level": "Pay Level 4 / 5 / 6 (7th CPC)", "basic_min": null, "basic_max": null, "scale_type": "central_7cpc"},
+ "age": {"cutoff_date": "2026-12-23", "min": null,
+  "max": [{"category": "Senior Technical Assistant / STA (Computers)", "max": 35}, {"category": "Technical Assistant / TA (Computers)", "max": 32}, {"category": "Laboratory Assistant", "max": 32}],
+  "notes": "Upper age determined as on closing date of advertisement (23.12.2026 or two weeks from Employment News publication, whichever is later). Relaxation for SC/ST/OBC (Central List)/PwD/Ex-servicemen as per Central Govt orders; up to 5 years for applicants with at least 3 years regular service in same/allied field; no upper limit for departmental candidates; one-time exemption for those with at least one year contract/daily-wage/ad hoc service directly with DU or its colleges."},
+ "domicile_rule": "No domicile restriction stated. OBC must be in Central List with NCL certificate issued from 01.04.2026; EWS certificate issued on/before last date but not earlier than 01.04.2026.",
+ "education": "STA / STA (Computers): Master's in relevant subject + 2 years' experience, OR First Class Bachelor's + 5 years' working/maintenance experience of sophisticated scientific instruments (Computers posts: Computer Science/Computer Applications/Network Management). TA / TA (Computers): Bachelor's in relevant subject + 3 years' working and maintenance/operation experience of scientific or other instruments. Laboratory Assistant: Bachelor's + 2 years' working and maintenance experience of sophisticated scientific instruments; subject as decided per department. Experience must be in University/research establishment/Central or State Govt/PSU/autonomous body or private organisation with minimum annual turnover of Rs. 200 crore. Relevant subjects are department-wise.",
+ "physical_standards": null,
+ "selection_stages": [
+  {"stage": "Stage 1: Preliminary Test (MCQ)", "details": "150 questions, 300 marks, 3 hours; shortlisting only, no weightage in final merit; cut-off = 50% of average score of top 5% (5% relaxation SC/ST, 10% PwBD); 30 candidates for one post + 15 for each additional post"},
+  {"stage": "Stage 2a: Examination (Main), descriptive", "details": "300 marks, 3 hours; merit drawn on this exam"},
+  {"stage": "Stage 2b: Skill Test", "details": "100 marks, qualifying only, minimum 50 marks"}
+ ],
+ "exam_pattern": [
+  {"part": "Prelim: Domain Knowledge", "questions": 45, "marks": 90},
+  {"part": "Prelim: Reasoning", "questions": 35, "marks": 70},
+  {"part": "Prelim: Mathematical ability", "questions": 35, "marks": 70},
+  {"part": "Prelim: Administration of Higher Educational Institutions", "questions": 35, "marks": 70},
+  {"part": "Main (descriptive): Laboratory procedures, Computers (word processing, data analysis), Educational Administration & Management, Domain Knowledge", "questions": null, "marks": 300},
+  {"part": "Skill Test (qualifying)", "questions": null, "marks": 100}
+ ],
+ "exam_duration": "Preliminary 3 hours; Main 3 hours (20 minutes extra per hour for VI, cerebral palsy and similarly placed PwBD candidates)",
+ "negative_marking": "0.5 mark for each wrong answer in the Preliminary Test (each question 2 marks)",
+ "qualifying_marks": "Prelim cut-off: 50% of average marks of top 5% candidates (relaxation 5% SC/ST, 10% PwBD); Skill test minimum 50/100",
+ "fee": [{"category": "General/Unreserved", "amount": "Rs. 1,000"}, {"category": "OBC (NCL), EWS, Female", "amount": "Rs. 800"}, {"category": "SC, ST, PwBD", "amount": "Rs. 600"}],
+ "key_dates": [
+  {"event": "Advertisement date", "date": "2026-12-02"},
+  {"event": "Last date of application", "date": "23.12.2026 or within two weeks from publication in Employment News, whichever is later"}
+ ],
+ "documents": ["Qualification and experience certificates", "Caste certificate in DoPT format (OBC NCL issued from 01.04.2026, digitally verifiable)", "EWS Income & Assets certificate (issued 01.04.2026 to last date)", "Disability certificate (40% or more) uploaded with application", "NOC from employer for State/Central Govt/PSU employees", "Documents for age relaxation at every stage"],
+ "photo_signature": null,
+ "gotchas": [
+  "Experience from a private organisation counts only if it has an annual turnover of at least Rs. 200 crore.",
+  "OBC-NCL and EWS certificates issued before 01.04.2026 are not valid; OBC certificate must be digitally verifiable.",
+  "The Preliminary Test is only for shortlisting; final merit is based on the descriptive Main exam, and the 100-mark skill test (minimum 50) must be cleared.",
+  "Answers must be in the same language (English or Hindi) throughout each paper.",
+  "Government/PSU employees must submit an NOC by the due date or candidature is cancelled.",
+  "DU contract/ad hoc/temporary employees (as on 25.03.2021) get 1 extra mark per year of service, up to 10, in both Prelim and final merit."
+ ],
+ "page_errors": [
+  "Page says application fee is 'Not confirmed from the official notice yet' - General Instructions fix Rs. 1,000 (General/UR), Rs. 800 (OBC-NCL, EWS, Female), Rs. 600 (SC, ST, PwBD) (General Instructions page 1).",
+  "Page says age relaxation for SC/ST/OBC/PwBD 'Not confirmed' - General Instructions state relaxation as per Central Govt orders, up to 5 years for 3 years' regular service, no limit for departmental candidates and one-time exemption for DU contract/ad hoc staff (General Instructions pages 1-2)."
+ ],
+ "evidence": [
+  {"fact": "Post-wise and category-wise vacancies, pay levels, PwBD", "where": "02122026-2Advt. 328 Vacancy.pdf page 1"},
+  {"fact": "Qualifications, department-wise subjects, age limits", "where": "02122026-3Advt. 328 Qualifications.pdf pages 1-5"},
+  {"fact": "Scheme of examination, negative marking, cut-off, shortlisting ratio", "where": "02122026-4Advt. 328 Scheme of Examination.pdf pages 1-3"},
+  {"fact": "Fee, age relaxation, category certificate rules, NOC", "where": "02122026-5Advt. 328 General Instructions.pdf pages 1-3"},
+  {"fact": "Last date rule", "where": "02122026-Advt. No. 328.pdf"}
+ ],
+ "not_found": ["Online application start date", "Exam dates", "Photo/signature specifications", "Basic pay amounts in rupees (only pay levels stated)"]
+}

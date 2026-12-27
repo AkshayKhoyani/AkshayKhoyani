@@ -1,0 +1,42 @@
+{
+ "id": 7053,
+ "source_url": "https://www.isical.ac.in/isical_web/admin/uploads/jobs/20261210_174328_8d8be4_Detailed%20Advertisement%20for%20recruitment%20to%20the%20post%20of%20Hindi%20Officer_Contractual%20%281%29.pdf",
+ "org_full": "Indian Statistical Institute (ISI), Kolkata",
+ "org_about": "The Indian Statistical Institute is an autonomous institution funded by the Ministry of Statistics and Programme Implementation, Government of India. Its headquarters is at 203, B. T. Road, Kolkata-700 108, West Bengal.",
+ "state": "West Bengal",
+ "posting_area": "Headquarters of the Institute, 203 B.T. Road, Kolkata",
+ "advt_no": "REC-11/2026-81, KOL",
+ "advt_date": "2026-11-04",
+ "posts_total": 1,
+ "post_breakdown": [{"post": "Hindi Officer (purely on contractual basis)", "count": 1}],
+ "category_breakdown": null,
+ "pay": {"text": "₹50,000/- (Rupees Fifty Thousand only) per month (consolidated). Annual increment admissible as per Institute rules.", "level": "Consolidated (contract)", "basic_min": 50000, "basic_max": 50000, "scale_type": "other"},
+ "age": {"cutoff_date": "2026-11-01", "min": null, "max": [{"category": "All", "max": 55}, {"category": "Retired officers of Central/State Govt or GoI Undertakings with adequate relevant experience (relaxation may be granted)", "max": 62}], "notes": "Must be below 55 years as on 01 November 2026; relaxation up to 62 years may be granted to retired Government/PSU officers with adequate relevant experience."},
+ "domicile_rule": "Indian citizens; no state domicile condition.",
+ "education": "Any one of five Master's degree combinations with Hindi and English (Master's in Hindi with English at degree level; Master's in English with Hindi; Master's in another subject with Hindi/English medium and the other language as compulsory/elective or medium of exam at degree level; etc.) AND a mandatory Diploma or Certificate Course in Translation from Hindi to English and vice versa. Essential experience: at least 05 years of English-Hindi translation incl. scientific/technical literature and Hindi terminology work, or translation plus Official Language (Rajbhasha) implementation in scientific/educational/autonomous research institutions under Central or State Governments. Desirable: knowledge of OL Acts/Rules and Hindi & English computer typing; computer use in administration is an additional qualification.",
+ "physical_standards": null,
+ "selection_stages": [],
+ "exam_pattern": [],
+ "exam_duration": null, "negative_marking": null, "qualifying_marks": null,
+ "fee": [],
+ "key_dates": [{"event": "Advertisement date", "date": "2026-11-04"}, {"event": "Age reckoning date", "date": "2026-11-01"}, {"event": "Last date to apply online (e-Samarth)", "date": "2026-12-30"}],
+ "documents": ["Photograph", "Copies of certificates/documents in support of educational qualifications", "Copies of certificates/documents in support of experience"],
+ "photo_signature": null,
+ "gotchas": [
+  "Hindi-English translation Diploma/Certificate is mandatory in addition to the Master's degree.",
+  "Only candidates with at least 5 years of the specified translation / Rajbhasha experience will be accepted.",
+  "Age must be below 55 on 01 November 2026; 62 applies only to retired Govt/PSU officers and is discretionary ('may be granted').",
+  "Apply only online on the e-Samarth portal (isicalnt.samarth.edu.in) within 30.12.2026 with photograph and certificate copies.",
+  "Purely contractual: 1 year initially, extendable on performance and Institute need."
+ ],
+ "page_errors": [
+  "Selection Process section says 'shortlisting / interview as decided by the Institute'. The advertisement mentions no selection method at all (no shortlisting or interview) (notice page 2, English version)."
+ ],
+ "evidence": [
+  {"fact": "Advt. No. REC-11/2026-81, KOL dated 04.11.2026; one Hindi Officer at Headquarters", "where": "notice page 2 (English)"},
+  {"fact": "₹50,000 consolidated; 1 year tenure", "where": "notice page 2"},
+  {"fact": "Below 55 as on 01 Nov 2026; up to 62 for retired officers", "where": "notice page 2"},
+  {"fact": "Apply online on e-Samarth within 30.12.2026", "where": "notice page 2"}
+ ],
+ "not_found": ["application fee", "selection procedure / interview", "reservation", "minimum age"]
+}

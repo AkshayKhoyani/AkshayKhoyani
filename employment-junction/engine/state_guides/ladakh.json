@@ -1,0 +1,100 @@
+{
+ "state": "Ladakh",
+ "overview": [
+  "Ladakh became a Union Territory in 2019 and has no state public service commission. Group B (non-gazetted) and all Group C posts in UT and divisional cadres are filled by the Ladakh Subordinate Services Staff Selection Board (LSSSSB), which publishes its advertisements and admit cards on its own site. The UT administration notifies separate rules for gazetted posts.",
+  "District-level jobs in Leh and Kargil are advertised on the district websites, and the two hill development councils (LAHDC Leh and Kargil) also play a role in local hiring. The High Court of Jammu & Kashmir and Ladakh handles court staff, and the University of Ladakh hires its teaching and non-teaching staff.",
+  "In 2025 the Centre notified new rules for Ladakh: a domicile certificate system (Grant of Domicile Certificate Procedure Rules, 2025) and a reservation framework that raises the reservation limit to 85%, not counting EWS. This means most government jobs in Ladakh are now meant for local domicile holders."
+ ],
+ "bodies": [
+  {
+   "name": "Ladakh Subordinate Services Staff Selection Board",
+   "short": "LSSSSB",
+   "site": "https://lssssb.ladakh.gov.in",
+   "recruits": "Group B non-gazetted and Group C UT/divisional cadre posts"
+  },
+  {
+   "name": "Union Territory of Ladakh Administration",
+   "short": "UT Ladakh",
+   "site": "https://ladakh.gov.in",
+   "recruits": "Government orders, domicile rules and gazetted recruitment notices"
+  },
+  {
+   "name": "District Administration Leh",
+   "short": "Leh district",
+   "site": "https://leh.nic.in",
+   "recruits": "District-level and contract posts in Leh"
+  },
+  {
+   "name": "District Administration Kargil",
+   "short": "Kargil district",
+   "site": "https://kargil.nic.in",
+   "recruits": "District-level and contract posts in Kargil"
+  },
+  {
+   "name": "High Court of Jammu & Kashmir and Ladakh",
+   "short": "HC J&K and Ladakh",
+   "site": "https://jkhighcourt.nic.in",
+   "recruits": "Court staff for Ladakh's district courts and the High Court"
+  },
+  {
+   "name": "University of Ladakh",
+   "short": "UoL",
+   "site": "https://uol.ac.in",
+   "recruits": "Teaching and non-teaching posts"
+  }
+ ],
+ "local_rules": [
+  "A domicile certificate under the Ladakh Grant of Domicile Certificate (Procedure) Rules, 2025 is needed for posts reserved for locals.",
+  "The 2025 Ladakh reservation amendment allows total reservation up to 85% (excluding EWS), with ST communities forming the largest share; check the category table in each LSSSSB notice.",
+  "LSSSSB handles UT and divisional cadre posts; district cadre posts may be advertised separately by the Leh and Kargil administrations.",
+  "Earlier JKSSB-era rules no longer apply to new Ladakh recruitment, so always read the current LSSSSB advertisement."
+ ],
+ "prep_tips": [
+  "Study Ladakh GK: the 2019 reorganisation, the two LAHDCs, Leh and Kargil districts, and the Sixth Schedule demand.",
+  "Know geography and culture: the Indus, Zanskar and Shyok rivers, Khardung La and Zoji La, Pangong Tso, Hemis monastery and Hemis festival, Losar and Sindhu Darshan.",
+  "The 2025 regulation recognises English, Hindi, Urdu, Bhoti and Purgi as official languages; expect questions on this and on the region's languages.",
+  "LSSSSB written tests generally cover general English, general knowledge, reasoning and arithmetic; practise past LSSSSB and older JKSSB papers for style."
+ ],
+ "faq": [
+  [
+   "Is there a public service commission for Ladakh?",
+   "No. Ladakh is a Union Territory without its own PSC. Non-gazetted Group B and Group C posts are filled by the Ladakh Subordinate Services Staff Selection Board (LSSSSB)."
+  ],
+  [
+   "Do I need a domicile certificate for Ladakh jobs?",
+   "For posts reserved for locals, yes. The domicile certificate is issued under the Grant of Domicile Certificate (Procedure) Rules, 2025."
+  ],
+  [
+   "How much reservation is there in Ladakh government jobs?",
+   "The 2025 amendment allows reservation up to 85%, plus the separate EWS quota. The exact split by category is shown in each advertisement."
+  ]
+ ],
+ "verified_sites": [
+  {
+   "url": "https://lssssb.ladakh.gov.in",
+   "http_status": null,
+   "note": "curl reset; cited as official site in board's own notices (confirmed via search)"
+  },
+  {
+   "url": "https://ladakh.gov.in",
+   "http_status": null,
+   "note": "curl reset; official UT portal (hosts LSSSSB page)"
+  },
+  {
+   "url": "https://leh.nic.in",
+   "http_status": 200
+  },
+  {
+   "url": "https://kargil.nic.in",
+   "http_status": 200
+  },
+  {
+   "url": "https://jkhighcourt.nic.in",
+   "http_status": 200
+  },
+  {
+   "url": "https://uol.ac.in",
+   "http_status": 200
+  }
+ ]
+}

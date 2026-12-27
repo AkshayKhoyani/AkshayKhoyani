@@ -1,0 +1,58 @@
+{
+ "id": 6219,
+ "source_url": "https://cdnbbsr.s3waas.gov.in/s3ec024ad13f04ef4373992c9d3046200a/uploads/2026/12/2026120584.pdf",
+ "org_full": "Office of the District & Sessions Judge, Shaheed Bhagat Singh Nagar",
+ "org_about": "The Office of the District & Sessions Judge, Shaheed Bhagat Singh Nagar (S.B.S. Nagar) heads the S.B.S. Nagar Sessions Division of the district judiciary in Punjab, under the Punjab & Haryana High Court, Chandigarh.",
+ "state": "Punjab",
+ "posting_area": "S.B.S. Nagar Sessions Division (District & Sessions Judge, Shaheed Bhagat Singh Nagar)",
+ "advt_no": "Endst. No. 10687-700/DSJ-6A/1",
+ "advt_date": "2026-12-04",
+ "posts_total": 6,
+ "post_breakdown": [{"post": "Stenographer Grade III (ad-hoc, six months or till regular appointments by the High Court, whichever is earlier)", "count": 6}],
+ "category_breakdown": [
+  {"category": "General", "count": 1},
+  {"category": "S.C.", "count": 2},
+  {"category": "S.C. (Female)", "count": 1},
+  {"category": "PHC of Punjab (L.V/Blindness) (Female)", "count": 1},
+  {"category": "ESM of Punjab (Gen./Male)", "count": 1}
+ ],
+ "pay": {"text": "Consolidated monthly salary of Rs.29,200/-, in accordance with the instructions issued by the Hon'ble Punjab & Haryana High Court, Chandigarh vide letter No.1230/Spl./E.II/VII.B.4 (Pb.)7-E dated 03.12.2024 as admissible from time to time.", "level": "Consolidated salary", "basic_min": 29200, "basic_max": 29200, "scale_type": "other"},
+ "age": {"cutoff_date": "2026-12-01", "min": 18, "max": [{"category": "All", "max": 37}], "notes": "Relaxation of age as per norms of the Hon'ble High Court as well as Punjab Government."},
+ "domicile_rule": "Reserved PHC and ESM posts are for persons 'of Punjab'. Matriculation with Punjabi as one subject is required. If no reserved-category candidate is available or suitable, the post goes to General category (explanation (iii) to Rule 7, Punjab Subordinate Courts Establishment Rules, 1997).",
+ "education": "Degree of Bachelor of Arts or Bachelor of Science or equivalent from a recognized University; Punjabi passed as one of the subjects in Matriculation or equivalent; proficiency in computers including Word Processing and Spreadsheet; English shorthand dictation at 80 W.P.M. and transcription on computer at 20 W.P.M.",
+ "physical_standards": null,
+ "selection_stages": [
+  {"stage": "English Shorthand test", "details": "80 W.P.M. dictation, 20 W.P.M. transcription on computer; more than 8% mistakes = not qualified"},
+  {"stage": "Computer Proficiency Test (Word Processing, Spreadsheet etc.)", "details": "Qualifying only; 10 marks, 10 minutes; minimum 40% (4 marks)"}
+ ],
+ "exam_pattern": [{"part": "Computer Proficiency Test", "questions": null, "marks": 10}],
+ "exam_duration": "Computer Proficiency Test: 10 minutes",
+ "negative_marking": null,
+ "qualifying_marks": "Shorthand: not more than 8% mistakes; CPT: 4 of 10 marks (40%)",
+ "fee": [{"category": "All", "amount": "No application fee"}],
+ "key_dates": [
+  {"event": "Notice endorsed", "date": "2026-12-04"},
+  {"event": "Last date for receipt of application", "date": "2027-01-04 (by 05:00 PM)"},
+  {"event": "Shorthand test / CPT", "date": "To be notified on sbsnagar.dcourts.gov.in"}
+ ],
+ "documents": ["Application on prescribed proforma", "Self-attested copies of testimonials", "Two recent passport-size photographs signed by the candidate", "Complete bio-data", "Proof of date of birth", "Proof of reserved category", "Grade-to-percentage conversion criteria of the board/university (if grades)"],
+ "photo_signature": "Two recent passport size photographs duly signed by the candidate",
+ "gotchas": [
+  "Application must physically reach the office by 5:00 PM on 04.01.2027; the office is not responsible for postal delay.",
+  "Mobile number and e-mail ID are mandatory in the application.",
+  "Matriculation must include Punjabi as a subject.",
+  "More than 8% mistakes in the shorthand test means fail.",
+  "Test dates and the eligible list are posted only on sbsnagar.dcourts.gov.in; no individual intimation.",
+  "Bulk parcels of forms from agents/booksellers are not entertained."
+ ],
+ "page_errors": [],
+ "evidence": [
+  {"fact": "6 posts ad-hoc, last date 04.01.2027 5 PM", "where": "notice page 1"},
+  {"fact": "Category split, Rs.29,200 consolidated, qualification, age 18-37 on 01.12.2026", "where": "notice page 1 table"},
+  {"fact": "Selection, 8% mistakes, CPT 10 marks/10 min/40%", "where": "notice page 2"},
+  {"fact": "No fee; mobile and email mandatory", "where": "notice page 2, items 4-5"},
+  {"fact": "Endst. No. 10687-700/DSJ-6A/1 dated 04-12-2026", "where": "notice page 3"},
+  {"fact": "Application proforma", "where": "notice page 4"}
+ ],
+ "not_found": ["exam syllabus", "negative marking", "start date for applications", "postal address in full"]
+}

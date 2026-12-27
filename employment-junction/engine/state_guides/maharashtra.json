@@ -1,0 +1,99 @@
+{
+ "state": "Maharashtra",
+ "overview": [
+  "In Maharashtra, the Maharashtra Public Service Commission (MPSC) does far more than officer exams. Besides the State Services Exam for deputy collector, DySP and tahsildar, it holds combined exams for Group B non-gazetted posts like PSI, STI and ASO, and for many Group C clerical posts. Applications go through MPSC's own online system, where you build one profile and reuse it.",
+  "Police constable recruitment (Police Bharti) is different: it is done by each police unit, such as a district SP office or a city commissionerate, under the Director General of Police, with a common online application. A big share of local jobs, like Zilla Parishad posts, Talathi, health workers and municipal posts, are filled through district or department-level drives, often with an outside agency conducting the online exam.",
+  "The Bombay High Court recruits court staff for itself and district courts, while NHM Maharashtra handles contract health posts. State PSUs such as MSEDCL and MahaGenco hold their own exams. The common thread is Marathi: most state posts expect you to read and write it."
+ ],
+ "bodies": [
+  {
+   "name": "Maharashtra Public Service Commission",
+   "short": "MPSC",
+   "site": "https://mpsc.gov.in",
+   "recruits": "State Services, PSI/STI/ASO combined exams, Group C clerk-typist, engineering and forest services"
+  },
+  {
+   "name": "MPSC online application system",
+   "short": "MPSC Online",
+   "site": "https://mpsconline.gov.in",
+   "recruits": "Candidate profile and online forms for MPSC exams"
+  },
+  {
+   "name": "Maharashtra Police",
+   "short": "Mahapolice",
+   "site": "https://mahapolice.gov.in",
+   "recruits": "Police constable, driver constable and SRPF posts through unit-wise Police Bharti"
+  },
+  {
+   "name": "Bombay High Court",
+   "short": "BHC",
+   "site": "https://bombayhighcourt.nic.in",
+   "recruits": "High Court and district court clerks, stenographers, peons, drivers"
+  },
+  {
+   "name": "National Health Mission, Maharashtra",
+   "short": "NHM Maharashtra",
+   "site": "https://nhm.maharashtra.gov.in",
+   "recruits": "Contract medical officers, staff nurses, CHOs and programme staff"
+  },
+  {
+   "name": "Maharashtra State Electricity Distribution Co.",
+   "short": "MSEDCL",
+   "site": "https://www.mahadiscom.in",
+   "recruits": "Assistant engineers, technicians and office staff"
+  }
+ ],
+ "local_rules": [
+  "Knowledge of Marathi (reading, writing and speaking) is required for most state government posts; many notices accept a Marathi subject at SSC level as proof.",
+  "Reservation for SC, ST, VJ/NT, OBC, SBC, SEBC and EWS is given only to Maharashtra domicile candidates; others apply as Open.",
+  "Women of Maharashtra domicile get 30% horizontal reservation; women from reserved and open groups usually need a non-creamy-layer certificate to claim it.",
+  "MPSC asks you to create a profile on its online system before applying, and changes to some profile details are allowed only within set rules."
+ ],
+ "prep_tips": [
+  "Maharashtra history and geography appear in nearly every paper: Shivaji Maharaj and the Maratha empire, social reformers like Phule, Shahu Maharaj and Ambedkar, the Sahyadri ranges and the Konkan coast.",
+  "MPSC papers have a Marathi grammar section and an English section; Group B and C exams give both real weight.",
+  "For Police Bharti, the physical test is held before the written test in many recent rounds, so start running and shot-put practice early.",
+  "Study state-specific subjects like the Panchayati Raj structure in Maharashtra, the state's irrigation projects and recent state schemes."
+ ],
+ "faq": [
+  [
+   "Who recruits police constables in Maharashtra?",
+   "Each police unit (district SP or city commissionerate) recruits under the DGP's office, using a common online form announced on mahapolice.gov.in."
+  ],
+  [
+   "Is Marathi necessary for MPSC jobs?",
+   "Yes for most posts. MPSC papers include Marathi, and candidates must know Marathi to work in state offices."
+  ],
+  [
+   "What exams does MPSC hold besides the State Services Exam?",
+   "MPSC also holds combined Group B exams (PSI, STI, ASO), Group C exams (clerk-typist, tax assistant) and engineering, forest and agriculture services exams."
+  ]
+ ],
+ "verified_sites": [
+  {
+   "url": "https://mpsc.gov.in",
+   "http_status": 200
+  },
+  {
+   "url": "https://mpsconline.gov.in",
+   "http_status": 200
+  },
+  {
+   "url": "https://mahapolice.gov.in",
+   "http_status": 200
+  },
+  {
+   "url": "https://bombayhighcourt.nic.in",
+   "http_status": 0,
+   "note": "no response from our server (site blocks datacenter IPs); official domain confirmed by web search / official references"
+  },
+  {
+   "url": "https://nhm.maharashtra.gov.in",
+   "http_status": 200
+  },
+  {
+   "url": "https://www.mahadiscom.in",
+   "http_status": 200
+  }
+ ]
+}
