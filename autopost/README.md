@@ -141,3 +141,9 @@ YOUTUBE_CLIENT_SECRET=proxy-injected
   Instagram, FB की `source` (fbcdn) वाली URL से वीडियो नहीं लेता (error 2207076), यह भी जाँच लिया गया है।
 - YouTube: `oauth2.googleapis.com` के लिए Basic credential (username = client ID, password = client secret)।
   `YOUTUBE_CLIENT_ID` और `YOUTUBE_REFRESH_TOKEN` environment variables में रहते हैं।
+
+## Story और बड़े वीडियो (Drive के हिस्सों से)
+
+- `python -m autopost.story --platforms instagram --video-url URL`: Reel को Instagram Story में डालता है। URL public होना चाहिए (Drive का download लिंक चलता है)।
+- `python -m autopost.story --platforms facebook --video reel.mp4 --photo cover.jpg`: असली token हो तो वीडियो Story, `proxy-injected` हो तो तस्वीर वाली Story, क्योंकि `rupload.facebook.com` पर proxy का token नहीं चलता (2026-12-30 को लाइव जाँचा)।
+- `python -m autopost.fetch manifest.json OUT_DIR`: Drive पर रखे हिस्सों को जोड़कर पूरी फ़ाइल बनाता है और SHA-256 जाँचता है।
