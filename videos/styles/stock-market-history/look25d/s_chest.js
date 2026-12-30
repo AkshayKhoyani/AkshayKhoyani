@@ -89,7 +89,7 @@ export async function build(fj) {
     for (let i = 0; i < 22; i++) { const t = i / 22, p = [0.25 + rnd(-0.22, 0.22) + t * 0.2, H + 0.5 + t * 2.6, 0.15 + rnd(-0.2, 0.2)]; const c = heroCoin(scene, 0.11, p, [rnd(0, 6), rnd(0, 6), rnd(0, 6)], gold);  }
     [[0.9, 2.05], [-0.5, 2.3], [1.4, 2.6]].forEach(([x0, z0]) => heroCoin(scene, 0.11, [x0, 0.02, z0], [rnd(-0.1, 0.1), rnd(0, 6), rnd(-0.1, 0.1)], gold));
     const sp = []; for (let i = 0; i < 40; i++) sp.push(rnd(-0.4, 0.8), H + rnd(0.0, 0.25), rnd(-0.3, 0.5)); const sg = new T.BufferGeometry(); sg.setAttribute('position', new T.Float32BufferAttribute(sp, 3)); scene.add(new T.Points(sg, new T.PointsMaterial({ size: 0.04, color: '#fff0b8', transparent: true, opacity: 0.9, toneMapped: false })));
-    plusPost(fj, { rays: { world: [-3.2, 3.6, -4.95], density: 1.05, weight: 0.08, threshold: 0.3, exposure: 1.4, decay: 0.975, radius: 0.16, tint: '#a8c4f0' }, grade: { sat: 1.1, contrast: 1.12, sh: [0, 0.03, 0.08], hi: [0.1, 0.05, 0], ca: 0.004 } });
+    plusPost(fj, { rays: { world: [-3.2, 3.6, -4.95], density: 1.05, weight: 0.05, threshold: 0.5, exposure: 1.4, decay: 0.975, radius: 0.16, tint: '#a8c4f0' }, grade: { sat: 1.1, contrast: 1.12, sh: [0, 0.03, 0.08], hi: [0.1, 0.05, 0], ca: 0.004 } });
     flare(fj, [2.6, 1.88, 0.35], '#ffb45a', 0.6, { ghosts: true, streak: 0.4 });
   }
   filmLook(fj, { vig: 0.6, grain: 0.06 });

@@ -145,7 +145,33 @@ export function ui(fj, o) {
 // ======================= 2.5D PLUS =======================
 // (user 30 Dec 2026: "2.5D se thoda upar") — god rays, film grade + lens effects, flares, motion trails, embossed coins.
 import { ShaderPass } from '/engine/node_modules/three/examples/jsm/postprocessing/ShaderPass.js';
-export const PLUS = new URLSearchParams(location.search).has('plus');
+export const PRO = new URLSearchParams(location.search).has('pro');
+export const PLUS = PRO || new URLSearchParams(location.search).has('plus');
+import { GTAOPass } from '/engine/node_modules/three/examples/jsm/postprocessing/GTAOPass.js';
+// 2.5D PRO: tilt-shift miniature + painterly (Kuwahara) + halation
+const TiltShader = { uniforms: { tDiffuse: { value: null }, focusY: { value: 0.45 }, band: { value: 0.22 }, amt: { value: 1.0 }, res: { value: new T.Vector2(1080, 1920) } },
+  vertexShader: `varying vec2 vUv; void main(){ vUv=uv; gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.); }`,
+  fragmentShader: `uniform sampler2D tDiffuse; uniform float focusY, band, amt; uniform vec2 res; varying vec2 vUv;
+    void main(){ float d=max(0.,abs(vUv.y-focusY)-band)/(1.-band); float r=pow(d,1.3)*10.*amt; vec3 acc=vec3(0.); float w=0.;
+      for(int i=-4;i<=4;i++) for(int j=-4;j<=4;j++){ vec2 o=vec2(float(i),float(j))*r/res*1.5; float k=exp(-float(i*i+j*j)/12.); acc+=texture2D(tDiffuse,vUv+o).rgb*k; w+=k; }
+      gl_FragColor=vec4(acc/w,1.); }` };
+const KuwaShader = { uniforms: { tDiffuse: { value: null }, res: { value: new T.Vector2(1080, 1920) }, mixv: { value: 0.65 } },
+  vertexShader: TiltShader.vertexShader,
+  fragmentShader: `uniform sampler2D tDiffuse; uniform vec2 res; uniform float mixv; varying vec2 vUv;
+    void main(){ const int R=3; vec3 m[4]; vec3 s[4]; for(int k=0;k<4;k++){m[k]=vec3(0.);s[k]=vec3(0.);}
+      for(int j=-R;j<=0;j++) for(int i=-R;i<=0;i++){ vec3 c=texture2D(tDiffuse,vUv+vec2(i,j)/res).rgb; m[0]+=c; s[0]+=c*c; }
+      for(int j=-R;j<=0;j++) for(int i=0;i<=R;i++){ vec3 c=texture2D(tDiffuse,vUv+vec2(i,j)/res).rgb; m[1]+=c; s[1]+=c*c; }
+      for(int j=0;j<=R;j++) for(int i=0;i<=R;i++){ vec3 c=texture2D(tDiffuse,vUv+vec2(i,j)/res).rgb; m[2]+=c; s[2]+=c*c; }
+      for(int j=0;j<=R;j++) for(int i=-R;i<=0;i++){ vec3 c=texture2D(tDiffuse,vUv+vec2(i,j)/res).rgb; m[3]+=c; s[3]+=c*c; }
+      float n=float((R+1)*(R+1)); float best=1e9; vec3 col=vec3(0.);
+      for(int k=0;k<4;k++){ vec3 mu=m[k]/n; vec3 v=abs(s[k]/n-mu*mu); float sg=v.r+v.g+v.b; if(sg<best){best=sg;col=mu;} }
+      gl_FragColor=vec4(mix(texture2D(tDiffuse,vUv).rgb,col,mixv),1.); }` };
+const HalShader = { uniforms: { tDiffuse: { value: null }, res: { value: new T.Vector2(1080, 1920) }, k: { value: 0.35 }, th: { value: 0.72 } },
+  vertexShader: TiltShader.vertexShader,
+  fragmentShader: `uniform sampler2D tDiffuse; uniform vec2 res; uniform float k, th; varying vec2 vUv;
+    void main(){ vec3 b=texture2D(tDiffuse,vUv).rgb; vec3 acc=vec3(0.); float w=0.;
+      for(int i=0;i<24;i++){ float a=float(i)*2.39996; float r=sqrt(float(i)+.5)*7.; vec2 o=vec2(cos(a),sin(a))*r/res; vec3 c=texture2D(tDiffuse,vUv+o).rgb; float l=dot(c,vec3(.3,.6,.1)); acc+=c*smoothstep(th,1.,l); w+=1.; }
+      gl_FragColor=vec4(b+acc/w*k*vec3(1.,.8,.6),1.); }` };
 const GodRayShader = {
   uniforms: { tDiffuse: { value: null }, lightPos: { value: new T.Vector2(0.5, 0.5) }, density: { value: 0.9 }, decay: { value: 0.965 }, weight: { value: 0.06 }, exposure: { value: 1.0 }, threshold: { value: 0.8 }, radius: { value: 0.18 }, tint: { value: new T.Color(1, 1, 1) } },
   vertexShader: `varying vec2 vUv; void main(){ vUv=uv; gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.); }`,
@@ -168,7 +194,17 @@ export function plusPost(fj, o = {}) {
   const comp = fj.composer, out = comp.passes.pop();
   if (o.rays) { const p = new ShaderPass(GodRayShader); const u = p.uniforms; ['density', 'weight', 'threshold', 'exposure', 'decay', 'radius'].forEach(k => o.rays[k] != null && (u[k].value = o.rays[k])); if (o.rays.tint) u.tint.value = new T.Color(o.rays.tint);
     fj.updaters.push(() => { const v = new T.Vector3(...o.rays.world).project(fj.camera); u.lightPos.value.set((v.x + 1) / 2, (v.y + 1) / 2); }); comp.insertPass(p, Math.max(1, comp.passes.length - (fj.bokeh ? 1 : 0))); }
+  if (PRO && new URLSearchParams(location.search).has('ao')) {
+    const ao = new GTAOPass(fj.scene, fj.camera, comp.renderTarget1.width, comp.renderTarget1.height); ao.blendIntensity = o.ao ?? 1.0;
+    ao.updateGtaoMaterial({ radius: o.aoRadius ?? 0.6, distanceExponent: 1.5, thickness: 1.5, scale: 1.2 }); comp.insertPass(ao, 1);
+  }
   comp.addPass(out);
+  if (PRO) {
+    const W = comp.renderTarget1.width, H = comp.renderTarget1.height;
+    const hal = new ShaderPass(HalShader); hal.uniforms.res.value.set(W, H); comp.addPass(hal);
+    const ku = new ShaderPass(KuwaShader); ku.uniforms.res.value.set(W, H); ku.uniforms.mixv.value = o.paint ?? 0.6; comp.addPass(ku);
+    const ts = new ShaderPass(TiltShader); ts.uniforms.res.value.set(W, H); ts.uniforms.focusY.value = o.focusY ?? 0.45; ts.uniforms.band.value = o.band ?? 0.2; comp.addPass(ts);
+  }
   const g = new ShaderPass(GradeShader); const gu = g.uniforms; const gr = o.grade || {};
   ['sat', 'contrast', 'ca', 'lift'].forEach(k => gr[k] != null && (gu[k].value = gr[k])); if (gr.sh) gu.sh.value = new T.Color(...gr.sh); if (gr.hi) gu.hi.value = new T.Color(...gr.hi);
   comp.addPass(g);
