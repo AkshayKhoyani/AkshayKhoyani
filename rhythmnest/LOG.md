@@ -52,3 +52,6 @@
 | 2026-12-31 13:00 (scheduled) | Year2026_Short_3.mp4 | youtube | https://youtube.com/shorts/zKEmOoCeFMY | uploaded 2026-12-20 |
 | 2027-01-02 13:00 (scheduled) | Year2026_Short_4.mp4 | youtube | https://youtube.com/shorts/cdOBMkHAP7c | uploaded 2026-12-20 |
 | 2027-01-04 13:00 (scheduled) | Year2026_Short_5.mp4 | youtube | https://youtube.com/shorts/24RFglBjf1Q | uploaded 2026-12-20 |
+| 2026-12-30 | RajuTimtim_Ep01 | youtube | https://youtu.be/b1VpoapAXuw | posted |
+| 2026-12-30 | RajuTimtim_Ep01 | facebook | https://www.facebook.com/reel/1283833597660761/ | posted |
+| 2026-12-30 | RajuTimtim_Ep01 | instagram | https://www.instagram.com/reel/Dhj4u4ZB1ma/ | posted |
