@@ -55,3 +55,10 @@
 | 2026-12-30 | RajuTimtim_Ep01 | youtube | https://youtu.be/b1VpoapAXuw | posted |
 | 2026-12-30 | RajuTimtim_Ep01 | facebook | https://www.facebook.com/reel/1283833597660761/ | posted |
 | 2026-12-30 | RajuTimtim_Ep01 | instagram | https://www.instagram.com/reel/Dhj4u4ZB1ma/ | posted |
+| 2026-12-30 | RajuTimtim_Ep02 | youtube | https://youtu.be/u88OsivCcBM | posted |
+| 2026-12-30 | RajuTimtim_Ep02 | facebook | https://www.facebook.com/reel/1500745444812296/ | posted |
+| 2026-12-30 | RajuTimtim_Ep02_Reel | youtube | https://youtube.com/shorts/OZ8MqrRKqG0 | posted |
+| 2026-12-30 | RajuTimtim_Ep02_Reel | instagram | https://www.instagram.com/reel/DhkqhdyJPhX/ | posted |
+| 2026-12-30 | RajuTimtim_Ep02_Reel | facebook | https://www.facebook.com/reel/1791555618610776/ | posted |
+| 2026-12-30 | RajuTimtim_Ep02_Story | instagram | 17901527088616239 | posted |
+| 2026-12-30 | RajuTimtim_Ep02_Story | facebook | 2140330629931638 | posted |
