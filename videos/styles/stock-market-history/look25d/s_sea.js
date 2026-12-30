@@ -1,4 +1,5 @@
 // Storm at sea: 1600s Dutch merchant ship. shot 'sea' = hook, 'sink' = ship lost + coins.
+import { PLUS, plusPost, flare, trail, heroCoin, worldClone } from './lib.js';
 import { THREE as T, halo, R, rnd, reseed, canvasTex, noiseFill, woodTex, grayTex, clothTex, std, phys, GOLD, glow, coinGeo, mesh, cinematic, sunLight, filmLook, ui, mergeGeometries } from './lib.js';
 
 // ---------- storm sky (shader dome) ----------
@@ -84,7 +85,7 @@ function shipBuild() {
   const rail = std('#4a2c16', { r: 0.6 });
   for (let i = 0; i <= N; i += 2) { const t = i / N, X = -L / 2 + L * t; if (t > 0.92) continue; [1, -1].forEach(sd => mesh(g, new T.CylinderGeometry(0.06, 0.06, 0.7, 6), rail, [X, deckF(t) + 0.3, sd * wF(t) * 0.96])); }
   // masts, yards, sails
-  const wood = std('#5a3a20', { r: 0.6, map: woodTex([110, 70, 38], { planks: 1 }) }), cloth = clothTex(), smat = std('#d9c8a4', { map: cloth, r: 0.95, side: T.DoubleSide });
+  const wood = std('#5a3a20', { r: 0.6, map: woodTex([110, 70, 38], { planks: 1 }) }), cloth = PLUS ? sailTex() : clothTex(), smat = std('#d9c8a4', { map: cloth, r: 0.95, side: T.DoubleSide });
   smat.emissive = new T.Color('#2a2418'); smat.emissiveIntensity = 0.25;
   const masts = [[5.2, 17, [[16.2, 5.2], [11.6, 6.4], [6.8, 7.2]]], [-0.3, 20, [[19, 5.8], [14, 7.2], [8.4, 8.4]]], [-6, 13.5, [[12.8, 4.2], [8.6, 5.2]]]];
   const sails = [];
@@ -96,7 +97,7 @@ function shipBuild() {
       mesh(g, new T.CylinderGeometry(0.1, 0.1, half * 2.2, 8), wood, [mx, base + yy, 0], [Math.PI / 2, 0, 0]);
       const top = base + yy, bot = k + 1 < yards.length ? base + yards[k + 1][0] + 0.4 : base + 2.6, sh = top - bot;
       const sg = new T.PlaneGeometry(half * 2.05, sh, 24, 16), sp = sg.attributes.position;
-      for (let i = 0; i < sp.count; i++) { const u = sp.getX(i) / half, v = sp.getY(i) / (sh / 2); const belly = (1 - u * u * 0.9) * (1 - Math.pow(v, 2) * 0.55) * sh * 0.3; sp.setZ(i, belly + Math.sin(u * 9 + v * 4) * 0.08 + Math.sin(u * 23 - v * 11) * 0.03); sp.setX(i, sp.getX(i) * (1 - (v + 1) * 0.06)); sp.setY(i, sp.getY(i) - Math.pow(u, 2) * (v < 0 ? 0.25 : 0) * sh * 0.3); }
+      for (let i = 0; i < sp.count; i++) { const u = sp.getX(i) / half, v = sp.getY(i) / (sh / 2); const wr = PLUS ? Math.sin(u * 31 + v * 7) * 0.05 + Math.sin(u * 13 - v * 17) * 0.06 + Math.sin(u * 57) * 0.02 : 0; const belly = wr + (1 - u * u * 0.9) * (1 - Math.pow(v, 2) * 0.55) * sh * 0.3; sp.setZ(i, belly + Math.sin(u * 9 + v * 4) * 0.08 + Math.sin(u * 23 - v * 11) * 0.03); sp.setX(i, sp.getX(i) * (1 - (v + 1) * 0.06)); sp.setY(i, sp.getY(i) - Math.pow(u, 2) * (v < 0 ? 0.25 : 0) * sh * 0.3); }
       sg.computeVertexNormals();
       const s = mesh(g, sg, smat, [mx + 0.25, (top + bot) / 2, 0], [0, Math.PI / 2, 0]); sails.push(s);
     });
@@ -117,6 +118,17 @@ function shipBuild() {
   // stern lanterns
   [[-L / 2 - 0.3, deckF(0) + 1.2, 1.6], [-L / 2 - 0.3, deckF(0) + 1.2, -1.6], [-L / 2 - 0.4, deckF(0) + 1.9, 0]].forEach(p => { mesh(g, new T.SphereGeometry(0.28, 16, 12), glow('#ffcf7a', 4), p); halo(g, p, 3.2, '#ffb760', 0.9); const pl = new T.PointLight('#ffb35a', 26, 18, 2); pl.position.set(...p); g.add(pl); });
   return g;
+}
+function sailTex() {
+  return canvasTex(1024, 1024, (x, w, h) => {
+    noiseFill(x, w, h, [226, 210, 176], 0.1, 0);
+    x.strokeStyle = 'rgba(90,70,40,0.1)'; for (let i = 0; i < w; i += 3) { x.beginPath(); x.moveTo(i, 0); x.lineTo(i, h); x.stroke(); }
+    x.strokeStyle = 'rgba(80,60,35,0.45)'; x.lineWidth = 4; for (let i = 0; i < w; i += 110) { x.beginPath(); x.moveTo(i + R() * 4, 0); x.lineTo(i + R() * 4, h); x.stroke(); }
+    for (let k = 0; k < 3; k++) { const px = R() * w * 0.8, py = R() * h * 0.8, pw = 80 + R() * 140, ph = 60 + R() * 120; x.fillStyle = `rgba(${150 + R() * 40},${125 + R() * 30},${90},0.22)`; x.fillRect(px, py, pw, ph); x.strokeStyle = 'rgba(70,50,30,0.6)'; x.setLineDash([6, 6]); x.lineWidth = 2; x.strokeRect(px, py, pw, ph); x.setLineDash([]); }
+    for (let i = 0; i < 18; i++) { x.globalAlpha = 0.05 + R() * 0.05; x.fillStyle = R() < 0.7 ? '#4a3418' : '#2e3a2a'; x.beginPath(); x.ellipse(R() * w, h * (0.4 + R() * 0.6), 30 + R() * 160, 20 + R() * 90, R() * 3, 0, 7); x.fill(); } x.globalAlpha = 1;
+    const g = x.createLinearGradient(0, 0, 0, h); g.addColorStop(0, 'rgba(60,40,20,0.35)'); g.addColorStop(0.1, 'rgba(60,40,20,0)'); g.addColorStop(0.85, 'rgba(60,40,20,0)'); g.addColorStop(1, 'rgba(40,30,20,0.55)'); x.fillStyle = g; x.fillRect(0, 0, w, h);
+    x.fillStyle = 'rgba(120,90,50,0.6)'; x.fillRect(0, 0, w, 14); x.fillRect(0, h - 14, w, 14);
+  });
 }
 function lightningBolt(scene, start, end) {
   const pts = [], n = 22; for (let i = 0; i <= n; i++) { const t = i / n; pts.push(new T.Vector3().lerpVectors(start, end, t).add(new T.Vector3(rnd(-9, 9) * Math.sin(t * Math.PI), 0, rnd(-4, 4)))); }
@@ -166,6 +178,18 @@ export async function build(fj, shot) {
     for (let i = 0; i < 26; i++) { const t = i / 26; const m = mesh(scene, cg, gm, [rnd(2, 12), rnd(0.5, 11), rnd(4, 13)], [rnd(0, 6), rnd(0, 6), rnd(0, 6)]); }
     // splashes
     spray(scene, new T.Vector3(7, waveAt(7, 9, amp)[1], 9), 500, 5);
+  }
+  if (PLUS) {
+    fl.intensity = 15000;
+    const bow = ship.localToWorld(new T.Vector3(11, 0, 0)); spray(scene, new T.Vector3(bow.x, wy, bow.z), sink ? 600 : 1600, 6);
+    if (sink) {
+      const gm = GOLD(); gm.envMapIntensity = 3;
+      for (let i = 0; i < 9; i++) { const p = [rnd(5, 13), rnd(1.5, 10), rnd(8, 15)]; const c = heroCoin(scene, 0.55, p, [rnd(0, 6), rnd(0, 6), rnd(0, 6)], gm);  }
+      for (let k = 0; k < 7; k++) { const sx = rnd(2, 14), sz = rnd(5, 14); spray(scene, new T.Vector3(sx, waveAt(sx, sz, amp)[1] + 0.3, sz), 180, 1.4); }
+    }
+    plusPost(fj, { rays: sink ? null : { world: [-62, 75, -215], density: 1.0, weight: 0.045, threshold: 0.9, exposure: 1.4, decay: 0.975, radius: 0.3, tint: '#bcd2ff' }, grade: { sat: 1.12, contrast: 1.14, sh: [0, 0.04, 0.09], hi: [0.09, 0.05, 0.0], ca: 0.004 } });
+    flare(fj, ship.localToWorld(new T.Vector3(-10.4, 5.6, 1.6)).toArray(), '#ffbe6a', 0.5, { ghosts: false, streak: 0.35 });
+    flare(fj, [-62, 75, -215], '#b9ceff', 1.1, { glow: 0.35, streak: 0.5 });
   }
   filmLook(fj, { vig: 0.62, grain: 0.07 });
   if (!sink) ui(fj, { part: 1, series: 'Stock Market kaise bana?', big: [['Duniya ka pehla SHARE', '#ffffff', '#d63d33'], ['ek JAHAZ se bana tha! 🚢', '#1a1410', '#ffd66b']], bigY: 420, cap: 'Duniya ka pehla share... ek *jahaz* ki wajah se bana tha!' });

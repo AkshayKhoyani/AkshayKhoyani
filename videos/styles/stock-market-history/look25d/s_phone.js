@@ -1,4 +1,5 @@
 // Today: the old paper share lies next to a phone with a trading app (Part 4 opener). Night desk, city bokeh.
+import { PLUS, plusPost, flare, heroCoin } from './lib.js';
 import { THREE as T, halo, R, rnd, reseed, canvasTex, noiseFill, woodTex, grayTex, parchmentTex, std, phys, GOLD, glow, addCoins, mesh, cinematic, filmLook, ui, RoundedBoxGeometry } from './lib.js';
 
 function screenTex() {
@@ -44,6 +45,15 @@ export async function build(fj) {
   const rim = new T.DirectionalLight('#7aa0ff', 0.8); rim.position.set(3, 4, -6); scene.add(rim);
   scene.add(new T.HemisphereLight('#1c2640', '#0c0806', 0.3));
   camera.position.set(0.8, 6.8, 7.2); camera.lookAt(0, 0.1, 0.4);
+  if (PLUS) {
+    // screen spill light on the desk (below the glass, so no reflection sparkle)
+    halo(scene, [0.6, 0.02, 0.6], 5, '#4f78ff', 0.18);
+    heroCoin(scene, 0.2, [-1.2 + 0.07, 0.02 + 8 * 0.037, 2.0], [0, 0.3, 0], GOLD());
+    // steam from chai
+    const sm = new T.MeshBasicMaterial({ color: '#d8dde8', transparent: true, opacity: 0.08, depthWrite: false });
+    for (let k = 0; k < 4; k++) { const pts = []; for (let i = 0; i < 12; i++) pts.push(new T.Vector3(2.4 + Math.sin(i * 0.8 + k) * 0.08 * i * 0.25 + (k - 1.5) * 0.08, 0.95 + i * 0.16, -0.9 + Math.cos(i * 0.6 + k) * 0.05)); scene.add(new T.Mesh(new T.TubeGeometry(new T.CatmullRomCurve3(pts), 60, 0.04, 8), sm)); }
+    plusPost(fj, { grade: { sat: 1.12, contrast: 1.12, sh: [0, 0.03, 0.12], hi: [0.12, 0.05, 0.0], ca: 0.004 } });
+  }
   filmLook(fj, { vig: 0.6, grain: 0.05 });
   ui(fj, { part: 4, series: 'Kaagaz se App tak' });
 }

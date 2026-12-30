@@ -1,4 +1,5 @@
 // Amsterdam warehouse at night: merchants' coins pour into the company chest (idea of pooling money).
+import { PLUS, plusPost, flare, trail, heroCoin, worldClone } from './lib.js';
 import { THREE as T, halo, R, rnd, reseed, canvasTex, noiseFill, woodTex, grayTex, std, phys, GOLD, glow, coinGeo, addCoins, mesh, cinematic, sunLight, filmLook, ui, RoundedBoxGeometry } from './lib.js';
 
 function brickTex() {
@@ -59,7 +60,7 @@ export async function build(fj) {
   [[1.9, 1.6], [2.2, 1.3], [-1.9, 1.8]].forEach(([x0, z0]) => { const n = 5 + Math.floor(R() * 8); addCoins(scene, n, i => [x0 + rnd(-0.01, 0.01), 0.02 + i * 0.037, z0, rnd(-0.03, 0.03), rnd(0, 6), rnd(-0.03, 0.03)], gold, 0.11); });
   // coins falling in a stream from above (hands off-screen)
   const cg = coinGeo(0.11, 0.035);
-  for (let i = 0; i < 26; i++) { const t = i / 26; mesh(scene, cg, gold, [0.25 + rnd(-0.25, 0.25) + t * 0.2, H + 0.6 + t * 2.4, 0.15 + rnd(-0.2, 0.2)], [rnd(0, 6), rnd(0, 6), rnd(0, 6)]); }
+  if (!PLUS) for (let i = 0; i < 26; i++) { const t = i / 26; mesh(scene, cg, gold, [0.25 + rnd(-0.25, 0.25) + t * 0.2, H + 0.6 + t * 2.4, 0.15 + rnd(-0.2, 0.2)], [rnd(0, 6), rnd(0, 6), rnd(0, 6)]); }
   // spice sacks + peppercorns
   const bur = std('#ffffff', { map: burlapTex(), r: 0.95, bump: grayTex(128, 80, [4, 4]), bs: 1.2 });
   sack(scene, [-2.6, 0.75, -1.2], 0.9, bur); sack(scene, [-3.4, 0.6, -0.1], 0.75, bur); sack(scene, [3.0, 0.7, -1.6], 0.85, bur);
@@ -83,6 +84,14 @@ export async function build(fj) {
   const dp = []; for (let i = 0; i < 600; i++) { const t = R(); dp.push(-3.4 + t * 3.6 + rnd(-0.5, 0.5), 4.2 - t * 4 + rnd(-0.3, 0.3), -4.4 + t * 5.6 + rnd(-0.5, 0.5)); }
   const dg = new T.BufferGeometry(); dg.setAttribute('position', new T.Float32BufferAttribute(dp, 3)); scene.add(new T.Points(dg, new T.PointsMaterial({ size: 0.025, color: '#c9d8f0', transparent: true, opacity: 0.6, depthWrite: false })));
   camera.position.set(4.4, 3.1, 8.6); camera.lookAt(0, 1.3, 0);
+  if (PLUS) {
+    win.children[0].material = glow('#7da4dc', 3.2);
+    for (let i = 0; i < 22; i++) { const t = i / 22, p = [0.25 + rnd(-0.22, 0.22) + t * 0.2, H + 0.5 + t * 2.6, 0.15 + rnd(-0.2, 0.2)]; const c = heroCoin(scene, 0.11, p, [rnd(0, 6), rnd(0, 6), rnd(0, 6)], gold);  }
+    [[0.9, 2.05], [-0.5, 2.3], [1.4, 2.6]].forEach(([x0, z0]) => heroCoin(scene, 0.11, [x0, 0.02, z0], [rnd(-0.1, 0.1), rnd(0, 6), rnd(-0.1, 0.1)], gold));
+    const sp = []; for (let i = 0; i < 40; i++) sp.push(rnd(-0.4, 0.8), H + rnd(0.0, 0.25), rnd(-0.3, 0.5)); const sg = new T.BufferGeometry(); sg.setAttribute('position', new T.Float32BufferAttribute(sp, 3)); scene.add(new T.Points(sg, new T.PointsMaterial({ size: 0.04, color: '#fff0b8', transparent: true, opacity: 0.9, toneMapped: false })));
+    plusPost(fj, { rays: { world: [-3.2, 3.6, -4.95], density: 1.05, weight: 0.08, threshold: 0.3, exposure: 1.4, decay: 0.975, radius: 0.16, tint: '#a8c4f0' }, grade: { sat: 1.1, contrast: 1.12, sh: [0, 0.03, 0.08], hi: [0.1, 0.05, 0], ca: 0.004 } });
+    flare(fj, [2.6, 1.88, 0.35], '#ffb45a', 0.6, { ghosts: true, streak: 0.4 });
+  }
   filmLook(fj, { vig: 0.6, grain: 0.06 });
   ui(fj, { part: 1, series: 'Stock Market kaise bana?' });
 }

@@ -141,3 +141,78 @@ export function ui(fj, o) {
     // user 30 Dec 2026: no other text on video (only the PART chip)
   });
 }
+
+// ======================= 2.5D PLUS =======================
+// (user 30 Dec 2026: "2.5D se thoda upar") — god rays, film grade + lens effects, flares, motion trails, embossed coins.
+import { ShaderPass } from '/engine/node_modules/three/examples/jsm/postprocessing/ShaderPass.js';
+export const PLUS = new URLSearchParams(location.search).has('plus');
+const GodRayShader = {
+  uniforms: { tDiffuse: { value: null }, lightPos: { value: new T.Vector2(0.5, 0.5) }, density: { value: 0.9 }, decay: { value: 0.965 }, weight: { value: 0.06 }, exposure: { value: 1.0 }, threshold: { value: 0.8 }, radius: { value: 0.18 }, tint: { value: new T.Color(1, 1, 1) } },
+  vertexShader: `varying vec2 vUv; void main(){ vUv=uv; gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.); }`,
+  fragmentShader: `uniform sampler2D tDiffuse; uniform vec2 lightPos; uniform float density, decay, weight, exposure, threshold, radius; uniform vec3 tint; varying vec2 vUv;
+    float hsh(vec2 p){ return fract(sin(dot(p,vec2(12.9898,78.233)))*43758.5453); }
+    void main(){ vec3 base=texture2D(tDiffuse,vUv).rgb; vec2 d=(vUv-lightPos)*density/96.; vec2 uv=vUv-d*hsh(vUv*1000.); float ill=1.; vec3 acc=vec3(0.);
+      for(int i=0;i<96;i++){ uv-=d; vec3 s=texture2D(tDiffuse,clamp(uv,0.,1.)).rgb; float l=dot(s,vec3(.2126,.7152,.0722)); vec2 q=(uv-lightPos)*vec2(1.,1.777); float m=smoothstep(radius,0.,length(q)); acc+=s*smoothstep(threshold,threshold*1.8,l)*m*ill*weight; ill*=decay; }
+      gl_FragColor=vec4(base+acc*exposure*tint,1.); }`
+};
+const GradeShader = {
+  uniforms: { tDiffuse: { value: null }, sat: { value: 1.08 }, contrast: { value: 1.08 }, sh: { value: new T.Color(0.0, 0.05, 0.1) }, hi: { value: new T.Color(0.1, 0.05, 0.0) }, ca: { value: 0.0025 }, lift: { value: 0.0 } },
+  vertexShader: GodRayShader.vertexShader,
+  fragmentShader: `uniform sampler2D tDiffuse; uniform float sat, contrast, ca, lift; uniform vec3 sh, hi; varying vec2 vUv;
+    void main(){ vec2 dir=(vUv-.5); float r2=dot(dir,dir); vec3 c; c.r=texture2D(tDiffuse,vUv+dir*ca*r2*4.).r; c.g=texture2D(tDiffuse,vUv).g; c.b=texture2D(tDiffuse,vUv-dir*ca*r2*4.).b;
+      float l=dot(c,vec3(.2126,.7152,.0722)); c=mix(vec3(l),c,sat); c=(c-.5)*contrast+.5+lift;
+      c+=sh*pow(1.-l,2.)*.6+hi*pow(l,2.)*.5; gl_FragColor=vec4(clamp(c,0.,1.),1.); }`
+};
+// add after cinematic(): rays {world:[x,y,z], density, weight, threshold, exposure, tint}; grade {sat, contrast, sh, hi, ca}
+export function plusPost(fj, o = {}) {
+  const comp = fj.composer, out = comp.passes.pop();
+  if (o.rays) { const p = new ShaderPass(GodRayShader); const u = p.uniforms; ['density', 'weight', 'threshold', 'exposure', 'decay', 'radius'].forEach(k => o.rays[k] != null && (u[k].value = o.rays[k])); if (o.rays.tint) u.tint.value = new T.Color(o.rays.tint);
+    fj.updaters.push(() => { const v = new T.Vector3(...o.rays.world).project(fj.camera); u.lightPos.value.set((v.x + 1) / 2, (v.y + 1) / 2); }); comp.insertPass(p, Math.max(1, comp.passes.length - (fj.bokeh ? 1 : 0))); }
+  comp.addPass(out);
+  const g = new ShaderPass(GradeShader); const gu = g.uniforms; const gr = o.grade || {};
+  ['sat', 'contrast', 'ca', 'lift'].forEach(k => gr[k] != null && (gu[k].value = gr[k])); if (gr.sh) gu.sh.value = new T.Color(...gr.sh); if (gr.hi) gu.hi.value = new T.Color(...gr.hi);
+  comp.addPass(g);
+}
+// lens flare (2D overlay) at a world position
+export function flare(fj, world, color = '#ffc27a', size = 1, o = {}) {
+  fj.overlays.push(() => {
+    const v = new T.Vector3(...world).project(fj.camera); if (v.z > 1) return; const X = (v.x + 1) / 2 * 1080, Y = (1 - v.y) / 2 * 1920, x = fj.ctx;
+    x.globalCompositeOperation = 'lighter';
+    const g = x.createRadialGradient(X, Y, 0, X, Y, 160 * size); g.addColorStop(0, color); g.addColorStop(0.15, color + '88'); g.addColorStop(1, color + '00'); x.globalAlpha = o.glow ?? 0.55; x.fillStyle = g; x.fillRect(X - 200 * size, Y - 200 * size, 400 * size, 400 * size);
+    if (o.streak !== false) { const s = x.createLinearGradient(X - 700 * size, 0, X + 700 * size, 0); s.addColorStop(0, color + '00'); s.addColorStop(0.5, color + 'cc'); s.addColorStop(1, color + '00'); x.globalAlpha = o.streak ?? 0.45; x.fillStyle = s; x.fillRect(X - 700 * size, Y - 3 * size, 1400 * size, 6 * size); }
+    if (o.ghosts !== false) { const cx = 540, cy = 960; [[0.35, 26, '#7fb0ff'], [0.6, 14, '#ffd27a'], [1.25, 40, '#9cff9c'], [1.6, 22, '#ff9ad0']].forEach(([k, r, c]) => { const gx = X + (cx - X) * k * 2, gy = Y + (cy - Y) * k * 2; const gg = x.createRadialGradient(gx, gy, 0, gx, gy, r * size * 2); gg.addColorStop(0, c + '00'); gg.addColorStop(0.7, c + '30'); gg.addColorStop(1, c + '00'); x.globalAlpha = 0.5; x.fillStyle = gg; x.beginPath(); x.arc(gx, gy, r * size * 2, 0, 7); x.fill(); }); }
+    x.globalAlpha = 1; x.globalCompositeOperation = 'source-over';
+  });
+}
+// motion-blur trail: fading copies behind a moving mesh
+export function trail(parent, m, vel, n = 6, len = 0.6) {
+  const d = new T.Vector3(...vel).normalize();
+  for (let i = 1; i <= n; i++) { const c = m.clone(); c.material = m.material.clone(); c.material.transparent = true; c.material.opacity = 0.45 * (1 - i / (n + 1)); c.material.depthWrite = false; c.position.addScaledVector(d, -len * i / n); c.castShadow = false; parent.add(c); }
+}
+// embossed coin faces (bump + colour) for hero coins
+let FACE = null;
+export function coinFaceTex() {
+  if (FACE) return FACE;
+  FACE = canvasTex(512, 512, (x, w, h) => {
+    const g = x.createRadialGradient(200, 180, 20, 256, 256, 280); g.addColorStop(0, '#fff0b0'); g.addColorStop(0.5, '#e0a53a'); g.addColorStop(1, '#9a6a18'); x.fillStyle = g; x.fillRect(0, 0, w, h);
+    x.strokeStyle = '#7a5210'; x.lineWidth = 10; x.beginPath(); x.arc(256, 256, 220, 0, 7); x.stroke();
+    for (let i = 0; i < 48; i++) { const a = i / 48 * 6.28; x.fillStyle = '#b07a1c'; x.beginPath(); x.arc(256 + Math.cos(a) * 236, 256 + Math.sin(a) * 236, 7, 0, 7); x.fill(); }
+    x.fillStyle = '#8a5c12'; x.font = '900 150px Georgia'; x.textAlign = 'center'; x.textBaseline = 'middle'; x.fillText('VOC', 256, 250);
+    x.font = '700 40px Georgia'; x.fillText('1602', 256, 360);
+    for (let i = 0; i < 400; i++) { x.fillStyle = `rgba(${R() < 0.5 ? 255 : 60},${R() < 0.5 ? 230 : 40},120,0.08)`; x.fillRect(R() * w, R() * h, 2, 2); }
+  });
+  return FACE;
+}
+export function heroCoin(parent, r, pos, rot, gold) {
+  const g = new T.Group(); g.position.set(...pos); g.rotation.set(...rot); parent.add(g);
+  const body = mesh(g, coinGeo(r, r * 0.16), gold); const ft = coinFaceTex();
+  const fm = phys('#ffffff', { map: ft, m: 1, r: 0.3, bump: ft, bs: 3, cc: 0.4 }); fm.envMapIntensity = gold.envMapIntensity ?? 1.4;
+  [1, -1].forEach(s => mesh(g, new T.CircleGeometry(r * 0.88, 48), fm, [0, s * r * 0.081, 0], [-s * Math.PI / 2, 0, 0]));
+  return g;
+}
+// rain splash rings on a surface
+export function splashes(parent, n, area, y, color = '#d8e6f5') {
+  const p = []; for (let i = 0; i < n; i++) { const cx = rnd(area[0], area[1]), cz = rnd(area[2], area[3]), r = rnd(0.05, 0.25); for (let k = 0; k < 10; k++) { const a = k / 10 * 6.28, b = (k + 1) / 10 * 6.28; p.push(cx + Math.cos(a) * r, y, cz + Math.sin(a) * r, cx + Math.cos(b) * r, y, cz + Math.sin(b) * r); } }
+  const g = new T.BufferGeometry(); g.setAttribute('position', new T.Float32BufferAttribute(p, 3)); parent.add(new T.LineSegments(g, new T.LineBasicMaterial({ color, transparent: true, opacity: 0.5 })));
+}
+export function worldClone(m) { const c = m.clone(); m.getWorldPosition(c.position); m.getWorldQuaternion(c.quaternion); return c; }

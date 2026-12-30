@@ -1,4 +1,5 @@
 // Candle-lit desk: the share certificate (paper proof of owning a small part of the company).
+import { PLUS, plusPost, flare, heroCoin } from './lib.js';
 import { THREE as T, halo, R, rnd, reseed, canvasTex, noiseFill, woodTex, grayTex, parchmentTex, std, phys, GOLD, glow, coinGeo, addCoins, mesh, cinematic, filmLook, ui } from './lib.js';
 
 function paper(parent, w, h, tex, pos, rotY, curl = 0.08) {
@@ -64,6 +65,15 @@ export async function build(fj) {
   scene.add(new T.HemisphereLight('#2a2f3c', '#140b05', 0.25));
   const rim = new T.DirectionalLight('#6f88b8', 0.6); rim.position.set(4, 5, -6); scene.add(rim);
   camera.position.set(-0.6, 7.6, 8.4); camera.lookAt(-0.5, 0.5, 0.6);
+  if (PLUS) {
+    // smoke wisp from the flame
+    const pts = []; for (let i = 0; i < 14; i++) pts.push(new T.Vector3(-1.5 + Math.sin(i * 0.9) * 0.08 * i * 0.3, 2.0 + i * 0.28, 1.3 + Math.cos(i * 0.7) * 0.05 * i * 0.3));
+    const sm = new T.MeshBasicMaterial({ color: '#c8b8a8', transparent: true, opacity: 0.12, depthWrite: false }); for (let k = 0; k < 3; k++) scene.add(new T.Mesh(new T.TubeGeometry(new T.CatmullRomCurve3(pts.map(p => p.clone().add(new T.Vector3(k * 0.03, 0, -k * 0.02)))), 80, 0.025 + k * 0.02, 8), sm));
+    heroCoin(scene, 0.2, [-0.75, 0.02 + 9 * 0.037, 2.1], [0, 0.4, 0], (() => { const g = GOLD(); g.envMapIntensity = 1.4; return g; })());
+    heroCoin(scene, 0.2, [-0.2, 0.025, 2.7], [0.05, 1.2, 0], GOLD());
+    plusPost(fj, { rays: { world: [-1.5, 1.78, 1.3], density: 0.8, weight: 0.035, threshold: 1.3, exposure: 1.0, decay: 0.96, radius: 0.06, tint: '#ffc27a' }, grade: { sat: 1.08, contrast: 1.12, sh: [0.02, 0.02, 0.06], hi: [0.12, 0.06, 0.0], ca: 0.004 } });
+    flare(fj, [-1.5, 1.78, 1.3], '#ffbf6a', 0.55, { ghosts: true, streak: 0.5 });
+  }
   filmLook(fj, { vig: 0.65, grain: 0.06 });
   ui(fj, { part: 1, series: 'Stock Market kaise bana?' });
 }
