@@ -1,6 +1,6 @@
 // Mumbai, 1850s: brokers trading shares under a banyan tree (Part 2 opener). Golden hour, miniature look.
 import { THREE as T, halo, R, rnd, reseed, canvasTex, noiseFill, woodTex, grayTex, clothTex, std, phys, glow, mesh, cinematic, sunLight, filmLook, ui, mergeGeometries } from './lib.js';
-import { PLUS, plusPost, flare } from './lib.js';
+import { PLUS, plusPost, flare, ANIM, DURQ, camMove, screenFade, clamp01 } from './lib.js';
 import { Sky } from '/engine/node_modules/three/examples/jsm/objects/Sky.js';
 
 const GOLDISH = new T.MeshStandardMaterial({ color: '#d9a23a', metalness: 0.9, roughness: 0.3 });
@@ -136,6 +136,12 @@ export async function build(fj) {
   const dp = []; for (let i = 0; i < 1400; i++) dp.push(rnd(-14, 14), rnd(0.2, 7), rnd(-6, 14)); const dg = new T.BufferGeometry(); dg.setAttribute('position', new T.Float32BufferAttribute(dp, 3));
   scene.add(new T.Points(dg, new T.PointsMaterial({ size: 0.05, color: '#ffe2b0', transparent: true, opacity: 0.7, depthWrite: false })));
   camera.position.set(9, 1.6, 20); camera.lookAt(0.9, 3.4, 3.6);
+  if (ANIM) {
+    const motes = scene.children.filter(o => o.isPoints);
+    fj.updaters.push(t => motes.forEach((o, k) => { o.position.x = t * 0.12; o.position.y = Math.sin(t * 0.4 + k) * 0.15; }));
+    camMove(fj, { pos: [12, 2.6, 26], look: [0.9, 4.0, 3.6] }, { pos: [7.4, 1.45, 16.2], look: [0.9, 2.7, 3.8] }, { shake: 0.04, focus: [23, 13.4] });
+    screenFade(fj, '#ffe2a8', t => Math.pow(1 - clamp01(t / 0.5), 2) * 0.9);
+  }
   const front = new T.DirectionalLight('#ffd9a8', 1.3); front.position.set(12, 6, 20); scene.add(front);
   // fallen leaves + stones
   const fl = new T.InstancedMesh(new T.PlaneGeometry(0.16, 0.1), std('#b08a4a', { r: 0.9, side: T.DoubleSide }), 300), fm = new T.Matrix4(), fq = new T.Quaternion();

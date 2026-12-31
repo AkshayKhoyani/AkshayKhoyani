@@ -1,5 +1,5 @@
 // Amsterdam warehouse at night: merchants' coins pour into the company chest (idea of pooling money).
-import { PLUS, plusPost, flare, trail, heroCoin, worldClone } from './lib.js';
+import { PLUS, plusPost, flare, trail, heroCoin, worldClone, ANIM, DURQ, camMove } from './lib.js';
 import { THREE as T, halo, R, rnd, reseed, canvasTex, noiseFill, woodTex, grayTex, std, phys, GOLD, glow, coinGeo, addCoins, mesh, cinematic, sunLight, filmLook, ui, RoundedBoxGeometry } from './lib.js';
 
 function brickTex() {
@@ -84,13 +84,24 @@ export async function build(fj) {
   const dp = []; for (let i = 0; i < 600; i++) { const t = R(); dp.push(-3.4 + t * 3.6 + rnd(-0.5, 0.5), 4.2 - t * 4 + rnd(-0.3, 0.3), -4.4 + t * 5.6 + rnd(-0.5, 0.5)); }
   const dg = new T.BufferGeometry(); dg.setAttribute('position', new T.Float32BufferAttribute(dp, 3)); scene.add(new T.Points(dg, new T.PointsMaterial({ size: 0.025, color: '#c9d8f0', transparent: true, opacity: 0.6, depthWrite: false })));
   camera.position.set(4.4, 3.1, 8.6); camera.lookAt(0, 1.3, 0);
+  const FALL = [];
   if (PLUS) {
     win.children[0].material = glow('#7da4dc', 3.2);
-    for (let i = 0; i < 22; i++) { const t = i / 22, p = [0.25 + rnd(-0.22, 0.22) + t * 0.2, H + 0.5 + t * 2.6, 0.15 + rnd(-0.2, 0.2)]; const c = heroCoin(scene, 0.11, p, [rnd(0, 6), rnd(0, 6), rnd(0, 6)], gold);  }
+    for (let i = 0; i < 22; i++) { const t = i / 22, p = [0.25 + rnd(-0.22, 0.22) + t * 0.2, H + 0.5 + t * 2.6, 0.15 + rnd(-0.2, 0.2)]; const c = heroCoin(scene, 0.11, p, [rnd(0, 6), rnd(0, 6), rnd(0, 6)], gold); FALL.push(c); }
     [[0.9, 2.05], [-0.5, 2.3], [1.4, 2.6]].forEach(([x0, z0]) => heroCoin(scene, 0.11, [x0, 0.02, z0], [rnd(-0.1, 0.1), rnd(0, 6), rnd(-0.1, 0.1)], gold));
     const sp = []; for (let i = 0; i < 40; i++) sp.push(rnd(-0.4, 0.8), H + rnd(0.0, 0.25), rnd(-0.3, 0.5)); const sg = new T.BufferGeometry(); sg.setAttribute('position', new T.Float32BufferAttribute(sp, 3)); scene.add(new T.Points(sg, new T.PointsMaterial({ size: 0.04, color: '#fff0b8', transparent: true, opacity: 0.9, toneMapped: false })));
     plusPost(fj, { rays: { world: [-3.2, 3.6, -4.95], density: 1.05, weight: 0.05, threshold: 0.5, exposure: 1.4, decay: 0.975, radius: 0.16, tint: '#a8c4f0' }, grade: { sat: 1.1, contrast: 1.12, sh: [0, 0.03, 0.08], hi: [0.1, 0.05, 0], ca: 0.004 } });
     flare(fj, [2.6, 1.88, 0.35], '#ffb45a', 0.6, { ghosts: true, streak: 0.4 });
+  }
+  if (ANIM) {
+    const st = FALL.map((m, i) => ({ m, x: m.position.x, z: m.position.z, ph: i / FALL.length, sp: [rnd(-6, 6), rnd(-6, 6), rnd(-6, 6)], r0: m.rotation.clone() }));
+    const motes = scene.children.filter(o => o.isPoints);
+    fj.updaters.push(t => {
+      st.forEach(f => { const u = (t * 0.55 + f.ph) % 1; const y = H + 3.4 - u * u * 3.3; f.m.position.set(f.x + Math.sin(u * 3 + f.ph * 9) * 0.05, y, f.z); f.m.rotation.set(f.r0.x + t * f.sp[0], f.r0.y + t * f.sp[1], f.r0.z + t * f.sp[2]); f.m.visible = u < 0.97; });
+      const n = Math.sin(t * 19) * 0.5 + Math.sin(t * 31 + 2) * 0.3 + Math.sin(t * 53) * 0.2; ll.intensity = 30 * (1 + n * 0.1);
+      motes.forEach((o, k) => { o.position.y = Math.sin(t * 0.3 + k) * 0.08; o.position.x = t * 0.04 * (k % 2 ? 1 : -1); o.rotation.y = t * 0.02; });
+    });
+    camMove(fj, { pos: [5.6, 3.6, 10.2], look: [0, 1.5, 0] }, { pos: [3.9, 2.9, 8.7], look: [0.1, 1.35, 0] }, { shake: 0.025, focus: [11.6, 9.5] });
   }
   filmLook(fj, { vig: 0.6, grain: 0.06 });
   ui(fj, { part: 1, series: 'Stock Market kaise bana?' });

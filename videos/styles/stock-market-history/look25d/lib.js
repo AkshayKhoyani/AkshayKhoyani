@@ -135,6 +135,7 @@ function rich(x, line, cx, cy) { const parts = line.split(/(\*[^*]+\*)/).filter(
 export function ui(fj, o) {
   fj.overlays.push(() => {
     const x = fj.ctx;
+    if (new URLSearchParams(location.search).has('reel')) o = { ...o, part: 1, series: 'Stock Market kaise bana?' };
     if (o.part) { x.font = F(900, 34); const a = `PART ${o.part}/4`, wa = x.measureText(a).width + 44; x.font = F(700, 34); const wb = x.measureText(o.series).width + 44, X = 540 - (wa + wb) / 2, Y = 150;
       sh(x, 20, 6); rr(x, X, Y, wa + wb, 66, 33); x.fillStyle = 'rgba(10,12,18,0.72)'; x.fill(); nsh(x); rr(x, X, Y, wa, 66, 33); x.fillStyle = C.gold; x.fill();
       x.textBaseline = 'middle'; x.textAlign = 'center'; x.font = F(900, 34); x.fillStyle = C.ink; x.fillText(a, X + wa / 2, Y + 35); x.font = F(700, 34); x.fillStyle = '#fff'; x.fillText(o.series, X + wa + wb / 2, Y + 35); }
@@ -252,3 +253,23 @@ export function splashes(parent, n, area, y, color = '#d8e6f5') {
   const g = new T.BufferGeometry(); g.setAttribute('position', new T.Float32BufferAttribute(p, 3)); parent.add(new T.LineSegments(g, new T.LineBasicMaterial({ color, transparent: true, opacity: 0.5 })));
 }
 export function worldClone(m) { const c = m.clone(); m.getWorldPosition(c.position); m.getWorldQuaternion(c.quaternion); return c; }
+// ---------- animation helpers (Part 1 reel) ----------
+export const QP = new URLSearchParams(location.search);
+export const ANIM = QP.has('anim');
+export const DURQ = Number(QP.get('dur') || 6);
+export const clamp01 = v => Math.max(0, Math.min(1, v));
+export const ease = v => { v = clamp01(v); return v * v * (3 - 2 * v); };
+export const easeOut = v => 1 - Math.pow(1 - clamp01(v), 3);
+export const lerp = (a, b, k) => a + (b - a) * k;
+export const lerp3 = (a, b, k) => [lerp(a[0], b[0], k), lerp(a[1], b[1], k), lerp(a[2], b[2], k)];
+// smooth pseudo-random handheld wobble
+export function wob(t, s = 1) { return [Math.sin(t * 1.3) * 0.6 + Math.sin(t * 2.9 + 1) * 0.3, Math.sin(t * 1.7 + 2) * 0.5 + Math.sin(t * 3.7) * 0.2, Math.sin(t * 1.1 + 4) * 0.4].map(v => v * s); }
+// camera move: from {pos,look} to {pos,look} over the shot, with easing + handheld
+export function camMove(fj, a, b, o = {}) {
+  const cam = fj.camera, e = o.ease || ease;
+  fj.updaters.push(t => { const k = e(t / (o.dur || DURQ)); const w = wob(t, o.shake ?? 0.05); const p = lerp3(a.pos, b.pos, k), l = lerp3(a.look, b.look, k);
+    cam.position.set(p[0] + w[0], p[1] + w[1], p[2] + w[2]); cam.lookAt(l[0] + w[0] * 0.5, l[1] + w[1] * 0.5, l[2]); if (o.fov) { cam.fov = lerp(o.fov[0], o.fov[1], k); cam.updateProjectionMatrix(); }
+    if (o.focus && fj.bokeh) fj.bokeh.uniforms.focus.value = lerp(o.focus[0], o.focus[1], k); });
+}
+// full-screen overlay flash / fade (white or black) driven by fn(t)->alpha
+export function screenFade(fj, color, fn) { fj.overlays.unshift(t => { const a = fn(t); if (a <= 0.001) return; const x = fj.ctx; x.globalAlpha = Math.min(1, a); x.fillStyle = color; x.fillRect(0, 0, 1080, 1920); x.globalAlpha = 1; }); }

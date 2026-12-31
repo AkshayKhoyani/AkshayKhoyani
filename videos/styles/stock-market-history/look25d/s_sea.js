@@ -1,5 +1,6 @@
 // Storm at sea: 1600s Dutch merchant ship. shot 'sea' = hook, 'sink' = ship lost + coins.
-import { PLUS, plusPost, flare, trail, heroCoin, worldClone } from './lib.js';
+import { PLUS, plusPost, flare, trail, heroCoin, worldClone, ANIM, DURQ, camMove, screenFade, ease, lerp, clamp01 } from './lib.js';
+let WT = 0;
 import { THREE as T, halo, R, rnd, reseed, canvasTex, noiseFill, woodTex, grayTex, clothTex, std, phys, GOLD, glow, coinGeo, mesh, cinematic, sunLight, filmLook, ui, mergeGeometries } from './lib.js';
 
 // ---------- storm sky (shader dome) ----------
@@ -28,7 +29,7 @@ function skyMat(flashDir) {
 const WAVES = [[0.9, 0.0, 70, 1.5], [0.55, 0.9, 38, 1.1], [0.35, -0.7, 22, 0.8], [0.2, 2.1, 12, 0.6], [0.12, -1.8, 7, 0.4]];
 function waveAt(x0, z0, amp) {
   let x = x0, y = 0, z = z0;
-  WAVES.forEach(([a, dir, L, st]) => { const k = 2 * Math.PI / L, dx = Math.cos(dir), dz = Math.sin(dir), ph = k * (dx * x0 + dz * z0); const A = a * amp; x += dx * st * A * Math.cos(ph) * 0.6; z += dz * st * A * Math.cos(ph) * 0.6; y += A * Math.sin(ph); });
+  WAVES.forEach(([a, dir, L, st]) => { const k = 2 * Math.PI / L, dx = Math.cos(dir), dz = Math.sin(dir), ph = k * (dx * x0 + dz * z0) - Math.sqrt(9.8 * k) * 0.85 * WT; const A = a * amp; x += dx * st * A * Math.cos(ph) * 0.6; z += dz * st * A * Math.cos(ph) * 0.6; y += A * Math.sin(ph); });
   return [x, y, z];
 }
 function ocean(scene, amp) {
@@ -42,7 +43,14 @@ function ocean(scene, amp) {
   g.setAttribute('color', new T.BufferAttribute(col, 3)); g.computeVertexNormals();
   const ripple = canvasTex(512, 512, (x, w, h) => { const img = x.createImageData(w, h); for (let j = 0; j < h; j++) for (let i = 0; i < w; i++) { const a = Math.sin(i * 0.11 + Math.sin(j * 0.05) * 3) + Math.sin(j * 0.13 + i * 0.04) + Math.sin((i + j) * 0.07) * 0.6 + (R() - 0.5) * 0.6; const v = 128 + a * 22; const o = (j * w + i) * 4; img.data[o] = v; img.data[o + 1] = v; img.data[o + 2] = v; img.data[o + 3] = 255; } x.putImageData(img, 0, 0); }, { rep: [60, 60], color: false });
   const m = new T.MeshPhysicalMaterial({ color: '#ffffff', vertexColors: true, roughness: 0.12, metalness: 0, clearcoat: 1, clearcoatRoughness: 0.08, bumpMap: ripple, bumpScale: 1.2, envMapIntensity: 0.45 });
-  const o = new T.Mesh(g, m); o.receiveShadow = true; scene.add(o); return o;
+  const o = new T.Mesh(g, m); o.receiveShadow = true; scene.add(o);
+  o.userData.base = Float32Array.from(p.array); o.userData.amp = amp; return o;
+}
+function oceanUpdate(o) {
+  const g = o.geometry, p = g.attributes.position, col = g.attributes.color, B = o.userData.base, amp = o.userData.amp, c0 = new T.Color('#0b2a38'), c1 = new T.Color('#d9e6ea'), c = new T.Color();
+  for (let i = 0; i < p.count; i++) { const [x, y, z] = waveAt(B[i * 3], B[i * 3 + 2], amp); p.setXYZ(i, x, y, z);
+    const foam = Math.pow(Math.max(0, Math.min(1, (y - amp * 1.45) / (amp * 0.7))), 1.5) * 0.9; c.copy(c0).lerp(c1, Math.min(1, foam)); col.setXYZ(i, c.r, c.g, c.b); }
+  p.needsUpdate = true; col.needsUpdate = true; g.computeVertexNormals();
 }
 // ---------- ship ----------
 function hullTex() {
@@ -151,18 +159,19 @@ function spray(scene, around, n = 1500, spread = 14) {
 export async function build(fj, shot) {
   reseed(shot === 'sink' ? 99 : 7);
   const { scene, camera } = fj, sink = shot === 'sink';
+  WT = sink ? 40 : 10;
   const flashDir = new T.Vector3(-0.35, 0.35, -1).normalize();
   const sky = new T.Mesh(new T.SphereGeometry(1500, 64, 32), skyMat(flashDir)); scene.add(sky);
   const envScene = new T.Scene(); envScene.add(new T.Mesh(new T.SphereGeometry(100, 32, 16), skyMat(flashDir)));
   cinematic(fj, { exposure: 1.05, env: 0.9, envScene, fov: 34, bloom: [0], dof: sink ? [30, 0.0012, 0.006] : [56, 0.0006, 0.004] });
   scene.background = null; scene.fog = new T.FogExp2('#2c3b4e', 0.0042);
-  const amp = sink ? 1.35 : 1.15; ocean(scene, amp);
+  const voyage = shot === 'voyage'; const amp = sink ? 1.35 : voyage ? 0.9 : 1.15; const sea = ocean(scene, amp);
   // lights: cold moon rim + lightning flash + hemi
   scene.add(new T.HemisphereLight('#6f86a6', '#0b1520', 0.9));
   const moon = sunLight(scene, '#9fb6d6', 2.4, [-30, 60, -50], 30); moon.target.position.set(0, 6, 0);
   const fill = new T.DirectionalLight('#c3cfe0', 1.9); fill.position.set(80, 25, 20); scene.add(fill);
   const fl = new T.PointLight('#c9dbff', 9000, 400, 1.6); fl.position.set(-60, 70, -120); scene.add(fl);
-  lightningBolt(scene, new T.Vector3(-70, 130, -230), new T.Vector3(-55, 0, -200));
+  const nBefore = scene.children.length; lightningBolt(scene, new T.Vector3(-70, 130, -230), new T.Vector3(-55, 0, -200)); const boltObjs = scene.children.slice(nBefore);
   const ship = shipBuild(); scene.add(ship);
   const [wx, wy] = waveAt(0, 0, amp);
   if (!sink) { ship.position.set(0, wy + 0.4, 0); ship.rotation.set(0.07, -0.62, -0.08); }
@@ -175,7 +184,7 @@ export async function build(fj, shot) {
     camera.position.set(30, 5, 40); camera.lookAt(-1, 5.5, -3);
     // coins tumbling down in front of the camera into the sea
     const gm = GOLD(); gm.envMapIntensity = 3; const cl = new T.PointLight('#ffd08a', 120, 30, 2); cl.position.set(12, 8, 16); scene.add(cl); const cg = coinGeo(0.55, 0.09);
-    for (let i = 0; i < 26; i++) { const t = i / 26; const m = mesh(scene, cg, gm, [rnd(2, 12), rnd(0.5, 11), rnd(4, 13)], [rnd(0, 6), rnd(0, 6), rnd(0, 6)]); }
+    var fallers = []; for (let i = 0; i < 26; i++) { const t = i / 26; const m = mesh(scene, cg, gm, [rnd(2, 12), rnd(0.5, 11), rnd(4, 13)], [rnd(0, 6), rnd(0, 6), rnd(0, 6)]); fallers.push(m); }
     // splashes
     spray(scene, new T.Vector3(7, waveAt(7, 9, amp)[1], 9), 500, 5);
   }
@@ -184,12 +193,32 @@ export async function build(fj, shot) {
     const bow = ship.localToWorld(new T.Vector3(11, 0, 0)); spray(scene, new T.Vector3(bow.x, wy, bow.z), sink ? 600 : 1600, 6);
     if (sink) {
       const gm = GOLD(); gm.envMapIntensity = 3;
-      for (let i = 0; i < 9; i++) { const p = [rnd(5, 13), rnd(1.5, 10), rnd(8, 15)]; const c = heroCoin(scene, 0.55, p, [rnd(0, 6), rnd(0, 6), rnd(0, 6)], gm);  }
+      for (let i = 0; i < 9; i++) { const p = [rnd(5, 13), rnd(1.5, 10), rnd(8, 15)]; const c = heroCoin(scene, 0.55, p, [rnd(0, 6), rnd(0, 6), rnd(0, 6)], gm); if (typeof fallers !== 'undefined') fallers.push(c); }
       for (let k = 0; k < 7; k++) { const sx = rnd(2, 14), sz = rnd(5, 14); spray(scene, new T.Vector3(sx, waveAt(sx, sz, amp)[1] + 0.3, sz), 180, 1.4); }
     }
     plusPost(fj, { rays: sink ? null : { world: [-62, 75, -215], density: 1.0, weight: 0.045, threshold: 0.9, exposure: 1.4, decay: 0.975, radius: 0.3, tint: '#bcd2ff' }, grade: { sat: 1.12, contrast: 1.14, sh: [0, 0.04, 0.09], hi: [0.09, 0.05, 0.0], ca: 0.004 } });
     flare(fj, ship.localToWorld(new T.Vector3(-10.4, 5.6, 1.6)).toArray(), '#ffbe6a', 0.5, { ghosts: false, streak: 0.35 });
     flare(fj, [-62, 75, -215], '#b9ceff', 1.1, { glow: 0.35, streak: 0.5 });
+  }
+  if (ANIM) {
+    const D = DURQ, rainObj = scene.children.find(o => o.isLineSegments && o.material.opacity === 0.2);
+    const base = { pos: ship.position.clone(), rot: ship.rotation.clone() };
+    const fallState = (typeof fallers !== 'undefined' ? fallers : []).map(m => ({ m, y0: m.position.y, v: rnd(3.5, 6), ph: R() * 12, sp: [rnd(-3, 3), rnd(-3, 3), rnd(-3, 3)], r0: m.rotation.clone() }));
+    const flashes = shot === 'sea' ? [1.15, 3.3] : voyage ? [] : [0.6];
+    const flashA = t => flashes.reduce((a, f) => { const d = t - f; return Math.max(a, d < 0 ? 0 : d < 0.08 ? 1 : d < 0.18 ? 0.35 : d < 0.26 ? 0.8 : Math.exp(-(d - 0.26) * 9) * 0.8); }, 0);
+    fj.updaters.unshift(t => {
+      WT = t + (sink ? 40 : 10); oceanUpdate(sea);
+      const [, yC] = waveAt(0, 0, amp), [, yB] = waveAt(9, -4, amp), [, yS] = waveAt(-9, 4, amp), [, yP] = waveAt(2, 4, amp), [, yQ] = waveAt(-2, -4, amp);
+      if (!sink) { ship.position.y = yC + 0.4; ship.rotation.z = base.rot.z + (yB - yS) * 0.045; ship.rotation.x = base.rot.x + (yP - yQ) * 0.05;  }
+      else { const k = clamp01(t / D); ship.position.y = yC - 3.2 - k * k * 4.5; ship.rotation.x = base.rot.x + k * 0.25 + (yP - yQ) * 0.03; ship.rotation.z = base.rot.z + k * 0.2; }
+      fallState.forEach(f => { const y = f.y0 - ((t * f.v + f.ph) % 13) + 6; f.m.position.y = y; f.m.rotation.set(f.r0.x + t * f.sp[0], f.r0.y + t * f.sp[1], f.r0.z + t * f.sp[2]); f.m.visible = y > yC - 2; });
+      if (rainObj) rainObj.position.y = -((t * 34) % 12);
+      const a = flashA(t); boltObjs.forEach(o => o.visible = a > 0.3); fl.intensity = 2000 + a * 40000;
+    });
+    screenFade(fj, '#dfe8ff', t => flashA(t) * 0.22);
+    if (shot === 'sea') camMove(fj, { pos: [38, 3.8, 56], look: [-1, 9.4, 0] }, { pos: [28.5, 3.0, 42], look: [-1, 9.0, 0] }, { shake: 0.12 });
+    else if (voyage) camMove(fj, { pos: [66, 24, 46], look: [0, 6, 0] }, { pos: [50, 12, 56], look: [0, 7, 0] }, { shake: 0.1 });
+    else camMove(fj, { pos: [33, 6.5, 44], look: [-1, 5.0, -3] }, { pos: [27, 3.6, 37], look: [-1, 3.6, -3] }, { shake: 0.14 });
   }
   filmLook(fj, { vig: 0.62, grain: 0.07 });
   if (!sink) ui(fj, { part: 1, series: 'Stock Market kaise bana?', big: [['Duniya ka pehla SHARE', '#ffffff', '#d63d33'], ['ek JAHAZ se bana tha! 🚢', '#1a1410', '#ffd66b']], bigY: 420, cap: 'Duniya ka pehla share... ek *jahaz* ki wajah se bana tha!' });

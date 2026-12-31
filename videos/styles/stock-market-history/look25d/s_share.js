@@ -1,5 +1,5 @@
 // Candle-lit desk: the share certificate (paper proof of owning a small part of the company).
-import { PLUS, plusPost, flare, heroCoin } from './lib.js';
+import { PLUS, plusPost, flare, heroCoin, ANIM, DURQ, camMove, ease, easeOut, lerp, clamp01 } from './lib.js';
 import { THREE as T, halo, R, rnd, reseed, canvasTex, noiseFill, woodTex, grayTex, parchmentTex, std, phys, GOLD, glow, coinGeo, addCoins, mesh, cinematic, filmLook, ui } from './lib.js';
 
 function paper(parent, w, h, tex, pos, rotY, curl = 0.08) {
@@ -8,7 +8,7 @@ function paper(parent, w, h, tex, pos, rotY, curl = 0.08) {
   g.computeVertexNormals(); g.rotateX(-Math.PI / 2);
   const m = mesh(parent, g, std('#ffffff', { map: tex, r: 0.85, bump: grayTex(128, 40, [2, 2]), bs: 0.4, side: T.DoubleSide }), pos, [0, rotY, 0]); return m;
 }
-export async function build(fj) {
+export async function build(fj, shot) {
   reseed(5);
   const { scene, camera } = fj;
   cinematic(fj, { exposure: 1.05, env: 0.18, fov: 30, bloom: [0], dof: [10.4, 0.004, 0.01], bg: '#050403' });
@@ -25,7 +25,7 @@ export async function build(fj) {
     for (let k = 0; k < 15; k++) { const y0 = 490 + k * 44, x1 = 150 + (k % 4 === 0 ? 60 : 0), x2 = w - 150 - R() * (k === 14 ? 300 : 40); x.beginPath(); x.moveTo(x1, y0); for (let xx = x1; xx < x2; xx += 9) { const word = Math.floor((xx - x1) / 70) % 5 === 4; if (word) x.moveTo(xx + 9, y0); else x.lineTo(xx + 9, y0 + Math.sin(xx * 0.9 + k) * 4 - (R() < 0.08 ? 10 : 0)); } x.stroke(); }
     x.beginPath(); x.moveTo(180, 1250); x.bezierCurveTo(240, 1170, 300, 1300, 360, 1220); x.bezierCurveTo(400, 1180, 430, 1270, 500, 1230); x.stroke();
   });
-  paper(scene, 2.5, 3.4, cert, [0.2, 0.05, 0.4], -0.12, 0.05);
+  const certM = paper(scene, 2.5, 3.4, cert, [0.2, 0.05, 0.4], -0.12, 0.05);
   // second sheet under + rolled map
   const old = parchmentTex((x, w, h) => { x.strokeStyle = 'rgba(58,36,16,0.6)'; x.lineWidth = 3; for (let k = 0; k < 24; k++) { x.beginPath(); x.moveTo(120, 140 + k * 48); x.lineTo(w - 120 - R() * 200, 140 + k * 48); x.stroke(); } });
   paper(scene, 2.4, 3.3, old, [-1.5, 0.004, -0.9], 0.45, 0.02);
@@ -73,6 +73,21 @@ export async function build(fj) {
     heroCoin(scene, 0.2, [-0.2, 0.025, 2.7], [0.05, 1.2, 0], GOLD());
     plusPost(fj, { rays: { world: [-1.5, 1.78, 1.3], density: 0.8, weight: 0.035, threshold: 1.3, exposure: 1.0, decay: 0.96, radius: 0.06, tint: '#ffc27a' }, grade: { sat: 1.08, contrast: 1.12, sh: [0.02, 0.02, 0.06], hi: [0.12, 0.06, 0.0], ca: 0.004 } });
     flare(fj, [-1.5, 1.78, 1.3], '#ffbf6a', 0.55, { ghosts: true, streak: 0.5 });
+  }
+  if (ANIM) {
+    const D = DURQ, fl0 = fl.scale.clone();
+    fj.updaters.push(t => { const n = Math.sin(t * 23) * 0.5 + Math.sin(t * 37 + 1) * 0.3 + Math.sin(t * 61) * 0.2; fl.scale.set(fl0.x * (1 + n * 0.08), fl0.y * (1 + n * 0.12), fl0.z); fl.position.x = Math.sin(t * 9) * 0.012; cl.intensity = 22 * (1 + n * 0.12); });
+    if (shot === 'trade') {
+      // the share changes hands: paper slides away across the desk, a bag of coins slides back
+      const pouch = new T.Group(); pouch.scale.setScalar(0.75); scene.add(pouch); ink.visible = false; const pl2 = new T.PointLight('#ffc27a', 8, 8, 2); pl2.position.set(0.5, 2.2, 0.5); scene.add(pl2); const gm = GOLD(); gm.envMapIntensity = 1.6;
+      const bag = mesh(pouch, new T.SphereGeometry(0.55, 32, 24), phys('#b07a48', { r: 0.75, sheen: 0.6, sheenColor: '#ffd9a8', bump: grayTex(128, 70, [3, 3]), bs: 1.2 }), [0, 0.45, 0], [0, 0, 0], [1, 0.85, 1]);
+      mesh(pouch, new T.CylinderGeometry(0.16, 0.3, 0.35, 16), std('#5a3c20', { r: 0.9 }), [0, 0.95, 0]); mesh(pouch, new T.TorusGeometry(0.17, 0.035, 8, 20), std('#a8312a', { r: 0.6 }), [0, 0.88, 0], [Math.PI / 2, 0, 0]);
+      for (let i = 0; i < 6; i++) heroCoin(pouch, 0.2, [rnd(-0.9, 0.9), 0.03, rnd(0.4, 0.9)], [rnd(-0.1, 0.1), rnd(0, 6), 0], gm);
+      const c0 = certM.position.clone();
+      fj.updaters.push(t => { const a = easeOut((t - 0.4) / 2.6); certM.position.set(c0.x + a * 0.8, c0.y + Math.sin(a * Math.PI) * 0.05, c0.z - a * 3.6); certM.rotation.y = -0.12 + a * 0.35;
+        const b = easeOut((t - 1.4) / 2.4); pouch.position.set(-0.2 + b * 0.1, 0, -4.6 + b * 4.4); pouch.rotation.y = b * 0.6; });
+      camMove(fj, { pos: [1.8, 4.6, 6.4], look: [0.4, 0.1, -1.2] }, { pos: [1.2, 5.6, 7.2], look: [0.5, 0.1, -1.6] }, { shake: 0.03, focus: [7.6, 8.8] });
+    } else camMove(fj, { pos: [-0.9, 8.8, 9.8], look: [-0.5, 0.4, 0.6] }, { pos: [0.1, 5.4, 6.0], look: [0.1, 0.3, 0.5] }, { shake: 0.03, focus: [11.5, 7.6] });
   }
   filmLook(fj, { vig: 0.65, grain: 0.06 });
   ui(fj, { part: 1, series: 'Stock Market kaise bana?' });

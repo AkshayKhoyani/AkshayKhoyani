@@ -3,7 +3,7 @@ import * as FJ from '/engine/fj3d.js';
 import * as THREE from 'three';
 const shot = new URLSearchParams(location.search).get('shot') || 'sea';
 const fj = await FJ.boot();
-const mod = await import(`./s_${shot === 'sink' ? 'sea' : shot}.js`);
+const MAP = { sink: 'sea', voyage: 'sea', trade: 'share' }; const mod = await import(`./s_${MAP[shot] || shot}.js`);
 await mod.build(fj, shot);
 FJ.ready(fj);
 // Blender bridge: export the built scene as GLB (+ camera) for Cycles rendering
