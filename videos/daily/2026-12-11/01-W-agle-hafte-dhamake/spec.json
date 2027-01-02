@@ -1,0 +1,175 @@
+{
+ "seed": 41,
+ "hook": [
+  [
+   "AGLE HAFTE 4 DHAMAKE 💣"
+  ],
+  [
+   "Pehla 15 Dec: aapki jeb 💸",
+   "#ffffff",
+   "#0b2545"
+  ]
+ ],
+ "hookSub": "14–18 Dec · SAVE KARO 📌",
+ "stops": [
+  {
+   "line": 1,
+   "gate": [
+    "RECAP",
+    "11 DEC",
+    "NIFTY 25,922 📈",
+    "#4ade80"
+   ],
+   "prop": {
+    "type": "chart",
+    "dir": "up"
+   },
+   "label": "HAFTE MEIN +223",
+   "labelBg": "#166534",
+   "hud": {
+    "value": "25,922",
+    "label": "Nifty · 11 Dec",
+    "color": "green"
+   },
+   "callouts": [
+    {
+     "text": "US Fed: +0.25% → 4.00–4.25%",
+     "at": 0.3,
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "line": 2,
+   "gate": [
+    "MANGAL",
+    "15 DEC",
+    "ADVANCE TAX 💸",
+    "#f4cf6a"
+   ],
+   "prop": {
+    "type": "exchange",
+    "text": "TAX"
+   },
+   "label": "3RI KISHT · 75%",
+   "labelBg": "#92400e",
+   "hud": {
+    "value": "75%",
+    "label": "15 Dec tak (cumulative)",
+    "color": "gold"
+   },
+   "callouts": [
+    {
+     "text": "Tax ₹10,000+ (TDS ke baad) walon ke liye",
+     "at": 0.6,
+     "color": "blue"
+    }
+   ]
+  },
+  {
+   "line": 3,
+   "gate": [
+    "MANGAL",
+    "15 DEC",
+    "IPO AAKHRI DIN ⏳",
+    "#4ade80"
+   ],
+   "prop": {
+    "type": "exchange",
+    "text": "IPO"
+   },
+   "label": "OYO + ATOMBERG",
+   "labelBg": "#166534",
+   "hud": {
+    "value": "15 DEC",
+    "label": "IPO close",
+    "color": "green"
+   },
+   "callouts": [
+    {
+     "text": "OYO ₹3,350 Cr · Atomberg ₹1,329.57 Cr",
+     "at": 0.5,
+     "color": "blue"
+    }
+   ]
+  },
+  {
+   "line": 4,
+   "gate": [
+    "GURU",
+    "17 DEC",
+    "BANK OF ENGLAND 🇬🇧",
+    "#93c5fd"
+   ],
+   "prop": {
+    "type": "exchange",
+    "text": "BoE"
+   },
+   "label": "BoE RATE FAISLA",
+   "labelBg": "#1e3a8a",
+   "hud": {
+    "value": "17 Dec",
+    "label": "BoE decision",
+    "color": "blue"
+   }
+  },
+  {
+   "line": 5,
+   "gate": [
+    "SHUKRA",
+    "18 DEC",
+    "BANK OF JAPAN 🇯🇵",
+    "#93c5fd"
+   ],
+   "prop": {
+    "type": "exchange",
+    "text": "BoJ"
+   },
+   "label": "BoJ FAISLA (17–18 DEC)",
+   "labelBg": "#1e3a8a",
+   "hud": {
+    "value": "18 Dec",
+    "label": "BoJ decision",
+    "color": "blue"
+   }
+  }
+ ],
+ "mascot": [
+  {
+   "line": 0,
+   "mood": "shock"
+  },
+  {
+   "line": 1,
+   "mood": "happy"
+  },
+  {
+   "line": 2,
+   "mood": "point"
+  },
+  {
+   "line": 3,
+   "mood": "point"
+  },
+  {
+   "line": 4,
+   "mood": "think"
+  },
+  {
+   "line": 5,
+   "mood": "point"
+  },
+  {
+   "line": 6,
+   "mood": "thumbs",
+   "to": 0.5
+  },
+  {
+   "line": 6,
+   "mood": "wave",
+   "at": 0.5
+  }
+ ],
+ "cta": "Follow karo 🔔",
+ "endNote": "Dates: Income Tax Dept · Chittorgarh · Bank of England · BoJ\nNot investment advice."
+}

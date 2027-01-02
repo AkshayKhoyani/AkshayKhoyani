@@ -1,0 +1,15 @@
+{
+ "voice": "7b9mYhmnp0y2qSH1FnBL",
+ "model": "eleven_v4",
+ "voice_settings": {"stability": 0.5, "similarity_boost": 0.8},
+ "speed": 1.2, "lead": 0.1, "gap": 0.15, "tail": 0.6,
+ "lines": [
+  {"text": "[excited]| अगले_हफ़्ते|Agle_hafte पाँच|5 IPO! और|Aur आख़िरी_वाला|aakhri_wala सबसे_बड़ा,|sabse_bada, चौदह_सौ_चौरानवे_करोड़_का!|₹1,494_crore_ka!", "min": 3.6},
+  {"text": "पहला,|Pehla, Gujarat_Victory_Forgings. Copper_और_metal|Copper_aur_metal products. सात_से_नौ_दिसंबर,|7–9_December, price_band एक_सौ_बयालीस_से_एक_सौ_बावन।|₹142–152."},
+  {"text": "दूसरा,|Doosra, Mehta_Hitech. CNC और|aur laser मशीनें।|machines. आठ_से_दस_दिसंबर,|8–10_December, दो_सौ_पच्चीस_से_दो_सौ_चालीस।|₹225–240."},
+  {"text": "तीसरा,|Teesra, Milestone_Gears. Tractor और|aur EV के|ke gears. आठ_से_दस_दिसंबर,|8–10_December, दो_सौ_ग्यारह_से_दो_सौ_बाईस।|₹211–222."},
+  {"text": "चौथा,|Chautha, Veritas_Finance. छोटे_कारोबार_को|Chhote_karobar_ko loan देने_वाली|dene_wali NBFC. नौ_से_ग्यारह_दिसंबर,|9–11_December, तीन_सौ_तैंतीस_से_तीन_सौ_इक्यावन।|₹333–351."},
+  {"text": "[curious]| और|Aur पाँचवाँ,|paanchva, सबसे_बड़ा:|sabse_bada: InCred_Holdings. नौ_से_ग्यारह_दिसंबर,|9–11_December, एक_सौ_तेईस_से_एक_सौ_तीस।|₹123–130."},
+  {"text": "[curious]| आपकी_नज़र|Aapki_nazar किस_पर?|kis_par? एक_से_पाँच,|1_se_5, comment करो,|karo, और|aur Finance_Junction follow_करो!|follow_karo!", "min": 4.6}
+ ]
+}

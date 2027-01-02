@@ -1,0 +1,16 @@
+{
+ "voice": "7b9mYhmnp0y2qSH1FnBL",
+ "model": "eleven_v4",
+ "voice_settings": {"stability": 0.5, "similarity_boost": 0.8},
+ "speed": 1.2, "lead": 0.1, "gap": 0.15, "tail": 0.6,
+ "lines": [
+  {"text": "[dramatic]| चार_दिसंबर,|4_December, सुबह_दस_बजे|subah_10_baje RBI का|ka फ़ैसला!|faisla! उससे_पहले|Usse_pehle तीन_दिसंबर_का|3_December_ka हिसाब।|hisaab.", "min": 3.6},
+  {"text": "पार्ट_वन।|Part_1. Nifty पच्चीस_हज़ार_छह_सौ_अड़तालीस,|25,648, सिर्फ़_इक्कीस|sirf_21 point नीचे,|neeche, पर|par लगातार_तीसरे_दिन|lagatar_teesre_din गिरा।|gira. Sensex दो_सौ_तिरसठ|263 नीचे।|neeche."},
+  {"text": "[concerned]| PSU_bank सबसे_नीचे,|sabse_neeche, पौने_दो_परसेंट।|1.76%. SBI डेढ़_परसेंट|1.5% गिरा।|gira. वजह:|Wajah: RBI से_पहले|se_pehle सावधानी।|saavdhaani."},
+  {"text": "पर|Par healthcare चमका।|chamka. Max_Healthcare लगभग_छह_परसेंट|~6% ऊपर,|upar, Apollo तीन_परसेंट।|3%. Crude भी|bhi सस्ता,|sasta, चौरानवे_डॉलर।|$94."},
+  {"text": "[excited]| पार्ट_टू,|Part_2, चार_दिसंबर_का|4_December_ka प्लान।|plan. पहला:|Pehla: सुबह_दस_बजे|subah_10_baje RBI policy. Repo अभी|abhi साढ़े_पाँच_परसेंट।|5.50%.", "min": 5.0},
+  {"text": "दूसरा:|Doosra: तीन_नए_IPO|3_naye_IPO खुलेंगे,|khulenge, Integris,|Integris, TMC_Transformers और|aur Travelstack. Monomark और|aur Swara_Baby का|ka आखिरी_दिन।|aakhri_din."},
+  {"text": "तीसरा:|Teesra: शाम_सात_बजे|Shaam_7_baje US का|ka jobs_report. और|Aur सात_दिसंबर_से|7_December_se F&O पौने_चार_बजे_तक|3:45_tak चलेगा।|chalega."},
+  {"text": "RBI rate बढ़ाएगा?|badhayega? हाँ_एक,|Haan_1, ना_दो|na_2 comment करो,|karo, और|aur Finance_Junction follow_करो!|follow_karo!", "min": 3.6}
+ ]
+}

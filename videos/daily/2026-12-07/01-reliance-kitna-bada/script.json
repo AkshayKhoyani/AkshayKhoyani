@@ -1,0 +1,16 @@
+{
+ "voice": "7b9mYhmnp0y2qSH1FnBL",
+ "model": "eleven_v4",
+ "voice_settings": {"stability": 0.5, "similarity_boost": 0.8},
+ "speed": 1.2, "lead": 0.1, "gap": 0.15, "tail": 0.6,
+ "lines": [
+  {"text": "[excited]| Reliance की|ki value,|value, पूरे_Morocco_की|poore_Morocco_ki GDP जितनी!|jitni! Sri_Lanka से|se लगभग_दोगुनी!|lagbhag_doguni!", "min": 3.8},
+  {"text": "Market_cap अठारह_लाख_करोड़,|₹18_lakh_crore, India में|mein नंबर_एक।|number_1. और|Aur इसकी_बेटी|iski_beti Jio, listing_के_दिन_ही|listing_ke_din_hi नंबर_दो!|number_2!"},
+  {"text": "FY26 में|mein मुनाफा|munafa पचानवे_हज़ार_सात_सौ_चौवन_करोड़।|₹95,754_crore. Company के_मुताबिक|ke_mutabik दस_billion_dollar|$10_billion पार_करने_वाली|paar_karne_wali पहली|pehli Indian company."},
+  {"text": "पैसा_कहाँ_से?|Paisa_kahan_se? नंबर_एक:|Number_1: Jamnagar refinery, दुनिया_की_सबसे_बड़ी|duniya_ki_sabse_badi single_site. इस_quarter_की|Is_quarter_ki इकतालीस_परसेंट|41% कमाई|kamai यहीं_से।|yahin_se."},
+  {"text": "नंबर_दो:|Number_2: Jio. चौवन_करोड़|54_crore ग्राहक,|grahak, छत्तीस_परसेंट|36% कमाई।|kamai. Meta और|aur Google भी|bhi shareholder."},
+  {"text": "नंबर_तीन:|Number_3: Retail, लगभग_बीस_हज़ार|~20,000 stores. फिर|Phir Oil_and_Gas और|aur JioHotstar वाला|wala media."},
+  {"text": "[serious]| आगे_का_दाँव:|Aage_ka_daav: Jamnagar में|mein solar और|aur battery की|ki giga_factories. और_हाँ,|Aur_haan, अनिल_अंबानी_की|Anil_Ambani_ki Reliance_Power अलग_group_है।|alag_group_hai."},
+  {"text": "[curious]| आपके_portfolio_में|Aapke_portfolio_mein इनमें_से_कितनी?|inmein_se_kitni? Reliance, Jio, Jio_Financial. ज़ीरो,|Zero, एक,|1, दो_या_तीनों?|2_ya_teeno? Comment करो,|karo, और|aur Finance_Junction follow_करो!|follow_karo!", "min": 5.0}
+ ]
+}

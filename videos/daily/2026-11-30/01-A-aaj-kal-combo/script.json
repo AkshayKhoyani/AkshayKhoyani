@@ -1,0 +1,15 @@
+{
+ "voice": "7b9mYhmnp0y2qSH1FnBL",
+ "model": "eleven_v4",
+ "voice_settings": {"stability": 0.5, "similarity_boost": 0.8},
+ "speed": 1.2, "lead": 0.1, "gap": 0.15, "tail": 0.6,
+ "lines": [
+  {"text": "[excited]| तीस_नवंबर:|30_November: Sensex सोलह_सौ_बयासी|1,682 points उछला!|uchhla! और|Aur GDP का|ka surprise अभी|abhi बाकी_है।|baaki_hai.", "min": 3.6},
+  {"text": "पार्ट_वन,|Part_1, तीस_नवंबर_का|30_November_ka हिसाब।|hisaab. Sensex पचासी_हज़ार,|85,021, Nifty छब्बीस_हज़ार_एक_सौ_पचास।|26,150. जनवरी_के_बाद|January_ke_baad सबसे_ऊपर।|sabse_upar."},
+  {"text": "Banks सबसे_आगे:|sabse_aage: ICICI_Bank पौने_छह_परसेंट,|5.75%, SBI साढ़े_तीन।|3.6%. Oil_and_gas पीछे।|peeche."},
+  {"text": "वजह:|Wajah: November में|mein FII की|ki रिकॉर्ड|record खरीदारी,|kharidaari, और|aur रुपया|rupaya सत्तर_पैसे|70_paise मज़बूत।|mazboot."},
+  {"text": "[excited]| पार्ट_टू,|Part_2, एक_दिसंबर_का|1_December_ka प्लान।|plan. शाम_चार_बजे|Shaam_4_baje GDP आया:|aaya: सात_दशमलव_नौ_परसेंट,|7.9%, अंदाज़े_से_ज़्यादा!|andaaze_se_zyada!", "min": 4.4},
+  {"text": "MSCI के|ke बदलाव|badlaav तीस_नवंबर_क्लोज़_पर|30_Nov_close_par लागू,|lagu, और|aur चार_दिसंबर|4_December को|ko RBI का|ka फ़ैसला।|faisla."},
+  {"text": "GDP से|se आप|aap खुश?|khush? हाँ_एक,|Haan_1, ना_दो|na_2 comment करो,|karo, और|aur Finance_Junction follow_करो!|follow_karo!", "min": 3.6}
+ ]
+}

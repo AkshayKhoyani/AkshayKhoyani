@@ -1,0 +1,15 @@
+{
+ "voice": "7b9mYhmnp0y2qSH1FnBL",
+ "model": "eleven_v4",
+ "voice_settings": {"stability": 0.5, "similarity_boost": 0.8},
+ "speed": 1.2, "lead": 0.1, "gap": 0.15, "tail": 0.6,
+ "lines": [
+  {"text": "[excited]| इस_हफ़्ते|Is_hafte पाँच|5 IPO आ_रहे_हैं!|aa_rahe_hain! और|Aur पहला|pehla तीस_नवंबर_को|30_November_ko ही|hi बंद!|band!", "min": 3.4},
+  {"text": "पहला,|Pehla, Foodlink F_and_B. Catering और|aur restaurant कंपनी।|company. Price_band एक_सौ_इक्यासी_से_एक_सौ_इक्यानवे|₹181–191, आख़िरी_दिन|aakhri_din तीस_नवंबर।|30_November."},
+  {"text": "दूसरा,|Dusra, Matangi Rubber. टायर_बनाने_वाली|Tyre_banane_wali कंपनी।|company. एक_से_तीन_दिसंबर,|1–3_December, price_band एक_सौ_तिरसठ_से_एक_सौ_बहत्तर।|₹163–172."},
+  {"text": "तीसरा,|Teesra, Monomark Engineering. दो_से_चार_दिसंबर,|2–4_December, price_band साठ_से_पैंसठ_रुपये।|₹60–65."},
+  {"text": "चौथा,|Chautha, Swara Baby Products. वो_भी|Wo_bhi दो_से_चार_दिसंबर,|2–4_December, price_band एक_सौ_पाँच_से_एक_सौ_ग्यारह।|₹105–111."},
+  {"text": "[curious]| और|Aur पाँचवाँ,|paanchva, Encube Ethicals. तीन_से_सात_दिसंबर।|3–7_December. Price_band अभी_आना_बाकी_है।|abhi_aana_baaki_hai."},
+  {"text": "[curious]| आपकी_नज़र|Aapki_nazar किस_पर?|kis_par? एक_से_पाँच,|1_se_5, comment करो,|karo, और|aur Finance_Junction follow_करो!|follow_karo!", "min": 4.6}
+ ]
+}
